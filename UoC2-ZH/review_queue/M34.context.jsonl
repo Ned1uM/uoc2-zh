@@ -1,0 +1,27 @@
+{"n": 4982, "linked": [{"n": 10024, "en": "No HQ attacks while HQ disbanded", "text": "司令部解散期间无法发动司令部攻击", "key": "id_combat_sheet_no_hq_attacks_while_hq_is_disbanded"}]}
+{"n": 4984, "linked": [{"n": 5002, "en": "{} KIA", "text": "损失 {}", "key": "idp_msg_combat_kia/default"}, {"n": 7959, "en": "Enemy Units KIA", "text": "被消灭的敌方单位", "key": "id_tooltip_victory_enemy_kia"}, {"n": 9926, "en": "KIA Enemy Units", "text": "被摧毁的敌军单位", "key": "id_sheet_result_enemy_kia"}]}
+{"n": 4985, "linked": [{"n": 5003, "en": "{} SUP", "text": "受压制 {}", "key": "idp_msg_combat_sup/default"}, {"n": 9990, "en": "DFE: {} sup (on average)", "text": "防御方：平均受压制 {} 点", "key": "id_combat_sheet_defender_sup"}]}
+{"n": 4986, "linked": [{"n": 8216, "en": "Force Pool Level", "text": "预备兵力池等级", "key": "id_tooltip_hq_bar_level_force_pool"}]}
+{"n": 4987, "linked": [{"n": 8053, "en": "Set Piece Attack", "text": "预备攻击", "key": "id_tooltip_hq_bar_set_piece_attack"}]}
+{"n": 4988, "linked": [{"n": 8050, "en": "Suppressive Fire", "text": "火力压制", "key": "id_tooltip_hq_bar_suppressive_fire"}]}
+{"n": 4989, "linked": [{"n": 8058, "en": "Motor Pool", "text": "车辆调度场", "key": "id_tooltip_hq_bar_motor_pool"}]}
+{"n": 4990, "linked": [{"n": 8057, "en": "Emergency Supply", "text": "应急补给", "key": "id_tooltip_hq_bar_supply_emergency"}]}
+{"n": 4991, "linked": []}
+{"n": 4992, "linked": []}
+{"n": 4993, "linked": []}
+{"n": 4994, "linked": []}
+{"n": 4996, "linked": []}
+{"n": 4997, "linked": []}
+{"n": 4998, "linked": []}
+{"n": 4999, "linked": [{"n": 8054, "en": "Rearguard", "text": "后卫部队", "key": "id_tooltip_hq_bar_rearguard"}, {"n": 8095, "en": "Rearguard", "text": "后卫部队", "key": "id_tooltip_sheet_items_special_defense_rearguard"}, {"n": 9787, "en": "Rearguard", "text": "后卫部队", "key": "id_rearguard"}]}
+{"n": 5000, "linked": [{"n": 8401, "en": "COUNTERATTACK: odds for attack going in other direction.\n", "text": "反击：显示攻守双方互换后的战斗比。\n", "key": "id_super_tooltip_sheet_items_odds_disabled"}]}
+{"n": 5001, "linked": [{"n": 8334, "en": "No Retreat: losses are ignored.", "text": "不能撤退：撤退判定不计此前损失。", "key": "id_super_tooltip_current_losses_ignored"}, {"n": 8812, "en": " • unit not weak or green", "text": " • 单位既非虚弱也非新兵", "key": "id_super_tooltip_hq_bar_no_retreat_bullet_2"}]}
+{"n": 5004, "linked": []}
+{"n": 5005, "linked": []}
+{"n": 5006, "linked": [{"n": 8096, "en": "Green Unit", "text": "新兵单位", "key": "id_tooltip_sheet_items_exp_green"}, {"n": 9362, "en": "On the unit itself, the green X tells us that it's an inexperienced 'green' unit.", "text": "单位标记上的绿色 X 表示这支部队缺乏实战经验，属于“新兵”。", "key": "id_t_tutorial_5_turn_2_main_1_2"}, {"n": 9873, "en": "green", "text": "新兵", "key": "id_sheet_xp_green"}, {"n": 10033, "en": "green", "text": "新兵", "key": "id_combat_sheet_green"}]}
+{"n": 5007, "linked": [{"n": 8097, "en": "Regular Unit", "text": "普通单位", "key": "id_tooltip_sheet_items_exp_regular"}, {"n": 9363, "en": "Units gain XP in combat, and become 'regular' when they get to 100+ XP.", "text": "单位在战斗中积累经验值。经验值达到 100 点后，单位就会升为“普通兵”。", "key": "id_t_tutorial_5_turn_2_main_1_3"}, {"n": 9874, "en": " - regular", "text": " - 普通兵", "key": "id_sheet_xp_regular"}, {"n": 10034, "en": "regular", "text": "普通兵", "key": "id_combat_sheet_regular"}]}
+{"n": 5008, "linked": [{"n": 8098, "en": "Veteran Unit", "text": "老兵单位", "key": "id_tooltip_sheet_items_exp_veteran"}, {"n": 9875, "en": "veteran", "text": "老兵", "key": "id_sheet_xp_veteran"}, {"n": 10035, "en": "veteran", "text": "老兵", "key": "id_combat_sheet_veteran"}]}
+{"n": 5009, "linked": [{"n": 8099, "en": "Elite Unit", "text": "精英单位", "key": "id_tooltip_sheet_items_exp_elite"}, {"n": 9876, "en": "elite", "text": "精英", "key": "id_sheet_xp_elite"}, {"n": 10036, "en": "elite", "text": "精英", "key": "id_combat_sheet_elite"}]}
+{"n": 5010, "linked": []}
+{"n": 5015, "linked": []}
+{"n": 5016, "linked": []}

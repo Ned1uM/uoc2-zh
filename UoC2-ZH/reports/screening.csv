@@ -1241,7 +1241,6 @@ holding its breath.
 4979,id_hq_name_super_brief_XXX,拉丁字母,XXX,XXX
 5045,id_subgroup_loc,拉丁字母,LOCALIZATION (RIOTLOC),本地化（RIOTLOC）
 5083,id_new_scenario_UV,行宽增长,UV (comma separated):,UV 坐标（用英文逗号分隔）：
-5121,id_show_parent_hq_range,行宽增长,Show Parent HQ Range for Selected Unit,显示所选单位所属司令部的指挥范围
 5150,id_hotkey_toggle_grid,行宽增长,Toggle Hex Grid,显示/隐藏六角网格
 5177,id_hotkey_propagate_variants,行宽增长,Propagate Variants,将更改应用到各变体
 5179,id_hotkey_toggle_hex_uvs,行宽增长,Toggle hex UVs,显示/隐藏六角格 UV 坐标
@@ -1261,20 +1260,24 @@ Allied forces hold just north of Rome waiting for better weather.
 5327,idp_goodie_infantry_steps/1,行宽增长,{} infantry step per HQ,每个司令部获得 {} 个步兵兵力点
 5328,idp_goodie_infantry_steps/default,行宽增长,{} infantry steps per HQ,每个司令部获得 {} 个步兵兵力点
 5374,id_objective_name_brief_60_dot__Army_HQ,行宽增长,60. Army HQ,第60集团军司令部
-5608,id_objective_name_brief_Clear_out_SS__Nordland_,数字差异,Clear out SS ‘Nordland’,清扫党卫军第11“北欧”志愿装甲掷弹兵师
+5608,id_objective_name_brief_Clear_out_SS__Nordland_,数字差异,Clear out SS ‘Nordland’,肃清党卫军第11“北欧”志愿装甲掷弹兵师
 5610,id_objective_name_brief_Clear_the_Scheldt,行宽增长,Clear the Scheldt,肃清斯海尔德河
-5643,id_objective_name_brief_Defeat_SS__Totenkopf_,数字差异,Defeat SS ‘Totenkopf’,击败党卫军第3师“骷髅”
+5643,id_objective_name_brief_Defeat_SS__Totenkopf_,数字差异,Defeat SS ‘Totenkopf’,击败党卫军第3“骷髅”师
 5659,id_objective_name_brief_Destroy_the_Home_Guard,行宽增长,Destroy the Home Guard,歼灭英国本土防卫军
 5719,id_objective_name_brief_Escaping_Stragglers,行宽增长,Escaping Stragglers,逃离的失散官兵
+5741,id_objective_name_brief_Force_Allied_commitment,行宽增长,Force Allied commitment,迫使盟军投入兵力
 5842,id_objective_name_brief_J_kabpils_Crossing,行宽增长,Jēkabpils Crossing,杰卡布皮尔斯渡口
 5947,id_objective_name_brief_Krasnogvardeysk,行宽增长,Krasnogvardeysk,克拉斯诺格瓦尔杰伊斯克
-6072,id_objective_name_brief_Maul_XXX_Corps,数字差异,Maul XXX Corps,击溃第30军
+6072,id_objective_name_brief_Maul_XXX_Corps,数字差异,Maul XXX Corps,重创第30军
 6138,id_objective_name_brief_NULL,拉丁字母,NULL_STR,NULL_STR
 6243,id_objective_name_brief_Perimeter_III,拉丁字母,Perimeter III,边界III
 6287,id_objective_name_brief_Preserve__S_Cities,行宽增长,Preserve ČS Cities,保护捷克斯洛伐克城市
-6425,id_objective_name_brief_Secure_the_Don_III,拉丁字母,Secure the Don III,守卫顿河III
+6423,id_objective_name_brief_Secure_the_Don_I,行宽增长,Secure the Don I,确保顿河控制权 I
+6424,id_objective_name_brief_Secure_the_Don_II,行宽增长,Secure the Don II,确保顿河控制权 II
+6425,id_objective_name_brief_Secure_the_Don_III,行宽增长/拉丁字母,Secure the Don III,确保顿河控制权 III
 6720,id_objective_name_full_19th_Army_HQ,行宽增长,19th Army HQ,第19集团军司令部
-6737,id_objective_name_full_Defeat_SS__Totenkopf_,数字差异,Defeat SS ‘Totenkopf’,击败党卫军第3师“骷髅”
+6735,id_objective_name_full_Cut_the_Contentin,行宽增长,Cut the Contentin,切断科唐坦半岛通道
+6737,id_objective_name_full_Defeat_SS__Totenkopf_,数字差异,Defeat SS ‘Totenkopf’,击败党卫军第3“骷髅”师
 6766,id_objective_name_full_NULL,拉丁字母,NULL_STR,NULL_STR
 6767,id_objective_name_full_NULL_underscore_STR,拉丁字母,NULL_STR,NULL_STR
 6821,id_reminder_dialog_campaign_title,行宽增长,End Conference Reminder,结束战役会议提醒
@@ -3234,7 +3237,7 @@ August that same year.
 直到同年 8 月科涅夫的草原方面军才艰难取得胜利。
 "
 9148,id_super_tooltip_milestone_kursk_when_guests_wont_leave,行宽增长,"Complete Retreating Troops objective in Taman scenario
-","在塔曼关卡中达成“俘虏撤退的军队”目标
+","在塔曼关卡中达成“俘获撤退部队”目标
 "
 9149,id_super_tooltip_milestone_kursk_when_guests_wont_leave_details,数字差异,"For half a year in 1943, the Taman peninsula became trouble for both sides, tying up significant 
 forces and becoming a stage for bitter positional battles. In September, the Red Army finally 
@@ -3388,20 +3391,11 @@ advance of 5th Panzer Army.
 9861,idp_n_stragglers_reorgd/default,行宽增长,{} CPs to stragglers,整编失散官兵消耗 {} 点指挥点
 9862,id_stragglers_free_reorg,行宽增长,0 CP to stragglers (level-3 force pool),整编失散官兵消耗 0 点指挥点（3 级预备兵力池）
 9897,id_sheet_destroy_max,行宽增长,Destroy <{} (Current: {}),摧毁数量少于 {}（当前：{}）
-9904,id_sheet_take_by_hold,行宽增长,Take by Turn {} and Hold,最迟在第 {} 回合占领并守住
-9905,id_sheet_take_by_hold_1_turn,行宽增长,"Take by Turn {}, Hold for 1 Turn",最迟在第 {} 回合占领，守住 1 回合
-9906,id_sheet_take_by_hold_turns,行宽增长,"Take by Turn {}, Hold Until {}",最迟在第 {} 回合占领，守至第 {} 回合
-9907,id_sheet_take_by,行宽增长,Take by Turn {},最迟在第 {} 回合占领
+9907,id_sheet_take_by,行宽增长,Take by Turn {},最迟第{}回合占领
 9926,id_sheet_result_enemy_kia,行宽增长,KIA Enemy Units,被摧毁的敌军单位
 9964,id_supply_legend_hub_distance,行宽增长,Distance to Hub,距补给枢纽的距离
 9966,id_supply_legend_hub_not_deployable,行宽增长,Can't Deploy Hub,无法部署补给枢纽
 9968,id_movement_legend_min_3,行宽增长,Movement Penalty (min-3),移动惩罚（至少 3 点移动力）
-9981,id_combat_sheet_attacker_suppression,行宽增长,ATT: 1 sup {}%; 2 sup {}%,攻击方：受压制 1 点的概率 {}%，2 点的概率 {}%
-9985,id_combat_sheet_defender_suppression_odds,行宽增长,DFE: 1 sup {}%; 2 sup {}%,防御方：受压制 1 点的概率 {}%，2 点的概率 {}%
-9986,id_combat_sheet_defender_suppression_reason,行宽增长,DFE: {} sup 100% ({}),防御方：受压制 {} 点的概率为 100%（{}）
-9991,id_combat_sheet_defender_to_remove_entr,行宽增长,DFE entr/fort: {}% to reduce,防御方堑壕／堡垒：降低等级的概率为 {}%
-9993,id_combat_sheet_defender_to_ruin_city,行宽增长,DFE city: {}% to ruin,防御方城市：变为废墟的概率为 {}%
-10024,id_combat_sheet_no_hq_attacks_while_hq_is_disbanded,行宽增长,No HQ attacks while HQ disbanded,司令部解散期间无法发动司令部攻击
 10025,id_combat_sheet_attacker_not_in_hq_range,行宽增长,Unit not in HQ range,单位不在司令部指挥范围内
 10028,id_combat_sheet_no_set_piece_attack_attack_capability,行宽增长,No set piece capability,不具备预备攻击能力
 10057,id_map_view_banner_info,拉丁字母,Right-click or ESCAPE to exit,右键单击或按 ESC 键退出

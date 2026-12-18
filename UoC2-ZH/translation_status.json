@@ -4,10 +4,10 @@
  "total": 16805,
  "covered": 16805,
  "unread": 0,
- "reviewed": 7234,
+ "reviewed": 7366,
  "states": {
-  "保留": 10076,
-  "改译": 6255,
+  "保留": 10034,
+  "改译": 6297,
   "存疑": 474
  },
  "modules": {
@@ -84,16 +84,16 @@
    "存疑": 3
   },
   "in_world": {
-   "改译": 16,
-   "保留": 19
+   "改译": 19,
+   "保留": 16
   },
   "menus": {
    "保留": 223,
    "改译": 121
   },
   "objectives": {
-   "保留": 1382,
-   "改译": 75,
+   "保留": 1343,
+   "改译": 114,
    "存疑": 1
   },
   "reminders": {
@@ -79999,12 +79999,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 2,
    "chi_line": 5377,
-   "review_note": "",
+   "review_note": "解散状态已明确，候选补出完成状态。",
    "state": "改译",
    "batch": "C13",
    "text": "已解散",
    "note": "修正状态和术语",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4983,
@@ -80031,12 +80031,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 4,
    "chi_line": 5383,
-   "review_note": "",
+   "review_note": "关联战斗提示将 KIA 译为损失；保留数量，避免将司令部数值解释为兵力点。",
    "state": "改译",
    "batch": "C13",
-   "text": "{}被摧毁",
-   "note": "修正状态和术语",
-   "review": "待独立复核"
+   "text": "损失 {}",
+   "note": "关联战斗提示将 KIA 译为损失；保留数量，避免将司令部数值解释为兵力点。",
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4985,
@@ -80047,12 +80047,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 5,
    "chi_line": 5384,
-   "review_note": "",
+   "review_note": "关联提示采用受压制数量，保留占位符。",
    "state": "改译",
    "batch": "C13",
-   "text": "{}受压制",
-   "note": "修正状态和术语",
-   "review": "待独立复核"
+   "text": "受压制 {}",
+   "note": "关联提示采用受压制数量，保留占位符。",
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4986,
@@ -80063,12 +80063,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 6,
    "chi_line": 5379,
-   "review_note": "",
+   "review_note": "与术语表及预备兵力池等级一致。",
    "state": "改译",
    "batch": "C13",
    "text": "预备兵力池",
    "note": "修正状态和术语",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4987,
@@ -80079,12 +80079,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 7,
    "chi_line": 5378,
-   "review_note": "",
+   "review_note": "司令部分支名称采用工兵。",
    "state": "改译",
    "batch": "C13",
    "text": "工兵",
    "note": "修正状态和术语",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4988,
@@ -80095,12 +80095,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 8,
    "chi_line": 5381,
-   "review_note": "",
+   "review_note": "与后勤分支名称一致。",
    "state": "保留",
    "batch": "C13",
    "text": "后勤",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4989,
@@ -80111,12 +80111,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 9,
    "chi_line": 5382,
-   "review_note": "",
+   "review_note": "与作战分支名称一致。",
    "state": "保留",
    "batch": "C13",
    "text": "作战",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4990,
@@ -80127,12 +80127,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 10,
    "chi_line": 5380,
-   "review_note": "",
+   "review_note": "与情报分支名称一致。",
    "state": "保留",
    "batch": "C13",
    "text": "情报",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4991,
@@ -80143,12 +80143,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 11,
    "chi_line": 5386,
-   "review_note": "",
+   "review_note": "简短提示战俘，保留感叹号。",
    "state": "保留",
    "batch": "C13",
    "text": "战俘！",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4992,
@@ -80159,12 +80159,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 12,
    "chi_line": 5387,
-   "review_note": "",
+   "review_note": "表示卡车损失，简短明确。",
    "state": "改译",
    "batch": "C13",
    "text": "卡车损失",
    "note": "修正状态和术语",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4993,
@@ -80175,12 +80175,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 15,
    "chi_line": 5366,
-   "review_note": "",
+   "review_note": "保留已摧毁的结果状态。",
    "state": "保留",
    "batch": "C13",
    "text": "已摧毁",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4994,
@@ -80191,12 +80191,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 16,
    "chi_line": 5365,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "CORNERED 表示部队遭围困，独立于 5001 不能撤退机制；明确结果受事。",
+   "state": "改译",
    "batch": "C13",
-   "text": "已困住！",
-   "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "text": "遭围困！",
+   "note": "CORNERED 表示部队遭围困，独立于 5001 不能撤退机制；明确结果受事。",
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4995,
@@ -80223,12 +80223,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 18,
    "chi_line": 5363,
-   "review_note": "",
+   "review_note": "表示防线被突破，保留突破结果，与席卷类机制区分。",
    "state": "保留",
    "batch": "C13",
    "text": "已突破！",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4997,
@@ -80239,12 +80239,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 19,
    "chi_line": 5364,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "城市成为废墟，采用简短结果提示。",
+   "state": "改译",
    "batch": "C13",
-   "text": "城市严重毁坏！",
-   "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "text": "城市化为废墟！",
+   "note": "城市成为废墟，采用简短结果提示。",
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4998,
@@ -80255,12 +80255,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 20,
    "chi_line": 5368,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "堡垒成为废墟，采用简短结果提示。",
+   "state": "改译",
    "batch": "C13",
-   "text": "堡垒严重毁坏！",
-   "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "text": "堡垒化为废墟！",
+   "note": "堡垒成为废墟，采用简短结果提示。",
+   "review": "独立复核 R_M34"
   },
   {
    "n": 4999,
@@ -80271,12 +80271,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 21,
    "chi_line": 5371,
-   "review_note": "",
+   "review_note": "与已审后卫部队名称一致。",
    "state": "保留",
    "batch": "C13",
    "text": "后卫部队",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5000,
@@ -80287,12 +80287,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 22,
    "chi_line": 5367,
-   "review_note": "",
+   "review_note": "关联提示明确反击，保留感叹号。",
    "state": "保留",
    "batch": "C13",
    "text": "反击！",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5001,
@@ -80303,12 +80303,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 23,
    "chi_line": 5369,
-   "review_note": "",
+   "review_note": "关联提示使用不能撤退，保留独立机制标签。",
    "state": "保留",
    "batch": "C13",
    "text": "不能撤退",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5002,
@@ -80351,12 +80351,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 28,
    "chi_line": 5388,
-   "review_note": "",
+   "review_note": "原译保留经验值与正向增量。",
    "state": "保留",
    "batch": "C13",
    "text": "经验值+{}",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5005,
@@ -80367,12 +80367,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 29,
    "chi_line": 5376,
-   "review_note": "",
+   "review_note": "升级提示保留等级占位符。",
    "state": "保留",
    "batch": "C13",
    "text": "升级：{}",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5006,
@@ -80383,12 +80383,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 30,
    "chi_line": 5372,
-   "review_note": "",
+   "review_note": "与已审经验等级新兵一致。",
    "state": "保留",
    "batch": "C13",
    "text": "新兵",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5007,
@@ -80399,12 +80399,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 31,
    "chi_line": 5373,
-   "review_note": "",
+   "review_note": "与教程及等级标签普通兵一致。",
    "state": "保留",
    "batch": "C13",
    "text": "普通兵",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5008,
@@ -80415,12 +80415,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 32,
    "chi_line": 5374,
-   "review_note": "",
+   "review_note": "与已审经验等级老兵一致。",
    "state": "保留",
    "batch": "C13",
    "text": "老兵",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5009,
@@ -80431,12 +80431,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 33,
    "chi_line": 5375,
-   "review_note": "",
+   "review_note": "与已审经验等级精英一致。",
    "state": "保留",
    "batch": "C13",
    "text": "精英",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5010,
@@ -80447,12 +80447,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 34,
    "chi_line": 5362,
-   "review_note": "",
+   "review_note": "行动点未消耗，短提示保留否定。",
    "state": "改译",
    "batch": "C13",
    "text": "未消耗行动点！",
    "note": "修正状态和术语",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5011,
@@ -80527,12 +80527,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 45,
    "chi_line": 91,
-   "review_note": "",
+   "review_note": "CP 为指挥点，保留负号与数量。",
    "state": "改译",
    "batch": "C13",
    "text": "指挥点-{}",
    "note": "修正状态和术语",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5016,
@@ -80543,12 +80543,12 @@
    "source": "base/localization/eng/in_world.yml",
    "line": 46,
    "chi_line": 3403,
-   "review_note": "",
+   "review_note": "保留经验值两侧向下标记。",
    "state": "保留",
    "batch": "C13",
    "text": "▼经验值▼",
    "note": "对照英文地图提示",
-   "review": "待独立复核"
+   "review": "独立复核 R_M34"
   },
   {
    "n": 5017,
@@ -82223,11 +82223,11 @@
    "source": "base/localization/eng/menus.yml",
    "line": 128,
    "chi_line": 7628,
-   "review_note": "按选项、触发时机与操作对象核对。",
+   "review_note": "原验收译文：'显示所选单位所属司令部的指挥范围'；原依据：按选项、触发时机与操作对象核对。。v1.1.0 联查：缩短菜单标签，保留所选单位所属司令部及指挥范围。",
    "state": "改译",
    "batch": "C02",
-   "text": "显示所选单位所属司令部的指挥范围",
-   "note": "按选项、触发时机与操作对象核对。",
+   "text": "显示所选单位的司令部指挥范围",
+   "note": "原验收译文：'显示所选单位所属司令部的指挥范围'；原依据：按选项、触发时机与操作对象核对。。v1.1.0 联查：缩短菜单标签，保留所选单位所属司令部及指挥范围。",
    "review": "独立复核 R_menu_remaining"
   },
   {
@@ -87295,12 +87295,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 78,
    "chi_line": 5548,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "限制澳军步兵战损，补足战损含义。",
+   "state": "改译",
    "batch": "D011",
-   "text": "限制澳大利亚损失",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "限制澳军战损",
+   "note": "限制澳军步兵战损，补足战损含义。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5439,
@@ -87439,12 +87439,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 87,
    "chi_line": 5557,
-   "review_note": "",
+   "review_note": "轴心国装甲指装甲部队战损目标，短名可保留。",
    "state": "保留",
    "batch": "D011",
    "text": "轴心国装甲",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5448,
@@ -88703,12 +88703,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 166,
    "chi_line": 5636,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "Breach 为突破，Central 修饰山脉中段，明确目标地域。",
+   "state": "改译",
    "batch": "D011",
-   "text": "突破中部亚平宁山脉",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "突破亚平宁山脉中段",
+   "note": "Breach 为突破，Central 修饰山脉中段，明确目标地域。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5527,
@@ -88719,12 +88719,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 167,
    "chi_line": 5637,
-   "review_note": "",
+   "review_note": "突破防线用语准确，与全文同名目标一致。",
    "state": "保留",
    "batch": "D011",
    "text": "突破古斯塔夫防线",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5528,
@@ -88735,12 +88735,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 168,
    "chi_line": 5638,
-   "review_note": "",
+   "review_note": "突破防线及地名表达清楚。",
    "state": "保留",
    "batch": "D011",
    "text": "突破俄斯特拉发防线",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5529,
@@ -88751,12 +88751,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 169,
    "chi_line": 5639,
-   "review_note": "",
+   "review_note": "保留地名，突破动作明确。",
    "state": "保留",
    "batch": "D011",
    "text": "突破瓦迪阿卡利特",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5530,
@@ -88767,12 +88767,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 170,
    "chi_line": 5640,
-   "review_note": "",
+   "review_note": "攻进表达进入波西米亚，符合方向含义。",
    "state": "保留",
    "batch": "D011",
    "text": "攻进波西米亚",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5531,
@@ -88879,12 +88879,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 177,
    "chi_line": 5647,
-   "review_note": "",
+   "review_note": "桥头堡突围准确表达突围行动，与全文一致。",
    "state": "保留",
    "batch": "D011",
    "text": "桥头堡突围",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5538,
@@ -89455,12 +89455,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 213,
    "chi_line": 5683,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "prisoners 条件为俘获人员，使用简洁动宾目标；同步里程碑 9148。",
+   "state": "改译",
    "batch": "D011",
-   "text": "俘虏撤退的军队",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "俘获撤退部队",
+   "note": "prisoners 条件为俘获人员，使用简洁动宾目标；同步里程碑 9148。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5574,
@@ -89567,12 +89567,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 220,
    "chi_line": 5690,
-   "review_note": "",
+   "review_note": "里海突袭简洁，符合突袭目标。",
    "state": "保留",
    "batch": "D011",
    "text": "里海突袭",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5581,
@@ -89983,12 +89983,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 246,
    "chi_line": 5716,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "清扫偏口语，改为肃清以表达清除敌军的目标。",
+   "state": "改译",
    "batch": "D011",
-   "text": "清扫别列津纳河",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "肃清别列津纳河",
+   "note": "清扫偏口语，改为肃清以表达清除敌军的目标。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5607,
@@ -89999,12 +89999,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 247,
    "chi_line": 5717,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "清扫改为肃清，明确桥头堡为清除目标。",
+   "state": "改译",
    "batch": "D011",
-   "text": "清扫尼科波尔桥头堡",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "肃清尼科波尔桥头堡",
+   "note": "清扫改为肃清，明确桥头堡为清除目标。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5608,
@@ -90015,12 +90015,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 248,
    "chi_line": 5718,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "unit_kill 条件对应指定单位，Clear out 为肃清，保留现有部队识别名。",
+   "state": "改译",
    "batch": "D011",
-   "text": "清扫党卫军第11“北欧”志愿装甲掷弹兵师",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "肃清党卫军第11“北欧”志愿装甲掷弹兵师",
+   "note": "unit_kill 条件对应指定单位，Clear out 为肃清，保留现有部队识别名。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5609,
@@ -90031,12 +90031,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 249,
    "chi_line": 5719,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "prisoners 条件用于消灭包围中的敌军，军事语境 cauldron 为包围圈。",
+   "state": "改译",
    "batch": "D011",
-   "text": "清扫口袋",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "肃清包围圈",
+   "note": "prisoners 条件用于消灭包围中的敌军，军事语境 cauldron 为包围圈。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5610,
@@ -90047,12 +90047,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 250,
    "chi_line": 5720,
-   "review_note": "",
+   "review_note": "肃清斯海尔德河表达清除河区敌军，与清除目标相符。",
    "state": "改译",
    "batch": "D011",
    "text": "肃清斯海尔德河",
    "note": "补出 Clear 表示的肃清行动。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5611,
@@ -90287,12 +90287,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 265,
    "chi_line": 5735,
-   "review_note": "",
+   "review_note": "粉碎进攻符合标题；配置以俘虏计数。",
    "state": "保留",
    "batch": "D012",
    "text": "粉碎敌方进攻",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5626,
@@ -90319,12 +90319,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 267,
    "chi_line": 5737,
-   "review_note": "",
+   "review_note": "切断海岸公路表达交通阻断。",
    "state": "保留",
    "batch": "D012",
    "text": "切断海岸公路",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5628,
@@ -90479,12 +90479,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 277,
    "chi_line": 5747,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "保留最后一击语义，作为简短动宾目标。",
+   "state": "改译",
    "batch": "D012",
-   "text": "给予最后一击",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "打出最后一击",
+   "note": "保留最后一击语义，作为简短动宾目标。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5638,
@@ -90575,12 +90575,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 283,
    "chi_line": 5753,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "unit_kill 指定师，按 9140、13256 对齐番号和别称的位置。",
+   "state": "改译",
    "batch": "D012",
-   "text": "击败党卫军第3师“骷髅”",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "击败党卫军第3“骷髅”师",
+   "note": "unit_kill 指定师，按 9140、13256 对齐番号和别称的位置。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5644,
@@ -90655,12 +90655,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 288,
    "chi_line": 5758,
-   "review_note": "",
+   "review_note": "阻止撤退表达否定目标清楚。",
    "state": "保留",
    "batch": "D012",
    "text": "阻止敌人撤退",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5649,
@@ -90751,12 +90751,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 294,
    "chi_line": 5764,
-   "review_note": "",
+   "review_note": "指定部队消灭目标，与 5655、6681 等单位目标动词一致。",
    "state": "改译",
    "batch": "D012",
-   "text": "摧毁近卫第12坦克军",
-   "note": "统一近卫军番号及军制。",
-   "review": "待独立复核"
+   "text": "消灭近卫第12坦克军",
+   "note": "指定部队消灭目标，与 5655、6681 等单位目标动词一致。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5655,
@@ -90767,12 +90767,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 295,
    "chi_line": 5765,
-   "review_note": "",
+   "review_note": "按术语表 RD 为步兵师，维持军制与既有番号规则；拒绝回稿步枪师。",
    "state": "改译",
    "batch": "D012",
    "text": "消灭第375步兵师",
    "note": "Rifle Division 统一译步兵师。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5656,
@@ -90783,12 +90783,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 296,
    "chi_line": 5766,
-   "review_note": "",
+   "review_note": "摧毁桥头堡准确保留摧毁动作。",
    "state": "保留",
    "batch": "D012",
    "text": "摧毁桥头堡",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5657,
@@ -91231,12 +91231,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 324,
    "chi_line": 5794,
-   "review_note": "",
+   "review_note": "Draw 指吸引预备队投入，避免牵制之义。",
    "state": "改译",
    "batch": "D012",
-   "text": "牵制苏军预备队",
-   "note": "Soviet 为苏军，统一预备队术语。",
-   "review": "待独立复核"
+   "text": "吸引苏军预备队",
+   "note": "Draw 指吸引预备队投入，避免牵制之义。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5685,
@@ -91567,12 +91567,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 345,
    "chi_line": 5815,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "take_hold 型目标为控制突出部所在位置，Eliminate Bulge 译消除突出部。",
+   "state": "改译",
    "batch": "D012",
-   "text": "消灭突出部",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "消除突出部",
+   "note": "take_hold 型目标为控制突出部所在位置，Eliminate Bulge 译消除突出部。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5706,
@@ -91599,12 +91599,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 347,
    "chi_line": 5817,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "prisoners 模型用于围歼敌军，Pockets 指包围中的敌军。",
+   "state": "改译",
    "batch": "D012",
-   "text": "消灭口袋",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "消灭被围敌军",
+   "note": "prisoners 模型用于围歼敌军，Pockets 指包围中的敌军。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5708,
@@ -91791,12 +91791,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 359,
    "chi_line": 5829,
-   "review_note": "",
+   "review_note": "逃离的失散官兵对应 stragglers，候选清楚。",
    "state": "改译",
    "batch": "D012",
    "text": "逃离的失散官兵",
    "note": "按术语表译 Stragglers。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5720,
@@ -92143,12 +92143,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 381,
    "chi_line": 5851,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "commitment 指投入兵力，出击含义偏窄。",
+   "state": "改译",
    "batch": "D012",
-   "text": "迫使盟军出击",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "迫使盟军投入兵力",
+   "note": "commitment 指投入兵力，出击含义偏窄。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5742,
@@ -92159,12 +92159,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 382,
    "chi_line": 5852,
-   "review_note": "",
+   "review_note": "迫使投降保留使动关系。",
    "state": "保留",
    "batch": "D012",
    "text": "迫使比利时投降",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5743,
@@ -92175,12 +92175,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 383,
    "chi_line": 5853,
-   "review_note": "",
+   "review_note": "强渡萨尔河准确表达强行渡河。",
    "state": "保留",
    "batch": "D012",
    "text": "强渡萨尔河",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5744,
@@ -92271,12 +92271,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 389,
    "chi_line": 5859,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "loss_max_step 国籍 free_french，作为简短目标标签，用自由法军。",
+   "state": "改译",
    "batch": "D012",
-   "text": "自由法国",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "自由法军",
+   "note": "loss_max_step 国籍 free_french，作为简短目标标签，用自由法军。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5750,
@@ -93487,12 +93487,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 465,
    "chi_line": 5935,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "守住对应 Hold，原译占据遗漏防守含义。",
+   "state": "改译",
    "batch": "D012",
-   "text": "占据季霍列茨克",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "守住季霍列茨克",
+   "note": "守住对应 Hold，原译占据遗漏防守含义。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 5826,
@@ -94543,12 +94543,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 531,
    "chi_line": 6001,
-   "review_note": "",
+   "review_note": "控制战损对应损失限制。",
    "state": "保留",
    "batch": "D013",
    "text": "控制战损",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5892,
@@ -96255,12 +96255,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 638,
    "chi_line": 6108,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "明确法军战损，避免泛指法国损失。",
+   "state": "改译",
    "batch": "D013",
-   "text": "限制法国损失",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "限制法军战损",
+   "note": "明确法军战损，避免泛指法国损失。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 5999,
@@ -96271,12 +96271,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 639,
    "chi_line": 6109,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "限制战损符合损失上限。",
+   "state": "改译",
    "batch": "D013",
-   "text": "限制损失",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "限制战损",
+   "note": "限制战损符合损失上限。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6000,
@@ -96287,12 +96287,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 640,
    "chi_line": 6110,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "与大小写变体统一战损表达。",
+   "state": "改译",
    "batch": "D013",
-   "text": "限制损失",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "限制战损",
+   "note": "与大小写变体统一战损表达。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6001,
@@ -96303,12 +96303,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 641,
    "chi_line": 6111,
-   "review_note": "",
+   "review_note": "会合准确表达部队接合。",
    "state": "保留",
    "batch": "D013",
    "text": "会合",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6002,
@@ -96975,12 +96975,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 683,
    "chi_line": 6155,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "loss_max_step 条件为限制兵力损失，Cohesion 按部队完整表达并同步里程碑 9186。",
+   "state": "改译",
    "batch": "D013",
-   "text": "保持凝聚力",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "保持部队完整",
+   "note": "loss_max_step 条件为限制兵力损失，Cohesion 按部队完整表达并同步里程碑 9186。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6044,
@@ -97439,12 +97439,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 712,
    "chi_line": 6184,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "Maul 指重创，与 6071 同动词；不是将整个军完全击溃。",
+   "state": "改译",
    "batch": "D013",
-   "text": "击溃第30军",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "重创第30军",
+   "note": "Maul 指重创，与 6071 同动词；不是将整个军完全击溃。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6073,
@@ -97455,12 +97455,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 713,
    "chi_line": 6185,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "Maul 与 6071、6072 同义，采用重创。",
+   "state": "改译",
    "batch": "D013",
-   "text": "击溃红军",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "重创红军",
+   "note": "Maul 与 6071、6072 同义，采用重创。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6074,
@@ -97903,12 +97903,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 741,
    "chi_line": 6213,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "伤亡用自然动宾表达。",
+   "state": "改译",
    "batch": "D013",
-   "text": "伤亡最小化",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "尽量减少伤亡",
+   "note": "伤亡用自然动宾表达。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6102,
@@ -97919,12 +97919,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 742,
    "chi_line": 6214,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "战损区别于人员伤亡。",
+   "state": "改译",
    "batch": "D013",
-   "text": "损失最小化",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "尽量减少战损",
+   "note": "战损区别于人员伤亡。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6103,
@@ -100831,12 +100831,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 924,
    "chi_line": 6396,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "装甲指装甲部队，保全表达限制战损。",
+   "state": "改译",
    "batch": "D014",
-   "text": "保存装甲",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "保全装甲部队",
+   "note": "装甲指装甲部队，保全表达限制战损。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6285,
@@ -100847,12 +100847,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 925,
    "chi_line": 6397,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "保全部队对应 preserve forces。",
+   "state": "改译",
    "batch": "D014",
-   "text": "保存力量",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "保全部队",
+   "note": "保全部队对应 preserve forces。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6286,
@@ -100863,12 +100863,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 926,
    "chi_line": 6398,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "保全德军步兵对应战损上限。",
+   "state": "改译",
    "batch": "D014",
-   "text": "保存德国步兵",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "保全德军步兵",
+   "note": "保全德军步兵对应战损上限。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6287,
@@ -100879,12 +100879,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 927,
    "chi_line": 6399,
-   "review_note": "",
+   "review_note": "保护捷克斯洛伐克城市符合保全城市目标。",
    "state": "改译",
    "batch": "D014",
    "text": "保护捷克斯洛伐克城市",
    "note": "ČS 为捷克斯洛伐克缩写，保留全称。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6288,
@@ -100895,12 +100895,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 928,
    "chi_line": 6400,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "限制战损以保持战斗能力，使用自然动宾标签。",
+   "state": "改译",
    "batch": "D014",
-   "text": "保存战斗力",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "保持战斗力",
+   "note": "限制战损以保持战斗能力，使用自然动宾标签。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6289,
@@ -100911,12 +100911,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 929,
    "chi_line": 6401,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "保全步兵对应限制战损。",
+   "state": "改译",
    "batch": "D014",
-   "text": "保存步兵",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "保全步兵",
+   "note": "保全步兵对应限制战损。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6290,
@@ -100927,12 +100927,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 930,
    "chi_line": 6402,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "collapse 指崩溃，陷落偏向地点。",
+   "state": "改译",
    "batch": "D014",
-   "text": "避免陷落",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "防止崩溃",
+   "note": "collapse 指崩溃，陷落偏向地点。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6291,
@@ -100943,12 +100943,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 931,
    "chi_line": 6403,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "敦刻尔克 prisoners 条件，Evacuation 在战役里指军事撤离。",
+   "state": "改译",
    "batch": "D014",
-   "text": "防止大规模疏散",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "阻止大规模撤离",
+   "note": "敦刻尔克 prisoners 条件，Evacuation 在战役里指军事撤离。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6292,
@@ -100975,12 +100975,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 933,
    "chi_line": 6405,
-   "review_note": "",
+   "review_note": "战俘对应 prisoners，与全称一致。",
    "state": "保留",
    "batch": "D014",
    "text": "战俘",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6294,
@@ -101279,12 +101279,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 952,
    "chi_line": 6424,
-   "review_note": "",
+   "review_note": "突袭及地名表达清楚。",
    "state": "保留",
    "batch": "D014",
    "text": "突袭阿尔乔莫夫斯克",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6313,
@@ -101295,12 +101295,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 953,
    "chi_line": 6425,
-   "review_note": "",
+   "review_note": "突袭及地名表达清楚。",
    "state": "保留",
    "batch": "D014",
    "text": "突袭巴尔文科沃",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6314,
@@ -101311,12 +101311,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 954,
    "chi_line": 6426,
-   "review_note": "",
+   "review_note": "突袭及地名表达清楚。",
    "state": "保留",
    "batch": "D014",
    "text": "突袭克伦",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6315,
@@ -101327,12 +101327,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 955,
    "chi_line": 6427,
-   "review_note": "",
+   "review_note": "突袭及地名表达清楚。",
    "state": "保留",
    "batch": "D014",
    "text": "突袭梅梅尔",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6316,
@@ -101343,12 +101343,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 956,
    "chi_line": 6428,
-   "review_note": "",
+   "review_note": "突袭及地名表达清楚。",
    "state": "保留",
    "batch": "D014",
    "text": "突袭波尔塔瓦",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6317,
@@ -101359,12 +101359,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 957,
    "chi_line": 6429,
-   "review_note": "",
+   "review_note": "突袭及地名表达清楚。",
    "state": "保留",
    "batch": "D014",
    "text": "突袭普里卢基",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6318,
@@ -101503,12 +101503,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 966,
    "chi_line": 6438,
-   "review_note": "",
+   "review_note": "到达第聂伯河保留到达目标，与全文一致。",
    "state": "保留",
    "batch": "D014",
    "text": "到达第聂伯河",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6327,
@@ -101519,12 +101519,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 967,
    "chi_line": 6439,
-   "review_note": "",
+   "review_note": "抵达及地名表达清楚。",
    "state": "保留",
    "batch": "D014",
    "text": "抵达克里沃罗格",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6328,
@@ -101535,12 +101535,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 968,
    "chi_line": 6440,
-   "review_note": "",
+   "review_note": "抵达里昂简洁明确。",
    "state": "保留",
    "batch": "D014",
    "text": "抵达里昂",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6329,
@@ -101551,12 +101551,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 969,
    "chi_line": 6441,
-   "review_note": "",
+   "review_note": "到达北海表达抵达海岸方向。",
    "state": "保留",
    "batch": "D014",
    "text": "到达北海",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6330,
@@ -101583,12 +101583,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 971,
    "chi_line": 6443,
-   "review_note": "",
+   "review_note": "到达摩泽尔河保留地理目标。",
    "state": "保留",
    "batch": "D014",
    "text": "到达摩泽尔河",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6332,
@@ -101791,12 +101791,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 984,
    "chi_line": 6456,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "损失上限目标，Replacements 指补充兵员，缩短标签。",
+   "state": "改译",
    "batch": "D014",
-   "text": "替补危机",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "补员危机",
+   "note": "损失上限目标，Replacements 指补充兵员，缩短标签。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6345,
@@ -102303,12 +102303,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1016,
    "chi_line": 6488,
-   "review_note": "",
+   "review_note": "击溃第1装甲集团军与全称一致。",
    "state": "保留",
    "batch": "D015",
    "text": "击溃第1装甲集团军",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6377,
@@ -102319,12 +102319,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1017,
    "chi_line": 6489,
-   "review_note": "",
+   "review_note": "坦克军对应 TC。",
    "state": "改译",
    "batch": "D015",
    "text": "击溃第1坦克军",
    "note": "TC 指坦克军，保留番号。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6378,
@@ -102335,12 +102335,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1018,
    "chi_line": 6490,
-   "review_note": "",
+   "review_note": "机械化军对应 MC。",
    "state": "改译",
    "batch": "D015",
    "text": "击溃第2机械化军",
    "note": "MC 指机械化军，保留番号。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6379,
@@ -102351,12 +102351,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1019,
    "chi_line": 6491,
-   "review_note": "",
+   "review_note": "中央集团军群称谓清楚，与全称一致。",
    "state": "保留",
    "batch": "D015",
    "text": "击溃中央集团军群",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6380,
@@ -102367,12 +102367,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1020,
    "chi_line": 6492,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "保留 Rout 的击溃含义，突出部是地点而非可击溃对象。",
+   "state": "改译",
    "batch": "D015",
-   "text": "击溃奥廖尔突出部",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "击溃奥廖尔突出部敌军",
+   "note": "保留 Rout 的击溃含义，突出部是地点而非可击溃对象。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6381,
@@ -102383,12 +102383,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1021,
    "chi_line": 6493,
-   "review_note": "",
+   "review_note": "击溃入侵部队对应标题。",
    "state": "保留",
    "batch": "D015",
    "text": "击溃入侵部队",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6382,
@@ -102879,12 +102879,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1052,
    "chi_line": 6524,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "loss_max_step 为匈牙利步兵损失上限，保全更准确对应 Save，联查 9012。",
+   "state": "改译",
    "batch": "D015",
-   "text": "营救匈牙利军",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "保全匈牙利军",
+   "note": "loss_max_step 为匈牙利步兵损失上限，保全更准确对应 Save，联查 9012。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6413,
@@ -102895,12 +102895,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1053,
    "chi_line": 6525,
-   "review_note": "",
+   "review_note": "拯救意大利保留感叹语气。",
    "state": "保留",
    "batch": "D015",
    "text": "拯救意大利！",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6414,
@@ -103055,12 +103055,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1063,
    "chi_line": 6535,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "Secure 表示确保控制，改为确保顿河控制权并保留序号。",
+   "state": "改译",
    "batch": "D015",
-   "text": "守卫顿河I",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "确保顿河控制权 I",
+   "note": "Secure 表示确保控制，改为确保顿河控制权并保留序号。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6424,
@@ -103071,12 +103071,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1064,
    "chi_line": 6536,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "与第一项目标统一，保留第二项序号。",
+   "state": "改译",
    "batch": "D015",
-   "text": "守卫顿河II",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "确保顿河控制权 II",
+   "note": "与第一项目标统一，保留第二项序号。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6425,
@@ -103087,12 +103087,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1065,
    "chi_line": 6537,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "与前两项目标统一，保留第三项序号。",
+   "state": "改译",
    "batch": "D015",
-   "text": "守卫顿河III",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "确保顿河控制权 III",
+   "note": "与前两项目标统一，保留第三项序号。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6426,
@@ -103151,12 +103151,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1069,
    "chi_line": 6541,
-   "review_note": "",
+   "review_note": "夺取盟军装备准确表达夺取对象。",
    "state": "保留",
    "batch": "D015",
    "text": "夺取盟军装备",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6430,
@@ -106767,12 +106767,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1295,
    "chi_line": 6767,
-   "review_note": "",
+   "review_note": "伏尔加河突袭符合行动名结构。",
    "state": "保留",
    "batch": "D016",
    "text": "伏尔加河突袭",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6656,
@@ -107183,12 +107183,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1321,
    "chi_line": 6793,
-   "review_note": "",
+   "review_note": "ID 为步兵师，消灭表达完整。",
    "state": "保留",
    "batch": "D016",
    "text": "消灭第370步兵师",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6682,
@@ -107199,12 +107199,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1322,
    "chi_line": 6794,
-   "review_note": "",
+   "review_note": "ID 为步兵师，消灭表达完整。",
    "state": "保留",
    "batch": "D016",
    "text": "消灭第98步兵师",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6683,
@@ -107967,12 +107967,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1370,
    "chi_line": 6842,
-   "review_note": "",
+   "review_note": "突破防线，与简短目标译名一致。",
    "state": "保留",
    "batch": "D016",
    "text": "突破古斯塔夫防线",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6731,
@@ -107983,12 +107983,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1371,
    "chi_line": 6843,
-   "review_note": "",
+   "review_note": "桥头堡突围，与简短目标译名一致。",
    "state": "保留",
    "batch": "D016",
    "text": "桥头堡突围",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6732,
@@ -108047,12 +108047,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1375,
    "chi_line": 6847,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "目标是切断半岛的连接通道，补足 Cut 的对象，未添加新条件。",
+   "state": "改译",
    "batch": "D016",
-   "text": "切断科唐坦半岛",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "切断科唐坦半岛通道",
+   "note": "目标是切断半岛的连接通道，补足 Cut 的对象，未添加新条件。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6736,
@@ -108063,12 +108063,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1376,
    "chi_line": 6848,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "统一补给线术语，保留主要及防线归属。",
+   "state": "改译",
    "batch": "D016",
-   "text": "切断古斯塔夫防线的主要供给线",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "切断通往古斯塔夫防线的主要补给线",
+   "note": "统一补给线术语，保留主要及防线归属。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6737,
@@ -108079,12 +108079,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1378,
    "chi_line": 6849,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "与同目标简名 5643 及里程碑 9140 对齐。",
+   "state": "改译",
    "batch": "D016",
-   "text": "击败党卫军第3师“骷髅”",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "击败党卫军第3“骷髅”师",
+   "note": "与同目标简名 5643 及里程碑 9140 对齐。",
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6738,
@@ -108095,12 +108095,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1379,
    "chi_line": 6850,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "保留延迟到达的目标，不把它写成消灭部队。",
+   "state": "改译",
    "batch": "D016",
-   "text": "推迟第1空降师的到来",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "延缓第1空降师抵达",
+   "note": "保留延迟到达的目标，不把它写成消灭部队。",
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6739,
@@ -108383,12 +108383,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1399,
    "chi_line": 6868,
-   "review_note": "",
+   "review_note": "与小股登陆部队会合准确表达接合目标。",
    "state": "改译",
    "batch": "D016",
    "text": "与小股登陆部队会合",
    "note": "补出 minor 并译出 link up。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6757,
@@ -108863,12 +108863,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1430,
    "chi_line": 6898,
-   "review_note": "",
+   "review_note": "与简名统一战俘。",
    "state": "保留",
    "batch": "D016",
    "text": "战俘",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6787,
@@ -108911,12 +108911,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1433,
    "chi_line": 6901,
-   "review_note": "",
+   "review_note": "突袭地名与简短目标一致。",
    "state": "保留",
    "batch": "D016",
    "text": "突袭阿尔乔莫夫斯克",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6790,
@@ -108927,12 +108927,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1434,
    "chi_line": 6902,
-   "review_note": "",
+   "review_note": "突袭地名与简短目标一致。",
    "state": "保留",
    "batch": "D016",
    "text": "突袭巴尔文科沃",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6791,
@@ -108943,12 +108943,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1435,
    "chi_line": 6903,
-   "review_note": "",
+   "review_note": "到达第聂伯河与简短目标一致。",
    "state": "保留",
    "batch": "D016",
    "text": "到达第聂伯河",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6792,
@@ -109055,12 +109055,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1442,
    "chi_line": 6910,
-   "review_note": "",
+   "review_note": "与简名统一第1装甲集团军。",
    "state": "保留",
    "batch": "D016",
    "text": "击溃第1装甲集团军",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6799,
@@ -109071,12 +109071,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1443,
    "chi_line": 6911,
-   "review_note": "",
+   "review_note": "与简名统一中央集团军群。",
    "state": "保留",
    "batch": "D016",
    "text": "击溃中央集团军群",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M32"
   },
   {
    "n": 6800,
@@ -109135,12 +109135,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1447,
    "chi_line": 6915,
-   "review_note": "",
+   "review_note": "保护左翼表达确保左翼安全。",
    "state": "保留",
    "batch": "D016",
    "text": "保护左翼",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6804,
@@ -109151,12 +109151,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1448,
    "chi_line": 6916,
-   "review_note": "",
+   "review_note": "保护右翼表达确保右翼安全。",
    "state": "保留",
    "batch": "D016",
    "text": "保护右翼",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6805,
@@ -109295,12 +109295,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1457,
    "chi_line": 6925,
-   "review_note": "",
+   "review_note": "前往会合表达朝会合方向移动。",
    "state": "保留",
    "batch": "D016",
    "text": "前往会合",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6814,
@@ -109343,12 +109343,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1460,
    "chi_line": 6928,
-   "review_note": "",
+   "review_note": "补给枢纽符合术语表，重要保留原文强调。",
    "state": "改译",
    "batch": "D016",
    "text": "重要补给枢纽",
    "note": "统一术语表中 supply hub 译名。",
-   "review": "待独立复核"
+   "review": "独立复核 R_M33"
   },
   {
    "n": 6817,
@@ -125788,13 +125788,12 @@
    "source": "base/localization/eng/scenarios_kursk.yml",
    "line": 54,
    "chi_line": 3007,
-   "review_note": "",
+   "review_note": "主代理逐句联查：核对梅利托波尔主目标、两河缺口的可选次攻及北面攻占后增援条件。",
    "state": "改译",
    "batch": "G006",
-   "text": "在莫洛奇纳河与德军初次交战后，\n我们发现敌军有大量增援部队和一道准备充分的防线。\n梅利托波尔依然是我们进攻的主要焦点，\n一旦它失守，敌军的防线很可能也会跟着崩溃。不过，\n你应该考虑将两河间的缺口作为可能的次要进攻方向。\n西南方面军拿下北边的扎波罗热后，预计你就能获得增援。\n",
-   "note": "对照战况和任务条件，统一术语并保留末尾换行。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "我们在莫洛奇纳河与德军初次交战时发现，\n敌军已得到大量增援，并构筑了准备充分的防线。\n梅利托波尔仍是主要进攻目标，一旦失守，敌军防御很可能随之崩溃。\n不过，也应考虑从两条河流之间的缺口\n发动次要方向的攻势。西南方面军攻占北面的扎波罗热后，\n你可望得到增援。\n",
+   "note": "主代理逐句联查：核对梅利托波尔主目标、两河缺口的可选次攻及北面攻占后增援条件。",
+   "review": "独立复核 R_V110_briefings"
   },
   {
    "n": 7833,
@@ -125822,13 +125821,12 @@
    "source": "base/localization/eng/scenarios_kursk.yml",
    "line": 67,
    "chi_line": 2935,
-   "review_note": "",
+   "review_note": "主代理逐句联查：按实际目标 6486、6692 对齐地名；明确18个月准备、南线桥头堡及北线增援后条件。",
    "state": "改译",
    "batch": "G006",
-   "text": "你当前的目标是在斯帕斯—杰缅斯克突破。\n德军已准备了18个月，要抓住一切战果，\n让机动部队投入扩大战果。争取在南线推进中抵达叶尔尼亚，\n并在杰斯纳河对岸建立桥头堡。\n北线得到增援后，开始行动第二阶段。\n",
-   "note": "对照战况和任务条件，统一术语并保留末尾换行。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "你眼下的目标是在斯帕斯-杰缅斯克打开突破口。\n德军已有 18 个月时间准备防御，务必利用所取得的一切战果，\n投入机动部队扩大战果。争取从南线推进至叶尔尼亚，\n并在杰斯纳河对岸建立桥头堡。\n待北线得到增援后，再开始行动第二阶段。\n",
+   "note": "主代理逐句联查：按实际目标 6486、6692 对齐地名；明确18个月准备、南线桥头堡及北线增援后条件。",
+   "review": "独立复核 R_V110_briefings"
   },
   {
    "n": 7835,
@@ -125856,13 +125854,12 @@
    "source": "base/localization/eng/scenarios_kursk.yml",
    "line": 79,
    "chi_line": 3056,
-   "review_note": "",
+   "review_note": "主代理逐句联查：核对切铁路、两个城市及南北部队会合的先后关系。",
    "state": "改译",
    "batch": "G006",
-   "text": "叶尔尼亚的德军阵地相对薄弱，是突破的理想位置。\n尝试切断斯摩棱斯克和罗斯拉夫之间的铁路，\n随后将这两座城市都包夹起来。卡里宁方面军已得到大量增援，\n现在应该能够击溃斯摩棱斯克以北的防线，\n与你从南部推进过来的机动部队会合。\n",
-   "note": "对照战况和任务条件，统一术语并保留末尾换行。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "叶尔尼亚的德军阵地相对薄弱，是突破的绝佳位置。\n争取切断斯摩棱斯克与罗斯拉夫之间的铁路，随后向两座城市\n分别实施钳形突击。卡里宁方面军一直在获得大量增援，\n现在应能攻破斯摩棱斯克以北的防线，\n并与从南面推进的机动部队会合。\n",
+   "note": "主代理逐句联查：核对切铁路、两个城市及南北部队会合的先后关系。",
+   "review": "独立复核 R_V110_briefings"
   },
   {
    "n": 7837,
@@ -126024,13 +126021,12 @@
    "source": "base/localization/eng/scenarios_kursk.yml",
    "line": 139,
    "chi_line": 2930,
-   "review_note": "",
+   "review_note": "主代理逐句联查：保留 apparent 的推测，明确最后两城为重要后勤目标，不增添回合限制。",
    "state": "改译",
    "batch": "G006",
-   "text": "德军已彻底陷入被动局面，他们明显计划逃往第聂伯河。\n因此，速度将成为制胜的关键，\n而沿河的城市明显就是我们接下来的目标。\n抵达基辅、第聂伯罗彼得罗夫斯克、克勒曼楚还有扎波罗热。\n后两者的后勤价值极大，预计敌军会付出巨大努力保卫。\n",
-   "note": "对照战况和任务条件，统一术语并保留末尾换行。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "德军已陷入明显的被动局面，似乎打算撤往第聂伯河。\n因此行动速度是成功的关键，沿河各城显然是我们接下来的目标。\n抵达基辅、第聂伯罗彼得罗夫斯克、克勒曼楚和扎波罗热。\n后两座城市对后勤至关重要，\n预计敌军会投入大量兵力保卫它们。\n",
+   "note": "主代理逐句联查：保留 apparent 的推测，明确最后两城为重要后勤目标，不增添回合限制。",
+   "review": "独立复核 R_V110_briefings"
   },
   {
    "n": 7847,
@@ -126159,13 +126155,12 @@
    "source": "base/localization/eng/scenarios_kursk.yml",
    "line": 186,
    "chi_line": 2987,
-   "review_note": "",
+   "review_note": "主代理逐句联查：break out of 指从己方桥头堡突围，纠正突破桥头堡及原候选错字；保留主要与可选次要任务。",
    "state": "改译",
    "batch": "G006",
-   "text": "我们的计划是持续将德军往西赶。\n主要目标是突破克勒曼楚以东的桥头堡，冲向克里沃罗格，\n拿下这个地方有助于粉碎敌军在这里军防线，\n并且可以帮你扫清第聂伯罗彼得罗夫斯克的残敌。其次，\n如果可能的话，扩大切尔卡瑟的桥头堡，解放这座城市。\n",
-   "note": "对照战况和任务条件，统一术语并保留末尾换行。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "我们要继续把德军向西赶。主要目标是\n从克勒曼楚以东的桥头堡突围，直奔克里沃罗格。该城失守将有助于瓦解\n当地德军防御，并肃清第聂伯罗彼得罗夫斯克尚未控制的城区。\n次要任务是扩大切尔卡瑟的桥头堡，并在可能的情况下\n解放这座城市。\n",
+   "note": "主代理逐句联查：break out of 指从己方桥头堡突围，纠正突破桥头堡及原候选错字；保留主要与可选次要任务。",
+   "review": "独立复核 R_V110_briefings"
   },
   {
    "n": 7855,
@@ -126209,12 +126204,12 @@
    "source": "base/localization/eng/scenarios_moscow.yml",
    "line": 6,
    "chi_line": 7217,
-   "review_note": "",
+   "review_note": "主代理逐句联查：季赫温、通往沃尔霍夫铁路必须夺回；部队集结同时向小维舍拉佯攻，清除右岸以防再次进攻。候选完整。",
    "state": "改译",
    "batch": "G004",
    "text": "季赫温已经陷落，我们的部队正混乱撤退。\n你必须立刻恢复秩序！收拢失散官兵，转入进攻。\n必须夺回季赫温以及通往沃尔霍夫的铁路线；\n部队在那里集结时，还要向小维舍拉发起佯攻。\n肃清沃尔霍夫河右岸，防止敌军再次进攻。\n",
    "note": "对照英文和战役地图，恢复换行；纠正作战条件、单位或术语。",
-   "review": "待独立复核"
+   "review": "独立复核 R_V110_briefings"
   },
   {
    "n": 7858,
@@ -126241,12 +126236,12 @@
    "source": "base/localization/eng/scenarios_moscow.yml",
    "line": 19,
    "chi_line": 7211,
-   "review_note": "",
+   "review_note": "主代理逐句联查：按关卡目标罗斯托夫、塔甘罗格和伏罗希洛夫格勒核对，保留果断行动可能截断退路的条件。",
    "state": "改译",
    "batch": "G004",
-   "text": "第1装甲集团军正在向罗斯托夫推进，\n只有伏罗希洛夫格勒以西的第17集团军能为其左翼提供些微掩护。\n狠狠进攻其暴露的左翼，并向塔甘罗格发动进攻。\n果断的行动也许能够在德国装甲先头部队有机会撤退至米乌斯河防线后方前切断他们的路线。\n",
-   "note": "对照英文和战役地图，恢复换行；统一地名及统帅部称谓。",
-   "review": "待独立复核"
+   "text": "第1装甲集团军正在向罗斯托夫推进，其左翼仅受到\n伏罗希洛夫格勒以西第17集团军的微弱掩护。狠狠打击暴露的左翼，向塔甘罗格进攻。\n如果行动果断，或许能赶在德军装甲先头部队\n撤回米乌斯河防线以前切断其退路。\n",
+   "note": "主代理逐句联查：按关卡目标罗斯托夫、塔甘罗格和伏罗希洛夫格勒核对，保留果断行动可能截断退路的条件。",
+   "review": "独立复核 R_V110_briefings"
   },
   {
    "n": 7860,
@@ -126305,12 +126300,12 @@
    "source": "base/localization/eng/scenarios_moscow.yml",
    "line": 41,
    "chi_line": 7206,
-   "review_note": "",
+   "review_note": "主代理逐句联查：Sever enemy supply lines 与术语补给线一致，保留消耗战和兵员有限的警示。",
    "state": "改译",
    "batch": "G004",
-   "text": "你右翼的卡里宁方面军处于切断敌军补给线的有利位置，\n而西方方面军应通过消耗战耗尽敌军。\n虽然战局已经转变，但敌人远未战败，\n我军兵力储备虽深厚，也并非无穷无尽。\n",
-   "note": "对照英文和战役地图，恢复换行；纠正作战条件、单位或术语。",
-   "review": "待独立复核"
+   "text": "右翼的卡里宁方面军处于切断敌军补给线的有利位置，\n而西方方面军应通过消耗战耗尽敌军兵力。虽然战局已发生逆转，\n但敌军远未败亡；我军兵员储备虽充足，\n也并非无穷无尽。\n",
+   "note": "主代理逐句联查：Sever enemy supply lines 与术语补给线一致，保留消耗战和兵员有限的警示。",
+   "review": "独立复核 R_V110_briefings"
   },
   {
    "n": 7864,
@@ -126401,12 +126396,12 @@
    "source": "base/localization/eng/scenarios_moscow.yml",
    "line": 76,
    "chi_line": 7191,
-   "review_note": "",
+   "review_note": "主代理逐句联查：保留敌军右翼薄弱、己方机动及预备部队另有任务、渗透后消灭的操作顺序。",
    "state": "改译",
    "batch": "G004",
-   "text": "在相对平静一个月后，西北方面军必须投入新的预备队，\n支援更大规模的反攻。敌军防线绵长，\n集团军群交界处的右翼最为薄弱。地形恶劣，\n所有机动部队和预备队都在别处急需。\n通过渗透孤立敌军据点，再以优势兵力逐个消灭。\n",
-   "note": "对照英文和战役地图，恢复换行；纠正作战条件、单位或术语。",
-   "review": "待独立复核"
+   "text": "在相对平静的一个月后，西北方面军必须投入新的预备队，\n支援我方更大规模的反攻。敌军兵力分散，\n其中位于集团军群交界处的右翼最为薄弱。地形恶劣，\n所有机动部队和预备队都在别处急需。通过渗透孤立敌方据点，\n再凭优势兵力将其逐一拔除。\n",
+   "note": "主代理逐句联查：保留敌军右翼薄弱、己方机动及预备部队另有任务、渗透后消灭的操作顺序。",
+   "review": "独立复核 R_V110_briefings"
   },
   {
    "n": 7870,
@@ -126529,12 +126524,12 @@
    "source": "base/localization/eng/scenarios_moscow.yml",
    "line": 123,
    "chi_line": 7198,
-   "review_note": "",
+   "review_note": "主代理逐句联查：核对刻赤、费奥多西亚目标；保留无空中支援和现代化坦克、可延迟登陆及第2回合开始的提示。",
    "state": "改译",
    "batch": "G004",
-   "text": "我们的部队几乎没有两栖登陆作战的经验，而且不会有任何空中支援或是现代化的坦克单位。\n不过，我们确实能打敌人一个出其不意，而且我们相信，\n那里的守军只能构成一道薄薄的屏障。快速占领刻赤和费奥多西亚，\n并在轴心国部队建立起一条连贯的防线前向前推进。（注意，\n你的两栖登陆部队不必在他们出现的当回合就全部登陆。费奥多西亚登陆战将从第2回合开始。）",
-   "note": "对照英文和战役地图，恢复换行；统一地名及统帅部称谓。",
-   "review": "待独立复核"
+   "text": "我军缺少两栖攻击经验，你也不能指望得到任何空中支援\n或现代化坦克单位。不过我们占据出其不意的优势，据信\n守军仅是一道薄弱的屏障。迅速占领刻赤和费奥多西亚，\n赶在轴心国部队构筑连贯防线前继续推进。（注意，两栖部队\n无须全部在出现的那一回合登陆。费奥多西亚登陆将于第 2 回合开始。）",
+   "note": "主代理逐句联查：核对刻赤、费奥多西亚目标；保留无空中支援和现代化坦克、可延迟登陆及第2回合开始的提示。",
+   "review": "独立复核 R_V110_briefings"
   },
   {
    "n": 7878,
@@ -144863,11 +144858,11 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2062,
    "chi_line": 8699,
-   "review_note": "目标标签为营救匈牙利军，配置为损失上限，原文仅有目标名，不增添数值。",
+   "review_note": "原验收译文：'营救匈牙利军\\n'；原依据：目标标签为营救匈牙利军，配置为损失上限，原文仅有目标名，不增添数值。。v1.1.0 联查：与 M32 6412 损失上限目标统一。",
    "state": "改译",
    "batch": "T05",
-   "text": "营救匈牙利军\n",
-   "note": "核对胜利条件和关卡名称。",
+   "text": "保全匈牙利军\n",
+   "note": "原验收译文：'营救匈牙利军\\n'；原依据：目标标签为营救匈牙利军，配置为损失上限，原文仅有目标名，不增添数值。。v1.1.0 联查：与 M32 6412 损失上限目标统一。",
    "review": "独立复核 R_M29"
   },
   {
@@ -147106,11 +147101,11 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2652,
    "chi_line": 8685,
-   "review_note": "5573 实际目标名，对目标用达成。",
+   "review_note": "原验收译文：'在塔曼关卡中达成“俘虏撤退的军队”目标\\n'；原依据：5573 实际目标名，对目标用达成。。v1.1.0 联查：M32 5573 对应实际目标短名，联查里程碑。",
    "state": "改译",
    "batch": "T06",
-   "text": "在塔曼关卡中达成“俘虏撤退的军队”目标\n",
-   "note": "5573 实际目标名，对目标用达成。",
+   "text": "在塔曼关卡中达成“俘获撤退部队”目标\n",
+   "note": "原验收译文：'在塔曼关卡中达成“俘虏撤退的军队”目标\\n'；原依据：5573 实际目标名，对目标用达成。。v1.1.0 联查：M32 5573 对应实际目标短名，联查里程碑。",
    "review": "独立复核 R_M31"
   },
   {
@@ -147733,11 +147728,11 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2808,
    "chi_line": 8495,
-   "review_note": "7153 关卡名及 6043 目标名一致。",
+   "review_note": "原验收译文：'在柏林最后抵抗关卡中保持凝聚力\\n'；原依据：7153 关卡名及 6043 目标名一致。。v1.1.0 联查：与 M32 6043 损失上限目标统一。",
    "state": "改译",
    "batch": "T06",
-   "text": "在柏林最后抵抗关卡中保持凝聚力\n",
-   "note": "对照目标、条件及界面术语。",
+   "text": "在柏林最后抵抗关卡中保持部队完整\n",
+   "note": "原验收译文：'在柏林最后抵抗关卡中保持凝聚力\\n'；原依据：7153 关卡名及 6043 目标名一致。。v1.1.0 联查：与 M32 6043 损失上限目标统一。",
    "review": "独立复核 R_M31"
   },
   {
@@ -159222,11 +159217,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 235,
    "chi_line": 7602,
-   "review_note": "最迟指定回合占领并守住",
+   "review_note": "原验收译文：'最迟在第 {} 回合占领并守住'；原依据：最迟指定回合占领并守住。v1.1.0 联查：保留 by Turn 的含该回合、占领及守住条件，紧排数字。",
    "state": "改译",
    "batch": "C06",
-   "text": "最迟在第 {} 回合占领并守住",
-   "note": "最迟指定回合占领并守住",
+   "text": "最迟第{}回合占领并守住",
+   "note": "原验收译文：'最迟在第 {} 回合占领并守住'；原依据：最迟指定回合占领并守住。v1.1.0 联查：保留 by Turn 的含该回合、占领及守住条件，紧排数字。",
    "review": "独立复核 R_M05"
   },
   {
@@ -159238,11 +159233,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 236,
    "chi_line": 7603,
-   "review_note": "最迟指定回合占领并守住1回合",
+   "review_note": "原验收译文：'最迟在第 {} 回合占领，守住 1 回合'；原依据：最迟指定回合占领并守住1回合。v1.1.0 联查：保留截止回合和持续1回合。",
    "state": "改译",
    "batch": "C06",
-   "text": "最迟在第 {} 回合占领，守住 1 回合",
-   "note": "最迟指定回合占领并守住1回合",
+   "text": "最迟第{}回合占领，守住1回合",
+   "note": "原验收译文：'最迟在第 {} 回合占领，守住 1 回合'；原依据：最迟指定回合占领并守住1回合。v1.1.0 联查：保留截止回合和持续1回合。",
    "review": "独立复核 R_M05"
   },
   {
@@ -159254,11 +159249,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 237,
    "chi_line": 7604,
-   "review_note": "最迟首回合参数占领，守至第二参数回合",
+   "review_note": "原验收译文：'最迟在第 {} 回合占领，守至第 {} 回合'；原依据：最迟首回合参数占领，守至第二参数回合。v1.1.0 联查：保留占领截止与守住时点，变量顺序不变。",
    "state": "改译",
    "batch": "C06",
-   "text": "最迟在第 {} 回合占领，守至第 {} 回合",
-   "note": "最迟首回合参数占领，守至第二参数回合",
+   "text": "最迟第{}回合占领，守至第{}回合",
+   "note": "原验收译文：'最迟在第 {} 回合占领，守至第 {} 回合'；原依据：最迟首回合参数占领，守至第二参数回合。v1.1.0 联查：保留占领截止与守住时点，变量顺序不变。",
    "review": "独立复核 R_M05"
   },
   {
@@ -159270,11 +159265,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 238,
    "chi_line": 7601,
-   "review_note": "最迟指定回合占领",
+   "review_note": "原验收译文：'最迟在第 {} 回合占领'；原依据：最迟指定回合占领。v1.1.0 联查：保留 by Turn 的截至该回合。",
    "state": "改译",
    "batch": "C06",
-   "text": "最迟在第 {} 回合占领",
-   "note": "最迟指定回合占领",
+   "text": "最迟第{}回合占领",
+   "note": "原验收译文：'最迟在第 {} 回合占领'；原依据：最迟指定回合占领。v1.1.0 联查：保留 by Turn 的截至该回合。",
    "review": "独立复核 R_M05"
   },
   {
@@ -160454,11 +160449,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 343,
    "chi_line": 2412,
-   "review_note": "攻击方压制1点及2点概率依序",
+   "review_note": "原验收译文：'攻击方：受压制 1 点的概率 {}%，2 点的概率 {}%'；原依据：攻击方压制1点及2点概率依序。v1.1.0 联查：保留攻方、分别受压制1/2点与概率变量顺序，缩短战斗详情。",
    "state": "改译",
    "batch": "C07",
-   "text": "攻击方：受压制 1 点的概率 {}%，2 点的概率 {}%",
-   "note": "攻击方压制1点及2点概率依序",
+   "text": "攻方受压制概率：1点 {}%，2点 {}%",
+   "note": "原验收译文：'攻击方：受压制 1 点的概率 {}%，2 点的概率 {}%'；原依据：攻击方压制1点及2点概率依序。v1.1.0 联查：保留攻方、分别受压制1/2点与概率变量顺序，缩短战斗详情。",
    "review": "独立复核 R_M05"
   },
   {
@@ -160518,11 +160513,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 347,
    "chi_line": 2426,
-   "review_note": "防御方压制1点及2点概率依序",
+   "review_note": "原验收译文：'防御方：受压制 1 点的概率 {}%，2 点的概率 {}%'；原依据：防御方压制1点及2点概率依序。v1.1.0 联查：同 9981 的显示方式，明确受压制方为守方。",
    "state": "改译",
    "batch": "C07",
-   "text": "防御方：受压制 1 点的概率 {}%，2 点的概率 {}%",
-   "note": "防御方压制1点及2点概率依序",
+   "text": "守方受压制概率：1点 {}%，2点 {}%",
+   "note": "原验收译文：'防御方：受压制 1 点的概率 {}%，2 点的概率 {}%'；原依据：防御方压制1点及2点概率依序。v1.1.0 联查：同 9981 的显示方式，明确受压制方为守方。",
    "review": "独立复核 R_M05"
   },
   {
@@ -160534,11 +160529,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 348,
    "chi_line": 2428,
-   "review_note": "防御方指定点数必定压制，后项为原因",
+   "review_note": "原验收译文：'防御方：受压制 {} 点的概率为 100%（{}）'；原依据：防御方指定点数必定压制，后项为原因。v1.1.0 联查：保留压制点数、必然发生的100%及原因字段。",
    "state": "改译",
    "batch": "C07",
-   "text": "防御方：受压制 {} 点的概率为 100%（{}）",
-   "note": "防御方指定点数必定压制，后项为原因",
+   "text": "守方受压制 {} 点：100%（{}）",
+   "note": "原验收译文：'防御方：受压制 {} 点的概率为 100%（{}）'；原依据：防御方指定点数必定压制，后项为原因。v1.1.0 联查：保留压制点数、必然发生的100%及原因字段。",
    "review": "独立复核 R_M05"
   },
   {
@@ -160614,11 +160609,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 353,
    "chi_line": 2429,
-   "review_note": "防御方壕沟或堡垒减少概率",
+   "review_note": "原验收译文：'防御方堑壕／堡垒：降低等级的概率为 {}%'；原依据：防御方壕沟或堡垒减少概率。v1.1.0 联查：保留降级概率，统一临时防御工事名称。",
    "state": "改译",
    "batch": "C07",
-   "text": "防御方堑壕／堡垒：降低等级的概率为 {}%",
-   "note": "防御方壕沟或堡垒减少概率",
+   "text": "守方堑壕／堡垒降级概率：{}%",
+   "note": "原验收译文：'防御方堑壕／堡垒：降低等级的概率为 {}%'；原依据：防御方壕沟或堡垒减少概率。v1.1.0 联查：保留降级概率，统一临时防御工事名称。",
    "review": "独立复核 R_M05"
   },
   {
@@ -160630,11 +160625,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 354,
    "chi_line": 2423,
-   "review_note": "保持数量、单位和参数顺序，缩短图例。",
+   "review_note": "原验收译文：'防御方堑壕／堡垒降级：{} × {}%'；原依据：保持数量、单位和参数顺序，缩短图例。。v1.1.0 联查：复数降级显示保持两个变量及相乘关系。",
    "state": "改译",
    "batch": "C07",
-   "text": "防御方堑壕／堡垒降级：{} × {}%",
-   "note": "保持数量、单位和参数顺序，缩短图例。",
+   "text": "守方堑壕／堡垒降级：{} × {}%",
+   "note": "原验收译文：'防御方堑壕／堡垒降级：{} × {}%'；原依据：保持数量、单位和参数顺序，缩短图例。。v1.1.0 联查：复数降级显示保持两个变量及相乘关系。",
    "review": "独立复核 R_M05"
   },
   {
@@ -160646,11 +160641,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 355,
    "chi_line": 2430,
-   "review_note": "防御方城市变废墟概率",
+   "review_note": "原验收译文：'防御方城市：变为废墟的概率为 {}%'；原依据：防御方城市变废墟概率。v1.1.0 联查：保留城市变为废墟的概率，缩短标签。",
    "state": "改译",
    "batch": "C07",
-   "text": "防御方城市：变为废墟的概率为 {}%",
-   "note": "防御方城市变废墟概率",
+   "text": "守方城市成废墟概率：{}%",
+   "note": "原验收译文：'防御方城市：变为废墟的概率为 {}%'；原依据：防御方城市变废墟概率。v1.1.0 联查：保留城市变为废墟的概率，缩短标签。",
    "review": "独立复核 R_M05"
   },
   {
@@ -160662,11 +160657,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 356,
    "chi_line": 2431,
-   "review_note": "防御方固定工事变废墟概率",
+   "review_note": "原验收译文：'防御方固定工事：变为废墟的概率为 {}%'；原依据：防御方固定工事变废墟概率。v1.1.0 联查：与 9993 同显示格式，保留固定工事对象。",
    "state": "改译",
    "batch": "C07",
-   "text": "防御方固定工事：变为废墟的概率为 {}%",
-   "note": "防御方固定工事变废墟概率",
+   "text": "守方固定工事成废墟概率：{}%",
+   "note": "原验收译文：'防御方固定工事：变为废墟的概率为 {}%'；原依据：防御方固定工事变废墟概率。v1.1.0 联查：与 9993 同显示格式，保留固定工事对象。",
    "review": "独立复核 R_M06"
   },
   {
@@ -160694,11 +160689,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 358,
    "chi_line": 2421,
-   "review_note": "防御方壕沟或堡垒减少指定数值",
+   "review_note": "原验收译文：'防御方壕沟/堡垒：减少{}'；原依据：防御方壕沟或堡垒减少指定数值。v1.1.0 联查：与 9991、9992 对齐堑壕和堡垒，明确下降等级。",
    "state": "改译",
    "batch": "C07",
-   "text": "防御方壕沟/堡垒：减少{}",
-   "note": "防御方壕沟或堡垒减少指定数值",
+   "text": "守方堑壕／堡垒降低 {} 级",
+   "note": "原验收译文：'防御方壕沟/堡垒：减少{}'；原依据：防御方壕沟或堡垒减少指定数值。v1.1.0 联查：与 9991、9992 对齐堑壕和堡垒，明确下降等级。",
    "review": "独立复核 R_M04"
   },
   {
@@ -160710,11 +160705,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 359,
    "chi_line": 2407,
-   "review_note": "攻击方壕沟或堡垒移除",
+   "review_note": "原验收译文：'攻击方壕沟/堡垒：已移除'；原依据：攻击方壕沟或堡垒移除。v1.1.0 联查：对齐堑壕／堡垒名称，保留攻方与已移除。",
    "state": "改译",
    "batch": "C07",
-   "text": "攻击方壕沟/堡垒：已移除",
-   "note": "攻击方壕沟或堡垒移除",
+   "text": "攻方堑壕／堡垒已移除",
+   "note": "原验收译文：'攻击方壕沟/堡垒：已移除'；原依据：攻击方壕沟或堡垒移除。v1.1.0 联查：对齐堑壕／堡垒名称，保留攻方与已移除。",
    "review": "独立复核 R_M04"
   },
   {
@@ -161142,11 +161137,11 @@
    "source": "base/localization/eng/ui.yml",
    "line": 387,
    "chi_line": 2455,
-   "review_note": "复核司令部、补给、时点及叙述语气。",
+   "review_note": "原验收译文：'司令部解散期间无法发动司令部攻击'；原依据：复核司令部、补给、时点及叙述语气。。v1.1.0 联查：司令部攻击面板内保留解散导致的禁止攻击条件，去除重复主语。",
    "state": "改译",
    "batch": "C08",
-   "text": "司令部解散期间无法发动司令部攻击",
-   "note": "复核司令部、补给、时点及叙述语气。",
+   "text": "司令部解散时无法发动攻击",
+   "note": "原验收译文：'司令部解散期间无法发动司令部攻击'；原依据：复核司令部、补给、时点及叙述语气。。v1.1.0 联查：司令部攻击面板内保留解散导致的禁止攻击条件，去除重复主语。",
    "review": "独立复核 R_HQ"
   },
   {

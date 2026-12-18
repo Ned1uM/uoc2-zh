@@ -19,28 +19,28 @@ git status --short --branch
 
 ## 当前决策与交接提示词
 
-> 接手私人仓库 Ned1uM/uoc2-zh。首先核对唯一维护工作树、远端 main 和 v1.0.0 标签。阅读两级 AGENTS.md、VERSION.md、ROADMAP.md、UoC2-ZH 的 REVIEW_PLAN.md 开头、PROGRESS.md、SOL_HANDOFF.md 和实机验收报告。首版已稳定，v1.1.0 仅规划，未获明确启动指令不得选批、派工、校对或制作下一版。保持现有安装，按本次授权处理具体任务。只问状态时只读。
+> 接手私人仓库 Ned1uM/uoc2-zh。首先核对唯一维护工作树、远端 main、v1.0.0 和 v1.1.0-rc.1 标签。阅读两级 AGENTS.md、VERSION.md、ROADMAP.md、UoC2-ZH 的 REVIEW_PLAN.md 开头、PROGRESS.md、SOL_HANDOFF.md、实机及候选验收报告。首版保持稳定，新候选 v1.1.0-rc.1 已通过离线验收，等待授权后实机测试。不要重做已完成的 M32–M34、简报和界面范围；按本次授权处理具体任务。只问状态时只读。
 
-- **现况**　[v1.0.0](../VERSION.md) 沿用用户已试用的完整 ZIP，见[加载验收](reports/v1-rc-game-test.md)。对应标签固定不动，不能重复构建或覆盖原候选。历史报告中的待安装、待发布仅反映当时状态。
-- **有用户反馈时**　按[反馈台账](../FEEDBACK.md)和[维护流程](../MAINTENANCE.md)判断影响与可复现性。处理单项反馈不自动启动 v1.1.0。暂定 474 条留待后续。暂停四批、D04 与长文试审。
+- **现况**　[v1.0.0](../VERSION.md) 沿用用户已试用的完整 ZIP，见[加载验收](reports/v1-rc-game-test.md)。[v1.1.0-rc.1](reports/v1.1.0-rc.1-acceptance.md) 相对稳定版实际修订 73 条，尚未安装或实测。对应制品、目录及标签固定，游戏仍使用 v1.0.0。
+- **有用户反馈时**　按[反馈台账](../FEEDBACK.md)和[维护流程](../MAINTENANCE.md)判断影响与可复现性。暂定 474 条留待后续。暂停旧四批、D04 与全面历史长文审查。
 - **明确授权新版本后**　按[路线图](../ROADMAP.md)冻结范围与验收场景，先查游戏更新，再按任务分级，最多一名子代理。按[发布清单](../RELEASE_CHECKLIST.md)验收并同步。私人仓库同步不包含对外发布权限。
 
-## 1　只读检查当前稳定版
+## 1　只读检查当前候选与稳定版
 
 完成第 0 节检查后，在 Git 仓库根目录打开 PowerShell，执行以下命令，后文均在仓库内的 UoC2-ZH 运行。使用本机 Python 3.14 和相邻 UoC2-phase1/vendor，不运行 prepare.py 重建任务。
 
 ```powershell
 Set-Location -LiteralPath '.\UoC2-ZH'
-python -B -X utf8 tools/verify_v1.py --stable
+python -B -X utf8 tools/build_candidate.py v1.1.0-rc.1 --base v1.0.0 --verify
 ```
 
-工具只读。它检查 Steam Build 25892462、冻结英中文件、状态指纹、清单、压缩包路径及校验值，逐条回读 YAML。另列本机用户包和当前 Steam 库工坊的潜在冲突，需人工看输出。稳定版见 [README](README.md)。16,805 条英文对应译文，36 条中文独有形式，6,258 条与原译不同，474 条暂定已计入。复核率不是完成条件。
+只读命令检查 Steam Build 25892462、冻结英中文件、当前状态指纹、清单、ZIP、YAML 全量回读及相对稳定版差异。候选有 16,805 条英文对应译文及 36 条中文独有形式，474 条暂定已计入。当前 main 的状态文件属于 v1.1.0-rc.1；若要完整核验历史稳定版，使用 v1.0.0 标签的独立工作树，运行 `python -B -X utf8 tools/verify_v1.py --stable`。当次安装是否匹配，按第 3 节比较实际文件哈希并检查冲突。复核率不是完成条件。
 
 - 通过且没有新修订，维持稳定版和已安装状态。需要重新安装或进一步实机测试时，按本次授权进入第 3 节。仅要求说明或准备时，到离线核验为止。
 - 找不到稳定版或指纹不一致时，先检查工作树与标签，核对 VERSION.md 和原始候选。包哈希不符先保留异常副本查因，不要安装。
 - 游戏源或 Build 变化，停止使用旧包。运行 tools/delta.py，按 [README](README.md) 的增量流程核对路径、键、键型及原文，更新基线和构建工具中的版本与数量断言后再验证。不得直接关闭断言、套用旧序号或仅改版本号。
 
-## 2　获准修复后的操作（当前不执行）
+## 2　获准修复后的操作（候选已构建，按后续问题执行）
 
 游戏按相对路径加载语言文件。沿用完整的 localization/chi/strings.yml 覆盖原中文，保留复数键型、格式变量、控制符和换行。无需逐个 DLC 制作。依据见 [第一阶段调查第 2 节](../UoC2-phase1/README.md)。相同路径的高优先级文件或补丁可能影响结果。
 
@@ -56,11 +56,11 @@ foreach ($script in 'check_queue','preflight','check_terms','check_interface','c
 }
 ```
 
-队列未完成项需核实，已转交且有暂定译文可随包。preflight 仅在内存试写。现有 build_v1.py 与不带参数的 verify_v1.py 只处理首版候选目录。新版本必须先适配独立输出、版本号和校验路径，同一状态指纹会覆盖原候选，禁止直接重跑。新包验证时依据新清单，勿将 --stable 当成新版本验证。保留旧标签和原始报告。
+队列未完成项需核实，已转交且有暂定译文可随包。preflight 仅在内存试写。build_v1.py 与 verify_v1.py 只处理首版。新版本使用 `tools/build_candidate.py <新候选版本> --base v1.0.0`，独立保存包、待校对表、相对稳定版差异及清单，拒绝覆盖同名版本；再加 `--verify` 只读验证。已有 v1.1.0-rc.1 不重复构建。保留旧标签和原始报告。
 
 ## 3　安装与启用（仅获准后）
 
-1. 确认游戏已退出。核对首版时重跑 verify_v1.py --stable。检查其他 Steam 库、新订阅和最新日志中列出的外部包。工坊可能先于本地加载，注意 strings.yml、strings.patch.yml 及其他定义相同键的文件。不要擅自退订、删除或改名其他包。若目标已存在且完全一致，跳过安装。若有其他内容或冲突，先报告具体路径并确认处置。
+1. 确认游戏已退出。依本次目标版本的清单和对应验证命令核对制品。检查其他 Steam 库、新订阅和最新日志中列出的外部包。工坊可能先于本地加载，注意 strings.yml、strings.patch.yml 及其他定义相同键的文件。不要擅自退订、删除或改名其他包。若目标已存在且完全一致，跳过安装。获准升级时按[维护流程](../MAINTENANCE.md)将旧独立包备份到加载目录之外，再安装新包；若遇其他内容或冲突，先报告具体路径并确认处置。
 2. 打开 ZIP，将里面唯一的 UoC2_ZH_Proofread 文件夹完整复制到 %LOCALAPPDATA%\.uoc2\_packages。只创建本包，拒绝覆盖。不要复制 ZIP 本身、额外套版本目录、把 chi 直接放在 _packages 下或替换 Steam 本体。
 3. 用以下只读命令核对已安装文件，输出须与本次 manifest.json 的 yaml_sha256 一致。核验 v1.0.0 时再跑 verify_v1.py --stable 应显示“本包”。
 

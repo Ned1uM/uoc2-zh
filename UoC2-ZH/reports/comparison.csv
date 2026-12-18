@@ -6878,41 +6878,41 @@ limited scope.
 4979,hqs,id_hq_name_super_brief_XXX,XXX,XXX,XXX,保留,待独立复核,E4709,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,822,4980
 4980,hqs,id_hq_name_super_brief__B,ÖB,ÖB,ÖB,保留,待独立复核,E4709,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,823,4981
 4981,hqs,id_hq_name_super_brief____,ΤΣΗ,ΤΣΗ,ΤΣΗ,保留,待独立复核,E4709,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,824,4982
-4982,in_world,id_msg_move_disbanded,DISBANDED,解散,已解散,改译,待独立复核,C13,修正状态和术语,,base/localization/eng/in_world.yml,2,5377
+4982,in_world,id_msg_move_disbanded,DISBANDED,解散,已解散,改译,独立复核 R_M34,C13,修正状态和术语,解散状态已明确，候选补出完成状态。,base/localization/eng/in_world.yml,2,5377
 4983,in_world,id_msg_move_overrun,OVERRUN,占领,遭突破,改译,独立复核 R_names,C13,核对战斗提示、行动点与变量顺序。,核对战斗提示、行动点与变量顺序。,base/localization/eng/in_world.yml,3,5385
-4984,in_world,id_msg_move_hq_kia,{} KIA,{}已阵亡,{}被摧毁,改译,待独立复核,C13,修正状态和术语,,base/localization/eng/in_world.yml,4,5383
-4985,in_world,id_msg_move_hq_sup,{} SUP,{}已压制,{}受压制,改译,待独立复核,C13,修正状态和术语,,base/localization/eng/in_world.yml,5,5384
-4986,in_world,id_msg_move_hq_branch_force_pool,FORCE POOL,兵库,预备兵力池,改译,待独立复核,C13,修正状态和术语,,base/localization/eng/in_world.yml,6,5379
-4987,in_world,id_msg_move_hq_branch_engineering,ENGINEERING,工程建设,工兵,改译,待独立复核,C13,修正状态和术语,,base/localization/eng/in_world.yml,7,5378
-4988,in_world,id_msg_move_hq_branch_logistics,LOGISTICS,后勤,后勤,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,8,5381
-4989,in_world,id_msg_move_hq_branch_operations,OPERATIONS,作战,作战,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,9,5382
-4990,in_world,id_msg_move_hq_branch_intel,INTEL,情报,情报,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,10,5380
-4991,in_world,id_msg_move_prisoners,PRISONERS!,战俘！,战俘！,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,11,5386
-4992,in_world,id_msg_move_trucks_lost,TRUCKS LOST,失去的卡车,卡车损失,改译,待独立复核,C13,修正状态和术语,,base/localization/eng/in_world.yml,12,5387
-4993,in_world,id_msg_combat_destroyed,DESTROYED,已摧毁,已摧毁,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,15,5366
-4994,in_world,id_msg_combat_cornered,CORNERED!,已困住！,已困住！,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,16,5365
+4984,in_world,id_msg_move_hq_kia,{} KIA,{}已阵亡,损失 {},改译,独立复核 R_M34,C13,关联战斗提示将 KIA 译为损失；保留数量，避免将司令部数值解释为兵力点。,关联战斗提示将 KIA 译为损失；保留数量，避免将司令部数值解释为兵力点。,base/localization/eng/in_world.yml,4,5383
+4985,in_world,id_msg_move_hq_sup,{} SUP,{}已压制,受压制 {},改译,独立复核 R_M34,C13,关联提示采用受压制数量，保留占位符。,关联提示采用受压制数量，保留占位符。,base/localization/eng/in_world.yml,5,5384
+4986,in_world,id_msg_move_hq_branch_force_pool,FORCE POOL,兵库,预备兵力池,改译,独立复核 R_M34,C13,修正状态和术语,与术语表及预备兵力池等级一致。,base/localization/eng/in_world.yml,6,5379
+4987,in_world,id_msg_move_hq_branch_engineering,ENGINEERING,工程建设,工兵,改译,独立复核 R_M34,C13,修正状态和术语,司令部分支名称采用工兵。,base/localization/eng/in_world.yml,7,5378
+4988,in_world,id_msg_move_hq_branch_logistics,LOGISTICS,后勤,后勤,保留,独立复核 R_M34,C13,对照英文地图提示,与后勤分支名称一致。,base/localization/eng/in_world.yml,8,5381
+4989,in_world,id_msg_move_hq_branch_operations,OPERATIONS,作战,作战,保留,独立复核 R_M34,C13,对照英文地图提示,与作战分支名称一致。,base/localization/eng/in_world.yml,9,5382
+4990,in_world,id_msg_move_hq_branch_intel,INTEL,情报,情报,保留,独立复核 R_M34,C13,对照英文地图提示,与情报分支名称一致。,base/localization/eng/in_world.yml,10,5380
+4991,in_world,id_msg_move_prisoners,PRISONERS!,战俘！,战俘！,保留,独立复核 R_M34,C13,对照英文地图提示,简短提示战俘，保留感叹号。,base/localization/eng/in_world.yml,11,5386
+4992,in_world,id_msg_move_trucks_lost,TRUCKS LOST,失去的卡车,卡车损失,改译,独立复核 R_M34,C13,修正状态和术语,表示卡车损失，简短明确。,base/localization/eng/in_world.yml,12,5387
+4993,in_world,id_msg_combat_destroyed,DESTROYED,已摧毁,已摧毁,保留,独立复核 R_M34,C13,对照英文地图提示,保留已摧毁的结果状态。,base/localization/eng/in_world.yml,15,5366
+4994,in_world,id_msg_combat_cornered,CORNERED!,已困住！,遭围困！,改译,独立复核 R_M34,C13,CORNERED 表示部队遭围困，独立于 5001 不能撤退机制；明确结果受事。,CORNERED 表示部队遭围困，独立于 5001 不能撤退机制；明确结果受事。,base/localization/eng/in_world.yml,16,5365
 4995,in_world,id_msg_combat_overrun,OVERRUN!,奇袭！,突破！,改译,独立复核 R_names,C13,核对战斗提示、行动点与变量顺序。,核对战斗提示、行动点与变量顺序。,base/localization/eng/in_world.yml,17,5370
-4996,in_world,id_msg_combat_breached,BREACHED!,已突破！,已突破！,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,18,5363
-4997,in_world,id_msg_combat_city_in_ruins,CITY IN RUINS!,城市严重毁坏！,城市严重毁坏！,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,19,5364
-4998,in_world,id_msg_combat_fort_in_ruins,FORT IN RUINS!,堡垒严重毁坏！,堡垒严重毁坏！,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,20,5368
-4999,in_world,id_msg_combat_rearguard,REARGUARD,后卫部队,后卫部队,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,21,5371
-5000,in_world,id_msg_combat_elastic_defense,COUNTERATTACK!,反击！,反击！,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,22,5367
-5001,in_world,id_msg_combat_no_retreat,NO RETREAT,不能撤退,不能撤退,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,23,5369
+4996,in_world,id_msg_combat_breached,BREACHED!,已突破！,已突破！,保留,独立复核 R_M34,C13,对照英文地图提示,表示防线被突破，保留突破结果，与席卷类机制区分。,base/localization/eng/in_world.yml,18,5363
+4997,in_world,id_msg_combat_city_in_ruins,CITY IN RUINS!,城市严重毁坏！,城市化为废墟！,改译,独立复核 R_M34,C13,城市成为废墟，采用简短结果提示。,城市成为废墟，采用简短结果提示。,base/localization/eng/in_world.yml,19,5364
+4998,in_world,id_msg_combat_fort_in_ruins,FORT IN RUINS!,堡垒严重毁坏！,堡垒化为废墟！,改译,独立复核 R_M34,C13,堡垒成为废墟，采用简短结果提示。,堡垒成为废墟，采用简短结果提示。,base/localization/eng/in_world.yml,20,5368
+4999,in_world,id_msg_combat_rearguard,REARGUARD,后卫部队,后卫部队,保留,独立复核 R_M34,C13,对照英文地图提示,与已审后卫部队名称一致。,base/localization/eng/in_world.yml,21,5371
+5000,in_world,id_msg_combat_elastic_defense,COUNTERATTACK!,反击！,反击！,保留,独立复核 R_M34,C13,对照英文地图提示,关联提示明确反击，保留感叹号。,base/localization/eng/in_world.yml,22,5367
+5001,in_world,id_msg_combat_no_retreat,NO RETREAT,不能撤退,不能撤退,保留,独立复核 R_M34,C13,对照英文地图提示,关联提示使用不能撤退，保留独立机制标签。,base/localization/eng/in_world.yml,23,5369
 5002,in_world,idp_msg_combat_kia/default,{} KIA,{}已阵亡,损失 {},改译,独立复核 R_plural,C13,按英文明示的数量、单位和时间联查同键分支。{} KIA,按英文明示的数量、单位和时间联查同键分支。{} KIA,base/localization/eng/in_world.yml,25,16825
 5003,in_world,idp_msg_combat_sup/default,{} SUP,{}已压制,受压制 {},改译,独立复核 R_plural,C13,按英文明示的数量、单位和时间联查同键分支。{} SUP,按英文明示的数量、单位和时间联查同键分支。{} SUP,base/localization/eng/in_world.yml,27,16827
-5004,in_world,id_msg_xp_gained,+{} XP,经验值+{},经验值+{},保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,28,5388
-5005,in_world,id_msg_level_gained,LEVEL-UP: {},升级：{},升级：{},保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,29,5376
-5006,in_world,id_msg_level_0,GREEN,新兵,新兵,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,30,5372
-5007,in_world,id_msg_level_1,REGULAR,普通兵,普通兵,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,31,5373
-5008,in_world,id_msg_level_2,VETERAN,老兵,老兵,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,32,5374
-5009,in_world,id_msg_level_3,ELITE,精英,精英,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,33,5375
-5010,in_world,id_msg_ap_not_spent,AP NOT SPENT!,未花费行动点数！,未消耗行动点！,改译,待独立复核,C13,修正状态和术语,,base/localization/eng/in_world.yml,34,5362
+5004,in_world,id_msg_xp_gained,+{} XP,经验值+{},经验值+{},保留,独立复核 R_M34,C13,对照英文地图提示,原译保留经验值与正向增量。,base/localization/eng/in_world.yml,28,5388
+5005,in_world,id_msg_level_gained,LEVEL-UP: {},升级：{},升级：{},保留,独立复核 R_M34,C13,对照英文地图提示,升级提示保留等级占位符。,base/localization/eng/in_world.yml,29,5376
+5006,in_world,id_msg_level_0,GREEN,新兵,新兵,保留,独立复核 R_M34,C13,对照英文地图提示,与已审经验等级新兵一致。,base/localization/eng/in_world.yml,30,5372
+5007,in_world,id_msg_level_1,REGULAR,普通兵,普通兵,保留,独立复核 R_M34,C13,对照英文地图提示,与教程及等级标签普通兵一致。,base/localization/eng/in_world.yml,31,5373
+5008,in_world,id_msg_level_2,VETERAN,老兵,老兵,保留,独立复核 R_M34,C13,对照英文地图提示,与已审经验等级老兵一致。,base/localization/eng/in_world.yml,32,5374
+5009,in_world,id_msg_level_3,ELITE,精英,精英,保留,独立复核 R_M34,C13,对照英文地图提示,与已审经验等级精英一致。,base/localization/eng/in_world.yml,33,5375
+5010,in_world,id_msg_ap_not_spent,AP NOT SPENT!,未花费行动点数！,未消耗行动点！,改译,独立复核 R_M34,C13,修正状态和术语,行动点未消耗，短提示保留否定。,base/localization/eng/in_world.yml,34,5362
 5011,in_world,id_security_unit_name_brief,{}. {} SG,{}第{}警卫队,第{}{}警卫队,改译,独立复核 R_names,C13,核对战斗提示、行动点与变量顺序。,核对战斗提示、行动点与变量顺序。,base/localization/eng/in_world.yml,37,7540
 5012,in_world,id_security_unit_name_full,{}. {} Security Group,{}{}警卫分遣队,第{}{}警卫群,改译,独立复核 R_names,C13,核对战斗提示、行动点与变量顺序。,核对战斗提示、行动点与变量顺序。,base/localization/eng/in_world.yml,38,7541
 5013,in_world,id_tactical_unit_name_brief,{}. {} TF,{}第{}特遣部队,第{}{}特遣队,改译,独立复核 R_names,C13,核对战斗提示、行动点与变量顺序。,核对战斗提示、行动点与变量顺序。,base/localization/eng/in_world.yml,41,9717
 5014,in_world,id_tactical_unit_name_full,{}. {} Task Force,{}第{}特遣部队,第{}{}特遣部队,改译,独立复核 R_names,C13,核对战斗提示、行动点与变量顺序。,核对战斗提示、行动点与变量顺序。,base/localization/eng/in_world.yml,42,9718
-5015,in_world,id_attack_cost_cp,-{}CP,命令点数-{},指挥点-{},改译,待独立复核,C13,修正状态和术语,,base/localization/eng/in_world.yml,45,91
-5016,in_world,id_fp_minus_exp,▼EXP▼,▼经验值▼,▼经验值▼,保留,待独立复核,C13,对照英文地图提示,,base/localization/eng/in_world.yml,46,3403
+5015,in_world,id_attack_cost_cp,-{}CP,命令点数-{},指挥点-{},改译,独立复核 R_M34,C13,修正状态和术语,CP 为指挥点，保留负号与数量。,base/localization/eng/in_world.yml,45,91
+5016,in_world,id_fp_minus_exp,▼EXP▼,▼经验值▼,▼经验值▼,保留,独立复核 R_M34,C13,对照英文地图提示,保留经验值两侧向下标记。,base/localization/eng/in_world.yml,46,3403
 5017,menus,id_back,Back,返回,返回,保留,独立复核 R_L02,C01,英文菜单项含义对应,返回上一层,base/localization/eng/menus.yml,2,109
 5018,menus,id_cancel,Cancel,取消,取消,保留,独立复核 R_L02,C01,英文菜单项含义对应,取消当前操作,base/localization/eng/menus.yml,3,196
 5019,menus,id_continue,Continue,继续,继续,保留,独立复核 R_L02,C01,英文菜单项含义对应,继续当前流程,base/localization/eng/menus.yml,4,2488
@@ -7017,7 +7017,7 @@ limited scope.
 5118,menus,id_chi,Simplified Chinese,简体中文,简体中文,保留,独立复核 R_L02,C02,按英文界面含义及术语表核对,简体中文语言选项,base/localization/eng/menus.yml,119,287
 5119,menus,id_rus,Russian,俄语,俄语,保留,独立复核 R_L02,C02,按英文界面含义及术语表核对,俄语语言选项,base/localization/eng/menus.yml,120,7172
 5120,menus,id_end_turn_reminders_caps,END TURN REMINDERS,结束回合提醒,结束回合提醒,保留,独立复核 R_L02,C02,按英文界面含义及术语表核对,回合结束提醒,base/localization/eng/menus.yml,127,3238
-5121,menus,id_show_parent_hq_range,Show Parent HQ Range for Selected Unit,显示选定单位隶属总部范围,显示所选单位所属司令部的指挥范围,改译,独立复核 R_menu_remaining,C02,按选项、触发时机与操作对象核对。,按选项、触发时机与操作对象核对。,base/localization/eng/menus.yml,128,7628
+5121,menus,id_show_parent_hq_range,Show Parent HQ Range for Selected Unit,显示选定单位隶属总部范围,显示所选单位的司令部指挥范围,改译,独立复核 R_menu_remaining,C02,原验收译文：'显示所选单位所属司令部的指挥范围'；原依据：按选项、触发时机与操作对象核对。。v1.1.0 联查：缩短菜单标签，保留所选单位所属司令部及指挥范围。,原验收译文：'显示所选单位所属司令部的指挥范围'；原依据：按选项、触发时机与操作对象核对。。v1.1.0 联查：缩短菜单标签，保留所选单位所属司令部及指挥范围。,base/localization/eng/menus.yml,128,7628
 5122,menus,id_expand_hq_bar,Expand HQ Bar at Start of Turn,回合开始时扩展总部条,回合开始时展开司令部栏,改译,独立复核 R_menu_remaining,C02,按选项、触发时机与操作对象核对。,按选项、触发时机与操作对象核对。,base/localization/eng/menus.yml,129,3299
 5123,menus,id_allow_campaign_save_as,Allow 'Save As' in Campaigns,允许在战役中使用“另存为”功能,允许在战役中使用“另存为”功能,保留,独立复核 R_L06,C02,按英文界面含义及术语表核对,战役中另存为权限,base/localization/eng/menus.yml,130,70
 5124,menus,id_show_odds_on_combat_sheet,Show Odds on Combat Sheet,在作战页上显示胜算,在作战页上显示胜算,保留,独立复核 R_L06,C02,按英文界面含义及术语表核对,作战页显示胜算,base/localization/eng/menus.yml,131,7627
@@ -7394,7 +7394,7 @@ for a few more turns if you want to (optional).
 5435,objectives,id_objective_name_brief_Assault_Crossing,Assault Crossing,强渡,强渡,保留,独立复核 R_names,D011,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,75,5545
 5436,objectives,id_objective_name_brief_Astrakhan,Astrakhan,阿斯特拉罕,阿斯特拉罕,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,76,5546
 5437,objectives,id_objective_name_brief_Athens,Athens,雅典,雅典,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,77,5547
-5438,objectives,id_objective_name_brief_Australian,Limit Australian Losses,限制澳大利亚损失,限制澳大利亚损失,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,78,5548
+5438,objectives,id_objective_name_brief_Australian,Limit Australian Losses,限制澳大利亚损失,限制澳军战损,改译,独立复核 R_M32,D011,限制澳军步兵战损，补足战损含义。,限制澳军步兵战损，补足战损含义。,base/localization/eng/objectives.yml,78,5548
 5439,objectives,id_objective_name_brief_Authion_Masif,Authion Masif,欧蒂永山地,欧蒂永山地,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,79,5549
 5440,objectives,id_objective_name_brief_Auxerre,Auxerre,欧塞尔,欧塞尔,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,80,5550
 5441,objectives,id_objective_name_brief_Aveiro,Aveiro,阿威罗,阿威罗,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,81,5551
@@ -7403,7 +7403,7 @@ for a few more turns if you want to (optional).
 5444,objectives,id_objective_name_brief_Avranches,Avranches,阿夫朗什,阿夫朗什,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,84,5554
 5445,objectives,id_objective_name_brief_Awase,Awase,阿瓦瑟,阿瓦瑟,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,85,5555
 5446,objectives,id_objective_name_brief_Awash,Awash,阿瓦士,阿瓦士,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,86,5556
-5447,objectives,id_objective_name_brief_Axis_Armor,Axis Armor,轴心国装甲,轴心国装甲,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,87,5557
+5447,objectives,id_objective_name_brief_Axis_Armor,Axis Armor,轴心国装甲,轴心国装甲,保留,独立复核 R_M32,D011,对照英文与原译，名称或目标含义对应。,轴心国装甲指装甲部队战损目标，短名可保留。,base/localization/eng/objectives.yml,87,5557
 5448,objectives,id_objective_name_brief_B_dja,Bédja,贝雅,贝雅,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,88,5558
 5449,objectives,id_objective_name_brief_B_lti,Bălti,巴尔蒂,巴尔蒂,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,89,5559
 5450,objectives,id_objective_name_brief_Bab_el_Qattara,Bab el Qattara,巴布卡塔拉,巴布卡塔拉,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,90,5560
@@ -7482,18 +7482,18 @@ for a few more turns if you want to (optional).
 5523,objectives,id_objective_name_brief_Brad,Brad,布拉德,布拉德,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,163,5633
 5524,objectives,id_objective_name_brief_Brasov,Brasov,布拉索夫,布拉索夫,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,164,5634
 5525,objectives,id_objective_name_brief_Bratislava,Bratislava,布拉迪斯拉发,布拉迪斯拉发,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,165,5635
-5526,objectives,id_objective_name_brief_Breach_Central_Apennines,Breach Central Apennines,突破中部亚平宁山脉,突破中部亚平宁山脉,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,166,5636
-5527,objectives,id_objective_name_brief_Breach_Gustav_Line,Breach Gustav Line,突破古斯塔夫防线,突破古斯塔夫防线,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,167,5637
-5528,objectives,id_objective_name_brief_Breach_Ostrava_Line,Breach Ostrava Line,突破俄斯特拉发防线,突破俄斯特拉发防线,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,168,5638
-5529,objectives,id_objective_name_brief_Breach_Wadi_Akarit,Breach Wadi Akarit,突破瓦迪阿卡利特,突破瓦迪阿卡利特,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,169,5639
-5530,objectives,id_objective_name_brief_Breach_into_Bohemia,Breach into Bohemia,攻进波西米亚,攻进波西米亚,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,170,5640
+5526,objectives,id_objective_name_brief_Breach_Central_Apennines,Breach Central Apennines,突破中部亚平宁山脉,突破亚平宁山脉中段,改译,独立复核 R_M33,D011,Breach 为突破，Central 修饰山脉中段，明确目标地域。,Breach 为突破，Central 修饰山脉中段，明确目标地域。,base/localization/eng/objectives.yml,166,5636
+5527,objectives,id_objective_name_brief_Breach_Gustav_Line,Breach Gustav Line,突破古斯塔夫防线,突破古斯塔夫防线,保留,独立复核 R_M33,D011,对照英文与原译，名称或目标含义对应。,突破防线用语准确，与全文同名目标一致。,base/localization/eng/objectives.yml,167,5637
+5528,objectives,id_objective_name_brief_Breach_Ostrava_Line,Breach Ostrava Line,突破俄斯特拉发防线,突破俄斯特拉发防线,保留,独立复核 R_M33,D011,对照英文与原译，名称或目标含义对应。,突破防线及地名表达清楚。,base/localization/eng/objectives.yml,168,5638
+5529,objectives,id_objective_name_brief_Breach_Wadi_Akarit,Breach Wadi Akarit,突破瓦迪阿卡利特,突破瓦迪阿卡利特,保留,独立复核 R_M33,D011,对照英文与原译，名称或目标含义对应。,保留地名，突破动作明确。,base/localization/eng/objectives.yml,169,5639
+5530,objectives,id_objective_name_brief_Breach_into_Bohemia,Breach into Bohemia,攻进波西米亚,攻进波西米亚,保留,独立复核 R_M33,D011,对照英文与原译，名称或目标含义对应。,攻进表达进入波西米亚，符合方向含义。,base/localization/eng/objectives.yml,170,5640
 5531,objectives,id_objective_name_brief_Breakout,Breakout,突围,突围,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,171,5641
 5532,objectives,id_objective_name_brief_Breskens_Pocket,Breskens Pocket,布雷斯肯斯口袋,布雷斯肯斯口袋,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,172,5642
 5533,objectives,id_objective_name_brief_Breslau,Breslau,布雷斯劳,布雷斯劳,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,173,5643
 5534,objectives,id_objective_name_brief_Brest,Brest,布雷斯特,布雷斯特,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,174,5644
 5535,objectives,id_objective_name_brief_Bridge_Crossing,Bridge Crossing,抢渡大桥,抢渡大桥,保留,独立复核 R_tut_goals,D011,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,base/localization/eng/objectives.yml,175,5645
 5536,objectives,id_objective_name_brief_Bridgehead,Bridgehead,桥头堡,桥头堡,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,176,5646
-5537,objectives,id_objective_name_brief_Bridgehead_Breakout,Bridgehead Breakout,桥头堡突围,桥头堡突围,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,177,5647
+5537,objectives,id_objective_name_brief_Bridgehead_Breakout,Bridgehead Breakout,桥头堡突围,桥头堡突围,保留,独立复核 R_M33,D011,对照英文与原译，名称或目标含义对应。,桥头堡突围准确表达突围行动，与全文一致。,base/localization/eng/objectives.yml,177,5647
 5538,objectives,id_objective_name_brief_Brighton,Brighton,布莱顿,布莱顿,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,178,5648
 5539,objectives,id_objective_name_brief_Brindisi,Brindisi,布林迪西,布林迪西,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,179,5649
 5540,objectives,id_objective_name_brief_Brno,Brno,布尔诺,布尔诺,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,180,5650
@@ -7529,14 +7529,14 @@ for a few more turns if you want to (optional).
 5570,objectives,id_objective_name_brief_Campobasso,Campobasso,坎波巴索,坎波巴索,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,210,5680
 5571,objectives,id_objective_name_brief_Capture_AG_Centre,Capture AG Centre,俘虏中央集团军群,俘获中央集团军群,改译,独立复核 R_names,D011,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,211,5681
 5572,objectives,id_objective_name_brief_Capture_Last,Capture Last,最终占领,最后夺取,改译,独立复核 R_names,D011,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,212,5682
-5573,objectives,id_objective_name_brief_Capture_Retreating_Troops,Capture Retreating Troops,俘虏撤退的军队,俘虏撤退的军队,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,213,5683
+5573,objectives,id_objective_name_brief_Capture_Retreating_Troops,Capture Retreating Troops,俘虏撤退的军队,俘获撤退部队,改译,独立复核 R_M32,D011,prisoners 条件为俘获人员，使用简洁动宾目标；同步里程碑 9148。,prisoners 条件为俘获人员，使用简洁动宾目标；同步里程碑 9148。,base/localization/eng/objectives.yml,213,5683
 5574,objectives,id_objective_name_brief_Capture_last,Capture last,最终占领,最后夺取,改译,独立复核 R_names,D011,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,214,5684
 5575,objectives,id_objective_name_brief_Capua,Capua,卡普阿,卡普阿,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,215,5685
 5576,objectives,id_objective_name_brief_Carentan,Carentan,卡朗唐,卡朗唐,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,216,5686
 5577,objectives,id_objective_name_brief_Carpiquet_Airfield,Carpiquet Airfield,卡尔皮凯机场,卡尔皮凯机场,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,217,5687
 5578,objectives,id_objective_name_brief_Casablanca,Casablanca,卡萨布兰卡,卡萨布兰卡,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,218,5688
 5579,objectives,id_objective_name_brief_Caserta,Caserta,卡塞塔,卡塞塔,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,219,5689
-5580,objectives,id_objective_name_brief_Caspian_Raid,Caspian Raid,里海突袭,里海突袭,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,220,5690
+5580,objectives,id_objective_name_brief_Caspian_Raid,Caspian Raid,里海突袭,里海突袭,保留,独立复核 R_M33,D011,对照英文与原译，名称或目标含义对应。,里海突袭简洁，符合突袭目标。,base/localization/eng/objectives.yml,220,5690
 5581,objectives,id_objective_name_brief_Cassino,Cassino,卡西诺,卡西诺,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,221,5691
 5582,objectives,id_objective_name_brief_Castelo_Branco,Castelo Branco,布朗库堡,布朗库堡,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,222,5692
 5583,objectives,id_objective_name_brief_Catania_Airfield,Catania Airfield,卡塔尼亚机场,卡塔尼亚机场,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,223,5693
@@ -7562,11 +7562,11 @@ for a few more turns if you want to (optional).
 5603,objectives,id_objective_name_brief_Chudovo,Chudovo,丘多沃,丘多沃,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,243,5713
 5604,objectives,id_objective_name_brief_Chuguev,Chuguev,丘胡伊夫,丘胡伊夫,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,244,5714
 5605,objectives,id_objective_name_brief_Civitavecchia,Civitavecchia,奇维塔韦基亚,奇维塔韦基亚,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,245,5715
-5606,objectives,id_objective_name_brief_Clear_Berezina,Clear Berezina,清扫别列津纳河,清扫别列津纳河,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,246,5716
-5607,objectives,id_objective_name_brief_Clear_Nikopol_Bridgehead,Clear Nikopol Bridgehead,清扫尼科波尔桥头堡,清扫尼科波尔桥头堡,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,247,5717
-5608,objectives,id_objective_name_brief_Clear_out_SS__Nordland_,Clear out SS ‘Nordland’,清扫党卫军第11“北欧”志愿装甲掷弹兵师,清扫党卫军第11“北欧”志愿装甲掷弹兵师,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,248,5718
-5609,objectives,id_objective_name_brief_Clear_the_Cauldron,Clear the Cauldron,清扫口袋,清扫口袋,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,249,5719
-5610,objectives,id_objective_name_brief_Clear_the_Scheldt,Clear the Scheldt,斯海尔德河,肃清斯海尔德河,改译,待独立复核,D011,补出 Clear 表示的肃清行动。,,base/localization/eng/objectives.yml,250,5720
+5606,objectives,id_objective_name_brief_Clear_Berezina,Clear Berezina,清扫别列津纳河,肃清别列津纳河,改译,独立复核 R_M33,D011,清扫偏口语，改为肃清以表达清除敌军的目标。,清扫偏口语，改为肃清以表达清除敌军的目标。,base/localization/eng/objectives.yml,246,5716
+5607,objectives,id_objective_name_brief_Clear_Nikopol_Bridgehead,Clear Nikopol Bridgehead,清扫尼科波尔桥头堡,肃清尼科波尔桥头堡,改译,独立复核 R_M33,D011,清扫改为肃清，明确桥头堡为清除目标。,清扫改为肃清，明确桥头堡为清除目标。,base/localization/eng/objectives.yml,247,5717
+5608,objectives,id_objective_name_brief_Clear_out_SS__Nordland_,Clear out SS ‘Nordland’,清扫党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,改译,独立复核 R_M32,D011,unit_kill 条件对应指定单位，Clear out 为肃清，保留现有部队识别名。,unit_kill 条件对应指定单位，Clear out 为肃清，保留现有部队识别名。,base/localization/eng/objectives.yml,248,5718
+5609,objectives,id_objective_name_brief_Clear_the_Cauldron,Clear the Cauldron,清扫口袋,肃清包围圈,改译,独立复核 R_M32,D011,prisoners 条件用于消灭包围中的敌军，军事语境 cauldron 为包围圈。,prisoners 条件用于消灭包围中的敌军，军事语境 cauldron 为包围圈。,base/localization/eng/objectives.yml,249,5719
+5610,objectives,id_objective_name_brief_Clear_the_Scheldt,Clear the Scheldt,斯海尔德河,肃清斯海尔德河,改译,独立复核 R_M33,D011,补出 Clear 表示的肃清行动。,肃清斯海尔德河表达清除河区敌军，与清除目标相符。,base/localization/eng/objectives.yml,250,5720
 5611,objectives,id_objective_name_brief_Cluj_minus_Napoca,Cluj-Napoca,克卢日-纳波卡,克卢日-纳波卡,保留,待独立复核,D011,与城市译名一致。,,base/localization/eng/objectives.yml,251,5721
 5612,objectives,id_objective_name_brief_Coastal_Battery_10,Coastal Battery 10,岸防炮10,岸防炮10,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,252,5722
 5613,objectives,id_objective_name_brief_Col_des_Roches,Col des Roches,罗切斯山口,罗切斯山口,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,253,5723
@@ -7581,9 +7581,9 @@ for a few more turns if you want to (optional).
 5622,objectives,id_objective_name_brief_Coutances,Coutances,库唐斯,库唐斯,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,262,5732
 5623,objectives,id_objective_name_brief_Craiova,Craiova,克拉约瓦,克拉约瓦,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,263,5733
 5624,objectives,id_objective_name_brief_Crotone,Crotone,克罗托内,克罗托内,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,264,5734
-5625,objectives,id_objective_name_brief_Crush_Enemy_Offensive,Crush Enemy Offensive,粉碎敌方进攻,粉碎敌方进攻,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,265,5735
+5625,objectives,id_objective_name_brief_Crush_Enemy_Offensive,Crush Enemy Offensive,粉碎敌方进攻,粉碎敌方进攻,保留,独立复核 R_M32,D012,对照英文与原译，名称或目标含义对应。,粉碎进攻符合标题；配置以俘虏计数。,base/localization/eng/objectives.yml,265,5735
 5626,objectives,id_objective_name_brief_Crush_group_Niculescu,Crush group Niculescu,击溃“尼科莱斯库”装甲集群,击溃尼库列斯库集群,改译,独立复核 R_names,D012,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,266,5736
-5627,objectives,id_objective_name_brief_Cut_Coastal_Road,Cut Coastal Road,切断海岸公路,切断海岸公路,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,267,5737
+5627,objectives,id_objective_name_brief_Cut_Coastal_Road,Cut Coastal Road,切断海岸公路,切断海岸公路,保留,独立复核 R_M33,D012,对照英文与原译，名称或目标含义对应。,切断海岸公路表达交通阻断。,base/localization/eng/objectives.yml,267,5737
 5628,objectives,id_objective_name_brief_Cut_off_Point,Cut off Point,切断点,切断点,保留,独立复核 R_tut_goals,D012,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,base/localization/eng/objectives.yml,268,5738
 5629,objectives,id_objective_name_brief_D_sseldorf,Düsseldorf,杜塞尔多夫,杜塞尔多夫,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,269,5739
 5630,objectives,id_objective_name_brief_Dalen_minus__mot,Dalen-Åmot,达伦阿莫特,达伦阿莫特,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,270,5740
@@ -7593,26 +7593,26 @@ for a few more turns if you want to (optional).
 5634,objectives,id_objective_name_brief_Darudeb,Darudeb,达鲁德布,达鲁德布,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,274,5744
 5635,objectives,id_objective_name_brief_Daugavpils,Daugavpils,陶格夫匹尔斯,陶格夫匹尔斯,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,275,5745
 5636,objectives,id_objective_name_brief_Daugavpils_Crossing,Daugavpils Crossing,陶格夫匹尔斯渡口,陶格夫匹尔斯渡口,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,276,5746
-5637,objectives,id_objective_name_brief_Deal_the_Final_Blow,Deal the Final Blow,给予最后一击,给予最后一击,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,277,5747
+5637,objectives,id_objective_name_brief_Deal_the_Final_Blow,Deal the Final Blow,给予最后一击,打出最后一击,改译,独立复核 R_M32,D012,保留最后一击语义，作为简短动宾目标。,保留最后一击语义，作为简短动宾目标。,base/localization/eng/objectives.yml,277,5747
 5638,objectives,id_objective_name_brief_Debaltsevo,Debaltsevo,杰巴利采韦,杰巴利采韦,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,278,5748
 5639,objectives,id_objective_name_brief_Debark,Debark,德巴尔格,德巴尔格,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,279,5749
 5640,objectives,id_objective_name_brief_Debra_Marcos,Debra Marcos,德布拉马科斯,德布拉马科斯,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,280,5750
 5641,objectives,id_objective_name_brief_Debrecen,Debrecen,德布勒森,德布勒森,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,281,5751
 5642,objectives,id_objective_name_brief_Deelen,Deelen,代伦,代伦,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,282,5752
-5643,objectives,id_objective_name_brief_Defeat_SS__Totenkopf_,Defeat SS ‘Totenkopf’,击败党卫军第3师“骷髅”,击败党卫军第3师“骷髅”,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,283,5753
+5643,objectives,id_objective_name_brief_Defeat_SS__Totenkopf_,Defeat SS ‘Totenkopf’,击败党卫军第3师“骷髅”,击败党卫军第3“骷髅”师,改译,独立复核 R_M32,D012,unit_kill 指定师，按 9140、13256 对齐番号和别称的位置。,unit_kill 指定师，按 9140、13256 对齐番号和别称的位置。,base/localization/eng/objectives.yml,283,5753
 5644,objectives,id_objective_name_brief_Defend_Point,Defend Point,防御点,防御点,保留,独立复核 R_tut_goals,D012,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,base/localization/eng/objectives.yml,284,5754
 5645,objectives,id_objective_name_brief_Demidov,Demidov,德米多夫,德米多夫,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,285,5755
 5646,objectives,id_objective_name_brief_Demyansk,Demyansk,杰米扬斯克,杰米扬斯克,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,286,5756
 5647,objectives,id_objective_name_brief_Den_Haag,Den Haag,海牙,海牙,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,287,5757
-5648,objectives,id_objective_name_brief_Deny_Enemy_Withdrawal,Deny Enemy Withdrawal,阻止敌人撤退,阻止敌人撤退,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,288,5758
+5648,objectives,id_objective_name_brief_Deny_Enemy_Withdrawal,Deny Enemy Withdrawal,阻止敌人撤退,阻止敌人撤退,保留,独立复核 R_M32,D012,对照英文与原译，名称或目标含义对应。,阻止撤退表达否定目标清楚。,base/localization/eng/objectives.yml,288,5758
 5649,objectives,id_objective_name_brief_Dera,Dera,德拉,德拉,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,289,5759
 5650,objectives,id_objective_name_brief_Derna,Derna,德尔纳,德尔纳,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,290,5760
 5651,objectives,id_objective_name_brief_Derna_Road,Derna Road,德尔纳路,德尔纳路,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,291,5761
 5652,objectives,id_objective_name_brief_Deroa,Deroa,德罗亚,德罗亚,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,292,5762
 5653,objectives,id_objective_name_brief_Dessi_,Dessié,德西,德西,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,293,5763
-5654,objectives,id_objective_name_brief_Destroy_12_dot__GTC,Destroy 12. GTC,摧毁近卫坦克第12军,摧毁近卫第12坦克军,改译,待独立复核,D012,统一近卫军番号及军制。,,base/localization/eng/objectives.yml,294,5764
-5655,objectives,id_objective_name_brief_Destroy_375_dot__RD,Destroy 375. RD,消灭第375步枪师,消灭第375步兵师,改译,待独立复核,D012,Rifle Division 统一译步兵师。,,base/localization/eng/objectives.yml,295,5765
-5656,objectives,id_objective_name_brief_Destroy_Bridgehead,Destroy Bridgehead,摧毁桥头堡,摧毁桥头堡,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,296,5766
+5654,objectives,id_objective_name_brief_Destroy_12_dot__GTC,Destroy 12. GTC,摧毁近卫坦克第12军,消灭近卫第12坦克军,改译,独立复核 R_M32,D012,指定部队消灭目标，与 5655、6681 等单位目标动词一致。,指定部队消灭目标，与 5655、6681 等单位目标动词一致。,base/localization/eng/objectives.yml,294,5764
+5655,objectives,id_objective_name_brief_Destroy_375_dot__RD,Destroy 375. RD,消灭第375步枪师,消灭第375步兵师,改译,独立复核 R_M32,D012,Rifle Division 统一译步兵师。,按术语表 RD 为步兵师，维持军制与既有番号规则；拒绝回稿步枪师。,base/localization/eng/objectives.yml,295,5765
+5656,objectives,id_objective_name_brief_Destroy_Bridgehead,Destroy Bridgehead,摧毁桥头堡,摧毁桥头堡,保留,独立复核 R_M33,D012,对照英文与原译，名称或目标含义对应。,摧毁桥头堡准确保留摧毁动作。,base/localization/eng/objectives.yml,296,5766
 5657,objectives,id_objective_name_brief_Destroy_SW_Front,Destroy SW Front,摧毁瑞士前线,歼灭西南方面军,改译,试译已确认,A00,出自巴巴罗萨战役的乌克兰关卡。沿用目标名称的命令语气，不把内部计分条件添入标题。,,base/localization/eng/objectives.yml,297,5767
 5658,objectives,id_objective_name_brief_Destroy_Unit,Destroy Unit,摧毁单位,摧毁单位,保留,独立复核 R_tut_goals,D012,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,base/localization/eng/objectives.yml,298,5768
 5659,objectives,id_objective_name_brief_Destroy_the_Home_Guard,Destroy the Home Guard,摧毁英国国民军,歼灭英国本土防卫军,改译,独立复核 R_names,D012,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,299,5769
@@ -7640,7 +7640,7 @@ for a few more turns if you want to (optional).
 5681,objectives,id_objective_name_brief_Dorogobuzh,Dorogobuzh,多罗戈布日,多罗戈布日,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,321,5791
 5682,objectives,id_objective_name_brief_Dortmund,Dortmund,多特蒙德,多特蒙德,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,322,5792
 5683,objectives,id_objective_name_brief_Dover,Dover,多佛尔,多佛尔,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,323,5793
-5684,objectives,id_objective_name_brief_Draw_Soviet_Reserves,Draw Soviet Reserves,牵制俄军后备军,牵制苏军预备队,改译,待独立复核,D012,Soviet 为苏军，统一预备队术语。,,base/localization/eng/objectives.yml,324,5794
+5684,objectives,id_objective_name_brief_Draw_Soviet_Reserves,Draw Soviet Reserves,牵制俄军后备军,吸引苏军预备队,改译,独立复核 R_M32,D012,Draw 指吸引预备队投入，避免牵制之义。,Draw 指吸引预备队投入，避免牵制之义。,base/localization/eng/objectives.yml,324,5794
 5685,objectives,id_objective_name_brief_Dresden,Dresden,德累斯顿,德累斯顿,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,325,5795
 5686,objectives,id_objective_name_brief_Dubno,Dubno,杜布诺,杜布诺,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,326,5796
 5687,objectives,id_objective_name_brief_Dubovka,Dubovka,杜博夫卡,杜博夫卡,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,327,5797
@@ -7661,9 +7661,9 @@ for a few more turns if you want to (optional).
 5702,objectives,id_objective_name_brief_El_Dab_,El Dabá,达巴,达巴,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,342,5812
 5703,objectives,id_objective_name_brief_El_Daba,El Daba,达巴,达巴,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,343,5813
 5704,objectives,id_objective_name_brief_El_Hamman,El Hamman,哈曼,哈曼,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,344,5814
-5705,objectives,id_objective_name_brief_Eliminate_Bulge,Eliminate Bulge,消灭突出部,消灭突出部,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,345,5815
+5705,objectives,id_objective_name_brief_Eliminate_Bulge,Eliminate Bulge,消灭突出部,消除突出部,改译,独立复核 R_M33,D012,take_hold 型目标为控制突出部所在位置，Eliminate Bulge 译消除突出部。,take_hold 型目标为控制突出部所在位置，Eliminate Bulge 译消除突出部。,base/localization/eng/objectives.yml,345,5815
 5706,objectives,id_objective_name_brief_Eliminate_Churchill,Eliminate Churchill,消灭丘吉尔,消灭丘吉尔,保留,独立复核 R_names,D012,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,346,5816
-5707,objectives,id_objective_name_brief_Eliminate_Pockets,Eliminate Pockets,消灭口袋,消灭口袋,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,347,5817
+5707,objectives,id_objective_name_brief_Eliminate_Pockets,Eliminate Pockets,消灭口袋,消灭被围敌军,改译,独立复核 R_M32,D012,prisoners 模型用于围歼敌军，Pockets 指包围中的敌军。,prisoners 模型用于围歼敌军，Pockets 指包围中的敌军。,base/localization/eng/objectives.yml,347,5817
 5708,objectives,id_objective_name_brief_Elista,Elista,埃利斯塔,埃利斯塔,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,348,5818
 5709,objectives,id_objective_name_brief_Elsenborn,Elsenborn,埃尔森博恩,埃尔森博恩,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,349,5819
 5710,objectives,id_objective_name_brief_Elsenborn_Ridge,Elsenborn Ridge,埃尔森博恩山岭,埃尔森博恩山岭,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,350,5820
@@ -7675,7 +7675,7 @@ for a few more turns if you want to (optional).
 5716,objectives,id_objective_name_brief_Erbil,Erbil,埃尔比勒,埃尔比勒,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,356,5826
 5717,objectives,id_objective_name_brief_Ercsi,Ercsi,埃尔奇,埃尔奇,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,357,5827
 5718,objectives,id_objective_name_brief_Esbjerg,Esbjerg,埃斯比约,埃斯比约,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,358,5828
-5719,objectives,id_objective_name_brief_Escaping_Stragglers,Escaping Stragglers,逃窜散兵,逃离的失散官兵,改译,待独立复核,D012,按术语表译 Stragglers。,,base/localization/eng/objectives.yml,359,5829
+5719,objectives,id_objective_name_brief_Escaping_Stragglers,Escaping Stragglers,逃窜散兵,逃离的失散官兵,改译,独立复核 R_M32,D012,按术语表译 Stragglers。,逃离的失散官兵对应 stragglers，候选清楚。,base/localization/eng/objectives.yml,359,5829
 5720,objectives,id_objective_name_brief_Essen,Essen,埃森,埃森,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,360,5830
 5721,objectives,id_objective_name_brief_Esztergom,Esztergom,埃斯泰尔戈姆,埃斯泰尔戈姆,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,361,5831
 5722,objectives,id_objective_name_brief_Ettelbr_ck,Ettelbrück,埃特尔布吕克,埃特尔布吕克,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,362,5832
@@ -7697,15 +7697,15 @@ for a few more turns if you want to (optional).
 5738,objectives,id_objective_name_brief_Foggia,Foggia,福贾,福贾,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,378,5848
 5739,objectives,id_objective_name_brief_Foggia_Airfield,Foggia Airfield,福贾机场,福贾机场,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,379,5849
 5740,objectives,id_objective_name_brief_Fondouk_Pass,Fondouk Pass,杜克关口,丰杜克山口,改译,独立复核 R_names,D012,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,380,5850
-5741,objectives,id_objective_name_brief_Force_Allied_commitment,Force Allied commitment,迫使盟军出击,迫使盟军出击,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,381,5851
-5742,objectives,id_objective_name_brief_Force_Belgian_Surrender,Force Belgian Surrender,迫使比利时投降,迫使比利时投降,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,382,5852
-5743,objectives,id_objective_name_brief_Force_Sal_River,Force Sal River,强渡萨尔河,强渡萨尔河,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,383,5853
+5741,objectives,id_objective_name_brief_Force_Allied_commitment,Force Allied commitment,迫使盟军出击,迫使盟军投入兵力,改译,独立复核 R_M32,D012,commitment 指投入兵力，出击含义偏窄。,commitment 指投入兵力，出击含义偏窄。,base/localization/eng/objectives.yml,381,5851
+5742,objectives,id_objective_name_brief_Force_Belgian_Surrender,Force Belgian Surrender,迫使比利时投降,迫使比利时投降,保留,独立复核 R_M32,D012,对照英文与原译，名称或目标含义对应。,迫使投降保留使动关系。,base/localization/eng/objectives.yml,382,5852
+5743,objectives,id_objective_name_brief_Force_Sal_River,Force Sal River,强渡萨尔河,强渡萨尔河,保留,独立复核 R_M33,D012,对照英文与原译，名称或目标含义对应。,强渡萨尔河准确表达强行渡河。,base/localization/eng/objectives.yml,383,5853
 5744,objectives,id_objective_name_brief_Fornebu,Fornebu,福内布,福内布,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,384,5854
 5745,objectives,id_objective_name_brief_Fort_Capuzzo,Fort Capuzzo,卡普佐堡,卡普佐堡,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,385,5855
 5746,objectives,id_objective_name_brief_Frankfurt_a_dot__M_dot_,Frankfurt a. M.,美因河畔法兰克福,美因河畔法兰克福,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,386,5856
 5747,objectives,id_objective_name_brief_Frankfurt_a_dot__d_dot__O_dot_,Frankfurt a. d. O.,奥得河畔法兰克福,奥得河畔法兰克福,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,387,5857
 5748,objectives,id_objective_name_brief_Frankfurt_am_Main,Frankfurt am Main,美因河畔法兰克福,美因河畔法兰克福,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,388,5858
-5749,objectives,id_objective_name_brief_Free_French,Free French,自由法国,自由法国,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,389,5859
+5749,objectives,id_objective_name_brief_Free_French,Free French,自由法国,自由法军,改译,独立复核 R_M32,D012,loss_max_step 国籍 free_french，作为简短目标标签，用自由法军。,loss_max_step 国籍 free_french，作为简短目标标签，用自由法军。,base/localization/eng/objectives.yml,389,5859
 5750,objectives,id_objective_name_brief_Freiburg,Freiburg,弗赖堡,弗赖堡,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,390,5860
 5751,objectives,id_objective_name_brief_Frisches_Haff,Frisches Haff,弗里舍泻湖,弗里舍泻湖,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,391,5861
 5752,objectives,id_objective_name_brief_Frolovo,Frolovo,弗罗洛沃,弗罗洛沃,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,392,5862
@@ -7781,7 +7781,7 @@ for a few more turns if you want to (optional).
 5822,objectives,id_objective_name_brief_Heraklion_Airfield,Heraklion Airfield,伊拉克利翁机场,伊拉克利翁机场,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,462,5932
 5823,objectives,id_objective_name_brief_Herrlichsheim,Herrlichsheim,埃尔利赛姆,埃尔利赛姆,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,463,5933
 5824,objectives,id_objective_name_brief_Himare,Himare,希马雷,希马雷,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,464,5934
-5825,objectives,id_objective_name_brief_Hold_Tikhoretsk,Hold Tikhoretsk,占据季霍列茨克,占据季霍列茨克,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,465,5935
+5825,objectives,id_objective_name_brief_Hold_Tikhoretsk,Hold Tikhoretsk,占据季霍列茨克,守住季霍列茨克,改译,独立复核 R_M33,D012,守住对应 Hold，原译占据遗漏防守含义。,守住对应 Hold，原译占据遗漏防守含义。,base/localization/eng/objectives.yml,465,5935
 5826,objectives,id_objective_name_brief_Homs,Homs,霍姆斯,霍姆斯,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,466,5936
 5827,objectives,id_objective_name_brief_Hospital,Hospital,医院,医院,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,467,5937
 5828,objectives,id_objective_name_brief_Houffalize,Houffalize,乌法利兹,乌法利兹,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,468,5938
@@ -7847,7 +7847,7 @@ for a few more turns if you want to (optional).
 5888,objectives,id_objective_name_brief_Kazbegi,Kazbegi,卡兹贝吉,卡兹贝吉,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,528,5998
 5889,objectives,id_objective_name_brief_Kebili,Kebili,克比利,克比利,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,529,5999
 5890,objectives,id_objective_name_brief_Kecskem_t,Kecskemét,凯奇凯梅特,凯奇凯梅特,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,530,6000
-5891,objectives,id_objective_name_brief_Keep_Losses_in_Check,Keep Losses in Check,控制战损,控制战损,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,531,6001
+5891,objectives,id_objective_name_brief_Keep_Losses_in_Check,Keep Losses in Check,控制战损,控制战损,保留,独立复核 R_M32,D013,对照英文与原译，名称或目标含义对应。,控制战损对应损失限制。,base/localization/eng/objectives.yml,531,6001
 5892,objectives,id_objective_name_brief_Kelibia,Kelibia,古莱比耶,古莱比耶,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,532,6002
 5893,objectives,id_objective_name_brief_Kem,Kem,凯姆,凯姆,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,533,6003
 5894,objectives,id_objective_name_brief_Kenley_Airfield,Kenley Airfield,肯利机场,肯利机场,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,534,6004
@@ -7954,10 +7954,10 @@ for a few more turns if you want to (optional).
 5995,objectives,id_objective_name_brief_Lille,Lille,里尔,里尔,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,635,6105
 5996,objectives,id_objective_name_brief_Lillehammer,Lillehammer,利勒哈默尔,利勒哈默尔,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,636,6106
 5997,objectives,id_objective_name_brief_Limassol,Limassol,利马索尔,利马索尔,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,637,6107
-5998,objectives,id_objective_name_brief_Limit_French_losses,Limit French losses,限制法国损失,限制法国损失,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,638,6108
-5999,objectives,id_objective_name_brief_Limit_Losses,Limit Losses,限制损失,限制损失,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,639,6109
-6000,objectives,id_objective_name_brief_Limit_losses,Limit losses,限制损失,限制损失,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,640,6110
-6001,objectives,id_objective_name_brief_Link_up,Link up,会合,会合,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,641,6111
+5998,objectives,id_objective_name_brief_Limit_French_losses,Limit French losses,限制法国损失,限制法军战损,改译,独立复核 R_M32,D013,明确法军战损，避免泛指法国损失。,明确法军战损，避免泛指法国损失。,base/localization/eng/objectives.yml,638,6108
+5999,objectives,id_objective_name_brief_Limit_Losses,Limit Losses,限制损失,限制战损,改译,独立复核 R_M32,D013,限制战损符合损失上限。,限制战损符合损失上限。,base/localization/eng/objectives.yml,639,6109
+6000,objectives,id_objective_name_brief_Limit_losses,Limit losses,限制损失,限制战损,改译,独立复核 R_M32,D013,与大小写变体统一战损表达。,与大小写变体统一战损表达。,base/localization/eng/objectives.yml,640,6110
+6001,objectives,id_objective_name_brief_Link_up,Link up,会合,会合,保留,独立复核 R_M33,D013,对照英文与原译，名称或目标含义对应。,会合准确表达部队接合。,base/localization/eng/objectives.yml,641,6111
 6002,objectives,id_objective_name_brief_Linz,Linz,林茨,林茨,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,642,6112
 6003,objectives,id_objective_name_brief_Lisboa,Lisboa,里斯本,里斯本,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,643,6113
 6004,objectives,id_objective_name_brief_Lisichansk,Lisichansk,利西昌斯克,利西昌斯克,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,644,6114
@@ -7999,7 +7999,7 @@ for a few more turns if you want to (optional).
 6040,objectives,id_objective_name_brief_Magdeburg,Magdeburg,马格德堡,马格德堡,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,680,6152
 6041,objectives,id_objective_name_brief_Maikop,Maikop,迈科普,迈科普,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,681,6153
 6042,objectives,id_objective_name_brief_Maintain_Breach,Maintain Breach,保持攻势,守住突破口,改译,独立复核 R_names,D013,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,682,6154
-6043,objectives,id_objective_name_brief_Maintain_Cohesion,Maintain Cohesion,保持凝聚力,保持凝聚力,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,683,6155
+6043,objectives,id_objective_name_brief_Maintain_Cohesion,Maintain Cohesion,保持凝聚力,保持部队完整,改译,独立复核 R_M32,D013,loss_max_step 条件为限制兵力损失，Cohesion 按部队完整表达并同步里程碑 9186。,loss_max_step 条件为限制兵力损失，Cohesion 按部队完整表达并同步里程碑 9186。,base/localization/eng/objectives.yml,683,6155
 6044,objectives,id_objective_name_brief_Mainz,Mainz,美因茨,美因茨,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,684,6156
 6045,objectives,id_objective_name_brief_Makhachkala,Makhachkala,马哈奇卡拉,马哈奇卡拉,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,685,6157
 6046,objectives,id_objective_name_brief_Maknassy_Pass,Maknassy Pass,马克纳西关口,马克纳西关口,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,686,6158
@@ -8028,8 +8028,8 @@ for a few more turns if you want to (optional).
 6069,objectives,id_objective_name_brief_Mateur,Mateur,马特尔,马特尔,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,709,6181
 6070,objectives,id_objective_name_brief_Matmata_Hills,Matmata Hills,马特马塔山丘,马特马塔山丘,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,710,6182
 6071,objectives,id_objective_name_brief_Maul_5th_Guards_Tank,Maul 5th Guards Tank,击溃近卫第5坦克部队,重创近卫第5坦克集团军,改译,独立复核 R_names,D013,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,711,6183
-6072,objectives,id_objective_name_brief_Maul_XXX_Corps,Maul XXX Corps,击溃第30军,击溃第30军,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,712,6184
-6073,objectives,id_objective_name_brief_Maul_the_Red_Army,Maul the Red Army,击溃红军,击溃红军,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,713,6185
+6072,objectives,id_objective_name_brief_Maul_XXX_Corps,Maul XXX Corps,击溃第30军,重创第30军,改译,独立复核 R_M32,D013,Maul 指重创，与 6071 同动词；不是将整个军完全击溃。,Maul 指重创，与 6071 同动词；不是将整个军完全击溃。,base/localization/eng/objectives.yml,712,6184
+6073,objectives,id_objective_name_brief_Maul_the_Red_Army,Maul the Red Army,击溃红军,重创红军,改译,独立复核 R_M32,D013,Maul 与 6071、6072 同义，采用重创。,Maul 与 6071、6072 同义，采用重创。,base/localization/eng/objectives.yml,713,6185
 6074,objectives,id_objective_name_brief_Maxim_Gorki_I,Maxim Gorki I,马克西姆·高尔基I,马克西姆·高尔基I,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,714,6186
 6075,objectives,id_objective_name_brief_Mayaky,Mayaky,马亚基,马亚基,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,715,6187
 6076,objectives,id_objective_name_brief_Mechili,Mechili,梅契里,梅契里,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,716,6188
@@ -8057,8 +8057,8 @@ for a few more turns if you want to (optional).
 6098,objectives,id_objective_name_brief_Miercurea_Ciuc,Miercurea Ciuc,米耶尔库雷亚丘克,米耶尔库雷亚丘克,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,738,6210
 6099,objectives,id_objective_name_brief_Milano,Milano,米兰,米兰,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,739,6211
 6100,objectives,id_objective_name_brief_Millerovo,Millerovo,米列罗沃,米列罗沃,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,740,6212
-6101,objectives,id_objective_name_brief_Minimize_Casualties,Minimize Casualties,伤亡最小化,伤亡最小化,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,741,6213
-6102,objectives,id_objective_name_brief_Minimize_Losses,Minimize Losses,损失最小化,损失最小化,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,742,6214
+6101,objectives,id_objective_name_brief_Minimize_Casualties,Minimize Casualties,伤亡最小化,尽量减少伤亡,改译,独立复核 R_M32,D013,伤亡用自然动宾表达。,伤亡用自然动宾表达。,base/localization/eng/objectives.yml,741,6213
+6102,objectives,id_objective_name_brief_Minimize_Losses,Minimize Losses,损失最小化,尽量减少战损,改译,独立复核 R_M32,D013,战损区别于人员伤亡。,战损区别于人员伤亡。,base/localization/eng/objectives.yml,742,6214
 6103,objectives,id_objective_name_brief_Minsk,Minsk,明斯克,明斯克,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,743,6215
 6104,objectives,id_objective_name_brief_Mishurin_Rog,Mishurin Rog,米苏林罗格,米苏林罗格,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,744,6216
 6105,objectives,id_objective_name_brief_Miskolc,Miskolc,米什科尔茨,米什科尔茨,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,745,6217
@@ -8240,16 +8240,16 @@ for a few more turns if you want to (optional).
 6281,objectives,id_objective_name_brief_Praga,Praga,布拉格,普拉加区,改译,独立复核 R_names,D014,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,921,6393
 6282,objectives,id_objective_name_brief_Praha,Praha,布拉格,布拉格,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,922,6394
 6283,objectives,id_objective_name_brief_Pre_ov,Prešov,普雷绍夫,普雷绍夫,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,923,6395
-6284,objectives,id_objective_name_brief_Preserve_Armor,Preserve Armor,保存装甲,保存装甲,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,924,6396
-6285,objectives,id_objective_name_brief_Preserve_Forces,Preserve Forces,保存力量,保存力量,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,925,6397
-6286,objectives,id_objective_name_brief_Preserve_German_Infantry,Preserve German Infantry,保存德国步兵,保存德国步兵,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,926,6398
-6287,objectives,id_objective_name_brief_Preserve__S_Cities,Preserve ČS Cities,保留捷克的城市,保护捷克斯洛伐克城市,改译,待独立复核,D014,ČS 为捷克斯洛伐克缩写，保留全称。,,base/localization/eng/objectives.yml,927,6399
-6288,objectives,id_objective_name_brief_Preserve_combat_capability,Preserve combat capability,保存战斗力,保存战斗力,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,928,6400
-6289,objectives,id_objective_name_brief_Preserve_infantry,Preserve infantry,保存步兵,保存步兵,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,929,6401
-6290,objectives,id_objective_name_brief_Prevent_Collapse,Prevent Collapse,避免陷落,避免陷落,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,930,6402
-6291,objectives,id_objective_name_brief_Prevent_Mass_Evavuations,Prevent Mass Evacuations,防止大规模疏散,防止大规模疏散,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,931,6403
+6284,objectives,id_objective_name_brief_Preserve_Armor,Preserve Armor,保存装甲,保全装甲部队,改译,独立复核 R_M32,D014,装甲指装甲部队，保全表达限制战损。,装甲指装甲部队，保全表达限制战损。,base/localization/eng/objectives.yml,924,6396
+6285,objectives,id_objective_name_brief_Preserve_Forces,Preserve Forces,保存力量,保全部队,改译,独立复核 R_M32,D014,保全部队对应 preserve forces。,保全部队对应 preserve forces。,base/localization/eng/objectives.yml,925,6397
+6286,objectives,id_objective_name_brief_Preserve_German_Infantry,Preserve German Infantry,保存德国步兵,保全德军步兵,改译,独立复核 R_M32,D014,保全德军步兵对应战损上限。,保全德军步兵对应战损上限。,base/localization/eng/objectives.yml,926,6398
+6287,objectives,id_objective_name_brief_Preserve__S_Cities,Preserve ČS Cities,保留捷克的城市,保护捷克斯洛伐克城市,改译,独立复核 R_M32,D014,ČS 为捷克斯洛伐克缩写，保留全称。,保护捷克斯洛伐克城市符合保全城市目标。,base/localization/eng/objectives.yml,927,6399
+6288,objectives,id_objective_name_brief_Preserve_combat_capability,Preserve combat capability,保存战斗力,保持战斗力,改译,独立复核 R_M32,D014,限制战损以保持战斗能力，使用自然动宾标签。,限制战损以保持战斗能力，使用自然动宾标签。,base/localization/eng/objectives.yml,928,6400
+6289,objectives,id_objective_name_brief_Preserve_infantry,Preserve infantry,保存步兵,保全步兵,改译,独立复核 R_M32,D014,保全步兵对应限制战损。,保全步兵对应限制战损。,base/localization/eng/objectives.yml,929,6401
+6290,objectives,id_objective_name_brief_Prevent_Collapse,Prevent Collapse,避免陷落,防止崩溃,改译,独立复核 R_M32,D014,collapse 指崩溃，陷落偏向地点。,collapse 指崩溃，陷落偏向地点。,base/localization/eng/objectives.yml,930,6402
+6291,objectives,id_objective_name_brief_Prevent_Mass_Evavuations,Prevent Mass Evacuations,防止大规模疏散,阻止大规模撤离,改译,独立复核 R_M32,D014,敦刻尔克 prisoners 条件，Evacuation 在战役里指军事撤离。,敦刻尔克 prisoners 条件，Evacuation 在战役里指军事撤离。,base/localization/eng/objectives.yml,931,6403
 6292,objectives,id_objective_name_brief_Priekule,Priekule,普列库莱,普列库莱,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,932,6404
-6293,objectives,id_objective_name_brief_Prisoners,Prisoners,战俘,战俘,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,933,6405
+6293,objectives,id_objective_name_brief_Prisoners,Prisoners,战俘,战俘,保留,独立复核 R_M32,D014,对照英文与原译，名称或目标含义对应。,战俘对应 prisoners，与全称一致。,base/localization/eng/objectives.yml,933,6405
 6294,objectives,id_objective_name_brief_Prokhorovka,Prokhorovka,普洛霍罗夫卡,普罗霍罗夫卡,改译,独立复核 R_M31_links,D014,对照已独立复核的 37 与 40 同一地名、7940 简报及 9156，目标名统一。,对照已独立复核的 37 与 40 同一地名、7940 简报及 9156，目标名统一。,base/localization/eng/objectives.yml,934,6406
 6295,objectives,id_objective_name_brief_Proletariy_Factory,Proletariy Factory,普罗列塔里工厂,普罗列塔里工厂,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,935,6407
 6296,objectives,id_objective_name_brief_Proskurov,Proskurov,普罗斯库罗夫,普罗斯库罗夫,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,936,6408
@@ -8268,12 +8268,12 @@ for a few more turns if you want to (optional).
 6309,objectives,id_objective_name_brief_Radom,Radom,拉多姆,拉多姆,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,949,6421
 6310,objectives,id_objective_name_brief_Radomysl,Radomysl,拉多梅什利,拉多梅什利,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,950,6422
 6311,objectives,id_objective_name_brief_Rahman_Track,Rahman Track,拉赫曼铁道,拉赫曼小道,改译,独立复核 R_names,D014,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,951,6423
-6312,objectives,id_objective_name_brief_Raid_Artyomovsk,Raid Artyomovsk,突袭阿尔乔莫夫斯克,突袭阿尔乔莫夫斯克,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,952,6424
-6313,objectives,id_objective_name_brief_Raid_Barvenkovo,Raid Barvenkovo,突袭巴尔文科沃,突袭巴尔文科沃,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,953,6425
-6314,objectives,id_objective_name_brief_Raid_Keren,Raid Keren,突袭克伦,突袭克伦,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,954,6426
-6315,objectives,id_objective_name_brief_Raid_Memel,Raid Memel,突袭梅梅尔,突袭梅梅尔,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,955,6427
-6316,objectives,id_objective_name_brief_Raid_Poltava,Raid Poltava,突袭波尔塔瓦,突袭波尔塔瓦,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,956,6428
-6317,objectives,id_objective_name_brief_Raid_Priluki,Raid Priluki,突袭普里卢基,突袭普里卢基,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,957,6429
+6312,objectives,id_objective_name_brief_Raid_Artyomovsk,Raid Artyomovsk,突袭阿尔乔莫夫斯克,突袭阿尔乔莫夫斯克,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,突袭及地名表达清楚。,base/localization/eng/objectives.yml,952,6424
+6313,objectives,id_objective_name_brief_Raid_Barvenkovo,Raid Barvenkovo,突袭巴尔文科沃,突袭巴尔文科沃,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,突袭及地名表达清楚。,base/localization/eng/objectives.yml,953,6425
+6314,objectives,id_objective_name_brief_Raid_Keren,Raid Keren,突袭克伦,突袭克伦,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,突袭及地名表达清楚。,base/localization/eng/objectives.yml,954,6426
+6315,objectives,id_objective_name_brief_Raid_Memel,Raid Memel,突袭梅梅尔,突袭梅梅尔,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,突袭及地名表达清楚。,base/localization/eng/objectives.yml,955,6427
+6316,objectives,id_objective_name_brief_Raid_Poltava,Raid Poltava,突袭波尔塔瓦,突袭波尔塔瓦,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,突袭及地名表达清楚。,base/localization/eng/objectives.yml,956,6428
+6317,objectives,id_objective_name_brief_Raid_Priluki,Raid Priluki,突袭普里卢基,突袭普里卢基,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,突袭及地名表达清楚。,base/localization/eng/objectives.yml,957,6429
 6318,objectives,id_objective_name_brief_Rail_Bridge,Rail Bridge,铁路桥,铁路桥,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,958,6430
 6319,objectives,id_objective_name_brief_Rail_Station,Rail Station,火车站,火车站,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,959,6431
 6320,objectives,id_objective_name_brief_Railhead,Railhead,铁路轨头,铁路终点,改译,独立复核 R_names,D014,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,960,6432
@@ -8282,12 +8282,12 @@ for a few more turns if you want to (optional).
 6323,objectives,id_objective_name_brief_Ras_el_Medauer,Ras el Medauer,拉斯梅道尔,拉斯梅道尔,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,963,6435
 6324,objectives,id_objective_name_brief_Ravenna,Ravenna,拉文纳,拉文纳,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,964,6436
 6325,objectives,id_objective_name_brief_Rawa_Ruska,Rawa Ruska,拉瓦-鲁斯卡,拉瓦-鲁斯卡,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,965,6437
-6326,objectives,id_objective_name_brief_Reach_Dnieper,Reach Dnieper,到达第聂伯河,到达第聂伯河,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,966,6438
-6327,objectives,id_objective_name_brief_Reach_Krivoy_Rog,Reach Krivoy Rog,抵达克里沃罗格,抵达克里沃罗格,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,967,6439
-6328,objectives,id_objective_name_brief_Reach_Lyon,Reach Lyon,抵达里昂,抵达里昂,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,968,6440
-6329,objectives,id_objective_name_brief_Reach_North_Sea,Reach North Sea,到达北海,到达北海,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,969,6441
+6326,objectives,id_objective_name_brief_Reach_Dnieper,Reach Dnieper,到达第聂伯河,到达第聂伯河,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,到达第聂伯河保留到达目标，与全文一致。,base/localization/eng/objectives.yml,966,6438
+6327,objectives,id_objective_name_brief_Reach_Krivoy_Rog,Reach Krivoy Rog,抵达克里沃罗格,抵达克里沃罗格,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,抵达及地名表达清楚。,base/localization/eng/objectives.yml,967,6439
+6328,objectives,id_objective_name_brief_Reach_Lyon,Reach Lyon,抵达里昂,抵达里昂,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,抵达里昂简洁明确。,base/localization/eng/objectives.yml,968,6440
+6329,objectives,id_objective_name_brief_Reach_North_Sea,Reach North Sea,到达北海,到达北海,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,到达北海表达抵达海岸方向。,base/localization/eng/objectives.yml,969,6441
 6330,objectives,id_objective_name_brief_Reach_the_Daugava,Daugava River,道加瓦河,道加瓦河,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,970,6442
-6331,objectives,id_objective_name_brief_Reach_the_Moselle,Reach the Moselle,到达摩泽尔河,到达摩泽尔河,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,971,6443
+6331,objectives,id_objective_name_brief_Reach_the_Moselle,Reach the Moselle,到达摩泽尔河,到达摩泽尔河,保留,独立复核 R_M33,D014,对照英文与原译，名称或目标含义对应。,到达摩泽尔河保留地理目标。,base/localization/eng/objectives.yml,971,6443
 6332,objectives,id_objective_name_brief_Recapture,Recapture,重新占领,重新占领,保留,独立复核 R_tut_goals,D014,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,base/localization/eng/objectives.yml,972,6444
 6333,objectives,id_objective_name_brief_Rechitsa,Rechitsa,雷奇察,雷奇察,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,973,6445
 6334,objectives,id_objective_name_brief_Red_October,Red October,红色十月,红色十月,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,974,6446
@@ -8300,7 +8300,7 @@ for a few more turns if you want to (optional).
 6341,objectives,id_objective_name_brief_Remagen_Bridge,Remagen Bridge,雷马根桥,雷马根桥,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,981,6453
 6342,objectives,id_objective_name_brief_Rennes_Airfields,Rennes Airfields,雷恩机场,雷恩机场,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,982,6454
 6343,objectives,id_objective_name_brief_Rennes_Depot,Rennes Depot,雷恩仓库,雷恩仓库,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,983,6455
-6344,objectives,id_objective_name_brief_Replacements_Crisis,Replacements Crisis,替补危机,替补危机,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,984,6456
+6344,objectives,id_objective_name_brief_Replacements_Crisis,Replacements Crisis,替补危机,补员危机,改译,独立复核 R_M32,D014,损失上限目标，Replacements 指补充兵员，缩短标签。,损失上限目标，Replacements 指补充兵员，缩短标签。,base/localization/eng/objectives.yml,984,6456
 6345,objectives,id_objective_name_brief_Rethimno_Airfield,Rethimno Airfield,罗希姆诺机场,罗希姆诺机场,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,985,6457
 6346,objectives,id_objective_name_brief_Rheinau,Rheinau,莱茵瑙,莱茵瑙,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,986,6458
 6347,objectives,id_objective_name_brief_Rheine,Rheine,赖讷,赖讷,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,987,6459
@@ -8332,12 +8332,12 @@ for a few more turns if you want to (optional).
 6373,objectives,id_objective_name_brief_Rostov,Rostov,罗斯托夫,罗斯托夫,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1013,6485
 6374,objectives,id_objective_name_brief_Rotterdam,Rotterdam,鹿特丹,鹿特丹,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1014,6486
 6375,objectives,id_objective_name_brief_Rouen,Rouen,鲁昂,鲁昂,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1015,6487
-6376,objectives,id_objective_name_brief_Rout_1st_Panzer_Army,Rout 1st Panzer Army,击溃第1装甲集团军,击溃第1装甲集团军,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1016,6488
-6377,objectives,id_objective_name_brief_Rout_1st_TC,Rout 1st TC,击溃第1坦克部队,击溃第1坦克军,改译,待独立复核,D015,TC 指坦克军，保留番号。,,base/localization/eng/objectives.yml,1017,6489
-6378,objectives,id_objective_name_brief_Rout_2nd_MC,Rout 2nd MC,击溃第2机械化军团,击溃第2机械化军,改译,待独立复核,D015,MC 指机械化军，保留番号。,,base/localization/eng/objectives.yml,1018,6490
-6379,objectives,id_objective_name_brief_Rout_Army_Group_Center,Rout Army Group Center,击溃中央集团军群,击溃中央集团军群,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1019,6491
-6380,objectives,id_objective_name_brief_Rout_Orel_Salient,Rout Orel Salient,击溃奥廖尔突出部,击溃奥廖尔突出部,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1020,6492
-6381,objectives,id_objective_name_brief_Rout_the_Invasion_Force,Rout the Invasion Force,击溃入侵部队,击溃入侵部队,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1021,6493
+6376,objectives,id_objective_name_brief_Rout_1st_Panzer_Army,Rout 1st Panzer Army,击溃第1装甲集团军,击溃第1装甲集团军,保留,独立复核 R_M32,D015,对照英文与原译，名称或目标含义对应。,击溃第1装甲集团军与全称一致。,base/localization/eng/objectives.yml,1016,6488
+6377,objectives,id_objective_name_brief_Rout_1st_TC,Rout 1st TC,击溃第1坦克部队,击溃第1坦克军,改译,独立复核 R_M32,D015,TC 指坦克军，保留番号。,坦克军对应 TC。,base/localization/eng/objectives.yml,1017,6489
+6378,objectives,id_objective_name_brief_Rout_2nd_MC,Rout 2nd MC,击溃第2机械化军团,击溃第2机械化军,改译,独立复核 R_M32,D015,MC 指机械化军，保留番号。,机械化军对应 MC。,base/localization/eng/objectives.yml,1018,6490
+6379,objectives,id_objective_name_brief_Rout_Army_Group_Center,Rout Army Group Center,击溃中央集团军群,击溃中央集团军群,保留,独立复核 R_M32,D015,对照英文与原译，名称或目标含义对应。,中央集团军群称谓清楚，与全称一致。,base/localization/eng/objectives.yml,1019,6491
+6380,objectives,id_objective_name_brief_Rout_Orel_Salient,Rout Orel Salient,击溃奥廖尔突出部,击溃奥廖尔突出部敌军,改译,独立复核 R_M32,D015,保留 Rout 的击溃含义，突出部是地点而非可击溃对象。,保留 Rout 的击溃含义，突出部是地点而非可击溃对象。,base/localization/eng/objectives.yml,1020,6492
+6381,objectives,id_objective_name_brief_Rout_the_Invasion_Force,Rout the Invasion Force,击溃入侵部队,击溃入侵部队,保留,独立复核 R_M32,D015,对照英文与原译，名称或目标含义对应。,击溃入侵部队对应标题。,base/localization/eng/objectives.yml,1021,6493
 6382,objectives,id_objective_name_brief_Route_6,Route 6,6号公路,6号公路,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1022,6494
 6383,objectives,id_objective_name_brief_Route_76,Route 76,76号公路,76号公路,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1023,6495
 6384,objectives,id_objective_name_brief_Ruhr,Ruhr,鲁尔,鲁尔,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1024,6496
@@ -8368,8 +8368,8 @@ for a few more turns if you want to (optional).
 6409,objectives,id_objective_name_brief_Saunnu,Saunnu,绍努,绍努,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1049,6521
 6410,objectives,id_objective_name_brief_Saur_minus_Mogila,Saur-Mogila,索尔-莫吉拉,索尔-莫吉拉,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1050,6522
 6411,objectives,id_objective_name_brief_Save_G_dot__Stemmermann,Save G. Stemmermann,营救施特默尔曼集群,解救施特默尔曼集群,改译,独立复核 R_names,D015,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,1051,6523
-6412,objectives,id_objective_name_brief_Save_Hungarians,Save Hungarians,营救匈牙利军,营救匈牙利军,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1052,6524
-6413,objectives,id_objective_name_brief_Save_Italia_exclamation_,Save Italia!,拯救意大利！,拯救意大利！,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1053,6525
+6412,objectives,id_objective_name_brief_Save_Hungarians,Save Hungarians,营救匈牙利军,保全匈牙利军,改译,独立复核 R_M32,D015,loss_max_step 为匈牙利步兵损失上限，保全更准确对应 Save，联查 9012。,loss_max_step 为匈牙利步兵损失上限，保全更准确对应 Save，联查 9012。,base/localization/eng/objectives.yml,1052,6524
+6413,objectives,id_objective_name_brief_Save_Italia_exclamation_,Save Italia!,拯救意大利！,拯救意大利！,保留,独立复核 R_M32,D015,对照英文与原译，名称或目标含义对应。,拯救意大利保留感叹语气。,base/localization/eng/objectives.yml,1053,6525
 6414,objectives,id_objective_name_brief_Saverne_Gap,Saverne Gap,萨维尔纳隘口,萨维尔纳隘口,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1054,6526
 6415,objectives,id_objective_name_brief_Savona,Savona,萨沃纳,萨沃纳,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1055,6527
 6416,objectives,id_objective_name_brief_Sbeitla,Sbeitla,斯贝特拉,斯贝特拉,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1056,6528
@@ -8379,13 +8379,13 @@ for a few more turns if you want to (optional).
 6420,objectives,id_objective_name_brief_Schl_sselburg,Schlüsselburg,什利谢利堡,什利谢利堡,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1060,6532
 6421,objectives,id_objective_name_brief_Schweinfurt,Schweinfurt,施韦因富特,施韦因富特,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1061,6533
 6422,objectives,id_objective_name_brief_Secure_Crossing,Secure Crossing,安全穿越,控制渡口,改译,独立复核 R_names,D015,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,1062,6534
-6423,objectives,id_objective_name_brief_Secure_the_Don_I,Secure the Don I,守卫顿河I,守卫顿河I,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1063,6535
-6424,objectives,id_objective_name_brief_Secure_the_Don_II,Secure the Don II,守卫顿河II,守卫顿河II,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1064,6536
-6425,objectives,id_objective_name_brief_Secure_the_Don_III,Secure the Don III,守卫顿河III,守卫顿河III,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1065,6537
+6423,objectives,id_objective_name_brief_Secure_the_Don_I,Secure the Don I,守卫顿河I,确保顿河控制权 I,改译,独立复核 R_M33,D015,Secure 表示确保控制，改为确保顿河控制权并保留序号。,Secure 表示确保控制，改为确保顿河控制权并保留序号。,base/localization/eng/objectives.yml,1063,6535
+6424,objectives,id_objective_name_brief_Secure_the_Don_II,Secure the Don II,守卫顿河II,确保顿河控制权 II,改译,独立复核 R_M33,D015,与第一项目标统一，保留第二项序号。,与第一项目标统一，保留第二项序号。,base/localization/eng/objectives.yml,1064,6536
+6425,objectives,id_objective_name_brief_Secure_the_Don_III,Secure the Don III,守卫顿河III,确保顿河控制权 III,改译,独立复核 R_M33,D015,与前两项目标统一，保留第三项序号。,与前两项目标统一，保留第三项序号。,base/localization/eng/objectives.yml,1065,6537
 6426,objectives,id_objective_name_brief_Secure_the_Flank,Secure the Flank,保护侧翼,保护侧翼,保留,独立复核 R_tut_goals,D015,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,base/localization/eng/objectives.yml,1066,6538
 6427,objectives,id_objective_name_brief_Sedan_Crossing,Sedan Crossing,色当渡口,色当渡口,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1067,6539
 6428,objectives,id_objective_name_brief_Segezha,Segezha,谢格扎,谢格扎,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1068,6540
-6429,objectives,id_objective_name_brief_Seize_Allied_Equipment,Seize Allied Equipment,夺取盟军装备,夺取盟军装备,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1069,6541
+6429,objectives,id_objective_name_brief_Seize_Allied_Equipment,Seize Allied Equipment,夺取盟军装备,夺取盟军装备,保留,独立复核 R_M33,D015,对照英文与原译，名称或目标含义对应。,夺取盟军装备准确表达夺取对象。,base/localization/eng/objectives.yml,1069,6541
 6430,objectives,id_objective_name_brief_Sens,Sens,桑斯,桑斯,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1070,6542
 6431,objectives,id_objective_name_brief_Serafimovich,Serafimovich,塞拉菲莫维奇,塞拉菲莫维奇,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1071,6543
 6432,objectives,id_objective_name_brief_Servia_Pass,Servia Pass,塞尔维亚关口,塞尔维亚关口,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1072,6544
@@ -8611,7 +8611,7 @@ for a few more turns if you want to (optional).
 6652,objectives,id_objective_name_brief_Volga_Crossing,Volga Crossing,伏尔加河渡口,伏尔加河渡口,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1292,6764
 6653,objectives,id_objective_name_brief_Volga_Ferry,Volga Ferry,伏尔加河渡口,伏尔加河渡口,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1293,6765
 6654,objectives,id_objective_name_brief_Volga_Positions,Volga Positions,伏尔加河阵地,伏尔加河阵地,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1294,6766
-6655,objectives,id_objective_name_brief_Volga_Raid,Volga Raid,伏尔加河突袭,伏尔加河突袭,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1295,6767
+6655,objectives,id_objective_name_brief_Volga_Raid,Volga Raid,伏尔加河突袭,伏尔加河突袭,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,伏尔加河突袭符合行动名结构。,base/localization/eng/objectives.yml,1295,6767
 6656,objectives,id_objective_name_brief_Volga_minus_Don_Canal,Volga-Don Canal,伏尔加-顿河运河,伏尔加-顿河运河,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1296,6768
 6657,objectives,id_objective_name_brief_Volkhov,Volkhov,沃尔霍夫,沃尔霍夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1297,6769
 6658,objectives,id_objective_name_brief_Volokolamsk,Volokolamsk,沃洛科拉姆斯克,沃洛科拉姆斯克,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1298,6770
@@ -8637,8 +8637,8 @@ for a few more turns if you want to (optional).
 6678,objectives,id_objective_name_brief_Wiltz,Wiltz,维尔茨,维尔茨,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1318,6790
 6679,objectives,id_objective_name_brief_Wingen_minus_sur_minus_Moder,Wingen-sur-Moder,莫代尔河畔温根,莫代尔河畔温根,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1319,6791
 6680,objectives,id_objective_name_brief_Winnfield,Winnfield,温菲尔德,温菲尔德,保留,独立复核 R_tut_goals,D016,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,base/localization/eng/objectives.yml,1320,6792
-6681,objectives,id_objective_name_brief_Wipe_Out_370_dot__ID,Wipe Out 370. ID,消灭第370步兵师,消灭第370步兵师,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1321,6793
-6682,objectives,id_objective_name_brief_Wipe_Out_98_dot__ID,Wipe Out 98. ID,消灭第98步兵师,消灭第98步兵师,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1322,6794
+6681,objectives,id_objective_name_brief_Wipe_Out_370_dot__ID,Wipe Out 370. ID,消灭第370步兵师,消灭第370步兵师,保留,独立复核 R_M32,D016,对照英文与原译，名称或目标含义对应。,ID 为步兵师，消灭表达完整。,base/localization/eng/objectives.yml,1321,6793
+6682,objectives,id_objective_name_brief_Wipe_Out_98_dot__ID,Wipe Out 98. ID,消灭第98步兵师,消灭第98步兵师,保留,独立复核 R_M32,D016,对照英文与原译，名称或目标含义对应。,ID 为步兵师，消灭表达完整。,base/localization/eng/objectives.yml,1322,6794
 6683,objectives,id_objective_name_brief_Wismar,Wismar,维斯马,维斯马,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1323,6795
 6684,objectives,id_objective_name_brief_Wittenberg,Wittenberg,维滕贝格,维滕贝格,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1324,6796
 6685,objectives,id_objective_name_brief_Woensdrecht,Woensdrecht,翁斯德雷赫特,翁斯德雷赫特,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1325,6797
@@ -8686,15 +8686,15 @@ for a few more turns if you want to (optional).
 6727,objectives,id_objective_name_full_Bolkhov,Bolkhov,博尔霍夫,博尔霍夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1367,6839
 6728,objectives,id_objective_name_full_Botosani,Botosani,博托沙尼,博托沙尼,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1368,6840
 6729,objectives,id_objective_name_full_Boulogne,Boulogne,布洛涅,布洛涅,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1369,6841
-6730,objectives,id_objective_name_full_Breach_Gustav_Line,Breach Gustav Line,突破古斯塔夫防线,突破古斯塔夫防线,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1370,6842
-6731,objectives,id_objective_name_full_Bridgehead_Breakout,Bridgehead Breakout,桥头堡突围,桥头堡突围,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1371,6843
+6730,objectives,id_objective_name_full_Breach_Gustav_Line,Breach Gustav Line,突破古斯塔夫防线,突破古斯塔夫防线,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,突破防线，与简短目标译名一致。,base/localization/eng/objectives.yml,1370,6842
+6731,objectives,id_objective_name_full_Bridgehead_Breakout,Bridgehead Breakout,桥头堡突围,桥头堡突围,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,桥头堡突围，与简短目标译名一致。,base/localization/eng/objectives.yml,1371,6843
 6732,objectives,id_objective_name_full_Casablanca,Casablanca,卡萨布兰卡,卡萨布兰卡,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1372,6844
 6733,objectives,id_objective_name_full_Chernovtsi,Chernovtsi,切尔诺夫策,切尔诺夫策,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1373,6845
 6734,objectives,id_objective_name_full_Col_des_Roches,Col des Roches,罗切斯山口,罗切斯山口,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1374,6846
-6735,objectives,id_objective_name_full_Cut_the_Contentin,Cut the Contentin,切断科唐坦半岛,切断科唐坦半岛,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1375,6847
-6736,objectives,id_objective_name_full_Cut_the_main_supply_route_to_the_Gustav_Line,Cut the main supply route to the Gustav Line,切断古斯塔夫防线的主要供给线,切断古斯塔夫防线的主要供给线,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1376,6848
-6737,objectives,id_objective_name_full_Defeat_SS__Totenkopf_,Defeat SS ‘Totenkopf’,击败党卫军第3师“骷髅”,击败党卫军第3师“骷髅”,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1378,6849
-6738,objectives,id_objective_name_full_Delay_arrival_of_1_dot__FjD,Delay arrival of 1. FjD,推迟第1空降师的到来,推迟第1空降师的到来,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1379,6850
+6735,objectives,id_objective_name_full_Cut_the_Contentin,Cut the Contentin,切断科唐坦半岛,切断科唐坦半岛通道,改译,独立复核 R_M33,D016,目标是切断半岛的连接通道，补足 Cut 的对象，未添加新条件。,目标是切断半岛的连接通道，补足 Cut 的对象，未添加新条件。,base/localization/eng/objectives.yml,1375,6847
+6736,objectives,id_objective_name_full_Cut_the_main_supply_route_to_the_Gustav_Line,Cut the main supply route to the Gustav Line,切断古斯塔夫防线的主要供给线,切断通往古斯塔夫防线的主要补给线,改译,独立复核 R_M33,D016,统一补给线术语，保留主要及防线归属。,统一补给线术语，保留主要及防线归属。,base/localization/eng/objectives.yml,1376,6848
+6737,objectives,id_objective_name_full_Defeat_SS__Totenkopf_,Defeat SS ‘Totenkopf’,击败党卫军第3师“骷髅”,击败党卫军第3“骷髅”师,改译,独立复核 R_M32,D016,与同目标简名 5643 及里程碑 9140 对齐。,与同目标简名 5643 及里程碑 9140 对齐。,base/localization/eng/objectives.yml,1378,6849
+6738,objectives,id_objective_name_full_Delay_arrival_of_1_dot__FjD,Delay arrival of 1. FjD,推迟第1空降师的到来,延缓第1空降师抵达,改译,独立复核 R_M33,D016,保留延迟到达的目标，不把它写成消灭部队。,保留延迟到达的目标，不把它写成消灭部队。,base/localization/eng/objectives.yml,1379,6850
 6739,objectives,id_objective_name_full_Demidov,Demidov,德米多夫,德米多夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1380,6851
 6740,objectives,id_objective_name_full_Dijon,Dijon,第戎,第戎,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1381,6852
 6741,objectives,id_objective_name_full_Dubno,Dubno,杜布诺,杜布诺,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1382,6853
@@ -8712,7 +8712,7 @@ for a few more turns if you want to (optional).
 6753,objectives,id_objective_name_full_Lepel,Lepel,列佩利,列佩利,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1396,6865
 6754,objectives,id_objective_name_full_Lepetikha,Lepetikha,莱佩蒂哈,莱佩蒂哈,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1397,6866
 6755,objectives,id_objective_name_full_Lida,Lida,利达,利达,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1398,6867
-6756,objectives,id_objective_name_full_Link_up_with_minor_landing_forces,Link up with minor landing forces,与登陆力量取得联系,与小股登陆部队会合,改译,待独立复核,D016,补出 minor 并译出 link up。,,base/localization/eng/objectives.yml,1399,6868
+6756,objectives,id_objective_name_full_Link_up_with_minor_landing_forces,Link up with minor landing forces,与登陆力量取得联系,与小股登陆部队会合,改译,独立复核 R_M33,D016,补出 minor 并译出 link up。,与小股登陆部队会合准确表达接合目标。,base/localization/eng/objectives.yml,1399,6868
 6757,objectives,id_objective_name_full_Lisichansk,Lisichansk,利西昌斯克,利西昌斯克,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1401,6869
 6758,objectives,id_objective_name_full_Luzern,Luzern,卢塞恩,卢塞恩,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1402,6870
 6759,objectives,id_objective_name_full_Lwow,Lwow,利沃夫,利沃夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1403,6871
@@ -8742,25 +8742,25 @@ for a few more turns if you want to (optional).
 6783,objectives,id_objective_name_full_Port_of_Syracuse,Port of Syracuse,锡拉丘兹港,叙拉古港,改译,待独立复核,D016,与地图 Siracusa 译名统一。,,base/localization/eng/objectives.yml,1427,6895
 6784,objectives,id_objective_name_full_Port_of_Trapani,Port of Trapani,特拉帕尼港,特拉帕尼港,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1428,6896
 6785,objectives,id_objective_name_full_Prise_de_Koufra,Prise de Koufra,占领库夫拉,占领库夫拉,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1429,6897
-6786,objectives,id_objective_name_full_Prisoners,Prisoners,战俘,战俘,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1430,6898
+6786,objectives,id_objective_name_full_Prisoners,Prisoners,战俘,战俘,保留,独立复核 R_M32,D016,对照英文与原译，名称或目标含义对应。,与简名统一战俘。,base/localization/eng/objectives.yml,1430,6898
 6787,objectives,id_objective_name_full_Proskurov,Proskurov,普罗斯库罗夫,普罗斯库罗夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1431,6899
 6788,objectives,id_objective_name_full_Proskurow,Proskurow,普罗斯库洛夫,普罗斯库洛夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1432,6900
-6789,objectives,id_objective_name_full_Raid_Artyomovsk,Raid Artyomovsk,突袭阿尔乔莫夫斯克,突袭阿尔乔莫夫斯克,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1433,6901
-6790,objectives,id_objective_name_full_Raid_Barvenkovo,Raid Barvenkovo,突袭巴尔文科沃,突袭巴尔文科沃,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1434,6902
-6791,objectives,id_objective_name_full_Reach_Dnieper,Reach Dnieper,到达第聂伯河,到达第聂伯河,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1435,6903
+6789,objectives,id_objective_name_full_Raid_Artyomovsk,Raid Artyomovsk,突袭阿尔乔莫夫斯克,突袭阿尔乔莫夫斯克,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,突袭地名与简短目标一致。,base/localization/eng/objectives.yml,1433,6901
+6790,objectives,id_objective_name_full_Raid_Barvenkovo,Raid Barvenkovo,突袭巴尔文科沃,突袭巴尔文科沃,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,突袭地名与简短目标一致。,base/localization/eng/objectives.yml,1434,6902
+6791,objectives,id_objective_name_full_Reach_Dnieper,Reach Dnieper,到达第聂伯河,到达第聂伯河,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,到达第聂伯河与简短目标一致。,base/localization/eng/objectives.yml,1435,6903
 6792,objectives,id_objective_name_full_Rheine,Rheine,赖讷,赖讷,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1436,6904
 6793,objectives,id_objective_name_full_Riga,Riga,里加,里加,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1437,6905
 6794,objectives,id_objective_name_full_Rimini,Rimini,里米尼,里米尼,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1438,6906
 6795,objectives,id_objective_name_full_Road_to_Kiev,Road to Kiev,通往基辅之路,通往基辅之路,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1439,6907
 6796,objectives,id_objective_name_full_Rome_minus_Pescara_Road,Rome-Pescara Road,罗马——佩斯卡拉公路,罗马——佩斯卡拉公路,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1440,6908
 6797,objectives,id_objective_name_full_Roslavl_Bridgehead,Roslavl Bridgehead,罗斯拉夫桥头堡,罗斯拉夫桥头堡,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1441,6909
-6798,objectives,id_objective_name_full_Rout_1st_Panzer_Army,Rout 1st Panzer Army,击溃第1装甲集团军,击溃第1装甲集团军,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1442,6910
-6799,objectives,id_objective_name_full_Rout_Army_Group_Center,Rout Army Group Center,击溃中央集团军群,击溃中央集团军群,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1443,6911
+6798,objectives,id_objective_name_full_Rout_1st_Panzer_Army,Rout 1st Panzer Army,击溃第1装甲集团军,击溃第1装甲集团军,保留,独立复核 R_M32,D016,对照英文与原译，名称或目标含义对应。,与简名统一第1装甲集团军。,base/localization/eng/objectives.yml,1442,6910
+6799,objectives,id_objective_name_full_Rout_Army_Group_Center,Rout Army Group Center,击溃中央集团军群,击溃中央集团军群,保留,独立复核 R_M32,D016,对照英文与原译，名称或目标含义对应。,与简名统一中央集团军群。,base/localization/eng/objectives.yml,1443,6911
 6800,objectives,id_objective_name_full_Rush_up_the_Coast,Rush up the Coast,沿岸前进,沿岸前进,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1444,6912
 6801,objectives,id_objective_name_full_Safi,Safi,萨菲,萨菲,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1445,6913
 6802,objectives,id_objective_name_full_Saur_minus_Mogila,Saur-Mogila,索尔-莫吉拉,索尔-莫吉拉,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1446,6914
-6803,objectives,id_objective_name_full_Secure_left_flank,Secure left flank,保护左翼,保护左翼,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1447,6915
-6804,objectives,id_objective_name_full_Secure_right_flank,Secure right flank,保护右翼,保护右翼,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1448,6916
+6803,objectives,id_objective_name_full_Secure_left_flank,Secure left flank,保护左翼,保护左翼,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,保护左翼表达确保左翼安全。,base/localization/eng/objectives.yml,1447,6915
+6804,objectives,id_objective_name_full_Secure_right_flank,Secure right flank,保护右翼,保护右翼,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,保护右翼表达确保右翼安全。,base/localization/eng/objectives.yml,1448,6916
 6805,objectives,id_objective_name_full_Smolensk,Smolensk,斯摩棱斯克,斯摩棱斯克,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1449,6917
 6806,objectives,id_objective_name_full_Stalino,Stalino,斯大林诺,斯大林诺,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1450,6918
 6807,objectives,id_objective_name_full_Starokonstantinov,Starokonstantinov,旧康斯坦丁诺夫,旧康斯坦丁诺夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1451,6919
@@ -8769,10 +8769,10 @@ for a few more turns if you want to (optional).
 6810,objectives,id_objective_name_full_Tarnopol,Tarnopol,塔诺波尔,塔诺波尔,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1454,6922
 6811,objectives,id_objective_name_full_The_road_to_Germany,The road to Germany,通往德国之路,通往德国之路,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1455,6923
 6812,objectives,id_objective_name_full_Threaten_Kursk,Threaten Kursk,威胁库尔斯克,威胁库尔斯克,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1456,6924
-6813,objectives,id_objective_name_full_Towards_a_link_minus_up,Towards a link-up,前往会合,前往会合,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1457,6925
+6813,objectives,id_objective_name_full_Towards_a_link_minus_up,Towards a link-up,前往会合,前往会合,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,前往会合表达朝会合方向移动。,base/localization/eng/objectives.yml,1457,6925
 6814,objectives,id_objective_name_full_Troyes,Troyes,特鲁瓦,特鲁瓦,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1458,6926
 6815,objectives,id_objective_name_full_Uman,Uman,乌曼,乌曼,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1459,6927
-6816,objectives,id_objective_name_full_Vital_supply_hub,Vital supply hub,重要补给中枢,重要补给枢纽,改译,待独立复核,D016,统一术语表中 supply hub 译名。,,base/localization/eng/objectives.yml,1460,6928
+6816,objectives,id_objective_name_full_Vital_supply_hub,Vital supply hub,重要补给中枢,重要补给枢纽,改译,独立复核 R_M33,D016,统一术语表中 supply hub 译名。,补给枢纽符合术语表，重要保留原文强调。,base/localization/eng/objectives.yml,1460,6928
 6817,objectives,id_objective_name_full_Vitebsk_Outskirts,Vitebsk Outskirts,维捷布斯克郊区,维捷布斯克郊区,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1461,6929
 6818,objectives,id_objective_name_full_Zhitomir,Zhitomir,日托米尔,日托米尔,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1462,6930
 6819,reminders,id_reminder_dialog_title,End Turn Reminder,结束回合提醒,结束回合提醒,保留,独立复核 R_reminders,C12,联查回合与会议提醒、对应按钮和教程，核对触发条件、警告与不再提示选项。,联查回合与会议提醒、对应按钮和教程，核对触发条件、警告与不再提示选项。,base/localization/eng/reminders.yml,1,7089
@@ -12386,13 +12386,13 @@ primary focus and its loss is likely to cause the enemy defense to collapse.
 However, you should consider the gap between the two rivers as a possible secondary 
 thrust. You can expect reinforcements once the Southwestern Front takes Zaporozhye 
 to the north.
-",在莫洛奇纳河与德军初次交战后，我们发现敌军有大量增援部队和一道准备充分的防线。梅利托波尔依然是我们进攻的主要焦点，一旦它失守，敌军的防线很可能也会跟着崩溃。不过，你应该考虑将两河间的缺口作为可能的次要进攻方向。西南方面军拿下北边的扎波罗热后，预计你就能获得增援。,"在莫洛奇纳河与德军初次交战后，
-我们发现敌军有大量增援部队和一道准备充分的防线。
-梅利托波尔依然是我们进攻的主要焦点，
-一旦它失守，敌军的防线很可能也会跟着崩溃。不过，
-你应该考虑将两河间的缺口作为可能的次要进攻方向。
-西南方面军拿下北边的扎波罗热后，预计你就能获得增援。
-",改译,待独立复核,G006,对照战况和任务条件，统一术语并保留末尾换行。,,base/localization/eng/scenarios_kursk.yml,54,3007
+",在莫洛奇纳河与德军初次交战后，我们发现敌军有大量增援部队和一道准备充分的防线。梅利托波尔依然是我们进攻的主要焦点，一旦它失守，敌军的防线很可能也会跟着崩溃。不过，你应该考虑将两河间的缺口作为可能的次要进攻方向。西南方面军拿下北边的扎波罗热后，预计你就能获得增援。,"我们在莫洛奇纳河与德军初次交战时发现，
+敌军已得到大量增援，并构筑了准备充分的防线。
+梅利托波尔仍是主要进攻目标，一旦失守，敌军防御很可能随之崩溃。
+不过，也应考虑从两条河流之间的缺口
+发动次要方向的攻势。西南方面军攻占北面的扎波罗热后，
+你可望得到增援。
+",改译,独立复核 R_V110_briefings,G006,主代理逐句联查：核对梅利托波尔主目标、两河缺口的可选次攻及北面攻占后增援条件。,主代理逐句联查：核对梅利托波尔主目标、两河缺口的可选次攻及北面攻占后增援条件。,base/localization/eng/scenarios_kursk.yml,54,3007
 7833,scenarios_kursk,id_situation_s_melitopol_c_kursk_p_base,"Since mid-August, the South Front has enjoyed an unexpectedly rapid succession of 
 victories in its section of the offensive aimed to liberate the Donbass. Tolbukhin’s 
 tanks and Cavalry Mechanized Group have crushed every attempt by the retreating 
@@ -12409,12 +12409,12 @@ initial positions, they may find the next attempt to be more challenging.
 your mobile forces in for exploitation. Try to reach Yelnya and achieve a bridgehead across the Desna 
 River with this southern push. Begin the second stage of the operation in the north 
 once you are reinforced there.
-",你当前最要紧的目标是突破斯帕斯-杰缅斯克一带。德军已为这一仗准备了18个月，务必抓住一切成功的机会将你的机动部队调至此处，以便调用。尝试在此次南部推进中抵达叶尔尼亚，并在杰斯纳河上建立一座桥头堡。在北部得到增援会后，立刻开始行动的第二阶段。,"你当前的目标是在斯帕斯—杰缅斯克突破。
-德军已准备了18个月，要抓住一切战果，
-让机动部队投入扩大战果。争取在南线推进中抵达叶尔尼亚，
+",你当前最要紧的目标是突破斯帕斯-杰缅斯克一带。德军已为这一仗准备了18个月，务必抓住一切成功的机会将你的机动部队调至此处，以便调用。尝试在此次南部推进中抵达叶尔尼亚，并在杰斯纳河上建立一座桥头堡。在北部得到增援会后，立刻开始行动的第二阶段。,"你眼下的目标是在斯帕斯-杰缅斯克打开突破口。
+德军已有 18 个月时间准备防御，务必利用所取得的一切战果，
+投入机动部队扩大战果。争取从南线推进至叶尔尼亚，
 并在杰斯纳河对岸建立桥头堡。
-北线得到增援后，开始行动第二阶段。
-",改译,待独立复核,G006,对照战况和任务条件，统一术语并保留末尾换行。,,base/localization/eng/scenarios_kursk.yml,67,2935
+待北线得到增援后，再开始行动第二阶段。
+",改译,独立复核 R_V110_briefings,G006,主代理逐句联查：按实际目标 6486、6692 对齐地名；明确18个月准备、南线桥头堡及北线增援后条件。,主代理逐句联查：按实际目标 6486、6692 对齐地名；明确18个月准备、南线桥头堡及北线增援后条件。,base/localization/eng/scenarios_kursk.yml,67,2935
 7835,scenarios_kursk,id_situation_s_early_smolensk_c_kursk_p_base,"The salient around Smolensk and the towns east of it remains a palpable threat to 
 Moscow even after the German retreat from Rzhev and Vyazma earlier this year. With 
 the Red Army retaking the strategic initiative and mounting successes across July 
@@ -12431,12 +12431,12 @@ breakthrough. Try to cut the railway between Smolensk and Roslavl, and follow up
 with pincer maneuvers towards both of the cities. The Kalinin Front has been 
 receiving significant reinforcements, and should now be able to break down the 
 defenses north of Smolensk, and meet your mobile troops advancing from the south. 
-",叶尔尼亚的德军阵地相对薄弱，是突破的理想位置。尝试切断斯摩棱斯克和罗斯拉夫之间的铁路，随后将这两座城市都包夹起来。加里宁方面军已得到大量增援，现在应该能够击溃斯摩棱斯克以北的防线，与你从南部推进过来的机动部队会合。,"叶尔尼亚的德军阵地相对薄弱，是突破的理想位置。
-尝试切断斯摩棱斯克和罗斯拉夫之间的铁路，
-随后将这两座城市都包夹起来。卡里宁方面军已得到大量增援，
-现在应该能够击溃斯摩棱斯克以北的防线，
-与你从南部推进过来的机动部队会合。
-",改译,待独立复核,G006,对照战况和任务条件，统一术语并保留末尾换行。,,base/localization/eng/scenarios_kursk.yml,79,3056
+",叶尔尼亚的德军阵地相对薄弱，是突破的理想位置。尝试切断斯摩棱斯克和罗斯拉夫之间的铁路，随后将这两座城市都包夹起来。加里宁方面军已得到大量增援，现在应该能够击溃斯摩棱斯克以北的防线，与你从南部推进过来的机动部队会合。,"叶尔尼亚的德军阵地相对薄弱，是突破的绝佳位置。
+争取切断斯摩棱斯克与罗斯拉夫之间的铁路，随后向两座城市
+分别实施钳形突击。卡里宁方面军一直在获得大量增援，
+现在应能攻破斯摩棱斯克以北的防线，
+并与从南面推进的机动部队会合。
+",改译,独立复核 R_V110_briefings,G006,主代理逐句联查：核对切铁路、两个城市及南北部队会合的先后关系。,主代理逐句联查：核对切铁路、两个城市及南北部队会合的先后关系。,base/localization/eng/scenarios_kursk.yml,79,3056
 7837,scenarios_kursk,id_situation_s_smolensk1943_c_kursk_p_base,"Because of its relative weakness, the West Front has not been able to turn its 
 heroic victories at Yelnya and Spas-Demensk into a triumph. The tempo of the 
 offensive has been sluggish, with Roslavl remaining in enemy hands, and the 
@@ -12541,12 +12541,12 @@ Dnieper. This makes speed an essential component for success, and cities along t
 river, an obvious objective. Reach Kiev, Dnepropetrovsk, Kremenchug, and Zaporozhye. 
 The latter two are of critical logistical importance, and you can expect the enemy 
 to put significant effort into protecting them. 
-",德军已彻底陷入被动局面，他们明显计划逃往第聂伯河。因此，速度将成为制胜的关键，而沿河的城市明显就是我们接下来的目标。抵达基辅、第聂伯罗彼得罗夫斯克、克勒曼楚还有扎波罗热。后两者的后勤价值极大，预计敌军会付出巨大努力保卫。,"德军已彻底陷入被动局面，他们明显计划逃往第聂伯河。
-因此，速度将成为制胜的关键，
-而沿河的城市明显就是我们接下来的目标。
-抵达基辅、第聂伯罗彼得罗夫斯克、克勒曼楚还有扎波罗热。
-后两者的后勤价值极大，预计敌军会付出巨大努力保卫。
-",改译,待独立复核,G006,对照战况和任务条件，统一术语并保留末尾换行。,,base/localization/eng/scenarios_kursk.yml,139,2930
+",德军已彻底陷入被动局面，他们明显计划逃往第聂伯河。因此，速度将成为制胜的关键，而沿河的城市明显就是我们接下来的目标。抵达基辅、第聂伯罗彼得罗夫斯克、克勒曼楚还有扎波罗热。后两者的后勤价值极大，预计敌军会付出巨大努力保卫。,"德军已陷入明显的被动局面，似乎打算撤往第聂伯河。
+因此行动速度是成功的关键，沿河各城显然是我们接下来的目标。
+抵达基辅、第聂伯罗彼得罗夫斯克、克勒曼楚和扎波罗热。
+后两座城市对后勤至关重要，
+预计敌军会投入大量兵力保卫它们。
+",改译,独立复核 R_V110_briefings,G006,主代理逐句联查：保留 apparent 的推测，明确最后两城为重要后勤目标，不增添回合限制。,主代理逐句联查：保留 apparent 的推测，明确最后两城为重要后勤目标，不增添回合限制。,base/localization/eng/scenarios_kursk.yml,139,2930
 7847,scenarios_kursk,id_situation_s_dnieper_c_kursk_p_base,"The rising offensive momentum of the Red Army, which has shredded enemy defenses at 
 Orel, Kharkov, and Stalino,  coincides with the German decision to retreat to a 
 potentially more tenable line on the right bank of the Dnieper. This means a race 
@@ -12627,12 +12627,12 @@ the bridgehead east of Kremenchug and dash to Krivoy Rog. Its loss will help sha
 enemy defenses in the area, and help you clear the remaining part of Dnepropetrovsk. 
 As a secondary concern, expand the bridgehead at Cherkassy and liberate the city, if 
 possible.
-",我们的计划是持续将德军往西赶。主要目标是突破克勒曼楚以东的桥头堡，冲向克里沃罗格，拿下这个地方有助于粉碎敌军在这里军防线，并且可以帮你扫清第聂伯罗彼得罗夫斯克的残敌。其次，如果可能的话，扩大切尔卡瑟的桥头堡，解放这座城市。,"我们的计划是持续将德军往西赶。
-主要目标是突破克勒曼楚以东的桥头堡，冲向克里沃罗格，
-拿下这个地方有助于粉碎敌军在这里军防线，
-并且可以帮你扫清第聂伯罗彼得罗夫斯克的残敌。其次，
-如果可能的话，扩大切尔卡瑟的桥头堡，解放这座城市。
-",改译,待独立复核,G006,对照战况和任务条件，统一术语并保留末尾换行。,,base/localization/eng/scenarios_kursk.yml,186,2987
+",我们的计划是持续将德军往西赶。主要目标是突破克勒曼楚以东的桥头堡，冲向克里沃罗格，拿下这个地方有助于粉碎敌军在这里军防线，并且可以帮你扫清第聂伯罗彼得罗夫斯克的残敌。其次，如果可能的话，扩大切尔卡瑟的桥头堡，解放这座城市。,"我们要继续把德军向西赶。主要目标是
+从克勒曼楚以东的桥头堡突围，直奔克里沃罗格。该城失守将有助于瓦解
+当地德军防御，并肃清第聂伯罗彼得罗夫斯克尚未控制的城区。
+次要任务是扩大切尔卡瑟的桥头堡，并在可能的情况下
+解放这座城市。
+",改译,独立复核 R_V110_briefings,G006,主代理逐句联查：break out of 指从己方桥头堡突围，纠正突破桥头堡及原候选错字；保留主要与可选次要任务。,主代理逐句联查：break out of 指从己方桥头堡突围，纠正突破桥头堡及原候选错字；保留主要与可选次要任务。,base/localization/eng/scenarios_kursk.yml,186,2987
 7855,scenarios_kursk,id_situation_s_krivoy_rog_c_kursk_p_base,"The Steppe (now 2nd Ukrainian) Front under General Konev has had the most success in
 crossing the Dnieper, and appears to be in a perfect position to strike deep into 
 right-bank Ukraine, with Krivoy Rog a critical logistics center and a worthy prize. 
@@ -12663,7 +12663,7 @@ of the Volkhov River to prevent further enemy offensives.
 必须夺回季赫温以及通往沃尔霍夫的铁路线；
 部队在那里集结时，还要向小维舍拉发起佯攻。
 肃清沃尔霍夫河右岸，防止敌军再次进攻。
-",改译,待独立复核,G004,对照英文和战役地图，恢复换行；纠正作战条件、单位或术语。,,base/localization/eng/scenarios_moscow.yml,6,7217
+",改译,独立复核 R_V110_briefings,G004,对照英文和战役地图，恢复换行；纠正作战条件、单位或术语。,主代理逐句联查：季赫温、通往沃尔霍夫铁路必须夺回；部队集结同时向小维舍拉佯攻，清除右岸以防再次进攻。候选完整。,base/localization/eng/scenarios_moscow.yml,6,7217
 7858,scenarios_moscow,id_situation_s_rostov_offensive_c_moscow_p_base,"As winter closes in, the German forces in the Ukraine occupy an increasingly lengthy front,
 with increasingly depleted formations. At Rostov, German panzers advance on the city, but there
 are no infantry divisions to back them up. The Soviets throw dozens of new formations,
@@ -12679,11 +12679,11 @@ from Nazi occupation, and no German units from this sector can be sent to assist
 17th Army west of Voroshilovgrad. Hit that exposed left flank hard, and strike to Taganrog.
 Decisive action may just be able to cut off the panzer spearhead before it has a chance to
 retreat behind the Mius River line.
-",第1装甲集团军正在向罗斯托夫推进，只有伏罗希洛夫格勒以西的第17集团军能为其左翼提供些微掩护。狠狠进攻其暴露的左翼，并向塔甘罗格发动进攻。果断的行动也许能够在德国装甲先头部队有机会撤退至米乌斯河防线后方前切断他们的路线。,"第1装甲集团军正在向罗斯托夫推进，
-只有伏罗希洛夫格勒以西的第17集团军能为其左翼提供些微掩护。
-狠狠进攻其暴露的左翼，并向塔甘罗格发动进攻。
-果断的行动也许能够在德国装甲先头部队有机会撤退至米乌斯河防线后方前切断他们的路线。
-",改译,待独立复核,G004,对照英文和战役地图，恢复换行；统一地名及统帅部称谓。,,base/localization/eng/scenarios_moscow.yml,19,7211
+",第1装甲集团军正在向罗斯托夫推进，只有伏罗希洛夫格勒以西的第17集团军能为其左翼提供些微掩护。狠狠进攻其暴露的左翼，并向塔甘罗格发动进攻。果断的行动也许能够在德国装甲先头部队有机会撤退至米乌斯河防线后方前切断他们的路线。,"第1装甲集团军正在向罗斯托夫推进，其左翼仅受到
+伏罗希洛夫格勒以西第17集团军的微弱掩护。狠狠打击暴露的左翼，向塔甘罗格进攻。
+如果行动果断，或许能赶在德军装甲先头部队
+撤回米乌斯河防线以前切断其退路。
+",改译,独立复核 R_V110_briefings,G004,主代理逐句联查：按关卡目标罗斯托夫、塔甘罗格和伏罗希洛夫格勒核对，保留果断行动可能截断退路的条件。,主代理逐句联查：按关卡目标罗斯托夫、塔甘罗格和伏罗希洛夫格勒核对，保留果断行动可能截断退路的条件。,base/localization/eng/scenarios_moscow.yml,19,7211
 7860,scenarios_moscow,id_situation_s_moscow_defensive_c_moscow_p_base,"After the Russian winter turns mud into solid, icy ground the Germans mount
 one final push on Moscow. Infantry batter their way forward, while the panzers seek to
 encircle the Soviet capital. As the exhausted Wehrmacht approaches to within visual range of
@@ -12715,11 +12715,11 @@ Germans around Kalinin.
 the Western Front should bleed the enemy dry in battles of attrition. While the fortunes
 of war have turned, the enemy is far from defeated, and our manpower pools are
 deep but not endless.
-",你右侧的加里宁方面军已占据有利位置，准备切断敌人的补给线，同时西方面军则应该利用消耗战来拖跨敌人。虽然战争的风向已经改变，但敌人还远没有战败，虽然我们兵力库十分庞大，但也并非无穷无尽。,"你右翼的卡里宁方面军处于切断敌军补给线的有利位置，
-而西方方面军应通过消耗战耗尽敌军。
-虽然战局已经转变，但敌人远未战败，
-我军兵力储备虽深厚，也并非无穷无尽。
-",改译,待独立复核,G004,对照英文和战役地图，恢复换行；纠正作战条件、单位或术语。,,base/localization/eng/scenarios_moscow.yml,41,7206
+",你右侧的加里宁方面军已占据有利位置，准备切断敌人的补给线，同时西方面军则应该利用消耗战来拖跨敌人。虽然战争的风向已经改变，但敌人还远没有战败，虽然我们兵力库十分庞大，但也并非无穷无尽。,"右翼的卡里宁方面军处于切断敌军补给线的有利位置，
+而西方方面军应通过消耗战耗尽敌军兵力。虽然战局已发生逆转，
+但敌军远未败亡；我军兵员储备虽充足，
+也并非无穷无尽。
+",改译,独立复核 R_V110_briefings,G004,主代理逐句联查：Sever enemy supply lines 与术语补给线一致，保留消耗战和兵员有限的警示。,主代理逐句联查：Sever enemy supply lines 与术语补给线一致，保留消耗战和兵员有限的警示。,base/localization/eng/scenarios_moscow.yml,41,7206
 7864,scenarios_moscow,id_situation_s_moscow_offensive_left_c_moscow_p_base,"The end of the German offensive finds the German 53rd Corps dangerously exposed in a salient
 east of Tula. The front is porous and the open terrain here enables rapid movement over frozen ground.
 The Russians have an excellent opportunity not only to push the Wehrmacht back, but possibly
@@ -12774,12 +12774,12 @@ to support our broader counteroffensive. Enemy forces are stretched with their
 right flank on the Army Group boundary being the weakest. The terrain is awful,
 and all mobile and reserve formations are needed elsewhere. Use infiltration to isolate
 strongpoints, then reduce them with superior numbers one by one.
-",在相对平静了一个月之后，西北方面军现在必须利用新征募的后备军来支援我们更宏大的反攻。敌军部队拉得很长，集团军群边界的右翼是他们最为薄弱的地方。地形十分糟糕，所有的机动和后备编队都需要前往其他情势危急的地点支援。使用渗透的方法孤立强敌，然后利用人数上的优势一个一个地将其歼灭。,"在相对平静一个月后，西北方面军必须投入新的预备队，
-支援更大规模的反攻。敌军防线绵长，
-集团军群交界处的右翼最为薄弱。地形恶劣，
-所有机动部队和预备队都在别处急需。
-通过渗透孤立敌军据点，再以优势兵力逐个消灭。
-",改译,待独立复核,G004,对照英文和战役地图，恢复换行；纠正作战条件、单位或术语。,,base/localization/eng/scenarios_moscow.yml,76,7191
+",在相对平静了一个月之后，西北方面军现在必须利用新征募的后备军来支援我们更宏大的反攻。敌军部队拉得很长，集团军群边界的右翼是他们最为薄弱的地方。地形十分糟糕，所有的机动和后备编队都需要前往其他情势危急的地点支援。使用渗透的方法孤立强敌，然后利用人数上的优势一个一个地将其歼灭。,"在相对平静的一个月后，西北方面军必须投入新的预备队，
+支援我方更大规模的反攻。敌军兵力分散，
+其中位于集团军群交界处的右翼最为薄弱。地形恶劣，
+所有机动部队和预备队都在别处急需。通过渗透孤立敌方据点，
+再凭优势兵力将其逐一拔除。
+",改译,独立复核 R_V110_briefings,G004,主代理逐句联查：保留敌军右翼薄弱、己方机动及预备部队另有任务、渗透后消灭的操作顺序。,主代理逐句联查：保留敌军右翼薄弱、己方机动及预备部队另有任务、渗透后消灭的操作顺序。,base/localization/eng/scenarios_moscow.yml,76,7191
 7870,scenarios_moscow,id_situation_s_rzhev_offensive_c_moscow_p_base,"""I was killed near Rzhev"", goes the famous poem depicting the horrendous battle
 known as the Rzhev Meat Grinder. This culminating operation of the winter
 counteroffensive has the audacious goal of trapping and destroying Heeresgruppe Mitte
@@ -12851,11 +12851,11 @@ retire from the Crimea entirely.
 support or modern tank units. We do have the element of surprise, however, and it is
 believed defending forces are only a thin screen. Take Kerch and Feodosiya quickly, and
 push on before the Axis forces can establish a coherent defensive line.  (Note your amphibious
-forces do not all have to land on the turn they appear. The Feodosiya landings will commence on Turn 2.)",我们的部队几乎没有两栖登陆作战的经验，而且不会有任何空中支援或是现代化的坦克单位。不过，我们确实能打敌人一个出其不意，而且我们相信，那里的守军只能构成一道薄薄的屏障。快速占领刻赤和费奥多西亚，并在轴心国部队建立起一条连贯的防线前向前推进。（注意，你的两栖登陆部队不必在他们出现的当回合就全部登陆。费奥多西亚登陆战将从第2回合开始。）,"我们的部队几乎没有两栖登陆作战的经验，而且不会有任何空中支援或是现代化的坦克单位。
-不过，我们确实能打敌人一个出其不意，而且我们相信，
-那里的守军只能构成一道薄薄的屏障。快速占领刻赤和费奥多西亚，
-并在轴心国部队建立起一条连贯的防线前向前推进。（注意，
-你的两栖登陆部队不必在他们出现的当回合就全部登陆。费奥多西亚登陆战将从第2回合开始。）",改译,待独立复核,G004,对照英文和战役地图，恢复换行；统一地名及统帅部称谓。,,base/localization/eng/scenarios_moscow.yml,123,7198
+forces do not all have to land on the turn they appear. The Feodosiya landings will commence on Turn 2.)",我们的部队几乎没有两栖登陆作战的经验，而且不会有任何空中支援或是现代化的坦克单位。不过，我们确实能打敌人一个出其不意，而且我们相信，那里的守军只能构成一道薄薄的屏障。快速占领刻赤和费奥多西亚，并在轴心国部队建立起一条连贯的防线前向前推进。（注意，你的两栖登陆部队不必在他们出现的当回合就全部登陆。费奥多西亚登陆战将从第2回合开始。）,"我军缺少两栖攻击经验，你也不能指望得到任何空中支援
+或现代化坦克单位。不过我们占据出其不意的优势，据信
+守军仅是一道薄弱的屏障。迅速占领刻赤和费奥多西亚，
+赶在轴心国部队构筑连贯防线前继续推进。（注意，两栖部队
+无须全部在出现的那一回合登陆。费奥多西亚登陆将于第 2 回合开始。）",改译,独立复核 R_V110_briefings,G004,主代理逐句联查：核对刻赤、费奥多西亚目标；保留无空中支援和现代化坦克、可延迟登陆及第2回合开始的提示。,主代理逐句联查：核对刻赤、费奥多西亚目标；保留无空中支援和现代化坦克、可延迟登陆及第2回合开始的提示。,base/localization/eng/scenarios_moscow.yml,123,7198
 7878,scenarios_stalingrad,id_dispatch_s_3rd_rostov_c_stalingrad_p_base,"Although we have managed to save large parts of the 6th Army and even maintain our positions on the Volga, 
 the collapse of our defensive line on the Don means that we have not yet avoided disaster. The Red Army
 has recently taken Rostov, thus severing our main supply line to the Volga and into the Caucasus. Your 
@@ -16663,8 +16663,8 @@ Bend collapsed.
 曼施坦因已取消“冬季风暴”。
 ",改译,待独立复核,T12,对照历史说明与原文。,,base/localization/eng/tooltips.yml,2054,8726
 9012,tooltips,id_super_tooltip_milestone_stalingrad_friends_like_these,"Save Hungarians
-",营救匈牙利军,"营救匈牙利军
-",改译,独立复核 R_M29,T05,核对胜利条件和关卡名称。,目标标签为营救匈牙利军，配置为损失上限，原文仅有目标名，不增添数值。,base/localization/eng/tooltips.yml,2062,8699
+",营救匈牙利军,"保全匈牙利军
+",改译,独立复核 R_M29,T05,原验收译文：'营救匈牙利军\n'；原依据：目标标签为营救匈牙利军，配置为损失上限，原文仅有目标名，不增添数值。。v1.1.0 联查：与 M32 6412 损失上限目标统一。,原验收译文：'营救匈牙利军\n'；原依据：目标标签为营救匈牙利军，配置为损失上限，原文仅有目标名，不增添数值。。v1.1.0 联查：与 M32 6412 损失上限目标统一。,base/localization/eng/tooltips.yml,2062,8699
 9013,tooltips,id_super_tooltip_milestone_stalingrad_friends_like_these_details,"Both during and after the war, much has been made of the ""uselessness"" of Axis
 allied armies in the east. In many cases these statements are overblown, if not
 just plain false. Romanian, Italian and Hungarian forces acquitted themselves
@@ -17571,8 +17571,8 @@ Front’s sector, reaching Priluki in the south, and getting a bit of a dressing
 向南抵达普里卢基，后来因此受到一番斥责。
 ",改译,待独立复核,T13,对照英文与官方历史说明。,,base/localization/eng/tooltips.yml,2646,8672
 9148,tooltips,id_super_tooltip_milestone_kursk_when_guests_wont_leave,"Complete Retreating Troops objective in Taman scenario
-",在塔曼场景完成撤军目标,"在塔曼关卡中达成“俘虏撤退的军队”目标
-",改译,独立复核 R_M31,T06,5573 实际目标名，对目标用达成。,5573 实际目标名，对目标用达成。,base/localization/eng/tooltips.yml,2652,8685
+",在塔曼场景完成撤军目标,"在塔曼关卡中达成“俘获撤退部队”目标
+",改译,独立复核 R_M31,T06,原验收译文：'在塔曼关卡中达成“俘虏撤退的军队”目标\n'；原依据：5573 实际目标名，对目标用达成。。v1.1.0 联查：M32 5573 对应实际目标短名，联查里程碑。,原验收译文：'在塔曼关卡中达成“俘虏撤退的军队”目标\n'；原依据：5573 实际目标名，对目标用达成。。v1.1.0 联查：M32 5573 对应实际目标短名，联查里程碑。,base/localization/eng/tooltips.yml,2652,8685
 9149,tooltips,id_super_tooltip_milestone_kursk_when_guests_wont_leave_details,"For half a year in 1943, the Taman peninsula became trouble for both sides, tying up significant 
 forces and becoming a stage for bitter positional battles. In September, the Red Army finally 
 achieved decisive success in the area, but failed to completely entrap this German exclave.
@@ -17807,8 +17807,8 @@ these qualities spread among the rest of the RSI… Or maybe they already have..
 盟军便将面临一场噩梦……也许他们已经如此了……
 ",改译,待独立复核,T13,对照英文与官方历史说明。,,base/localization/eng/tooltips.yml,2802,8502
 9186,tooltips,id_super_tooltip_milestone_ardennes_der_steiner_kommt,"Maintain cohesion in the Last Stand in Berlin scenario
-",在柏林最后抵抗场景中保持凝聚力,"在柏林最后抵抗关卡中保持凝聚力
-",改译,独立复核 R_M31,T06,对照目标、条件及界面术语。,7153 关卡名及 6043 目标名一致。,base/localization/eng/tooltips.yml,2808,8495
+",在柏林最后抵抗场景中保持凝聚力,"在柏林最后抵抗关卡中保持部队完整
+",改译,独立复核 R_M31,T06,原验收译文：'在柏林最后抵抗关卡中保持凝聚力\n'；原依据：7153 关卡名及 6043 目标名一致。。v1.1.0 联查：与 M32 6043 损失上限目标统一。,原验收译文：'在柏林最后抵抗关卡中保持凝聚力\n'；原依据：7153 关卡名及 6043 目标名一致。。v1.1.0 联查：与 M32 6043 损失上限目标统一。,base/localization/eng/tooltips.yml,2808,8495
 9187,tooltips,id_super_tooltip_milestone_ardennes_der_steiner_kommt_details,"Nein! Nein! Nein!
 ",不！不！不！,"不！不！不！
 ",改译,待独立复核,T06,对照目标、条件及界面术语。,,base/localization/eng/tooltips.yml,2810,8496
@@ -18720,10 +18720,10 @@ fully armored units, 1x for mechanized.
 9901,ui,id_sheet_take_and_hold,Take and Hold,拿下并占据,占领并守住,改译,独立复核 R_L07,C06,按术语统一占领并守住,按术语统一占领并守住,base/localization/eng/ui.yml,232,7600
 9902,ui,id_sheet_take_hold_1_turn,"Take, Hold for 1 Turn",拿下并占据1回合,占领并守住 1 回合,改译,独立复核 R_M05,C06,占领后守住1回合,占领后守住1回合,base/localization/eng/ui.yml,233,7605
 9903,ui,id_sheet_take_hold_turns,Take and Hold Until Turn {},拿下并占据直到回合{}结束,占领并守至第 {} 回合,改译,独立复核 R_M05,C06,占领并守至指定回合,占领并守至指定回合,base/localization/eng/ui.yml,234,7606
-9904,ui,id_sheet_take_by_hold,Take by Turn {} and Hold,在回合{}拿下并占据,最迟在第 {} 回合占领并守住,改译,独立复核 R_M05,C06,最迟指定回合占领并守住,最迟指定回合占领并守住,base/localization/eng/ui.yml,235,7602
-9905,ui,id_sheet_take_by_hold_1_turn,"Take by Turn {}, Hold for 1 Turn",在回合{}拿下并占据1个回合,最迟在第 {} 回合占领，守住 1 回合,改译,独立复核 R_M05,C06,最迟指定回合占领并守住1回合,最迟指定回合占领并守住1回合,base/localization/eng/ui.yml,236,7603
-9906,ui,id_sheet_take_by_hold_turns,"Take by Turn {}, Hold Until {}",在回合{}拿下并占据直到{},最迟在第 {} 回合占领，守至第 {} 回合,改译,独立复核 R_M05,C06,最迟首回合参数占领，守至第二参数回合,最迟首回合参数占领，守至第二参数回合,base/localization/eng/ui.yml,237,7604
-9907,ui,id_sheet_take_by,Take by Turn {},在回合{}拿下,最迟在第 {} 回合占领,改译,独立复核 R_M05,C06,最迟指定回合占领,最迟指定回合占领,base/localization/eng/ui.yml,238,7601
+9904,ui,id_sheet_take_by_hold,Take by Turn {} and Hold,在回合{}拿下并占据,最迟第{}回合占领并守住,改译,独立复核 R_M05,C06,原验收译文：'最迟在第 {} 回合占领并守住'；原依据：最迟指定回合占领并守住。v1.1.0 联查：保留 by Turn 的含该回合、占领及守住条件，紧排数字。,原验收译文：'最迟在第 {} 回合占领并守住'；原依据：最迟指定回合占领并守住。v1.1.0 联查：保留 by Turn 的含该回合、占领及守住条件，紧排数字。,base/localization/eng/ui.yml,235,7602
+9905,ui,id_sheet_take_by_hold_1_turn,"Take by Turn {}, Hold for 1 Turn",在回合{}拿下并占据1个回合,最迟第{}回合占领，守住1回合,改译,独立复核 R_M05,C06,原验收译文：'最迟在第 {} 回合占领，守住 1 回合'；原依据：最迟指定回合占领并守住1回合。v1.1.0 联查：保留截止回合和持续1回合。,原验收译文：'最迟在第 {} 回合占领，守住 1 回合'；原依据：最迟指定回合占领并守住1回合。v1.1.0 联查：保留截止回合和持续1回合。,base/localization/eng/ui.yml,236,7603
+9906,ui,id_sheet_take_by_hold_turns,"Take by Turn {}, Hold Until {}",在回合{}拿下并占据直到{},最迟第{}回合占领，守至第{}回合,改译,独立复核 R_M05,C06,原验收译文：'最迟在第 {} 回合占领，守至第 {} 回合'；原依据：最迟首回合参数占领，守至第二参数回合。v1.1.0 联查：保留占领截止与守住时点，变量顺序不变。,原验收译文：'最迟在第 {} 回合占领，守至第 {} 回合'；原依据：最迟首回合参数占领，守至第二参数回合。v1.1.0 联查：保留占领截止与守住时点，变量顺序不变。,base/localization/eng/ui.yml,237,7604
+9907,ui,id_sheet_take_by,Take by Turn {},在回合{}拿下,最迟第{}回合占领,改译,独立复核 R_M05,C06,原验收译文：'最迟在第 {} 回合占领'；原依据：最迟指定回合占领。v1.1.0 联查：保留 by Turn 的截至该回合。,原验收译文：'最迟在第 {} 回合占领'；原依据：最迟指定回合占领。v1.1.0 联查：保留 by Turn 的截至该回合。,base/localization/eng/ui.yml,238,7601
 9908,ui,id_sheet_score_sheet,SCORE SHEET,分数页,分数页,保留,独立复核 R_L07,C06,对照英文界面含义,分数页,base/localization/eng/ui.yml,239,7585
 9909,ui,id_sheet_spec_attack,attack:,攻击：,攻击：,保留,独立复核 R_L07,C07,对照英文界面含义,攻击属性,base/localization/eng/ui.yml,241,7588
 9910,ui,id_sheet_spec_defense,defense:,防御：,防御：,保留,独立复核 R_L07,C07,对照英文界面含义,防御属性,base/localization/eng/ui.yml,242,7589
@@ -18797,23 +18797,23 @@ fully armored units, 1x for mechanized.
 9978,ui,id_combat_sheet_assault_crossing,Assault Crossing,强渡,强渡,保留,独立复核 R_L07,C07,对照英文界面含义,强渡,base/localization/eng/ui.yml,318,2404
 9979,ui,id_combat_sheet_naval_assault,Naval Assault,海军袭击,海上登陆攻击,改译,独立复核 R_L07,C07,按术语及语境修正,海上登陆攻击,base/localization/eng/ui.yml,319,2442
 9980,ui,id_combat_sheet_para_drop,Para Drop,空降,空降,保留,独立复核 R_L07,C07,对照英文界面含义,空降,base/localization/eng/ui.yml,320,2467
-9981,ui,id_combat_sheet_attacker_suppression,ATT: 1 sup {}%; 2 sup {}%,攻击：{}% 1点压制；{}% 2点压制,攻击方：受压制 1 点的概率 {}%，2 点的概率 {}%,改译,独立复核 R_M05,C07,攻击方压制1点及2点概率依序,攻击方压制1点及2点概率依序,base/localization/eng/ui.yml,343,2412
+9981,ui,id_combat_sheet_attacker_suppression,ATT: 1 sup {}%; 2 sup {}%,攻击：{}% 1点压制；{}% 2点压制,攻方受压制概率：1点 {}%，2点 {}%,改译,独立复核 R_M05,C07,原验收译文：'攻击方：受压制 1 点的概率 {}%，2 点的概率 {}%'；原依据：攻击方压制1点及2点概率依序。v1.1.0 联查：保留攻方、分别受压制1/2点与概率变量顺序，缩短战斗详情。,原验收译文：'攻击方：受压制 1 点的概率 {}%，2 点的概率 {}%'；原依据：攻击方压制1点及2点概率依序。v1.1.0 联查：保留攻方、分别受压制1/2点与概率变量顺序，缩短战斗详情。,base/localization/eng/ui.yml,343,2412
 9982,ui,id_combat_sheet_armor_shift,ARMOR shift: {},装甲调整：{},装甲偏移：{},改译,独立复核 R_M05,C07,装甲偏移参数,装甲偏移参数,base/localization/eng/ui.yml,344,2402
 9983,ui,id_combat_sheet_armor_penalty,Armor penalty: {} ({}),装甲惩罚：{}（{}）,装甲惩罚：{}（{}）,保留,独立复核 R_M05,C07,对照英文界面含义,装甲惩罚及附注,base/localization/eng/ui.yml,345,2401
 9984,ui,id_combat_sheet_defender_armor_bonus,DFE armor bonus: {}% ({}),防御装甲加成：{}%（{}）,防御方装甲加成：{}%（{}）,改译,独立复核 R_M05,C07,防御方装甲加成百分比及附注,防御方装甲加成百分比及附注,base/localization/eng/ui.yml,346,2419
-9985,ui,id_combat_sheet_defender_suppression_odds,DFE: 1 sup {}%; 2 sup {}%,防御：{}% 1点压制；{}% 2点压制,防御方：受压制 1 点的概率 {}%，2 点的概率 {}%,改译,独立复核 R_M05,C07,防御方压制1点及2点概率依序,防御方压制1点及2点概率依序,base/localization/eng/ui.yml,347,2426
-9986,ui,id_combat_sheet_defender_suppression_reason,DFE: {} sup 100% ({}),防御：100% {}点压制（{}）,防御方：受压制 {} 点的概率为 100%（{}）,改译,独立复核 R_M05,C07,防御方指定点数必定压制，后项为原因,防御方指定点数必定压制，后项为原因,base/localization/eng/ui.yml,348,2428
+9985,ui,id_combat_sheet_defender_suppression_odds,DFE: 1 sup {}%; 2 sup {}%,防御：{}% 1点压制；{}% 2点压制,守方受压制概率：1点 {}%，2点 {}%,改译,独立复核 R_M05,C07,原验收译文：'防御方：受压制 1 点的概率 {}%，2 点的概率 {}%'；原依据：防御方压制1点及2点概率依序。v1.1.0 联查：同 9981 的显示方式，明确受压制方为守方。,原验收译文：'防御方：受压制 1 点的概率 {}%，2 点的概率 {}%'；原依据：防御方压制1点及2点概率依序。v1.1.0 联查：同 9981 的显示方式，明确受压制方为守方。,base/localization/eng/ui.yml,347,2426
+9986,ui,id_combat_sheet_defender_suppression_reason,DFE: {} sup 100% ({}),防御：100% {}点压制（{}）,守方受压制 {} 点：100%（{}）,改译,独立复核 R_M05,C07,原验收译文：'防御方：受压制 {} 点的概率为 100%（{}）'；原依据：防御方指定点数必定压制，后项为原因。v1.1.0 联查：保留压制点数、必然发生的100%及原因字段。,原验收译文：'防御方：受压制 {} 点的概率为 100%（{}）'；原依据：防御方指定点数必定压制，后项为原因。v1.1.0 联查：保留压制点数、必然发生的100%及原因字段。,base/localization/eng/ui.yml,348,2428
 9987,ui,id_combat_sheet_attacker_loss_shift,ATT loss shift: {} ({}),攻击损失调整：{}（{}）,攻击方损失偏移：{}（{}）,改译,独立复核 R_M05,C07,攻击方损失偏移及附注,攻击方损失偏移及附注,base/localization/eng/ui.yml,349,2409
 9988,ui,id_combat_sheet_defender_loss_shift,DFE loss shift: {} ({}),防御损失调整：{}（{}）,防御方损失偏移：{}（{}）,改译,独立复核 R_M05,C07,防御方损失偏移及附注,防御方损失偏移及附注,base/localization/eng/ui.yml,350,2422
 9989,ui,id_combat_sheet_retreat_shift,DFE retreat shift: {} ({}),防御撤退调整：{}（{}）,防御方撤退偏移：{}（{}）,改译,独立复核 R_M05,C07,防御方撤退偏移及附注,防御方撤退偏移及附注,base/localization/eng/ui.yml,351,2473
 9990,ui,id_combat_sheet_defender_sup,DFE: {} sup (on average),防御：{}点压制（平均）,防御方：平均受压制 {} 点,改译,独立复核 R_M05,C07,防御方平均压制点数,防御方平均压制点数,base/localization/eng/ui.yml,352,2425
-9991,ui,id_combat_sheet_defender_to_remove_entr,DFE entr/fort: {}% to reduce,防御壕沟/堡垒：{}%可减少,防御方堑壕／堡垒：降低等级的概率为 {}%,改译,独立复核 R_M05,C07,防御方壕沟或堡垒减少概率,防御方壕沟或堡垒减少概率,base/localization/eng/ui.yml,353,2429
-9992,ui,id_combat_sheet_defender_multi_remove_entr,DFE entr/fort: {}x {}% to reduce,防御壕沟/堡垒：减少{}x{}%,防御方堑壕／堡垒降级：{} × {}%,改译,独立复核 R_M05,C07,保持数量、单位和参数顺序，缩短图例。,保持数量、单位和参数顺序，缩短图例。,base/localization/eng/ui.yml,354,2423
-9993,ui,id_combat_sheet_defender_to_ruin_city,DFE city: {}% to ruin,防御城市：{}%可毁坏,防御方城市：变为废墟的概率为 {}%,改译,独立复核 R_M05,C07,防御方城市变废墟概率,防御方城市变废墟概率,base/localization/eng/ui.yml,355,2430
-9994,ui,id_combat_sheet_defender_to_ruin_fort,DFE fixed fortification: {}% to ruin,防御固定的防御工事：{}%可毁坏,防御方固定工事：变为废墟的概率为 {}%,改译,独立复核 R_M06,C07,防御方固定工事变废墟概率,防御方固定工事变废墟概率,base/localization/eng/ui.yml,356,2431
+9991,ui,id_combat_sheet_defender_to_remove_entr,DFE entr/fort: {}% to reduce,防御壕沟/堡垒：{}%可减少,守方堑壕／堡垒降级概率：{}%,改译,独立复核 R_M05,C07,原验收译文：'防御方堑壕／堡垒：降低等级的概率为 {}%'；原依据：防御方壕沟或堡垒减少概率。v1.1.0 联查：保留降级概率，统一临时防御工事名称。,原验收译文：'防御方堑壕／堡垒：降低等级的概率为 {}%'；原依据：防御方壕沟或堡垒减少概率。v1.1.0 联查：保留降级概率，统一临时防御工事名称。,base/localization/eng/ui.yml,353,2429
+9992,ui,id_combat_sheet_defender_multi_remove_entr,DFE entr/fort: {}x {}% to reduce,防御壕沟/堡垒：减少{}x{}%,守方堑壕／堡垒降级：{} × {}%,改译,独立复核 R_M05,C07,原验收译文：'防御方堑壕／堡垒降级：{} × {}%'；原依据：保持数量、单位和参数顺序，缩短图例。。v1.1.0 联查：复数降级显示保持两个变量及相乘关系。,原验收译文：'防御方堑壕／堡垒降级：{} × {}%'；原依据：保持数量、单位和参数顺序，缩短图例。。v1.1.0 联查：复数降级显示保持两个变量及相乘关系。,base/localization/eng/ui.yml,354,2423
+9993,ui,id_combat_sheet_defender_to_ruin_city,DFE city: {}% to ruin,防御城市：{}%可毁坏,守方城市成废墟概率：{}%,改译,独立复核 R_M05,C07,原验收译文：'防御方城市：变为废墟的概率为 {}%'；原依据：防御方城市变废墟概率。v1.1.0 联查：保留城市变为废墟的概率，缩短标签。,原验收译文：'防御方城市：变为废墟的概率为 {}%'；原依据：防御方城市变废墟概率。v1.1.0 联查：保留城市变为废墟的概率，缩短标签。,base/localization/eng/ui.yml,355,2430
+9994,ui,id_combat_sheet_defender_to_ruin_fort,DFE fixed fortification: {}% to ruin,防御固定的防御工事：{}%可毁坏,守方固定工事成废墟概率：{}%,改译,独立复核 R_M06,C07,原验收译文：'防御方固定工事：变为废墟的概率为 {}%'；原依据：防御方固定工事变废墟概率。v1.1.0 联查：与 9993 同显示格式，保留固定工事对象。,原验收译文：'防御方固定工事：变为废墟的概率为 {}%'；原依据：防御方固定工事变废墟概率。v1.1.0 联查：与 9993 同显示格式，保留固定工事对象。,base/localization/eng/ui.yml,356,2431
 9995,ui,id_combat_sheet_attacker_loses_mp,ATT: spends AP + all MPs,攻击：消耗行动点数+所有移动点数,攻击方：消耗行动点和全部移动力,改译,独立复核 R_M04,C07,按术语及语境修正,攻击方消耗行动点及全部移动力,base/localization/eng/ui.yml,357,2408
-9996,ui,id_combat_sheet_defender_entr_removed,DFE entr/fort: reduced by {},防御壕沟/堡垒：减少{},防御方壕沟/堡垒：减少{},改译,独立复核 R_M04,C07,防御方壕沟或堡垒减少指定数值,防御方壕沟或堡垒减少指定数值,base/localization/eng/ui.yml,358,2421
-9997,ui,id_combat_sheet_attacker_entr_removed,ATT entr/fort: removed,攻击壕沟/堡垒：已移除,攻击方壕沟/堡垒：已移除,改译,独立复核 R_M04,C07,攻击方壕沟或堡垒移除,攻击方壕沟或堡垒移除,base/localization/eng/ui.yml,359,2407
+9996,ui,id_combat_sheet_defender_entr_removed,DFE entr/fort: reduced by {},防御壕沟/堡垒：减少{},守方堑壕／堡垒降低 {} 级,改译,独立复核 R_M04,C07,原验收译文：'防御方壕沟/堡垒：减少{}'；原依据：防御方壕沟或堡垒减少指定数值。v1.1.0 联查：与 9991、9992 对齐堑壕和堡垒，明确下降等级。,原验收译文：'防御方壕沟/堡垒：减少{}'；原依据：防御方壕沟或堡垒减少指定数值。v1.1.0 联查：与 9991、9992 对齐堑壕和堡垒，明确下降等级。,base/localization/eng/ui.yml,358,2421
+9997,ui,id_combat_sheet_attacker_entr_removed,ATT entr/fort: removed,攻击壕沟/堡垒：已移除,攻方堑壕／堡垒已移除,改译,独立复核 R_M04,C07,原验收译文：'攻击方壕沟/堡垒：已移除'；原依据：攻击方壕沟或堡垒移除。v1.1.0 联查：对齐堑壕／堡垒名称，保留攻方与已移除。,原验收译文：'攻击方壕沟/堡垒：已移除'；原依据：攻击方壕沟或堡垒移除。v1.1.0 联查：对齐堑壕／堡垒名称，保留攻方与已移除。,base/localization/eng/ui.yml,359,2407
 9998,ui,id_combat_sheet_defender_entr_no_effect,DFE entr/fort: no effect,防御壕沟/堡垒：无效,防御方壕沟/堡垒：无变化,改译,独立复核 R_M04,C07,防御方工事无变化,防御方工事无变化,base/localization/eng/ui.yml,360,2420
 9999,ui,id_combat_sheet_attacker_entr_no_effect,ATT entr/fort: no effect,攻击壕沟/堡垒：无效,攻击方壕沟/堡垒：无变化,改译,独立复核 R_M04,C07,攻击方工事无变化,攻击方工事无变化,base/localization/eng/ui.yml,361,2406
 10000,ui,id_combat_sheet_defender_retreat,DFE retreat: {}% ({}),防御撤退：{}%（{}）,防御方撤退：{}%（{}）,改译,独立复核 R_M04,C07,防御方撤退百分比及附加值,防御方撤退百分比及附加值,base/localization/eng/ui.yml,362,2424
@@ -18840,7 +18840,7 @@ fully armored units, 1x for mechanized.
 10021,ui,id_combat_sheet_no_set_piece_attacks_attacks_with_green_units,No set pieces with green units,新兵单位无法执行战术,新兵单位无法进行预备攻击,改译,独立复核 R_M04,C08,按术语及操作条件修正,新兵单位不可预备攻击,base/localization/eng/ui.yml,384,2459
 10022,ui,id_combat_sheet_no_feint_attacks_across_rivers,No feint attacks across rivers,无法渡河佯攻,不可跨河佯攻,改译,独立复核 R_M04,C08,不可跨河佯攻,不可跨河佯攻,base/localization/eng/ui.yml,385,2453
 10023,ui,id_combat_sheet_no_attacks_across_major_rivers,No attacks across major rivers,无法渡主河道攻击,不可跨大河攻击,改译,独立复核 R_M04,C08,不可跨大河攻击,不可跨大河攻击,base/localization/eng/ui.yml,386,2450
-10024,ui,id_combat_sheet_no_hq_attacks_while_hq_is_disbanded,No HQ attacks while HQ disbanded,解散的总部无法发动攻击,司令部解散期间无法发动司令部攻击,改译,独立复核 R_HQ,C08,复核司令部、补给、时点及叙述语气。,复核司令部、补给、时点及叙述语气。,base/localization/eng/ui.yml,387,2455
+10024,ui,id_combat_sheet_no_hq_attacks_while_hq_is_disbanded,No HQ attacks while HQ disbanded,解散的总部无法发动攻击,司令部解散时无法发动攻击,改译,独立复核 R_HQ,C08,原验收译文：'司令部解散期间无法发动司令部攻击'；原依据：复核司令部、补给、时点及叙述语气。。v1.1.0 联查：司令部攻击面板内保留解散导致的禁止攻击条件，去除重复主语。,原验收译文：'司令部解散期间无法发动司令部攻击'；原依据：复核司令部、补给、时点及叙述语气。。v1.1.0 联查：司令部攻击面板内保留解散导致的禁止攻击条件，去除重复主语。,base/localization/eng/ui.yml,387,2455
 10025,ui,id_combat_sheet_attacker_not_in_hq_range,Unit not in HQ range,单位不在总部范围内,单位不在司令部指挥范围内,改译,独立复核 R_M04,C08,按术语及操作条件修正,单位须在司令部指挥范围内,base/localization/eng/ui.yml,388,2411
 10026,ui,id_combat_sheet_not_enough_command_points,Not enough command points,指挥点数不足,指挥点数不足,保留,独立复核 R_M04,C08,对照英文界面含义,指挥点不足,base/localization/eng/ui.yml,389,2466
 10027,ui,id_combat_sheet_no_pindown_attack_capability,No feint attack capability,不具备佯攻能力,不具备佯攻能力,保留,独立复核 R_M04,C08,对照英文界面含义,不具备佯攻能力,base/localization/eng/ui.yml,390,2456

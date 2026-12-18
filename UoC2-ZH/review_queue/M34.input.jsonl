@@ -1,0 +1,27 @@
+{"n": 4982, "k": "id_msg_move_disbanded", "en": "DISBANDED", "zh": "解散", "text": "已解散"}
+{"n": 4984, "k": "id_msg_move_hq_kia", "en": "{} KIA", "zh": "{}已阵亡", "text": "{}被摧毁"}
+{"n": 4985, "k": "id_msg_move_hq_sup", "en": "{} SUP", "zh": "{}已压制", "text": "{}受压制"}
+{"n": 4986, "k": "id_msg_move_hq_branch_force_pool", "en": "FORCE POOL", "zh": "兵库", "text": "预备兵力池"}
+{"n": 4987, "k": "id_msg_move_hq_branch_engineering", "en": "ENGINEERING", "zh": "工程建设", "text": "工兵"}
+{"n": 4988, "k": "id_msg_move_hq_branch_logistics", "en": "LOGISTICS", "zh": "后勤", "text": "后勤"}
+{"n": 4989, "k": "id_msg_move_hq_branch_operations", "en": "OPERATIONS", "zh": "作战", "text": "作战"}
+{"n": 4990, "k": "id_msg_move_hq_branch_intel", "en": "INTEL", "zh": "情报", "text": "情报"}
+{"n": 4991, "k": "id_msg_move_prisoners", "en": "PRISONERS!", "zh": "战俘！", "text": "战俘！"}
+{"n": 4992, "k": "id_msg_move_trucks_lost", "en": "TRUCKS LOST", "zh": "失去的卡车", "text": "卡车损失"}
+{"n": 4993, "k": "id_msg_combat_destroyed", "en": "DESTROYED", "zh": "已摧毁", "text": "已摧毁"}
+{"n": 4994, "k": "id_msg_combat_cornered", "en": "CORNERED!", "zh": "已困住！", "text": "已困住！"}
+{"n": 4996, "k": "id_msg_combat_breached", "en": "BREACHED!", "zh": "已突破！", "text": "已突破！"}
+{"n": 4997, "k": "id_msg_combat_city_in_ruins", "en": "CITY IN RUINS!", "zh": "城市严重毁坏！", "text": "城市严重毁坏！"}
+{"n": 4998, "k": "id_msg_combat_fort_in_ruins", "en": "FORT IN RUINS!", "zh": "堡垒严重毁坏！", "text": "堡垒严重毁坏！"}
+{"n": 4999, "k": "id_msg_combat_rearguard", "en": "REARGUARD", "zh": "后卫部队", "text": "后卫部队"}
+{"n": 5000, "k": "id_msg_combat_elastic_defense", "en": "COUNTERATTACK!", "zh": "反击！", "text": "反击！"}
+{"n": 5001, "k": "id_msg_combat_no_retreat", "en": "NO RETREAT", "zh": "不能撤退", "text": "不能撤退"}
+{"n": 5004, "k": "id_msg_xp_gained", "en": "+{} XP", "zh": "经验值+{}", "text": "经验值+{}"}
+{"n": 5005, "k": "id_msg_level_gained", "en": "LEVEL-UP: {}", "zh": "升级：{}", "text": "升级：{}"}
+{"n": 5006, "k": "id_msg_level_0", "en": "GREEN", "zh": "新兵", "text": "新兵"}
+{"n": 5007, "k": "id_msg_level_1", "en": "REGULAR", "zh": "普通兵", "text": "普通兵"}
+{"n": 5008, "k": "id_msg_level_2", "en": "VETERAN", "zh": "老兵", "text": "老兵"}
+{"n": 5009, "k": "id_msg_level_3", "en": "ELITE", "zh": "精英", "text": "精英"}
+{"n": 5010, "k": "id_msg_ap_not_spent", "en": "AP NOT SPENT!", "zh": "未花费行动点数！", "text": "未消耗行动点！"}
+{"n": 5015, "k": "id_attack_cost_cp", "en": "-{}CP", "zh": "命令点数-{}", "text": "指挥点-{}"}
+{"n": 5016, "k": "id_fp_minus_exp", "en": "▼EXP▼", "zh": "▼经验值▼", "text": "▼经验值▼"}
