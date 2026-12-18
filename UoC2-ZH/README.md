@@ -1,8 +1,8 @@
 # 统一指挥 II · 简中精校工作区
 
-[首版候选 ZIP](release/v1-rc-9d752e0189/UoC2_ZH_Proofread-v1-rc.zip) · [后续版本待校对清单](release/v1-rc-9d752e0189/后续版本待校对.csv) · [构建记录](release/v1-rc-9d752e0189/manifest.json) · [离线对照页](index.html)
+[稳定版 v1.0.0](release/v1.0.0/UoC2_ZH_Proofread-v1.0.0.zip) · [暂定清单](release/v1.0.0/后续版本待校对.csv) · [构建记录](release/v1.0.0/manifest.json) · [离线对照页](index.html)
 
-本机 Build 25892462。首版候选覆盖 16,841 个文本分支，474 条暂定译文已包含在内。ZIP 内仅有 UoC2_ZH_Proofread/localization/chi/strings.yml。用户已安装并完成一次实机试用，加载日志与安装指纹验收通过，尚未发布。构建步骤见 [接手指南](SOL_HANDOFF.md)，下方复现流程用于重建基础数据，日常构建无需重建初审。
+已通过用户实机试用和加载验收。参阅[安装说明](../README.md)、[版本记录](../VERSION.md)和[接手指南](SOL_HANDOFF.md)。v1.1.0 仅规划。下方重建流程不用于重装或重制已验收稳定版。
 
 [首版离线核验](reports/v1-rc-readiness.md) 已确认候选与状态、版本及文件指纹一致。[实机试用与日志验收](reports/v1-rc-game-test.md) 记录本次实际加载结果及未测项目。
 
