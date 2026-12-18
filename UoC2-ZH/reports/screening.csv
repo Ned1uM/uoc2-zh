@@ -870,8 +870,9 @@ holding its breath.
 1667,id_cities_label_Krasnogvardeysk,行宽增长,Krasnogvardeysk,克拉斯诺格瓦尔杰伊斯克
 2771,id_ger_at_dlc10_brief,数字差异,Jagdpanzer 38,追猎者坦克歼击车
 2772,id_ger_at_dlc10_full,数字差异,Jagdpanzer 38,追猎者坦克歼击车
-2784,id_ger_red_arty_dlc10_brief,拉丁字母,StuH ISU-152 (r),缴获型俄制ISU-152自行反坦克炮
-2785,id_ger_red_arty_dlc10_full,拉丁字母,StuH ISU-152 (r),缴获型俄制ISU-152自行反坦克炮
+2778,id_ger_arty_dlc10_full,行宽增长,Wespe,黄蜂自行榴弹炮
+2784,id_ger_red_arty_dlc10_brief,拉丁字母,StuH ISU-152 (r),缴获苏制ISU-152自行火炮
+2785,id_ger_red_arty_dlc10_full,拉丁字母,StuH ISU-152 (r),缴获苏制ISU-152自行火炮
 2798,id_rsi_spec_dlc10_opt_brief,数字差异,Decima Mas,第10突击快艇支队
 2799,id_rsi_spec_dlc10_opt_full,数字差异,Decima Mas,第10突击快艇支队
 2804,id_spa_towed_arty_dlc10_brief,数字差异,155 C m.1917 Schneider,施耐德1917年式155毫米榴弹炮
@@ -885,8 +886,8 @@ holding its breath.
 2890,id_rom_racovita_full,行宽增长,Ioan Mihail Racoviță,约安·米哈伊尔·拉科维察
 2891,id_sov_spec_dlc9_brief,拉丁字母,Ford-4,Ford-4
 2892,id_sov_spec_dlc9_full,拉丁字母,Ford-4,Ford-4
-2895,id_sov_asg_dlc9_opt_brief,拉丁字母,ISU-152,ISU-152自行反坦克炮
-2896,id_sov_asg_dlc9_opt_full,拉丁字母,ISU-152,ISU-152自行反坦克炮
+2895,id_sov_asg_dlc9_opt_brief,拉丁字母,ISU-152,ISU-152自行火炮
+2896,id_sov_asg_dlc9_opt_full,拉丁字母,ISU-152,ISU-152自行火炮
 2897,id_sov_towed_at_dlc9_opt_brief,拉丁字母/数字差异,57mm ZiS-2,ZIS-2型57毫米反坦克炮
 2898,id_sov_towed_at_dlc9_opt_full,拉丁字母/数字差异,57mm ZiS-2,ZIS-2型57毫米反坦克炮
 2899,id_sov_towed_arty_dlc9_brief,数字差异,122mm M1938,M1938 122毫米榴弹炮
@@ -3470,6 +3471,7 @@ advance of 5th Panzer Army.
 11834,id_unit_name_brief_21_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,21. Army (4),第21集团军（4）
 11835,id_unit_name_brief_21_dot__Army__lparenthesis_5_rparenthesis_,行宽增长,21. Army (5),第21集团军（5）
 11914,id_unit_name_brief_22_dot__DF__singlequote_C_dot_d_dot__Alpi_singlequote_,拉丁字母,22. DF 'C.d. Alpi',第22“C.d Alpi”步兵师
+12047,id_unit_name_brief_24_dot__Army_Reserevs,行宽增长,24. Army Reserevs,第24集团军预备队
 12048,id_unit_name_brief_24_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,24. Army (1),第24集团军（1）
 12049,id_unit_name_brief_24_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,24. Army (2),第24集团军（2）
 12050,id_unit_name_brief_24_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,24. Army (3),第24集团军（3）
@@ -3520,6 +3522,8 @@ advance of 5th Panzer Army.
 13317,id_unit_name_brief_40_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,40. Army (1),第40集团军（1）
 13318,id_unit_name_brief_40_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,40. Army (2),第40集团军（2）
 13319,id_unit_name_brief_40_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,40. Army (3),第40集团军（3）
+13369,id_unit_name_brief_42_dot__A__lparenthesis_1_rparenthesis_,行宽增长,42. A (1),第42集团军（1）
+13370,id_unit_name_brief_42_dot__A__lparenthesis_2_rparenthesis_,行宽增长,42. A (2),第42集团军（2）
 13371,id_unit_name_brief_42_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,42. Army (1),第42集团军（1）
 13404,id_unit_name_brief_44_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,44. Army (1),第44集团军（1）
 13405,id_unit_name_brief_44_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,44. Army (2),第44集团军（2）
@@ -3546,7 +3550,7 @@ advance of 5th Panzer Army.
 13738,id_unit_name_brief_53_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,53. Army (1),第53集团军（1）
 13739,id_unit_name_brief_53_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,53. Army (2),第53集团军（2）
 13740,id_unit_name_brief_53_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,53. Army (3),第53集团军（3）
-13809,id_unit_name_brief_55_dot__A_bad,拉丁字母,55. A bad,第55 A bad
+13809,id_unit_name_brief_55_dot__A_bad,行宽增长/拉丁字母,55. A bad,第55集团军 bad
 13835,id_unit_name_brief_56_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,56. Army (1),第56集团军（1）
 13836,id_unit_name_brief_56_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,56. Army (2),第56集团军（2）
 13837,id_unit_name_brief_56_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,56. Army (3),第56集团军（3）

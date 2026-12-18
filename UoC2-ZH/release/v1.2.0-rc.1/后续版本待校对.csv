@@ -1,0 +1,467 @@
+﻿序号,模块,键路径,英文,原版中文,暂定译文,采用来源,存疑依据,复核依据,批次
+903,cities,id_cities_label_Auase,Auase,奥斯,奥斯,沿用原译,Auase 与原译音节差异较大，需核对地图。,,D010
+1481,cities,id_cities_label_Heresford,Heresford,赫里什福德,赫里什福德,沿用原译,Heresford 拼写及对应地名有疑，需核对地图。,,D005
+1498,cities,id_cities_label_Iet,Iet,莱特,莱特,沿用原译,Iet 与原译音节差异较大，需核对地图。,,D005
+2368,cities,id_cities_label_Sijuwi,Sijuwi,锡朱米,锡朱米,沿用原译,原译末音与英文不同，需核对地名。,,D008
+2511,cities,id_cities_label_Teheha,Teheha,哈赫特,哈赫特,沿用原译,Teheha 与原译音节差异较大，需核对地图。,,D009
+4326,hqs,id_hq_name_brief_DFSH,DFSH,步兵师最高统帅部,DFSH,采用修订,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,E4158
+4334,hqs,id_hq_name_brief_FFO,FFO,法国西部军,FFO,采用修订,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,E4158
+4395,hqs,id_hq_name_brief_Maasel_n_Ryhm_,Maaselän Ryhmä,农村军团,马塞尔凯集群,采用修订,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,E4377
+6460,objectives,id_objective_name_brief_Skinflint,Skinflint,吝啬鬼行动,吝啬鬼行动,沿用原译,Skinflint 是否行动名需核对关卡。,,D015
+10378,units,id_unit_name_brief_101_dot__DIT,101. DIT,101. DIT,101. DIT,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+10470,units,id_unit_name_brief_10_dot__Btl_dot__KO_Malta,10. Btl. KO Malta,第10营国王的马耳他团,第10营国王的马耳他团,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+10505,units,id_unit_name_brief_10_dot__NKVD,10. NKVD,第10内务人民委员部师,第10内务人民委员部师,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+10644,units,id_unit_name_brief_11_dot__NKVD,11. NKVD,第11内务人民委员部,第11内务人民委员部,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+10733,units,id_unit_name_brief_129_dot__ITB,129. ITB,第129独立坦克营,第129独立坦克营,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+10753,units,id_unit_name_brief_12_dot__GH,12. GH,第12匈牙利步兵师,第12匈牙利步兵师,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+10766,units,id_unit_name_brief_12_dot__Jadranska_Div_dot_,12. Jadranska Div.,第12亚得里亚海步兵师,第12亚得里亚海步兵师,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+10806,units,id_unit_name_brief_131_dot___lparenthesis_L_rparenthesis__Infantry_Bde_dot_,131. (L) Infantry Bde.,第131（车运）步兵旅,第131（车运）步兵旅,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+10847,units,id_unit_name_brief_136_dot__CR,136. CR,第136骑兵团,第136骑兵团,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+10852,units,id_unit_name_brief_136_dot__z_dot_b_dot_V_dot_,136. z.b.V.,第136特遣,第136特遣,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+10983,units,id_unit_name_brief_153_dot__F_dot_A_dot_,153. F.A.,第153野战训练师,第153野战训练师,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11040,units,id_unit_name_brief_15_dot__LWF__lparenthesis_Tle_dot__rparenthesis_,15. LWF (Tle.),第15空军野战师（分支）,第15空军野战师（分支）,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11041,units,id_unit_name_brief_15_dot__Lett_dot__SS,15. Lett. SS,党卫军第15武装掷弹兵师,党卫军第15武装掷弹兵师,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11051,units,id_unit_name_brief_15_dot__Pzgr,15. Pzgr,第15装甲掷弹兵师,第15装甲掷弹兵师,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11059,units,id_unit_name_brief_15_dot__Sch_tzen_minus_Brigade,15. Schützen-Brigade,第15步枪旅,第15步枪旅,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11065,units,id_unit_name_brief_15_dot__WGD_minus_SS,15. WGD-SS,党卫军第15武装掷弹兵师,党卫军第15武装掷弹兵师,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11070,units,id_unit_name_brief_15th_Punjab,15th Punjab,第15旁遮普军,第15旁遮普军,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11082,units,id_unit_name_brief_162_dot__ID__lparenthesis_Turk_dot__rparenthesis_,162. ID (Turk.),第162突厥斯坦步兵师,第162突厥斯坦步兵师,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11083,units,id_unit_name_brief_162_dot__ID__lparenthesis_Turk_rparenthesis_,162. ID (Turk),第162步兵师（土库曼斯坦）,第162步兵师（土库曼斯坦）,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11092,units,id_unit_name_brief_164_dot__LAD,164. LAD,第164轻装非洲师,第164轻装非洲师,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11093,units,id_unit_name_brief_164_dot__L_dot__Afr_dot__Div_dot_,164. L. Afr. Div.,第164轻型非洲师,第164轻型非洲师,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11097,units,id_unit_name_brief_166_dot__GRR,166. GRR,第166近卫步枪团,第166近卫步枪团,沿用原译,需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。,,B008
+11147,units,id_unit_name_brief_16_dot__MC__lparenthesis_elements_rparenthesis_,16. MC (elements),第16机械化兵团（部分）,第16机械化兵团（部分）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11149,units,id_unit_name_brief_16_dot__PDP,16. PDP,16. PDP,16. PDP,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11164,units,id_unit_name_brief_16_dot__RC_Remnants,16. RC Remnants,第16步兵兵团残余部队,第16步兵兵团残余部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11170,units,id_unit_name_brief_16_dot__SS_minus_PzGr__singlequote_RF_singlequote_,16. SS-PzGr 'RF',党卫队第16“RF”装甲掷弹兵师,党卫队第16“RF”装甲掷弹兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11176,units,id_unit_name_brief_16_dot__Tunisien,16. Tunisien,第16突尼斯军,第16突尼斯军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11215,units,id_unit_name_brief_17_dot__DLI,17. DLI,第17轻装步兵师,第17轻装步兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11237,units,id_unit_name_brief_17_dot__Senegalaise,17. Senegalaise,第17塞内加尔军,第17塞内加尔军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11258,units,id_unit_name_brief_183_dot__GRR,183. GRR,第183近卫步枪团,第183近卫步枪团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11324,units,id_unit_name_brief_18_dot__SS_minus_PzGr__singlequote_HW_singlequote_,18. SS-PzGr 'HW',党卫队第18“HW”装甲掷弹兵师,党卫队第18“HW”装甲掷弹兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11335,units,id_unit_name_brief_190_dot__PzAbt,190. PzAbt,第190,第190,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11379,units,id_unit_name_brief_19_dot__Lett_dot__SS,19. Lett. SS,党卫军第19武装掷弹兵师,党卫军第19武装掷弹兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11402,units,id_unit_name_brief_1__DAFM__lparenthesis_Rst_dot__rparenthesis_,1º DAFM (Rst.),意大利第1大西洋海军步兵师（残部）,意大利第1大西洋海军步兵师（残部）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11403,units,id_unit_name_brief_1__DB__singlequote_Italia_singlequote_,1º DB 'Italia',第1“意大利”神射手师,第1“意大利”神射手师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11408,units,id_unit_name_brief_1_dot_SS__slash__KG_Hansen,1.SS / KG Hansen,党卫军第1装甲师“汉森”战斗群,党卫军第1装甲师“汉森”战斗群,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11409,units,id_unit_name_brief_1_dot_SS__slash__KG_Peiper,1.SS / KG Peiper,党卫军第1装甲师“派普”战斗群,党卫军第1装甲师“派普”战斗群,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11410,units,id_unit_name_brief_1_dot_SS__slash__KG_Sandig,1.SS / KG Sandig,党卫军第1装甲师“桑迪格”战斗群,党卫军第1装甲师“桑迪格”战斗群,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11411,units,id_unit_name_brief_1_dot_SS__slash__SG_Knittel,1.SS / SG Knittel,党卫军第1装甲师“克尼特尔”快速战斗群,党卫军第1装甲师“克尼特尔”快速战斗群,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11418,units,id_unit_name_brief_1_dot__Alarm_minus_Einheit,1. Alarm-Einheit,第1预警部队,第1预警部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11426,units,id_unit_name_brief_1_dot__Army_Tank_Bde_dot_,1. Army Tank Bde.,第1军坦克旅,第1军坦克旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11427,units,id_unit_name_brief_1_dot__BG,1. BG,1. BG,1. BG,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11431,units,id_unit_name_brief_1_dot__BR_Abn__lparenthesis_2_rparenthesis_,1. BR Abn (2),英国第1空降旅（2）,英国第1空降旅（2）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11435,units,id_unit_name_brief_1_dot__BR_Guards_Bde_dot_,1. BR Guards Bde.,英国第1禁卫旅,英国第1禁卫旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11437,units,id_unit_name_brief_1_dot__BR_MD,1. BR MD,英国第1机动师,英国第1机动师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11440,units,id_unit_name_brief_1_dot__Btl_dot__Abn_dot_,1. Btl. Para Bde.,第1营伞兵旅,第1营伞兵旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11443,units,id_unit_name_brief_1_dot__Btl_dot__Durham_Light_inf_dot_,1. Btl. Durham Light inf.,第1营达拉谟轻装步兵,第1营达拉谟轻装步兵,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11463,units,id_unit_name_brief_1_dot__DG__lparenthesis_pol_rparenthesis_,1. DG (pol),波兰第1装甲师,波兰第1装甲师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11464,units,id_unit_name_brief_1_dot__DIC,1. DIC,殖民地第1步兵师,殖民地第1步兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11469,units,id_unit_name_brief_1_dot__DLINA,1. DLINA,1. DLINA,1. DLINA,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11482,units,id_unit_name_brief_1_dot__FJg,1. FJg,第1伞兵师,第1伞兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11500,units,id_unit_name_brief_1_dot__GH,1. GH,第1匈牙利步兵师,第1匈牙利步兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11502,units,id_unit_name_brief_1_dot__GOIBr,1. GOIBr,1. GOIBr,1. GOIBr,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11508,units,id_unit_name_brief_1_dot__GUR,1. GUR,第1近卫筑防区,第1近卫筑防区,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11509,units,id_unit_name_brief_1_dot__GZ,1. GZ,第1守卫军,第1守卫军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11514,units,id_unit_name_brief_1_dot__Geb,1. Geb,第1山地旅,第1山地旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11516,units,id_unit_name_brief_1_dot__Gebirgs_dot_,1. Gebirgs.,第1Gebirgs.,第1Gebirgs.,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11519,units,id_unit_name_brief_1_dot__Grenz,1. Grenz,第1边防部队,第1边防部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11520,units,id_unit_name_brief_1_dot__Grp_dot__Munte,1. Grp. Munte,第1,第1,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11537,units,id_unit_name_brief_1_dot__Guards_Tank_Bde,1. Guards Tank Bde,第1近卫坦克旅,第1近卫坦克旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11538,units,id_unit_name_brief_1_dot__Guards_Tank_Bde_dot_,1. Guards Tank Bde.,第1近卫坦克旅,第1近卫坦克旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11540,units,id_unit_name_brief_1_dot__Gvardejska_Divizija,1. Gvardejska Divizija,拉托维亚第1近卫师,拉托维亚第1近卫师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11546,units,id_unit_name_brief_1_dot__Husz_r_t_bori_P,1. Huszár tábori P,匈牙利第1替补骑兵团,匈牙利第1替补骑兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B009
+11556,units,id_unit_name_brief_1_dot__Kav_dot__Bde,1. Kav. Bde,第1科夫旅,第1科夫旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11557,units,id_unit_name_brief_1_dot__Komp_dot__I_dot__slash_FjR1,1. Komp. I./FjR1,德国第1连第1营/第1空降猎兵团,德国第1连第1营/第1空降猎兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11558,units,id_unit_name_brief_1_dot__Konica_Div_dot_,1. Konica Div.,第1柯尼卡师,第1柯尼卡师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11562,units,id_unit_name_brief_1_dot__LZ,1. LZ,第1空降兵,第1空降兵,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11563,units,id_unit_name_brief_1_dot__L_g_dot__Csoport,1. Lég. Csoport,第1防空集群,第1防空集群,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11569,units,id_unit_name_brief_1_dot__Lovass_gi_H__lparenthesis_Tle_rparenthesis_,1. Lovassági H (Tle),匈牙利第1骑兵师（分支）,匈牙利第1骑兵师（分支）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11577,units,id_unit_name_brief_1_dot__MTN,1. MTN,第1山脉部队,第1山脉部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11585,units,id_unit_name_brief_1_dot__PD,1. PD,第1步兵师,第1步兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11588,units,id_unit_name_brief_1_dot__PL_Mtn,1. PL Mtn,1. PL Mtn,1. PL Mtn,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11605,units,id_unit_name_brief_1_dot__SAD,1. SAD,南非第1步兵师,南非第1步兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11613,units,id_unit_name_brief_1_dot__SS_minus_PzD__singlequote_LAH_singlequote_,1. SS-PzD 'LAH',党卫队第1师“阿道夫·希特勒警卫旗队”,党卫队第1师“阿道夫·希特勒警卫旗队”,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11617,units,id_unit_name_brief_1_dot__Slow_dot__Schnelle_Div_dot_,Rýchla Divízia,斯洛伐克远征集团军,斯洛伐克远征集团军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11618,units,id_unit_name_brief_1_dot__Spahi_Mar_dot_,1. Spahi Mar.,第1斯帕希海军步兵师,第1斯帕希海军步兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11641,units,id_unit_name_brief_1_dot__Udarna_Divizija,1. Udarna Divizija,克罗地亚第1突击师,克罗地亚第1突击师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11642,units,id_unit_name_brief_1_dot__VGeb,1. VGeb,第1人民山地师,第1人民山地师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11643,units,id_unit_name_brief_1_dot___S_AC,1. ČS AC,捷克斯洛伐克第1集团军,捷克斯洛伐克第1集团军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11644,units,id_unit_name_brief_1_dot___eskoslovensk__Sbor,1. Československý Sbor,捷克斯洛伐克第1集团军流亡军,捷克斯洛伐克第1集团军流亡军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11651,units,id_unit_name_brief_1_minus_3_dot__BRO,1-3. BRO,第1和第3防御工事团,第1和第3防御工事团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11652,units,id_unit_name_brief_1_plus_2_dot__Komp_dot__I_dot__slash_FjR1,1+2. Komp. I./FjR1,德国1+2连第1营/第1空降猎兵团,德国1+2连第1营/第1空降猎兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11653,units,id_unit_name_brief_1_plus__32_Army_Tank_Bde_dot_,1+ 32 Army Tank Bde.,1+32军坦克旅,1+32军坦克旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11656,units,id_unit_name_brief_1_re_DMI,1ére DMI,第1摩洛哥步兵师,第1摩洛哥步兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11658,units,id_unit_name_brief_1_slash_10__Regina_RF,1/10ª Regina RF,1/10ª里贾纳步兵团,1/10ª里贾纳步兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11660,units,id_unit_name_brief_1_slash_1_dot__ChA,1/1. ChA,比利时第1阿登空军师第1团,比利时第1阿登空军师第1团,沿用原译,ChA 为阿登猎兵，原译“空军”有误；第1师确辖第1至第3团，但游戏斜线番号的层级和顺序缺少直接证据，暂保留原编号，待核实。 德文、俄文游戏资源亦保留斜线和 ChA，未给完整层级；拟用“1/1.阿登猎兵”保留原编号并修正兵种称呼，待证实番号层级。,ChA 为阿登猎兵，原译“空军”有误；第1师确辖第1至第3团，但游戏斜线番号的层级和顺序缺少直接证据，暂保留原编号，待核实。 德文、俄文游戏资源亦保留斜线和 ChA，未给完整层级；拟用“1/1.阿登猎兵”保留原编号并修正兵种称呼，待证实番号层级。,B010
+11661,units,id_unit_name_brief_1_slash_2nd_Punjab_Reg_dot_,1/2nd Punjab Reg.,第1/2旁遮普团,第1/2旁遮普团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11662,units,id_unit_name_brief_1_slash_KORR,1/KORR,国王第1私人皇家团,国王第1私人皇家团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11663,units,id_unit_name_brief_1_slash_RWKR,1/RWKR,皇家第1西肯特团,皇家第1西肯特团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11667,units,id_unit_name_brief_1e_RFM,1e RFM,法国第1海军陆战队步兵团,法国第1海军陆战队步兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11669,units,id_unit_name_brief_1er_RE,1er RE,第1外籍兵团,第1外籍兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11670,units,id_unit_name_brief_1er_RTA,1er RTA,阿尔及利亚第1散兵团,阿尔及利亚第1散兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11677,units,id_unit_name_brief_1st_Punjab,1st Punjab,第1旁遮普军,第1旁遮普军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11678,units,id_unit_name_brief_1st_Tower_Hamlets,1st Tower Hamlets,第1陶尔哈姆雷茨军,第1陶尔哈姆雷茨军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11750,units,id_unit_name_brief_20_dot__MD_a,20. MD a,第20摩托化师a队,第20摩托化师a队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+11912,units,id_unit_name_brief_22_dot__Algerien,22. Algerien,第22阿尔及利亚军,第22阿尔及利亚军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+12013,units,id_unit_name_brief_23_dot__junk,23. junk,沿海第23师,沿海第23师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+12022,units,id_unit_name_brief_242_dot__MD_a,242. MD a,第242摩托化师a队,第242摩托化师a队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B010
+12061,units,id_unit_name_brief_24_dot__HZ,24. HZ,第24边防营,第24边防营,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12070,units,id_unit_name_brief_24_dot__Marocain,24. Marocain,第24摩洛哥军,第24摩洛哥军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12071,units,id_unit_name_brief_24_dot__Mixte,24. Mixte,第24混合军,第24混合军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12114,units,id_unit_name_brief_255_dot__Naval_Inf_dot__Bde__lparenthesis_1_rparenthesis_,255. Naval Inf. Bde (1),第255海军步兵旅（1）,第255海军步兵旅（1）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12115,units,id_unit_name_brief_255_dot__Naval_Inf_dot__Bde__lparenthesis_2_rparenthesis_,255. Naval Inf. Bde (2),第255海军步兵旅（2）,第255海军步兵旅（2）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12129,units,id_unit_name_brief_258_dot__KG__lparenthesis_Tle_rparenthesis_,258. KG (Tle),第258战斗群（分支）,第258战斗群（分支）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12233,units,id_unit_name_brief_271_dot__V_dot_Gr_dot_,271. V.Gr.,第271人民掷弹兵师,第271人民掷弹兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12276,units,id_unit_name_brief_27_dot__SS_minus_FGrD_dot___singlequote_L_singlequote_,27. SS-FGrD. 'L',党卫队第27志愿掷弹兵师,党卫队第27志愿掷弹兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12287,units,id_unit_name_brief_281_dot__SD__lparenthesis_2_rparenthesis_,281. SD (2),第281警备师（2）,第281警备师（2）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12288,units,id_unit_name_brief_281_dot__SD__lparenthesis_3_rparenthesis_,281. SD (3),第281警备师（3）,第281警备师（3）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12307,units,id_unit_name_brief_286_dot__SD__lparenthesis__minus__rparenthesis_,286. SD (-),第286警备师（-）,第286警备师（-）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12343,units,id_unit_name_brief_28_dot__SS_minus_FGrD_dot___singlequote_W_singlequote_,28. SS-FGrD. 'W',党卫队第28志愿掷弹兵师,党卫队第28志愿掷弹兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12397,units,id_unit_name_brief_29_dot__Algerien,29. Algerien,第29阿尔及利亚军,第29阿尔及利亚军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12432,units,id_unit_name_brief_2_dot__Alarm_minus_Einheit,2. Alarm-Einheit,第2预警部队,第2预警部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12434,units,id_unit_name_brief_2_dot__BG,2. BG,第2旅,第2旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12438,units,id_unit_name_brief_2_dot__BR_MD,2. BR MD,英国第2机动师,英国第2机动师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12455,units,id_unit_name_brief_2_dot__DC__singlequote_EFTdF_singlequote_,2. DC 'EFTdF',第2“EFTdF”装甲师,第2“EFTdF”装甲师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12458,units,id_unit_name_brief_2_dot__DG__singlequote_Littorio_singlequote_,2. DG 'Littorio',利托里奥第2装甲师,利托里奥第2装甲师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12468,units,id_unit_name_brief_2_dot__DSP__lparenthesis_pol_rparenthesis_,2. DSP (pol),2. DSP (pol),2. DSP (pol),沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12479,units,id_unit_name_brief_2_dot__FPzD__Hermann_G_ring_,2. FPzD HG,第2“赫尔曼·戈林”伞兵装甲军,第2“赫尔曼·戈林”伞兵装甲军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12494,units,id_unit_name_brief_2_dot__Grp_dot__Munte,2. Grp. Munte,第2,第2,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12513,units,id_unit_name_brief_2_dot__Kav_dot__Bde,2. Kav. Bde,第2科夫旅,第2科夫旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12514,units,id_unit_name_brief_2_dot__Konica_Div_dot_,2. Konica Div.,第2柯尼卡师,第2柯尼卡师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12531,units,id_unit_name_brief_2_dot__PL_Mtn,2. PL Mtn,2. PL Mtn,2. PL Mtn,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12575,units,id_unit_name_brief_2_slash_1_dot__ChA,2/1. ChA,2/1.阿登空军师第1团,2/1.阿登空军师第1团,沿用原译,ChA 为阿登猎兵，原译“空军”有误；第1师确辖第1至第3团，但游戏斜线番号的层级和顺序缺少直接证据，暂保留原编号，待核实。 德文、俄文游戏资源亦保留斜线和 ChA，未给完整层级；拟用“2/1.阿登猎兵”保留原编号并修正兵种称呼，待证实番号层级。,ChA 为阿登猎兵，原译“空军”有误；第1师确辖第1至第3团，但游戏斜线番号的层级和顺序缺少直接证据，暂保留原编号，待核实。 德文、俄文游戏资源亦保留斜线和 ChA，未给完整层级；拟用“2/1.阿登猎兵”保留原编号并修正兵种称呼，待证实番号层级。,B011
+12576,units,id_unit_name_brief_2_slash_3rd_Btl_dot__25_dot__EAB,2/3rd Btl. 25. EAB,第2/3营第25东非旅,第2/3营第25东非旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12577,units,id_unit_name_brief_2_slash_4th_Btl_dot__25_dot__EAB,2/4th Btl. 25. EAB,第2/4营第25东非旅,第2/4营第25东非旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12578,units,id_unit_name_brief_2_slash_RIF,2/RIF,皇家第2爱尔兰燧发枪营,皇家第2爱尔兰燧发枪营,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12579,units,id_unit_name_brief_2_slash_RWKR__doublequote_Queen_singlequote_s_own_doublequote_,"2/RWKR ""Queen's own""",皇家第2西肯特团“女王自有”,皇家第2西肯特团“女王自有”,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12589,units,id_unit_name_brief_2e_RTA,2e RTA,阿尔及利亚第2散兵团,阿尔及利亚第2散兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12594,units,id_unit_name_brief_2nd_Chesire,2nd Chesire,第2柴郡军,第2柴郡军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12597,units,id_unit_name_brief_2nd_Punjab,2nd Punjab,第2旁遮普军,第2旁遮普军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B011
+12648,units,id_unit_name_brief_30_dot__Urals_Volunteer_Corps,30. Urals Vol. Corps,第30乌拉尔志愿军,第30乌拉尔志愿军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+12744,units,id_unit_name_brief_32_dot__Army_Tank_Bde_dot_,32. Army Tank Bde.,第32军坦克旅,第32军坦克旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+12869,units,id_unit_name_brief_34_dot__MR_Bde_dot_,34. MR Bde.,第34摩托化步枪旅,第34摩托化步枪旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+12875,units,id_unit_name_brief_34_dot__SS_minus_Frw_minus_GrD__singlequote_LN_singlequote_,34. SS-Frw-GrD 'LN',党卫队第34志愿掷弹兵师,党卫队第34志愿掷弹兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13005,units,id_unit_name_brief_375_dot__ITB,375. ITB,375. ITB,375. ITB,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13056,units,id_unit_name_brief_388_dot__FA,388. FA,第388军警营,第388军警营,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13088,units,id_unit_name_brief_38_dot__SS_minus_GrD__singlequote_N_singlequote_,38. SS-GrD 'N',党卫队第38掷弹兵师,党卫队第38掷弹兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13092,units,id_unit_name_brief_390_dot__FA,390. FA,第390军警营,第390军警营,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13099,units,id_unit_name_brief_391_dot__FA,391. FA,第391军警营,第391军警营,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13154,units,id_unit_name_brief_3_dot__BG,3. BG,第3旅,第3旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13193,units,id_unit_name_brief_3_dot__Geb,3. Geb,第3山地旅,第3山地旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13194,units,id_unit_name_brief_3_dot__Geb__lparenthesis_Ma_rparenthesis_,3. Geb (Ma),第3山地旅（主力）,第3山地旅（主力）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13197,units,id_unit_name_brief_3_dot__Grp_dot__Alpini,3. Grp. Alpini,第3意大利山地部队,第3意大利山地部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13208,units,id_unit_name_brief_3_dot__Hussars,3. Hussars,第3轻骑兵军,第3轻骑兵军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13217,units,id_unit_name_brief_3_dot__Kav_dot__Br_dot_,3. Kav. Br.,德因第3骑兵旅,德因第3骑兵旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13221,units,id_unit_name_brief_3_dot__LZ,3. LZ,第3空降兵,第3空降兵,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13247,units,id_unit_name_brief_3_dot__Pzgr,3. Pzgr,第3装甲掷弹兵师,第3装甲掷弹兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13251,units,id_unit_name_brief_3_dot__RdM,3. RdM,RdM第3军,RdM第3军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13253,units,id_unit_name_brief_3_dot__Reg_dot__Brandenburg,3. Reg. Brandenburg,勃兰登堡第3猎兵团,勃兰登堡第3猎兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13257,units,id_unit_name_brief_3_dot__SS_minus_PzD__singlequote_T_singlequote_,3. SS-PzD 'T',党卫军第3“T”装甲师,党卫军第3“T”装甲师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13261,units,id_unit_name_brief_3_dot__TA__lparenthesis_R_rparenthesis_,3. TA (R),第3坦克部队（后备军）,第3坦克集团军（R）,采用修订,斯大林格勒单位442为 Soviet 坦克部队，disaster_on_the_don 隶属司令部26（3. Tank Army）；德文 PA 可印证坦克集团军，R 的具体含义各语种均未展开。保留 R 待裁决。,斯大林格勒单位442为 Soviet 坦克部队，disaster_on_the_don 隶属司令部26（3. Tank Army）；德文 PA 可印证坦克集团军，R 的具体含义各语种均未展开。保留 R 待裁决。,B012
+13264,units,id_unit_name_brief_3_dot__T_CC,3. T CC,第3,第3,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13274,units,id_unit_name_brief_3_dot__junk,3. junk,沿海第3师,沿海第3师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13278,units,id_unit_name_brief_3_slash_15th_Punjab_Reg_dot_,3/15th Punjab Reg.,第3/15旁遮普团,第3/15旁遮普团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13280,units,id_unit_name_brief_3_slash_1_dot__ChA,3/1. ChA,3/1.阿登空军师第1团,3/1.阿登空军师第1团,沿用原译,ChA 为阿登猎兵，原译“空军”有误；第1师确辖第1至第3团，但游戏斜线番号的层级和顺序缺少直接证据，暂保留原编号，待核实。 德文、俄文游戏资源亦保留斜线和 ChA，未给完整层级；拟用“3/1.阿登猎兵”保留原编号并修正兵种称呼，待证实番号层级。,ChA 为阿登猎兵，原译“空军”有误；第1师确辖第1至第3团，但游戏斜线番号的层级和顺序缺少直接证据，暂保留原编号，待核实。 德文、俄文游戏资源亦保留斜线和 ChA，未给完整层级；拟用“3/1.阿登猎兵”保留原编号并修正兵种称呼，待证实番号层级。,B012
+13283,units,id_unit_name_brief_3e_Algeriens,3e RTA,阿尔及利亚第3散兵团,阿尔及利亚第3散兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13290,units,id_unit_name_brief_3e_RE,3e RE,第3外籍兵团,第3外籍兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B012
+13308,units,id_unit_name_brief_406_dot__z_dot_b_dot_V_dot_,406. z.b.V.,第406特遣,第406特遣,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13399,units,id_unit_name_brief_442_dot__zbV_dot_,442. zbV.,第442特遣队,第442特遣队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13415,units,id_unit_name_brief_44_dot__ID__doublequote_HuD_doublequote_,"44. ID ""HuD""",第44步兵师“最高条顿骑士”,第44步兵师“最高条顿骑士”,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13417,units,id_unit_name_brief_44_dot__ID__singlequote_HuD_singlequote_,44. ID 'HuD',第44HuD步兵师,第44HuD步兵师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13454,units,id_unit_name_brief_462_dot__Res,462. Res,第462预备师,第462预备师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13587,units,id_unit_name_brief_4_dot__GZ,4. GZ,第4守卫军,第4守卫军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13588,units,id_unit_name_brief_4_dot__Geb,4. Geb,第4山地旅,第4山地旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13611,units,id_unit_name_brief_4_dot__Kav_dot__Br_dot_,4. Kav. Br.,德因第4骑兵旅,德因第4骑兵旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13614,units,id_unit_name_brief_4_dot__LZ,4. LZ,第4空降兵,第4空降兵,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13647,units,id_unit_name_brief_4_dot__T_bori_H,4. Tábori H,匈牙利第4骑兵团,匈牙利第4骑兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13653,units,id_unit_name_brief_4_minus_6_dot__BRO,4-6. BRO,第4和第6防御工事团,第4和第6防御工事团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13654,units,id_unit_name_brief_4_slash_REKR,4/REKR,皇家第4东肯特团,皇家第4东肯特团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13660,units,id_unit_name_brief_4e_RTM,4e RTM,摩洛哥第4散兵团,摩洛哥第4散兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13683,units,id_unit_name_brief_50_dot__Brg_dot___singlequote_Imperiale_singlequote_,50. Brg. 'Imperiale',“帝国”第50军,“帝国”第50军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13794,units,id_unit_name_brief_553_comma__275_ID__lparenthesis_Remnants_rparenthesis_,"553, 275 ID (Remnants)","第553,275步兵师（残部）","第553,275步兵师（残部）",沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13809,units,id_unit_name_brief_55_dot__A_bad,55. A bad,第55 A bad,第55集团军 bad,采用修订,堡垒行动单位271为苏军突击部队；德俄资源均保留 bad，尚无关卡用途和后缀释义直接证据。只明确 A 的集团军层级，保留 bad 待裁决。,堡垒行动单位271为苏军突击部队；德俄资源均保留 bad，尚无关卡用途和后缀释义直接证据。只明确 A 的集团军层级，保留 bad 待裁决。,B013
+13864,units,id_unit_name_brief_57_dot__MR_Bde_dot_,57. MR Bde.,第57摩托化步枪旅,第57摩托化步枪旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13924,units,id_unit_name_brief_5_dot__GD,5. GD,第5近卫师,第5近卫师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13928,units,id_unit_name_brief_5_dot__GMRB,5. GMRB,第5近卫摩托步枪旅,第5近卫摩托步枪旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B013
+13980,units,id_unit_name_brief_5_dot__SS_minus_PzD__singlequote_W_singlequote_,5. SS-PzD 'W',党卫队第5“W”装甲师,党卫队第5“W”装甲师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+13996,units,id_unit_name_brief_5e_DBIM,5e DBIM,第5山地半旅,第5山地半旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14002,units,id_unit_name_brief_5th_Green_Howards,5th Green Howards,第5绿霍华德军团,第5绿霍华德军团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14004,units,id_unit_name_brief_600_dot__ID__lparenthesis_russ_dot__rparenthesis_,600. ID (russ.),第600步兵师（俄罗斯）,第600步兵师（俄罗斯）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14167,units,id_unit_name_brief_6_dot_GRC,6.GRC,第6近卫步枪军团,第6近卫步枪军团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14205,units,id_unit_name_brief_6_dot__Gebirgs_dot_,6. Gebirgs.,第6Gebirgs.,第6Gebirgs.,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14216,units,id_unit_name_brief_6_dot__Guards_TB,6. Guards TB,第6近卫坦克旅,第6近卫坦克旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14227,units,id_unit_name_brief_6_dot__Leg_dot__Etrangere,6. Leg. Etrangere,第6法国外籍军团,第6法国外籍军团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14251,units,id_unit_name_brief_6_dot__T_bori_H,6. Tábori H,匈牙利第6骑兵团,匈牙利第6骑兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14261,units,id_unit_name_brief_6_dot__junk,6. junk,沿海第6师,沿海第6师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14263,units,id_unit_name_brief_6_minus_7_Chassuers_d_singlequote_Afrique,6-7 Chassuers d'Afrique,第6和第7法国非洲军团,第6和第7法国非洲军团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14267,units,id_unit_name_brief_6e_RTA,6e RTA,阿尔及利亚第6散兵团,阿尔及利亚第6散兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14330,units,id_unit_name_brief_72_dot__MTN,72. MTN,第72山脉部队,第72山脉部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14420,units,id_unit_name_brief_7__CC_dot_NN_dot___singlequote_F_dot__Battisti_singlequote_,7ª CC.NN. 'F. Battisti',第7“F浸信会”黑衫军团,第7“F浸信会”黑衫军团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14422,units,id_unit_name_brief_7_comma_8_comma_12_dot__BRO,"7,8,12. BRO",第7、8、12防御工事团,第7、8、12防御工事团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14447,units,id_unit_name_brief_7_dot__Flieger,7. Flieger,第7航空兵团,第7航空兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14448,units,id_unit_name_brief_7_dot__Flieger__lparenthesis_KG_rparenthesis_,7. Flieger (KG),第7航空兵团（战斗群）,第7航空兵团（战斗群）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14491,units,id_unit_name_brief_7_dot__PzD__lparenthesis_Tle_dot__rparenthesis_,7. PzD (Tle.),第7装甲师（分支）,第7装甲师（分支）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14510,units,id_unit_name_brief_7_dot__Tunisien,7. Tunisien,第7突尼斯军,第7突尼斯军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14513,units,id_unit_name_brief_7_dot__junk,7. junk,沿海第7师,沿海第7师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14646,units,id_unit_name_brief_8_dot__Border,8. Border,第8边境师,第8边境师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B014
+14672,units,id_unit_name_brief_8_dot__Guards_TB,8. Guards TB,第8近卫坦克旅,第8近卫坦克旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14691,units,id_unit_name_brief_8_dot__PzD__lparenthesis_Tle_dot__rparenthesis_,8. PzD (Tle.),第8装甲师（分支）,第8装甲师（分支）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14705,units,id_unit_name_brief_8_dot__T_bori_H,8. Tábori H,匈牙利第8骑兵团,匈牙利第8骑兵团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14706,units,id_unit_name_brief_8_dot__T_bori_H__lparenthesis_Tle_rparenthesis_,8. Tábori H (Tle),匈牙利第8骑兵团（分支）,匈牙利第8骑兵团（分支）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14796,units,id_unit_name_brief_999_dot__Afrika_Div_dot___lparenthesis__minus__rparenthesis_,999. Afrika Div. (-),第999非洲师（-）,第999非洲师（-）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14884,units,id_unit_name_brief_9_dot__junk,9. junk,沿海第9师,沿海第9师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14885,units,id_unit_name_brief_9_minus_10_dot__BRO,9-10. BRO,第9和第10防御工事团,第9和第10防御工事团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14892,units,id_unit_name_brief_AHSP,AHSP,AHSP,AHSP,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14893,units,id_unit_name_brief_A_dot__minus_Sch_tzen_minus_Reg_dot__961,A.-Schützen-Reg. 961,第961非洲步枪团,第961非洲步枪团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14894,units,id_unit_name_brief_A_dot__minus_Sch_tzen_minus_Reg_dot__962,A.-Schützen-Reg. 962,第962非洲步枪团,第962非洲步枪团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14895,units,id_unit_name_brief_A_dot__minus_Sch_tzen_minus_Reg_dot__963,A.-Schützen-Reg. 963,第963非洲步枪团,第963非洲步枪团,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14896,units,id_unit_name_brief_Abs_dot__Benigni,Abs. Benigni,Abs. Benigni,Abs. Benigni,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14897,units,id_unit_name_brief_Abs_dot__Buhse,Abs. Buhse,布斯区,布斯区,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14898,units,id_unit_name_brief_Abs_dot__Nord,Abs. Nord,Abs. Nord,Abs. Nord,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14899,units,id_unit_name_brief_Abs_dot__Tunis,Abs. Tunis,Abs. Tunis,Abs. Tunis,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14900,units,id_unit_name_brief_Abs_dot___singlequote_Bizerte_singlequote_,Abs. 'Bizerte',Abs. 'Bizerte',Abs. 'Bizerte',沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14901,units,id_unit_name_brief_Abs_dot___singlequote_Tunis_singlequote_,Abs. 'Tunis',Abs. 'Tunis',Abs. 'Tunis',沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14905,units,id_unit_name_brief_Ackcol,Ackcol,阿克科尔军,阿克科尔军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14909,units,id_unit_name_brief_Afrika_minus_Reg_dot__361__lparenthesis_v_rparenthesis_,Afrika-Reg. 361 (v),第361非洲团（v）,第361非洲团（v）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14910,units,id_unit_name_brief_Al_dot__Einh_dot___lparenthesis_1_rparenthesis_,Al. Einh. (1),应急部队（1）,应急部队（1）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14911,units,id_unit_name_brief_Al_dot__Einh_dot___lparenthesis_2_rparenthesis_,Al. Einh. (2),应急部队（2）,应急部队（2）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14912,units,id_unit_name_brief_Alamein_box,Alamein box,阿拉曼包围圈驻军,阿拉曼包围圈驻军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14917,units,id_unit_name_brief_Alarm_Einheiten,Alarm Einheiten,警报部队,警报部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14918,units,id_unit_name_brief_Alarmeinh_dot_,Alarmeinh.,警报部队,警报部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14920,units,id_unit_name_brief_Alarmeinheiten,Alarmeinheiten,警报部队,警报部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14931,units,id_unit_name_brief_BA_Partheni,BA Partheni,帕赛尼炮兵部队,帕赛尼炮兵部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14932,units,id_unit_name_brief_BG_Ri_najaski,BG Rišnajaski,里什纳贾斯基旅,里什纳贾斯基旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14933,units,id_unit_name_brief_BG_Risnjak,BG Risnjak,里森贾克旅,里森贾克旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14934,units,id_unit_name_brief_BG_Triglavski,BG Triglavski,特里格拉夫斯基旅,特里格拉夫斯基旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14945,units,id_unit_name_brief_BR_Gds_dot__Armd,BR Gds. Armd,英国禁卫装甲师,英国禁卫装甲师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14946,units,id_unit_name_brief_BR_Guards_Armored,BR Guards Armored,英国近卫装甲师,英国近卫装甲师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14952,units,id_unit_name_brief_Bardia,Bardia,巴迪亚军,巴迪亚军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14968,units,id_unit_name_brief_Bfh_dot__Alpenvorland,Bfh. Alpenvorland,阿尔卑斯山麓战区司令,阿尔卑斯山麓战区司令,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14969,units,id_unit_name_brief_Bir_Hacheim,Bir Hacheim,比尔哈凯姆军,比尔哈凯姆军,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14973,units,id_unit_name_brief_Br_dot__4_Munte__lparenthesis_1_rparenthesis_,Br. 4 Munte (1),罗马尼亚第4山地旅（1）,罗马尼亚第4山地旅（1）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+14974,units,id_unit_name_brief_Br_dot__4_Munte__lparenthesis_2_rparenthesis_,Br. 4 Munte (2),罗马尼亚第4山地旅（2）,罗马尼亚第4山地旅（2）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+15006,units,id_unit_name_brief_Brig_dot__Po_areva_ki,Brig. Požarevački,消防旅,消防旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+15008,units,id_unit_name_brief_Brig_dot__Savski,Brig. Savski,萨斯基亚旅,萨斯基亚旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B015
+15030,units,id_unit_name_brief_Brigata_23__lparenthesis_1_rparenthesis_,Brigata 23 (1),第23旅（1）,第23旅（1）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15031,units,id_unit_name_brief_Brigata_23__lparenthesis_2_rparenthesis_,Brigata 23 (2),第23旅（2）,第23旅（2）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15036,units,id_unit_name_brief_CAA_minus_Sahariane,CAA-Sahariane,撒哈拉机械连,撒哈拉机械连,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15037,units,id_unit_name_brief_CAMIIONETA,CAMIIONETA,CAMIIONETA,CAMIIONETA,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15038,units,id_unit_name_brief_CB__doublequote_Ariete_doublequote_,"CB ""Ariete""",“阿里亚特”战斗群,“阿里亚特”战斗群,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15039,units,id_unit_name_brief_CFA,CFA,海角野战炮兵,海角野战炮兵,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15042,units,id_unit_name_brief_CSH,CSH,CSH,CSH,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15043,units,id_unit_name_brief_CZ,CZ,CZ,CZ,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15044,units,id_unit_name_brief_C_dot__Btl_dot__cmdo,C. Btl. cmdo,英国突击营C,英国突击营C,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15062,units,id_unit_name_brief_Centauro,Centauro,半人马,半人马,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15075,units,id_unit_name_brief_Combeforce,Combeforce,峡谷部队,峡谷部队,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15076,units,id_unit_name_brief_Composite_Motor_Bde_dot_,Composite Motor Bde.,复合摩托化旅,复合摩托化旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15087,units,id_unit_name_brief_DGr_dot__Bether__lparenthesis_KG1_rparenthesis_,DGr. Bether (KG1),“贝瑟”师级战斗群（1）,“贝瑟”师级战斗群（1）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15088,units,id_unit_name_brief_DGr_dot__Bether__lparenthesis_KG2_rparenthesis_,DGr. Bether (KG2),“贝瑟”师级战斗群（2）,“贝瑟”师级战斗群（2）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15089,units,id_unit_name_brief_DGr_dot__Bether__lparenthesis_KG3_rparenthesis_,DGr. Bether (KG3),“贝瑟”师级战斗群（3）,“贝瑟”师级战斗群（3）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15210,units,id_unit_name_brief_Divizia_35__lparenthesis_R_rparenthesis_,Divizia 35 (R),罗马尼亚第35师（步枪）,罗马尼亚第35师（步枪）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15245,units,id_unit_name_brief_Divizia_9_Cavalerie__lparenthesis_Tle_dot__rparenthesis_,Divizia 9 Cavalerie (Tle.),罗马尼亚第9骑兵师（分支）,罗马尼亚第9骑兵师（分支）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15249,units,id_unit_name_brief_Divizia_Garda__lparenthesis_1_rparenthesis_,Divizia Garda (1),罗马尼亚护卫师（1）,罗马尼亚护卫师（1）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15250,units,id_unit_name_brief_Divizia_Garda__lparenthesis_2_rparenthesis_,Divizia Garda (2),罗马尼亚护卫师（2）,罗马尼亚护卫师（2）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15251,units,id_unit_name_brief_Divizia_Graniceri__lparenthesis_1_rparenthesis_,Divizia Graniceri (1),罗马尼亚边境护卫师（1）,罗马尼亚边境护卫师（1）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15252,units,id_unit_name_brief_Divizia_Graniceri__lparenthesis_2_rparenthesis_,Divizia Graniceri (2),罗马尼亚边境护卫师（2）,罗马尼亚边境护卫师（2）,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15253,units,id_unit_name_brief_Divizia_T_dot__Vladimirescu,Divizia T. Vladimirescu,都铎·弗拉基米雷斯库师,都铎·弗拉基米雷斯库师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15254,units,id_unit_name_brief_Divizia__doublequote_Romania_Mare_doublequote_,"Divizia ""Romania Mare""",“大罗马尼亚”装甲师,“大罗马尼亚”装甲师,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15293,units,id_unit_name_brief_Erikoisprikaati,Erikoisprikaati,特战旅,特战旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15298,units,id_unit_name_brief_FBB,FBB,贝尔福要塞旅,贝尔福要塞旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15299,units,id_unit_name_brief_FB_Bde,FB Bde,贝尔福要塞旅,贝尔福要塞旅,沿用原译,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,B016
+15300,units,id_unit_name_brief_FB_Br_dot_,FB Br.,贝尔福要塞团,贝尔福要塞团,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15316,units,id_unit_name_brief_FGr_Bde,FGr Bde,FGr Bde,FGr Bde,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15323,units,id_unit_name_brief_FJ_minus_PzGr_2_HG,FJ-PzGr 2 HG,第2空降装甲掷弹兵团,第2空降装甲掷弹兵团,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15330,units,id_unit_name_brief_FJ_minus_Reg_dot___singlequote_Barenthin_singlequote_,FJ-Reg. 'Barenthin',巴瑞信空降猎兵团,巴瑞信空降猎兵团,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15331,units,id_unit_name_brief_FPB,FPB,FPB,FPB,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15332,units,id_unit_name_brief_FR_Berditchev,FR Berditchev,别尔基切夫驻防军,别尔基切夫驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15333,units,id_unit_name_brief_FR_Brest,FR Brest,布雷斯特驻防军,布雷斯特驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15334,units,id_unit_name_brief_FR_Grodno,FR Grodno,戈罗德诺驻防军,戈罗德诺驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15335,units,id_unit_name_brief_FR_Kamenets,FR Kamenets,卡梅涅茨驻防军,卡梅涅茨驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15336,units,id_unit_name_brief_FR_Kaunas,FR Kaunas,考纳斯驻防军,考纳斯驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15337,units,id_unit_name_brief_FR_Korosten,FR Korosten,科罗斯坚驻防军,科罗斯坚驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15338,units,id_unit_name_brief_FR_Libava,FR Libava,利耶帕亚驻防军,利耶帕亚驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15339,units,id_unit_name_brief_FR_Minsk,FR Minsk,明斯克驻防军,明斯克驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15340,units,id_unit_name_brief_FR_Mozyr,FR Mozyr,莫济里驻防军,莫济里驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15341,units,id_unit_name_brief_FR_Osovets,FR Osovets,奥索维茨驻防军,奥索维茨驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15342,units,id_unit_name_brief_FR_Polotsk,FR Polotsk,波洛茨克驻防军,波洛茨克驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15343,units,id_unit_name_brief_FR_Proskurov_1,FR Proskurov 1,普罗斯库罗夫第1驻防军,普罗斯库罗夫第1驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15344,units,id_unit_name_brief_FR_Proskurov_2,FR Proskurov 2,普罗斯库罗夫第2驻防军,普罗斯库罗夫第2驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15345,units,id_unit_name_brief_FR_Prut,FR Prut,普鲁特驻防军,普鲁特驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15346,units,id_unit_name_brief_FR_Sebezh,FR Sebezh,谢别日驻防军,谢别日驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15347,units,id_unit_name_brief_FR_Siauliai,FR Siauliai,希奥利艾驻防军,希奥利艾驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15348,units,id_unit_name_brief_FR_Slutsk,FR Slutsk,斯卢茨克驻防军,斯卢茨克驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15349,units,id_unit_name_brief_FR_Sortavala_1,FR Sortavala 1,索尔塔瓦拉第1驻防军,索尔塔瓦拉第1驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15350,units,id_unit_name_brief_FR_Sortavala_2,FR Sortavala 2,索尔塔瓦拉第2驻防军,索尔塔瓦拉第2驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15351,units,id_unit_name_brief_FR_Tiraspol,FR Tiraspol,蒂拉斯波尔驻防军,蒂拉斯波尔驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15352,units,id_unit_name_brief_FR_Ventspils,FR Ventspils,文茨皮尔斯驻防军,文茨皮尔斯驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15353,units,id_unit_name_brief_FR_Vyborg_1,FR Vyborg 1,尼堡第1驻防军,尼堡第1驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15354,units,id_unit_name_brief_FR_Vyborg_2,FR Vyborg 2,尼堡第2驻防军,尼堡第2驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15355,units,id_unit_name_brief_FR_Vyborg_3,FR Vyborg 3,尼堡第3驻防军,尼堡第3驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15356,units,id_unit_name_brief_FR_XIX_Corps,FR XIX Corps,法国第19军,法国第19军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15357,units,id_unit_name_brief_FR_Zambrow,FR Zambrow,占布罗夫驻防军,占布罗夫驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15358,units,id_unit_name_brief_FR_Zhitomir_1,FR Zhitomir 1,日托米尔第1驻防军,日托米尔第1驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15359,units,id_unit_name_brief_FR_Zhitomir_2,FR Zhitomir 2,日托米尔第2驻防军,日托米尔第2驻防军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15360,units,id_unit_name_brief_FWS,FWS,FWS,FWS,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15374,units,id_unit_name_brief_Festung_Beveland,Festung Beveland,南贝弗兰要塞,南贝弗兰要塞,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15397,units,id_unit_name_brief_FjR__singlequote_Barenthin_singlequote_,FjR 'Barenthin',巴瑞信空降猎兵团,巴瑞信空降猎兵团,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15405,units,id_unit_name_brief_Fjg_minus_PzGrD__Hermann_G_ring___lparenthesis_Tle_rparenthesis_,Fjg-PzGrD HG (Tle),“赫尔曼·戈林”伞兵装甲掷弹兵师（分支）,“赫尔曼·戈林”伞兵装甲掷弹兵师（分支）,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15422,units,id_unit_name_brief_Foggia_Lfth_dot_,Foggia Lfth.,福贾空军,福贾空军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15423,units,id_unit_name_brief_Folgore_CG,Folgore CG,福尔戈海岸卫队,福尔戈海岸卫队,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15442,units,id_unit_name_brief_GG_dot_FF_dot_,GG.FF.,年轻的法西斯军,年轻的法西斯军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15444,units,id_unit_name_brief_GR_dot__136,GR. 136,第136集团军,第136集团军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15445,units,id_unit_name_brief_GR_dot__143,GR. 143,第143集团军,第143集团军,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15446,units,id_unit_name_brief_G_dot_1,G.1,G.1,G.1,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15447,units,id_unit_name_brief_G_dot_2,G.2,G.2,G.2,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15456,units,id_unit_name_brief_GdC__doublequote_Folgore_doublequote_,"GdC ""Folgore""",“佛格雷”战斗群,“佛格雷”战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15459,units,id_unit_name_brief_Gds_dot__Armd,Gds. Armd,禁卫装甲师,禁卫装甲师,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15464,units,id_unit_name_brief_Gen_dot__Gouv_dot___lparenthesis_Ma_rparenthesis_,Gen. Gouv. (Ma),波兰总督府部队（主力）,波兰总督府部队（主力）,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15465,units,id_unit_name_brief_Gen_dot__Gouv_dot___lparenthesis_Tle_rparenthesis_,Gen. Gouv. (Tle),波兰总督府部队（分支）,波兰总督府部队（分支）,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15472,units,id_unit_name_brief_Gr_dot_D_dot_,Gr.D.,步兵团,步兵团,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15473,units,id_unit_name_brief_Gr_dot_L_dot_Brig_dot_,Gr.L.Brig.,L掷弹兵团旅,L掷弹兵团旅,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15477,units,id_unit_name_brief_Gr_dot_Reg_dot__z_dot_b_dot_V_dot__752,Gr.Reg. z.b.V. 752,第752特种掷弹兵团,第752特种掷弹兵团,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15478,units,id_unit_name_brief_Gr_dot__Abraham,Gr. Abraham,亚伯拉罕战斗群,亚伯拉罕战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15479,units,id_unit_name_brief_Gr_dot__Allmendinger,Gr. Allmendinger,阿尔门丁格尔战斗群,阿尔门丁格尔战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15480,units,id_unit_name_brief_Gr_dot__Ameiser,Gr. Ameiser,阿梅瑟战斗群,阿梅瑟战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15481,units,id_unit_name_brief_Gr_dot__Auleb,Gr. Auleb,奥勒布战斗群,奥勒布战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15482,units,id_unit_name_brief_Gr_dot__Ax,Gr. Ax,艾克斯战斗群,艾克斯战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15483,units,id_unit_name_brief_Gr_dot__B_hme,Gr. Böhme,伯赫梅战斗群,伯赫梅战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15484,units,id_unit_name_brief_Gr_dot__B_ttcher,Gr. Böttcher,库珀战斗群,库珀战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15485,units,id_unit_name_brief_Gr_dot__Babel,Gr. Babel,巴别塔战斗群,巴别塔战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15486,units,id_unit_name_brief_Gr_dot__Barwalde,Gr. Barwalde,巴瓦尔德战斗群,巴瓦尔德战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15487,units,id_unit_name_brief_Gr_dot__Becker,Gr. Becker,贝克尔战斗群,贝克尔战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15488,units,id_unit_name_brief_Gr_dot__Bergen,Gr. Bergen,卑尔根战斗群,卑尔根战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15489,units,id_unit_name_brief_Gr_dot__Berger,Gr. Berger,伯格尔战斗群,伯格尔战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15490,units,id_unit_name_brief_Gr_dot__Berlin,Gr. Berlin,柏林战斗群,柏林战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15491,units,id_unit_name_brief_Gr_dot__Bormann,Gr. Bormann,鲍曼战斗群,鲍曼战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15492,units,id_unit_name_brief_Gr_dot__Braun,Gr. Braun,布劳恩战斗群,布劳恩战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15493,units,id_unit_name_brief_Gr_dot__Breit,Gr. Breit,布莱特战斗群,布莱特战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15495,units,id_unit_name_brief_Gr_dot__Dauner,Gr. Dauner,道纳尔战斗群,道纳尔战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15496,units,id_unit_name_brief_Gr_dot__Decker,Gr. Decker,德克尔战斗群,德克尔战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15497,units,id_unit_name_brief_Gr_dot__Denecke,Gr. Denecke,德内克战斗群,德内克战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15498,units,id_unit_name_brief_Gr_dot__Denicke,Gr. Denicke,丹尼克战斗群,丹尼克战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15499,units,id_unit_name_brief_Gr_dot__Fischer,Gr. Fischer,菲舍尔战斗群,菲舍尔战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15500,units,id_unit_name_brief_Gr_dot__Fl_rke,Gr. Flörke,弗洛尔克战斗群,弗洛尔克战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15501,units,id_unit_name_brief_Gr_dot__Friedrich,Gr. Friedrich,弗雷德里希战斗群,弗雷德里希战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15502,units,id_unit_name_brief_Gr_dot__G_mbe,Gr. Gümbe,古姆贝战斗群,古姆贝战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15503,units,id_unit_name_brief_Gr_dot__Gaudecker,Gr. Gaudecker,高德克战斗群,高德克战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15504,units,id_unit_name_brief_Gr_dot__Gerecke,Gr. Gerecke,格勒克战斗群,格勒克战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15505,units,id_unit_name_brief_Gr_dot__Gonell,Gr. Gonell,戈内尔战斗群,戈内尔战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15506,units,id_unit_name_brief_Gr_dot__Grolig,Gr. Grolig,格罗利格战斗群,格罗利格战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15507,units,id_unit_name_brief_Gr_dot__Gumbe,Gr. Gumbe,甘贝战斗群,甘贝战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15508,units,id_unit_name_brief_Gr_dot__Hannibal,Gr. Hannibal,汉尼拔战斗群,汉尼拔战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15509,units,id_unit_name_brief_Gr_dot__Harteneck,Gr. Harteneck,哈特内克战斗群,哈特内克战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15510,units,id_unit_name_brief_Gr_dot__Kessel,Gr. Kessel,凯瑟尔战斗群,凯瑟尔战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15511,units,id_unit_name_brief_Gr_dot__Kil,Gr. Kil,基里战斗群,基里战斗群,沿用原译,缩写或专名及其编制关系待核实，暂保留原译。,,B017
+15648,units,id_unit_name_brief_HG_Cardiff,HG Cardiff,HG加的夫,HG加的夫,沿用原译,集群缩写的规模或专名译法待核实，暂保留原译。,,B018
+15657,units,id_unit_name_brief_HG_Leeds,HG Leeds,HG利兹,HG利兹,沿用原译,集群缩写的规模或专名译法待核实，暂保留原译。,,B018
+15671,units,id_unit_name_brief_HG_Norwich,HG Norwich,HG诺里奇,HG诺里奇,沿用原译,集群缩写的规模或专名译法待核实，暂保留原译。,,B018
+15676,units,id_unit_name_brief_HG_Swansea,HG Swansea,HG斯旺西,HG斯旺西,沿用原译,集群缩写的规模或专名译法待核实，暂保留原译。,,B018
+15678,units,id_unit_name_brief_HMK_Garde,HMK Garde,HMK加尔德,HMK加尔德,沿用原译,集群缩写的规模或专名译法待核实，暂保留原译。,,B018
+15723,units,id_unit_name_brief_II_dot__FK,II. FK,II. FK,II. FK,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B019
+15724,units,id_unit_name_brief_II_dot__KR_Mitte,II. KR Mitte,第2中央骑兵团,第2中央骑兵团,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B019
+15805,units,id_unit_name_brief_I_slash_KJA__doublequote_Brandenburg_doublequote_,"I/KJA ""Brandenburg""",空降猎兵团“勃兰登堡”1营,空降猎兵团“勃兰登堡”1营,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B019
+15820,units,id_unit_name_brief_Jagd_Kdo_dot__7,Jagd Kdo. 7,第7猎人突击队,第7猎人突击队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B019
+15824,units,id_unit_name_brief_KB_Komovi,KB Komovi,KB科莫维,KB科莫维,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B019
+15926,units,id_unit_name_brief_KG_dot__Wahl_Kranke,KG. Wahl Kranke,瓦尔克兰克战斗群,瓦尔克兰克战斗群,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B019
+15929,units,id_unit_name_brief_KG_dot___singlequote_Holzinger_singlequote_,KG. 'Holzinger',霍尔津格战斗群,霍尔津格战斗群,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B019
+15935,units,id_unit_name_brief_KODAT,KODAT,科达特,科达特,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B019
+15936,units,id_unit_name_brief_KV__singlequote_Bizerte_singlequote_,KV 'Bizerte',KV比塞大,KV比塞大,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B019
+15950,units,id_unit_name_brief_K_stenaschnitt_GL,Küstenaschnitt GL,沿海GL,沿海GL,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15954,units,id_unit_name_brief_Kdf_dot__v_dot__Taman,Kdf. v. Taman,塔曼第五指挥部,塔曼第五指挥部,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15960,units,id_unit_name_brief_Kesse__Cs_dot_,Kesseő Cs.,凯西欧战斗群,凯西欧战斗群,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15962,units,id_unit_name_brief_Kom_dot__Gr_dot__1,Kom. Gr. 1,第1连级战斗群,第1连级战斗群,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15971,units,id_unit_name_brief_Kpf_dot__Kdt_dot__Tarnopol,Kpf. Kdt. Tarnopol,塔诺波尔指挥部,塔诺波尔指挥部,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15972,units,id_unit_name_brief_Kpf_dot__minus_Kdt_dot___singlequote_Mitte_singlequote_,Kpf.-Kdt. 'Mitte',中间指挥部,中间指挥部,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15973,units,id_unit_name_brief_Kpf_dot__minus_Kdt_dot___singlequote_S_d_singlequote_,Kpf.-Kdt. 'Süd',南面指挥部,南面指挥部,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15975,units,id_unit_name_brief_Krasnodar_NO,Krasnodar NO,克拉斯诺达尔NO,克拉斯诺达尔NO,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15981,units,id_unit_name_brief_LOW,LOW,LOW,LOW,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15984,units,id_unit_name_brief_LSSAH,LSSAH,武装党卫队第1师“阿道夫·希特勒警卫旗队”,武装党卫队第1师“阿道夫·希特勒警卫旗队”,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15987,units,id_unit_name_brief_LWF__singlequote_Italien_singlequote_,LWF 'Italien',意大利空军野战师,意大利空军野战师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+15999,units,id_unit_name_brief_L_dot_P_dot_,L.P.,L.P.,L.P.,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16000,units,id_unit_name_brief_L_dot__Brigata__singlequote_Imperiali_singlequote_,L. Brigata 'Imperiali',第50“帝国旅”,第50“帝国旅”,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16002,units,id_unit_name_brief_L_tzen,Lötzen,吉日茨科,吉日茨科,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16009,units,id_unit_name_brief_Lettische_SS_minus_FB,Lettische SS-FB,拉脱维亚党卫军,拉脱维亚党卫军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16011,units,id_unit_name_brief_Lichte_Div_dot_,Lichte Div.,轻装步兵师,轻装步兵师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16012,units,id_unit_name_brief_Lw_dot__Sperr_dot__Gr_dot__Meyer,Lw. Sperr. Gr. Meyer,迈耶德国空军封锁战斗群,迈耶德国空军封锁战斗群,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16015,units,id_unit_name_brief_MB__doublequote_Narva_doublequote_,"MB ""Narva""",“纳尔瓦”摩托化营,“纳尔瓦”摩托化营,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16016,units,id_unit_name_brief_MI,MI,希腊骑兵师,希腊骑兵师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16024,units,id_unit_name_brief_March_Division__singlequote_Mathenet_singlequote_,March Division 'Mathenet',“马赛奈特”突进师,“马赛奈特”突进师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16036,units,id_unit_name_brief_Metsavennad_KN,Metsavennad KN,森林兄弟（2）,森林兄弟（2）,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16060,units,id_unit_name_brief_OW_Chojnice,OW Chojnice,OW乔尼丝,OW乔尼丝,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16061,units,id_unit_name_brief_OW_Ko_cierzyna,OW Kościerzyna,OW科希切日纳,OW科希切日纳,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16062,units,id_unit_name_brief_O_dot_F_dot_K_dot__Donez,O.F.K. Donez,顿涅茨最高野战指挥部,顿涅茨最高野战指挥部,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16072,units,id_unit_name_brief_Oravsk__Skupina,Oravská Skupina,捷克斯洛伐克地方战斗群,捷克斯洛伐克地方战斗群,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16079,units,id_unit_name_brief_Ost_dot__595,Ost. 595,第595东部,第595东部,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16081,units,id_unit_name_brief_PD_dot__Vak_Asten,PD. Vak Asten,瓦克·阿斯滕装甲师,瓦克·阿斯滕装甲师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16082,units,id_unit_name_brief_PD_dot__Vak_Bakel,PD. Vak Bakel,瓦克·贝克尔装甲师,瓦克·贝克尔装甲师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16083,units,id_unit_name_brief_PD_dot__Vak_Erp,PD. Vak Erp,瓦克·厄尔普装甲师,瓦克·厄尔普装甲师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16084,units,id_unit_name_brief_PD_dot__Vak_Schaijk,PD. Vak Schaijk,瓦克·舍伊克装甲师,瓦克·舍伊克装甲师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16085,units,id_unit_name_brief_PD_dot__Vak_Weert,PD. Vak Weert,瓦克·威特装甲师,瓦克·威特装甲师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16094,units,id_unit_name_brief_Panzer_minus_Reg_dot__HG,Panzer-Reg. HG,装甲团集团军群,装甲团集团军群,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16110,units,id_unit_name_brief_Pernau_Selbstschutz,Pernau Selbstschutz,爱沙尼亚自卫团,爱沙尼亚自卫团,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16114,units,id_unit_name_brief_Pluk__to_n__Vozby,Pluk Útočné Vozby,捷克斯洛伐克突击载具团,捷克斯洛伐克突击载具团,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16117,units,id_unit_name_brief_Pol_dot__Br_dot___singlequote_Wirth_singlequote_,Pol. Br. 'Wirth',“沃斯”警备旅,“沃斯”警备旅,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16118,units,id_unit_name_brief_Pol_dot__Reg_dot_,Pol. Reg.,党卫军警察步兵团,党卫军警察步兵团,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16121,units,id_unit_name_brief_Pol_dot___lparenthesis_1_rparenthesis_,Pol. (1),警察部队（1）,警察部队（1）,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B020
+16186,units,id_unit_name_brief_Pz_dot_Gr_dot__E,Pz.Gr. E,装甲掷弹兵师E,装甲掷弹兵师E,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16225,units,id_unit_name_brief_RAEF_minus_Somalie,RAEF-Somalie,法属赤道非洲-索马里团,法属赤道非洲-索马里团,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16231,units,id_unit_name_brief_RB_8__lparenthesis_Ariete_rparenthesis_,RB 8 (Ariete),第8狙击兵团（阿里亚特）,第8狙击兵团（阿里亚特）,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16232,units,id_unit_name_brief_RC_32__lparenthesis_Ariete_rparenthesis_,RC 32 (Ariete),第32装甲团（阿里亚特）,第32装甲团（阿里亚特）,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16233,units,id_unit_name_brief_RECAM,RECAM,机动军团侦察组,机动军团侦察组,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16265,units,id_unit_name_brief_RR_dot__1,RR. 1,第1退休后备军,第1退休后备军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16266,units,id_unit_name_brief_RR_dot__2,RR. 2,第2退休后备军,第2退休后备军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16267,units,id_unit_name_brief_RR_dot__21,RR. 21,第21退休后备军,第21退休后备军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16268,units,id_unit_name_brief_RR_dot__22,RR. 22,第22退休后备军,第22退休后备军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16269,units,id_unit_name_brief_RTR_force,RTR force,皇家坦克团部队,皇家坦克团部队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16270,units,id_unit_name_brief_RV_1,RV 1,英国第1步枪志愿军,英国第1步枪志愿军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16271,units,id_unit_name_brief_RV_2,RV 2,英国第2步枪志愿军,英国第2步枪志愿军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16272,units,id_unit_name_brief_RV_3,RV 3,英国第3步枪志愿军,英国第3步枪志愿军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16277,units,id_unit_name_brief_Raja_JP_dot__5,Raja JP. 5,Raja JP. 5,Raja JP. 5,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16278,units,id_unit_name_brief_Raja_JP_dot__6,Raja JP. 6,Raja JP.6,Raja JP.6,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16279,units,id_unit_name_brief_Raja_JP_dot__8,Raja JP. 8,Raja JP.8,Raja JP.8,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16281,units,id_unit_name_brief_Rdf_dot__Jg_dot__10,Rdf. Jg. 10,自行车猎兵师,自行车猎兵师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16331,units,id_unit_name_brief_Reval_Selbstschutz,Reval Selbstschutz,塔林民兵,塔林民兵,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16338,units,id_unit_name_brief_Rgt_dot__Gneis,Rgt. Gneis,片麻岩团,片麻岩团,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16340,units,id_unit_name_brief_Rhodos_D,Rhodos D,罗德岛师,罗德岛师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16341,units,id_unit_name_brief_Robcol,Robcol,罗科尔军,罗科尔军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16345,units,id_unit_name_brief_Rv_dot_Pr_dot_,Rv.Pr.,Rv.Pr.,Rv.Pr.,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16347,units,id_unit_name_brief_SEACOL,SEACOL,西科尔军,西科尔军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16348,units,id_unit_name_brief_SF_1,SF 1,第1特种部队,第1特种部队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16349,units,id_unit_name_brief_SF_2,SF 2,第2特种部队,第2特种部队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16350,units,id_unit_name_brief_SF_3,SF 3,第3特种部队,第3特种部队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16351,units,id_unit_name_brief_SF_4,SF 4,第4特种部队,第4特种部队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16377,units,id_unit_name_brief_SPzR_B_ke,SPzR Bäke,贝克重装甲团,贝克重装甲团,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16380,units,id_unit_name_brief_SS_GR_dot__12,SS GR. 12,SS GR. 12,SS GR. 12,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B021
+16384,units,id_unit_name_brief_SS_Ost_rk_minus_Waff_dot__Vbd_dot_,SS Ostürk-Waff. Vbd.,东土耳其党卫军武装部队,东土耳其党卫军武装部队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16413,units,id_unit_name_brief_SS__singlequote_31_dot__Fr_dot__minus_Gr_dot__singlequote___lparenthesis_Tle_rparenthesis_,SS '31. Fr.-Gr.' (Tle),党卫军第31志愿掷弹兵师（分支）,党卫军第31志愿掷弹兵师（分支）,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16462,units,id_unit_name_brief_STOPCOL,STOPCOL,斯多普科尔军,斯多普科尔军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16463,units,id_unit_name_brief_SVB_286,SVB 286,第286特遗部队,第286特遗部队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16464,units,id_unit_name_brief_SVB_287,SVB 287,第287特遗部队,第287特遗部队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16465,units,id_unit_name_brief_SVB_288,SVB 288,第288特遗部队,第288特遗部队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16499,units,id_unit_name_brief_Sich_dot__d_dot__Bau_dot__1,Sich. d. Bau. 1,第1工程保卫队,第1工程保卫队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16500,units,id_unit_name_brief_Sich_dot__d_dot__Bau_dot__2,Sich. d. Bau. 2,第2工程保卫队,第2工程保卫队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16502,units,id_unit_name_brief_Sidi_Mahmoud,Sidi Mahmoud,西迪马哈茂德军,西迪马哈茂德军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16533,units,id_unit_name_brief_Stu_dot_Brig_dot__R_dot_F_dot__SS,Stu.Brig. R.F. SS,苏佩尔,苏佩尔,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16536,units,id_unit_name_brief_Sturmbrigade__doublequote_RF_SS_doublequote_,"Sturmbrigade ""RF SS""",“党卫军帝国元首”风暴旅,“党卫军帝国元首”风暴旅,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16544,units,id_unit_name_brief_Szent_L_szl__H,Szent László H,圣拉斯洛师,圣拉斯洛师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16545,units,id_unit_name_brief_TANCAZO,TANCAZO,TANCAZO,TANCAZO,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16546,units,id_unit_name_brief_TBF,TBF,TBF,TBF,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16547,units,id_unit_name_brief_TBO_,TBO ,TBO ,TBO ,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16548,units,id_unit_name_brief_TBZL,TBZL,TBZL,TBZL,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16578,units,id_unit_name_brief_TM,TM,TM,TM,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B022
+16594,units,id_unit_name_brief_Turk_Btl_dot_,Turk Btl.,土库曼斯坦营,土库曼斯坦营,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16641,units,id_unit_name_brief_WBON,WBON,WBON,WBON,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16642,units,id_unit_name_brief_WGB_der_SS__lparenthesis_ital_dot__Nr_dot__1_rparenthesis_,WGB der SS (ital. Nr. 1),党卫军武装掷弹兵旅,党卫军武装掷弹兵旅,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16643,units,id_unit_name_brief_WG_SS_minus_Skanderbeg,WG SS-Skanderbeg,党卫军第21“斯坎德培”武装山地师,党卫军第21“斯坎德培”武装山地师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16644,units,id_unit_name_brief_Wa_minus_Btl_dot__705__ampersand__LS_Btl,Wa-Btl. 705 & LS Btl,第705卫戍营和国民步枪营,第705卫戍营和国民步枪营,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16645,units,id_unit_name_brief_Waffen_minus_Geb_dot___singlequote_Kama_singlequote_,Waffen-Geb. 'Kama',武器库“卡马”,武器库“卡马”,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16648,units,id_unit_name_brief_Wesenberg_Selbstschutz,Wesenberg Selbstschutz,韦森贝格民兵,韦森贝格民兵,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16658,units,id_unit_name_brief_Wiek_Selbstschutz,Wiek Selbstschutz,维克民兵,维克民兵,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16685,units,id_unit_name_brief_XIX_dot__MM,XIX. MM,XIX.MM,XIX.MM,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16709,units,id_unit_name_brief_XXX_dot__CA,XXX. CA,第30加拿大,第30加拿大,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16723,units,id_unit_name_brief___________________,Απόσπασμα Λιούμπας,海岸分队,海岸分队,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16724,units,id_unit_name_brief__apljinski,Čapljinski,乔阿普金斯基,乔阿普金斯基,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16754,units,id_unit_name_brief_hun,hun,匈牙利,匈牙利,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16781,units,id_unit_name_brief_zbV_dot__Maddalena,zbV. Maddalena,马达莱纳特种军,马达莱纳特种军,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023
+16788,units,id_unit_name_full_2_dot__Divisione_Granatieri__singlequote_Littorio_singlequote_,2. Divisione Granatieri 'Littorio',第2“利托里奥”师,第2“利托里奥”师,沿用原译,缩写、编号关系或专名译法待核实，暂保留原译。,,B023

@@ -83,7 +83,7 @@ def run():
   cnt=sum(c[t] for t in labels);cum+=cnt;table.append([k,cnt,cum,total-cum,*[c[t] for t in labels],c['已复核']])
  csvfile('batches.csv',['批次','初审量','累计初审','尚未初审',*labels,'有复核或确认记录'],table)
  assert cum==len(seen)
- doc=['# 第二阶段进度','',f'本机 Build 25892462。英语分支共 {total:,} 条，已有初审记录 {cum:,} 条，未审 {total-cum:,} 条。初审中保留 {stage["保留"]:,}，改译 {stage["改译"]:,}，存疑 {stage["存疑"]:,}，暂无法处理 {stage["暂无法处理"]:,}。','','有复核或确认记录 '+str(len(rev)+50)+' 条，其中包括按番号规则核验的 '+str(sum(v=='R_units' for v in rev.values()))+' 条和确认样本 50 条。另有中文独有形式 36 条，不计入分母。格式差异待排查 '+str(len(issues))+' 条。安装及实测范围见[版本记录](../VERSION.md)和[首版加载验收](reports/v1-rc-game-test.md)。','','[逐批统计](reports/batches.csv) · [完整对照](reports/comparison.csv) · [待裁决](reports/questions.csv) · [格式检查](reports/format.csv)','','| 模块 | 总数 | 初审 | 未审 | 保留 | 改译 | 存疑 | 暂无法处理 |','|---|---:|---:|---:|---:|---:|---:|---:|']
+ doc=['# 第二阶段进度','',f'本机 Build 25892462。英语分支共 {total:,} 条，已有初审记录 {cum:,} 条，未审 {total-cum:,} 条。初审中保留 {stage["保留"]:,}，改译 {stage["改译"]:,}，存疑 {stage["存疑"]:,}，暂无法处理 {stage["暂无法处理"]:,}。','','有复核或确认记录 '+str(len(rev)+50)+' 条，其中包括按番号规则核验的 '+str(sum(v=='R_units' for v in rev.values()))+' 条和确认样本 50 条。另有中文独有形式 36 条，不计入分母。格式差异待排查 '+str(len(issues))+' 条。安装及实测范围见[版本记录](../VERSION.md)，工作阶段见[项目状态](../PROJECT_STATUS.json)。','','[逐批统计](reports/batches.csv) · [完整对照](reports/comparison.csv) · [待裁决](reports/questions.csv) · [格式检查](reports/format.csv)','','| 模块 | 总数 | 初审 | 未审 | 保留 | 改译 | 存疑 | 暂无法处理 |','|---|---:|---:|---:|---:|---:|---:|---:|']
  for m,c in sorted(bymodule.items()):
   doc.append('| '+' | '.join(map(str,[m,sum(c.values()),sum(c.values())-c['未审校'],c['未审校'],*[c[t] for t in labels]]))+' |')
  (W/'PROGRESS.md').write_text('\n'.join(doc)+'\n','utf8')

@@ -1,27 +1,25 @@
 {
   "stable": "v1.1.0",
-  "candidate": "v1.1.0-rc.1",
+  "candidate": "v1.2.0-rc.1",
   "build": 25892462,
-  "stage": "stable",
+  "stage": "awaiting_game_test",
   "stable_game_tested": true,
-  "candidate_game_tested": true,
-  "scope": "v1.1.0-scope.json",
-  "scope_sha256": "e035b40dacc3c549e62b287dd1fe3fcefdde0f184bad386c741e91e6b6375642",
+  "candidate_game_tested": false,
+  "scope": "v1.2.0-scope.json",
+  "scope_sha256": "e808d16f947506ff85281ffa93cb10d9c223abab01b30a79ed9a814460bcfbe3",
   "completed_groups": [
-    "M32",
-    "M33",
-    "M34",
-    "briefings_direct",
-    "ui_direct",
-    "linked_existing"
+    "soviet_units",
+    "us_combat_commands",
+    "soviet_hqs",
+    "artillery_equipment"
   ],
   "paused": [
     "旧四批",
-    "D04",
     "全面复核",
     "重复审校已冻结范围",
-    "v1.2.0（尚未授权启动）"
+    "v1.3.0 及后续版本",
+    "既有排版反馈按台账暂缓"
   ],
-  "next_action": "暂停于 v1.1.0 正式稳定版；等待用户决定是否启动 v1.2.0",
-  "evidence": "v1.1.0-acceptance.md"
+  "next_action": "等待用户授权安装、启动并实机验收 v1.2.0-rc.1；当前稳定版 v1.1.0 保持安装",
+  "evidence": "v1.2.0-acceptance.md"
 }

@@ -9,7 +9,12 @@
 | strings.yml SHA-256 | `9b9f4d2ba4bfdf7fd3e7a8ff33a1adc3a73c8cb14b2116138bb4a0835ae6f67d` |
 | 来源 | [v1.1.0-rc.1](UoC2-ZH/release/v1.1.0-rc.1/manifest.json)，ZIP 及随包 CSV 逐字节沿用，仅 ZIP 外部文件名变化 |
 
-相对 v1.0.0 实际修改 73 条，覆盖 16,805 条英文对应译文和 36 条中文独有形式。累计 7,366 条复核或确认记录，6,300 条与原译不同，[474 条暂定](UoC2-ZH/release/v1.1.0/后续版本待校对.csv) 继续随包保存。[正式版验收](UoC2-ZH/reports/v1.1.0-acceptance.md) 记录安装指纹、实机加载、柏林战役试用及未测事项。已装候选的本机无需重装。已知排版反馈按台账暂缓处理。当前暂停于 v1.1.0，v1.2.0 等待用户决定。
+相对 v1.0.0 实际修改 73 条，覆盖 16,805 条英文对应译文和 36 条中文独有形式。累计 7,366 条复核或确认记录，6,300 条与原译不同，[474 条暂定](UoC2-ZH/release/v1.1.0/后续版本待校对.csv) 继续随包保存。[正式版验收](UoC2-ZH/reports/v1.1.0-acceptance.md) 记录安装指纹、实机加载、柏林战役试用及未测事项。已安装该版本的本机无需重装。已知排版反馈按台账暂缓处理。
+
+## 当前候选 v1.2.0-rc.1
+
+- [安装包](UoC2-ZH/release/v1.2.0-rc.1/UoC2_ZH_Proofread-v1.2.0-rc.1.zip) · [清单](UoC2-ZH/release/v1.2.0-rc.1/manifest.json) · [离线验收](UoC2-ZH/reports/v1.2.0-acceptance.md)。适配 Build 25892462，相对 v1.1.0 实际修改45条，累计7,454条复核或确认记录，466条暂定。
+- ZIP SHA-256 `afa0519e416463426b4c4122957aabdc540194d45d0102d24e1bb25b7af2aae2`；strings.yml SHA-256 `015745f4017792ed065bbb4382d3b58542dfbed184afe7bfbb09e757e55f3781`。待用户授权实机验收。
 
 ## 历史稳定版 v1.0.0
 

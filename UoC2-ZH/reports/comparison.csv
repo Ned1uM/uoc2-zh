@@ -4659,8 +4659,8 @@ limited scope.
 2760,entities,id_ss_kgp_dlc10_brief,Heavy SS Kampfgruppe,党卫军重装战斗群,党卫军重装战斗群,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,4,8167
 2761,entities,id_ger_red_at_dlc10_brief,Schwere Pzjg-Abt. 653,第653重型坦克歼击营,第653重型坦克歼击营,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,5,3751
 2762,entities,id_ger_red_at_dlc10_full,Schwere Pzjg-Abt. 653,第653重型坦克歼击营,第653重型坦克歼击营,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,6,3752
-2763,entities,id_ger_red_asg_dlc10_brief,Sturmmörser Kmp 1000/1,第1000/1突击炮连,第1000/1突击炮连,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,7,3749
-2764,entities,id_ger_red_asg_dlc10_full,Sturmmörser Kmp 1000/1,第1000/1突击炮连,第1000/1突击炮连,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,8,3750
+2763,entities,id_ger_red_asg_dlc10_brief,Sturmmörser Kmp 1000/1,第1000/1突击炮连,第1000/1突击迫击炮连,改译,独立复核 R_v120_artillery_equipment,E06,Sturmmörser 为突击迫击炮，Kmp 为连；德军配属类型 ger_red_asg_dlc10。坦克博物馆确认突击虎机构属大口径火箭迫击炮，保留源编号1000/1。,Sturmmörser 为突击迫击炮，Kmp 为连；德军配属类型 ger_red_asg_dlc10。坦克博物馆确认突击虎机构属大口径火箭迫击炮，保留源编号1000/1。,base/localization/eng/entities.yml,7,3749
+2764,entities,id_ger_red_asg_dlc10_full,Sturmmörser Kmp 1000/1,第1000/1突击炮连,第1000/1突击迫击炮连,改译,独立复核 R_v120_artillery_equipment,E06,与2763同一配属类型的全称，区分 Sturmmörser 与普通突击炮，保留1000/1。,与2763同一配属类型的全称，区分 Sturmmörser 与普通突击炮，保留1000/1。,base/localization/eng/entities.yml,8,3750
 2765,entities,id_ger_red_recon_dlc10_brief,Panzer Brigade 150,第150装甲旅,第150装甲旅,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,9,3759
 2766,entities,id_ger_red_recon_dlc10_full,Panzer Brigade 150,第150装甲旅,第150装甲旅,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,10,3760
 2767,entities,id_ger_red_spec_dlc10_brief,Einheit Stielau,施蒂劳部队,施蒂劳部队,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,11,3761
@@ -4673,17 +4673,17 @@ limited scope.
 2774,entities,id_ger_red_eng_dlc10_full,Borgward IV,博格瓦德四号重型遥控爆破车,博格瓦德四号重型遥控爆破车,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,18,3754
 2775,entities,id_ger_red_heavy_pzx_dlc10_opt_brief,PzKpfw.VIII 'Maus',鼠式超重型坦克,鼠式超重型坦克,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,19,3755
 2776,entities,id_ger_red_heavy_pzx_dlc10_opt_full,PzKpfw.VIII 'Maus',鼠式超重型坦克,鼠式超重型坦克,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,20,3756
-2777,entities,id_ger_arty_dlc10_brief,Wespe,黄蜂,黄蜂,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,21,3558
-2778,entities,id_ger_arty_dlc10_full,Wespe,黄蜂,黄蜂,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,22,3559
+2777,entities,id_ger_arty_dlc10_brief,Wespe,黄蜂,黄蜂,保留,独立复核 R_v120_artillery_equipment,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,ger_arty_dlc10 为德军炮兵配属，Wespe 为黄蜂自行榴弹炮；源短栏仅给绰号，保留现有短名。,base/localization/eng/entities.yml,21,3558
+2778,entities,id_ger_arty_dlc10_full,Wespe,黄蜂,黄蜂自行榴弹炮,改译,独立复核 R_v120_artillery_equipment,E06,对应2777的全称。德国坦克博物馆把 Wespe 列为10.5厘米轻型野战榴弹炮自行安装型，补明装备类别。,对应2777的全称。德国坦克博物馆把 Wespe 列为10.5厘米轻型野战榴弹炮自行安装型，补明装备类别。,base/localization/eng/entities.yml,22,3559
 2779,entities,id_sws_a_at_dlc10_brief,Nahkampfkanone 1,近战自行火炮1型,近战自行火炮1型,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,23,9336
 2780,entities,id_sws_a_at_dlc10_full,Nahkampfkanone 1,近战自行火炮1型,近战自行火炮1型,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,24,9337
 2781,entities,id_ger_res_dlc10_brief,German Reserve Infantry,德国后备步兵,德国预备役步兵,改译,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,25,3767
 2782,entities,id_ger_vs_dlc10_brief,Volkssturm,国民突击队,国民突击队,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,26,3857
 2783,entities,id_ger_vs_dlc10_full,Volkssturm,国民突击队,国民突击队,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,27,3858
-2784,entities,id_ger_red_arty_dlc10_brief,StuH ISU-152 (r),缴获型俄制ISU-152自行反坦克炮,缴获型俄制ISU-152自行反坦克炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,28,3747
-2785,entities,id_ger_red_arty_dlc10_full,StuH ISU-152 (r),缴获型俄制ISU-152自行反坦克炮,缴获型俄制ISU-152自行反坦克炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,29,3748
-2786,entities,id_ger_red_towed_arty_dlc10_brief,VAK (mot) 766,第766国民炮兵军（摩托化）,第766国民炮兵军（摩托化）,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,30,3763
-2787,entities,id_ger_red_towed_arty_dlc10_full,VAK (mot) 766,第766国民炮兵军（摩托化）,第766国民炮兵军（摩托化）,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,31,3764
+2784,entities,id_ger_red_arty_dlc10_brief,StuH ISU-152 (r),缴获型俄制ISU-152自行反坦克炮,缴获苏制ISU-152自行火炮,改译,独立复核 R_v120_artillery_equipment,E06,ger_red_arty_dlc10 带 arty/at 两类属性；ISU-152 使用加农榴弹炮并有反坦克、攻坚和支援用途，(r) 保留为缴获苏制类别。,ger_red_arty_dlc10 带 arty/at 两类属性；ISU-152 使用加农榴弹炮并有反坦克、攻坚和支援用途，(r) 保留为缴获苏制类别。,base/localization/eng/entities.yml,28,3747
+2785,entities,id_ger_red_arty_dlc10_full,StuH ISU-152 (r),缴获型俄制ISU-152自行反坦克炮,缴获苏制ISU-152自行火炮,改译,独立复核 R_v120_artillery_equipment,E06,与2784同一德军配属类型的全称；避免把多用途自行火炮限定为反坦克炮，保留缴获信息。,与2784同一德军配属类型的全称；避免把多用途自行火炮限定为反坦克炮，保留缴获信息。,base/localization/eng/entities.yml,29,3748
+2786,entities,id_ger_red_towed_arty_dlc10_brief,VAK (mot) 766,第766国民炮兵军（摩托化）,第766国民炮兵军（摩托化）,保留,独立复核 R_v120_artillery_equipment,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,ger_red_towed_arty_dlc10 为摩托化炮兵配属；德国联邦档案 Tessin 部队编制史确认 Volks-Artillerie-Korps 766，现译国民炮兵军与 mot 标记正确。,base/localization/eng/entities.yml,30,3763
+2787,entities,id_ger_red_towed_arty_dlc10_full,VAK (mot) 766,第766国民炮兵军（摩托化）,第766国民炮兵军（摩托化）,保留,独立复核 R_v120_artillery_equipment,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,与2786同一配属全称，准确保留第766番号、国民炮兵军及摩托化属性。,base/localization/eng/entities.yml,31,3764
 2788,entities,id_ger_red_pzx_dlc10_brief,M26(a),M26重型坦克（缴获型）,M26重型坦克（缴获型）,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,32,3757
 2789,entities,id_ger_red_pzx_dlc10_full,M26(a),M26重型坦克（缴获型）,M26重型坦克（缴获型）,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,33,3758
 2790,entities,id_ger_steiner_brief,STEINER,施坦因纳,施泰纳,改译,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,34,3780
@@ -4712,8 +4712,8 @@ limited scope.
 2813,entities,id_sws_a_von_borel_full,Jules Borel,朱尔斯·博雷尔,朱尔斯·博雷尔,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,60,9339
 2814,entities,id_sws_a_von_constam_brief,CONSTAM,康斯坦姆,康斯坦姆,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,61,9340
 2815,entities,id_sws_a_von_constam_full,Herbert Constam,赫伯特·康斯坦姆,赫伯特·康斯坦姆,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,62,9341
-2816,entities,id_us_towed_arty_dlc10_opt_brief,155mm Long Tom,155毫米“长腿汤姆”榴弹炮,155毫米“长腿汤姆”榴弹炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,65,16714
-2817,entities,id_us_towed_arty_dlc10_opt_full,155mm Long Tom,155毫米“长腿汤姆”榴弹炮,155毫米“长腿汤姆”榴弹炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,66,16715
+2816,entities,id_us_towed_arty_dlc10_opt_brief,155mm Long Tom,155毫米“长腿汤姆”榴弹炮,155毫米“长腿汤姆”加农炮,改译,独立复核 R_v120_artillery_equipment,E06,us_towed_arty_dlc10_opt 为美军牵引炮兵配属；美国陆军军史明确 Long Tom 为 155-mm Gun M1/M1A1，区别于同口径榴弹炮。保留既有绰号。,us_towed_arty_dlc10_opt 为美军牵引炮兵配属；美国陆军军史明确 Long Tom 为 155-mm Gun M1/M1A1，区别于同口径榴弹炮。保留既有绰号。,base/localization/eng/entities.yml,65,16714
+2817,entities,id_us_towed_arty_dlc10_opt_full,155mm Long Tom,155毫米“长腿汤姆”榴弹炮,155毫米“长腿汤姆”加农炮,改译,独立复核 R_v120_artillery_equipment,E06,与2816同一配属全称，美国陆军军史命名为155毫米加农炮，保留绰号及口径。,与2816同一配属全称，美国陆军军史命名为155毫米加农炮，保留绰号及口径。,base/localization/eng/entities.yml,66,16715
 2818,entities,id_us_ridgway_brief,RIDGWAY,李奇微,李奇微,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,67,16706
 2819,entities,id_us_ridgway_full,Matthew Bunker Ridgway,马修·邦克·李奇微,马修·邦克·李奇微,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,68,16707
 2820,entities,id_us_middleton_brief,MIDDLETON,米德尔顿,米德尔顿,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,69,16694
@@ -4791,8 +4791,8 @@ limited scope.
 2892,entities,id_sov_spec_dlc9_full,Ford-4,Ford-4,Ford-4,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,150,8093
 2893,entities,id_sov_spec_dlc9_opt_brief,Assault Group,突击组,突击组,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,151,8094
 2894,entities,id_sov_spec_dlc9_opt_full,Assault Group,突击组,突击组,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,152,8095
-2895,entities,id_sov_asg_dlc9_opt_brief,ISU-152,ISU-152自行反坦克炮,ISU-152自行反坦克炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,153,7945
-2896,entities,id_sov_asg_dlc9_opt_full,ISU-152,ISU-152自行反坦克炮,ISU-152自行反坦克炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,154,7946
+2895,entities,id_sov_asg_dlc9_opt_brief,ISU-152,ISU-152自行反坦克炮,ISU-152自行火炮,改译,独立复核 R_v120_artillery_equipment,E06,sov_asg_dlc9_opt 带 arty/at 属性；军事博物馆资料确认 ML-20S 加农榴弹炮兼具支援、攻坚、反装甲用途，采用自行火炮名称。,sov_asg_dlc9_opt 带 arty/at 属性；军事博物馆资料确认 ML-20S 加农榴弹炮兼具支援、攻坚、反装甲用途，采用自行火炮名称。,base/localization/eng/entities.yml,153,7945
+2896,entities,id_sov_asg_dlc9_opt_full,ISU-152,ISU-152自行反坦克炮,ISU-152自行火炮,改译,独立复核 R_v120_artillery_equipment,E06,与2895为同一苏军配属类型全称，按实际武器类别和用途统一。,与2895为同一苏军配属类型全称，按实际武器类别和用途统一。,base/localization/eng/entities.yml,154,7946
 2897,entities,id_sov_towed_at_dlc9_opt_brief,57mm ZiS-2,ZIS-2型57毫米反坦克炮,ZIS-2型57毫米反坦克炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,155,8121
 2898,entities,id_sov_towed_at_dlc9_opt_full,57mm ZiS-2,ZIS-2型57毫米反坦克炮,ZIS-2型57毫米反坦克炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,156,8122
 2899,entities,id_sov_towed_arty_dlc9_brief,122mm M1938,M1938 122毫米榴弹炮,M1938 122毫米榴弹炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,157,8109
@@ -4941,8 +4941,8 @@ limited scope.
 3042,entities,id_sov_heavy_tank_dlc8_opt_full,KV-85,KV-85坦克,KV-85坦克,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,312,7995
 3043,entities,id_sov_eng_dlc8_opt_brief,Storm Sappers,风暴工兵,突击工兵,改译,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,313,7974
 3044,entities,id_sov_eng_dlc8_opt_full,Storm Sappers,风暴工兵,突击工兵,改译,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,314,7975
-3045,entities,id_sov_asg_dlc8_opt_brief,SU-152,SU-152自行火炮,SU-152自行火炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,315,7943
-3046,entities,id_sov_asg_dlc8_opt_full,SU-152,SU-152自行火炮,SU-152自行火炮,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,316,7944
+3045,entities,id_sov_asg_dlc8_opt_brief,SU-152,SU-152自行火炮,SU-152自行火炮,保留,独立复核 R_v120_artillery_equipment,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,sov_asg_dlc8_opt 的 SU-152 也带 arty/at 属性；ISU-152 的博物馆资料说明其前身为 SU-152 自行火炮，现译正确。,base/localization/eng/entities.yml,315,7943
+3046,entities,id_sov_asg_dlc8_opt_full,SU-152,SU-152自行火炮,SU-152自行火炮,保留,独立复核 R_v120_artillery_equipment,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,与3045同一 SU-152 配属类型全称，保留正确的自行火炮名称。,base/localization/eng/entities.yml,316,7944
 3047,entities,id_sov_armx_dlc8_brief,T-70,T-70坦克,T-70坦克,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,317,7927
 3048,entities,id_sov_armx_dlc8_full,T-70,T-70坦克,T-70坦克,保留,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,318,7928
 3049,entities,id_sov_towed_at_dlc8_opt_brief,IPTABr,IPTABr反坦克炮,IPTABr,改译,待独立复核,E06,对照姓名全称和姓氏、国别及军语；保留专用代码，移除英文未给出的修饰。,,base/localization/eng/entities.yml,319,8119
@@ -6065,20 +6065,20 @@ limited scope.
 4166,hqs,id_hq_name_brief_1__Armata,1ª Armata,第1军,第1集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,9,4167
 4167,hqs,id_hq_name_brief_1_dot__Armija,1. Armija,保加利亚第1集团军,保加利亚第1集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,10,4168
 4168,hqs,id_hq_name_brief_1_dot__Armija_NOVJ,1. Armija NOVJ,第1南斯拉夫人民解放军和游击队,南斯拉夫人民解放军第1集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,11,4169
-4169,hqs,id_hq_name_brief_1_dot__Guards_Army,1. Guards Army,第1警卫部队,近卫第1集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,12,4170
+4169,hqs,id_hq_name_brief_1_dot__Guards_Army,1. Guards Army,第1警卫部队,近卫第1集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,斯大林格勒司令部35与全称4552同名；Guards Army 为近卫集团军，现译正确。,base/localization/eng/hqs.yml,12,4170
 4170,hqs,id_hq_name_brief_1_dot__Hadsereg,1. Hadsereg,匈牙利第1集团军,匈牙利第1集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,13,4171
 4171,hqs,id_hq_name_brief_1_dot__Panzerarmee,1. Panzerarmee,第1装甲集团军,第1装甲集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,14,4172
 4172,hqs,id_hq_name_brief_1_dot__Proleterski_,1. Proleterski ,第1无产阶级军团 ,无产阶级第1军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,15,4173
 4173,hqs,id_hq_name_brief_1_dot__SS_PzK,1. SS PzK,党卫军第1装甲军,党卫军第1装甲军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,16,4174
-4174,hqs,id_hq_name_brief_1_dot__Tank_Army,1. Tank Army,第1坦克军,第1坦克集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,17,4175
+4174,hqs,id_hq_name_brief_1_dot__Tank_Army,1. Tank Army,第1坦克军,第1坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,斯大林格勒司令部28，Tank Army 明确为坦克集团军，现译保留第1番号。,base/localization/eng/hqs.yml,17,4175
 4175,hqs,id_hq_name_brief_1_dot__Ukranian,1. Ukrainian,乌克兰第1方面军,乌克兰第1方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,18,4176
 4176,hqs,id_hq_name_brief_1_dot___S_Arm_da,1. ČS Armáda,捷克斯洛伐克第1集团军,捷克斯洛伐克第1集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,19,4177
 4177,hqs,id_hq_name_brief_1re_arm_e,1re armée,法国第1集团军,法国第1集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,20,4178
 4178,hqs,id_hq_name_brief_1st_Baltic,1st Baltic,波罗的海沿岸第1方面军,波罗的海沿岸第1方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,21,4179
 4179,hqs,id_hq_name_brief_1st_Belorussian,1st Belorussian,白俄罗斯第1方面军,白俄罗斯第1方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,22,4180
 4180,hqs,id_hq_name_brief_1st_Belorussian_Front,1st Belorussian Front,白俄罗斯第1方面军,白俄罗斯第1方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,23,4181
-4181,hqs,id_hq_name_brief_1st_Guards_Tank_Army,1st Guards Tank Army,近卫坦克第1集团军,近卫第1坦克集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,24,4182
-4182,hqs,id_hq_name_brief_1st_Tank,1st Tank,第1坦克集团军,第1坦克集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,25,4183
+4181,hqs,id_hq_name_brief_1st_Guards_Tank_Army,1st Guards Tank Army,近卫坦克第1集团军,近卫第1坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部35完整名称 1st Guards Tank Army，现译近卫第1坦克集团军准确。,base/localization/eng/hqs.yml,24,4182
+4182,hqs,id_hq_name_brief_1st_Tank,1st Tank,第1坦克集团军,第1坦克集团军,保留,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部13短名 1st Tank 与全称4556配对，现译完整保留集团军层级。,base/localization/eng/hqs.yml,25,4183
 4183,hqs,id_hq_name_brief_1st_Ukrainian,1st Ukrainian,乌克兰第1方面军,乌克兰第1方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,26,4184
 4184,hqs,id_hq_name_brief_1st_Ukranian,1st Ukrainian,乌克兰第1军,乌克兰第1方面军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,27,4185
 4185,hqs,id_hq_name_brief_20th_Corps,20th Corps,第20军,第20军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,28,4186
@@ -6089,15 +6089,15 @@ limited scope.
 4190,hqs,id_hq_name_brief_2_dot__Baltic_Front,2. Baltic Front,波罗的海沿岸第2方面军,波罗的海沿岸第2方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,33,4191
 4191,hqs,id_hq_name_brief_2_dot__Hadsereg,2. Hadsereg,匈牙利第2集团军,匈牙利第2集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,34,4192
 4192,hqs,id_hq_name_brief_2_dot__Panzerarmee,2. Panzerarmee,第2装甲集团军,第2装甲集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,35,4193
-4193,hqs,id_hq_name_brief_2_dot__Shock_Army,2. Shock Army,第2突击集团军,第2突击集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,36,4194
+4193,hqs,id_hq_name_brief_2_dot__Shock_Army,2. Shock Army,第2突击集团军,第2突击集团军,保留,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,堡垒行动司令部22，Shock Army 为突击集团军；现译保留第2番号。,base/localization/eng/hqs.yml,36,4194
 4194,hqs,id_hq_name_brief_2_dot__Ukrainian,2. Ukrainian,乌克兰第2方面军,乌克兰第2方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,37,4195
 4195,hqs,id_hq_name_brief_2_dot__Ukranian,2. Ukrainian,乌克兰第2方面军,乌克兰第2方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,38,4196
 4196,hqs,id_hq_name_brief_2nd_Army,2nd Army,第2军,第2集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,39,4197
 4197,hqs,id_hq_name_brief_2nd_Baltic,2nd Baltic,波罗的海沿岸第2方面军,波罗的海沿岸第2方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,40,4198
 4198,hqs,id_hq_name_brief_2nd_Belorussian,2nd Belorussian,白俄罗斯第2方面军,白俄罗斯第2方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,41,4199
 4199,hqs,id_hq_name_brief_2nd_Belorussian_Front,2nd Belorussian Front,白俄罗斯第2方面军,白俄罗斯第2方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,42,4200
-4200,hqs,id_hq_name_brief_2nd_Guards_Tank_Army,2nd Guards Tank Army,近卫坦克第2集团军,近卫第2坦克集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,43,4201
-4201,hqs,id_hq_name_brief_2nd_Tank,2nd Tank,第2坦克集团军,第2坦克集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,44,4202
+4200,hqs,id_hq_name_brief_2nd_Guards_Tank_Army,2nd Guards Tank Army,近卫坦克第2集团军,近卫第2坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部34完整名称 2nd Guards Tank Army，近卫第2坦克集团军准确。,base/localization/eng/hqs.yml,43,4201
+4201,hqs,id_hq_name_brief_2nd_Tank,2nd Tank,第2坦克集团军,第2坦克集团军,保留,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部4短名 2nd Tank 与全称4563配对，现译第2坦克集团军正确。,base/localization/eng/hqs.yml,44,4202
 4202,hqs,id_hq_name_brief_2nd_Ukrainian,2nd Ukrainian,乌克兰第2方面军,乌克兰第2方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,45,4203
 4203,hqs,id_hq_name_brief_2nd_Ukranian,2nd Ukrainian,乌克兰第2军,乌克兰第2方面军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,46,4204
 4204,hqs,id_hq_name_brief_39_dot__Army,39. Army,第39军,第39集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,47,4205
@@ -6106,23 +6106,23 @@ limited scope.
 4207,hqs,id_hq_name_brief_3_dot__Hadsereg,3. Hadsereg,匈牙利第3集团军,匈牙利第3集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,50,4208
 4208,hqs,id_hq_name_brief_3_dot__MH,3. MH,匈牙利第3集团军,匈牙利第3集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,51,4209
 4209,hqs,id_hq_name_brief_3_dot__Panzerarmee,3. Panzerarmee,第3装甲集团军,第3装甲集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,52,4210
-4210,hqs,id_hq_name_brief_3_dot__Shock_Army,3. Shock Army,第3突击队,第3突击集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,53,4211
-4211,hqs,id_hq_name_brief_3_dot__Tank_Army,3. Tank Army,第3坦克军,第3坦克集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,54,4212
+4210,hqs,id_hq_name_brief_3_dot__Shock_Army,3. Shock Army,第3突击队,第3突击集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,seydlitz 独立剧本司令部46，Shock Army 表示突击集团军；现译第3番号正确。,base/localization/eng/hqs.yml,53,4211
+4211,hqs,id_hq_name_brief_3_dot__Tank_Army,3. Tank Army,第3坦克军,第3坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,斯大林格勒司令部26，3. Tank Army 与同战役单位442名称关联；第3坦克集团军正确。,base/localization/eng/hqs.yml,54,4212
 4212,hqs,id_hq_name_brief_3_dot__Ukrainian,3. Ukrainian,乌克兰第3方面军,乌克兰第3方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,55,4213
 4213,hqs,id_hq_name_brief_3_dot__Ukranian,3. Ukrainian,乌克兰第3军,乌克兰第3方面军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,56,4214
 4214,hqs,id_hq_name_brief_3rd_Army,3rd Army,第3军,第3集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,57,4215
 4215,hqs,id_hq_name_brief_3rd_Baltic,3rd Baltic,波罗的海沿岸第3方面军,波罗的海沿岸第3方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,58,4216
 4216,hqs,id_hq_name_brief_3rd_Belorussian,3rd Belorussian,白俄罗斯第3方面军,白俄罗斯第3方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,59,4217
-4217,hqs,id_hq_name_brief_3rd_Guards_Tank,3rd Guards Tank,近卫坦克第3集团军,近卫第3坦克集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,60,4218
+4217,hqs,id_hq_name_brief_3rd_Guards_Tank,3rd Guards Tank,近卫坦克第3集团军,近卫第3坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部12短名与全称4568配对，现译近卫第3坦克集团军正确。,base/localization/eng/hqs.yml,60,4218
 4218,hqs,id_hq_name_brief_3rd_Ukrainian,3rd Ukrainian,乌克兰第3方面军,乌克兰第3方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,61,4219
 4219,hqs,id_hq_name_brief_44th_Army,44th Army,第44军,第44集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,62,4220
 4220,hqs,id_hq_name_brief_46th_Army,46th Army,第46集团军,第46集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,63,4221
 4221,hqs,id_hq_name_brief_48_dot__PzK,48. PzK,第48装甲军,第48装甲军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,64,4222
 4222,hqs,id_hq_name_brief_4_dot__Armee,4. Armee,第4军,第4集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,65,4223
 4223,hqs,id_hq_name_brief_4_dot__Panzerarmee,4. Panzerarmee,第4装甲集团军,第4装甲集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,66,4224
-4224,hqs,id_hq_name_brief_4_dot__Shock_Army,4. Shock Army,第4突击队,第4突击集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,67,4225
-4225,hqs,id_hq_name_brief_4_dot__Tank_Army,4. Tank Army,第4坦克军,第4坦克集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,68,4226
-4226,hqs,id_hq_name_brief_4th_Tank,4th Tank,第4坦克集团军,第4坦克集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,69,4227
+4224,hqs,id_hq_name_brief_4_dot__Shock_Army,4. Shock Army,第4突击队,第4突击集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,seydlitz 独立剧本司令部45，Shock Army 表示突击集团军；现译第4番号正确。,base/localization/eng/hqs.yml,67,4225
+4225,hqs,id_hq_name_brief_4_dot__Tank_Army,4. Tank Army,第4坦克军,第4坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,斯大林格勒司令部29，4. Tank Army 明确为第4坦克集团军。,base/localization/eng/hqs.yml,68,4226
+4226,hqs,id_hq_name_brief_4th_Tank,4th Tank,第4坦克集团军,第4坦克集团军,保留,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部11短名 4th Tank 与全称4572配对，现译第4坦克集团军准确。,base/localization/eng/hqs.yml,69,4227
 4227,hqs,id_hq_name_brief_4th_Ukrainian,4th Ukrainian,乌克兰第4方面军,乌克兰第4方面军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,70,4228
 4228,hqs,id_hq_name_brief_4th_Ukranian,4th Ukrainian,乌克兰第4军,乌克兰第4方面军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,71,4229
 4229,hqs,id_hq_name_brief_50th_Division,50th Division,第50师,第50师,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,72,4230
@@ -6130,11 +6130,11 @@ limited scope.
 4231,hqs,id_hq_name_brief_52nd_Army,52nd Army,第52军,第52集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,74,4232
 4232,hqs,id_hq_name_brief_56th_Army,56th Army,第56军,第56集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,75,4233
 4233,hqs,id_hq_name_brief_5_dot__Army,5. Army,第5军,第5集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,76,4234
-4234,hqs,id_hq_name_brief_5_dot__Guards_Tank,5. Guards Tank,近卫第5坦克军,近卫第5坦克集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,77,4235
+4234,hqs,id_hq_name_brief_5_dot__Guards_Tank,5. Guards Tank,近卫第5坦克军,近卫第5坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,堡垒行动司令部39短名 5. Guards Tank，对照柏林同军全称4577，近卫第5坦克集团军一致。,base/localization/eng/hqs.yml,77,4235
 4235,hqs,id_hq_name_brief_5_dot__PzA,5. PzA,第5装甲集团军,第5装甲集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,78,4236
-4236,hqs,id_hq_name_brief_5_dot__Tank_Army,5. Tank Army,第5坦克军,第5坦克集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,79,4237
+4236,hqs,id_hq_name_brief_5_dot__Tank_Army,5. Tank Army,第5坦克军,第5坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,斯大林格勒司令部24与全称4575同名；第5坦克集团军准确，保留无近卫标记的名称。,base/localization/eng/hqs.yml,79,4237
 4237,hqs,id_hq_name_brief_5th_Army,5th Army,第5军,第5集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,80,4238
-4238,hqs,id_hq_name_brief_5th_Guards_Tank,5th Guards Tank,近卫坦克第5集团军,近卫第5坦克集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,81,4239
+4238,hqs,id_hq_name_brief_5th_Guards_Tank,5th Guards Tank,近卫坦克第5集团军,近卫第5坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部3短名与全称4577同一机构；近卫第5坦克集团军准确。,base/localization/eng/hqs.yml,81,4239
 4239,hqs,id_hq_name_brief_60th_Army,60th Army,第60集团军,第60集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,82,4240
 4240,hqs,id_hq_name_brief_62_dot__Army,62. Army,第62军,第62集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,83,4241
 4241,hqs,id_hq_name_brief_64_dot__Army,64. Army,第64军,第64集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,84,4242
@@ -6142,9 +6142,9 @@ limited scope.
 4243,hqs,id_hq_name_brief_6_dot__Armee,6. Armee,第6军,第6集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,86,4244
 4244,hqs,id_hq_name_brief_6_dot__Cuerpo,6. Cuerpo,第6集团军,第6军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,87,4245
 4245,hqs,id_hq_name_brief_6_dot__SS_PzAoK,6. SS PzAoK,党卫军第6装甲集团军,党卫军第6装甲集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,88,4246
-4246,hqs,id_hq_name_brief_6th_Tank,6th Tank,第6坦克集团军,第6坦克集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,89,4247
+4246,hqs,id_hq_name_brief_6th_Tank,6th Tank,第6坦克集团军,第6坦克集团军,保留,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部7短名 6th Tank 与全称4582配对；第6坦克集团军准确，源名未含 Guards。,base/localization/eng/hqs.yml,89,4247
 4247,hqs,id_hq_name_brief_7_dot_AK,7.AK,第7军,第7军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,90,4248
-4248,hqs,id_hq_name_brief_7th_Guards_Army,7th Guards Army,近卫第7集团军,近卫第7集团军,保留,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,91,4249
+4248,hqs,id_hq_name_brief_7th_Guards_Army,7th Guards Army,近卫第7集团军,近卫第7集团军,保留,独立复核 R_v120_soviet_hqs,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,巴拉顿湖司令部4完整名称 7th Guards Army，近卫第7集团军准确。,base/localization/eng/hqs.yml,91,4249
 4249,hqs,id_hq_name_brief_8_dot__Armata,8. Armata,第8军,第8集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,92,4250
 4250,hqs,id_hq_name_brief_8_dot__Armee,8. Armee,第8军,第8集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,93,4251
 4251,hqs,id_hq_name_brief_8_dot__Army,8. Army,第8军,第8集团军,改译,待独立复核,E4158,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,94,4252
@@ -6448,37 +6448,37 @@ limited scope.
 4549,hqs,id_hq_name_full_1__Armata_Italiana,1ª Armata Italiana,意大利第1军,意大利第1集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,392,4550
 4550,hqs,id_hq_name_full_1_dot__Armee,1. Armee,第1军,第1集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,393,4551
 4551,hqs,id_hq_name_full_1_dot__Fallschirmarmee,1. Fallschirmarmee,德国第1空降兵,第1伞兵集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,394,4552
-4552,hqs,id_hq_name_full_1_dot__Guards_Army,1. Guards Army,第1警卫部队,近卫第1集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,395,4553
+4552,hqs,id_hq_name_full_1_dot__Guards_Army,1. Guards Army,第1警卫部队,近卫第1集团军,改译,独立复核 R_v120_soviet_hqs,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,斯大林格勒司令部35的全称，与短名4169同义，现译一致。,base/localization/eng/hqs.yml,395,4553
 4553,hqs,id_hq_name_full_1_dot__Panzerarmee,1. Panzerarmee,第1装甲集团军,第1装甲集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,396,4554
 4554,hqs,id_hq_name_full_1_dot__Ukranian_Front,1. Ukrainian Front,乌克兰第1方面军,乌克兰第1方面军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,397,4555
 4555,hqs,id_hq_name_full_1re_arm_e,1re armée,法国第1集团军,法军第1集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,398,4556
-4556,hqs,id_hq_name_full_1st_Tank_Army,1st Tank Army,第1坦克集团军,第1坦克集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,399,4557
+4556,hqs,id_hq_name_full_1st_Tank_Army,1st Tank Army,第1坦克集团军,第1坦克集团军,保留,独立复核 R_v120_soviet_hqs,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部13全称与短名4182配对，Tank Army 正确为坦克集团军。,base/localization/eng/hqs.yml,399,4557
 4557,hqs,id_hq_name_full_1st_Ukrainian_Front,1st Ukrainian Front,乌克兰第1方面军,乌克兰第1方面军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,400,4558
 4558,hqs,id_hq_name_full_2_dot__Armee,2. Armee,第2军,第2集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,401,4559
 4559,hqs,id_hq_name_full_2_dot__Magyar_Hadsereg,2. Magyar Hadsereg,匈牙利第2集团军,匈牙利第2集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,402,4560
 4560,hqs,id_hq_name_full_2_dot__Panzerarmee,2. Panzerarmee,第2装甲集团军,第2装甲集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,403,4561
 4561,hqs,id_hq_name_full_2_dot__Ukranian_Front,2. Ukrainian Front,乌克兰第2方面军,乌克兰第2方面军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,404,4562
 4562,hqs,id_hq_name_full_2nd_Army,2nd Army,第2军,第2集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,405,4563
-4563,hqs,id_hq_name_full_2nd_Tank_Army,2nd Tank Army,第2坦克集团军,第2坦克集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,406,4564
+4563,hqs,id_hq_name_full_2nd_Tank_Army,2nd Tank Army,第2坦克集团军,第2坦克集团军,保留,独立复核 R_v120_soviet_hqs,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部4全称与短名4201配对，第2坦克集团军正确。,base/localization/eng/hqs.yml,406,4564
 4564,hqs,id_hq_name_full_2nd_Ukrainian_Front,2nd Ukrainian Front,乌克兰第2方面军,乌克兰第2方面军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,407,4565
 4565,hqs,id_hq_name_full_3_dot__Magyar_Hadsereg,3. Magyar Hadsereg,匈牙利第3集团军,匈牙利第3集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,408,4566
 4566,hqs,id_hq_name_full_3_dot__Panzerarmee,3. Panzerarmee,第3装甲集团军,第3装甲集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,409,4567
 4567,hqs,id_hq_name_full_3rd_Army,3rd Army,第3军,第3集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,410,4568
-4568,hqs,id_hq_name_full_3rd_Guards_Tank_Army,3rd Guards Tank Army,近卫坦克第3集团军,近卫第3坦克集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,411,4569
+4568,hqs,id_hq_name_full_3rd_Guards_Tank_Army,3rd Guards Tank Army,近卫坦克第3集团军,近卫第3坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部12全称与短名4217配对，近卫第3坦克集团军正确。,base/localization/eng/hqs.yml,411,4569
 4569,hqs,id_hq_name_full_48_dot__Panzerkorps,48. Panzerkorps,第48装甲集团军,第48装甲军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,412,4570
 4570,hqs,id_hq_name_full_4_dot__Panzerarmee,4. Panzerarmee,第4装甲集团军,第4装甲集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,413,4571
 4571,hqs,id_hq_name_full_4_dot__Panzerarmee_,4. Panzerarmee ,第4装甲集团军 ,第4装甲集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,414,4572
-4572,hqs,id_hq_name_full_4th_Tank_Army,4th Tank Army,第4坦克军,第4坦克集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,415,4573
+4572,hqs,id_hq_name_full_4th_Tank_Army,4th Tank Army,第4坦克军,第4坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部11全称与短名4226配对，第4坦克集团军正确。,base/localization/eng/hqs.yml,415,4573
 4573,hqs,id_hq_name_full_4th_Ukrainian_Front,4th Ukrainian Front,乌克兰第4方面军,乌克兰第4方面军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,416,4574
 4574,hqs,id_hq_name_full_5_dot__Panzerarmee,5. Panzerarmee,第5装甲集团军,第5装甲集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,417,4575
-4575,hqs,id_hq_name_full_5_dot__Tank_Army,5. Tank Army,第5坦克军,第5坦克集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,418,4576
+4575,hqs,id_hq_name_full_5_dot__Tank_Army,5. Tank Army,第5坦克军,第5坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,斯大林格勒司令部24全称与短名4236同义，第5坦克集团军正确。,base/localization/eng/hqs.yml,418,4576
 4576,hqs,id_hq_name_full_5th_Army,5th Army,第5军,第5集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,419,4577
-4577,hqs,id_hq_name_full_5th_Guards_Tank_Army,5th Guards Tank Army,近卫坦克第5集团军,近卫第5坦克集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,420,4578
+4577,hqs,id_hq_name_full_5th_Guards_Tank_Army,5th Guards Tank Army,近卫坦克第5集团军,近卫第5坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部3全称与短名4238配对，近卫第5坦克集团军正确。,base/localization/eng/hqs.yml,420,4578
 4578,hqs,id_hq_name_full_6__Armata_Italiana,6ª Armata Italiana,意大利第6军,意大利第6集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,421,4579
 4579,hqs,id_hq_name_full_6_dot__Armee,6. Armee,第6军,第6集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,422,4580
 4580,hqs,id_hq_name_full_6_dot__Armee__lparenthesis_Kessel_rparenthesis_,6. Armee (Kessel),第6军（包围）,第6集团军（被围）,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,423,4581
 4581,hqs,id_hq_name_full_6_dot__Panzerarmee,6. Panzerarmee,第6装甲集团军,第6装甲集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,424,4582
-4582,hqs,id_hq_name_full_6th_Tank_Army,6th Tank Army,第6坦克军,第6坦克集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,425,4583
+4582,hqs,id_hq_name_full_6th_Tank_Army,6th Tank Army,第6坦克军,第6坦克集团军,改译,独立复核 R_v120_soviet_hqs,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,柏林司令部7全称与短名4246配对，第6坦克集团军正确，保留源名对应年代下的称呼。,base/localization/eng/hqs.yml,425,4583
 4583,hqs,id_hq_name_full_7_dot__Armee,7. Armee,第7军,第7集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,426,4584
 4584,hqs,id_hq_name_full_8_dot__Armee,8. Armee,第8军,第8集团军,改译,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,427,4585
 4585,hqs,id_hq_name_full_9_dot__Armee,9. Armee,第9集团军,第9集团军,保留,待独立复核,E4542,逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。,,base/localization/eng/hqs.yml,428,4586
@@ -19349,9 +19349,9 @@ fully armored units, 1x for mechanized.
 10530,units,id_unit_name_brief_10a_Divisi_n,10a División,第10师,第10师,保留,待独立复核,B003,División 为师，核对番号。,,base/localization/eng/units.yml,171,10383
 10531,units,id_unit_name_brief_10e_DI__lparenthesis_R_rparenthesis_,10e DI (R),第10比利时步兵师（后备军）,第10预备步兵师,改译,规则复核 R_units,B008,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 bel_inf_40,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 bel_inf_40,base/localization/eng/units.yml,172,10384
 10532,units,id_unit_name_brief_10e_Division_d_singlequote_Infanterie,10e Division d'Infanterie,法国第10步兵师,法国第10步兵师,保留,待独立复核,B008,对照原文核对番号和明确的名称或编制，官方译文可保留。,,base/localization/eng/units.yml,173,10385
-10533,units,id_unit_name_brief_10th_Armd_CCA,10th Armd CCA,第10装甲师A战斗指挥部,第10装甲师A战斗指挥部,保留,待独立复核,B008,对照原文核对番号和明确的名称或编制，官方译文可保留。,,base/localization/eng/units.yml,174,10386
-10534,units,id_unit_name_brief_10th_Armd_CCB,10th Armd CCB,第10装甲师B战斗指挥部,第10装甲师B战斗指挥部,保留,待独立复核,B008,对照原文核对番号和明确的名称或编制，官方译文可保留。,,base/localization/eng/units.yml,175,10387
-10535,units,id_unit_name_brief_10th_Armd_CCR,10th Armd CCR,第10装甲师R战斗指挥部,第10装甲师R战斗指挥部,保留,待独立复核,B008,对照原文核对番号和明确的名称或编制，官方译文可保留。,,base/localization/eng/units.yml,176,10388
+10533,units,id_unit_name_brief_10th_Armd_CCA,10th Armd CCA,第10装甲师A战斗指挥部,第10装甲师A战斗群,改译,独立复核 R_v120_us_combat_commands,B008,dlc10/data/campaigns/ardennes.usc/units.yml 单位78 类型 us_arm_cc_dlc10，为第10装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,dlc10/data/campaigns/ardennes.usc/units.yml 单位78 类型 us_arm_cc_dlc10，为第10装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,base/localization/eng/units.yml,174,10386
+10534,units,id_unit_name_brief_10th_Armd_CCB,10th Armd CCB,第10装甲师B战斗指挥部,第10装甲师B战斗群,改译,独立复核 R_v120_us_combat_commands,B008,dlc10/data/campaigns/ardennes.usc/units.yml 单位77 类型 us_arm_cc_dlc10，为第10装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,dlc10/data/campaigns/ardennes.usc/units.yml 单位77 类型 us_arm_cc_dlc10，为第10装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,base/localization/eng/units.yml,175,10387
+10535,units,id_unit_name_brief_10th_Armd_CCR,10th Armd CCR,第10装甲师R战斗指挥部,第10装甲师R战斗群,改译,独立复核 R_v120_us_combat_commands,B008,dlc10/data/campaigns/ardennes.usc/units.yml 单位79 类型 us_arm_cc_dlc10，为第10装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,dlc10/data/campaigns/ardennes.usc/units.yml 单位79 类型 us_arm_cc_dlc10，为第10装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,base/localization/eng/units.yml,176,10388
 10536,units,id_unit_name_brief_110_dot__CD,110. CD,第110骑兵师,第110骑兵师,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_dlc4, sov_cav_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_dlc4, sov_cav_dlc4",base/localization/eng/units.yml,177,10389
 10537,units,id_unit_name_brief_110_dot__GRD,110. GRD,近卫第110步枪师,近卫第110步兵师,改译,规则复核 R_units,B001,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_ginf_dlc8,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_ginf_dlc8,base/localization/eng/units.yml,178,10390
 10538,units,id_unit_name_brief_110_dot__ID,110. ID,第110步兵师,第110步兵师,保留,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_42, ger_inf_41","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_42, ger_inf_41",base/localization/eng/units.yml,179,10391
@@ -20450,7 +20450,7 @@ fully armored units, 1x for mechanized.
 11631,units,id_unit_name_brief_1_dot__US_Armd_CCA,1. US Armd CCA,美国第1装甲师A战斗指挥部,美军第1装甲师A战斗群,改译,独立复核 R_D03_links,B010,与 D03 同一第1装甲师 CCA 战斗群名称联查，关联部队类型为美军，保留师号及字母、显式 US 国别。,与 D03 同一第1装甲师 CCA 战斗群名称联查，关联部队类型为美军，保留师号及字母、显式 US 国别。,base/localization/eng/units.yml,1310,11484
 11632,units,id_unit_name_brief_1_dot__US_Armd_CCB,1. US Armd CCB,美国第1装甲师B战斗指挥部,美军第1装甲师B战斗群,改译,独立复核 R_D03_links,B010,与 D03 同一第1装甲师 CCB 战斗群名称联查，关联部队类型为美军，保留师号及字母、显式 US 国别。,与 D03 同一第1装甲师 CCB 战斗群名称联查，关联部队类型为美军，保留师号及字母、显式 US 国别。,base/localization/eng/units.yml,1311,11485
 11633,units,id_unit_name_brief_1_dot__US_Armd_CCC,1. US Armd CCC,美国第1装甲师C战斗指挥部,美军第1装甲师C战斗群,改译,独立复核 R_D03_links,B010,与 D03 同一第1装甲师 CCC 战斗群名称联查，关联部队类型为美军，保留师号及字母、显式 US 国别。,与 D03 同一第1装甲师 CCC 战斗群名称联查，关联部队类型为美军，保留师号及字母、显式 US 国别。,base/localization/eng/units.yml,1312,11486
-11634,units,id_unit_name_brief_1_dot__US_Armd_CCR,1. US Armd CCR,美国第1装甲师R战斗指挥部,美国第1装甲师R战斗指挥部,保留,待独立复核,B010,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,1313,11487
+11634,units,id_unit_name_brief_1_dot__US_Armd_CCR,1. US Armd CCR,美国第1装甲师R战斗指挥部,美军第1装甲师R战斗群,改译,独立复核 R_v120_us_combat_commands,B010,base/data/scenarios/kasserine_axis.usc/units.yml 单位9 类型 us_arm_cc_42，为第1装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。原文明确 US，沿用美军前缀。,base/data/scenarios/kasserine_axis.usc/units.yml 单位9 类型 us_arm_cc_42，为第1装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。原文明确 US，沿用美军前缀。,base/localization/eng/units.yml,1313,11487
 11635,units,id_unit_name_brief_1_dot__US_CD,1. US CD,第1美国骑兵师,第1美国骑兵师,保留,待独立复核,B010,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,1314,11488
 11636,units,id_unit_name_brief_1_dot__US_ID,1. US ID,美国第1步兵师,美军第1步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_armx_42, us_armx_dlc10","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_armx_42, us_armx_dlc10",base/localization/eng/units.yml,1315,11489
 11637,units,id_unit_name_brief_1_dot__US_ID__doublequote_Big_Red_One_doublequote_,"1. US ID ""Big Red One""",美国第1步兵师（“大红一师”）,美国第1步兵师（“大红一师”）,保留,待独立复核,B010,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,1316,11490
@@ -20646,7 +20646,7 @@ fully armored units, 1x for mechanized.
 11827,units,id_unit_name_brief_218_dot__RD,218. RD,第218步枪师,第218步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41, sov_arty_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41, sov_arty_42",base/localization/eng/units.yml,1512,11680
 11828,units,id_unit_name_brief_219_dot__MD,219. MD,第219摩托化师,第219摩托化师,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_mot_41, sov_mot_dlc3","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_mot_41, sov_mot_dlc3",base/localization/eng/units.yml,1513,11681
 11829,units,id_unit_name_brief_219_dot__RD,219. RD,第219步枪师,第219步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_armx_dlc5","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_armx_dlc5",base/localization/eng/units.yml,1514,11682
-11830,units,id_unit_name_brief_21_dot__Army_Reserves,21. Army Reserves,第21军后备军,第21集团军预备队,改译,待独立复核,B004,核对番号 21；Army Reserves 对应集团军预备队。,,base/localization/eng/units.yml,1515,11683
+11830,units,id_unit_name_brief_21_dot__Army_Reserves,21. Army Reserves,第21军后备军,第21集团军预备队,改译,独立复核 R_v120_soviet_units,B004,核对番号 21；Army Reserves 对应集团军预备队。,斯大林格勒战役单位595为苏军步兵；俄文 Резервы 21-й армии 指第21集团军的预备队，现译准确。,base/localization/eng/units.yml,1515,11683
 11831,units,id_unit_name_brief_21_dot__Army__lparenthesis_1_rparenthesis_,21. Army (1),第21军（1）,第21集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4",base/localization/eng/units.yml,1516,11684
 11832,units,id_unit_name_brief_21_dot__Army__lparenthesis_2_rparenthesis_,21. Army (2),第21军（2）,第21集团军（2）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_arty_dlc3","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_arty_dlc3",base/localization/eng/units.yml,1517,11685
 11833,units,id_unit_name_brief_21_dot__Army__lparenthesis_3_rparenthesis_,21. Army (3),第21军（3）,第21集团军（3）,改译,规则复核 R_units,B003,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,base/localization/eng/units.yml,1518,11686
@@ -20863,7 +20863,7 @@ fully armored units, 1x for mechanized.
 12044,units,id_unit_name_brief_249_dot__NKVD_Reg_dot_,249. NKVD Reg.,第249内务人民委员部团,第249内务人民委员部团,保留,待独立复核,B010,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,1736,11898
 12045,units,id_unit_name_brief_249_dot__RD,249. RD,第249步枪师,第249步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_nkvd_41","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_nkvd_41",base/localization/eng/units.yml,1737,11899
 12046,units,id_unit_name_brief_24_dot__Armoured_Bde_dot_,24. Armoured Bde.,第24装甲旅,第24装甲旅,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_arm_dlc7, uk_arm_early_dlc6","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_arm_dlc7, uk_arm_early_dlc6",base/localization/eng/units.yml,1738,11900
-12047,units,id_unit_name_brief_24_dot__Army_Reserevs,24. Army Reserevs,第24军后备军,第24军后备军,存疑,待裁决,B011,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,1739,11901
+12047,units,id_unit_name_brief_24_dot__Army_Reserevs,24. Army Reserevs,第24军后备军,第24集团军预备队,改译,独立复核 R_v120_soviet_units,B011,斯大林格勒单位594为苏军步兵；俄文 Резервы 24-й армии 对应第24集团军预备队，原英文 Reserevs 为 Reserves 的拼写变体。,斯大林格勒单位594为苏军步兵；俄文 Резервы 24-й армии 对应第24集团军预备队，原英文 Reserevs 为 Reserves 的拼写变体。,base/localization/eng/units.yml,1739,11901
 12048,units,id_unit_name_brief_24_dot__Army__lparenthesis_1_rparenthesis_,24. Army (1),第24军（1）,第24集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4",base/localization/eng/units.yml,1740,11902
 12049,units,id_unit_name_brief_24_dot__Army__lparenthesis_2_rparenthesis_,24. Army (2),第24军（2）,第24集团军（2）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4",base/localization/eng/units.yml,1741,11903
 12050,units,id_unit_name_brief_24_dot__Army__lparenthesis_3_rparenthesis_,24. Army (3),第24军（3）,第24集团军（3）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4",base/localization/eng/units.yml,1742,11904
@@ -21012,7 +21012,7 @@ fully armored units, 1x for mechanized.
 12193,units,id_unit_name_brief_269_dot__ID,269. ID,第269步兵师,第269步兵师,保留,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc10, ger_at_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc10, ger_at_42",base/localization/eng/units.yml,1888,12047
 12194,units,id_unit_name_brief_269_dot__ID__lparenthesis_KG_rparenthesis_,269. ID (KG),第269步兵师（战斗群）,第269步兵师（战斗群）,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_at_dlc9, ger_inf_dlc9","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_at_dlc9, ger_inf_dlc9",base/localization/eng/units.yml,1889,12048
 12195,units,id_unit_name_brief_269_dot__RD,269. RD,第269步枪师,第269步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_inf_dlc8","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_inf_dlc8",base/localization/eng/units.yml,1890,12049
-12196,units,id_unit_name_brief_26_dot__A,26. A,第26集团军,第26集团军,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,1891,12050
+12196,units,id_unit_name_brief_26_dot__A,26. A,第26集团军,第26集团军,保留,独立复核 R_v120_soviet_units,B011,对照英文核对番号及明确名称或编制，原译可保留。,巴拉顿湖单位277为苏军步兵；春醒关卡出现该 A 番号，第26集团军与既定军制译法一致。,base/localization/eng/units.yml,1891,12050
 12197,units,id_unit_name_brief_26_dot__Armoured_Bde_dot_,26. Armoured Bde.,第26装甲旅,第26装甲旅,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_arm_dlc7, uk_arm_late_dlc6","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_arm_dlc7, uk_arm_late_dlc6",base/localization/eng/units.yml,1892,12051
 12198,units,id_unit_name_brief_26_dot__Australian_Bde_dot_,26. Australian Bde.,澳大利亚第26旅,澳大利亚第26旅,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 aus_inf_dlc6, aus_inf_dlc7","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 aus_inf_dlc6, aus_inf_dlc7",base/localization/eng/units.yml,1893,12052
 12199,units,id_unit_name_brief_26_dot__BR_Armd_Bde,26. BR Armd Bde,英国第26装甲旅,英国第26装甲旅,保留,待独立复核,B004,核对番号 26；BR Armd Bde 对应英国装甲旅。,,base/localization/eng/units.yml,1894,12053
@@ -21073,7 +21073,7 @@ fully armored units, 1x for mechanized.
 12254,units,id_unit_name_brief_27__DF__doublequote_Brescia_doublequote_,"27ª DF ""Brescia""",第27“布雷西亚”步兵师,第27“布雷西亚”步兵师,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,1949,12108
 12255,units,id_unit_name_brief_27__DF__singlequote_Brescia_singlequote_,27ª DF 'Brescia',第27“布雷西亚”步兵师,第27“布雷西亚”步兵师,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,1950,12109
 12256,units,id_unit_name_brief_27__RF__singlequote_Pavia_singlequote_,27º RF 'Pavia',第27“帕维亚”步兵团,第27“帕维亚”步兵团,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,1951,12110
-12257,units,id_unit_name_brief_27_dot__A,27. A,第27集团军,第27集团军,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,1952,12111
+12257,units,id_unit_name_brief_27_dot__A,27. A,第27集团军,第27集团军,保留,独立复核 R_v120_soviet_units,B011,对照英文核对番号及明确名称或编制，原译可保留。,巴拉顿湖单位278为苏军步兵；春醒关卡出现该 A 番号，现译保留第27集团军层级。,base/localization/eng/units.yml,1952,12111
 12258,units,id_unit_name_brief_27_dot__Army__lparenthesis_1_rparenthesis_,27. Army (1),第27军（1）,第27集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_towed_at_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_towed_at_42",base/localization/eng/units.yml,1953,12112
 12259,units,id_unit_name_brief_27_dot__Army__lparenthesis_2_rparenthesis_,27. Army (2),第27军（2）,第27集团军（2）,改译,规则复核 R_units,B003,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42,base/localization/eng/units.yml,1954,12113
 12260,units,id_unit_name_brief_27_dot__Army__lparenthesis_3_rparenthesis_,27. Army (3),第27军（3）,第27集团军（3）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_towed_arty_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_towed_arty_42",base/localization/eng/units.yml,1955,12114
@@ -21377,8 +21377,8 @@ fully armored units, 1x for mechanized.
 12558,units,id_unit_name_brief_2_dot__UR,2. UR,第2筑防区,第2筑垒地域,改译,规则复核 R_units,B011,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc8, sov_towed_arty_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc8, sov_towed_arty_42",base/localization/eng/units.yml,2263,12412
 12559,units,id_unit_name_brief_2_dot__US_AD,2. US AD,美国第2装甲师,美国第2装甲师,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2264,12413
 12560,units,id_unit_name_brief_2_dot__US_Armd,2. US Armd,美国第2装甲师,美军第2装甲师,改译,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_arm_42, us_arm_dlc10","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_arm_42, us_arm_dlc10",base/localization/eng/units.yml,2265,12414
-12561,units,id_unit_name_brief_2_dot__US_Armd_CCA,2. US Armd CCA,美国第2装甲师A战斗指挥部,美国第2装甲师A战斗指挥部,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2266,12415
-12562,units,id_unit_name_brief_2_dot__US_Armd_CCB,2. US Armd CCB,美国第2装甲师B战斗指挥部,美国第2装甲师B战斗指挥部,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2267,12416
+12561,units,id_unit_name_brief_2_dot__US_Armd_CCA,2. US Armd CCA,美国第2装甲师A战斗指挥部,美军第2装甲师A战斗群,改译,独立复核 R_v120_us_combat_commands,B011,base/data/campaigns/france.usc/units.yml 单位5 类型 us_arm_cc_42，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。原文明确 US，沿用美军前缀。,base/data/campaigns/france.usc/units.yml 单位5 类型 us_arm_cc_42，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。原文明确 US，沿用美军前缀。,base/localization/eng/units.yml,2266,12415
+12562,units,id_unit_name_brief_2_dot__US_Armd_CCB,2. US Armd CCB,美国第2装甲师B战斗指挥部,美军第2装甲师B战斗群,改译,独立复核 R_v120_us_combat_commands,B011,base/data/campaigns/france.usc/units.yml 单位520 类型 us_arm_cc_42，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。原文明确 US，沿用美军前缀。,base/data/campaigns/france.usc/units.yml 单位520 类型 us_arm_cc_42，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。原文明确 US，沿用美军前缀。,base/localization/eng/units.yml,2267,12416
 12563,units,id_unit_name_brief_2_dot__US_ID,2. US ID,美国第2步兵师,美军第2步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_42, us_armx_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_42, us_armx_42",base/localization/eng/units.yml,2268,12417
 12564,units,id_unit_name_brief_2_dot__US_Ranger_Btl_dot_,2. US Ranger Btl.,美国第2游骑兵营,美国第2游骑兵营,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2269,12418
 12565,units,id_unit_name_brief_2_dot___lparenthesis_Malta_rparenthesis__Infantry_Bde_dot_,2. (Malta) Infantry Bde.,第2（马耳他）步兵旅,第2（马耳他）步兵旅,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2270,12419
@@ -21407,9 +21407,9 @@ fully armored units, 1x for mechanized.
 12588,units,id_unit_name_brief_2e_GTM,2e GTM,第2摩洛哥塔博尔群,第2摩洛哥塔博尔群,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2295,12442
 12589,units,id_unit_name_brief_2e_RTA,2e RTA,阿尔及利亚第2散兵团,阿尔及利亚第2散兵团,存疑,待裁决,B011,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,2296,12443
 12590,units,id_unit_name_brief_2er_RTM,2er RTM,摩洛哥第2散兵团,摩洛哥第2散兵团,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2297,12444
-12591,units,id_unit_name_brief_2nd_Armd_CCA,2nd Armd CCA,第2装甲师A战斗指挥部,第2装甲师A战斗指挥部,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2298,12445
-12592,units,id_unit_name_brief_2nd_Armd_CCB,2nd Armd CCB,第2装甲师B战斗指挥部,第2装甲师B战斗指挥部,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2299,12446
-12593,units,id_unit_name_brief_2nd_Armd_CCR,2nd Armd CCR,第2装甲师R战斗指挥部,第2装甲师R战斗指挥部,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2300,12447
+12591,units,id_unit_name_brief_2nd_Armd_CCA,2nd Armd CCA,第2装甲师A战斗指挥部,第2装甲师A战斗群,改译,独立复核 R_v120_us_combat_commands,B011,dlc10/data/campaigns/ardennes.usc/units.yml 单位473 类型 us_arm_cc_dlc10，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,dlc10/data/campaigns/ardennes.usc/units.yml 单位473 类型 us_arm_cc_dlc10，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,base/localization/eng/units.yml,2298,12445
+12592,units,id_unit_name_brief_2nd_Armd_CCB,2nd Armd CCB,第2装甲师B战斗指挥部,第2装甲师B战斗群,改译,独立复核 R_v120_us_combat_commands,B011,dlc10/data/campaigns/ardennes.usc/units.yml 单位474 类型 us_arm_cc_dlc10，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,dlc10/data/campaigns/ardennes.usc/units.yml 单位474 类型 us_arm_cc_dlc10，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,base/localization/eng/units.yml,2299,12446
+12593,units,id_unit_name_brief_2nd_Armd_CCR,2nd Armd CCR,第2装甲师R战斗指挥部,第2装甲师R战斗群,改译,独立复核 R_v120_us_combat_commands,B011,dlc10/data/campaigns/ardennes.usc/units.yml 单位475 类型 us_arm_cc_dlc10，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,dlc10/data/campaigns/ardennes.usc/units.yml 单位475 类型 us_arm_cc_dlc10，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,base/localization/eng/units.yml,2300,12447
 12594,units,id_unit_name_brief_2nd_Chesire,2nd Chesire,第2柴郡军,第2柴郡军,存疑,待裁决,B011,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,2301,12448
 12595,units,id_unit_name_brief_2nd_ID,2nd ID,第2步兵师,第2步兵师,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2302,12449
 12596,units,id_unit_name_brief_2nd_Independent_Para_Bde_dot_,2nd Independent Para Bde.,第2独立伞兵旅,第2独立伞兵旅,保留,待独立复核,B011,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2303,12450
@@ -21559,7 +21559,7 @@ fully armored units, 1x for mechanized.
 12740,units,id_unit_name_brief_329_dot__Regiment,329. Regiment,第329团,第329团,保留,规则复核 R_units,B001,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_inf_dlc10,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_inf_dlc10,base/localization/eng/units.yml,2449,12594
 12741,units,id_unit_name_brief_32__RF__singlequote_Sienna_singlequote_,32° RF 'Sienna',第32“塞纳”步兵团,第32“塞纳”步兵团,保留,待独立复核,B012,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2450,12595
 12742,units,id_unit_name_brief_32__Reg_dot__carri,32º Reg. carri,第32坦克团,第32坦克团,保留,待独立复核,B012,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2451,12596
-12743,units,id_unit_name_brief_32_dot__A,32. A,第32A,第32A,存疑,待裁决,B012,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,2452,12597
+12743,units,id_unit_name_brief_32_dot__A,32. A,第32A,第32集团军,改译,独立复核 R_v120_soviet_units,B012,堡垒行动单位190为 Soviet 步兵，在 belomorsk 关卡出现；与苏军 Army 缩写 A 系列一致。,堡垒行动单位190为 Soviet 步兵，在 belomorsk 关卡出现；与苏军 Army 缩写 A 系列一致。,base/localization/eng/units.yml,2452,12597
 12744,units,id_unit_name_brief_32_dot__Army_Tank_Bde_dot_,32. Army Tank Bde.,第32军坦克旅,第32军坦克旅,存疑,待裁决,B012,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,2453,12598
 12745,units,id_unit_name_brief_32_dot__CD,32. CD,第32骑兵师,第32骑兵师,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_dlc4, sov_armx_lease_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_dlc4, sov_armx_lease_dlc4",base/localization/eng/units.yml,2454,12599
 12746,units,id_unit_name_brief_32_dot__DF__singlequote_Marche_singlequote_,32. DF 'Marche',第32马尔什步兵师,第32马尔什步兵师,保留,待独立复核,B012,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2455,12600
@@ -21882,7 +21882,7 @@ fully armored units, 1x for mechanized.
 13063,units,id_unit_name_brief_389_dot__RD,389. RD,第389步枪师,第389步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_inf_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_inf_dlc4",base/localization/eng/units.yml,2777,12917
 13064,units,id_unit_name_brief_389_dot__Regiment,389. Regiment,第389团,第389团,保留,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_arty_dlc10, us_inf_dlc10","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_arty_dlc10, us_inf_dlc10",base/localization/eng/units.yml,2778,12918
 13065,units,id_unit_name_brief_389_dot__Rifle_Reg_dot_,389. Rifle Reg.,第389步枪团,第389步兵团,改译,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc8, sov_towed_at_dlc8","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc8, sov_towed_at_dlc8",base/localization/eng/units.yml,2779,12919
-13066,units,id_unit_name_brief_38_dot__A,38. A,第38集团军,第38集团军,保留,待独立复核,B012,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2780,12920
+13066,units,id_unit_name_brief_38_dot__A,38. A,第38集团军,第38集团军,保留,独立复核 R_v120_soviet_units,B012,对照英文核对番号及明确名称或编制，原译可保留。,堡垒行动单位645为苏军步兵，在 kiev_zhitomir 出现；第38集团军层级正确。,base/localization/eng/units.yml,2780,12920
 13067,units,id_unit_name_brief_38_dot__Army__lparenthesis_1_rparenthesis_,38. Army (1),第38军（1）,第38集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_dlc4, sov_inf_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_dlc4, sov_inf_42",base/localization/eng/units.yml,2781,12921
 13068,units,id_unit_name_brief_38_dot__Army__lparenthesis_2_rparenthesis_,38. Army (2),第38军（2）,第38集团军（2）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_inf_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_inf_dlc4",base/localization/eng/units.yml,2782,12922
 13069,units,id_unit_name_brief_38_dot__Army__lparenthesis_3_rparenthesis_,38. Army (3),第38军（3）,第38集团军（3）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_inf_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_inf_dlc4",base/localization/eng/units.yml,2783,12923
@@ -22077,7 +22077,7 @@ fully armored units, 1x for mechanized.
 13258,units,id_unit_name_brief_3_dot__SS_minus_Totenkopf,3. SS-Totenkopf,党卫军第3“骷髅”装甲师,党卫军第3“骷髅”装甲师,保留,待独立复核,B012,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,2977,13112
 13259,units,id_unit_name_brief_3_dot__Sw_ID,3. Sw ID,瑞士第3步兵师,瑞士第3步兵师,保留,规则复核 R_units,B006,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sws_inf_40,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sws_inf_40,base/localization/eng/units.yml,2978,13113
 13260,units,id_unit_name_brief_3_dot__Sw_dot__GebirgsDiv_dot_,3. Sw. GebirgsDiv.,3. Sw. GebirgsDiv.,瑞士第3山地师,改译,规则复核 R_units,B012,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sws_mtn_40, sws_towed_at_40","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sws_mtn_40, sws_towed_at_40",base/localization/eng/units.yml,2979,13114
-13261,units,id_unit_name_brief_3_dot__TA__lparenthesis_R_rparenthesis_,3. TA (R),第3坦克部队（后备军）,第3坦克部队（后备军）,存疑,待裁决,B012,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,2980,13115
+13261,units,id_unit_name_brief_3_dot__TA__lparenthesis_R_rparenthesis_,3. TA (R),第3坦克部队（后备军）,第3坦克集团军（R）,存疑,待裁决,B012,斯大林格勒单位442为 Soviet 坦克部队，disaster_on_the_don 隶属司令部26（3. Tank Army）；德文 PA 可印证坦克集团军，R 的具体含义各语种均未展开。保留 R 待裁决。,斯大林格勒单位442为 Soviet 坦克部队，disaster_on_the_don 隶属司令部26（3. Tank Army）；德文 PA 可印证坦克集团军，R 的具体含义各语种均未展开。保留 R 待裁决。,base/localization/eng/units.yml,2980,13115
 13262,units,id_unit_name_brief_3_dot__TC,3. TC,第3坦克部队,第3坦克军,改译,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_armx_dlc8_opt","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_armx_dlc8_opt",base/localization/eng/units.yml,2981,13116
 13263,units,id_unit_name_brief_3_dot__TD,3. TD,第3坦克师,第3坦克师,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_tank_41, sov_wtank_dlc3","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_tank_41, sov_wtank_dlc3",base/localization/eng/units.yml,2982,13117
 13264,units,id_unit_name_brief_3_dot__T_CC,3. T CC,第3,第3,存疑,待裁决,B012,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,2983,13118
@@ -22110,7 +22110,7 @@ fully armored units, 1x for mechanized.
 13291,units,id_unit_name_brief_3e_RTA,3e RTA,阿尔及利亚第3散兵团,阿尔及利亚第3散兵团,保留,待独立复核,B012,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3011,13145
 13292,units,id_unit_name_brief_3rd_Armd_CCA,3rd Armd CCA,第3装甲师A战斗指挥部,第3装甲师A战斗群,改译,独立复核 R_D03_links,B012,与 D03 同一第3装甲师 CCA 战斗群名称联查，关联部队类型为美军，保留师号及字母、显式 US 国别。,与 D03 同一第3装甲师 CCA 战斗群名称联查，关联部队类型为美军，保留师号及字母、显式 US 国别。,base/localization/eng/units.yml,3012,13146
 13293,units,id_unit_name_brief_3rd_Armd_CCB,3rd Armd CCB,第3装甲师B战斗指挥部,第3装甲师B战斗群,改译,独立复核 R_D03_links,B012,与 D03 同一第3装甲师 CCB 战斗群名称联查，关联部队类型为美军，保留师号及字母、显式 US 国别。,与 D03 同一第3装甲师 CCB 战斗群名称联查，关联部队类型为美军，保留师号及字母、显式 US 国别。,base/localization/eng/units.yml,3013,13147
-13294,units,id_unit_name_brief_3rd_Armd_CCR,3rd Armd CCR,第3装甲师R战斗指挥部,第3装甲师R战斗指挥部,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3014,13148
+13294,units,id_unit_name_brief_3rd_Armd_CCR,3rd Armd CCR,第3装甲师R战斗指挥部,第3装甲师R战斗群,改译,独立复核 R_v120_us_combat_commands,B013,dlc10/data/campaigns/ardennes.usc/units.yml 单位90 类型 us_arm_cc_dlc10，为第3装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,dlc10/data/campaigns/ardennes.usc/units.yml 单位90 类型 us_arm_cc_dlc10，为第3装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,base/localization/eng/units.yml,3014,13148
 13295,units,id_unit_name_brief_3rd_ID,3rd ID,第3步兵师,第3步兵师,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3015,13149
 13296,units,id_unit_name_brief_400_dot__RD,400. RD,第400步枪师,第400步兵师,改译,规则复核 R_units,B001,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,base/localization/eng/units.yml,3016,13150
 13297,units,id_unit_name_brief_400_dot__Rifle_Reg_dot_,400. Rifle Reg.,第400步枪团,第400步兵团,改译,规则复核 R_units,B002,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc8,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc8,base/localization/eng/units.yml,3017,13151
@@ -22185,8 +22185,8 @@ fully armored units, 1x for mechanized.
 13366,units,id_unit_name_brief_422_dot__Regiment,422. Regiment,第422团,第422团,保留,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_at_dlc10, us_inf_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_at_dlc10, us_inf_42",base/localization/eng/units.yml,3086,13220
 13367,units,id_unit_name_brief_423_dot__Regiment,423. Regiment,第423团,第423团,保留,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_eng_dlc10, us_inf_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_eng_dlc10, us_inf_42",base/localization/eng/units.yml,3087,13221
 13368,units,id_unit_name_brief_424_dot__Regiment,424. Regiment,第424团,第424团,保留,规则复核 R_units,B001,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_inf_42,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_inf_42,base/localization/eng/units.yml,3088,13222
-13369,units,id_unit_name_brief_42_dot__A__lparenthesis_1_rparenthesis_,42. A (1),第42军（1）,第42军（1）,存疑,待裁决,B013,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3089,13223
-13370,units,id_unit_name_brief_42_dot__A__lparenthesis_2_rparenthesis_,42. A (2),第42军（2）,第42军（2）,存疑,待裁决,B013,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3090,13224
+13369,units,id_unit_name_brief_42_dot__A__lparenthesis_1_rparenthesis_,42. A (1),第42军（1）,第42集团军（1）,改译,独立复核 R_v120_soviet_units,B013,堡垒行动单位296为苏军步兵，nordlicht 关卡与编号297成对；A 为集团军，保留原（1）区分。,堡垒行动单位296为苏军步兵，nordlicht 关卡与编号297成对；A 为集团军，保留原（1）区分。,base/localization/eng/units.yml,3089,13223
+13370,units,id_unit_name_brief_42_dot__A__lparenthesis_2_rparenthesis_,42. A (2),第42军（2）,第42集团军（2）,改译,独立复核 R_v120_soviet_units,B013,堡垒行动单位297为苏军步兵，nordlicht 关卡与编号296成对；A 为集团军，保留原（2）区分。,堡垒行动单位297为苏军步兵，nordlicht 关卡与编号296成对；A 为集团军，保留原（2）区分。,base/localization/eng/units.yml,3090,13224
 13371,units,id_unit_name_brief_42_dot__Army__lparenthesis_1_rparenthesis_,42. Army (1),第42军（1）,第42集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_winf_dlc3","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_winf_dlc3",base/localization/eng/units.yml,3091,13225
 13372,units,id_unit_name_brief_42_dot__BR_Armd,42. BR Armd,英国第42装甲师,英军第42装甲师,改译,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_arm_dlc10, uk_recon_dlc10","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_arm_dlc10, uk_recon_dlc10",base/localization/eng/units.yml,3092,13226
 13373,units,id_unit_name_brief_42_dot__BR_ID,42. BR ID,英国第42步兵师,英军第42步兵师,改译,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_inf_39, uk_towed_arty_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_inf_39, uk_towed_arty_42",base/localization/eng/units.yml,3093,13227
@@ -22277,7 +22277,7 @@ fully armored units, 1x for mechanized.
 13458,units,id_unit_name_brief_46A_rem_b,46A rem b,第46A残余部队b队,第46A残余部队b队,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3178,13312
 13459,units,id_unit_name_brief_46A_rem_c,46A rem c,第46A残余部队c队,第46A残余部队c队,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3179,13313
 13460,units,id_unit_name_brief_46A_rem_d,46A rem d,第46A残余部队d队,第46A残余部队d队,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3180,13314
-13461,units,id_unit_name_brief_46_dot__A,46. A,第46集团军,第46集团军,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3181,13315
+13461,units,id_unit_name_brief_46_dot__A,46. A,第46集团军,第46集团军,保留,独立复核 R_v120_soviet_units,B013,对照英文核对番号及明确名称或编制，原译可保留。,巴拉顿湖单位279为苏军步兵并见于春醒关卡，A 的集团军译法和第46番号一致。,base/localization/eng/units.yml,3181,13315
 13462,units,id_unit_name_brief_46_dot__Army__lparenthesis_1_rparenthesis_,46. Army (1),第46军（1）,第46集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_asg_dlc4, sov_inf_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_asg_dlc4, sov_inf_dlc4",base/localization/eng/units.yml,3182,13316
 13463,units,id_unit_name_brief_46_dot__Army__lparenthesis_2_rparenthesis_,46. Army (2),第46军（2）,第46集团军（2）,改译,规则复核 R_units,B003,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,base/localization/eng/units.yml,3183,13317
 13464,units,id_unit_name_brief_46_dot__Army__lparenthesis_3_rparenthesis_,46. Army (3),第46军（3）,第46集团军（3）,改译,规则复核 R_units,B003,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,base/localization/eng/units.yml,3184,13318
@@ -22330,7 +22330,7 @@ fully armored units, 1x for mechanized.
 13511,units,id_unit_name_brief_484_dot__RR,484. RR,第484步枪团,第484步兵团,改译,规则复核 R_units,B004,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_winf_dlc3","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_winf_dlc3",base/localization/eng/units.yml,3231,13365
 13512,units,id_unit_name_brief_488_dot__RR,488. RR,第488步枪团,第488步兵团,改译,规则复核 R_units,B004,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_winf_dlc3","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_winf_dlc3",base/localization/eng/units.yml,3232,13366
 13513,units,id_unit_name_brief_48__DF__singlequote_Taro_singlequote_,48ª DF 'Taro',第48“塔罗”步兵师,第48“塔罗”步兵师,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3233,13367
-13514,units,id_unit_name_brief_48_dot__A,48. A,第48集团军,第48集团军,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3234,13368
+13514,units,id_unit_name_brief_48_dot__A,48. A,第48集团军,第48集团军,保留,独立复核 R_v120_soviet_units,B013,对照英文核对番号及明确名称或编制，原译可保留。,堡垒行动单位510为苏军步兵，bobruisk_gap 关卡引用；现译第48集团军正确。,base/localization/eng/units.yml,3234,13368
 13515,units,id_unit_name_brief_48_dot__BR_ID,48. BR ID,英国第48步兵师,英军第48步兵师,改译,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_heavy_40, uk_inf_39","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_heavy_40, uk_inf_39",base/localization/eng/units.yml,3235,13369
 13516,units,id_unit_name_brief_48_dot__DF__singlequote_Taro_singlequote_,48. DF 'Taro',第48“塔罗”步兵师,第48“塔罗”步兵师,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3236,13370
 13517,units,id_unit_name_brief_48_dot__GRD,48. GRD,近卫第48步枪师,近卫第48步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_dlc8, sov_ginf_dlc8","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_dlc8, sov_ginf_dlc8",base/localization/eng/units.yml,3237,13371
@@ -22460,7 +22460,7 @@ fully armored units, 1x for mechanized.
 13641,units,id_unit_name_brief_4_dot__Sich_dot__Rgt_dot_,4. Sich. Rgt.,第4警备团,第4警备团,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3364,13495
 13642,units,id_unit_name_brief_4_dot__Spahi_Tun_dot_,4. Spahi Tun.,第4突尼斯斯帕希团,第4突尼斯斯帕希团,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3365,13496
 13643,units,id_unit_name_brief_4_dot__Sw_ID,4. Sw ID,瑞士第4步兵师,瑞士第4步兵师,保留,规则复核 R_units,B006,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sws_inf_40, sws_towed_arty_40","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sws_inf_40, sws_towed_arty_40",base/localization/eng/units.yml,3366,13497
-13644,units,id_unit_name_brief_4_dot__TA__lparenthesis_3_rparenthesis_,4. TA (3),第4坦克部队（3）,第4坦克部队（3）,存疑,待裁决,B013,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3367,13498
+13644,units,id_unit_name_brief_4_dot__TA__lparenthesis_3_rparenthesis_,4. TA (3),第4坦克部队（3）,第4坦克集团军（3）,改译,独立复核 R_v120_soviet_units,B013,斯大林格勒单位215虽采用步兵类型，但命名为 4. TA；德文 4. PA 对应坦克集团军，保持游戏编号（3）及既有编组名称。,斯大林格勒单位215虽采用步兵类型，但命名为 4. TA；德文 4. PA 对应坦克集团军，保持游戏编号（3）及既有编组名称。,base/localization/eng/units.yml,3367,13498
 13645,units,id_unit_name_brief_4_dot__TC,4. TC,第4坦克部队,第4坦克军,改译,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_armx_dlc5","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_armx_dlc5",base/localization/eng/units.yml,3368,13499
 13646,units,id_unit_name_brief_4_dot__TD,4. TD,第4坦克师,第4坦克师,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_heavy_tank_41_opt","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_heavy_tank_41_opt",base/localization/eng/units.yml,3369,13500
 13647,units,id_unit_name_brief_4_dot__T_bori_H,4. Tábori H,匈牙利第4骑兵团,匈牙利第4骑兵团,存疑,待裁决,B013,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3370,13501
@@ -22480,9 +22480,9 @@ fully armored units, 1x for mechanized.
 13661,units,id_unit_name_brief_4e_RTT,4e RTT,第4突尼斯步兵团,第4突尼斯步兵团,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3385,13515
 13662,units,id_unit_name_brief_4e_RZ,4e RZ,第4朱阿夫团,第4朱阿夫团,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3386,13516
 13663,units,id_unit_name_brief_4e_Tunisiens,4e RTT,第4突尼斯步兵团,第4突尼斯步兵团,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3387,13517
-13664,units,id_unit_name_brief_4th_Armd_CCA,4th Armd CCA,第4装甲师A战斗指挥部,第4装甲师A战斗指挥部,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3388,13518
-13665,units,id_unit_name_brief_4th_Armd_CCB,4th Armd CCB,第4装甲师B战斗指挥部,第4装甲师B战斗指挥部,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3389,13519
-13666,units,id_unit_name_brief_4th_Armd_CCR,4th Armd CCR,第4装甲师R战斗指挥部,第4装甲师R战斗指挥部,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3390,13520
+13664,units,id_unit_name_brief_4th_Armd_CCA,4th Armd CCA,第4装甲师A战斗指挥部,第4装甲师A战斗群,改译,独立复核 R_v120_us_combat_commands,B013,base/data/campaigns/france.usc/units.yml 单位266 类型 us_arm_42，为第4装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,base/data/campaigns/france.usc/units.yml 单位266 类型 us_arm_42，为第4装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,base/localization/eng/units.yml,3388,13518
+13665,units,id_unit_name_brief_4th_Armd_CCB,4th Armd CCB,第4装甲师B战斗指挥部,第4装甲师B战斗群,改译,独立复核 R_v120_us_combat_commands,B013,base/data/campaigns/france.usc/units.yml 单位278 类型 us_arm_42，为第4装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,base/data/campaigns/france.usc/units.yml 单位278 类型 us_arm_42，为第4装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,base/localization/eng/units.yml,3389,13519
+13666,units,id_unit_name_brief_4th_Armd_CCR,4th Armd CCR,第4装甲师R战斗指挥部,第4装甲师R战斗群,改译,独立复核 R_v120_us_combat_commands,B013,dlc10/data/campaigns/ardennes.usc/units.yml 单位104 类型 us_arm_cc_dlc10，为第4装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,dlc10/data/campaigns/ardennes.usc/units.yml 单位104 类型 us_arm_cc_dlc10，为第4装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,base/localization/eng/units.yml,3390,13520
 13667,units,id_unit_name_brief_4th_RTR,4th RTR,第4皇家坦克团,第4皇家坦克团,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3391,13521
 13668,units,id_unit_name_brief_501_dot__Airborne_Reg_dot_,501. Airborne Reg.,第501空降团,第501空降团,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_ab_dlc10, us_eng_dlc10","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_ab_dlc10, us_eng_dlc10",base/localization/eng/units.yml,3392,13522
 13669,units,id_unit_name_brief_501_dot__Para_Reg_dot_,501. Para Reg.,第501伞兵团,第501伞兵团,保留,待独立复核,B007,核对番号 501；Para Reg. 对应伞兵团。,,base/localization/eng/units.yml,3393,13523
@@ -22522,7 +22522,7 @@ fully armored units, 1x for mechanized.
 13703,units,id_unit_name_brief_515_dot__Airborne_Reg_dot_,515. Airborne Reg.,第515空降团,第515空降团,保留,规则复核 R_units,B002,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_ab_dlc10,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_ab_dlc10,base/localization/eng/units.yml,3428,13557
 13704,units,id_unit_name_brief_517_dot__Airborne_Reg_dot_,517. Airborne Reg.,第517空降团,第517空降团,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_ab_dlc10, us_recon_dlc10","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_ab_dlc10, us_recon_dlc10",base/localization/eng/units.yml,3429,13558
 13705,units,id_unit_name_brief_517th_PRCT,517th PRCT,第517伞兵团战斗队,第517伞兵团战斗队,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3430,13559
-13706,units,id_unit_name_brief_51_dot__Army_Reserves,51. Army Reserves,第51军后备军,第51集团军预备队,改译,待独立复核,B004,核对番号 51；Army Reserves 对应集团军预备队。,,base/localization/eng/units.yml,3431,13560
+13706,units,id_unit_name_brief_51_dot__Army_Reserves,51. Army Reserves,第51军后备军,第51集团军预备队,改译,独立复核 R_v120_soviet_units,B004,核对番号 51；Army Reserves 对应集团军预备队。,斯大林格勒单位600为苏军步兵，俄文 Резервы 51-й армии 明确第51集团军预备队；见 disaster_on_the_volga 增援。,base/localization/eng/units.yml,3431,13560
 13707,units,id_unit_name_brief_51_dot__Army__lparenthesis_1_rparenthesis_,51. Army (1),第51军（1）,第51集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_inf_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_inf_dlc4",base/localization/eng/units.yml,3432,13561
 13708,units,id_unit_name_brief_51_dot__Army__lparenthesis_2_rparenthesis_,51. Army (2),第51军（2）,第51集团军（2）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_inf_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_inf_dlc4",base/localization/eng/units.yml,3433,13562
 13709,units,id_unit_name_brief_51_dot__Army__lparenthesis_3_rparenthesis_,51. Army (3),第51军（3）,第51集团军（3）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_inf_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_42, sov_inf_dlc4",base/localization/eng/units.yml,3434,13563
@@ -22624,8 +22624,8 @@ fully armored units, 1x for mechanized.
 13805,units,id_unit_name_brief_559_dot__GrD,559. GrD,第559掷弹兵师,第559掷弹兵师,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9, ger_inf_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9, ger_inf_42",base/localization/eng/units.yml,3531,13659
 13806,units,id_unit_name_brief_559_dot__VGD,559. VGD,第559国民掷弹兵师,第559国民掷弹兵师,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_at_42, ger_towed_arty_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_at_42, ger_towed_arty_42",base/localization/eng/units.yml,3532,13660
 13807,units,id_unit_name_brief_55__DF__singlequote_Savona_singlequote_,55ª DF 'Savona',第55“萨沃纳”步兵师,第55“萨沃纳”步兵师,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3533,13661
-13808,units,id_unit_name_brief_55_dot__A_,55. A ,第55A ,第55A ,存疑,待裁决,B013,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3534,13662
-13809,units,id_unit_name_brief_55_dot__A_bad,55. A bad,第55 A bad,第55 A bad,存疑,待裁决,B013,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3535,13663
+13808,units,id_unit_name_brief_55_dot__A_,55. A ,第55A ,第55集团军 ,改译,独立复核 R_v120_soviet_units,B013,堡垒行动单位298为苏军步兵，nordlicht 关卡引用；A 对应 Army，保留原名末尾空格。,堡垒行动单位298为苏军步兵，nordlicht 关卡引用；A 对应 Army，保留原名末尾空格。,base/localization/eng/units.yml,3534,13662
+13809,units,id_unit_name_brief_55_dot__A_bad,55. A bad,第55 A bad,第55集团军 bad,存疑,待裁决,B013,堡垒行动单位271为苏军突击部队；德俄资源均保留 bad，尚无关卡用途和后缀释义直接证据。只明确 A 的集团军层级，保留 bad 待裁决。,堡垒行动单位271为苏军突击部队；德俄资源均保留 bad，尚无关卡用途和后缀释义直接证据。只明确 A 的集团军层级，保留 bad 待裁决。,base/localization/eng/units.yml,3535,13663
 13810,units,id_unit_name_brief_55_dot__BR_ID,55. BR ID,英国第55步兵师,英军第55步兵师,改译,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_inf_39, uk_towed_at_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_inf_39, uk_towed_at_42",base/localization/eng/units.yml,3536,13664
 13811,units,id_unit_name_brief_55_dot__CD,55. CD,第55骑兵师,第55骑兵师,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_arty_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_arty_42",base/localization/eng/units.yml,3537,13665
 13812,units,id_unit_name_brief_55_dot__DI,55. DI,法国第55步兵师,第55步兵师,改译,规则复核 R_units,B013,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 fr_arty_towed_40, fr_inf_40","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 fr_arty_towed_40, fr_inf_40",base/localization/eng/units.yml,3538,13666
@@ -22666,8 +22666,8 @@ fully armored units, 1x for mechanized.
 13847,units,id_unit_name_brief_56_dot__Rifle_Bde_dot_,56. Rifle Bde.,第56步枪旅,第56步兵旅,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_winf_dlc3","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_41, sov_winf_dlc3",base/localization/eng/units.yml,3573,13701
 13848,units,id_unit_name_brief_56_dot__TB,56. TB,第56坦克旅,第56坦克旅,保留,待独立复核,B004,核对番号 56；TB 对应坦克旅。,,base/localization/eng/units.yml,3574,13702
 13849,units,id_unit_name_brief_56_dot__US_Cav_Bde,56. US Cav Bde,第56美国骑兵旅,第56美国骑兵旅,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3575,13703
-13850,units,id_unit_name_brief_57_dot__A,57. A,第57集团军,第57集团军,保留,待独立复核,B013,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3576,13704
-13851,units,id_unit_name_brief_57_dot__Army_Reserves,57. Army Reserves,第57军后备军,第57集团军预备队,改译,待独立复核,B004,核对番号 57；Army Reserves 对应集团军预备队。,,base/localization/eng/units.yml,3577,13705
+13850,units,id_unit_name_brief_57_dot__A,57. A,第57集团军,第57集团军,保留,独立复核 R_v120_soviet_units,B013,对照英文核对番号及明确名称或编制，原译可保留。,巴拉顿湖单位276为苏军步兵并见于春醒关卡，现译第57集团军正确。,base/localization/eng/units.yml,3576,13704
+13851,units,id_unit_name_brief_57_dot__Army_Reserves,57. Army Reserves,第57军后备军,第57集团军预备队,改译,独立复核 R_v120_soviet_units,B004,核对番号 57；Army Reserves 对应集团军预备队。,斯大林格勒单位598为苏军步兵，俄文 Резервы 57-й армии 确认第57集团军预备队；见 disaster_on_the_volga 增援。,base/localization/eng/units.yml,3577,13705
 13852,units,id_unit_name_brief_57_dot__Army__lparenthesis_1_rparenthesis_,57. Army (1),第57军（1）,第57集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4",base/localization/eng/units.yml,3578,13706
 13853,units,id_unit_name_brief_57_dot__Army__lparenthesis_2_rparenthesis_,57. Army (2),第57军（2）,第57集团军（2）,改译,规则复核 R_units,B003,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,base/localization/eng/units.yml,3579,13707
 13854,units,id_unit_name_brief_57_dot__Army__lparenthesis_3_rparenthesis_,57. Army (3),第57军（3）,第57集团军（3）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4",base/localization/eng/units.yml,3580,13708
@@ -22816,8 +22816,8 @@ fully armored units, 1x for mechanized.
 13997,units,id_unit_name_brief_5e_DI,5e DI,比利时第5步兵师,第5步兵师,改译,规则复核 R_units,B014,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 bel_arty_towed_40, bel_at_40","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 bel_arty_towed_40, bel_at_40",base/localization/eng/units.yml,3724,13851
 13998,units,id_unit_name_brief_5e_Div_dot_,5e Div.,荷兰第5步兵师,第5师,改译,规则复核 R_units,B014,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 nl_inf_40,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 nl_inf_40,base/localization/eng/units.yml,3725,13852
 13999,units,id_unit_name_brief_5e_RTM,5e RTM,摩洛哥第5散兵团,摩洛哥第5散兵团,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3726,13853
-14000,units,id_unit_name_brief_5th_Armd_CCA,5th Armd CCA,第5装甲师A战斗指挥部,第5装甲师A战斗指挥部,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3727,13854
-14001,units,id_unit_name_brief_5th_Armd_CCB,5th Armd CCB,第5装甲师B战斗指挥部,第5装甲师B战斗指挥部,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3728,13855
+14000,units,id_unit_name_brief_5th_Armd_CCA,5th Armd CCA,第5装甲师A战斗指挥部,第5装甲师A战斗群,改译,独立复核 R_v120_us_combat_commands,B014,base/data/campaigns/france.usc/units.yml 单位280 类型 us_arm_42，为第5装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,base/data/campaigns/france.usc/units.yml 单位280 类型 us_arm_42，为第5装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,base/localization/eng/units.yml,3727,13854
+14001,units,id_unit_name_brief_5th_Armd_CCB,5th Armd CCB,第5装甲师B战斗指挥部,第5装甲师B战斗群,改译,独立复核 R_v120_us_combat_commands,B014,base/data/campaigns/france.usc/units.yml 单位279 类型 us_arm_42，为第5装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,base/data/campaigns/france.usc/units.yml 单位279 类型 us_arm_42，为第5装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,base/localization/eng/units.yml,3728,13855
 14002,units,id_unit_name_brief_5th_Green_Howards,5th Green Howards,第5绿霍华德军团,第5绿霍华德军团,存疑,待裁决,B014,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3729,13856
 14003,units,id_unit_name_brief_600_dot__ID,600. ID,第600步兵师,第600步兵师,保留,规则复核 R_units,B001,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ss_leg_dlc10,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ss_leg_dlc10,base/localization/eng/units.yml,3730,13857
 14004,units,id_unit_name_brief_600_dot__ID__lparenthesis_russ_dot__rparenthesis_,600. ID (russ.),第600步兵师（俄罗斯）,第600步兵师（俄罗斯）,存疑,待裁决,B014,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3731,13858
@@ -22902,7 +22902,7 @@ fully armored units, 1x for mechanized.
 14083,units,id_unit_name_brief_63_dot__RD__lparenthesis_Mtn_rparenthesis___lparenthesis_2_rparenthesis_,63. RD (Mtn) (2),第63步枪师（山脉）（2）,第63步兵师（山地）（2）,改译,规则复核 R_units,B014,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_mtn_dlc3,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_mtn_dlc3,base/localization/eng/units.yml,3812,13937
 14084,units,id_unit_name_brief_63_dot__Rifle_Corps,63. Rifle Corps,第63步枪军,第63步兵军,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_asg_dlc9, sov_eng_dlc9","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_asg_dlc9, sov_eng_dlc9",base/localization/eng/units.yml,3814,13938
 14085,units,id_unit_name_brief_63_dot__US_ID,63. US ID,美国第63步兵师,美军第63步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_at_42, us_inf_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_at_42, us_inf_42",base/localization/eng/units.yml,3815,13939
-14086,units,id_unit_name_brief_64_dot__Army_Reserves,64. Army Reserves,第64军后备军,第64集团军预备队,改译,待独立复核,B004,核对番号 64；Army Reserves 对应集团军预备队。,,base/localization/eng/units.yml,3816,13940
+14086,units,id_unit_name_brief_64_dot__Army_Reserves,64. Army Reserves,第64军后备军,第64集团军预备队,改译,独立复核 R_v120_soviet_units,B004,核对番号 64；Army Reserves 对应集团军预备队。,斯大林格勒单位599为苏军步兵，俄文 Резервы 64-й армии 确认第64集团军预备队。,base/localization/eng/units.yml,3816,13940
 14087,units,id_unit_name_brief_64_dot__Army__lparenthesis_1_rparenthesis_,64. Army (1),第64军（1）,第64集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_arty_42_opt","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_arty_42_opt",base/localization/eng/units.yml,3817,13941
 14088,units,id_unit_name_brief_64_dot__Army__lparenthesis_2_rparenthesis_,64. Army (2),第64军（2）,第64集团军（2）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_inf_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_inf_dlc4",base/localization/eng/units.yml,3818,13942
 14089,units,id_unit_name_brief_64_dot__Army__lparenthesis_3_rparenthesis_,64. Army (3),第64军（3）,第64集团军（3）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_nkvd_41","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_nkvd_41",base/localization/eng/units.yml,3819,13943
@@ -22918,7 +22918,7 @@ fully armored units, 1x for mechanized.
 14099,units,id_unit_name_brief_64_dot__Rifle_Bde_dot_,64. Rifle Bde.,第64步枪旅,第64步兵旅,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_ski_41, sov_winf_dlc3","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_ski_41, sov_winf_dlc3",base/localization/eng/units.yml,3829,13953
 14100,units,id_unit_name_brief_64_dot__Rifle_Corps,64. Rifle Corps,第64步枪军,第64步兵军,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_dlc9, sov_winf_dlc9","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_dlc9, sov_winf_dlc9",base/localization/eng/units.yml,3830,13954
 14101,units,id_unit_name_brief_65__RFM__singlequote_Valtellina_singlequote_,65º RFM 'Trieste',第65“瓦尔泰利纳”摩托化步兵团,第65“的里亚斯特”摩托化步兵团,改译,待独立复核,B014,Trieste 是的里亚斯特。,,base/localization/eng/units.yml,3831,13955
-14102,units,id_unit_name_brief_65_dot__Army_Reserves,65. Army Reserves,第65军后备军,第65集团军预备队,改译,待独立复核,B004,核对番号 65；Army Reserves 对应集团军预备队。,,base/localization/eng/units.yml,3832,13956
+14102,units,id_unit_name_brief_65_dot__Army_Reserves,65. Army Reserves,第65军后备军,第65集团军预备队,改译,独立复核 R_v120_soviet_units,B004,核对番号 65；Army Reserves 对应集团军预备队。,斯大林格勒单位596为苏军步兵，俄文 Резервы 65-й армии 确认第65集团军预备队。,base/localization/eng/units.yml,3832,13956
 14103,units,id_unit_name_brief_65_dot__Army__lparenthesis_1_rparenthesis_,65. Army (1),第65军（1）,第65集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_inf_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_armx_41_opt, sov_inf_dlc4",base/localization/eng/units.yml,3833,13957
 14104,units,id_unit_name_brief_65_dot__Army__lparenthesis_2_rparenthesis_,65. Army (2),第65军（2）,第65集团军（2）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_eng_41, sov_inf_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_eng_41, sov_inf_dlc4",base/localization/eng/units.yml,3834,13958
 14105,units,id_unit_name_brief_65_dot__Army__lparenthesis_3_rparenthesis_,65. Army (3),第65军（3）,第65集团军（3）,改译,规则复核 R_units,B003,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4,base/localization/eng/units.yml,3835,13959
@@ -22933,7 +22933,7 @@ fully armored units, 1x for mechanized.
 14114,units,id_unit_name_brief_65_dot__US_ID,65. US ID,美国第65步兵师,美军第65步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_at_42, us_inf_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_at_42, us_inf_42",base/localization/eng/units.yml,3845,13968
 14115,units,id_unit_name_brief_66__RFM__singlequote_Valtellina_singlequote_,66º RFM 'Trieste',第66“瓦尔泰利纳”摩托化步兵团,第66“的里亚斯特”摩托化步兵团,改译,待独立复核,B014,Trieste 是的里亚斯特。,,base/localization/eng/units.yml,3846,13969
 14116,units,id_unit_name_brief_66_dot__Armd_Rgt,66. Armd Rgt,第66装甲团,第66装甲团,保留,待独立复核,B007,核对番号 66；Armd Rgt 对应装甲团。,,base/localization/eng/units.yml,3847,13970
-14117,units,id_unit_name_brief_66_dot__Army_Reserves,66. Army Reserves,第66军后备军,第66集团军预备队,改译,待独立复核,B004,核对番号 66；Army Reserves 对应集团军预备队。,,base/localization/eng/units.yml,3848,13971
+14117,units,id_unit_name_brief_66_dot__Army_Reserves,66. Army Reserves,第66军后备军,第66集团军预备队,改译,独立复核 R_v120_soviet_units,B004,核对番号 66；Army Reserves 对应集团军预备队。,斯大林格勒单位597为苏军步兵，俄文 Резервы 66-й армии 确认第66集团军预备队。,base/localization/eng/units.yml,3848,13971
 14118,units,id_unit_name_brief_66_dot__Army__lparenthesis_1_rparenthesis_,66. Army (1),第66军（1）,第66集团军（1）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_gun_dlc3","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_gun_dlc3",base/localization/eng/units.yml,3849,13972
 14119,units,id_unit_name_brief_66_dot__Army__lparenthesis_2_rparenthesis_,66. Army (2),第66军（2）,第66集团军（2）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_at_dlc4",base/localization/eng/units.yml,3850,13973
 14120,units,id_unit_name_brief_66_dot__Army__lparenthesis_3_rparenthesis_,66. Army (3),第66军（3）,第66集团军（3）,改译,规则复核 R_units,B003,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_gun_dlc3","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_inf_dlc4, sov_towed_gun_dlc3",base/localization/eng/units.yml,3851,13974
@@ -23018,8 +23018,8 @@ fully armored units, 1x for mechanized.
 14199,units,id_unit_name_brief_6_dot__GRC__lparenthesis_2_rparenthesis_,6. GRC (2),第6近卫步枪军团（2）,近卫第6步兵军（2）,改译,规则复核 R_units,B014,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_ginf_dlc9,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_ginf_dlc9,base/localization/eng/units.yml,3930,14053
 14200,units,id_unit_name_brief_6_dot__GRD,6. GRD,第6近卫步枪师,近卫第6步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_arty_42, sov_ginf_dlc8","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_arty_42, sov_ginf_dlc8",base/localization/eng/units.yml,3931,14054
 14201,units,id_unit_name_brief_6_dot__GRE_Rgt,6. GRE Rgt,第6希腊团,希腊第6团,改译,待独立复核,B006,核对番号 6；GRE Rgt 对应希腊团。,,base/localization/eng/units.yml,3932,14055
-14202,units,id_unit_name_brief_6_dot__GTA__lparenthesis_1_rparenthesis_,6. GTA (1),近卫坦克第6集团军（1）,近卫坦克第6集团军（1）,存疑,待裁决,B014,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3933,14056
-14203,units,id_unit_name_brief_6_dot__GTA__lparenthesis_2_rparenthesis_,6. GTA (2),近卫坦克第6集团军（2）,近卫坦克第6集团军（2）,存疑,待裁决,B014,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3934,14057
+14202,units,id_unit_name_brief_6_dot__GTA__lparenthesis_1_rparenthesis_,6. GTA (1),近卫坦克第6集团军（1）,近卫第6坦克集团军（1）,改译,独立复核 R_v120_soviet_units,B014,西线大捷单位737为苏军坦克，在 unthinkable 关卡出现；俄文 6-я ГТА 对应近卫坦克集团军，沿用司令部军制语序和原（1）。,西线大捷单位737为苏军坦克，在 unthinkable 关卡出现；俄文 6-я ГТА 对应近卫坦克集团军，沿用司令部军制语序和原（1）。,base/localization/eng/units.yml,3933,14056
+14203,units,id_unit_name_brief_6_dot__GTA__lparenthesis_2_rparenthesis_,6. GTA (2),近卫坦克第6集团军（2）,近卫第6坦克集团军（2）,改译,独立复核 R_v120_soviet_units,B014,西线大捷单位738为苏军坦克，在 unthinkable 关卡出现；俄文 6-Я ГТА 对应近卫坦克集团军，与737成对，保留原（2）。,西线大捷单位738为苏军坦克，在 unthinkable 关卡出现；俄文 6-Я ГТА 对应近卫坦克集团军，与737成对，保留原（2）。,base/localization/eng/units.yml,3934,14057
 14204,units,id_unit_name_brief_6_dot__GTC,6. GTC,近卫坦克第6军,近卫第6坦克军,改译,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_arty_42, sov_arty_dlc8","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_arty_42, sov_arty_dlc8",base/localization/eng/units.yml,3935,14058
 14205,units,id_unit_name_brief_6_dot__Gebirgs_dot_,6. Gebirgs.,第6Gebirgs.,第6Gebirgs.,存疑,待裁决,B014,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3936,14059
 14206,units,id_unit_name_brief_6_dot__GrD,6. GrD,第6掷弹兵师,第6掷弹兵师,保留,规则复核 R_units,B002,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9,base/localization/eng/units.yml,3937,14060
@@ -23085,8 +23085,8 @@ fully armored units, 1x for mechanized.
 14266,units,id_unit_name_brief_6e_REI,6e REI,第6外籍步兵团,第6外籍步兵团,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,3998,14120
 14267,units,id_unit_name_brief_6e_RTA,6e RTA,阿尔及利亚第6散兵团,阿尔及利亚第6散兵团,存疑,待裁决,B014,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,3999,14121
 14268,units,id_unit_name_brief_6er_RTM,6er RTM,摩洛哥第6散兵团,摩洛哥第6散兵团,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4000,14122
-14269,units,id_unit_name_brief_6th_Armd_CCA,6th Armd CCA,第6装甲师A战斗指挥部,第6装甲师A战斗指挥部,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4001,14123
-14270,units,id_unit_name_brief_6th_Armd_CCB,6th Armd CCB,第6装甲师B战斗指挥部,第6装甲师B战斗指挥部,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4002,14124
+14269,units,id_unit_name_brief_6th_Armd_CCA,6th Armd CCA,第6装甲师A战斗指挥部,第6装甲师A战斗群,改译,独立复核 R_v120_us_combat_commands,B014,base/data/campaigns/france.usc/units.yml 单位268 类型 us_arm_42，为第6装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,base/data/campaigns/france.usc/units.yml 单位268 类型 us_arm_42，为第6装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,base/localization/eng/units.yml,4001,14123
+14270,units,id_unit_name_brief_6th_Armd_CCB,6th Armd CCB,第6装甲师B战斗指挥部,第6装甲师B战斗群,改译,独立复核 R_v120_us_combat_commands,B014,base/data/campaigns/france.usc/units.yml 单位270 类型 us_arm_42，为第6装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,base/data/campaigns/france.usc/units.yml 单位270 类型 us_arm_42，为第6装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,base/localization/eng/units.yml,4002,14124
 14271,units,id_unit_name_brief_6th_RTR,6th RTR,第6皇家坦克团,第6皇家坦克团,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4003,14125
 14272,units,id_unit_name_brief_707_dot__ID,707. ID,第707步兵师,第707步兵师,保留,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc8, ger_inf2_dlc9","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc8, ger_inf2_dlc9",base/localization/eng/units.yml,4004,14126
 14273,units,id_unit_name_brief_707_dot__ID__lparenthesis_Ma_rparenthesis_,707. ID (Ma),第707步兵师（主力）,第707步兵师（主力）,保留,规则复核 R_units,B002,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9,base/localization/eng/units.yml,4005,14127
@@ -23335,9 +23335,9 @@ fully armored units, 1x for mechanized.
 14516,units,id_unit_name_brief_7e_Div_dot_,7e Div.,荷兰第7步兵师,第7师,改译,规则复核 R_units,B014,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 nl_inf_40,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 nl_inf_40,base/localization/eng/units.yml,4251,14370
 14517,units,id_unit_name_brief_7e_RTA,7e RTA,阿尔及利亚第7散兵团,阿尔及利亚第7散兵团,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4252,14371
 14518,units,id_unit_name_brief_7e_RTM,7e RTM,摩洛哥第7散兵团,摩洛哥第7散兵团,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4253,14372
-14519,units,id_unit_name_brief_7th_Armd_CCA,7th Armd CCA,第7装甲师A战斗指挥部,第7装甲师A战斗指挥部,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4254,14373
-14520,units,id_unit_name_brief_7th_Armd_CCB,7th Armd CCB,第7装甲师B战斗指挥部,第7装甲师B战斗指挥部,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4255,14374
-14521,units,id_unit_name_brief_7th_Armd_CCR,7th Armd CCR,第7装甲师R战斗指挥部,第7装甲师R战斗指挥部,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4256,14375
+14519,units,id_unit_name_brief_7th_Armd_CCA,7th Armd CCA,第7装甲师A战斗指挥部,第7装甲师A战斗群,改译,独立复核 R_v120_us_combat_commands,B014,dlc10/data/campaigns/ardennes.usc/units.yml 单位54 类型 us_arm_cc_dlc10，为第7装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,dlc10/data/campaigns/ardennes.usc/units.yml 单位54 类型 us_arm_cc_dlc10，为第7装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,base/localization/eng/units.yml,4254,14373
+14520,units,id_unit_name_brief_7th_Armd_CCB,7th Armd CCB,第7装甲师B战斗指挥部,第7装甲师B战斗群,改译,独立复核 R_v120_us_combat_commands,B014,dlc10/data/campaigns/ardennes.usc/units.yml 单位55 类型 us_arm_cc_dlc10，为第7装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,dlc10/data/campaigns/ardennes.usc/units.yml 单位55 类型 us_arm_cc_dlc10，为第7装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,base/localization/eng/units.yml,4255,14374
+14521,units,id_unit_name_brief_7th_Armd_CCR,7th Armd CCR,第7装甲师R战斗指挥部,第7装甲师R战斗群,改译,独立复核 R_v120_us_combat_commands,B014,dlc10/data/campaigns/ardennes.usc/units.yml 单位56 类型 us_arm_cc_dlc10，为第7装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,dlc10/data/campaigns/ardennes.usc/units.yml 单位56 类型 us_arm_cc_dlc10，为第7装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,base/localization/eng/units.yml,4256,14375
 14522,units,id_unit_name_brief_7th_Armored,7th Armored,第7装甲师,第7装甲师,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4257,14376
 14523,units,id_unit_name_brief_7th_RTR,7th RTR,第7皇家坦克团,第7皇家坦克团,保留,待独立复核,B014,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4258,14377
 14524,units,id_unit_name_brief_80__DF__singlequote_La_Spezia_singlequote_,80ª DF 'La Spezia',第80“拉斯佩齐亚”步兵师,第80“拉斯佩齐亚”步兵师,保留,独立复核 R_D01_links,B014,对照英文核对番号及明确名称或编制，原译可保留。,同编号部队名称联查，核对 DF 师、RF 团及名称的冠词。,base/localization/eng/units.yml,4259,14378
@@ -23693,9 +23693,9 @@ fully armored units, 1x for mechanized.
 14874,units,id_unit_name_brief_9_dot__Tartal_k_H,9. Tartalék H,匈牙利第9后备师,匈牙利第9后备师,保留,待独立复核,B015,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4620,14728
 14875,units,id_unit_name_brief_9_dot__Timo_ka_Div_dot_,9. Timočka Div.,第9蒂莫切卡步兵师,第9蒂莫切卡步兵师,保留,待独立复核,B015,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4621,14729
 14876,units,id_unit_name_brief_9_dot__US_Armd,9. US Armd,美国第9装甲师,美军第9装甲师,改译,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_arm_42, us_arm_dlc10","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_arm_42, us_arm_dlc10",base/localization/eng/units.yml,4622,14730
-14877,units,id_unit_name_brief_9_dot__US_Armd_CCA,9. US Armd CCA,美国第9装甲师C战斗指挥部,美国第9装甲师A战斗指挥部,改译,待独立复核,B015,CCA 为 A，原译误作 C。,,base/localization/eng/units.yml,4623,14731
-14878,units,id_unit_name_brief_9_dot__US_Armd_CCB,9. US Armd CCB,美国第9装甲师B战斗指挥部,美国第9装甲师B战斗指挥部,保留,待独立复核,B015,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4624,14732
-14879,units,id_unit_name_brief_9_dot__US_Armd_CCR,9. US Armd CCR,美国第9装甲师R战斗指挥部,美国第9装甲师R战斗指挥部,保留,待独立复核,B015,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4625,14733
+14877,units,id_unit_name_brief_9_dot__US_Armd_CCA,9. US Armd CCA,美国第9装甲师C战斗指挥部,美军第9装甲师A战斗群,改译,独立复核 R_v120_us_combat_commands,B015,base/data/scenarios/wacht_am_rhein.usc/units.yml 单位81 类型 us_arm_cc_42，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。原文明确 US，沿用美军前缀。,base/data/scenarios/wacht_am_rhein.usc/units.yml 单位81 类型 us_arm_cc_42，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。原文明确 US，沿用美军前缀。,base/localization/eng/units.yml,4623,14731
+14878,units,id_unit_name_brief_9_dot__US_Armd_CCB,9. US Armd CCB,美国第9装甲师B战斗指挥部,美军第9装甲师B战斗群,改译,独立复核 R_v120_us_combat_commands,B015,base/data/scenarios/wacht_am_rhein.usc/units.yml 单位82 类型 us_arm_cc_42，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。原文明确 US，沿用美军前缀。,base/data/scenarios/wacht_am_rhein.usc/units.yml 单位82 类型 us_arm_cc_42，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。原文明确 US，沿用美军前缀。,base/localization/eng/units.yml,4624,14732
+14879,units,id_unit_name_brief_9_dot__US_Armd_CCR,9. US Armd CCR,美国第9装甲师R战斗指挥部,美军第9装甲师R战斗群,改译,独立复核 R_v120_us_combat_commands,B015,base/data/scenarios/wacht_am_rhein.usc/units.yml 单位50 类型 us_arm_cc_42，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。原文明确 US，沿用美军前缀。,base/data/scenarios/wacht_am_rhein.usc/units.yml 单位50 类型 us_arm_cc_42，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。原文明确 US，沿用美军前缀。,base/localization/eng/units.yml,4625,14733
 14880,units,id_unit_name_brief_9_dot__US_ID,9. US ID,美国第9步兵师,美军第9步兵师,改译,规则复核 R_units,B001,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_armx_42, us_at_42","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_armx_42, us_at_42",base/localization/eng/units.yml,4626,14734
 14881,units,id_unit_name_brief_9_dot__US_ID__lparenthesis__minus__rparenthesis_,9. US ID (-),美国第9步兵师（-）,美军第9步兵师（−）,改译,规则复核 R_units,B015,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_inf_42,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_inf_42,base/localization/eng/units.yml,4627,14735
 14882,units,id_unit_name_brief_9_dot__VGD,9. VGD,第9国民掷弹兵师,第9国民掷弹兵师,保留,规则复核 R_units,B002,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_42, ger_eng_dlc10","按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_42, ger_eng_dlc10",base/localization/eng/units.yml,4628,14736
@@ -23705,9 +23705,9 @@ fully armored units, 1x for mechanized.
 14886,units,id_unit_name_brief_9e_DIC,9e DIC,法国第9殖民地步兵师,法国第9殖民地步兵师,保留,待独立复核,B015,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4632,14740
 14887,units,id_unit_name_brief_9e_DI__lparenthesis_R_rparenthesis_,9e DI (R),第9比利时步兵师（后备军）,第9预备步兵师,改译,规则复核 R_units,B015,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 bel_inf_40,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 bel_inf_40,base/localization/eng/units.yml,4633,14741
 14888,units,id_unit_name_brief_9e_RTA,9e RTA,阿尔及利亚第9散兵团,阿尔及利亚第9散兵团,保留,待独立复核,B015,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4634,14742
-14889,units,id_unit_name_brief_9th_Armd_CCA,9th Armd CCA,第9装甲师A战斗指挥部,第9装甲师A战斗指挥部,保留,待独立复核,B015,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4635,14743
-14890,units,id_unit_name_brief_9th_Armd_CCB,9th Armd CCB,第9装甲师B战斗指挥部,第9装甲师B战斗指挥部,保留,待独立复核,B015,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4636,14744
-14891,units,id_unit_name_brief_9th_Armd_CCR,9th Armd CCR,第9装甲师R战斗指挥部,第9装甲师R战斗指挥部,保留,待独立复核,B015,对照英文核对番号及明确名称或编制，原译可保留。,,base/localization/eng/units.yml,4637,14745
+14889,units,id_unit_name_brief_9th_Armd_CCA,9th Armd CCA,第9装甲师A战斗指挥部,第9装甲师A战斗群,改译,独立复核 R_v120_us_combat_commands,B015,dlc10/data/campaigns/ardennes.usc/units.yml 单位72 类型 us_arm_cc_dlc10，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,dlc10/data/campaigns/ardennes.usc/units.yml 单位72 类型 us_arm_cc_dlc10，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。,base/localization/eng/units.yml,4635,14743
+14890,units,id_unit_name_brief_9th_Armd_CCB,9th Armd CCB,第9装甲师B战斗指挥部,第9装甲师B战斗群,改译,独立复核 R_v120_us_combat_commands,B015,dlc10/data/campaigns/ardennes.usc/units.yml 单位64 类型 us_arm_dlc10，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,dlc10/data/campaigns/ardennes.usc/units.yml 单位64 类型 us_arm_dlc10，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。,base/localization/eng/units.yml,4636,14744
+14891,units,id_unit_name_brief_9th_Armd_CCR,9th Armd CCR,第9装甲师R战斗指挥部,第9装甲师R战斗群,改译,独立复核 R_v120_us_combat_commands,B015,dlc10/data/campaigns/ardennes.usc/units.yml 单位73 类型 us_arm_cc_dlc10，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,dlc10/data/campaigns/ardennes.usc/units.yml 单位73 类型 us_arm_cc_dlc10，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。,base/localization/eng/units.yml,4637,14745
 14892,units,id_unit_name_brief_AHSP,AHSP,AHSP,AHSP,存疑,待裁决,B015,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,4638,14746
 14893,units,id_unit_name_brief_A_dot__minus_Sch_tzen_minus_Reg_dot__961,A.-Schützen-Reg. 961,第961非洲步枪团,第961非洲步枪团,存疑,待裁决,B015,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,4639,14747
 14894,units,id_unit_name_brief_A_dot__minus_Sch_tzen_minus_Reg_dot__962,A.-Schützen-Reg. 962,第962非洲步枪团,第962非洲步枪团,存疑,待裁决,B015,缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。,,base/localization/eng/units.yml,4641,14748

@@ -51,7 +51,10 @@ class MaintenanceTests(unittest.TestCase):
         text = {r["n"]: r["text"] for r in read(W / "translation_status.json")["entries"]}
         regression(text)
         for n, wrong in [(9906, "最迟第{1}回合占领，守至第{0}回合"),
-                         (9893, "最迟第 {} 回合消灭单位"), (9148, "丢失目标"), (7877, "全部登陆")]:
+                         (9893, "最迟第 {} 回合消灭单位"), (9148, "丢失目标"), (7877, "全部登陆"),
+                         (12743, "第32军"), (11634, "美军第1装甲师R战斗指挥部"),
+                         (13261, "第3坦克集团军（后备军）"), (2816, "155毫米“长腿汤姆”榴弹炮"),
+                         (4556, "第1坦克军")]:
             with self.subTest(n=n), self.assertRaises(ValueError):
                 regression({**text, n: wrong})
 

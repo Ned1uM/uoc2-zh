@@ -4,7 +4,7 @@
 
 [下载稳定版 ZIP](UoC2-ZH/release/v1.1.0/UoC2_ZH_Proofread-v1.1.0.zip) · [构建清单](UoC2-ZH/release/v1.1.0/manifest.json) · [验收报告](UoC2-ZH/reports/v1.1.0-acceptance.md) · [修改记录](UoC2-ZH/CHANGELOG.md)
 
-正式版逐字节沿用 v1.1.0-rc.1，较 v1.0.0 实际变更 73 条。当前暂停开发，v1.2.0 等待用户决定。
+正式版逐字节沿用 v1.1.0-rc.1，较 v1.0.0 实际变更 73 条。**[v1.2.0-rc.1 候选](UoC2-ZH/release/v1.2.0-rc.1/UoC2_ZH_Proofread-v1.2.0-rc.1.zip)** 已完成军制、番号与装备的[离线验收](UoC2-ZH/reports/v1.2.0-acceptance.md)，实机验收待授权。
 
 ## 安装与卸载
 

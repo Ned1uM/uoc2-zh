@@ -1,0 +1,46 @@
+﻿序号,模块,键路径,英文,稳定版译文,候选译文,复核依据
+2763,entities,id_ger_red_asg_dlc10_brief,Sturmmörser Kmp 1000/1,第1000/1突击炮连,第1000/1突击迫击炮连,Sturmmörser 为突击迫击炮，Kmp 为连；德军配属类型 ger_red_asg_dlc10。坦克博物馆确认突击虎机构属大口径火箭迫击炮，保留源编号1000/1。
+2764,entities,id_ger_red_asg_dlc10_full,Sturmmörser Kmp 1000/1,第1000/1突击炮连,第1000/1突击迫击炮连,与2763同一配属类型的全称，区分 Sturmmörser 与普通突击炮，保留1000/1。
+2778,entities,id_ger_arty_dlc10_full,Wespe,黄蜂,黄蜂自行榴弹炮,对应2777的全称。德国坦克博物馆把 Wespe 列为10.5厘米轻型野战榴弹炮自行安装型，补明装备类别。
+2784,entities,id_ger_red_arty_dlc10_brief,StuH ISU-152 (r),缴获型俄制ISU-152自行反坦克炮,缴获苏制ISU-152自行火炮,ger_red_arty_dlc10 带 arty/at 两类属性；ISU-152 使用加农榴弹炮并有反坦克、攻坚和支援用途，(r) 保留为缴获苏制类别。
+2785,entities,id_ger_red_arty_dlc10_full,StuH ISU-152 (r),缴获型俄制ISU-152自行反坦克炮,缴获苏制ISU-152自行火炮,与2784同一德军配属类型的全称；避免把多用途自行火炮限定为反坦克炮，保留缴获信息。
+2816,entities,id_us_towed_arty_dlc10_opt_brief,155mm Long Tom,155毫米“长腿汤姆”榴弹炮,155毫米“长腿汤姆”加农炮,us_towed_arty_dlc10_opt 为美军牵引炮兵配属；美国陆军军史明确 Long Tom 为 155-mm Gun M1/M1A1，区别于同口径榴弹炮。保留既有绰号。
+2817,entities,id_us_towed_arty_dlc10_opt_full,155mm Long Tom,155毫米“长腿汤姆”榴弹炮,155毫米“长腿汤姆”加农炮,与2816同一配属全称，美国陆军军史命名为155毫米加农炮，保留绰号及口径。
+2895,entities,id_sov_asg_dlc9_opt_brief,ISU-152,ISU-152自行反坦克炮,ISU-152自行火炮,sov_asg_dlc9_opt 带 arty/at 属性；军事博物馆资料确认 ML-20S 加农榴弹炮兼具支援、攻坚、反装甲用途，采用自行火炮名称。
+2896,entities,id_sov_asg_dlc9_opt_full,ISU-152,ISU-152自行反坦克炮,ISU-152自行火炮,与2895为同一苏军配属类型全称，按实际武器类别和用途统一。
+10533,units,id_unit_name_brief_10th_Armd_CCA,10th Armd CCA,第10装甲师A战斗指挥部,第10装甲师A战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位78 类型 us_arm_cc_dlc10，为第10装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。
+10534,units,id_unit_name_brief_10th_Armd_CCB,10th Armd CCB,第10装甲师B战斗指挥部,第10装甲师B战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位77 类型 us_arm_cc_dlc10，为第10装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。
+10535,units,id_unit_name_brief_10th_Armd_CCR,10th Armd CCR,第10装甲师R战斗指挥部,第10装甲师R战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位79 类型 us_arm_cc_dlc10，为第10装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。
+11634,units,id_unit_name_brief_1_dot__US_Armd_CCR,1. US Armd CCR,美国第1装甲师R战斗指挥部,美军第1装甲师R战斗群,base/data/scenarios/kasserine_axis.usc/units.yml 单位9 类型 us_arm_cc_42，为第1装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。原文明确 US，沿用美军前缀。
+12047,units,id_unit_name_brief_24_dot__Army_Reserevs,24. Army Reserevs,第24军后备军,第24集团军预备队,斯大林格勒单位594为苏军步兵；俄文 Резервы 24-й армии 对应第24集团军预备队，原英文 Reserevs 为 Reserves 的拼写变体。
+12561,units,id_unit_name_brief_2_dot__US_Armd_CCA,2. US Armd CCA,美国第2装甲师A战斗指挥部,美军第2装甲师A战斗群,base/data/campaigns/france.usc/units.yml 单位5 类型 us_arm_cc_42，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。原文明确 US，沿用美军前缀。
+12562,units,id_unit_name_brief_2_dot__US_Armd_CCB,2. US Armd CCB,美国第2装甲师B战斗指挥部,美军第2装甲师B战斗群,base/data/campaigns/france.usc/units.yml 单位520 类型 us_arm_cc_42，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。原文明确 US，沿用美军前缀。
+12591,units,id_unit_name_brief_2nd_Armd_CCA,2nd Armd CCA,第2装甲师A战斗指挥部,第2装甲师A战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位473 类型 us_arm_cc_dlc10，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。
+12592,units,id_unit_name_brief_2nd_Armd_CCB,2nd Armd CCB,第2装甲师B战斗指挥部,第2装甲师B战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位474 类型 us_arm_cc_dlc10，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。
+12593,units,id_unit_name_brief_2nd_Armd_CCR,2nd Armd CCR,第2装甲师R战斗指挥部,第2装甲师R战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位475 类型 us_arm_cc_dlc10，为第2装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。
+12743,units,id_unit_name_brief_32_dot__A,32. A,第32A,第32集团军,堡垒行动单位190为 Soviet 步兵，在 belomorsk 关卡出现；与苏军 Army 缩写 A 系列一致。
+13261,units,id_unit_name_brief_3_dot__TA__lparenthesis_R_rparenthesis_,3. TA (R),第3坦克部队（后备军）,第3坦克集团军（R）,斯大林格勒单位442为 Soviet 坦克部队，disaster_on_the_don 隶属司令部26（3. Tank Army）；德文 PA 可印证坦克集团军，R 的具体含义各语种均未展开。保留 R 待裁决。
+13294,units,id_unit_name_brief_3rd_Armd_CCR,3rd Armd CCR,第3装甲师R战斗指挥部,第3装甲师R战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位90 类型 us_arm_cc_dlc10，为第3装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。
+13369,units,id_unit_name_brief_42_dot__A__lparenthesis_1_rparenthesis_,42. A (1),第42军（1）,第42集团军（1）,堡垒行动单位296为苏军步兵，nordlicht 关卡与编号297成对；A 为集团军，保留原（1）区分。
+13370,units,id_unit_name_brief_42_dot__A__lparenthesis_2_rparenthesis_,42. A (2),第42军（2）,第42集团军（2）,堡垒行动单位297为苏军步兵，nordlicht 关卡与编号296成对；A 为集团军，保留原（2）区分。
+13644,units,id_unit_name_brief_4_dot__TA__lparenthesis_3_rparenthesis_,4. TA (3),第4坦克部队（3）,第4坦克集团军（3）,斯大林格勒单位215虽采用步兵类型，但命名为 4. TA；德文 4. PA 对应坦克集团军，保持游戏编号（3）及既有编组名称。
+13664,units,id_unit_name_brief_4th_Armd_CCA,4th Armd CCA,第4装甲师A战斗指挥部,第4装甲师A战斗群,base/data/campaigns/france.usc/units.yml 单位266 类型 us_arm_42，为第4装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。
+13665,units,id_unit_name_brief_4th_Armd_CCB,4th Armd CCB,第4装甲师B战斗指挥部,第4装甲师B战斗群,base/data/campaigns/france.usc/units.yml 单位278 类型 us_arm_42，为第4装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。
+13666,units,id_unit_name_brief_4th_Armd_CCR,4th Armd CCR,第4装甲师R战斗指挥部,第4装甲师R战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位104 类型 us_arm_cc_dlc10，为第4装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。
+13808,units,id_unit_name_brief_55_dot__A_,55. A ,第55A ,第55集团军 ,堡垒行动单位298为苏军步兵，nordlicht 关卡引用；A 对应 Army，保留原名末尾空格。
+13809,units,id_unit_name_brief_55_dot__A_bad,55. A bad,第55 A bad,第55集团军 bad,堡垒行动单位271为苏军突击部队；德俄资源均保留 bad，尚无关卡用途和后缀释义直接证据。只明确 A 的集团军层级，保留 bad 待裁决。
+14000,units,id_unit_name_brief_5th_Armd_CCA,5th Armd CCA,第5装甲师A战斗指挥部,第5装甲师A战斗群,base/data/campaigns/france.usc/units.yml 单位280 类型 us_arm_42，为第5装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。
+14001,units,id_unit_name_brief_5th_Armd_CCB,5th Armd CCB,第5装甲师B战斗指挥部,第5装甲师B战斗群,base/data/campaigns/france.usc/units.yml 单位279 类型 us_arm_42，为第5装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。
+14202,units,id_unit_name_brief_6_dot__GTA__lparenthesis_1_rparenthesis_,6. GTA (1),近卫坦克第6集团军（1）,近卫第6坦克集团军（1）,西线大捷单位737为苏军坦克，在 unthinkable 关卡出现；俄文 6-я ГТА 对应近卫坦克集团军，沿用司令部军制语序和原（1）。
+14203,units,id_unit_name_brief_6_dot__GTA__lparenthesis_2_rparenthesis_,6. GTA (2),近卫坦克第6集团军（2）,近卫第6坦克集团军（2）,西线大捷单位738为苏军坦克，在 unthinkable 关卡出现；俄文 6-Я ГТА 对应近卫坦克集团军，与737成对，保留原（2）。
+14269,units,id_unit_name_brief_6th_Armd_CCA,6th Armd CCA,第6装甲师A战斗指挥部,第6装甲师A战斗群,base/data/campaigns/france.usc/units.yml 单位268 类型 us_arm_42，为第6装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。
+14270,units,id_unit_name_brief_6th_Armd_CCB,6th Armd CCB,第6装甲师B战斗指挥部,第6装甲师B战斗群,base/data/campaigns/france.usc/units.yml 单位270 类型 us_arm_42，为第6装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。
+14519,units,id_unit_name_brief_7th_Armd_CCA,7th Armd CCA,第7装甲师A战斗指挥部,第7装甲师A战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位54 类型 us_arm_cc_dlc10，为第7装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。
+14520,units,id_unit_name_brief_7th_Armd_CCB,7th Armd CCB,第7装甲师B战斗指挥部,第7装甲师B战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位55 类型 us_arm_cc_dlc10，为第7装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。
+14521,units,id_unit_name_brief_7th_Armd_CCR,7th Armd CCR,第7装甲师R战斗指挥部,第7装甲师R战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位56 类型 us_arm_cc_dlc10，为第7装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。
+14877,units,id_unit_name_brief_9_dot__US_Armd_CCA,9. US Armd CCA,美国第9装甲师A战斗指挥部,美军第9装甲师A战斗群,base/data/scenarios/wacht_am_rhein.usc/units.yml 单位81 类型 us_arm_cc_42，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。原文明确 US，沿用美军前缀。
+14878,units,id_unit_name_brief_9_dot__US_Armd_CCB,9. US Armd CCB,美国第9装甲师B战斗指挥部,美军第9装甲师B战斗群,base/data/scenarios/wacht_am_rhein.usc/units.yml 单位82 类型 us_arm_cc_42，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。原文明确 US，沿用美军前缀。
+14879,units,id_unit_name_brief_9_dot__US_Armd_CCR,9. US Armd CCR,美国第9装甲师R战斗指挥部,美军第9装甲师R战斗群,base/data/scenarios/wacht_am_rhein.usc/units.yml 单位50 类型 us_arm_cc_42，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。原文明确 US，沿用美军前缀。
+14889,units,id_unit_name_brief_9th_Armd_CCA,9th Armd CCA,第9装甲师A战斗指挥部,第9装甲师A战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位72 类型 us_arm_cc_dlc10，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原A编组字母。
+14890,units,id_unit_name_brief_9th_Armd_CCB,9th Armd CCB,第9装甲师B战斗指挥部,第9装甲师B战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位64 类型 us_arm_dlc10，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。保留原B编组字母。
+14891,units,id_unit_name_brief_9th_Armd_CCR,9th Armd CCR,第9装甲师R战斗指挥部,第9装甲师R战斗群,dlc10/data/campaigns/ardennes.usc/units.yml 单位73 类型 us_arm_cc_dlc10，为第9装甲师有作战兵力的编组；沿用 D03 的 CC 战斗群译法。美军军史确认 CCR 为 Reserve Combat Command，保留 R 与 A/B 编组对应。
