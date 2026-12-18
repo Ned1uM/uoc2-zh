@@ -1,0 +1,49 @@
+{"n": 8480, "k": "id_super_tooltip_sheet_items_HIL_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8481, "k": "id_super_tooltip_sheet_items_HIL_bullet_1_1", "en": "• 2 MP/hex for infantry", "zh": "• 步兵消耗2移动点数/网格", "text": "• 步兵每格消耗2点移动力"}
+{"n": 8482, "k": "id_super_tooltip_sheet_items_HIL_bullet_1_2", "en": "• 2 MP/hex for mobile units", "zh": "• 机动单位消耗2移动点数/网格", "text": "• 机动单位每格消耗2点移动力"}
+{"n": 8483, "k": "id_super_tooltip_sheet_items_HIL_bullet_1_3", "en": "• 2 MP/hex for supply and HQs", "zh": "• 补给和总部消耗2移动点数/网格", "text": "• 补给和司令部每格消耗2点移动力"}
+{"n": 8484, "k": "id_super_tooltip_sheet_items_HIL_bullet_1_4", "en": "• +1 MP in mud (all movement types)", "zh": "• 天气为泥泞时会多消耗1移动点数（所有移动类型）", "text": "• 泥泞时+1点移动力（所有移动类型）"}
+{"n": 8485, "k": "id_super_tooltip_sheet_items_HIL_details_2", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8486, "k": "id_super_tooltip_sheet_items_HIL_bullet_2_1", "en": "• -1 combat shift", "zh": "• -1战斗偏移", "text": "• -1战斗偏移"}
+{"n": 8487, "k": "id_super_tooltip_sheet_items_MTN_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8488, "k": "id_super_tooltip_sheet_items_MTN_bullet_1_1", "en": "• 3 MP/hex for infantry, except:", "zh": "• 步兵消耗3移动点数/网格，除非：", "text": "• 步兵每格消耗3点移动力，以下情况除外："}
+{"n": 8489, "k": "id_super_tooltip_sheet_items_MTN_bullet_1_2", "en": "• cavalry units: X (impassable)", "zh": "• 装甲单位：X（无法通行）", "text": "• 骑兵单位：X（无法通行）"}
+{"n": 8490, "k": "id_super_tooltip_sheet_items_MTN_bullet_1_3", "en": "• mountain units: 2 MP/hex", "zh": "• 山地单位：2移动点数/网格", "text": "• 山地单位：每格2点移动力"}
+{"n": 8491, "k": "id_super_tooltip_sheet_items_MTN_bullet_1_4", "en": "• X (impassable) for mobile units", "zh": "• 机动单位消耗X（无法通行）", "text": "• 机动单位消耗X（无法通行）"}
+{"n": 8492, "k": "id_super_tooltip_sheet_items_MTN_bullet_1_5", "en": "• A (all MPs) for supply and HQs", "zh": "• 补给和总部消耗所有移动点数", "text": "• 补给和司令部消耗全部移动力"}
+{"n": 8493, "k": "id_super_tooltip_sheet_items_MTN_bullet_1_6", "en": "• +1 MP in mud and snow (all movement types)", "zh": "• 天气为泥泞和冰雪多消耗1移动点数(所有移动类型)", "text": "• 泥泞和雪地时+1点移动力（所有移动类型）"}
+{"n": 8494, "k": "id_super_tooltip_sheet_items_MTN_details_2", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8495, "k": "id_super_tooltip_sheet_items_MTN_bullet_2_1", "en": "• -2 combat shift (except mountain unit attacks)", "zh": "• -2战斗偏移（山地单位攻击除外）", "text": "• -2战斗偏移（山地单位攻击除外）"}
+{"n": 8496, "k": "id_super_tooltip_sheet_items_MTN_bullet_2_2", "en": "• -1/-2 penalty shift for armored unit attacks", "zh": "• -1/-2装甲单位攻击的惩罚偏移", "text": "• -1/-2装甲单位攻击的惩罚偏移"}
+{"n": 8497, "k": "id_super_tooltip_sheet_items_MTN_bullet_2_3", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}
+{"n": 8498, "k": "id_super_tooltip_sheet_items_MTN_bullet_2_4", "en": "• no arty shift", "zh": "• 无火炮偏移", "text": "• 无火炮偏移"}
+{"n": 8499, "k": "id_super_tooltip_sheet_items_MTN_details_3", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8500, "k": "id_super_tooltip_sheet_items_MTN_bullet_3_1", "en": "• -1 air attack shift", "zh": "• -1空袭偏移", "text": "• -1空袭偏移"}
+{"n": 8501, "k": "id_super_tooltip_sheet_items_MTN_bullet_3_2", "en": "• less suppression in feint attacks", "zh": "• 佯攻的压制效果减弱", "text": "• 佯攻的压制效果减弱"}
+{"n": 8503, "k": "id_super_tooltip_sheet_items_ALP", "en": "Alpine terrain type is used to characterize mountains similar to European Alps \nor higher.\n", "zh": "高山地形指的是类似欧洲阿尔卑斯山或海拔更高的山脉。", "text": "高山地形表示类似欧洲阿尔卑斯山\n或更高的山脉。\n"}
+{"n": 8504, "k": "id_super_tooltip_sheet_items_ALP_details_1", "en": "Alps have a movement cost of X (impassable) for all movement types.\n", "zh": "所有移动类型在高山的消耗为X（无法通行）。", "text": "所有移动类型在高山的消耗均为X（无法通行）。\n"}
+{"n": 8505, "k": "id_super_tooltip_sheet_items_CTY_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8506, "k": "id_super_tooltip_sheet_items_CTY_bullet_1_1", "en": "• 1 MP/hex for infantry", "zh": "• 步兵消耗1移动点数/网格", "text": "• 步兵每格消耗1点移动力"}
+{"n": 8507, "k": "id_super_tooltip_sheet_items_CTY_bullet_1_2", "en": "• 2 MP/hex for mobile units", "zh": "• 机动单位消耗2移动点数/网格", "text": "• 机动单位每格消耗2点移动力"}
+{"n": 8508, "k": "id_super_tooltip_sheet_items_CTY_bullet_1_3", "en": "• 1 MP/hex for supply and HQs", "zh": "• 补给和总部消耗1移动点数/网格", "text": "• 补给和司令部每格消耗1点移动力"}
+{"n": 8509, "k": "id_super_tooltip_sheet_items_CTY_details_2", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8510, "k": "id_super_tooltip_sheet_items_CTY_bullet_2_1", "en": "• -1 combat shift", "zh": "• -1战斗偏移", "text": "• -1战斗偏移"}
+{"n": 8511, "k": "id_super_tooltip_sheet_items_CTY_bullet_2_2", "en": "• -1/-2 penalty shift for armored unit attacks", "zh": "• -1/-2装甲单位攻击的惩罚偏移", "text": "• -1/-2装甲单位攻击的惩罚偏移"}
+{"n": 8512, "k": "id_super_tooltip_sheet_items_CTY_bullet_2_3", "en": "• weather (mud) shift does not apply", "zh": "• 天气（泥泞）偏移不适用", "text": "• 天气（泥泞）偏移不适用"}
+{"n": 8513, "k": "id_super_tooltip_sheet_items_CTY_bullet_2_4", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}
+{"n": 8514, "k": "id_super_tooltip_sheet_items_CTY_bullet_2_5", "en": "• no arty shift when entrenched", "zh": "• 位于壕沟时无火炮偏移", "text": "• 防御方掘壕时无火炮偏移"}
+{"n": 8515, "k": "id_super_tooltip_sheet_items_CTY_details_3", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8516, "k": "id_super_tooltip_sheet_items_CTY_bullet_3_1", "en": "• -1 air attack shift", "zh": "• -1空袭偏移", "text": "• -1空袭偏移"}
+{"n": 8517, "k": "id_super_tooltip_sheet_items_CTY_bullet_3_2", "en": "• less suppression in feint attacks", "zh": "• 佯攻的压制效果减弱", "text": "• 佯攻的压制效果减弱"}
+{"n": 8519, "k": "id_super_tooltip_sheet_items_terrain_fort_intact", "en": "Forts represent concrete fortifications, obstacles and weapon installations,\nsimilar to the Maginot Line on the pre-war border between France and Germany.\n", "zh": "堡垒代表混凝土防御工事、障碍物和武器设施，类似法德两国之间战前边境上的马其诺防线。", "text": "堡垒代表混凝土工事、障碍物和武器设施，\n类似法国和德国战前边境的马其诺防线。\n"}
+{"n": 8520, "k": "id_super_tooltip_sheet_items_terrain_fort_intact_details_1", "en": "These Fortifications provide a -3/-1 shift when intact/destroyed. \nThis shift is in addition to the entrenchment shift if the defending unit is dug in.\n", "zh": "这些防御工事在完好无损/被毁时分别提供-3/-1偏移。如果防御单位位于壕沟，这个偏移会附加到防御工事偏移上。", "text": "工事完好和被毁时分别提供-3和-1偏移。\n若防御单位掘壕，此偏移与工事偏移叠加。\n"}
+{"n": 8521, "k": "id_super_tooltip_sheet_items_terrain_fort_intact_details_2", "en": "Other combat effects:\n", "zh": "其他战斗效果：", "text": "其他战斗效果：\n"}
+{"n": 8523, "k": "id_super_tooltip_sheet_items_terrain_fort_intact_bullet_2_2", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}
+{"n": 8524, "k": "id_super_tooltip_sheet_items_terrain_fort_intact_details_3", "en": "Forts are destroyed when their defending unit is destroyed or forced to retreat. They may\nalso be destroyed with artillery, air attacks or naval bombardment.\n", "zh": "堡垒会在其防御单位被消灭或被迫撤退时被摧毁。也可以用火炮、空袭和炮舰轰炸摧毁堡垒。", "text": "堡垒的防守单位被消灭或被迫撤退时，\n堡垒也会被摧毁；火炮、空袭或舰炮轰击也能摧毁它。\n"}
+{"n": 8525, "k": "id_super_tooltip_sheet_items_terrain_FSWP", "en": "Swamp hexes are treated as frozen during snowy weather, and a different set of\ncombat and movement effects apply.\n", "zh": "沼泽网格在冰雪天气会视为冰冻状态，这时便会有一套不同的战斗和移动效果生效。", "text": "沼泽网格在冰雪天气会视为冰冻状态，\n这时便会有一套不同的战斗和移动效果生效。\n"}
+{"n": 8526, "k": "id_super_tooltip_sheet_items_terrain_FSWP_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8527, "k": "id_super_tooltip_sheet_items_terrain_FSWP_bullet_1_1", "en": "• 2 MP/hex for infantry", "zh": "• 步兵消耗2移动点数/网格", "text": "• 步兵每格消耗2点移动力"}
+{"n": 8528, "k": "id_super_tooltip_sheet_items_terrain_FSWP_bullet_1_2", "en": "• 2 MP/hex for mobile units", "zh": "• 机动单位消耗2移动点数/网格", "text": "• 机动单位每格消耗2点移动力"}
+{"n": 8529, "k": "id_super_tooltip_sheet_items_terrain_FSWP_bullet_1_3", "en": "• 3 MP/hex for supply and HQs", "zh": "• 补给和总部消耗3移动点数/网格", "text": "• 补给和司令部每格消耗3点移动力"}
+{"n": 8530, "k": "id_super_tooltip_sheet_items_terrain_FSWP_details_2", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8531, "k": "id_super_tooltip_sheet_items_terrain_FSWP_bullet_2_1", "en": "• 0 combat shift", "zh": "• 0战斗偏移", "text": "• 0战斗偏移"}

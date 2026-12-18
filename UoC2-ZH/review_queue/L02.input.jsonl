@@ -1,0 +1,105 @@
+{"n": 5017, "k": "id_back", "en": "Back", "zh": "返回", "text": "返回"}
+{"n": 5018, "k": "id_cancel", "en": "Cancel", "zh": "取消", "text": "取消"}
+{"n": 5019, "k": "id_continue", "en": "Continue", "zh": "继续", "text": "继续"}
+{"n": 5020, "k": "id_close", "en": "Close", "zh": "关闭", "text": "关闭"}
+{"n": 5022, "k": "id_next", "en": "Next", "zh": "下一个", "text": "下一个"}
+{"n": 5023, "k": "id_new_game", "en": "New Game", "zh": "新游戏", "text": "新游戏"}
+{"n": 5024, "k": "id_new_campaign", "en": "New Campaign", "zh": "新战役", "text": "新战役"}
+{"n": 5025, "k": "id_new_scenario", "en": "New Scenario", "zh": "新场景", "text": "新关卡"}
+{"n": 5028, "k": "id_tutorial", "en": "Tutorial", "zh": "教程", "text": "教程"}
+{"n": 5029, "k": "id_options", "en": "Options", "zh": "选项", "text": "选项"}
+{"n": 5030, "k": "id_quit", "en": "Quit", "zh": "退出", "text": "退出"}
+{"n": 5031, "k": "id_subgroup_tools", "en": "TOOLS", "zh": "工具", "text": "工具"}
+{"n": 5032, "k": "id_scenario_editor", "en": "Scenario Editor", "zh": "场景编辑器", "text": "剧本编辑器"}
+{"n": 5033, "k": "id_map_editor", "en": "Map Editor", "zh": "地图编辑器", "text": "地图编辑器"}
+{"n": 5034, "k": "id_subgroup_misc", "en": "MISC", "zh": "其它", "text": "其他"}
+{"n": 5035, "k": "id_achievements", "en": "Achievements", "zh": "成就", "text": "成就"}
+{"n": 5036, "k": "id_stats", "en": "Stats", "zh": "统计数据", "text": "统计数据"}
+{"n": 5037, "k": "id_credits", "en": "Credits", "zh": "制作人员名单", "text": "制作人员名单"}
+{"n": 5038, "k": "id_milestones", "en": "Milestones", "zh": "里程碑", "text": "里程碑"}
+{"n": 5039, "k": "id_subgroup_achievements", "en": "ACHIEVEMENTS", "zh": "成就", "text": "成就"}
+{"n": 5040, "k": "id_subgroup_milestones", "en": "MILESTONES", "zh": "里程碑", "text": "里程碑"}
+{"n": 5041, "k": "id_subgroup_credits", "en": "CREDITS", "zh": "制作人员名单", "text": "制作人员名单"}
+{"n": 5042, "k": "id_subgroup_support", "en": "SUPPORT", "zh": "支持", "text": "支持"}
+{"n": 5043, "k": "id_subgroup_thanks", "en": "THANKS", "zh": "鸣谢", "text": "鸣谢"}
+{"n": 5044, "k": "id_subgroup_contributors", "en": "CONTRIBUTORS", "zh": "贡献者", "text": "贡献者"}
+{"n": 5046, "k": "id_subgroup_campaign_scenario", "en": "CAMPAIGN SCENARIO", "zh": "战役场景", "text": "战役关卡"}
+{"n": 5048, "k": "id_subgroup_continue_campaign", "en": "CONTINUE CAMPAIGN", "zh": "继续战役", "text": "继续战役"}
+{"n": 5049, "k": "id_subgroup_continue_scenario", "en": "CONTINUE SCENARIO", "zh": "继续场景", "text": "继续关卡"}
+{"n": 5050, "k": "id_subgroup_continue_autosaves", "en": "AUTO SAVES", "zh": "自动存档", "text": "自动存档"}
+{"n": 5051, "k": "id_subgroup_new_campaign", "en": "NEW CAMPAIGN", "zh": "新战役", "text": "新战役"}
+{"n": 5052, "k": "id_subgroup_new_game", "en": "NEW SCENARIO", "zh": "新场景", "text": "新关卡"}
+{"n": 5054, "k": "id_subgroup_tutorial", "en": "TUTORIAL CAMPAIGN", "zh": "教程战役", "text": "教程战役"}
+{"n": 5055, "k": "id_subgroup_advanced_tutorials", "en": "ADVANCED TUTORIALS", "zh": "高级教程", "text": "高级教程"}
+{"n": 5056, "k": "id_subgroup_basic_tutorials", "en": "BASIC TUTORIALS", "zh": "基础教程", "text": "基础教程"}
+{"n": 5057, "k": "id_subgroup_new_scenario", "en": "NEW SCENARIO", "zh": "新场景", "text": "新剧本"}
+{"n": 5061, "k": "id_subgroup_copy_scenario", "en": "COPY STANDALONE", "zh": "复制独立场景", "text": "复制独立剧本"}
+{"n": 5062, "k": "id_subgroup_new_map", "en": "NEW MAP", "zh": "新地图", "text": "新地图"}
+{"n": 5063, "k": "id_subgroup_edit_map", "en": "EDIT MAP", "zh": "编辑地图", "text": "编辑地图"}
+{"n": 5064, "k": "id_start_tutorial", "en": "Start Tutorial", "zh": "开始教程", "text": "开始教程"}
+{"n": 5065, "k": "id_continue_tutorial", "en": "Continue", "zh": "继续", "text": "继续"}
+{"n": 5066, "k": "id_start_over", "en": "Restart Tutorial", "zh": "重新开始教程", "text": "重新开始教程"}
+{"n": 5069, "k": "id_new_map", "en": "New Map", "zh": "新地图", "text": "新地图"}
+{"n": 5071, "k": "id_subtitle_opponent", "en": "OPPONENT", "zh": "对手", "text": "对手"}
+{"n": 5072, "k": "id_subtitle_difficulty", "en": "DIFFICULTY", "zh": "难度", "text": "难度"}
+{"n": 5073, "k": "id_subtitle_save_name", "en": "SAVE NAME", "zh": "保存名称", "text": "存档名称"}
+{"n": 5074, "k": "id_subtitle_variant", "en": "VARIANT", "zh": "变体", "text": "变体"}
+{"n": 5075, "k": "id_default_variant", "en": "default", "zh": "默认", "text": "默认"}
+{"n": 5076, "k": "id_opponent_computer", "en": "Computer", "zh": "电脑", "text": "电脑"}
+{"n": 5077, "k": "id_opponent_hotseat", "en": "Hotseat", "zh": "热座", "text": "轮流同机游戏"}
+{"n": 5087, "k": "id_create_new_map", "en": "Create New Map", "zh": "创建新的地图", "text": "创建新的地图"}
+{"n": 5090, "k": "id_new_map_all_sea", "en": "All sea map", "zh": "全部是海洋的地图", "text": "全部是海洋的地图"}
+{"n": 5091, "k": "id_reset_to_defaults", "en": "Reset to Defaults", "zh": "重置为默认", "text": "重置为默认"}
+{"n": 5092, "k": "id_general", "en": "General", "zh": "通用", "text": "通用"}
+{"n": 5093, "k": "id_gameplay", "en": "Gameplay", "zh": "游戏玩法", "text": "游戏玩法"}
+{"n": 5094, "k": "id_reminders", "en": "Reminders", "zh": "提醒", "text": "提醒"}
+{"n": 5095, "k": "id_controls1", "en": "Controls", "zh": "控制", "text": "控制"}
+{"n": 5097, "k": "id_controls3", "en": "Editor Controls", "zh": "编辑器控制", "text": "编辑器控制"}
+{"n": 5098, "k": "id_video", "en": "Video", "zh": "视频", "text": "视频"}
+{"n": 5099, "k": "id_audio", "en": "Audio", "zh": "音频", "text": "音频"}
+{"n": 5100, "k": "id_debug", "en": "Debug", "zh": "调试", "text": "调试"}
+{"n": 5101, "k": "id_vsync", "en": "VSync", "zh": "垂直同步", "text": "垂直同步"}
+{"n": 5103, "k": "id_unlimited", "en": "Unlimited", "zh": "无限制", "text": "无限制"}
+{"n": 5105, "k": "id_fullscreen", "en": "Fullscreen", "zh": "全屏", "text": "全屏"}
+{"n": 5106, "k": "id_window", "en": "Window", "zh": "窗口", "text": "窗口"}
+{"n": 5107, "k": "id_display", "en": "DISPLAY", "zh": "显示", "text": "显示"}
+{"n": 5108, "k": "id_ui_scaling", "en": "UI SCALING", "zh": "用户界面缩放", "text": "用户界面缩放"}
+{"n": 5110, "k": "id_apply_now", "en": "Resize Now", "zh": "立即调整大小", "text": "立即调整大小"}
+{"n": 5116, "k": "id_eng", "en": "English", "zh": "英语", "text": "英语"}
+{"n": 5117, "k": "id_ger", "en": "German", "zh": "德语", "text": "德语"}
+{"n": 5118, "k": "id_chi", "en": "Simplified Chinese", "zh": "简体中文", "text": "简体中文"}
+{"n": 5119, "k": "id_rus", "en": "Russian", "zh": "俄语", "text": "俄语"}
+{"n": 5120, "k": "id_end_turn_reminders_caps", "en": "END TURN REMINDERS", "zh": "结束回合提醒", "text": "结束回合提醒"}
+{"n": 5132, "k": "id_objective_sheet", "en": "OBJECTIVE SHEET", "zh": "目标页", "text": "目标页"}
+{"n": 5133, "k": "id_tooltip_delay", "en": "TOOLTIP DELAY", "zh": "提示延迟", "text": "提示延迟"}
+{"n": 5134, "k": "id_use_system_mouse", "en": "Use System Mouse", "zh": "使用系统鼠标", "text": "使用系统鼠标"}
+{"n": 5136, "k": "id_hotkeys", "en": "HOTKEYS", "zh": "热键", "text": "热键"}
+{"n": 5138, "k": "id_press_any_key", "en": "Press", "zh": "按下", "text": "按下"}
+{"n": 5139, "k": "id_hotkey_save", "en": "Save Game", "zh": "保存游戏", "text": "保存游戏"}
+{"n": 5140, "k": "id_hotkey_save_as", "en": "Save As", "zh": "另存为", "text": "另存为"}
+{"n": 5141, "k": "id_hotkey_undo", "en": "Undo", "zh": "撤消", "text": "撤消"}
+{"n": 5142, "k": "id_hotkey_redo", "en": "Redo", "zh": "恢复", "text": "重做"}
+{"n": 5143, "k": "id_hotkey_quit", "en": "Quit to Main Menu", "zh": "返回主菜单", "text": "返回主菜单"}
+{"n": 5144, "k": "id_hotkey_camera_fwd", "en": "Camera Forward", "zh": "镜头前移", "text": "镜头前移"}
+{"n": 5145, "k": "id_hotkey_camera_back", "en": "Camera Back", "zh": "镜头后退", "text": "镜头后退"}
+{"n": 5146, "k": "id_hotkey_camera_left", "en": "Camera Left", "zh": "镜头向左", "text": "镜头向左"}
+{"n": 5147, "k": "id_hotkey_camera_right", "en": "Camera Right", "zh": "镜头向右", "text": "镜头向右"}
+{"n": 5149, "k": "id_hotkey_camera_cw", "en": "Camera Rotate Left", "zh": "镜头左转", "text": "镜头左转"}
+{"n": 5150, "k": "id_hotkey_toggle_grid", "en": "Toggle Hex Grid", "zh": "显示/隐藏网格", "text": "显示/隐藏网格"}
+{"n": 5151, "k": "id_hotkey_terrain_view", "en": "Terrain View", "zh": "地形视图", "text": "地形视图"}
+{"n": 5152, "k": "id_hotkey_movement_view", "en": "Movement View", "zh": "移动视图", "text": "移动视图"}
+{"n": 5153, "k": "id_hotkey_supply_view", "en": "Supply View", "zh": "补给视图", "text": "补给视图"}
+{"n": 5154, "k": "id_hotkey_enemy_supply_view", "en": "Enemy Supply View", "zh": "敌方补给视图", "text": "敌方补给视图"}
+{"n": 5155, "k": "id_hotkey_hide_map_labels", "en": "Toggle Map Labels", "zh": "显示/隐藏地图标签", "text": "显示/隐藏地图标签"}
+{"n": 5156, "k": "id_hotkey_campaign", "en": "Return to Campaign", "zh": "返回战役", "text": "返回战役"}
+{"n": 5157, "k": "id_hotkey_history_mode", "en": "History Mode", "zh": "历史模式", "text": "历史模式"}
+{"n": 5158, "k": "id_hotkey_toggle_fow", "en": "Toggle FoW", "zh": "显示/隐藏战争迷雾", "text": "显示/隐藏战争迷雾"}
+{"n": 5159, "k": "id_hotkey_toggle_deck", "en": "Toggle Card Deck", "zh": "显示/隐藏卡牌组", "text": "显示/隐藏卡牌组"}
+{"n": 5162, "k": "id_hotkey_toggle_pause_ai", "en": "Pause AI", "zh": "暂停AI", "text": "暂停AI"}
+{"n": 5163, "k": "id_hotkey_hq_move", "en": "HQ Move", "zh": "总部移动", "text": "移动司令部"}
+{"n": 5165, "k": "id_hotkey_show_briefing", "en": "Show Briefing", "zh": "显示简介", "text": "显示简介"}
+{"n": 5168, "k": "id_hotkey_camera_in", "en": "Zoom in", "zh": "放大", "text": "放大"}
+{"n": 5169, "k": "id_hotkey_camera_out", "en": "Zoom out", "zh": "缩小", "text": "缩小"}
+{"n": 5170, "k": "id_hotkey_show_tips", "en": "Show Tips", "zh": "显示小贴士", "text": "显示小贴士"}
+{"n": 5171, "k": "id_hotkey_next_unit", "en": "Next Unit", "zh": "下支单位", "text": "下支单位"}
+{"n": 5172, "k": "id_hotkey_skip_unit", "en": "Skip Unit", "zh": "跳过单位", "text": "跳过单位"}

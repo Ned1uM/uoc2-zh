@@ -1,0 +1,242 @@
+[
+  {
+    "path": "base/localization/chi/strings.yml",
+    "sha256": "022796f977c785ba24f6af2f0fc18439fe17ed71bdae9130df6b3de4134152ea",
+    "bytes": 2006689,
+    "language": "chi"
+  },
+  {
+    "path": "base/localization/eng/achievements.yml",
+    "sha256": "2c3019babdd77894386850dcbdb5d6242ad6d83e80dd3f7f921df22c46103a7a",
+    "bytes": 1328,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/army_text.yml",
+    "sha256": "c2228ce08e4a6cb98cb8daed29334e40b3ec4abcabea3b58ad3609fd6abb27c9",
+    "bytes": 59289,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign.yml",
+    "sha256": "31d9558aa0a25f2a7c4a77ab92ed3e77e8564bbeb1258f618f2414857df0afb2",
+    "bytes": 18980,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign_ardennes.yml",
+    "sha256": "56576e7fafd7b0cc7f6b8739f044a4efd6e40d470a983f06d6842adfe36ae2f8",
+    "bytes": 2839,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign_balaton.yml",
+    "sha256": "a760cc351b4bb6ec4e93301b0b962660a0a3cf2fac3c081f333d75d83b8d071c",
+    "bytes": 1510,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign_berlin.yml",
+    "sha256": "1af2919138604913f9135310d23b583e4a97113da1d3a9084b34a89aaf11a744",
+    "bytes": 2077,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign_desert.yml",
+    "sha256": "f37dcb9fb0ef95612ec87de6287ab2045618b3c30615d460fcba6a3219e364a1",
+    "bytes": 2719,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign_don.yml",
+    "sha256": "d8f40440be5a355971c502c26f27820e7b01c2aca5b01a489869a5c0b5c92662",
+    "bytes": 1429,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign_fox.yml",
+    "sha256": "3d7210b7a3a4ec85653238ab953bc63d0f9942060c0230a07a21aa676c74de4f",
+    "bytes": 2633,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign_kursk.yml",
+    "sha256": "d6902b4044e6f899881859ca4ee0f1d52a4f7509463e6d44d61293112335d23a",
+    "bytes": 2016,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign_moscow.yml",
+    "sha256": "8a12ce8542a4b01eb9b6d28eefb58a5195800788352cd57ac8a1b8766353b159",
+    "bytes": 1807,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign_stalingrad.yml",
+    "sha256": "631350e56ac7ad455c4929070148801070fae2f6cc6ec823533f62db695800a4",
+    "bytes": 2087,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/campaign_zitadelle.yml",
+    "sha256": "ff84a8c43b1833cc48624de736750c0943a8167566bd77bcba00526f7aa5bbba",
+    "bytes": 2363,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/cards.yml",
+    "sha256": "ac15bb3e98005a00f05ebfdb8984126409a1c786b63d909ded409766b9106aee",
+    "bytes": 2923,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/cinematic.yml",
+    "sha256": "c6ca736d4199ae547961aba9eae5d966de478b9106098c21e35aa4be90960322",
+    "bytes": 17643,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/cities.yml",
+    "sha256": "3485b2f0178e6a30b6722586a41f72d9ba22f3d5d76dd09a35fd4936f6388f6f",
+    "bytes": 71580,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/entities.yml",
+    "sha256": "53eef7ec9308b059648a931477955dd0bd25d3cfbe80e3075de5766aa8a8e71e",
+    "bytes": 55692,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/hqs.yml",
+    "sha256": "71264d1b008ee40208f9848df47849dff98e0ad5b7750f7358054fd0abdde31a",
+    "bytes": 34201,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/in_world.yml",
+    "sha256": "225190e091ad37a64b0d5b08be8caaad7449a0399c20667d4f4897eb9abf0ce9",
+    "bytes": 1434,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/menus.yml",
+    "sha256": "6e3a68fc11364af859556310463975caf7804d542ee70a64c3760d32bab1927f",
+    "bytes": 16197,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/objectives.yml",
+    "sha256": "48911ed99cb818a2407db97ca07c05421f74074429164fdbd10f9572026e982a",
+    "bytes": 70230,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/reminders.yml",
+    "sha256": "88368f0d66817e9101ca2103ceffdb8c14882e7c745745195f7f674b06145987",
+    "bytes": 1982,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenario_data.yml",
+    "sha256": "12274eebf530e1c69dbd83524a5f2b256f329e7d296979795c4da3c29f88666c",
+    "bytes": 34540,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios.yml",
+    "sha256": "f2ae4a4e75a75a60d582b603d1c79800ce07a6a87e01da243c29811be6d12768",
+    "bytes": 97745,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios_africa.yml",
+    "sha256": "7d8ac2504a669f2f737b87e4a16cb2e6951fef288916f76fac8a7f4c43f2400e",
+    "bytes": 26725,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios_ardennes.yml",
+    "sha256": "519df1e1ab6b4b5b36eb1a0cee375bf9e7ef5662ff4288af327a2103df375970",
+    "bytes": 15634,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios_balaton.yml",
+    "sha256": "6ee881dda35410d2e0781b2471f5e4ddc5c791be78eba13e447805d6a53a42a0",
+    "bytes": 6640,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios_berlin.yml",
+    "sha256": "07eb7ad64dde04d647fa8b7bd14f39f1d641d0c5e2e681cc9143b32d43612c67",
+    "bytes": 23433,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios_desert_rats.yml",
+    "sha256": "3bd90b3dee55732850fb24834d6596261d99314fb49bff3fa1dc94ead187186c",
+    "bytes": 25434,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios_don.yml",
+    "sha256": "9e2a0507e7a1c18f744f68f8388abebc37ca9cd238588d35c38b70cf5183c40b",
+    "bytes": 10725,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios_kursk.yml",
+    "sha256": "01f92eea40adda21b12b073e5366d83955f637f2f19957a516982bccede3dedb",
+    "bytes": 14608,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios_moscow.yml",
+    "sha256": "d9e5c282d612008c9b26f492b0368cfebbefa3d90bccd515a659d5312042ca95",
+    "bytes": 9017,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios_stalingrad.yml",
+    "sha256": "3c26ec9b5cf11d3d3fa60417b1e095637db69a18bd025e1e42611bcb2d3adddd",
+    "bytes": 25767,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/scenarios_zitadelle.yml",
+    "sha256": "7841ef28acdc22c658ec965de803e3491ed0439146c59263340dedfce37fff50",
+    "bytes": 13418,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/strings.yml",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/tooltips.yml",
+    "sha256": "c8d3772495e4b568d5ae7eebd366ef00fa55802df15dd9b105985d67b7ad54a2",
+    "bytes": 183975,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/tutorial.yml",
+    "sha256": "52d951d8c0f39ef3b2eefb16784326748f3a5a29669f70ab4085e6c584adfe5b",
+    "bytes": 46161,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/ui.yml",
+    "sha256": "2b7f8e84ba434b96e2fcaff994c44f6a489bf36a3e69cb35bd4bed34193a29b3",
+    "bytes": 30276,
+    "language": "eng"
+  },
+  {
+    "path": "base/localization/eng/units.yml",
+    "sha256": "f6516572531058cce46a87d0006de4874f4344513753bb20ddca79d527093a06",
+    "bytes": 365139,
+    "language": "eng"
+  }
+]

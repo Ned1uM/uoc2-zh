@@ -1,0 +1,112 @@
+{"n": 9748, "k": "id_strategic_map", "en": "Strategic Map", "zh": "战略地图", "text": "战略地图"}
+{"n": 9749, "k": "id_show_tips", "en": "Show Tips", "zh": "显示小贴士", "text": "显示小贴士"}
+{"n": 9750, "k": "id_dump_units", "en": "Dump Units to CSV", "zh": "将单位装入战斗支援载具", "text": "将单位导出为CSV"}
+{"n": 9751, "k": "id_deploy_now", "en": "DEPLOY NOW", "zh": "立刻部署", "text": "立刻部署"}
+{"n": 9752, "k": "id_deploys_on_next_turn", "en": "DEPLOYS ON NEXT TURN", "zh": "下回合部署", "text": "下回合部署"}
+{"n": 9754, "k": "id_enroute_units_available", "en": "Units available", "zh": "单位可用", "text": "单位可用"}
+{"n": 9755, "k": "id_enroute_hqs_available", "en": "HQs available", "zh": "总部可用", "text": "司令部可用"}
+{"n": 9757, "k": "id_hq_logistics", "en": "Logistics", "zh": "后勤", "text": "后勤"}
+{"n": 9758, "k": "id_hq_operations", "en": "Operations", "zh": "作战", "text": "作战"}
+{"n": 9759, "k": "id_hq_intel", "en": "Intel", "zh": "情报", "text": "情报"}
+{"n": 9760, "k": "id_hq_force_pool", "en": "Force Pool", "zh": "兵库", "text": "预备兵力池"}
+{"n": 9761, "k": "id_supply_emergency", "en": "Show Suppliable Units", "zh": "显示可补给单位", "text": "显示可补给单位"}
+{"n": 9762, "k": "id_supply_emergency_unit", "en": "Supply Unit", "zh": "补给单位", "text": "补给单位"}
+{"n": 9764, "k": "id_motor_pool_unit", "en": "Motorize Unit", "zh": "机动化单位", "text": "机动化单位"}
+{"n": 9765, "k": "id_recon_in_force", "en": "Recon in Force", "zh": "武力侦察", "text": "武力侦察"}
+{"n": 9766, "k": "id_recon_in_force_unit", "en": "Recon in Force", "zh": "武力侦察", "text": "武力侦察"}
+{"n": 9767, "k": "id_bridge_repair", "en": "Repair Bridge", "zh": "修复桥梁", "text": "修复桥梁"}
+{"n": 9768, "k": "id_bridge_repair_unit", "en": "Repair Bridge", "zh": "修复桥梁", "text": "修复桥梁"}
+{"n": 9769, "k": "id_bridge_destroy", "en": "Destroy Bridge", "zh": "摧毁桥梁", "text": "摧毁桥梁"}
+{"n": 9770, "k": "id_bridge_destroy_unit", "en": "Destroy Bridge", "zh": "摧毁桥梁", "text": "摧毁桥梁"}
+{"n": 9771, "k": "id_bridge_create", "en": "Create Bridge", "zh": "架设桥梁", "text": "架设桥梁"}
+{"n": 9772, "k": "id_bridge_create_unit", "en": "Create Bridge", "zh": "架设桥梁", "text": "架设桥梁"}
+{"n": 9773, "k": "id_entrenchment_level_1", "en": "Entrench", "zh": "掘壕", "text": "掘壕"}
+{"n": 9774, "k": "id_entrenchment_level_2", "en": "Fortify", "zh": "筑垒", "text": "筑垒"}
+{"n": 9776, "k": "id_entrenchment_view_level_2", "en": "Show Fortifiable Units", "zh": "显示可筑垒单位", "text": "显示可筑垒单位"}
+{"n": 9777, "k": "id_river_crossing", "en": "Cross River", "zh": "渡河", "text": "渡河"}
+{"n": 9778, "k": "id_river_crossing_unit", "en": "Cross River", "zh": "渡河", "text": "渡河"}
+{"n": 9779, "k": "id_assault_crossing", "en": "Assault Crossing", "zh": "强渡", "text": "强渡"}
+{"n": 9780, "k": "id_assault_crossing_unit", "en": "Assault Crossing", "zh": "强渡", "text": "强渡"}
+{"n": 9781, "k": "id_set_piece_attack", "en": "Set Piece Attack", "zh": "定位攻击", "text": "预备攻击"}
+{"n": 9782, "k": "id_set_piece_attack_unit", "en": "Set Piece Attack", "zh": "定位攻击", "text": "预备攻击"}
+{"n": 9783, "k": "id_pindown", "en": "Feint Attack", "zh": "佯攻", "text": "佯攻"}
+{"n": 9784, "k": "id_pindown_unit", "en": "Feint Attack", "zh": "佯攻", "text": "佯攻"}
+{"n": 9785, "k": "id_suppressive_fire", "en": "Suppressive Fire", "zh": "火力压制", "text": "火力压制"}
+{"n": 9786, "k": "id_suppressive_fire_unit", "en": "Suppressive Fire", "zh": "火力压制", "text": "火力压制"}
+{"n": 9787, "k": "id_rearguard", "en": "Rearguard", "zh": "后卫部队", "text": "后卫部队"}
+{"n": 9788, "k": "id_rearguard_unit", "en": "Rearguard", "zh": "后卫部队", "text": "后卫部队"}
+{"n": 9791, "k": "id_elastic_defense", "en": "Counterattack", "zh": "反击", "text": "反击"}
+{"n": 9792, "k": "id_elastic_defense_unit", "en": "Counterattack", "zh": "反击", "text": "反击"}
+{"n": 9804, "k": "id_mec_reserves", "en": "MEC RESERVES", "zh": "中东司令部后备军", "text": "中东司令部预备队"}
+{"n": 9805, "k": "id_elite_reserves", "en": "ELITE RESERVES", "zh": "精英后备军", "text": "精锐预备队"}
+{"n": 9806, "k": "id_buy_and_deploy_to_unit", "en": "buy and deploy to unit", "zh": "购买并部署到单位", "text": "购买并部署到单位"}
+{"n": 9807, "k": "id_buy_and_deploy_to_map", "en": "buy and deploy to map", "zh": "购买并部署到地图", "text": "购买并部署到地图"}
+{"n": 9808, "k": "id_hq_reserves", "en": "HQ RESERVES", "zh": "总部后备军", "text": "司令部预备队"}
+{"n": 9809, "k": "id_deploy_to_unit", "en": "deploy to unit", "zh": "部署到单位", "text": "部署到单位"}
+{"n": 9810, "k": "id_click_to_deploy_on_map", "en": "click to deploy on map", "zh": "单击鼠标在地图上部署", "text": "单击鼠标在地图上部署"}
+{"n": 9811, "k": "id_full_list", "en": "Full List", "zh": "完整列表", "text": "完整列表"}
+{"n": 9812, "k": "id_show_less", "en": "Show Less", "zh": "显示较少", "text": "显示较少"}
+{"n": 9814, "k": "id_reorg_to_hq", "en": "reorg to HQ", "zh": "重组到总部", "text": "整编至司令部"}
+{"n": 9815, "k": "id_no_reorg", "en": "NO REORG", "zh": "不能重组", "text": "不能整编"}
+{"n": 10224, "k": "id_edit_unit_motorized", "en": "Motorized", "zh": "摩托化", "text": "摩托化"}
+{"n": 10230, "k": "id_edit_unit_delete_spec", "en": "DELETE SPECIALIST", "zh": "删除特种兵", "text": "删除配属分队"}
+{"n": 10231, "k": "id_edit_unit_spec_active", "en": "   Active", "zh": "活跃", "text": "   可战"}
+{"n": 10244, "k": "id_set_playable_area", "en": "Set playable area", "zh": "设置可玩区域", "text": "设置可玩区域"}
+{"n": 10249, "k": "id_add_scenario_variant", "en": "Add scenario variant", "zh": "添加场景变体", "text": "添加剧本变体"}
+{"n": 10253, "k": "id_ai_hint_delete", "en": "Delete Hint", "zh": "删除提示", "text": "删除提示"}
+{"n": 10255, "k": "id_ai_new_hint", "en": "New hint", "zh": "新提示", "text": "新提示"}
+{"n": 10259, "k": "id_difficulty_easy", "en": "Easy", "zh": "简单", "text": "简单"}
+{"n": 10260, "k": "id_difficulty_normal", "en": "Normal", "zh": "普通", "text": "普通"}
+{"n": 10261, "k": "id_difficulty_classic", "en": "Classic", "zh": "经典", "text": "经典"}
+{"n": 10262, "k": "id_difficulty_hard", "en": "Hard", "zh": "困难", "text": "困难"}
+{"n": 10264, "k": "id_wrn_no_description", "en": "Add hint description", "zh": "添加提示描述", "text": "添加提示描述"}
+{"n": 10265, "k": "id_ai_hint_place", "en": "Place", "zh": "Place", "text": "放置"}
+{"n": 10267, "k": "id_ai_hint_static", "en": "Static", "zh": "Static", "text": "静止"}
+{"n": 10268, "k": "id_ai_hint_front_line", "en": "Front Line", "zh": "Front Line", "text": "前线"}
+{"n": 10269, "k": "id_ai_hint_on_way", "en": "On Way", "zh": "On Way", "text": "途中"}
+{"n": 10271, "k": "id_ai_hint_capture", "en": "Capture", "zh": "Capture", "text": "占领"}
+{"n": 10272, "k": "id_ai_hint_conquer", "en": "Conquer", "zh": "Conquer", "text": "征服"}
+{"n": 10273, "k": "id_ai_hint_attack", "en": "Attack", "zh": "Attack", "text": "攻击"}
+{"n": 10275, "k": "id_ai_hint_wait", "en": "Wait", "zh": "Wait", "text": "等待"}
+{"n": 10276, "k": "id_ai_hint_full_static", "en": "Full Static", "zh": "完全静止", "text": "完全静止"}
+{"n": 10290, "k": "id_add_campaign_unit", "en": "Add campaign unit", "zh": "添加作战单位", "text": "添加作战单位"}
+{"n": 10291, "k": "id_place_campaign_unit", "en": "Place campaign unit", "zh": "放置作战单位", "text": "放置作战单位"}
+{"n": 10294, "k": "id_place_campaign_hq", "en": "Place campaign HQ", "zh": "放置作战总部", "text": "放置战役司令部"}
+{"n": 10295, "k": "id_add_campaign_hq", "en": "Add campaign HQ", "zh": "添加作战总部", "text": "添加战役司令部"}
+{"n": 10296, "k": "id_delete_campaign_unit", "en": "Delete campaign unit", "zh": "删除作战单位", "text": "删除战役单位"}
+{"n": 10297, "k": "id_delete_campaign_hq", "en": "Delete campaign HQ", "zh": "删除作战总部", "text": "删除战役司令部"}
+{"n": 10306, "k": "id_edit_env_add_env", "en": "Add environment", "zh": "添加环境", "text": "添加环境"}
+{"n": 10308, "k": "id_edit_env_delete_env", "en": "Delete environment", "zh": "删除环境", "text": "删除环境"}
+{"n": 10313, "k": "id_env_water", "en": "Water", "zh": "Water", "text": "水面"}
+{"n": 10314, "k": "id_env_water_opacity", "en": "Water opacity", "zh": "Water opacity", "text": "水面不透明度"}
+{"n": 10316, "k": "id_env_shallow_water_color", "en": "Shallow water color", "zh": "Shallow water color", "text": "浅水颜色"}
+{"n": 10320, "k": "id_env_water_specular", "en": "Water specularm", "zh": "Water specularm", "text": "水面高光"}
+{"n": 10321, "k": "id_env_water_shininess", "en": "Water shininess", "zh": "Water shininess", "text": "水面光泽度"}
+{"n": 10322, "k": "id_env_sun", "en": "Sun", "zh": "Sun", "text": "太阳"}
+{"n": 10323, "k": "id_env_sun_color", "en": "Sun color", "zh": "Sun color", "text": "太阳颜色"}
+{"n": 10324, "k": "id_env_sun_intensity", "en": "Sun intensity", "zh": "Sun intensity", "text": "太阳强度"}
+{"n": 10325, "k": "id_env_sun_min_azimuth", "en": "Minimal sun azimuth", "zh": "Minimal sun azimuth", "text": "太阳最小方位角"}
+{"n": 10327, "k": "id_env_ambient_color", "en": "Ambient color", "zh": "Ambient color", "text": "环境光颜色"}
+{"n": 10328, "k": "id_env_shadow_brightness", "en": "Shadow brightness", "zh": "Shadow brightness", "text": "阴影亮度"}
+{"n": 10330, "k": "id_env_fog", "en": "Fog", "zh": "Fog", "text": "雾"}
+{"n": 10331, "k": "id_env_fog_max_intensity", "en": "Fog max intensity", "zh": "Fog max intensity", "text": "雾最大强度"}
+{"n": 10332, "k": "id_env_fog_max_height", "en": "Fog max height", "zh": "Fog max height", "text": "雾最大高度"}
+{"n": 10333, "k": "id_env_fog_screen_start", "en": "Fog screen start", "zh": "Fog screen start", "text": "屏幕雾效起点"}
+{"n": 10334, "k": "id_env_fog_screen_end", "en": "Fog screen end", "zh": "Fog screen end", "text": "屏幕雾效终点"}
+{"n": 10335, "k": "id_env_fog_color", "en": "Fog color", "zh": "Fog color", "text": "雾的颜色"}
+{"n": 10336, "k": "id_env_post", "en": "Post", "zh": "Post", "text": "后期处理"}
+{"n": 10337, "k": "id_env_bloom_intensity", "en": "Bloom Intensity", "zh": "Bloom Intensity", "text": "泛光强度"}
+{"n": 10338, "k": "id_env_bloom_threshold", "en": "Bloom Threshold", "zh": "Bloom Threshold", "text": "泛光阈值"}
+{"n": 10339, "k": "id_env_exposure", "en": "Exposure", "zh": "Exposure", "text": "曝光"}
+{"n": 10340, "k": "id_env_unit_drop_shadow_color", "en": "Drop shadows color", "zh": "Drop shadows color", "text": "投影颜色"}
+{"n": 10341, "k": "id_env_unit_drop_shadow_alpha", "en": "Drop shadows alpha", "zh": "Drop shadows alpha", "text": "投影透明度"}
+{"n": 10342, "k": "id_env_ssao_radius", "en": "SSAO radius", "zh": "SSAO radius", "text": "SSAO半径"}
+{"n": 10343, "k": "id_env_ssao_intensity", "en": "SSAO intensity", "zh": "SSAO intensity", "text": "SSAO强度"}
+{"n": 10353, "k": "id_pan", "en": "Pan", "zh": "平移", "text": "平移"}
+{"n": 10354, "k": "id_zoom", "en": "Zoom", "zh": "缩放", "text": "缩放"}
+{"n": 10355, "k": "id_rotate", "en": "Rotate", "zh": "旋转", "text": "旋转"}
+{"n": 10356, "k": "id_select", "en": "Select", "zh": "选择", "text": "选择"}
+{"n": 10357, "k": "id_deselect", "en": "Deselect", "zh": "取消选择", "text": "取消选择"}
+{"n": 10358, "k": "id_move", "en": "Move", "zh": "移动", "text": "移动"}
+{"n": 10359, "k": "id_extended_move", "en": "Extended Move", "zh": "扩展移动", "text": "扩展移动"}
+{"n": 10363, "k": "id_feint_attack", "en": "Feint Attack", "zh": "佯攻", "text": "佯攻"}

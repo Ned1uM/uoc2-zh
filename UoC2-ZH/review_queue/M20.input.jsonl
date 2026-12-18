@@ -1,0 +1,50 @@
+{"n": 8532, "k": "id_super_tooltip_sheet_items_terrain_CDES", "en": "City hexes that have been ruined by artillery, air attacks, or naval bombardment.\nTheir movement cost is the same as for Cities.\n", "zh": "城市网格遭火炮、空袭和炮舰轰炸破坏后，其行动消耗量与城市相同。", "text": "遭火炮、空袭或舰炮轰击毁坏的城市格，\n其移动消耗与城市相同。\n"}
+{"n": 8533, "k": "id_super_tooltip_sheet_items_terrain_CDES_details_1", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8534, "k": "id_super_tooltip_sheet_items_terrain_CDES_bullet_1_1", "en": "• -3 combat shift", "zh": "• -3战斗偏移", "text": "• -3战斗偏移"}
+{"n": 8535, "k": "id_super_tooltip_sheet_items_terrain_CDES_bullet_1_2", "en": "• -1/-2 penalty shift for armored unit attacks", "zh": "• -1/-2装甲单位攻击的惩罚偏移", "text": "• -1/-2装甲单位攻击的惩罚偏移"}
+{"n": 8536, "k": "id_super_tooltip_sheet_items_terrain_CDES_bullet_1_3", "en": "• weather (mud) shift does not apply", "zh": "• 天气（泥泞）偏移不适用", "text": "• 天气（泥泞）偏移不适用"}
+{"n": 8537, "k": "id_super_tooltip_sheet_items_terrain_CDES_bullet_1_4", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}
+{"n": 8538, "k": "id_super_tooltip_sheet_items_terrain_CDES_bullet_1_5", "en": "• no arty shift", "zh": "• 无火炮偏移", "text": "• 无火炮偏移"}
+{"n": 8539, "k": "id_super_tooltip_sheet_items_terrain_CDES_details_2", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8540, "k": "id_super_tooltip_sheet_items_terrain_CDES_bullet_2_1", "en": "• -1 air attack shift", "zh": "• -1空袭偏移", "text": "• -1空袭偏移"}
+{"n": 8541, "k": "id_super_tooltip_sheet_items_terrain_CDES_bullet_2_2", "en": "• less suppression in feint attacks", "zh": "• 佯攻的压制效果减弱", "text": "• 佯攻的压制效果减弱"}
+{"n": 8543, "k": "id_super_tooltip_sheet_items_terrain_CDES_details_3", "en": "Chance to turn a city into ruins:\n", "zh": "将城市变成废墟的几率：", "text": "将城市变成废墟的几率：\n"}
+{"n": 8547, "k": "id_super_tooltip_sheet_items_terrain_CDES_bullet_3_4", "en": "• 6% for air attacks and saturation strikes", "zh": "• 空袭和饱和打击给予6%", "text": "• 空袭和饱和打击给予6%"}
+{"n": 8548, "k": "id_super_tooltip_sheet_items_terrain_CDES_bullet_3_5", "en": "• 6% for naval bombardment", "zh": "• 炮舰轰炸给予6%", "text": "• 舰炮轰击概率为6%"}
+{"n": 8549, "k": "id_super_tooltip_sheet_items_terrain_CDES_bullet_3_6", "en": "• 50% for flying artillery strikes", "zh": "• 空中炮击给予50%", "text": "• 空中炮击给予50%"}
+{"n": 8550, "k": "id_super_tooltip_sheet_items_hexside_river", "en": "Major rivers are wide waterways. Units cannot move or attack across these rivers unless \nusing the River Crossing or Assault Crossing HQ actions.\n", "zh": "主河道是宽阔的水道。单位只能在使用渡河和强渡总部行动时才能渡河或实施渡河攻击。", "text": "大河是宽阔的水道，单位必须使用司令部渡河\n或强渡行动才能跨河移动或攻击。\n"}
+{"n": 8551, "k": "id_super_tooltip_sheet_items_hexside_river_details_1", "en": "Minor rivers can be crossed by units that started the turn next to the river.\nThe unit’s AP is locked after the crossing (grey AP icon).  \n", "zh": "在小河道旁边开始回合的单位可以渡过小河道。该单位的行动点数在渡河后会被锁定（行动点数图标变成灰色）。", "text": "回合开始时位于小河旁的单位可以渡河。\n渡河后行动点锁定（灰色行动点图标）。\n"}
+{"n": 8552, "k": "id_super_tooltip_sheet_items_hexside_river_details_2", "en": "Combat effects (minor rivers only):\n", "zh": "战斗效果（仅限小河道）：", "text": "战斗效果（仅限小河道）：\n"}
+{"n": 8553, "k": "id_super_tooltip_sheet_items_hexside_river_bullet_2_1", "en": "• -2 combat shift (river shift)", "zh": "• -2战斗偏移（河流偏移）", "text": "• -2战斗偏移（河流偏移）"}
+{"n": 8555, "k": "id_super_tooltip_sheet_items_hexside_river_bullet_2_3", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}
+{"n": 8556, "k": "id_super_tooltip_sheet_items_hexside_river_details_3", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8557, "k": "id_super_tooltip_sheet_items_hexside_river_bullet_3_1", "en": "• no feint attacks", "zh": "• 无法佯攻", "text": "• 无法佯攻"}
+{"n": 8560, "k": "id_super_tooltip_sheet_items_hexside_wadi", "en": "A wadi is a dry river bed commonly found in the North African theater. Units are able to \ncross wadis without movement penalties.\n", "zh": "干河谷是北非战区常见的一种干河床。单位不用受到任何移动惩罚就能穿过干河谷。", "text": "干河谷是北非战区常见的一种干河床。\n单位不用受到任何移动惩罚就能穿过干河谷。\n"}
+{"n": 8561, "k": "id_super_tooltip_sheet_items_hexside_wadi_details_1", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8562, "k": "id_super_tooltip_sheet_items_hexside_wadi_bullet_1_1", "en": "• -2 combat shift (river shift)", "zh": "• -2战斗偏移（河流偏移）", "text": "• -2战斗偏移（河流偏移）"}
+{"n": 8563, "k": "id_super_tooltip_sheet_items_hexside_wadi_bullet_1_2", "en": "• river shift is 0 if attacker has engineer spec", "zh": "• 如果攻击方有工兵特种兵，河流偏移为0", "text": "• 攻击方有工兵配属分队时，河流偏移为0"}
+{"n": 8564, "k": "id_super_tooltip_sheet_items_hexside_wadi_details_2", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8565, "k": "id_super_tooltip_sheet_items_hexside_wadi_bullet_2_1", "en": "• feint attacks are possible", "zh": "• 可以使用佯攻", "text": "• 可以使用佯攻"}
+{"n": 8568, "k": "id_super_tooltip_sheet_items_hexside_impassable", "en": "These hexsides are completely impassable. Units can neither move, nor attack across.\nNaval landings and assault crossings are not possible.\n", "zh": "这些网格边缘是完全无法通行的。单位既不能移动，也不能跨过它们攻击。不能使用登陆和强渡。", "text": "这些格边完全无法通行。单位既不能跨越，\n也不能跨边攻击；海上登陆和强渡均不可行。\n"}
+{"n": 8569, "k": "id_super_tooltip_sheet_items_hexside_impassable_details_1", "en": "Airpower is unaffected by this hexside type: this means all air attacks as well as \nair recon and para drops.\n", "zh": "空军不受这种网格边缘影响：所有空袭、空中侦察和空降都可进行。", "text": "空军不受这种网格边缘影响：\n所有空袭、空中侦察和空降都可进行。\n"}
+{"n": 8571, "k": "id_super_tooltip_sheet_items_hexside_esc_ridge_details_1", "en": "As an exception, escarpments traversed by a road are free for movement, and units can even \nattack along the road, with the following effects:\n", "zh": "例外情况：有公路穿越的峭壁可以随意移动，单位甚至可以在公路沿线攻击，并附带以下效果：", "text": "例外：有公路通过的峭壁可以通行，\n单位甚至可以沿公路攻击，产生以下效果：\n"}
+{"n": 8572, "k": "id_super_tooltip_sheet_items_hexside_esc_ridge_bullet_1_1", "en": "• -2 combat shift", "zh": "• -2战斗偏移", "text": "• -2战斗偏移"}
+{"n": 8573, "k": "id_super_tooltip_sheet_items_hexside_esc_ridge_bullet_1_2", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}
+{"n": 8574, "k": "id_super_tooltip_sheet_items_hexside_esc_ridge_bullet_1_3", "en": "• no arty shift when entrenched", "zh": "• 位于壕沟时无火炮偏移", "text": "• 防御方掘壕时无火炮偏移"}
+{"n": 8575, "k": "id_super_tooltip_sheet_items_hexside_esc_ridge_details_2", "en": "A ridge is an elevated crest that extends over a long distance. Unit move is possible and\ncosts 1 MP (0 if traversed by road).\n", "zh": "山脊是一种延伸很长距离的高耸山峰。单位可以消耗1移动点数来移动（如果通过公路移动则无需消耗点数）。", "text": "山脊是绵延的高地。单位可以跨越，\n消耗1点移动力（有公路通过时为0）。\n"}
+{"n": 8576, "k": "id_super_tooltip_sheet_items_hexside_esc_ridge_details_3", "en": "Ridge combat effects:\n", "zh": "山脊战斗效果：", "text": "山脊战斗效果：\n"}
+{"n": 8577, "k": "id_super_tooltip_sheet_items_hexside_esc_ridge_bullet_3_1", "en": "• -2 combat shift", "zh": "• -2战斗偏移", "text": "• -2战斗偏移"}
+{"n": 8578, "k": "id_super_tooltip_sheet_items_hexside_esc_ridge_bullet_3_2", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}
+{"n": 8579, "k": "id_super_tooltip_sheet_items_hexside_bridge", "en": "Fixed bridges are part of the existing civilian infrastructure. When crossing a \nbridge, no MPs are spent other than the cost to enter the hex on the other side.\n", "zh": "固定桥梁是现有平民基础设施的一部分。过桥不会消耗移动点数，除非单位要进入桥梁对面的网格。", "text": "固定桥梁是现有民用基础设施。\n过桥不额外消耗移动力，只需支付进入对岸格的消耗。\n"}
+{"n": 8581, "k": "id_super_tooltip_sheet_items_hexside_bridge_bullet_1_1", "en": "• damage a fixed bridge, making it unusable", "zh": "• 破坏一座固定桥梁，使之无法使用", "text": "• 破坏一座固定桥梁，使之无法使用"}
+{"n": 8583, "k": "id_super_tooltip_sheet_items_hexside_bridge_bullet_2_1", "en": "• repair a damaged fixed bridge", "zh": "• 修复一座损坏的固定桥梁", "text": "• 修复一座损坏的固定桥梁"}
+{"n": 8584, "k": "id_super_tooltip_sheet_items_hexside_bridge_bullet_2_2", "en": "• bridge becomes usable on following enemy turn", "zh": "• 桥梁会在接下来的敌方回合可用", "text": "• 桥梁会在接下来的敌方回合可用"}
+{"n": 8586, "k": "id_super_tooltip_sheet_items_hexside_bridge_bullet_3_1", "en": "• player must own a hex next to the bridge", "zh": "• 玩家必须占领桥梁旁边的网格", "text": "• 玩家必须占领桥梁旁边的网格"}
+{"n": 8587, "k": "id_super_tooltip_sheet_items_hexside_bridge_bullet_3_2", "en": "• that hex must be in HQ range", "zh": "• 该网格必须位于总部范围内", "text": "• 该格必须位于司令部指挥范围内"}
+{"n": 8588, "k": "id_super_tooltip_sheet_items_hexside_bridge_bullet_3_3", "en": "• no enemy units in hexes next to the bridge", "zh": "• 桥梁旁边的网格没有敌方单位", "text": "• 桥梁旁边的网格没有敌方单位"}
+{"n": 8589, "k": "id_super_tooltip_sheet_items_hexside_bridge_pontoon", "en": "The player can construct pontoon bridges in any place without an existing fixed  \nbridge present. They introduce some supply disruption but are otherwise the same as fixed \nbridges.\n", "zh": "玩家可以在任何地方建造浮桥，无需固定桥梁。浮桥会扰乱补给，但除此之外与固定桥梁无异。", "text": "玩家可以在没有现存固定桥梁的位置架设浮桥。\n浮桥会造成一定的补给受阻，\n除此之外与固定桥梁相同。\n"}
+{"n": 8592, "k": "id_super_tooltip_sheet_items_hexside_bridge_pontoon_bullet_1_2", "en": "• bridge becomes usable on following enemy turn", "zh": "• 桥梁会在接下来的敌方回合可用", "text": "• 桥梁会在接下来的敌方回合可用"}
+{"n": 8594, "k": "id_super_tooltip_sheet_items_hexside_bridge_pontoon_bullet_2_1", "en": "• damage a fixed bridge, making it unusable", "zh": "• 破坏一座固定桥梁，使之无法使用", "text": "• 破坏一座固定桥梁，使之无法使用"}
+{"n": 8596, "k": "id_super_tooltip_sheet_items_hexside_bridge_pontoon_bullet_3_1", "en": "• player must own a hex next to the bridge", "zh": "• 玩家必须占领桥梁旁边的网格", "text": "• 玩家必须占领桥梁旁边的网格"}
+{"n": 8597, "k": "id_super_tooltip_sheet_items_hexside_bridge_pontoon_bullet_3_2", "en": "• that hex must be in HQ range", "zh": "• 该网格必须位于总部范围内", "text": "• 该格必须位于司令部指挥范围内"}
+{"n": 8598, "k": "id_super_tooltip_sheet_items_hexside_bridge_pontoon_bullet_3_3", "en": "• no enemy units in hexes next to the bridge", "zh": "• 桥梁旁边的网格没有敌方单位", "text": "• 桥梁旁边的网格没有敌方单位"}

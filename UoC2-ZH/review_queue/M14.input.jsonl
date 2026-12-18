@@ -1,0 +1,38 @@
+{"n": 9666, "k": "id_t_tutorial_92_turn_2_orders_7_1", "en": "End the turn.", "zh": "结束回合。", "text": "结束回合。"}
+{"n": 9667, "k": "id_t_tutorial_92_turn_2_tips_3", "en": "Press C to toggle the card deck.", "zh": "按下C键显示/隐藏卡牌组。", "text": "按下C键显示/隐藏卡牌组。"}
+{"n": 9668, "k": "id_t_tutorial_92_turn_2_tips_5", "en": "Road supply sources do not connect to the rail network, instead they treat it similar to a road.", "zh": "公路补给源不连接到铁路网络，而是以类似方式连接到公路。", "text": "公路补给源不连接铁路网络，而是将铁路视为类似公路的路线。"}
+{"n": 9669, "k": "id_t_tutorial_92_turn_2_tips_6", "en": "Units on a supply source, or a supplied rail hex or hub, are never disrupted.", "zh": "位于补给源、有补给的铁路六边形网格或中枢上的单位绝不会补给中断。", "text": "位于补给源、有补给的铁路格或补给枢纽上的单位不会遭遇补给受阻。"}
+{"n": 9670, "k": "id_t_tutorial_92_turn_3_main_1", "en": "The Supply objective was captured by the enemy! As a result, theater supply has dropped down to 90%.", "zh": "“补给”目标被敌方占领了！结果战区补给降到了90%。", "text": "“补给”目标被敌方占领了！结果战区补给降到了90%。"}
+{"n": 9671, "k": "id_t_tutorial_92_turn_3_main_1_1", "en": "Taking back this bonus objective will give us a +10% supply increase, bringing theater supply back to 100%.", "zh": "夺回这个额外目标会为我们带来+10%的补给提升，使战区补给回到100%。", "text": "夺回这个额外目标会为我们带来+10%的补给提升，使战区补给回到100%。"}
+{"n": 9672, "k": "id_t_tutorial_92_turn_3_main_2", "en": "When a unit is deep behind enemy lines, you can use the Air Supply theater asset to supply them.", "zh": "当有单位深入敌人后方时，你可以使用空中补给战区资产来补给他们。", "text": "当单位深入敌后时，可以使用空中补给战区支援为其补给。"}
+{"n": 9673, "k": "id_t_tutorial_92_turn_3_main_2_1", "en": "This theater asset isn't always available.", "zh": "不过，这种战区资产并非随时可以使用。", "text": "这种战区支援并非总是可用。"}
+{"n": 9674, "k": "id_t_tutorial_92_turn_3_main_3", "en": "If there is a friendly supply source on the edge of the map, it will become available when a hex next to it is owned by the player.", "zh": "如果地图边缘上存在友方补给源，那么当玩家占据该补给源旁边的六边形网格时，就可以使用了。", "text": "如果地图边缘上存在友方补给源，那么当玩家占据该补给源旁边的六边形网格时，就可以使用了。"}
+{"n": 9675, "k": "id_t_tutorial_92_turn_3_main_4", "en": "Take a look at the whole length of nearby enemy supply network. It has two rail sources on the map.", "zh": "看看附近敌方补给网络的总长度，它在地图上共有两个铁路源。", "text": "看看附近敌方补给网络的全貌。地图上有两个铁路补给源。"}
+{"n": 9676, "k": "id_t_tutorial_92_turn_3_main_4_1", "en": "Placement of supply sources is entirely at the scenario designer's discretion, so don't assume anything.", "zh": "补给源的位置是完全由场景设计师决定的，所以别乱猜了。", "text": "补给源的放置完全由关卡设计者决定，因此不要预作假设。"}
+{"n": 9677, "k": "id_t_tutorial_92_turn_3_main_4_2", "en": "Check Enemy Supply View regularly before planning your moves.", "zh": "在规划如何移动之前，最好定时查看敌方补给视图。", "text": "在规划如何移动之前，最好定时查看敌方补给视图。"}
+{"n": 9678, "k": "id_t_tutorial_92_turn_3_orders_1", "en": "Using the 5. US ID, retake the Supply objective. You may need two turns to complete this task.", "zh": "使用美国第5步兵师重新攻占“补给”目标。你可能需要两个回合才能完成此任务。", "text": "使用美国第5步兵师重新攻占“补给”目标。你可能需要两个回合才能完成此任务。"}
+{"n": 9679, "k": "id_t_tutorial_92_turn_3_orders_2", "en": "Navigate to the Capture Last objective.", "zh": "找到“最终占领”目标。", "text": "找到“最终占领”目标。"}
+{"n": 9680, "k": "id_t_tutorial_92_turn_3_orders_2_1", "en": "Air Supply the 35. US ID.", "zh": "空中补给美国第35步兵师。", "text": "空中补给美国第35步兵师。"}
+{"n": 9681, "k": "id_t_tutorial_92_turn_3_orders_3", "en": "Take the Capture Last objective and turn on Supply View.", "zh": "攻占“最终占领”目标并开启补给视图。", "text": "攻占“最终占领”目标并开启补给视图。"}
+{"n": 9682, "k": "id_t_tutorial_92_turn_3_orders_4", "en": "Turn on Enemy Supply View.", "zh": "开启敌方补给视图。", "text": "开启敌方补给视图。"}
+{"n": 9683, "k": "id_t_tutorial_92_turn_3_tips_4", "en": "Hold B for Enemy Supply View.", "zh": "按住B键进入敌方补给视图。", "text": "按住B键进入敌方补给视图。"}
+{"n": 9684, "k": "id_t_tutorial_92_turn_4_main_1", "en": "Use your infantry to recapture the objective.", "zh": "使用你的步兵重新占领目标。", "text": "使用你的步兵重新占领目标。"}
+{"n": 9685, "k": "id_t_tutorial_92_turn_4_main_1_1", "en": "The reward for capturing it is a +10% increase in Theater Supply. This will restore it to a full 100% again.", "zh": "占领目标的奖励是战区补给增加+10%。这样就能将补给再次恢复为100%了。", "text": "占领目标的奖励是战区补给增加+10%。这样就能将补给再次恢复为100%了。"}
+{"n": 9687, "k": "id_t_tutorial_92_turn_4_main_2_1", "en": "We recommend that you play the tutorial campaign next, for one final evaluation of your command skills before deployment.", "zh": "我们建议你接下来玩教程战役，以在实施部署之前对自己的指挥技能做个最终评估。", "text": "我们建议你接下来玩教程战役，以在实施部署之前对自己的指挥技能做个最终评估。"}
+{"n": 9688, "k": "id_t_tutorial_92_turn_4_main_2_2", "en": "Good luck!", "zh": "祝你好运！", "text": "祝你好运！"}
+{"n": 9689, "k": "id_t_tutorial_92_turn_4_orders_1", "en": "Navigate to the Supply objective.", "zh": "找到“补给”目标。", "text": "找到“补给”目标。"}
+{"n": 9690, "k": "id_t_campaign_conference_turn_1_main_1", "en": "This is the Conference screen, where you can use your prestige to influence strategic decision making.", "zh": "这里是会议屏幕，你可以用声望在这里影响战略决策。", "text": "这里是战役会议界面，你可以用声望影响战略决策。"}
+{"n": 9692, "k": "id_t_campaign_conference_turn_1_main_1_2", "en": "This is followed by another conference and so on, until the campaign is complete.", "zh": "之后又有另一场会议，以此类推，直到战役结束。", "text": "之后再召开会议，以此类推，直至战役结束。"}
+{"n": 9693, "k": "id_t_campaign_conference_turn_1_main_2", "en": "The General Staff box shows all of our persistent HQs: those that carry over between the scenarios.", "zh": "参谋部框会显示我们所有多次出现的总部，即那些在各场景之间留存下来的总部。", "text": "参谋部栏显示所有持续保留的司令部，即在关卡之间延续的司令部。"}
+{"n": 9694, "k": "id_t_campaign_conference_turn_1_orders_2", "en": "Click on the T Force HQ.", "zh": "点击T军总部。", "text": "点击T部队司令部。"}
+{"n": 9696, "k": "id_t_campaign_conference_turn_1_main_2_2", "en": "These operational abilities will be crucial for the success of our first mission.", "zh": "这些作战技能对于成功完成我们第一项任务至关重要。", "text": "这些作战技能对于成功完成我们第一项任务至关重要。"}
+{"n": 9697, "k": "id_t_campaign_conference_turn_1_orders_3", "en": "Toggle the card deck using the button in the bottom left.", "zh": "使用左下方的按钮显示/隐藏卡牌组。", "text": "使用左下方的按钮显示/隐藏卡牌组。"}
+{"n": 9698, "k": "id_t_campaign_conference_turn_1_main_3", "en": "Cards are support options that you can buy at conferences, for later use during scenario play.", "zh": "卡牌是会议上可以购买、供之后在场景游戏中使用的支援选项。", "text": "卡牌是在战役会议上购买、供以后关卡中使用的支援选项。"}
+{"n": 9699, "k": "id_t_campaign_conference_turn_1_main_3_1", "en": "Pick any two cards you think might be useful by dragging them to empty card slots.", "zh": "将你认为有用的任意两张卡牌拖到空的卡牌槽位中。", "text": "将你认为有用的任意两张卡牌拖到空的卡牌槽位中。"}
+{"n": 9700, "k": "id_t_campaign_conference_turn_1_main_4", "en": "If you change your mind about prestige spending decisions, you can undo everything in one go.", "zh": "如果想更改声望花费的决定，可以一次性全部撤销。", "text": "如果想更改声望花费的决定，可以一次性全部撤销。"}
+{"n": 9701, "k": "id_t_campaign_conference_turn_1_main_4_1", "en": "Press the Reset Conference button to go back to the start of this conference and try something different.", "zh": "按下“重置会议”按钮可以返回会议开始时，尝试不同的内容。", "text": "按“重置会议”返回本次会议的开始，尝试其他选择。"}
+{"n": 9702, "k": "id_t_campaign_conference_turn_1_main_5", "en": "You can upgrade your HQs and buy support cards only during a conference.", "zh": "你只有在会议期间才能升级总部以及购买支援卡牌。", "text": "只有在战役会议期间才能升级司令部和购买支援卡牌。"}
+{"n": 9704, "k": "id_t_campaign_segment_turn_1_main_1", "en": "This is the theater map, showing the scenarios that will be played in the Mediterranean.", "zh": "这是战区地图，显示将在地中海游玩的场景。", "text": "这是战区地图，显示将在地中海游玩的关卡。"}
+{"n": 9705, "k": "id_t_campaign_segment_turn_1_main_1_1", "en": "Here you can select and play any one of the scenarios currently marked as playable. The others will unlock as you go along.", "zh": "你可以在这里选择和游玩任何当前标记为可玩的场景。其他场景则会在游戏过程中一一解锁。", "text": "可以在这里选择并游玩当前标记为可玩的任一关卡。其他关卡会随着进度解锁。"}
+{"n": 9706, "k": "id_t_campaign_segment_turn_1_main_1_2", "en": "Press the Start Scenario button.", "zh": "按下“开始场景”按钮。", "text": "按“开始关卡”按钮。"}
+{"n": 9707, "k": "id_t_campaign_segment_turn_1_main_1_3", "en": "Good luck!", "zh": "祝你好运！", "text": "祝你好运！"}

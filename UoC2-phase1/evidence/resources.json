@@ -1,0 +1,636 @@
+{
+  "packages": [
+    {
+      "package": "base",
+      "campaigns": [
+        "france.usc",
+        "tutorial.usc",
+        "west.usc"
+      ],
+      "yml": 12128,
+      "pictures": 8634,
+      "matched_ref_ids": 5543,
+      "unresolved_tokens": 17,
+      "literal_candidates": [
+        [
+          "base/data/scenarios/wacht_am_rhein.usc/units.yml",
+          "unit_28"
+        ],
+        [
+          "base/data/scenarios/wacht_am_rhein.usc/units.yml",
+          "unit_36"
+        ],
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          "unit_53"
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          "unit_53"
+        ],
+        [
+          "base/data/campaigns/west.usc/cinematics/c_43_09/cinematic_01.yml",
+          "\"April-May, 1943\" "
+        ]
+      ]
+    },
+    {
+      "package": "dlc1",
+      "campaigns": [
+        "blitzkrieg.usc"
+      ],
+      "yml": 388,
+      "pictures": 98,
+      "matched_ref_ids": 1242,
+      "unresolved_tokens": 2,
+      "literal_candidates": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/modlin/objectives.yml",
+          "modlin"
+        ]
+      ]
+    },
+    {
+      "package": "dlc2",
+      "campaigns": [
+        "barbarossa.usc"
+      ],
+      "yml": 406,
+      "pictures": 74,
+      "matched_ref_ids": 1258,
+      "unresolved_tokens": 0,
+      "literal_candidates": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/units.yml",
+          "unit_318"
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/cinematics/c_41_06/cinematic_01.yml",
+          "Poland"
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/cinematics/c_41_06/cinematic_01.yml",
+          "Scandinavia"
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/cinematics/c_41_06/cinematic_01.yml",
+          "France"
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/cinematics/c_41_06/cinematic_01.yml",
+          "The Low Countries"
+        ]
+      ]
+    },
+    {
+      "package": "dlc3",
+      "campaigns": [
+        "moscow.usc"
+      ],
+      "yml": 286,
+      "pictures": 85,
+      "matched_ref_ids": 1383,
+      "unresolved_tokens": 0,
+      "literal_candidates": [
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          "unit_318"
+        ]
+      ]
+    },
+    {
+      "package": "dlc4",
+      "campaigns": [
+        "stalingrad.usc"
+      ],
+      "yml": 469,
+      "pictures": 102,
+      "matched_ref_ids": 1301,
+      "unresolved_tokens": 19,
+      "literal_candidates": []
+    },
+    {
+      "package": "dlc5",
+      "campaigns": [
+        "don.usc"
+      ],
+      "yml": 197,
+      "pictures": 63,
+      "matched_ref_ids": 582,
+      "unresolved_tokens": 0,
+      "literal_candidates": [
+        [
+          "dlc5/data/campaigns/don.usc/cinematics/c_42_11/cinematic_02.yml",
+          "November, 1942"
+        ]
+      ]
+    },
+    {
+      "package": "dlc6",
+      "campaigns": [
+        "desert.usc"
+      ],
+      "yml": 390,
+      "pictures": 83,
+      "matched_ref_ids": 763,
+      "unresolved_tokens": 0,
+      "literal_candidates": []
+    },
+    {
+      "package": "dlc7",
+      "campaigns": [
+        "fox.usc"
+      ],
+      "yml": 409,
+      "pictures": 90,
+      "matched_ref_ids": 841,
+      "unresolved_tokens": 1,
+      "literal_candidates": []
+    },
+    {
+      "package": "dlc8",
+      "campaigns": [
+        "kursk.usc",
+        "zitadelle.usc"
+      ],
+      "yml": 563,
+      "pictures": 127,
+      "matched_ref_ids": 1671,
+      "unresolved_tokens": 11,
+      "literal_candidates": []
+    },
+    {
+      "package": "dlc9",
+      "campaigns": [
+        "balaton.usc",
+        "berlin.usc"
+      ],
+      "yml": 628,
+      "pictures": 125,
+      "matched_ref_ids": 2026,
+      "unresolved_tokens": 3,
+      "literal_candidates": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml",
+          "Rout Army Group North"
+        ]
+      ]
+    },
+    {
+      "package": "dlc10",
+      "campaigns": [
+        "ardennes.usc"
+      ],
+      "yml": 351,
+      "pictures": 129,
+      "matched_ref_ids": 1160,
+      "unresolved_tokens": 3,
+      "literal_candidates": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_193"
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_194"
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_195"
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_196"
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_199"
+        ]
+      ]
+    }
+  ],
+  "extensions": {
+    ".yml": 16215,
+    ".glsl": 53,
+    ".npz": 17305,
+    ".npy": 8178,
+    ".csv": 1374,
+    ".css": 93,
+    ".ttf": 16,
+    ".txt": 1,
+    ".otf": 6,
+    ".ogg": 49,
+    ".png": 8248,
+    ".wav": 164,
+    ".dds": 1362
+  },
+  "example_hits": {
+    "id_super_tooltip_gamebar_prestige": [
+      [
+        "base/config/tooltips.yml",
+        89
+      ]
+    ],
+    "id_objective_name_brief_106_dot__PzBde": [
+      [
+        "base/data/campaigns/west.usc/scenarios/colmar_pocket/objectives.yml",
+        23
+      ],
+      [
+        "base/data/campaigns/france.usc/scenarios/colmar_pocket/objectives.yml",
+        23
+      ]
+    ],
+    "id_designer_notes_s_wadi_akarit_c_west_p_base": [
+      [
+        "base/data/campaigns/west.usc/scenarios/wadi_akarit/locale.yml",
+        2
+      ]
+    ],
+    "id_movement_upgrades_only": [
+      [
+        "base/config/ui/yml/campaign_hq_upgrade.yml",
+        28
+      ]
+    ],
+    "id_this_hq_range_fixed": [
+      [
+        "base/config/ui/yml/campaign_hq_upgrade.yml",
+        31
+      ]
+    ],
+    "id_range_upgrades_only": [
+      [
+        "base/config/ui/yml/campaign_hq_upgrade.yml",
+        21
+      ]
+    ],
+    "id_hq_branch_engineering": [
+      [
+        "base/config/ui/yml/campaign_hq_upgrade.yml",
+        160
+      ]
+    ],
+    "id_this_hq_movement_fixed": [
+      [
+        "base/config/ui/yml/campaign_hq_upgrade.yml",
+        24
+      ]
+    ],
+    "id_hq_branch_force_pool": [
+      [
+        "base/config/ui/yml/campaign_hq_upgrade.yml",
+        68
+      ]
+    ],
+    "id_overwrite_save": [
+      [
+        "base/config/ui/yml/dialog.yml",
+        11
+      ]
+    ],
+    "id_ui_scale_space": [
+      [
+        "base/config/ui/yml/options_general.yml",
+        105
+      ]
+    ],
+    "id_hq_name_brief_STAVKA_Reserves": [
+      [
+        "dlc2/data/campaigns/barbarossa.usc/hqs.yml",
+        122
+      ],
+      [
+        "dlc2/data/campaigns/barbarossa.usc/scenarios/gates_of_moscow/hqs.yml",
+        577
+      ],
+      [
+        "dlc2/data/campaigns/barbarossa.usc/scenarios/schlusselburg/hqs.yml",
+        393
+      ],
+      [
+        "dlc2/data/campaigns/barbarossa.usc/scenarios/tikhvin/hqs.yml",
+        388
+      ],
+      [
+        "dlc3/data/campaigns/moscow.usc/hqs.yml",
+        122
+      ],
+      [
+        "dlc3/data/campaigns/moscow.usc/scenarios/tikhvin_offensive/hqs.yml",
+        388
+      ]
+    ],
+    "id_objective_name_brief_Destroy_SW_Front": [
+      [
+        "dlc2/data/campaigns/barbarossa.usc/scenarios/ukraine/objectives.yml",
+        53
+      ]
+    ],
+    "id_hq_name_full_SW_Front": [
+      [
+        "dlc3/data/campaigns/moscow.usc/hqs.yml",
+        87
+      ],
+      [
+        "dlc5/data/campaigns/don.usc/hqs.yml",
+        15
+      ]
+    ],
+    "id_hq_name_full_STAVKA_Reserves": [
+      [
+        "dlc3/data/campaigns/moscow.usc/hqs.yml",
+        123
+      ]
+    ],
+    "id_situation_s_3rd_rostov_c_stalingrad_p_base": [
+      [
+        "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/locale.yml",
+        5
+      ]
+    ],
+    "id_situation_s_uranus_c_don_p_base": [
+      [
+        "dlc5/data/campaigns/don.usc/scenarios/uranus/locale.yml",
+        5
+      ]
+    ],
+    "id_dispatch_s_epirus_offensive_c_desert_p_base": [
+      [
+        "dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/locale.yml",
+        3
+      ]
+    ],
+    "id_dispatch_s_aida_c_fox_p_base": [
+      [
+        "dlc7/data/campaigns/fox.usc/scenarios/aida/locale.yml",
+        3
+      ]
+    ],
+    "id_hq_name_brief_Steppe_Front": [
+      [
+        "dlc8/data/campaigns/kursk.usc/hqs.yml",
+        116
+      ],
+      [
+        "dlc8/data/campaigns/zitadelle.usc/hqs.yml",
+        44
+      ],
+      [
+        "dlc8/data/campaigns/zitadelle.usc/scenarios/4th_kharkov/hqs.yml",
+        389
+      ],
+      [
+        "dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_north/hqs.yml",
+        507
+      ],
+      [
+        "dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_south/hqs.yml",
+        393
+      ],
+      [
+        "dlc8/data/campaigns/kursk.usc/scenarios/dnieper/hqs.yml",
+        491
+      ]
+    ],
+    "id_situation_s_prokhorovka_c_kursk_p_base": [
+      [
+        "dlc8/data/campaigns/kursk.usc/scenarios/prokhorovka/locale.yml",
+        5
+      ]
+    ],
+    "id_unit_name_brief_10_dot__Guards_Rifle_Corps": [
+      [
+        "dlc9/data/campaigns/berlin.usc/units.yml",
+        278
+      ],
+      [
+        "dlc9/data/campaigns/berlin.usc/scenarios/balaton/units.yml",
+        239
+      ],
+      [
+        "dlc9/data/campaigns/berlin.usc/scenarios/budapest/units.yml",
+        219
+      ],
+      [
+        "dlc9/data/campaigns/berlin.usc/scenarios/iasi_kishinev/units.yml",
+        353
+      ],
+      [
+        "dlc9/data/campaigns/berlin.usc/scenarios/into_yugoslavia/units.yml",
+        29
+      ],
+      [
+        "dlc9/data/campaigns/berlin.usc/scenarios/nikopol_krivoy_rog/units.yml",
+        79
+      ]
+    ],
+    "id_unit_name_brief_10_dot__Guards_Tank_Corps": [
+      [
+        "dlc9/data/campaigns/berlin.usc/units.yml",
+        1762
+      ],
+      [
+        "dlc9/data/campaigns/berlin.usc/scenarios/berlin/units.yml",
+        901
+      ],
+      [
+        "dlc9/data/campaigns/berlin.usc/scenarios/proskurov_chernovtsi/units.yml",
+        869
+      ],
+      [
+        "dlc9/data/campaigns/berlin.usc/scenarios/sandomierz_silesia/units.yml",
+        655
+      ]
+    ],
+    "id_dispatch_s_bagration_c_berlin_p_base": [
+      [
+        "dlc9/data/campaigns/berlin.usc/scenarios/bagration/locale.yml",
+        3
+      ]
+    ],
+    "id_dispatch_s_losheim_gap_c_ardennes_p_base": [
+      [
+        "dlc10/data/campaigns/ardennes.usc/scenarios/losheim_gap/locale.yml",
+        3
+      ]
+    ]
+  },
+  "unresolved": {
+    "id_portugese_brief": [
+      "base/data/entity_types/nationalities.yml"
+    ],
+    "id_ogreish_name_brief": [
+      "base/data/entity_types/nationalities_2.yml"
+    ],
+    "id_campaign_name_c_kasserine_axis_p_base": [
+      "base/data/scenarios/kasserine_axis.usc/main.yml"
+    ],
+    "id_campaign_name_c_nordwind_p_base": [
+      "base/data/scenarios/nordwind.usc/main.yml"
+    ],
+    "id_campaign_name_c_tutorial_5_p_base": [
+      "base/data/scenarios/tutorial_5.usc/main.yml"
+    ],
+    "id_campaign_name_c_tutorial_6_p_base": [
+      "base/data/scenarios/tutorial_6.usc/main.yml"
+    ],
+    "id_campaign_name_c_wacht_am_rhein_p_base": [
+      "base/data/scenarios/wacht_am_rhein.usc/main.yml"
+    ],
+    "id_ff_spec_dlc10_full": [
+      "base/data/entity_types/specialists/ff_spec_dlc10.yml"
+    ],
+    "id_unit_name_brief_Mobile_Groups_West": [
+      "base/data/campaigns/france.usc/units.yml",
+      "base/data/campaigns/west.usc/units.yml"
+    ],
+    "id_unit_name_brief_106_dot__PzBde": [
+      "base/data/campaigns/west.usc/scenarios/belfort_gap/units.yml",
+      "base/data/campaigns/west.usc/scenarios/colmar_pocket/units.yml"
+    ],
+    "id_designer_notes_s_colmar_c_west_p_base": [
+      "base/data/campaigns/west.usc/scenarios/colmar_pocket/locale.yml",
+      "base/data/campaigns/france.usc/scenarios/colmar_pocket/locale.yml"
+    ],
+    "id_unit_name_brief_805_z_dot_b_dot_V_dot_": [
+      "base/data/campaigns/west.usc/scenarios/colmar_pocket/units.yml",
+      "base/data/campaigns/france.usc/scenarios/colmar_pocket/units.yml"
+    ],
+    "id_designer_notes_s_dragoon_c_west_p_base": [
+      "base/data/campaigns/west.usc/scenarios/dragoon/locale.yml",
+      "base/data/campaigns/france.usc/scenarios/dragoon/locale.yml"
+    ],
+    "id_designer_notes_s_husky_c_west_p_base": [
+      "base/data/campaigns/west.usc/scenarios/husky/locale.yml"
+    ],
+    "id_designer_notes_s_volturno_line_c_west_p_base": [
+      "base/data/campaigns/west.usc/scenarios/volturno_line/locale.yml",
+      "base/data/campaigns/west.usc/scenarios/volturno_line/variants/coast/locale.yml"
+    ],
+    "id_front_situation_italy": [
+      "base/config/ui/yml/campaign_sidebar_front.yml",
+      "base/config/ui/yml/campaign_sidebar_game.yml"
+    ],
+    "id_dev_copy_to_wip": [
+      "base/config/ui/yml/main_screen.yml"
+    ],
+    "id_hq_name_super_brief_Ka": [
+      "dlc1/data/campaigns/blitzkrieg.usc/hqs.yml"
+    ],
+    "id_unit_name_brief_Res_dot__Btl_dot_": [
+      "dlc1/data/campaigns/blitzkrieg.usc/scenarios/trondheim/units.yml"
+    ],
+    "id_campaign_name_c_seydlitz_p_base": [
+      "dlc4/data/scenarios/seydlitz.usc/main.yml"
+    ],
+    "id_unit_name_brief_371_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_305_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_113_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_76_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_16_dot__PzD__lparenthesis_weak_rparenthesis__": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_71_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_24_dot__PzD__lparenthesis_weak_rparenthesis__": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_376_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_3_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis_weak_rparenthesis__": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_79_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_389_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_100_dot__J_ger__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_29_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis_weak_rparenthesis__": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_384_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_60_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis_weak_rparenthesis__": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_297_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_44_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_unit_name_brief_295_dot__ID__lparenthesis_weak_rparenthesis_": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml"
+    ],
+    "id_hq_name_brief_Comando_Egeo": [
+      "dlc7/data/campaigns/fox.usc/scenarios/cicero/hqs.yml"
+    ],
+    "id_hq_name_brief_HQ": [
+      "dlc8/data/campaigns/kursk.usc/hqs.yml"
+    ],
+    "id_hq_name_brief_Evil_HQ": [
+      "dlc8/data/campaigns/kursk.usc/hqs.yml"
+    ],
+    "id_unit_name_brief_Cat_Eaters": [
+      "dlc8/data/campaigns/kursk.usc/units.yml"
+    ],
+    "id_unit_name_brief_Cats": [
+      "dlc8/data/campaigns/kursk.usc/units.yml"
+    ],
+    "id_unit_name_brief_158_dot__ID": [
+      "dlc8/data/campaigns/kursk.usc/units.yml"
+    ],
+    "id_hq_name_full_7_dot__Armeekorps": [
+      "dlc8/data/campaigns/zitadelle.usc/hqs.yml"
+    ],
+    "id_objective_name_full_Yartsevo": [
+      "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml"
+    ],
+    "id_objective_name_full_Yelnya": [
+      "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml"
+    ],
+    "id_objective_name_full_Dorogobuzh": [
+      "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml"
+    ],
+    "id_objective_name_full_Spas_minus_Demensk": [
+      "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml"
+    ],
+    "id_objective_name_full_Roslavl": [
+      "dlc8/data/campaigns/kursk.usc/scenarios/smolensk1943/objectives.yml"
+    ],
+    "id_hq_name_super_brief_1BA": [
+      "dlc9/data/campaigns/balaton.usc/hqs.yml"
+    ],
+    "id_hq_name_super_brief_6SS": [
+      "dlc9/data/campaigns/berlin.usc/hqs.yml"
+    ],
+    "id_unit_name_brief_Testung_minus_Festung": [
+      "dlc9/data/campaigns/berlin.usc/units.yml"
+    ],
+    "id_hq_name_super_brief_AdA": [
+      "dlc10/data/campaigns/ardennes.usc/hqs.yml"
+    ],
+    "id_hq_name_brief_Gebirgs_minus_AK_dot__3": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/hqs.yml"
+    ],
+    "id_hq_name_brief_1_dot__Armeekorps": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/massifcentral/hqs.yml"
+    ]
+  }
+}

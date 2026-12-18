@@ -1,0 +1,50 @@
+{"n": 9994, "k": "id_combat_sheet_defender_to_ruin_fort", "en": "DFE fixed fortification: {}% to ruin", "zh": "防御固定的防御工事：{}%可毁坏", "text": "防御固定的防御工事：{}%可毁坏"}
+{"n": 10059, "k": "id_deploy_supply_banner_info", "en": "Left-click to place hub, Right-click: back to Supply Network", "zh": "点击左键放置中枢；点击右键返回补给网络", "text": "左键放置补给枢纽；右键返回补给网络"}
+{"n": 10112, "k": "id_map_editor_map_editor_city_name", "en": "Map editor city name (only visible in the map editor):", "zh": "地图编辑器城市名称（仅在地图编辑器中可见）：", "text": "地图编辑器城市名称（仅在地图编辑器中可见）："}
+{"n": 10113, "k": "id_package_name", "en": "Package: {}", "zh": "包：{}", "text": "包：{}"}
+{"n": 10114, "k": "id_campaign_id", "en": "Campaign ID: {}", "zh": "战役ID：{}", "text": "战役ID：{}"}
+{"n": 10115, "k": "id_scenario_tag", "en": "Scenario tag: {}", "zh": "场景名称：{}", "text": "剧本标签：{}"}
+{"n": 10116, "k": "id_variant_name", "en": "Variant: {}", "zh": "变体名称：{}", "text": "变体名称：{}"}
+{"n": 10117, "k": "id_live_faction", "en": "Faction: {}", "zh": "阵营名称：{}", "text": "阵营名称：{}"}
+{"n": 10140, "k": "id_entity_ID", "en": "ID: {}", "zh": "名称：{}", "text": "ID：{}"}
+{"n": 10142, "k": "id_menu_button_nationality", "en": "Nationality: {}", "zh": "国籍：{}", "text": "国籍：{}"}
+{"n": 10144, "k": "id_edit_entity_turn_delay", "en": "Turn Delay:", "zh": "延迟回合：", "text": "延迟回合："}
+{"n": 10146, "k": "id_edit_entity_wrn_deploy_positions", "en": "Error in unit deploy positions formatting", "zh": "单位部署阵地格式错误", "text": "单位部署阵地格式错误"}
+{"n": 10148, "k": "id_edit_supply_source_faction", "en": "Faction: {}", "zh": "阵营名称：{}", "text": "阵营名称：{}"}
+{"n": 10152, "k": "id_edit_objective_faction", "en": "Player faction: {}", "zh": "玩家阵营：{}", "text": "玩家阵营：{}"}
+{"n": 10154, "k": "id_edit_objective_model", "en": "Model: {}", "zh": "型号：{}", "text": "型号：{}"}
+{"n": 10155, "k": "id_edit_objective_model_equipment", "en": "Equipment: {}", "zh": "装备：{}", "text": "装备：{}"}
+{"n": 10156, "k": "id_edit_objective_model_spec_type", "en": "Spec type: {}", "zh": "特殊型号：{}", "text": "配属分队类型：{}"}
+{"n": 10157, "k": "id_edit_objective_model_turns", "en": "Turns:", "zh": "回合：", "text": "回合："}
+{"n": 10161, "k": "id_edit_objective_reward", "en": "Reward: {}", "zh": "奖励：{}", "text": "奖励：{}"}
+{"n": 10162, "k": "id_edit_objective_reward_card_type", "en": "Card type: {}", "zh": "卡牌类型：{}", "text": "卡牌类型：{}"}
+{"n": 10163, "k": "id_edit_objective_reward_spec_type", "en": "Spec type: {}", "zh": "特殊型号：{}", "text": "配属分队类型：{}"}
+{"n": 10166, "k": "id_edit_objective_turn_delay", "en": "Turn delay:", "zh": "延迟回合：", "text": "延迟回合："}
+{"n": 10170, "k": "id_wrn_invalid_description", "en": "Milestone description can only contain underscores and alphanumeric characters", "zh": "里程碑描述只能包含下划线和字母数字字符", "text": "里程碑描述只能包含下划线和字母数字字符"}
+{"n": 10194, "k": "id_edit_engineering", "en": "Engineering level: {}", "zh": "工程建设等级：{}", "text": "工兵等级：{}"}
+{"n": 10195, "k": "id_edit_engineering_suppression", "en": "Engineering suppression: {}", "zh": "工程建设压制：{}", "text": "工兵压制：{}"}
+{"n": 10196, "k": "id_edit_logistics", "en": "Logistics: {}", "zh": "后勤：{}", "text": "后勤：{}"}
+{"n": 10197, "k": "id_edit_logistics_suppression", "en": "Logistics suppression: {}", "zh": "后勤压制：{}", "text": "后勤压制：{}"}
+{"n": 10198, "k": "id_edit_operations", "en": "Operations: {}", "zh": "作战：{}", "text": "作战：{}"}
+{"n": 10199, "k": "id_edit_operations_suppression", "en": "Operations suppression: {}", "zh": "作战压制：{}", "text": "作战压制：{}"}
+{"n": 10200, "k": "id_edit_force_pool", "en": "Force Pool: {}", "zh": "兵库：{}", "text": "预备兵力池：{}"}
+{"n": 10201, "k": "id_edit_force_pool_suppression", "en": "Force Pool suppression: {}", "zh": "兵库压制：{}", "text": "预备兵力池压制：{}"}
+{"n": 10202, "k": "id_edit_intel", "en": "Intel: {}", "zh": "情报：{}", "text": "情报：{}"}
+{"n": 10203, "k": "id_edit_intel_suppression", "en": "Intel suppression: {}", "zh": "情报压制：{}", "text": "情报压制：{}"}
+{"n": 10207, "k": "id_edit_hq_fp_eq_spec", "en": "Equipment/Spec: {}", "zh": "装备/特殊：{}", "text": "装备/配属分队：{}"}
+{"n": 10210, "k": "id_edit_hq_general", "en": "General:  {}", "zh": "通用：{}", "text": "将领：{}"}
+{"n": 10212, "k": "id_edit_hq_type", "en": "HQ type: {}", "zh": "总部类型：{}", "text": "司令部类型：{}"}
+{"n": 10213, "k": "id_edit_hq_wrn_fp", "en": "HQ Force pool item incorrectly specified", "zh": "总部兵库物品描述错误", "text": "司令部预备兵力池条目设置有误"}
+{"n": 10215, "k": "id_edit_hq_wrn_names", "en": "HQ name_brief and and name_super_brief must be set", "zh": "必须设置总部name_brief和name_super_brief", "text": "必须设置司令部简称和极简名称"}
+{"n": 10220, "k": "id_edit_unit_entrenched", "en": "Entrenched: {}", "zh": "已掘壕：{}", "text": "已掘壕：{}"}
+{"n": 10221, "k": "id_edit_unit_level", "en": "Level: {}", "zh": "等级：{}", "text": "等级：{}"}
+{"n": 10222, "k": "id_edit_unit_defense", "en": "Defense: {}", "zh": "防御：{}", "text": "防御：{}"}
+{"n": 10225, "k": "id_edit_unit_xp", "en": "XP:", "zh": "经验值：", "text": "经验值："}
+{"n": 10226, "k": "id_edit_unit_hq", "en": "HQ: {}", "zh": "总部：{}", "text": "司令部：{}"}
+{"n": 10227, "k": "id_edit_unit_spec_0", "en": "Specialist 1: {}", "zh": "特种兵1：{}", "text": "配属分队1：{}"}
+{"n": 10228, "k": "id_edit_unit_spec_1", "en": "Specialist 2: {}", "zh": "特种兵2：{}", "text": "配属分队2：{}"}
+{"n": 10229, "k": "id_edit_unit_spec_2", "en": "Specialist 3: {}", "zh": "特种兵3：{}", "text": "配属分队3：{}"}
+{"n": 10232, "k": "id_edit_unit_wrn_name_brief", "en": "Unit name_brief must be set", "zh": "必须设置单位name_brief", "text": "必须设置单位简称"}
+{"n": 10233, "k": "id_edit_scenario_name", "en": "Scenario name:", "zh": "场景名称：", "text": "剧本名称："}
+{"n": 10236, "k": "id_edit_scenario_deployment_0", "en": "Phase 0 deployment", "zh": "0阶段部署", "text": "0阶段部署"}
+{"n": 10237, "k": "id_edit_scenario_deployment_1", "en": "Phase 1 deployment", "zh": "1阶段部署", "text": "1阶段部署"}

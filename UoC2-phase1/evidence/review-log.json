@@ -1,0 +1,502 @@
+[
+  {
+    "no": 1,
+    "id": "id_ui_scale_space",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 2,
+    "id": "id_wrn_corrupted_save",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 1,
+    "newlines": 1,
+    "format_ok": true
+  },
+  {
+    "no": 3,
+    "id": "id_overwrite_save",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 1,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 4,
+    "id": "id_hq_branch_activate",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 5,
+    "id": "id_hq_branch_active",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 6,
+    "id": "id_hq_branch_inactive",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 7,
+    "id": "id_hq_branch_engineering",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 8,
+    "id": "id_hq_branch_force_pool",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 9,
+    "id": "id_movement_upgrades_only",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 10,
+    "id": "id_this_hq_range_fixed",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 1,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 11,
+    "id": "id_range_upgrades_only",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 12,
+    "id": "id_this_hq_movement_fixed",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 1,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 13,
+    "id": "id_command_points_turn",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 1,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 14,
+    "id": "id_range_trucks",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 2,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 15,
+    "id": "id_hq_name_brief_STAVKA_Reserves",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 16,
+    "id": "id_hq_name_full_STAVKA_Reserves",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 17,
+    "id": "id_stavka_reserves",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 18,
+    "id": "id_hq_name_brief_Steppe_Front",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 19,
+    "id": "id_hq_name_full_SW_Front",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 20,
+    "id": "id_objective_name_brief_Destroy_SW_Front",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 21,
+    "id": "id_unit_name_brief_10_dot__Guards_Rifle_Corps",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 22,
+    "id": "id_unit_name_brief_10_dot__Guards_Tank_Corps",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 23,
+    "id": "id_objective_name_brief_106_dot__PzBde",
+    "source_checked": true,
+    "decision": "保留",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 24,
+    "id": "id_super_tooltip_gamebar_prestige",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 2,
+    "format_ok": true
+  },
+  {
+    "no": 25,
+    "id": "id_super_tooltip_difficulty_bullet_extra_prestige",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 1,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 26,
+    "id": "idp_super_tooltip_theater_uses_turn/default",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 1,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 27,
+    "id": "id_super_tooltip_hq_bar_deploy",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 1,
+    "format_ok": true
+  },
+  {
+    "no": 28,
+    "id": "id_super_tooltip_hq_bar_reorg",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 1,
+    "format_ok": true
+  },
+  {
+    "no": 29,
+    "id": "id_super_tooltip_sheet_items_loss_queue_post",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 1,
+    "format_ok": true
+  },
+  {
+    "no": 30,
+    "id": "id_super_tooltip_sheet_items_supply_2",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": false,
+    "fields": 0,
+    "newlines": 1,
+    "format_ok": true
+  },
+  {
+    "no": 31,
+    "id": "id_super_tooltip_sheet_items_supply_legend_supplied_hqs_bullet_2_3",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 32,
+    "id": "id_super_tooltip_sheet_items_att_loss_details",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 2,
+    "format_ok": true
+  },
+  {
+    "no": 33,
+    "id": "id_super_tooltip_gamebar_edit_supply",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 3,
+    "format_ok": true
+  },
+  {
+    "no": 34,
+    "id": "id_t_tutorial_5_turn_1_main_2_2",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 35,
+    "id": "id_t_tutorial_5_turn_2_main_1_1",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 36,
+    "id": "id_t_tutorial_5_turn_3_main_1",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 37,
+    "id": "id_t_tutorial_8_turn_1_main_1",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 38,
+    "id": "id_t_tutorial_8_turn_1_main_1_1",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 0,
+    "format_ok": true
+  },
+  {
+    "no": 39,
+    "id": "id_hq_army_text_moscow_8_1",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 4,
+    "format_ok": true
+  },
+  {
+    "no": 40,
+    "id": "id_hq_army_text_moscow_8_2",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 2,
+    "format_ok": true
+  },
+  {
+    "no": 41,
+    "id": "id_hq_army_text_blitzkrieg_14_1",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 4,
+    "format_ok": true
+  },
+  {
+    "no": 42,
+    "id": "id_hq_army_text_barbarossa_1_1",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 2,
+    "format_ok": true
+  },
+  {
+    "no": 43,
+    "id": "id_situation_s_3rd_rostov_c_stalingrad_p_base",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 5,
+    "format_ok": true
+  },
+  {
+    "no": 44,
+    "id": "id_situation_s_uranus_c_don_p_base",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 6,
+    "format_ok": true
+  },
+  {
+    "no": 45,
+    "id": "id_dispatch_s_epirus_offensive_c_desert_p_base",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 6,
+    "format_ok": true
+  },
+  {
+    "no": 46,
+    "id": "id_dispatch_s_aida_c_fox_p_base",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 5,
+    "format_ok": true
+  },
+  {
+    "no": 47,
+    "id": "id_situation_s_prokhorovka_c_kursk_p_base",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 6,
+    "format_ok": true
+  },
+  {
+    "no": 48,
+    "id": "id_dispatch_s_bagration_c_berlin_p_base",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 4,
+    "format_ok": true
+  },
+  {
+    "no": 49,
+    "id": "id_dispatch_s_losheim_gap_c_ardennes_p_base",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 6,
+    "format_ok": true
+  },
+  {
+    "no": 50,
+    "id": "id_designer_notes_s_wadi_akarit_c_west_p_base",
+    "source_checked": true,
+    "decision": "改译",
+    "revised_after_draft": true,
+    "fields": 0,
+    "newlines": 5,
+    "format_ok": true
+  }
+]

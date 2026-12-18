@@ -1,0 +1,100 @@
+{"n": 5021, "k": "id_ok", "en": "OK", "zh": "确定", "text": "确定"}
+{"n": 5026, "k": "id_open_save_dir", "en": "Open Saved Games Folder", "zh": "打开游戏存档文件夹", "text": "打开游戏存档文件夹"}
+{"n": 5027, "k": "id_open_manual_dir", "en": "Open Manuals Folder", "zh": "打开手册文件夹", "text": "打开手册文件夹"}
+{"n": 5045, "k": "id_subgroup_loc", "en": "LOCALIZATION (RIOTLOC)", "zh": "本地化（RIOTLOC）", "text": "本地化（RIOTLOC）"}
+{"n": 5047, "k": "id_subgroup_standalone_scenario", "en": "STANDALONE SCENARIO", "zh": "独立场景", "text": "独立关卡"}
+{"n": 5058, "k": "id_subgroup_edit_scenario", "en": "EDIT STANDALONE SCENARIO", "zh": "编辑独立场景", "text": "编辑独立剧本"}
+{"n": 5067, "k": "id_new_standalone", "en": "Standalone Scenario", "zh": "独立场景", "text": "独立剧本"}
+{"n": 5079, "k": "id_create_new_scenario", "en": "Create New Scenario", "zh": "建立新的场景", "text": "创建新剧本"}
+{"n": 5080, "k": "id_subtitle_standalone_scenario", "en": "STANDALONE SCENARIO", "zh": "独立场景", "text": "独立剧本"}
+{"n": 5082, "k": "id_new_scenario_name", "en": "Scenario Name (directory name):", "zh": "场景名称（路径名称）：", "text": "剧本名称（目录名称）："}
+{"n": 5083, "k": "id_new_scenario_UV", "en": "UV (comma separated):", "zh": "坐标（用逗号分隔）：", "text": "坐标（用逗号分隔）："}
+{"n": 5084, "k": "id_new_scenario_faction_1", "en": "Faction 1:", "zh": "阵营1：", "text": "阵营1："}
+{"n": 5085, "k": "id_new_scenario_faction_2", "en": "Faction 2:", "zh": "阵营2：", "text": "阵营2："}
+{"n": 5088, "k": "id_new_map_name", "en": "Map Name (directory name):", "zh": "地图名称（路径名称）：", "text": "地图名称（目录名称）："}
+{"n": 5096, "k": "id_controls2", "en": "Controls/2", "zh": "控制/2", "text": "控制/2"}
+{"n": 5102, "k": "id_fps_limit", "en": "Frame Rate limit:", "zh": "帧率限制：", "text": "帧率限制："}
+{"n": 5104, "k": "id_ignore_system_ui_scaling", "en": "Ignore System UI Scaling", "zh": "忽略系统用户界面缩放", "text": "忽略系统用户界面缩放"}
+{"n": 5109, "k": "id_resolution_space", "en": "Resolution:", "zh": "分辨率：", "text": "分辨率："}
+{"n": 5113, "k": "id_space_x_space", "en": "x", "zh": "x", "text": "x"}
+{"n": 5115, "k": "id_language_space", "en": "Language:", "zh": "语言：", "text": "语言："}
+{"n": 5123, "k": "id_allow_campaign_save_as", "en": "Allow 'Save As' in Campaigns", "zh": "允许在战役中使用“另存为”功能", "text": "允许在战役中使用“另存为”功能"}
+{"n": 5124, "k": "id_show_odds_on_combat_sheet", "en": "Show Odds on Combat Sheet", "zh": "在作战页上显示胜算", "text": "在作战页上显示胜算"}
+{"n": 5137, "k": "id_hotkeys_scenario_editor", "en": "SCENARIO EDITOR HOTKEYS", "zh": "场景编辑器热键", "text": "剧本编辑器快捷键"}
+{"n": 5148, "k": "id_hotkey_camera_ccw", "en": "Camera Rotate Right", "zh": "镜头右转", "text": "镜头右转"}
+{"n": 5160, "k": "id_hotkey_weather_view", "en": "Hold for Weather View", "zh": "按住显示气候视图", "text": "按住显示天气视图"}
+{"n": 5161, "k": "id_hotkey_orient_camera_north", "en": "Orient Camera North", "zh": "镜头向北", "text": "镜头向北"}
+{"n": 5164, "k": "id_hotkey_toggle_unit_hq", "en": "Switch Unit/HQ", "zh": "切换单位/总部", "text": "切换单位/司令部"}
+{"n": 5166, "k": "id_hotkey_add_supply_hub", "en": "Add supply hub truck", "zh": "添加补给中枢的卡车", "text": "为补给枢纽添加卡车"}
+{"n": 5167, "k": "id_hotkey_remove_supply_hub", "en": "Remove supply hub truck", "zh": "移除补给中枢的卡车", "text": "移除补给枢纽的卡车"}
+{"n": 5176, "k": "id_hotkey_edit_current_env", "en": "Edit Current Environment", "zh": "编辑当前环境", "text": "编辑当前环境"}
+{"n": 5177, "k": "id_hotkey_propagate_variants", "en": "Propagate Variants", "zh": "应用至全部变量", "text": "传播变体"}
+{"n": 5181, "k": "id_controller_enabled", "en": "Enable Controller Input", "zh": "启用手柄输入", "text": "启用手柄输入"}
+{"n": 5185, "k": "id_mouse_accel_time", "en": "Mouse Acceleration Time", "zh": "鼠标加速时间", "text": "鼠标加速时间"}
+{"n": 5186, "k": "id_trigger_press_threshold", "en": "Trigger Press Threshold", "zh": "扳机按下临界值", "text": "扳机按下临界值"}
+{"n": 5187, "k": "id_trigger_release_threshold", "en": "Trigger Release Threshold", "zh": "扳机松开临界值", "text": "扳机松开临界值"}
+{"n": 5188, "k": "id_video_preset_space", "en": "Video Quality Preset:", "zh": "画质预设：", "text": "画质预设："}
+{"n": 5196, "k": "id_colorblind_correction_space", "en": "Colorblind Correction:", "zh": "色盲矫正：", "text": "色盲矫正："}
+{"n": 5201, "k": "id_smoothing_space", "en": "Smoothing:", "zh": "平滑：", "text": "平滑："}
+{"n": 5204, "k": "id_ssaa2", "en": "2xSSAA", "zh": "2xSSAA", "text": "2xSSAA"}
+{"n": 5205, "k": "id_ssaa4", "en": "4xSSAA", "zh": "4xSSAA", "text": "4xSSAA"}
+{"n": 5206, "k": "id_texture_quality_space", "en": "Texture Quality:", "zh": "纹理质量：", "text": "纹理质量："}
+{"n": 5207, "k": "id_anisotropic_filtering_space", "en": "Anisotropic Filtering:", "zh": "各向异性过滤：", "text": "各向异性过滤："}
+{"n": 5208, "k": "id_terrain_quality_space", "en": "Terrain Quality:", "zh": "地形质量：", "text": "地形质量："}
+{"n": 5209, "k": "id_shadow_quality_space", "en": "Shadow Quality:", "zh": "阴影质量：", "text": "阴影质量："}
+{"n": 5218, "k": "id_campaign_prestige", "en": "Prestige:", "zh": "声望：", "text": "声望："}
+{"n": 5219, "k": "id_score", "en": "Score:", "zh": "分数：", "text": "分数："}
+{"n": 5231, "k": "id_dialog_save_as", "en": "Save as:", "zh": "另存为：", "text": "另存为："}
+{"n": 5236, "k": "id_loading", "en": "Loading, please wait...", "zh": "正在加载，请稍候…", "text": "正在加载，请稍候…"}
+{"n": 5240, "k": "id_save_changes", "en": "Save changes before exiting?", "zh": "退出前是否保存更改？", "text": "退出前是否保存更改？"}
+{"n": 5242, "k": "id_end_game", "en": "End game?", "zh": "结束游戏？", "text": "结束游戏？"}
+{"n": 5259, "k": "id_primaries_not_taken", "en": "Primary Objectives Not Taken", "zh": "未完成的首要目标", "text": "未达成的主要目标"}
+{"n": 5264, "k": "id_supply_colon", "en": "Supply:", "zh": "补给：", "text": "补给："}
+{"n": 5265, "k": "id_prisoners_colon", "en": "Prisoners:", "zh": "战俘数：", "text": "战俘数："}
+{"n": 5266, "k": "id_enemy_kia_colon", "en": "Enemy KIA:", "zh": "阵亡敌军数：", "text": "阵亡敌军数："}
+{"n": 5267, "k": "id_parentheses_units", "en": "(units)", "zh": "（单位）", "text": "（单位）"}
+{"n": 5268, "k": "id_congrats", "en": "Congratulations!", "zh": "恭喜！", "text": "恭喜！"}
+{"n": 5280, "k": "id_dont_show_tips_on_startup", "en": "Don't Show Tips on Startup", "zh": "不要在开始时显示小贴士", "text": "不要在开始时显示小贴士"}
+{"n": 5287, "k": "id_game_hq_upgrade_desc_cp_upgrade", "en": "+1 CP", "zh": "命令点数+1", "text": "指挥点+1"}
+{"n": 5294, "k": "id_scenario_length", "en": "Scenario Length:", "zh": "场景时长：", "text": "关卡时长："}
+{"n": 5319, "k": "id_decisive_victory_colon", "en": "Decisive Victory:", "zh": "决定性胜利：", "text": "决定性胜利："}
+{"n": 5320, "k": "id_brilliant_victory_colon", "en": "Brilliant Victory:", "zh": "辉煌胜利：", "text": "辉煌胜利："}
+{"n": 5337, "k": "id_adjustment_goodie_reason_easy", "en": "scenario restarted on easy", "zh": "以简单难度重新开始场景", "text": "以简单难度重新开始关卡"}
+{"n": 5338, "k": "id_adjustment_goodie_reason_normal", "en": "scenario restarted on normal", "zh": "以普通难度重新开始场景", "text": "以普通难度重新开始关卡"}
+{"n": 5342, "k": "id_credits_game_design", "en": "Game Design and Programming", "zh": "游戏设计和程序设计", "text": "游戏设计和程序设计"}
+{"n": 5345, "k": "id_credits_scenario_design", "en": "Scenario and Game Design", "zh": "场景和游戏设计", "text": "关卡与游戏设计"}
+{"n": 5346, "k": "id_credits_engine_programming", "en": "Engine and Graphics Programming", "zh": "引擎和图形编程", "text": "引擎和图形编程"}
+{"n": 5347, "k": "id_credits_models_3d", "en": "3D and Character Modeling", "zh": "3D和角色建模", "text": "3D和角色建模"}
+{"n": 5351, "k": "id_credits_additional_programming", "en": "Additional Programming", "zh": "其他程序设计", "text": "其他程序设计"}
+{"n": 5352, "k": "id_credits_it_systems", "en": "IT and System Administration", "zh": "IT和系统管理", "text": "IT和系统管理"}
+{"n": 5353, "k": "id_credits_additional_research", "en": "Additional Research and Design", "zh": "其他调研和设计", "text": "其他调研和设计"}
+{"n": 5354, "k": "id_credits_russian_coord", "en": "Russian, Coordinator", "zh": "俄语兼协调员", "text": "俄语兼协调员"}
+{"n": 9718, "k": "id_press_play", "en": "Press PLAY to Continue", "zh": "按“开始游戏”继续", "text": "按播放继续"}
+{"n": 9724, "k": "id_save_as", "en": "Save as...", "zh": "另存为…", "text": "另存为…"}
+{"n": 9745, "k": "id_campaign_map", "en": "Campaign Map...", "zh": "战役地图…", "text": "战役地图…"}
+{"n": 9746, "k": "id_main_menu_game_menu", "en": "Main Menu...", "zh": "主菜单…", "text": "主菜单…"}
+{"n": 9753, "k": "id_enroute_units_and_hqs_available", "en": "Units and HQs available", "zh": "单位和总部可用", "text": "单位和司令部可用"}
+{"n": 9775, "k": "id_entrenchment_view_level_1", "en": "Show Entrenchable Units", "zh": "显示可掘壕单位", "text": "显示可掘壕单位"}
+{"n": 9816, "k": "id_on_map_forces", "en": "ON-MAP FORCES", "zh": "地图上的兵力", "text": "地图上的兵力"}
+{"n": 9817, "k": "id_click_to_reorg_from_map", "en": "click to reorg from map", "zh": "单击从地图重组", "text": "点击整编地图上的兵力"}
+{"n": 9818, "k": "id_transferable", "en": "transferable", "zh": "可转移", "text": "可转移"}
+{"n": 9819, "k": "id_click_to_transfer", "en": "click to show transfers", "zh": "单击显示转移数", "text": "单击显示转移数"}
+{"n": 9820, "k": "id_click_security_unit", "en": "click to deploy security unit", "zh": "单击部署警卫队", "text": "单击部署警卫队"}
+{"n": 9829, "k": "id_no_enemy_units_to_locate", "en": "no new intel", "zh": "无新情报", "text": "无新情报"}
+{"n": 9834, "k": "id_para_unit_was_kia", "en": "Para unit destroyed", "zh": "空降单位已被摧毁", "text": "空降单位已被摧毁"}
+{"n": 9835, "k": "id_naval_unit_was_kia", "en": "Naval unit destroyed", "zh": "海军单位已被摧毁", "text": "海军单位已被摧毁"}
+{"n": 9836, "k": "id_para_unit_was_kia_card", "en": "Para unit destroyed (card lost)", "zh": "空降单位已被摧毁（卡牌丢失）", "text": "空降单位已被摧毁（卡牌丢失）"}
+{"n": 9839, "k": "id_equipment_type_infantry", "en": "infantry", "zh": "步兵", "text": "步兵"}
+{"n": 9840, "k": "id_equipment_type_armor", "en": "armor", "zh": "装甲兵", "text": "装甲兵"}
+{"n": 9854, "k": "id_deployment_phase", "en": "Battle Preparation", "zh": "战斗准备", "text": "战斗准备"}
+{"n": 9867, "k": "id_sheet_experience", "en": "Experience:", "zh": "经验：", "text": "经验："}
+{"n": 9873, "k": "id_sheet_xp_green", "en": "green", "zh": "新兵", "text": "新兵"}
+{"n": 9874, "k": "id_sheet_xp_regular", "en": " - regular", "zh": "- 普通兵", "text": "- 普通兵"}
+{"n": 9875, "k": "id_sheet_xp_veteran", "en": "veteran", "zh": "老兵", "text": "老兵"}
+{"n": 9876, "k": "id_sheet_xp_elite", "en": "elite", "zh": "精英", "text": "精英"}
+{"n": 9877, "k": "id_sheet_movement_infantry", "en": "infantry", "zh": "步兵", "text": "步兵"}
+{"n": 9878, "k": "id_sheet_movement_mobile", "en": "mobile", "zh": "机动兵", "text": "机动兵"}
+{"n": 9880, "k": "id_sheet_movement_ski", "en": "ski", "zh": "雪地兵", "text": "雪地兵"}
+{"n": 9881, "k": "id_sheet_movement_mountain", "en": "mountain", "zh": "山地兵", "text": "山地兵"}
+{"n": 9882, "k": "id_sheet_movement_fully_tracked", "en": "fully tracked", "zh": "全履带", "text": "全履带"}
+{"n": 9883, "k": "id_sheet_trench", "en": "trench", "zh": "壕沟", "text": "壕沟"}

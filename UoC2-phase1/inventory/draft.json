@@ -1,0 +1,302 @@
+[
+  {
+    "no": 1,
+    "id": "id_ui_scale_space",
+    "translation": "界面缩放：",
+    "reason": "缩短界面标签，保留缩放含义。"
+  },
+  {
+    "no": 2,
+    "id": "id_wrn_corrupted_save",
+    "translation": "以下游戏存档已损坏，无法加载：{}。\n",
+    "reason": "保留占位符并补回原文末尾换行。"
+  },
+  {
+    "no": 3,
+    "id": "id_overwrite_save",
+    "translation": "存档“{}”已存在。点击“确定”覆盖该存档并开始新游戏。",
+    "reason": "明确覆盖的对象，保留确认操作和变量。"
+  },
+  {
+    "no": 4,
+    "id": "id_hq_branch_activate",
+    "translation": "启用",
+    "reason": "采用分支操作术语“启用”。"
+  },
+  {
+    "no": 5,
+    "id": "id_hq_branch_active",
+    "translation": "已启用",
+    "reason": "以“已启用”表达分支状态。"
+  },
+  {
+    "no": 6,
+    "id": "id_hq_branch_inactive",
+    "translation": "未启用",
+    "reason": "以“未启用”表达分支状态。"
+  },
+  {
+    "no": 7,
+    "id": "id_hq_branch_engineering",
+    "translation": "工兵",
+    "reason": "按司令部分支语境采用“工兵”。"
+  },
+  {
+    "no": 8,
+    "id": "id_hq_branch_force_pool",
+    "translation": "预备兵力池",
+    "reason": "采用预备兵力池，避免“兵库”含义不明。"
+  },
+  {
+    "no": 9,
+    "id": "id_movement_upgrades_only",
+    "translation": "仅可升级移动力！",
+    "reason": "明确只允许升级移动力。"
+  },
+  {
+    "no": 10,
+    "id": "id_this_hq_range_fixed",
+    "translation": "该司令部的指挥范围固定为 {} 移动力",
+    "reason": "区分司令部指挥范围和单位移动力，并保留变量。"
+  },
+  {
+    "no": 11,
+    "id": "id_range_upgrades_only",
+    "translation": "仅可升级指挥范围！",
+    "reason": "明确范围指司令部指挥范围。"
+  },
+  {
+    "no": 12,
+    "id": "id_this_hq_movement_fixed",
+    "translation": "该司令部的移动力固定为每回合 {} 点",
+    "reason": "保留每回合条件，明确固定的是移动力。"
+  },
+  {
+    "no": 13,
+    "id": "id_command_points_turn",
+    "translation": "每回合 {} 指挥点",
+    "reason": "统一指挥点术语与回合单位。"
+  },
+  {
+    "no": 14,
+    "id": "id_range_trucks",
+    "translation": "范围：{} 移动力（{} 辆卡车）",
+    "reason": "保留范围、移动力和卡车数量两个变量。"
+  },
+  {
+    "no": 15,
+    "id": "id_hq_name_brief_STAVKA_Reserves",
+    "translation": "统帅部预备队",
+    "reason": "短名称采用约定简称，减轻截断风险。"
+  },
+  {
+    "no": 16,
+    "id": "id_hq_name_full_STAVKA_Reserves",
+    "translation": "苏军最高统帅部预备队",
+    "reason": "长名称写明苏军最高统帅部。"
+  },
+  {
+    "no": 17,
+    "id": "id_stavka_reserves",
+    "translation": "统帅部预备队",
+    "reason": "界面标签采用约定简称。"
+  },
+  {
+    "no": 18,
+    "id": "id_hq_name_brief_Steppe_Front",
+    "translation": "草原方面军",
+    "reason": "采用草原方面军名称，去掉原文没有的“南部”。"
+  },
+  {
+    "no": 19,
+    "id": "id_hq_name_full_SW_Front",
+    "translation": "西南方面军",
+    "reason": "SW 为西南，修正原译方向。"
+  },
+  {
+    "no": 20,
+    "id": "id_objective_name_brief_Destroy_SW_Front",
+    "translation": "歼灭西南方面军",
+    "reason": "SW 指西南方面军，修正“瑞士前线”。"
+  },
+  {
+    "no": 21,
+    "id": "id_unit_name_brief_10_dot__Guards_Rifle_Corps",
+    "translation": "近卫第10步兵军",
+    "reason": "按苏军编制将 Guards Rifle Corps 译为近卫步兵军。"
+  },
+  {
+    "no": 22,
+    "id": "id_unit_name_brief_10_dot__Guards_Tank_Corps",
+    "translation": "近卫第10坦克军",
+    "reason": "按苏军编制将 Tank Corps 译为坦克军。"
+  },
+  {
+    "no": 23,
+    "id": "id_objective_name_brief_106_dot__PzBde",
+    "translation": "第106装甲旅",
+    "reason": "原译准确对应装甲旅及番号，保留。"
+  },
+  {
+    "no": 24,
+    "id": "id_super_tooltip_gamebar_prestige",
+    "translation": "声望是游戏中的货币，用于购买增援、卡牌\n和司令部升级。\n",
+    "reason": "保留货币用途与原文两行及结尾换行。"
+  },
+  {
+    "no": 25,
+    "id": "id_super_tooltip_difficulty_bullet_extra_prestige",
+    "translation": " • 战役会议额外声望：+{}",
+    "reason": "保留项目符号、前导空格和变量，统一战役会议术语。"
+  },
+  {
+    "no": 26,
+    "id": "idp_super_tooltip_theater_uses_turn",
+    "translation": "战区支援：本回合还可使用 {} 次",
+    "reason": "保留本回合限制和剩余使用次数。"
+  },
+  {
+    "no": 27,
+    "id": "id_super_tooltip_hq_bar_deploy",
+    "translation": "从司令部预备兵力池向下属单位配发一个兵力点或配属分队。\n",
+    "reason": "准确表达从司令部兵力池向下属单位配发。"
+  },
+  {
+    "no": 28,
+    "id": "id_super_tooltip_hq_bar_reorg",
+    "translation": "将下属单位中一个未受压制的兵力点或配属分队整编回司令部预备兵力池。\n",
+    "reason": "区分兵力点状态与司令部分支状态，并保留整编方向。"
+  },
+  {
+    "no": 29,
+    "id": "id_super_tooltip_sheet_items_loss_queue_post",
+    "translation": "受压制的兵力点始终位于右侧（战斗中最后承受损失）。\n",
+    "reason": "保留位置与最后承受损失的条件。"
+  },
+  {
+    "no": 30,
+    "id": "id_super_tooltip_sheet_items_supply_2",
+    "translation": "回合开始时，受压制的兵力点不会恢复。\n",
+    "reason": "保留回合开始时不会恢复的条件。"
+  },
+  {
+    "no": 31,
+    "id": "id_super_tooltip_sheet_items_supply_legend_supplied_hqs_bullet_2_3",
+    "translation": "• 3 回合：所有指挥点受到压制，预备兵力池中的所有兵力点变为失散官兵",
+    "reason": "保留持续三回合、压制与转为失散官兵的后果。"
+  },
+  {
+    "no": 32,
+    "id": "id_super_tooltip_sheet_items_att_loss_details",
+    "translation": "损失的兵力点要么阵亡，要么变为失散官兵。\n配属分队也一样。\n",
+    "reason": "保留阵亡或失散两种结果及配属分队同理。"
+  },
+  {
+    "no": 33,
+    "id": "id_super_tooltip_gamebar_edit_supply",
+    "translation": "选择补给枢纽，用鼠标滚轮调整其范围\n（卡车数量）。按 ENTER 或点击“接受”确认；\n按 ESC 或点击“取消”取消。\n",
+    "reason": "纠正原译右键确认，保留 ENTER、ESC 和按钮操作。"
+  },
+  {
+    "no": 34,
+    "id": "id_t_tutorial_5_turn_1_main_2_2",
+    "translation": "看看右侧的目标列表。本关有一个主要目标和两个额外目标。",
+    "reason": "统一关卡及主要、额外目标术语。"
+  },
+  {
+    "no": 35,
+    "id": "id_t_tutorial_5_turn_2_main_1_1",
+    "translation": "这六个黄点称为“兵力点”，表示单位的人员和装备实力。",
+    "reason": "解释兵力点代表人员和装备实力。"
+  },
+  {
+    "no": 36,
+    "id": "id_t_tutorial_5_turn_3_main_1",
+    "translation": "本关最多持续 5 回合；如果已夺取所有主要目标，且没有剩余的额外目标，也可以提前结束。",
+    "reason": "保留主要目标完成且无剩余额外目标的双重条件。"
+  },
+  {
+    "no": 37,
+    "id": "id_t_tutorial_8_turn_1_main_1",
+    "translation": "先来热热身：看看美军第27步兵师上的彩色图标。这叫作配属兵力点。",
+    "reason": "介绍配属兵力点，保留美军单位番号。"
+  },
+  {
+    "no": 38,
+    "id": "id_t_tutorial_8_turn_1_main_1_1",
+    "translation": "它代表配属给师级编队的一支规模较小的部队。盟军单位最多可拥有 3 个配属兵力点。",
+    "reason": "修正小规模单位误译为数量少的单位。"
+  },
+  {
+    "no": 39,
+    "id": "id_hq_army_text_moscow_8_1",
+    "translation": "莫斯科本身的防御由西方面军负责，战争爆发以来，这支方面军实际上已经\n重建过三次。其他方面军寻求突破时，\n西方面军必须像砖墙一样坚守，再像大锤一样反击。集中的\n炮兵和源源不断的预备队将取代精巧的战术。\n",
+    "reason": "保留砖墙与大锤的比喻，删除原译添加的贬义。"
+  },
+  {
+    "no": 40,
+    "id": "id_hq_army_text_moscow_8_2",
+    "translation": "西方面军由格奥尔吉·朱可夫将军指挥。他是斯大林的首席战略家，也是苏联\n最精明的军事统帅。他或许是唯一能对斯大林说实话又不丢掉性命的人。\n",
+    "reason": "保留朱可夫身份与对斯大林说实话的反讽。"
+  },
+  {
+    "no": 41,
+    "id": "id_hq_army_text_blitzkrieg_14_1",
+    "translation": "德国陆军最高统帅部（OKH）是德国陆军的最高指挥机关。\n在这一时期，德国国防军将展开军事史上最大胆的\n一些行动，仅用两年便征服欧洲大陆的\n大部分地区。\n",
+    "reason": "区分指挥机关与个人统帅，保留两年和地域范围。"
+  },
+  {
+    "no": 42,
+    "id": "id_hq_army_text_barbarossa_1_1",
+    "translation": "威廉·里特·冯·勒布将军将指挥巴巴罗萨行动北路部队，\n目标是“解放”波罗的海诸国并夺取列宁格勒。\n",
+    "reason": "保留“解放”的反讽引号和北路行动目标。"
+  },
+  {
+    "no": 43,
+    "id": "id_situation_s_3rd_rostov_c_stalingrad_p_base",
+    "translation": "冬季风暴行动救出了第6集团军……的一部分。但苏军仍突破了\n顿河上的轴心国阵地，最远推进至罗斯托夫。为夺回主动权，\n德国最高统帅部下令反攻，目标是消灭红军的突击部队，\n随后将前线推回顿河。双方都将把一切可用力量投入此战，\n因为战役的最终结果仍悬而未决。\n",
+    "reason": "保留第6集团军只获部分解救的停顿及反攻目标。"
+  },
+  {
+    "no": 44,
+    "id": "id_situation_s_uranus_c_don_p_base",
+    "translation": "天王星行动的最终目标是包围斯大林格勒的德军，\n它注定成为历史上的决定性时刻。红军将打击这座城市两侧\n轴心国部队的侧翼。守卫侧翼的罗马尼亚军队长期缺乏有效的\n反坦克武器。苏军竭力掩盖兵力集结，但\n敌军装甲师的主力已深陷斯大林格勒废墟中的激战，\n无论如何都无法作出反应。\n",
+    "reason": "保留罗马尼亚侧翼弱点与敌军装甲师无法反应的因果。"
+  },
+  {
+    "no": 45,
+    "id": "id_dispatch_s_epirus_offensive_c_desert_p_base",
+    "translation": "我们已将意大利入侵者打得节节败退——现在发动反攻，给他们的傲慢以惩戒。\n你的主要目标是将敌人逐出伊庇鲁斯。如有机会，\n你还获准进军阿尔巴尼亚。注意，意军正向该地区紧急调遣\n大量增援，时间至关重要。最后，记住我军不适合进行过多\n正面血战：务必善用司令部行动！注意：希腊皇家第3军\n的预备兵力池中有炮兵可供调遣。\n",
+    "reason": "保留反攻、授权进军、时限和司令部行动建议。"
+  },
+  {
+    "no": 46,
+    "id": "id_dispatch_s_aida_c_fox_p_base",
+    "translation": "你的命令是追击溃逃之敌，不给他们喘息整顿的\n机会。不过，坦率地说，你的部队有些混乱，部分部队不得不\n留在托布鲁克执行警戒和补充。但即便如此，仓促推进\n也比再次面对准备充分的坚固防线要好。我们只能\n边打边想办法。\n",
+    "reason": "保留兵力混乱、留守及边推进边应变的语气。"
+  },
+  {
+    "no": 47,
+    "id": "id_situation_s_prokhorovka_c_kursk_p_base",
+    "translation": "尽管沃罗涅日方面军和草原方面军的指挥官对最高统帅部采取的\n战略防御方针心存疑虑，他们仍在过去几个月里卓有成效地\n加强了库尔斯克突出部南翼的防御。他们有时间构筑一条\n先进的防线，其中布满雷区，集中了反坦克武器，\n炮兵补给也很充足。但防守方的难题依旧存在：你永远不知道\n敌人会在哪里发起攻击。\n",
+    "reason": "保留指挥官疑虑、防御准备及防守方难题。"
+  },
+  {
+    "no": 48,
+    "id": "id_dispatch_s_bagration_c_berlin_p_base",
+    "translation": "我们知道敌人没有预料到这里会遭到进攻，只以一个实力薄弱的坦克师作为机动预备队。\n至少在初期，我们应该也拥有制空权。利用这些优势，在各个\n地段迅速突破，包围维捷布斯克、莫吉廖夫和博布鲁伊斯克附近的敌军，随后\n向最终目标明斯克推进。\n",
+    "reason": "保留敌军预备队、初期制空权与包围后推进的次序。"
+  },
+  {
+    "no": 49,
+    "id": "id_dispatch_s_losheim_gap_c_ardennes_p_base",
+    "translation": "你的命令很简单：突破敌军防线，不停向西推进！我们已取得完全的\n突然性：你的部队只会遭遇团级抵抗，\n敌方空军也因天气无法起飞。但要注意：我方补给状况极差，\n战场更是泥泞河流和冰封森林组成的迷宫。善用党卫军第1装甲师的\n四个战斗群，避免在交通瓶颈处受阻。\n注意，抵达韦尔博蒙几乎不可能。\n",
+    "reason": "保留奇袭、天气、补给、四个战斗群及目标难度。"
+  },
+  {
+    "no": 50,
+    "id": "id_designer_notes_s_wadi_akarit_c_west_p_base",
+    "translation": "历史上，美军第2军和\n英军第1集团军未能切断轴心国部队向\n突尼斯桥头堡的退路。但撤退仍使德意军队\n付出了沉重代价。在空中和海上，局势已决定性地转向\n有利于盟军。突尼斯的轴心国部队败局已定。\n",
+    "reason": "按美军编制译军，保留撤退损失与海空态势。"
+  }
+]

@@ -1,0 +1,48 @@
+{"n": 9190, "k": "id_super_tooltip_campaign_hq_upgrade_intel_level_1_label", "en": "2-hex visibility into Fog of War at start turn. 3 prisoners\nneeded to reveal intel markers.\n", "zh": "回合开始时获得2格战争迷雾中的视野。要揭示情报标记需要3名战俘。", "text": "回合开始时看清战争迷雾内 2 格范围。\n需要 3 名战俘才能揭示情报标记。\n"}
+{"n": 9191, "k": "id_super_tooltip_campaign_hq_upgrade_intel_level_2_label", "en": "1-hex reveal of intel markers at start turn. 2 prisoners\nneeded to expand intel markers.\n", "zh": "回合开始时揭示1格情报标记。要扩展情报标记需要2名战俘。", "text": "回合开始时揭示 1 格范围内的情报标记。\n需要 2 名战俘才能扩展情报标记。\n"}
+{"n": 9192, "k": "id_super_tooltip_campaign_hq_upgrade_intel_level_3_label", "en": "Reveal enemy defense markers at start turn.\nIntel markers expanded for each prisoner taken.\n", "zh": "回合开始时揭示敌方防御标记。每虏获一名战俘都可以扩展情报标记。", "text": "回合开始时揭示敌方防御标记。\n每俘获一名战俘就扩展情报标记。\n"}
+{"n": 9194, "k": "id_super_tooltip_campaign_hq_upgrade_buy", "en": "Spend prestige to upgrade the HQ to highlighted level. Upgrades\nare persistent for the remainder of the campaign.\n", "zh": "花费声望升级总部至高亮显示的等级。升级的效果会一直持续到战役结束。", "text": "花费声望将司令部升级到高亮等级。\n升级在本战役剩余时间内持续有效。\n"}
+{"n": 9195, "k": "id_super_tooltip_campaign_hq_upgrade_truck", "en": "HQ range is equal to the number of MPs shown on trucks. For movement,\nthere's +3MPs extra if it's an uninterrupted rail move.\n", "zh": "卡车上显示的移动点数相当于总部的范围。如果是在未受干扰的铁路上移动，则可额外获得3点移动点数。", "text": "指挥范围等于卡车上显示的移动力。\n连续铁路移动时额外获得 3 点移动力。\n"}
+{"n": 9196, "k": "id_super_tooltip_campaign_hq_upgrade_truck_fixed_range", "en": "HQ movement is equal to the number of MPs shown on trucks.\n", "zh": "卡车上显示的移动点数等同于总部的移动。", "text": "司令部移动力等于卡车上显示的移动力。\n"}
+{"n": 9197, "k": "id_super_tooltip_campaign_hq_upgrade_truck_fixed_range_details", "en": "For uninterrupted moves along rail, there is +3MPs extra\non top of this value.\n", "zh": "如果是在未受干扰的铁路上移动，则会在该数值上方显示额外获得3点移动点数。", "text": "连续铁路移动时，\n在此数值基础上额外获得 3 点移动力。\n"}
+{"n": 9198, "k": "id_super_tooltip_campaign_hq_upgrade_truck_fixed_range_post", "en": "HQ range is fixed and cannot be upgraded.\n", "zh": "总部范围是固定的，无法进行升级。", "text": "司令部指挥范围固定，无法升级。\n"}
+{"n": 9199, "k": "id_super_tooltip_campaign_hq_upgrade_truck_fixed_movement", "en": "HQ range is equal to the number of MPs shown on trucks.\n", "zh": "卡车上显示的移动点数等同于总部的范围。", "text": "司令部指挥范围等于卡车上显示的移动力。\n"}
+{"n": 9200, "k": "id_super_tooltip_campaign_hq_upgrade_truck_fixed_movement_details", "en": "HQ movement is fixed and cannot be upgraded.\n", "zh": "总部移动是固定的，无法进行升级。", "text": "司令部移动力固定，无法升级。\n"}
+{"n": 9201, "k": "id_super_tooltip_campaign_hq_upgrade_truck_fixed_movement_post", "en": "For uninterrupted moves along rail, there is +3MPs extra\non top of the fixed movement value.\n", "zh": "如果是在未受干扰的铁路上移动，则会在固定的移动数值上方显示额外获得3点移动点数。", "text": "连续铁路移动时，\n在固定移动力基础上额外获得 3 点移动力。\n"}
+{"n": 9202, "k": "id_super_tooltip_options_general_vsync", "en": "Synchronize the frame rate of the game with the monitor refresh rate.\n", "zh": "同步游戏帧率和显示器刷新率。", "text": "将游戏帧率与显示器刷新率同步。\n"}
+{"n": 9203, "k": "id_super_tooltip_options_general_fps_limit", "en": "Limit the frame rate of the game (only works with VSync disabled).\n", "zh": "限制游戏帧率（仅可于禁用垂直同步时使用）。", "text": "限制游戏帧率（仅在垂直同步关闭时有效）。\n"}
+{"n": 9204, "k": "id_super_tooltip_options_general_ignore_system_ui_scaling", "en": "Ignore \"Make everything bigger\" Windows setting.\n\"Make fonts bigger\" is always ignored.\n", "zh": "忽略“让一切变大”窗口设置。始终忽略“让字体变大”。", "text": "忽略 Windows 的“放大所有内容”\n设置。始终忽略“放大字体”设置。\n"}
+{"n": 9205, "k": "id_super_tooltip_options_general_ui_scale_menu", "en": "Set UI scale independently of Windows settings.\n", "zh": "独立设置窗口设置中的用户界面比例", "text": "独立于 Windows 设置调整界面缩放。\n"}
+{"n": 9206, "k": "id_super_tooltip_spec_flags_at_bullet_1", "en": "Anti-tank:", "zh": "反坦克炮：", "text": "反坦克炮："}
+{"n": 9207, "k": "id_super_tooltip_spec_flags_at_bullet_2", "en": " • armor shift applies only when countering enemy armor", "zh": "• 只有在对付敌人装甲时装甲偏移才会生效", "text": " • 装甲偏移仅在对抗敌方装甲时生效"}
+{"n": 9208, "k": "id_super_tooltip_spec_flags_engineers_bullet_1", "en": "Engineers:", "zh": "工程兵：", "text": "工兵："}
+{"n": 9209, "k": "id_super_tooltip_spec_flags_engineers_bullet_2", "en": " • negate (+1) entrenchment shift", "zh": "• 无效化（+1）防御工事偏移", "text": " • 抵消堑壕偏移（+1）"}
+{"n": 9210, "k": "id_super_tooltip_spec_flags_engineers_bullet_3", "en": " • negate (+2) river/beach shift", "zh": "• 无效化（+2）河流/海滩偏移", "text": " • 抵消河流／海滩偏移（+2）"}
+{"n": 9212, "k": "id_super_tooltip_spec_flags_recon_bullet_1", "en": "Reconnaissance:", "zh": "侦察：", "text": "侦察："}
+{"n": 9213, "k": "id_super_tooltip_spec_flags_recon_bullet_2", "en": " • when unit moves, take ownership of hexes adjacent to the route", "zh": "• 单位移动时会沿途占领相邻的网格。", "text": " • 单位移动时取得路线相邻格子的控制权"}
+{"n": 9214, "k": "id_super_tooltip_spec_flags_recon_bullet_3", "en": " • never enter unknown ZoC: stop and place intel marker instead", "zh": "• 不会进入未知的控制区：而是会停下并放置情报标记", "text": " • 不会进入未知控制区，而是停下并放置情报标记"}
+{"n": 9215, "k": "id_super_tooltip_spec_flags_recon_bullet_4", "en": " • enables recon in force for infantry units, see manual sec. 3.6", "zh": "• 关于如何让步兵单位进行武力侦察，见手册3.6节", "text": " • 使步兵单位能够实施武装侦察，见手册第 3.6 节"}
+{"n": 9216, "k": "id_super_tooltip_spec_flags_special_bullet_1", "en": "Special Forces.", "zh": "特种部队。", "text": "特种部队。"}
+{"n": 9217, "k": "id_super_tooltip_spec_flags_arty_bullet_1", "en": "Artillery.", "zh": "火炮。", "text": "炮兵。"}
+{"n": 9218, "k": "id_super_tooltip_spec_flags_lci_bullet_1", "en": "Amphibious:", "zh": "两栖：", "text": "两栖："}
+{"n": 9219, "k": "id_super_tooltip_spec_flags_lci_bullet_2", "en": " • not suppressed on naval landings and major river crossings", "zh": "• 在炮舰着陆和渡过主河道时不会被压制", "text": " • 海上登陆和渡过大河时不受压制"}
+{"n": 9220, "k": "id_super_tooltip_spec_flags_lci_special_bullet_1", "en": "Amphibious Special Forces:", "zh": "两栖特种部队：", "text": "两栖特种部队："}
+{"n": 9221, "k": "id_super_tooltip_spec_flags_lci_special_bullet_2", "en": " • negate (+2) river/beach shift", "zh": "• 无效化（+2）河流/海滩偏移", "text": " • 抵消河流／海滩偏移（+2）"}
+{"n": 9222, "k": "id_super_tooltip_spec_flags_lci_special_bullet_3", "en": " • not suppressed on naval landings and major river crossings", "zh": "• 在炮舰着陆和渡过主河道时不会被压制", "text": " • 海上登陆和渡过大河时不受压制"}
+{"n": 9223, "k": "id_super_tooltip_spec_flags_lci_engineers_bullet_1", "en": "Amphibious Engineers:", "zh": "两栖工程兵：", "text": "两栖工兵："}
+{"n": 9224, "k": "id_super_tooltip_spec_flags_lci_engineers_bullet_2", "en": " • negate (+1) entrenchment shift", "zh": "• 无效化（+1）防御工事偏移", "text": " • 抵消堑壕偏移（+1）"}
+{"n": 9225, "k": "id_super_tooltip_spec_flags_lci_engineers_bullet_3", "en": " • negate (+2) river/beach shift", "zh": "• 无效化（+2）河流/海滩偏移", "text": " • 抵消河流／海滩偏移（+2）"}
+{"n": 9226, "k": "id_super_tooltip_spec_flags_lci_engineers_bullet_4", "en": " • reduce defender entrenchment", "zh": "• 消减防御方的防御工事", "text": " • 降低守军堑壕等级"}
+{"n": 9227, "k": "id_super_tooltip_spec_flags_lci_engineers_bullet_5", "en": " • not suppressed on naval landings and major river crossings", "zh": "• 在炮舰着陆和渡过主河道时不会被压制", "text": " • 海上登陆和渡过大河时不受压制"}
+{"n": 9228, "k": "id_super_tooltip_spec_flags_towed_at_bullet_1", "en": "Towed Anti-tank:", "zh": "牵引式反坦克炮：", "text": "牵引式反坦克炮："}
+{"n": 9229, "k": "id_super_tooltip_spec_flags_towed_at_bullet_2", "en": " • armor shift applies only when countering enemy armor", "zh": "• 只有在对付敌人装甲时装甲偏移才会生效", "text": " • 装甲偏移仅在对抗敌方装甲时生效"}
+{"n": 9230, "k": "id_super_tooltip_spec_flags_towed_at_bullet_3", "en": " • armor shift used in defense only", "zh": "• 装甲偏移只在防御时生效", "text": " • 装甲偏移仅在防御时生效"}
+{"n": 9231, "k": "id_super_tooltip_spec_flags_towed_at_bullet_4", "en": " • suppressed when unit moves, but recovers on enemy turn", "zh": "• 单位移动时会受到压制，但在紧接着的敌方回合中会恢复", "text": " • 单位移动时受压制，在敌方回合恢复"}
+{"n": 9232, "k": "id_super_tooltip_spec_flags_towed_at_bullet_5", "en": " • tow-suppressed on naval landings and major river crossings", "zh": "• 在炮舰着陆和渡过主河道时将受到牵引压制", "text": " • 海上登陆和渡过大河时受牵引压制"}
+{"n": 9233, "k": "id_super_tooltip_spec_flags_towed_arty_bullet_1", "en": "Towed Artillery:", "zh": "牵引式火炮：", "text": "牵引式炮兵："}
+{"n": 9234, "k": "id_super_tooltip_spec_flags_towed_arty_bullet_2", "en": " • suppressed when unit moves, but recovers on enemy turn (this is called tow suppression)", "zh": "• 单位移动时会受到压制，但在紧接着的敌方回合中会恢复（这称作“牵引压制”）", "text": " • 单位移动时受压制，在敌方回合恢复（称为牵引压制）"}
+{"n": 9235, "k": "id_super_tooltip_spec_flags_towed_arty_bullet_3", "en": " • tow-suppressed on naval landings and major river crossings", "zh": "• 在炮舰着陆和渡过主河道时将受到牵引压制", "text": " • 海上登陆和渡过大河时受牵引压制"}
+{"n": 9236, "k": "id_super_tooltip_spec_flags_ski_bullet_1", "en": "Ski:", "zh": "雪地兵：", "text": "滑雪兵："}
+{"n": 9237, "k": "id_super_tooltip_spec_flags_ski_bullet_2", "en": " • never enter unknown ZoC in snow: stop and place intel marker", "zh": " • 不会在冰雪天气进入未知的控制区：而是会停下并放置情报标记", "text": " • 在积雪中不会进入未知控制区，而是停下并放置情报标记"}
+{"n": 9238, "k": "id_super_tooltip_spec_flags_ski_bullet_3", "en": " • enables recon in force in snow, see manual sec. 3.6", "zh": " • 关于如何在冰雪天气进行武力侦察，见手册3.6节", "text": " • 可在积雪中进行武装侦察，见手册第 3.6 节"}
+{"n": 9239, "k": "id_super_tooltip_spec_flags_ski_bullet_4", "en": " • +1 attack shift in snow", "zh": " • 冰雪天气+1点攻击偏移", "text": " • 在积雪中攻击偏移 +1"}

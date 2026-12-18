@@ -1,0 +1,46 @@
+{"n": 8377, "k": "id_super_tooltip_sheet_items_shift_mud", "en": "Bad weather benefits the defender.\n", "zh": "恶劣天气对防御方有利。", "text": "恶劣天气有利于防御方。\n"}
+{"n": 8378, "k": "id_super_tooltip_sheet_items_shift_armor", "en": "Shock effect of superior armor.\n", "zh": "装甲占优的震慑效果。", "text": "优势装甲带来的震慑效果。\n"}
+{"n": 8379, "k": "id_super_tooltip_sheet_items_shift_armor_denied", "en": "Armored units do not provide the expected shock effect in attacks across \nrivers, escarpments or ridges; or into cities, ruins, mountains, forests, \ndunes, bogs or swamps (excluding frozen swamps).\n", "zh": "装甲单位在渡河攻击、跨过峭壁和山脊攻击，或是攻入城市、废墟、山脉、森林、沙丘、泥沼或沼泽（冰冻沼泽除外）时，不会提供预期的震慑效果。", "text": "装甲单位跨河、峭壁或山脊攻击，\n或攻入城市、废墟、山地、森林、沙丘、泥沼\n或沼泽（冰冻沼泽除外）时无法发挥预期震慑效果。\n"}
+{"n": 8380, "k": "id_super_tooltip_sheet_items_shift_arty", "en": "Shock effect of artillery barrage.\n", "zh": "密集炮火攻击的震慑效果。", "text": "炮火齐射的震慑效果。\n"}
+{"n": 8381, "k": "id_super_tooltip_sheet_items_shift_arty_denied", "en": "Artillery produces no results in mountains or ruins; also\nwhen the defender is entrenched in cities, forests, bogs, swamps\n(excluding frozen swamps) or across escarpment hexsides\n", "zh": "火炮在山脉或废墟中无效，当防御方在城市、森林、泥沼或沼泽（冰冻沼泽除外）的防御工事中作战或穿过峭壁网格边缘时也是如此。", "text": "火炮在山地或废墟中无效；防御方在城市、\n森林、泥沼、沼泽（冰冻沼泽除外）\n掘壕，或隔峭壁格边防守时也无效。\n"}
+{"n": 8382, "k": "id_super_tooltip_sheet_items_shift_exp_att", "en": "Attacker has greater experience.\n", "zh": "攻击方的经验较多。", "text": "攻击方经验更高。\n"}
+{"n": 8383, "k": "id_super_tooltip_sheet_items_shift_exp_dfe", "en": "Defender has greater experience.\n", "zh": "防御方的经验较多。", "text": "防御方经验更高。\n"}
+{"n": 8384, "k": "id_super_tooltip_sheet_items_shift_ski", "en": "Attacker has advantage when fighting in snow conditions.\n", "zh": "战斗时，冰雪天气对攻击方有利。 ", "text": "攻击方在雪地战斗中有优势。\n"}
+{"n": 8385, "k": "id_super_tooltip_sheet_items_shift_entr", "en": "Defender is entrenched (level 1) or fortified (level 2), which makes it stronger defensively.\n", "zh": "防御方正于壕沟（等级1）或堡垒（等级2）中作战，因此其防御力大幅增强。", "text": "防御方已掘壕（1级）或筑垒（2级），防御更强。\n"}
+{"n": 8386, "k": "id_super_tooltip_sheet_items_shift_fort_intact", "en": "Defender is positioned in a fixed fortification.\n", "zh": "防御方正位于一个固定的防御工事内。", "text": "防御方位于固定防御工事内。\n"}
+{"n": 8387, "k": "id_super_tooltip_sheet_items_shift_fort_destroyed", "en": "Defender is positioned in a destroyed fixed fortification.\n", "zh": "防御方正位于一个固定的防御工事内。", "text": "防御方位于已摧毁的固定防御工事内。\n"}
+{"n": 8388, "k": "id_super_tooltip_sheet_items_shift_river", "en": "River provides defensive cover.\n", "zh": "河流可以提供防御掩护。", "text": "河流提供防御掩护。\n"}
+{"n": 8390, "k": "id_super_tooltip_sheet_items_shift_escarpment", "en": "Escarpment provides defensive cover when attacking along a road. Otherwise,\nattacks are completely impossible.\n", "zh": "峭壁可以在你沿着公路攻击时提供防御掩护。不然你根本无法攻击敌人。", "text": "沿公路攻击时，峭壁提供防御掩护；\n否则完全无法攻击。\n"}
+{"n": 8391, "k": "id_super_tooltip_sheet_items_shift_ridge", "en": "Ridge provides defensive cover.\n", "zh": "山脊可以提供防御掩护。", "text": "山脊提供防御掩护。\n"}
+{"n": 8392, "k": "id_super_tooltip_sheet_items_shift_engineer", "en": "Methodical attack on a prepared enemy position,\nwith the aim of reducing enemy entrenchment.\n", "zh": "有序进攻敌人有所防备的地点，目的是削弱其防御工事。", "text": "对设防敌军阵地进行有计划的攻击，\n以削弱敌方工事。\n"}
+{"n": 8393, "k": "id_super_tooltip_sheet_items_shift_engineer_details", "en": "Shift provided by HQ engineering, not this unit's specialist.\n", "zh": "由总部工程建设提供而非此单位特种兵战力所提供的偏移。", "text": "偏移由司令部工兵提供，而非此单位的配属分队。\n"}
+{"n": 8394, "k": "id_super_tooltip_sheet_items_shift_surprise", "en": "Counter-attacker (defender) gets a surprise shift.\n", "zh": "反击方（防御方）获得的一个意外偏移。", "text": "反击方（防御方）获得突然袭击偏移。\n"}
+{"n": 8395, "k": "id_super_tooltip_sheet_items_shift_naval_guns", "en": "Battleships and other naval assets are protecting units\non the beach from enemy attack.\n", "zh": "战舰和其他海军资产正在保护海滩上的单位免受敌人攻击。", "text": "战列舰和\n其他海军支援保护海滩上的单位免受敌方攻击。\n"}
+{"n": 8396, "k": "id_super_tooltip_sheet_items_shift_terrain", "en": "Terrain provides defensive cover.\n", "zh": "地形可以提供防御掩护。", "text": "地形提供防御掩护。\n"}
+{"n": 8397, "k": "id_super_tooltip_sheet_items_shift_beach", "en": "Defending in a beach hex provides a -4 defensive shift (-2 if attacker\nhas engineers or amphibious special forces).\n", "zh": "海滩网格会赋予防御方-4的防御偏移（如果攻击方拥有工兵或两栖特种部队，则赋予-2的防御偏移）。", "text": "海滩格防御提供-4防御偏移（攻击方有工兵\n或两栖特种部队时为-2）。\n"}
+{"n": 8398, "k": "id_super_tooltip_sheet_items_odds", "en": "Topmost are RAW ODDS, based on the ratio of attacker to\ndefender combat values.\n", "zh": "最顶部为原始预测信息，由攻击方和防守方战斗力的比值而定。", "text": "顶部为原始战斗比，依据攻击方\n与防御方战斗力之比计算。\n"}
+{"n": 8399, "k": "id_super_tooltip_sheet_items_odds_details", "en": "At the bottom are FULL ODDS, which include the raw odds, plus\nshifts like armor, terrain, etc.\n", "zh": "底部为最终预测信息，由原始预测信息加上装甲、地形等偏移后得出。", "text": "底部为最终战斗比，\n由原始战斗比加上装甲、地形等偏移得出。\n"}
+{"n": 8401, "k": "id_super_tooltip_sheet_items_odds_disabled", "en": "COUNTERATTACK: odds for attack going in other direction.\n", "zh": "反击：防守方反攻攻击方的几率。", "text": "反击：显示反方向攻击的战斗比。\n"}
+{"n": 8402, "k": "id_super_tooltip_sheet_items_att_loss_display", "en": "Shows which steps or specialists are predicted to be KIA or SUP.\n", "zh": "显示哪些战力或特种兵战力预计会阵亡或受到压制。", "text": "显示预计损失或受压制的兵力点及配属分队。\n"}
+{"n": 8403, "k": "id_super_tooltip_sheet_items_dfe_loss_display", "en": "Shows which steps or specialists are predicted to be KIA or SUP.\n", "zh": "显示哪些战力或特种兵战力预计会阵亡或受到压制。", "text": "显示预计损失或受压制的兵力点及配属分队。\n"}
+{"n": 8404, "k": "id_super_tooltip_sheet_items_retreat_prob", "en": "Probability of defender retreating.\n", "zh": "防御方撤退的几率。", "text": "防御方撤退的概率。\n"}
+{"n": 8407, "k": "id_super_tooltip_sheet_items_CLR_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8408, "k": "id_super_tooltip_sheet_items_CLR_bullet_1_1", "en": "• 1 MP/hex for infantry", "zh": "• 步兵消耗1移动点数/网格", "text": "• 步兵每格消耗1点移动力"}
+{"n": 8409, "k": "id_super_tooltip_sheet_items_CLR_bullet_1_2", "en": "• 1 MP/hex for mobile units", "zh": "• 机动单位消耗1移动点数/网格", "text": "• 机动单位每格消耗1点移动力"}
+{"n": 8410, "k": "id_super_tooltip_sheet_items_CLR_bullet_1_3", "en": "• 1 MP/hex for supply and HQs", "zh": "• 补给和总部消耗1移动点数/网格", "text": "• 补给和司令部每格消耗1点移动力"}
+{"n": 8411, "k": "id_super_tooltip_sheet_items_CLR_bullet_1_4", "en": "• +1 MP in mud (all movement types)", "zh": "• 天气为泥泞时会多消耗1移动点数（所有移动类型）", "text": "• 泥泞时+1点移动力（所有移动类型）"}
+{"n": 8412, "k": "id_super_tooltip_sheet_items_CLR_details_3", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8413, "k": "id_super_tooltip_sheet_items_CLR_bullet_3_1", "en": "• armored units may counterattack", "zh": "• 装甲单位可能会反击", "text": "• 装甲单位可以反击"}
+{"n": 8414, "k": "id_super_tooltip_sheet_items_DES_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8415, "k": "id_super_tooltip_sheet_items_DES_bullet_1_1", "en": "• 1 MP/hex for infantry", "zh": "• 步兵消耗1移动点数/网格", "text": "• 步兵每格消耗1点移动力"}
+{"n": 8416, "k": "id_super_tooltip_sheet_items_DES_bullet_1_2", "en": "• 1 MP/hex for mobile units", "zh": "• 机动单位消耗1移动点数/网格", "text": "• 机动单位每格消耗1点移动力"}
+{"n": 8417, "k": "id_super_tooltip_sheet_items_DES_bullet_1_3", "en": "• 2 MP/hex for supply and HQs", "zh": "• 补给和总部消耗2移动点数/网格", "text": "• 补给和司令部每格消耗2点移动力"}
+{"n": 8418, "k": "id_super_tooltip_sheet_items_DES_details_3", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8419, "k": "id_super_tooltip_sheet_items_DES_bullet_3_1", "en": "• armored units may counterattack", "zh": "• 装甲单位可能会反击", "text": "• 装甲单位可以反击"}
+{"n": 8420, "k": "id_super_tooltip_sheet_items_DUN_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8421, "k": "id_super_tooltip_sheet_items_DUN_bullet_1_1", "en": "• A (all MPs) for infantry", "zh": "• 步兵消耗所有移动点数", "text": "• 步兵消耗全部移动力"}
+{"n": 8422, "k": "id_super_tooltip_sheet_items_DUN_bullet_1_2", "en": "• A (all MPs) for mobile units", "zh": "• 机动单位消耗所有移动点数", "text": "• 机动单位消耗全部移动力"}
+{"n": 8423, "k": "id_super_tooltip_sheet_items_DUN_bullet_1_3", "en": "• A (all MPs) for supply and HQs", "zh": "• 补给和总部消耗所有移动点数", "text": "• 补给和司令部消耗全部移动力"}
+{"n": 8424, "k": "id_super_tooltip_sheet_items_DUN_details_2", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8425, "k": "id_super_tooltip_sheet_items_DUN_bullet_2_1", "en": "• -2 combat shift", "zh": "• -2战斗偏移", "text": "• -2战斗偏移"}
+{"n": 8426, "k": "id_super_tooltip_sheet_items_DUN_bullet_2_2", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}

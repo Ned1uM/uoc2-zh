@@ -1,0 +1,35 @@
+{"n": 9995, "k": "id_combat_sheet_attacker_loses_mp", "en": "ATT: spends AP + all MPs", "zh": "攻击：消耗行动点数+所有移动点数", "text": "攻击方：消耗行动点和全部移动力"}
+{"n": 9996, "k": "id_combat_sheet_defender_entr_removed", "en": "DFE entr/fort: reduced by {}", "zh": "防御壕沟/堡垒：减少{}", "text": "防御壕沟/堡垒：减少{}"}
+{"n": 9997, "k": "id_combat_sheet_attacker_entr_removed", "en": "ATT entr/fort: removed", "zh": "攻击壕沟/堡垒：已移除", "text": "攻击壕沟/堡垒：已移除"}
+{"n": 9998, "k": "id_combat_sheet_defender_entr_no_effect", "en": "DFE entr/fort: no effect", "zh": "防御壕沟/堡垒：无效", "text": "防御壕沟/堡垒：无效"}
+{"n": 9999, "k": "id_combat_sheet_attacker_entr_no_effect", "en": "ATT entr/fort: no effect", "zh": "攻击壕沟/堡垒：无效", "text": "攻击壕沟/堡垒：无效"}
+{"n": 10000, "k": "id_combat_sheet_defender_retreat", "en": "DFE retreat: {}% ({})", "zh": "防御撤退：{}%（{}）", "text": "防御撤退：{}%（{}）"}
+{"n": 10001, "k": "id_combat_sheet_counterattacker_loss_shift", "en": "DFE loss shift (attacking): {} ({})", "zh": "防御损失调整（攻击时）：{}（{}）", "text": "防御损失调整（攻击时）：{}（{}）"}
+{"n": 10002, "k": "id_combat_sheet_attacker_loss_shift_elastic_defense", "en": "ATT loss shift (defending): {} ({})", "zh": "攻击损失调整（防御时）：{}（{}）", "text": "攻击损失调整（防御时）：{}（{}）"}
+{"n": 10003, "k": "id_combat_sheet_beach", "en": "Beach shift: {} ({})", "zh": "海滩偏移：{}（{}）", "text": "海滩偏移：{}（{}）"}
+{"n": 10004, "k": "id_combat_sheet_naval_defensive_fire", "en": "DFE arty shift: {} (naval defensive fire)", "zh": "防御火炮偏移：{}（海军防御火力）", "text": "防御火炮偏移：{}（海军防御火力）"}
+{"n": 10005, "k": "id_combat_sheet_no_armor_shift", "en": "No armor shift ({})", "zh": "无装甲偏移（{}）", "text": "无装甲偏移（{}）"}
+{"n": 10006, "k": "id_combat_sheet_no_armor_penalty", "en": "No armor penalty ({})", "zh": "无装甲惩罚（{}）", "text": "无装甲惩罚（{}）"}
+{"n": 10007, "k": "id_combat_sheet_no_arty_shift", "en": "No arty shift ({})", "zh": "无火炮偏移（{}）", "text": "无火炮偏移（{}）"}
+{"n": 10008, "k": "id_combat_sheet_no_terrain_shift", "en": "No terrain shift ({})", "zh": "无地形偏移（{}）", "text": "无地形偏移（{}）"}
+{"n": 10009, "k": "id_combat_sheet_no_weather_shift", "en": "No weather shift ({})", "zh": "无天气偏移（{}）", "text": "无天气偏移（{}）"}
+{"n": 10010, "k": "id_combat_sheet_no_entr_shift", "en": "No entrenchment shift ({})", "zh": "无防御工事偏移（{}）", "text": "无防御工事偏移（{}）"}
+{"n": 10011, "k": "id_combat_sheet_arty_capped", "en": "Arty shift ({}) capped", "zh": "火炮偏移（{}）已达上限", "text": "火炮偏移（{}）已达上限"}
+{"n": 10012, "k": "id_combat_sheet_armor_capped", "en": "Armor shift ({}) capped", "zh": "装甲偏移（{}）已达上限", "text": "装甲偏移（{}）已达上限"}
+{"n": 10013, "k": "id_combat_sheet_attacker_ap_not_spent", "en": "ATT AP: not spent", "zh": "未花费攻击行动点数", "text": "未花费攻击行动点数"}
+{"n": 10014, "k": "id_combat_sheet_feint_attack_requires_active_steps", "en": "Feint attack requires active steps", "zh": "佯攻需要活跃战力", "text": "佯攻需要可战兵力点"}
+{"n": 10015, "k": "id_combat_sheet_no_feint_attacks_with_green_units", "en": "No feint attacks with green units", "zh": "新兵单位无法佯攻", "text": "新兵单位无法佯攻"}
+{"n": 10016, "k": "id_combat_sheet_requires_active_artillery_specialists", "en": "Requires active artillery specs", "zh": "需要活跃的火炮特种兵", "text": "需要可战的火炮配属分队"}
+{"n": 10018, "k": "id_combat_sheet_requires_unit_that_hasnt_moved", "en": "Requires unit with all MPs", "zh": "需要移动点数全满的部队", "text": "需要移动力全满的单位"}
+{"n": 10019, "k": "id_combat_sheet_no_set_piece_attacks_with_mobile_units", "en": "No set pieces with mobile units", "zh": "移动单位无法执行战术", "text": "机动单位无法进行预备攻击"}
+{"n": 10020, "k": "id_combat_sheet_no_set_piece_attacks_with_weak_units", "en": "No set pieces with weak units", "zh": "虚弱单位无法执行战术", "text": "虚弱单位无法进行预备攻击"}
+{"n": 10021, "k": "id_combat_sheet_no_set_piece_attacks_attacks_with_green_units", "en": "No set pieces with green units", "zh": "新兵单位无法执行战术", "text": "新兵单位无法进行预备攻击"}
+{"n": 10022, "k": "id_combat_sheet_no_feint_attacks_across_rivers", "en": "No feint attacks across rivers", "zh": "无法渡河佯攻", "text": "无法渡河佯攻"}
+{"n": 10023, "k": "id_combat_sheet_no_attacks_across_major_rivers", "en": "No attacks across major rivers", "zh": "无法渡主河道攻击", "text": "无法渡主河道攻击"}
+{"n": 10025, "k": "id_combat_sheet_attacker_not_in_hq_range", "en": "Unit not in HQ range", "zh": "单位不在总部范围内", "text": "单位不在司令部指挥范围内"}
+{"n": 10026, "k": "id_combat_sheet_not_enough_command_points", "en": "Not enough command points", "zh": "指挥点数不足", "text": "指挥点数不足"}
+{"n": 10027, "k": "id_combat_sheet_no_pindown_attack_capability", "en": "No feint attack capability", "zh": "不具备佯攻能力", "text": "不具备佯攻能力"}
+{"n": 10028, "k": "id_combat_sheet_no_set_piece_attack_attack_capability", "en": "No set piece capability", "zh": "不具备战术能力", "text": "不具备预备攻击能力"}
+{"n": 10030, "k": "id_combat_sheet_attacking_requires_active_steps", "en": "Attacking requires active steps", "zh": "攻击需要活跃战力", "text": "攻击需要可战兵力点"}
+{"n": 10031, "k": "id_combat_sheet_no_attacks_across_impassable", "en": "No attacks across impassable", "zh": "不能跨过无法通行的地区进行攻击", "text": "不能跨过无法通行的地区进行攻击"}
+{"n": 10032, "k": "id_combat_sheet_no_attacks_across_escarpments", "en": "No attacks across escarpments", "zh": "不能跨过峭壁进行攻击", "text": "不能跨过峭壁进行攻击"}

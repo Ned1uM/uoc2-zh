@@ -1,0 +1,243 @@
+{"n": 195, "k": "id_campaign_bar_reset_line_1", "en": "Reset", "zh": "重置"}
+{"n": 196, "k": "id_campaign_bar_reset_line_2", "en": "to conference start", "zh": "会议开始时"}
+{"n": 197, "k": "id_campaign_bar_difficulty", "en": "Difficulty: ", "zh": "难度："}
+{"n": 198, "k": "id_campaign_menu_reset_conference", "en": "Reset to Start of Conference", "zh": "重置为会议开始时"}
+{"n": 199, "k": "id_campaign_menu_end_conference", "en": "End Conference", "zh": "结束会议"}
+{"n": 200, "k": "id_campaign_menu_start_conference", "en": "Next Conference", "zh": "下个会议"}
+{"n": 201, "k": "id_strategic_situation_c_tutorial_p_base", "en": "Upon conducting large-scale military maneuvres US forces are about to join the British in \nOperation Torch, an invasion of Vichy French colonies in North Africa. If successful, \nthis will allow the Allies to carry out landings on mainland Europe from the south.\n", "zh": "正在进行大规模军事演习的美军即将加入英国的“火炬行动”，这是一项入侵维希法国的北非殖民地的行动。倘若成功，盟军将能够在欧洲大陆南部执行登陆作战。"}
+{"n": 202, "k": "id_strategic_situation_c_west_p_base", "en": "You are hereby designated as Supreme Allied Commander. You will enter\nthe continent of Europe and, in conjunction with the other United Nations,\nundertake operations aimed at the heart of Nazi Germany and her allies.\n", "zh": "你在此被任命为盟军统帅。你将进入欧洲大陆，连同其它联合国国家，采取行动，直捣纳粹德国及其盟国的要害。"}
+{"n": 203, "k": "id_strategic_situation_c_barbarossa_p_dlc2", "en": "OKH has ordered the invasion of Russia to go ahead in 1941. You will take \nthe Red Army by surprise, and you must not let it regain its balance for an \ninstant. Stalin’s armed forces are large, but incompetent, as their war \nagainst Finland proved. Strike hard, and the campaign can surely be finished \nby September!\n", "zh": "国防军陆军总司令部已经下令将于1941年对俄发动入侵。你要出其不意地攻打红军，绝不能让他们快速稳住阵脚。斯大林的武装力量固然庞大，但缺乏战斗力，这一点在他们与芬兰的战争中早已证实。全力出击，战役必定能在9月前结束！"}
+{"n": 204, "k": "id_strategic_situation_c_blitzkrieg_p_dlc1", "en": "You are hereby designated as Supreme Axis Commander. You will lead the \nWehrmacht in a series of audacious attacks spanning the European Continent. \nTake the fight to the Western Allies: crush their armies and secure the \nresources we need across Western Europe, Scandinavia and the Balkans. \nGermany must avoid a lengthy two-front war at all costs – finish this \nwar before the Russian Bear awakes!\n", "zh": "你在此被任命为轴心国统帅。你将领导德国国防军发动一系列跨越欧洲大陆的大胆进攻。与西线的盟军交战：跨越西欧、斯堪的纳维亚和巴尔干半岛，粉碎他们的军队，保卫我们所需要的资源。德军必须不惜一切代价避免漫长的两线作战——在俄罗斯这头熊苏醒前结束这场战争！"}
+{"n": 205, "k": "id_strategic_status_title", "en": "Strategic Map", "zh": "战略地图"}
+{"n": 206, "k": "id_strategic_status_blurb", "en": "This map shows you the wider war. Go to one of the theater maps to view\nand play scenarios. Map switching buttons are directly above, near\nthe top of the screen.\n", "zh": "该地图显示了战争的全貌。前往其中一个战区地图，查看场景并进行游戏。地图切换按钮位于正上方，靠近屏幕顶部。"}
+{"n": 207, "k": "id_strategic_name_store", "en": "Strategic Plans", "zh": "战略计划"}
+{"n": 208, "k": "id_strategic_situation_store", "en": "This is your opportunity to spend prestige to switch to a different\nstrategic plan. Select the plan, then click on Approve Plans.\n", "zh": "在此你可以花费声望切换到不同的战略计划。选择计划，然后点击同意计划。"}
+{"n": 209, "k": "id_plan_historical_track", "en": "Historical Track", "zh": "历史轨迹"}
+{"n": 210, "k": "id_plan_continued_operations", "en": "Continued Operations", "zh": "继续作战"}
+{"n": 211, "k": "id_plan_end_of_operations", "en": "End Operations in Theater", "zh": "结束战区行动"}
+{"n": 212, "k": "id_plan_apennines_c_west_p_base", "en": "Rush for the Apennines", "zh": "奔向亚平宁山脉"}
+{"n": 213, "k": "id_plan_the_narrow_front_c_west_p_base", "en": "The Narrow Front", "zh": "狭窄前线"}
+{"n": 214, "k": "id_plan_balkans_c_west_p_base", "en": "The Balkans", "zh": "巴尔干半岛"}
+{"n": 215, "k": "id_plan_vienna_c_west_p_base", "en": "Beyond the Alps", "zh": "越过阿尔卑斯山"}
+{"n": 216, "k": "id_plan_push_through_ljubljana_gap", "en": "Push Through Ljubljana Gap", "zh": "突破卢布尔雅那缺口"}
+{"n": 217, "k": "id_plan_hold_south_of_alps", "en": "Hold South of the Alps", "zh": "驻守阿尔卑斯山南部"}
+{"n": 218, "k": "id_plan_hold_north_of_rome", "en": "Hold North of Rome", "zh": "驻守罗马北部"}
+{"n": 219, "k": "id_plan_abandon_rhine_bridgehead", "en": "Abandon Rhine Bridgehead", "zh": "放弃莱茵河的桥头堡"}
+{"n": 220, "k": "id_plan_exploit_rhine_bridgehead", "en": "Exploit Rhine Bridgehead", "zh": "利用莱茵河的桥头堡"}
+{"n": 221, "k": "id_plan_honor_yalta_conference", "en": "Honor Yalta Agreement", "zh": "遵守雅尔塔协议"}
+{"n": 222, "k": "id_plan_demand_polish_selfdetermination", "en": "Demand Polish Self-determination", "zh": "要求波兰的民族自决权"}
+{"n": 223, "k": "id_plan_blitzkrieg_plan_A", "en": "Subjugate Switzerland", "zh": "征服瑞士"}
+{"n": 224, "k": "id_plan_blitzkrieg_plan_B", "en": "Early attack on France", "zh": "对法国的早期进攻"}
+{"n": 225, "k": "id_plan_blitzkrieg_plan_C", "en": "Invade Britain", "zh": "入侵不列颠"}
+{"n": 226, "k": "id_plan_stalingrad_plan_A", "en": "Focus on the Caucasus", "zh": "聚焦高加索"}
+{"n": 227, "k": "id_plan_stalingrad_plan_B", "en": "Hold positions on the Volga", "zh": "占据伏尔加河阵地"}
+{"n": 228, "k": "id_plan_launch_aggressive_pursuit", "en": "Launch Aggressive Pursuit", "zh": "发动猛烈追击"}
+{"n": 229, "k": "id_plan_fox_launch_herkules", "en": "Launch Herkules", "zh": "发动海格力斯行动"}
+{"n": 230, "k": "id_plan_fox_rush_for_suez", "en": "Rush for Suez", "zh": "奔向苏伊士"}
+{"n": 231, "k": "id_plan_fox_march_for_suez", "en": "March on Suez", "zh": "向苏伊士进军"}
+{"n": 232, "k": "id_plan_zitadelle_leningrad", "en": "Redeploy 9. Armee to Leningrad", "zh": "将第9集团军重新部署至列宁格勒"}
+{"n": 233, "k": "id_plan_zitadelle_italy", "en": "Rush II. SS-Panzerkorps to Italy", "zh": "命党卫军第2装甲军赶往意大利"}
+{"n": 234, "k": "id_plan_balaton_alt", "en": "Drive to Ploesti", "zh": "巴拉顿湖备选计划"}
+{"n": 235, "k": "id_plan_ardennes_alt", "en": "Aim for Final Victory", "zh": "利用德国空军装置"}
+{"n": 236, "k": "id_plan_ardennes_historical", "en": "Stay loyal to the Führer (Historical)", "zh": "忠于元首（史实线）"}
+{"n": 237, "k": "id_strategic_subtitle_milestones", "en": "CAMPAIGN MILESTONES", "zh": "战役里程碑"}
+{"n": 238, "k": "id_milestone_louisiana", "en": "Louisiana Maneuvers", "zh": "路易斯安那州演习"}
+{"n": 239, "k": "id_milestone_torch", "en": "Torch Landings", "zh": "火炬登陆行动"}
+{"n": 240, "k": "id_milestone_tunis_mateur", "en": "Mateur", "zh": "迈图尔"}
+{"n": 241, "k": "id_milestone_tunis_medjez", "en": "Medjez el Bab", "zh": "迈贾兹巴卜"}
+{"n": 242, "k": "id_milestone_tunis_pont", "en": "Pont du Fahs", "zh": "蓬迪法赫斯"}
+{"n": 243, "k": "id_milestone_we_gamble_everything", "en": "WE GAMBLE EVERYTHING!", "zh": "我们已赌上一切！"}
+{"n": 244, "k": "id_milestone_kampfgruppe_peiper", "en": "Kampfgruppe Peiper", "zh": "派普战斗群"}
+{"n": 245, "k": "id_milestone_promises_kept", "en": "Promises Kept", "zh": "兑现的承诺"}
+{"n": 246, "k": "id_milestone_do_everything_right_still_fail", "en": "You Can Do Everything Right and Still Fail", "zh": "即使做对一切仍可能失败"}
+{"n": 247, "k": "id_milestone_memento_audere_semper", "en": "Memento Audere Semper", "zh": "永远保持大胆无畏"}
+{"n": 248, "k": "id_milestone_we_shall_fight_on_beaches", "en": "We shall Fight on the Beaches", "zh": "我们将在海滩作战"}
+{"n": 249, "k": "id_milestone_der_steiner_kommt", "en": "Der Steiner kommt", "zh": "施坦因纳要来了"}
+{"n": 250, "k": "id_milestone_szekely_tenacity", "en": "Székely Tenacity", "zh": "塞凯伊人的坚韧"}
+{"n": 251, "k": "id_milestone_saving_private_student", "en": "Saving Private Student", "zh": "拯救私募的学生"}
+{"n": 252, "k": "id_milestone_back_to_blitzkrieg", "en": "Back to Blitzkrieg", "zh": "重归闪电战"}
+{"n": 253, "k": "id_milestone_ides_of_march", "en": "Ides of March", "zh": "三月十五"}
+{"n": 254, "k": "id_milestone_black_gold_fever", "en": "Black Gold Fever", "zh": "黑金热"}
+{"n": 255, "k": "id_milestone_no_help_now_or_ever", "en": "No Help, Now or Ever", "zh": "再无救援"}
+{"n": 256, "k": "id_milestone_grand_waltz_for_57600", "en": "Grand Waltz for 57,600", "zh": "57600人的壮丽华尔兹"}
+{"n": 257, "k": "id_milestone_first_a_spark_now_a_fire", "en": "First a Spark, Now a Fire", "zh": "星星之火，终已燎原"}
+{"n": 258, "k": "id_milestone_as_far_as_the_tanks_go", "en": "As Far as the Tanks Go", "zh": "坦克决定推进距离"}
+{"n": 259, "k": "id_milestone_pockets_pockets_everywhere", "en": "Pockets, Pockets Everywhere", "zh": "遍地口袋"}
+{"n": 260, "k": "id_milestone_return_to_liepaja", "en": "Return to Liepāja", "zh": "重返利耶帕亚"}
+{"n": 261, "k": "id_milestone_war_is_for_the_young", "en": "War is for the Young", "zh": "战争属于年轻人"}
+{"n": 262, "k": "id_milestone_fueled_by_the_enemy", "en": "Fueled by the Enemy", "zh": "你的燃料我收下了"}
+{"n": 263, "k": "id_milestone_zacnete_s_vystehovanim", "en": "Začněte s vystěhováním!", "zh": "开始驱逐！"}
+{"n": 264, "k": "id_milestone_the_9th_blow", "en": "The 9th Blow", "zh": "第九次突击"}
+{"n": 265, "k": "id_milestone_the_forgotten_south", "en": "The Forgotten South", "zh": "被遗忘的南方"}
+{"n": 266, "k": "id_milestone_final_orders_overturned", "en": "Final Orders Overturned", "zh": "推翻最终命令"}
+{"n": 267, "k": "id_milestone_blossoms_of_may", "en": "Blossoms of May", "zh": "五月之花"}
+{"n": 268, "k": "id_milestone_kleineres_stalingrad", "en": "Kleineres Stalingrad", "zh": "小斯大林格勒战役"}
+{"n": 269, "k": "id_milestone_unceremonious_and_desperate", "en": "Unceremonious and Desperate", "zh": "铤而走险"}
+{"n": 270, "k": "id_milestone_new_cat_debut", "en": "New Cat Debut", "zh": "新猫首秀"}
+{"n": 271, "k": "id_milestone_nostalgia_trip", "en": "Nostalgia Trip", "zh": "怀旧之旅"}
+{"n": 272, "k": "id_milestone_model_of_success", "en": "Model of Success", "zh": "莫德尔的成功"}
+{"n": 273, "k": "id_milestone_through_hells_gate", "en": "Through Hell’s Gate", "zh": "穿越地狱之门"}
+{"n": 274, "k": "id_milestone_return_to_sender", "en": "Return to Sender", "zh": "徒劳的增援"}
+{"n": 275, "k": "id_milestone_gutten_abend_messina", "en": "Guten Abend, Messina", "zh": "Guten Abend，墨西拿"}
+{"n": 276, "k": "id_milestone_royal_flush", "en": "Royal Flush", "zh": "皇家同花顺"}
+{"n": 277, "k": "id_milestone_giving_allies_das_boot", "en": "Giving Allies das Boot", "zh": "赶走盟军"}
+{"n": 278, "k": "id_milestone_not_decisive_but_big", "en": "Not Decisive, but Sure Big...", "zh": "非决定性，但肯定重大……"}
+{"n": 279, "k": "id_milestone_too_many_fires", "en": "Too Many Fires to Extinguish", "zh": "火灭不过来了"}
+{"n": 280, "k": "id_milestone_make_stavka_proud", "en": "Make Stavka Proud", "zh": "成为最高统帅部的骄傲"}
+{"n": 281, "k": "id_milestone_third_time_charm", "en": "Third Time Really is the Charm", "zh": "第三次真的有好运"}
+{"n": 282, "k": "id_milestone_looky_looky_priluki", "en": "Looky-Looky There’s Priluki", "zh": "瞧啊瞧啊，普里卢基"}
+{"n": 283, "k": "id_milestone_when_guests_wont_leave", "en": "When Guests Won’t Leave, They Stay", "zh": "既然客人不肯走，那就留下来"}
+{"n": 284, "k": "id_milestone_pasta_manganese", "en": "Pasta Manganese", "zh": "意大利锰面"}
+{"n": 285, "k": "id_milestone_no_cats_in_our_neighborhood", "en": "No Cats in Our Neighbourhood", "zh": "邻里没有猫"}
+{"n": 286, "k": "id_milestone_uncle_vanya_which_way_to_the_bridge", "en": "Uncle Vanya, which way to the bridge?", "zh": "万尼亚舅舅，到桥那边的路怎么走？"}
+{"n": 287, "k": "id_milestone_fly_away_far_away", "en": "Fly away, far away…", "zh": "飞别处去，飞得远远的……"}
+{"n": 288, "k": "id_milestone_in_front_or_behind_you", "en": "In front or behind you", "zh": "前与后"}
+{"n": 289, "k": "id_milestone_as_far_as_the_map_goes", "en": "As far as the map goes", "zh": "打到地图尽头，然后再往前点"}
+{"n": 290, "k": "id_milestone_before_rasputitsa_takes_over", "en": "Racing the Rasputitsa", "zh": "竞速与无路季节"}
+{"n": 291, "k": "id_milestone_heia_safari", "en": "Heia Safari!", "zh": "《Heia Safari!》"}
+{"n": 292, "k": "id_milestone_max_und_moritz", "en": "Max und Moritz", "zh": "麦克斯和莫里茨"}
+{"n": 293, "k": "id_milestone_qui_cadde_invitto", "en": "Qui cadde invitto", "zh": "一位永不言败的勇士在此长眠"}
+{"n": 294, "k": "id_milestone_you_cant_have_that_brigade", "en": "You can't have that brigade", "zh": "那个旅不能归你"}
+{"n": 295, "k": "id_milestone_piccola_roma", "en": "Piccola Roma", "zh": "小罗马"}
+{"n": 296, "k": "id_milestone_mare_nostrum", "en": "Mare Nostrum?", "zh": "我们的海？"}
+{"n": 297, "k": "id_milestone_gazala_gallop", "en": "Gazala Gallop", "zh": "加扎拉疾驰"}
+{"n": 298, "k": "id_milestone_uno_duce_una_voce", "en": "Uno duce, una voce", "zh": "一个领袖，一种声音"}
+{"n": 299, "k": "id_milestone_totensonntag", "en": "Totensonntag", "zh": "亡灵星期日"}
+{"n": 300, "k": "id_milestone_full_monty", "en": "Full Monty", "zh": "全力以赴"}
+{"n": 301, "k": "id_milestone_torched", "en": "Torched", "zh": "火炬燃起"}
+{"n": 302, "k": "id_milestone_supermarina_superior", "en": "Supermarina Superior", "zh": "超级海港"}
+{"n": 303, "k": "id_milestone_fox_of_many_deserts", "en": "Fox of Many Deserts", "zh": "众漠之狐"}
+{"n": 304, "k": "id_milestone_beyond_the_pass", "en": "Beyond the Pass", "zh": "越过隘口"}
+{"n": 305, "k": "id_milestone_ix_crusade", "en": "The 11th Crusade?", "zh": "第11次十字军东征？"}
+{"n": 306, "k": "id_milestone_all_encompassing", "en": "All-encompassing", "zh": "全面包围"}
+{"n": 307, "k": "id_milestone_benghazi_handicap", "en": "The Benghazi Handicap", "zh": "班加西障碍赛"}
+{"n": 308, "k": "id_milestone_end_of_an_empire", "en": "End of an Empire", "zh": "帝国的末日"}
+{"n": 309, "k": "id_milestone_towards_a_second_front", "en": "Towards a Second Front", "zh": "开辟第二前线"}
+{"n": 310, "k": "id_milestone_full_circle", "en": "Full Circle", "zh": "回归原点"}
+{"n": 311, "k": "id_milestone_gratitude_of_an_empire", "en": "Gratitude of an Empire", "zh": "帝国的感恩"}
+{"n": 312, "k": "id_milestone_hellfire_pass", "en": "Hellfire Pass", "zh": "狱火山口"}
+{"n": 313, "k": "id_milestone_nigerian_blitz", "en": "Nigerian Blitzkrieg", "zh": "尼日利亚闪电战"}
+{"n": 314, "k": "id_milestone_nothing_will_stop_us", "en": "Nothing will stop us now!", "zh": "我们现在是势不可挡！"}
+{"n": 315, "k": "id_milestone_ochi_means_ochi", "en": "No means no", "zh": "不行就是不行"}
+{"n": 316, "k": "id_milestone_outpost_snipe", "en": "Outpost Snipe", "zh": "前哨狙击"}
+{"n": 317, "k": "id_milestone_the_evacuations_will_continue", "en": "The Evacuations will Continue", "zh": "我们会继续撤退"}
+{"n": 318, "k": "id_milestone_this_is_madness", "en": "This is Madness!", "zh": "这太疯狂了！"}
+{"n": 319, "k": "id_milestone_mersa_matruh", "en": "The Graves at Mersa Matruh", "zh": "《马特鲁港的坟墓》"}
+{"n": 320, "k": "id_milestone_at_your_feet", "en": "At Your Feet", "zh": "向你臣服"}
+{"n": 321, "k": "id_milestone_hms_terror", "en": "HMS Terror", "zh": "皇家海军恐怖号"}
+{"n": 322, "k": "id_milestone_uss_corsica", "en": "USS Corsica", "zh": "科西嘉盟军空军基地"}
+{"n": 323, "k": "id_milestone_krimchild", "en": "Krimschild", "zh": "克里米亚盾"}
+{"n": 324, "k": "id_milestone_two_out_of_four", "en": "Two out of Four", "zh": "两年和四场战役"}
+{"n": 325, "k": "id_milestone_the_summer_german", "en": "The Summer German", "zh": "夏季德军"}
+{"n": 326, "k": "id_milestone_storming_the_heavens", "en": "Storming the Heavens", "zh": "攻入苍穹"}
+{"n": 327, "k": "id_milestone_rattenkrieg", "en": "Rattenkrieg", "zh": "老鼠大战"}
+{"n": 328, "k": "id_milestone_priyut_11", "en": "Priyut 11", "zh": "营地11"}
+{"n": 329, "k": "id_milestone_pirates_of_the_caspian", "en": "Pirates of the Caspian", "zh": "里海海盗"}
+{"n": 330, "k": "id_milestone_weinacht_im_kessel", "en": "Weihnachten im Kessel", "zh": "瓮中之鳖"}
+{"n": 331, "k": "id_milestone_friends_like_these", "en": "With Friends like These", "zh": "难堪大用的盟友"}
+{"n": 332, "k": "id_milestone_mansteins_miracle_1", "en": "Manstein's Miracle?", "zh": "曼施坦因的奇迹？"}
+{"n": 333, "k": "id_milestone_mansteins_miracle_2", "en": "Manstein's Miracle", "zh": "曼施坦因的奇迹"}
+{"n": 334, "k": "id_milestone_yes_we_kahn", "en": "Yes We Khan!", "zh": "不到边界非好“罕”！"}
+{"n": 335, "k": "id_milestone_marea_romaniei", "en": "Marea României", "zh": "罗马尼亚之海"}
+{"n": 336, "k": "id_milestone_took_the_scenic_route", "en": "Took the Scenic Route", "zh": "绕远路"}
+{"n": 337, "k": "id_milestone_panzer_tough_mudder", "en": "Panzer Tough Mudder", "zh": "装甲部队挑战赛"}
+{"n": 338, "k": "id_milestone_beaucoup_baku_buckaroo_BBQ", "en": "Beaucoup Baku Buckaroo BBQ", "zh": "巴库的烤人肉大餐"}
+{"n": 339, "k": "id_milestone_hero_of_the_soviet_union", "en": "Hero of the Soviet Union", "zh": "苏联英雄"}
+{"n": 340, "k": "id_milestone_traces_in_the_snow", "en": "Tracks in the Snow", "zh": "雪中轨迹"}
+{"n": 341, "k": "id_milestone_we_bring_you_bread", "en": "We Bring You Bread", "zh": "我们给你们带来了面包"}
+{"n": 342, "k": "id_milestone_for_the_fallen_comrades", "en": "For the Fallen Comrades", "zh": "为了倒下的战友"}
+{"n": 343, "k": "id_milestone_at_the_mousetrap_shores", "en": "Azov Mousetrap", "zh": "亚速海捕鼠器"}
+{"n": 344, "k": "id_milestone_the_world_holds_its_breath", "en": "The World Holds its Breath", "zh": "全世界都屏住了呼吸"}
+{"n": 345, "k": "id_milestone_were_back", "en": "We're Back!", "zh": "我们回来了！"}
+{"n": 346, "k": "id_milestone_sieg_im_osten", "en": "Sieg Im Osten?", "zh": "东方的胜利？"}
+{"n": 347, "k": "id_milestone_less_rotten_than_expected", "en": "Less Rotten than Expected", "zh": "情况没有预期的糟糕"}
+{"n": 348, "k": "id_milestone_charge_of_the_heavy_brigade", "en": "Charge of the Heavy Brigade", "zh": "重装旅的冲锋"}
+{"n": 349, "k": "id_milestone_romanian_blitz", "en": "Romanian Blitz", "zh": "罗马尼亚闪电战"}
+{"n": 350, "k": "id_milestone_out_on_a_limb", "en": "Out on a Limb, in Winter", "zh": "寒冬里的孤立无援"}
+{"n": 351, "k": "id_milestone_the_guards_reborn", "en": "The Guards Re-born", "zh": "守卫重生"}
+{"n": 352, "k": "id_milestone_red_guards_repulsed", "en": "Red Guards Repulsed", "zh": "赤卫队驱逐战"}
+{"n": 353, "k": "id_milestone_hakkaa_paalle", "en": "Hakkaa Päälle", "zh": "芬兰轻骑兵"}
+{"n": 354, "k": "id_milestone_the_900_days", "en": "The 900 Days Begin", "zh": "900天围困开始"}
+{"n": 355, "k": "id_milestone_south_by_southwest", "en": "South by Southwest", "zh": "西南偏南"}
+{"n": 356, "k": "id_milestone_a_bridge_way_too_far", "en": "A Bridge Way Too Far", "zh": "夺桥遗恨"}
+{"n": 357, "k": "id_milestone_blitzkrieg_modlin", "en": "Modlin", "zh": "莫德林"}
+{"n": 358, "k": "id_milestone_blitzkrieg_well_be_back", "en": "We'll be Back", "zh": "我们会回来的"}
+{"n": 359, "k": "id_milestone_blitzkrieg_baedekers_guide_to_norway", "en": "Baedeker's guide to Norway", "zh": "贝德克尔的挪威向导"}
+{"n": 360, "k": "id_milestone_blitzkrieg_sturmgruppe_granit", "en": "Sturmgruppe Granit", "zh": "“花岗岩”风暴团"}
+{"n": 361, "k": "id_milestone_blitzkrieg_evacuation_assistance", "en": "Evacuation Assistance", "zh": "撤退援助"}
+{"n": 362, "k": "id_milestone_blitzkrieg_years_in_weeks", "en": "4 years in 6 weeks", "zh": "6星期干完4年的活"}
+{"n": 363, "k": "id_milestone_blitzkrieg_monuments_of_stupidity", "en": "Monuments of stupidity?", "zh": "愚蠢之山？"}
+{"n": 364, "k": "id_milestone_blitzkrieg_banker_buster", "en": "Banker Buster", "zh": "地堡克星"}
+{"n": 365, "k": "id_milestone_blitzkrieg_rot_scheint_die_sonne", "en": "Rot Scheint die Sonne", "zh": "阳光照耀着红色"}
+{"n": 366, "k": "id_milestone_blitzkrieg_taming_a_tiger", "en": "Taming a Tiger", "zh": "驯服老虎"}
+{"n": 367, "k": "id_milestone_blitzkrieg_rule_britannia", "en": "Rule Britannia", "zh": "统治大不列颠"}
+{"n": 368, "k": "id_milestone_west_fascist_regime", "en": "Fall of Fascist Regime in Italy", "zh": "意大利法西斯政权的没落"}
+{"n": 369, "k": "id_milestone_west_masters_of_the_north_african_shores", "en": "Masters of the North African Shores", "zh": "北非海岸的主宰"}
+{"n": 370, "k": "id_milestone_west_fall_of_rome", "en": "Fall of Rome", "zh": "罗马的沦陷"}
+{"n": 371, "k": "id_milestone_west_early_fall_of_rome", "en": "Early Fall of Rome", "zh": "罗马的先陨"}
+{"n": 372, "k": "id_milestone_west_a_second_front", "en": "A Second Front", "zh": "第二前线"}
+{"n": 373, "k": "id_milestone_west_oath_of_kufra", "en": "Oath of Kufra", "zh": "库夫拉的誓言"}
+{"n": 374, "k": "id_milestone_west_nuts", "en": "Nuts!", "zh": "疯子！"}
+{"n": 375, "k": "id_milestone_west_victory_in_the_west", "en": "Victory in the West", "zh": "西线大捷"}
+{"n": 376, "k": "id_milestone_west_not_much_of_a_gap", "en": "Not Much of a Gap", "zh": "不完美缺口"}
+{"n": 377, "k": "id_milestone_west_slopes_of_st_benedict", "en": "Slopes of St. Benedict", "zh": "圣本尼迪克特的山坡"}
+{"n": 378, "k": "id_milestone_west_according_to_plan", "en": "According to Plan", "zh": "依计行事"}
+{"n": 379, "k": "id_milestone_west_90_success", "en": "90% Success", "zh": "成功率90%"}
+{"n": 380, "k": "id_milestone_west_champagne_campaign", "en": "Champagne Campaign", "zh": "香槟战役"}
+{"n": 381, "k": "id_milestone_west_professionals_study_logistics", "en": "Professionals Study Logistics", "zh": "后勤物流专家"}
+{"n": 382, "k": "id_milestone_west_I_ll_be_dam_med", "en": "I’ll be Dam’d", "zh": "大惊失色"}
+{"n": 383, "k": "id_milestone_west_a_third_front", "en": "A Third Front", "zh": "第三前线"}
+{"n": 384, "k": "id_milestone_west_conquest_of_the_ruhr", "en": "Means of Production", "zh": "生产方式"}
+{"n": 385, "k": "id_milestone_west_fortress_buster", "en": "Festung Buster", "zh": "要塞克星"}
+{"n": 386, "k": "id_milestone_west_le_sang_vert", "en": "Le Sang Vert", "zh": "绿色血液"}
+{"n": 387, "k": "id_milestone_west_to_the_moon", "en": "To the Moon", "zh": "前往月球"}
+{"n": 388, "k": "id_milestone_west_bohemia", "en": "End of the Protectorate", "zh": "护国的终结"}
+{"n": 389, "k": "id_milestone_west_unter_den_linden", "en": "Unter den Linden", "zh": "菩提树下"}
+{"n": 390, "k": "id_milestone_west_viennese_waltz", "en": "Viennese Waltz", "zh": "维也纳华尔兹"}
+{"n": 391, "k": "id_front_situation_tunisia_c_tutorial_p_base", "en": "You are in charge of US forces during massive military maneuvers in Louisiana\nas a prelude to overseas invasions intended to gain a foothold in the European Theater.\n", "zh": "你负责在路易斯安那州的大规模军事演习期间统帅美军，这次行动将揭开海外入侵的序幕，目的就是在欧洲战区站稳脚跟。"}
+{"n": 392, "k": "id_front_situation_italy_c_west_p_base", "en": "The Mediterranean presents an opportunity to put pressure on\nthe Nazis until an invasion of Northern Europe can be launched.\nStarting with Operation Overlord, this theater will likely\nbecome a matter of secondary importance.\n", "zh": "地中海提供了向纳粹施压的机会，直到可以对北欧发起入侵。自霸王行动开始，该战区很有可能变成次要位置。"}
+{"n": 393, "k": "id_front_situation_france_c_west_p_base", "en": "Normandy landings are to be followed up by large scale offensives\nin Western Europe. The goal is to destroy the armed forces of the\nReich, and the only acceptable outcome will be an\nunconditional surrender.\n", "zh": "诺曼底登陆之后，紧随而来的将是西欧大规模的攻势。目的是要消灭纳粹德国的武装力量。除了无条件投降，德国将别无选择。"}
+{"n": 394, "k": "id_front_situation_north_c_barbarossa_p_dlc2", "en": "In the northern half of the front, Army Groups North and Center will drive on\nLeningrad and Moscow respectively. The open plains of Eastern Europe and the\nBaltics will gradually give way to the endless forests and bogs of the Russian\nheartland. Further north still, Finland uses this opportunity to reclaim lands\ntaken by Russia during the bitter Winter War of 1940.\n", "zh": "前线北半部，北方集团军群和中央集团军群将分别向列宁格勒和莫斯科推进。一路过去，东欧和波罗的海的开阔平原将慢慢被俄罗斯心脏地带的无尽森林和泥沼代替。继续往北，芬兰利用这次机会，重新夺回了惨痛的1940年冬季战争中被俄罗斯夺走的土地。"}
+{"n": 395, "k": "id_front_situation_south_c_barbarossa_p_dlc2", "en": "In the southern half of the front, Army Group South seeks to occupy the entire\nUkraine, aided by Germany’s allies Romania, Hungary, Italy and Slovakia. The\nmighty Dnieper River is a formidable barrier to cross, but after that there are\nno major barriers until the Volga River. Along the Black Sea coast, the vital\nports of Odessa, Sevastopol and Rostov will be fiercely contested.\n", "zh": "前线南半部，在德国盟国罗马尼亚、匈牙利、意大利和斯洛伐克的支援下，南方集团军群试图占领整个乌克兰。气势磅礴的第聂伯河是军群难以越过的巨大障碍，但只要闯过去，到达伏尔加河之前就没有重大障碍了。在黑海沿岸，敖德萨、塞瓦斯托波尔和罗斯托夫等重要港口将会面临激烈的争夺。"}
+{"n": 396, "k": "id_front_situation_eur_c_blitzkrieg_p_dlc1", "en": "This front is the main show: Germany must knock Poland out of the \nwar quickly, before re-orienting towards the West to invade France \nand the Low Countries. Depending on success there, an invasion of \nGreat Britain may be feasible.\n", "zh": "这条战线是重头戏：德军必须快速将波兰踢出战局，然后重新调转方向向西入侵法国和低地国家。如果那里的战斗取得胜利，也许就能进一步入侵英国。"}
+{"n": 397, "k": "id_front_situation_scandi_c_blitzkrieg_p_dlc1", "en": "Germany’s war industries rely on Swedish iron ore, much of which is \nshipped through Norwegian ports and waters. German dominance over \nthis region will secure the iron ore, and gain important bases for \nthe Kriegsmarine.  If the Allies move in, they can strangle the \nGerman economy and bomb German cities.\n", "zh": "德国的战争工业依赖的是瑞典的铁矿，其中大部分通过挪威的港口和水域进行运输。德国在该地区的主导地位将确保铁矿的安全，并让德国海军获得重要的基地。如果盟军攻入，他们将能够扼住德国的经济命脉并轰炸德国的城市。"}
+{"n": 398, "k": "id_front_situation_balkans_c_blitzkrieg_p_dlc1", "en": "Mussolini’s failed attack on Greece, plus a coup in Yugoslavia, have \nopened the door for the Allies. An Allied presence in the Balkans \nwould bring them within striking range of the vital Romanian \noilfields at Ploesti. German operations must be wrapped up quickly, \nto avoid delaying the planned invasion of Russia.\n", "zh": "墨索里尼攻击希腊失败，再加上南斯拉夫发生了政变，这为盟军打开了一扇大门。盟军进驻巴尔干半岛将能够让他们打击到罗马尼亚位于普洛耶什蒂的关键性油田。德军的行动必须速战速决，以免耽误入侵俄罗斯的计划。"}
+{"n": 399, "k": "id_front_status_title", "en": "Theater Map", "zh": "战区地图"}
+{"n": 400, "k": "id_front_status_blurb_conference", "en": "Select one of the scenarios for details. The scenarios are not playable until\nyou end the conference.\n", "zh": "选择其中一个场景查看详情。这些场景必须在你结束会议之后才能玩。"}
+{"n": 401, "k": "id_front_status_blurb_segment", "en": "Select one of the scenarios to play or view its history.\n", "zh": "选择其中一个场景进行游戏或查看其历史。"}
+{"n": 402, "k": "id_front_status_blurb_none", "en": "No scenarios to play in this theater at this time.\n", "zh": "该战区暂无可玩场景。"}
+{"n": 403, "k": "id_campaign_action_start_scenario", "en": "Start Scenario", "zh": "开始场景"}
+{"n": 404, "k": "id_campaign_action_continue_scenario", "en": "Continue Playing", "zh": "继续游戏"}
+{"n": 405, "k": "id_scenario_status_current", "en": "Current Scenario", "zh": "当前场景"}
+{"n": 406, "k": "id_scenario_status_playable", "en": "Playable Scenario", "zh": "可玩场景"}
+{"n": 407, "k": "id_scenario_status_completed", "en": "Completed Scenario", "zh": "已完成场景"}
+{"n": 408, "k": "id_scenario_status_locked", "en": "Locked Scenario", "zh": "未解锁场景"}
+{"n": 409, "k": "id_scenario_status_lost", "en": "Lost Scenario", "zh": "失去的场景"}
+{"n": 410, "k": "id_scenario_status_blurb_current", "en": "You must complete this scenario before attempting any of the others.\nYou may restart this scenario at any time.\n", "zh": "你必须先完成该场景，然后才能游玩其它场景。你可以随时重玩该场景。"}
+{"n": 411, "k": "id_scenario_status_blurb_playable", "en": "You may select any of the playable scenarios to play next.\n", "zh": "你可以选择任意可玩场景继续游戏。"}
+{"n": 412, "k": "id_scenario_status_blurb_completed", "en": "You may view this scenario in history mode.\nIf this was your last played scenario, you may also restart it.\n", "zh": "你可以在历史模式中查看此场景的回放。如果是你刚刚玩过的场景，还可以重玩。"}
+{"n": 413, "k": "id_scenario_status_blurb_lost", "en": "You may restart this scenario.", "zh": "你可以重玩该场景。"}
+{"n": 414, "k": "id_scenario_status_blurb_locked", "en": "You must complete other scenarios before this scenario becomes playable.\n", "zh": "你必须先完成其它场景才能解锁此场景。"}
+{"n": 415, "k": "id_scenario_status_blurb_locked_conference", "en": "You must end the conference before locked scenarios become playable.\n", "zh": "你必须先结束会议才能解锁可玩场景。"}
+{"n": 416, "k": "id_scenario_status_blurb_completed_conference", "en": "You may view this scenario in history mode, but not during conference.\n", "zh": "你可以在历史模式中查看此场景，但会议期间除外。"}
+{"n": 417, "k": "id_scenario_restart", "en": "Restart Scenario", "zh": "重新开始场景"}
+{"n": 418, "k": "id_scenario_view_history", "en": "View History", "zh": "查看历史"}
+{"n": 419, "k": "id_segment_restart", "en": "Restart From Last Conference", "zh": "从上一次会议重新开始"}
+{"n": 420, "k": "id_front_strategic_objectives_subtitle", "en": "STRATEGIC OBJECTIVES", "zh": "战略目标"}
+{"n": 421, "k": "id_front_strategic_plans_subtitle", "en": "STRATEGIC PLANS", "zh": "战略计划"}
+{"n": 422, "k": "id_front_strategic_plans", "en": "Capture all objectives listed to put a plan into\naction at the next conference (requires prestige).\n", "zh": "占领列表中的所有目标，在下次会议中将计划付诸实践（需要声望）。"}
+{"n": 423, "k": "id_scenario_bonus_blurb", "en": "Taking these objectives will improve your starting situation in future scenarios.\n", "zh": "占领这些目标将会改善你在未来场景中的开局。"}
+{"n": 424, "k": "id_scenario_strategic_blurb", "en": "Taking one of these objectives will enable you to put strategic plans into action (at next conference).\n", "zh": "占领这些目标之一，你将可以（在下次会议中）将战略计划付诸于实践。"}
+{"n": 425, "k": "id_hq_upgrades_available", "en": "HQ Upgrades Available", "zh": "总部升级可用"}
+{"n": 426, "k": "id_plans_available", "en": "Plans Available", "zh": "计划可用"}
+{"n": 427, "k": "id_hq_upgrade_command_points_line_1", "en": "COMMAND", "zh": "命令"}
+{"n": 428, "k": "id_hq_upgrade_command_points_line_2", "en": "POINTS", "zh": "点数"}
+{"n": 429, "k": "id_cinematic_intro_europe", "en": "EUROPE", "zh": "欧洲"}
+{"n": 430, "k": "id_cinematic_intro_africa", "en": "AFRICA", "zh": "非洲"}
+{"n": 431, "k": "id_card_free", "en": "FREE", "zh": "免费"}
+{"n": 432, "k": "id_card_persistent", "en": "PERSISTENT", "zh": "持久"}
+{"n": 433, "k": "id_card_no_recoup", "en": "no recoup", "zh": "没有收回"}
+{"n": 434, "k": "id_card_use_card", "en": "USE CARD", "zh": "使用卡牌"}
+{"n": 435, "k": "id_card_use_with", "en": "USE WITH", "zh": "配合"}
+{"n": 436, "k": "id_general_staff", "en": "General Staff", "zh": "参谋部"}
+{"n": 441, "k": "id_designer_notes", "en": "DESIGNER NOTES", "zh": "设计师笔记"}

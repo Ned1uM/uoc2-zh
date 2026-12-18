@@ -1,0 +1,125 @@
+{
+  "hashes": {
+    "packages.yml": "16a453e5f0903a36bdcc41aa5ff33242ff085c7d260cf906c9863cece0d4377c",
+    "lib/uoc2/paths.pyc": "97c5e67a935881d217b3cb2b947bb8aab7192f75512fac6e0535bb75ea7e00d4",
+    "lib/tools/localization.pyc": "765d3d78bd05daaeaa5f9010dbf616543d30990a93b03e1c58e6c304dd1a4894",
+    "lib/tools/yaml_.pyc": "5e0fdd4bf329a47c8b7c83956c29a94cdaa0ba8e1a70516dd2862a8298439533",
+    "manual/Manual - Unity of Command II - Revision 9.pdf": "fba9e733527011bf9a020915dd1555c6d63f9ea7e19994fe923127e907ffc0ca",
+    "manual/游戏手册 - 统一指挥 II - 修订第九版.pdf": "b69653ea52c8885805b262f13cd051c598f11cbc936863177ead102eb780f6c6",
+    "uoc2.exe": "d93ed5dbde6f29e91fefee2f32365516cba522c11ce5be9e60bf4b4b06cdff93"
+  },
+  "local_entries": 0,
+  "workshop_entries": 0,
+  "settings.yml": [
+    [
+      25,
+      "borderless: false"
+    ],
+    [
+      26,
+      "fullscreen: false"
+    ],
+    [
+      27,
+      "height: 1351"
+    ],
+    [
+      28,
+      "width: 2560"
+    ],
+    [
+      130,
+      "language: chi"
+    ],
+    [
+      138,
+      "ignore_system_ui_scaling: true"
+    ],
+    [
+      139,
+      "scale: 150"
+    ]
+  ],
+  "log.txt": [
+    [
+      17,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:410  Installed packages:"
+    ],
+    [
+      18,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\workshop\\content\\809230\\3742542328"
+    ],
+    [
+      19,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    C:\\Users\\NediuM\\AppData\\Local\\.uoc2\\_packages\\chi"
+    ],
+    [
+      20,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    C:\\Users\\NediuM\\AppData\\Local\\.uoc2\\_packages\\published_file_id.txt"
+    ],
+    [
+      21,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    C:\\Users\\NediuM\\AppData\\Local\\.uoc2\\_packages\\thumb.jpg"
+    ],
+    [
+      22,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc10"
+    ],
+    [
+      23,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc9"
+    ],
+    [
+      24,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc8"
+    ],
+    [
+      25,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc7"
+    ],
+    [
+      26,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc6"
+    ],
+    [
+      27,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc5"
+    ],
+    [
+      28,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc4"
+    ],
+    [
+      29,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc3"
+    ],
+    [
+      30,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc2"
+    ],
+    [
+      31,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc1"
+    ],
+    [
+      32,
+      "INF 2026-12-15 22:49:19,826                     uoc2.paths:412    E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\base"
+    ],
+    [
+      46,
+      "INF 2026-12-15 22:49:20,358                      uoc2.init:182  Display 0: 2560x1440 (0, 0, 2560, 1440) [Current]"
+    ],
+    [
+      66,
+      "INF 2026-12-15 22:49:23,169             tools.localization:93   Loading locale"
+    ],
+    [
+      72,
+      "INF 2026-12-15 22:49:33,866          uoc2.main_screen.ctrl:370  Creating campaign E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc2\\data\\campaigns\\barbarossa.usc"
+    ],
+    [
+      104,
+      "INF 2026-12-15 22:50:11,197          uoc2.main_screen.ctrl:370  Creating campaign E:\\Steam\\steamapps\\common\\Unity of Command 2\\_packages\\dlc3\\data\\campaigns\\moscow.usc"
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "tutorial": 366,
+  "objectives": {
+    "tutorial_5": {
+      "id_objective_name_brief_Move_to_Contact": "前进接敌",
+      "id_objective_name_brief_Natchitoches": "纳基托什",
+      "id_objective_name_brief_Secure_the_Flank": "保护侧翼"
+    },
+    "tutorial_6": {
+      "id_objective_name_brief_Cut_off_Point": "切断点",
+      "id_objective_name_brief_Destroy_Unit": "摧毁单位",
+      "id_objective_name_brief_Defend_Point": "防御点",
+      "id_objective_name_brief_Capture_Last": "最后夺取"
+    },
+    "tutorial_7": {
+      "id_objective_name_brief_Take_Prisoners": "俘获敌军",
+      "id_objective_name_brief_2nd_Outpost": "第2前哨",
+      "id_objective_name_brief_1st_Outpost": "第1前哨"
+    },
+    "tutorial_8": {
+      "id_objective_name_brief_Assault_Crossing": "强渡",
+      "id_objective_name_brief_River_Crossing": "渡河",
+      "id_objective_name_brief_Outmanoeuvre": "机动制胜",
+      "id_objective_name_brief_Alexandria": "亚历山大",
+      "id_objective_name_brief_1st_ZoC": "第1控制区",
+      "id_objective_name_brief_2nd_ZoC": "第2控制区"
+    },
+    "tutorial_91": {
+      "id_objective_name_brief_Leesville": "利斯维尔",
+      "id_objective_name_brief_Bridge_Crossing": "抢渡大桥"
+    },
+    "tutorial_92": {
+      "id_objective_name_brief_Supply": "补给",
+      "id_objective_name_brief_Recapture": "重新占领",
+      "id_objective_name_brief_Winnfield": "温菲尔德",
+      "id_objective_name_brief_Capture_last": "最后夺取",
+      "id_objective_name_brief_New_Hub": "新枢纽",
+      "id_objective_name_brief_Airfield": "机场"
+    }
+  },
+  "caption_checks": 25,
+  "button_checks": 25,
+  "in_game": false
+}

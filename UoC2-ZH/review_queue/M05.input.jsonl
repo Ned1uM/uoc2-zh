@@ -1,0 +1,50 @@
+{"n": 9711, "k": "id_date", "en": "{:%b %d, %Y}", "zh": "{:%b %d, %Y}", "text": "{:%b %d, %Y}"}
+{"n": 9821, "k": "id_security_steps", "en": "{} {}-step", "zh": "{}{}点战力", "text": "{} {}兵力点"}
+{"n": 9822, "k": "id_n_steps_infantry", "en": "{} infantry step ({})", "zh": "{}步兵战力（{}）", "text": "{}个步兵兵力点（{}）"}
+{"n": 9823, "k": "id_n_steps_mechanized", "en": "{} mechanized step ({})", "zh": "{}机械化战力（{}）", "text": "{}个机械化兵力点（{}）"}
+{"n": 9824, "k": "id_n_steps_armor", "en": "{} armor step ({})", "zh": "{}装甲兵战力（{}）", "text": "{}个装甲兵力点（{}）"}
+{"n": 9825, "k": "id_equipment_infantry", "en": "{} infantry ({})", "zh": "{}步兵（{}）", "text": "{}步兵（{}）"}
+{"n": 9826, "k": "id_equipment_armor", "en": "{} armor ({})", "zh": "{}装甲兵（{}）", "text": "{}装甲兵（{}）"}
+{"n": 9827, "k": "id_deploy_reorg_specialists", "en": "{} ({})", "zh": "{}（{}）", "text": "{}（{}）"}
+{"n": 9828, "k": "id_transient_message_reorg", "en": "+{} {} {} available in: {}", "zh": "+{}{}{}可用尚需：{}", "text": "+{}{}{}可用尚需：{}"}
+{"n": 9833, "k": "id_hq_xp_lost", "en": "{}: -{} XP (Unit KIA)", "zh": "{}：-{}点经验值（单位阵亡）", "text": "{}：-{}点经验值（单位阵亡）"}
+{"n": 9837, "k": "id_naval_unit_was_kia_card", "en": "Naval unit destroyed (card lost)", "zh": "海军单位已被摧毁（卡牌丢失）", "text": "海军单位已被摧毁（卡牌丢失）"}
+{"n": 9838, "k": "id_unit_kia_by_supply", "en": "{} KIA (out of supply)", "zh": "{}已阵亡（补给不足）", "text": "{}被摧毁（缺乏补给）"}
+{"n": 9841, "k": "id_reward_specialist", "en": "{}: {} added", "zh": "{}：{}已增加", "text": "{}：{}已增加"}
+{"n": 9842, "k": "id_reward_card", "en": "Take Reward {}", "zh": "接受奖励{}", "text": "接受奖励{}"}
+{"n": 9843, "k": "id_turn_cap", "en": "TURN {}", "zh": "回合{}", "text": "回合{}"}
+{"n": 9844, "k": "id_surrendered_nation", "en": "{} surrender", "zh": "{}投降", "text": "{}投降"}
+{"n": 9855, "k": "id_objective_failed", "en": "Objective Failed: {}", "zh": "未达成目标：{}", "text": "未达成目标：{}"}
+{"n": 9856, "k": "id_objective_lost", "en": "Objective Lost: {}", "zh": "失去的目标：{}", "text": "失去的目标：{}"}
+{"n": 9857, "k": "id_hq_branch_recovered", "en": "{}: {} Recovered", "zh": "{}：{}已恢复", "text": "{}：{}已恢复"}
+{"n": 9862, "k": "id_stragglers_free_reorg", "en": "0 CP to stragglers (level-3 force pool)", "zh": "散兵获得0个命令点数（3级兵库）", "text": "整编失散官兵消耗0指挥点（3级预备兵力池）"}
+{"n": 9891, "k": "id_sheet_unit_survive_turn", "en": "Keep Alive Until Turn {}", "zh": "保持存活直到回合{}结束", "text": "存活至第{}回合"}
+{"n": 9893, "k": "id_sheet_unit_kill_turn", "en": "Destroy Unit Before Turn {}", "zh": "在回合{}结束前摧毁单位", "text": "第{}回合前摧毁单位"}
+{"n": 9894, "k": "id_sheet_loss_max_step", "en": "Lose <{} Steps (Current: {})", "zh": "损失 <{}点战力（当前：{}）", "text": "损失少于{}个兵力点（当前：{}）"}
+{"n": 9895, "k": "id_sheet_loss_max_spec", "en": "Lose <{} Specialists (Current: {})", "zh": "损失 <{}点特种兵战力（当前：{}）", "text": "损失少于{}个配属分队（当前：{}）"}
+{"n": 9896, "k": "id_sheet_prisoners", "en": "Take {} Prisoners (Current: {})", "zh": "捕获{}名战俘（当前：{}）", "text": "捕获{}名战俘（当前：{}）"}
+{"n": 9897, "k": "id_sheet_destroy_max", "en": "Destroy <{} (Current: {})", "zh": "摧毁 <{}（当前：{}）", "text": "摧毁 <{}（当前：{}）"}
+{"n": 9899, "k": "id_sheet_hold_until_turn_1", "en": "Hold Until Turn 1", "zh": "占据直到回合1结束", "text": "占据直到回合1结束"}
+{"n": 9900, "k": "id_sheet_hold_until_turn", "en": "Hold Until Turn {}", "zh": "占据直到回合{}结束", "text": "占据直到回合{}结束"}
+{"n": 9902, "k": "id_sheet_take_hold_1_turn", "en": "Take, Hold for 1 Turn", "zh": "拿下并占据1回合", "text": "拿下并占据1回合"}
+{"n": 9903, "k": "id_sheet_take_hold_turns", "en": "Take and Hold Until Turn {}", "zh": "拿下并占据直到回合{}结束", "text": "拿下并占据直到回合{}结束"}
+{"n": 9904, "k": "id_sheet_take_by_hold", "en": "Take by Turn {} and Hold", "zh": "在回合{}拿下并占据", "text": "最迟第{}回合占领并守住"}
+{"n": 9905, "k": "id_sheet_take_by_hold_1_turn", "en": "Take by Turn {}, Hold for 1 Turn", "zh": "在回合{}拿下并占据1个回合", "text": "最迟第{}回合占领，守住1回合"}
+{"n": 9906, "k": "id_sheet_take_by_hold_turns", "en": "Take by Turn {}, Hold Until {}", "zh": "在回合{}拿下并占据直到{}", "text": "最迟第{}回合占领，守至第{}回合"}
+{"n": 9907, "k": "id_sheet_take_by", "en": "Take by Turn {}", "zh": "在回合{}拿下", "text": "最迟第{}回合占领"}
+{"n": 9925, "k": "id_sheet_turn", "en": " (Turn {})", "zh": "（回合：{}）", "text": "（回合：{}）"}
+{"n": 9930, "k": "id_sheet_total", "en": "Total: {}", "zh": "总计：{}", "text": "总计：{}"}
+{"n": 9931, "k": "id_sheet_campaign_total", "en": "Campaign Total: {}", "zh": "战役总计：{}", "text": "战役总计：{}"}
+{"n": 9981, "k": "id_combat_sheet_attacker_suppression", "en": "ATT: 1 sup {}%; 2 sup {}%", "zh": "攻击：{}% 1点压制；{}% 2点压制", "text": "攻击：{}% 1点压制；{}% 2点压制"}
+{"n": 9982, "k": "id_combat_sheet_armor_shift", "en": "ARMOR shift: {}", "zh": "装甲调整：{}", "text": "装甲调整：{}"}
+{"n": 9983, "k": "id_combat_sheet_armor_penalty", "en": "Armor penalty: {} ({})", "zh": "装甲惩罚：{}（{}）", "text": "装甲惩罚：{}（{}）"}
+{"n": 9984, "k": "id_combat_sheet_defender_armor_bonus", "en": "DFE armor bonus: {}% ({})", "zh": "防御装甲加成：{}%（{}）", "text": "防御装甲加成：{}%（{}）"}
+{"n": 9985, "k": "id_combat_sheet_defender_suppression_odds", "en": "DFE: 1 sup {}%; 2 sup {}%", "zh": "防御：{}% 1点压制；{}% 2点压制", "text": "防御：{}% 1点压制；{}% 2点压制"}
+{"n": 9986, "k": "id_combat_sheet_defender_suppression_reason", "en": "DFE: {} sup 100% ({})", "zh": "防御：100% {}点压制（{}）", "text": "防御：100% {}点压制（{}）"}
+{"n": 9987, "k": "id_combat_sheet_attacker_loss_shift", "en": "ATT loss shift: {} ({})", "zh": "攻击损失调整：{}（{}）", "text": "攻击损失调整：{}（{}）"}
+{"n": 9988, "k": "id_combat_sheet_defender_loss_shift", "en": "DFE loss shift: {} ({})", "zh": "防御损失调整：{}（{}）", "text": "防御损失调整：{}（{}）"}
+{"n": 9989, "k": "id_combat_sheet_retreat_shift", "en": "DFE retreat shift: {} ({})", "zh": "防御撤退调整：{}（{}）", "text": "防御撤退调整：{}（{}）"}
+{"n": 9990, "k": "id_combat_sheet_defender_sup", "en": "DFE: {} sup (on average)", "zh": "防御：{}点压制（平均）", "text": "防御：{}点压制（平均）"}
+{"n": 9991, "k": "id_combat_sheet_defender_to_remove_entr", "en": "DFE entr/fort: {}% to reduce", "zh": "防御壕沟/堡垒：{}%可减少", "text": "防御壕沟/堡垒：{}%可减少"}
+{"n": 9992, "k": "id_combat_sheet_defender_multi_remove_entr", "en": "DFE entr/fort: {}x {}% to reduce", "zh": "防御壕沟/堡垒：减少{}x{}%", "text": "防御壕沟/堡垒：减少{}x{}%"}
+{"n": 9993, "k": "id_combat_sheet_defender_to_ruin_city", "en": "DFE city: {}% to ruin", "zh": "防御城市：{}%可毁坏", "text": "防御城市：{}%可毁坏"}

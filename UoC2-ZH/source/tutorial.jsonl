@@ -1,0 +1,361 @@
+{"n": 9342, "k": "id_t_tutorial_5_turn_1_main_1", "en": "Basic controls: to pan (move the map), click anywhere on the ground and drag to pan around.", "zh": "基本控制：要进行平移（移动地图），点击地面任意位置并拖动即可平移。"}
+{"n": 9343, "k": "id_t_tutorial_5_turn_1_main_1a", "en": "Hold CTRL and drag left-right to rotate the map. Press CTRL+N to reorient the map north-south.", "zh": "按住CTRL并左右拖动可以旋转地图。按下CTRL+N组合键可以让地图变回南北朝向。"}
+{"n": 9344, "k": "id_t_tutorial_5_turn_1_main_1b", "en": "Hold CTRL and scroll up-down with the mouse wheel to zoom in and out.", "zh": "按住CTRL并上下滚动鼠标滚轮可以进行缩放。"}
+{"n": 9345, "k": "id_t_tutorial_5_turn_1_main_1c", "en": "Let's take a look at one of your units now, the 33rd US Infantry Division.", "zh": "现在来看看你统帅的一个单位，美国第33步兵师。"}
+{"n": 9346, "k": "id_t_tutorial_5_turn_1_main_1c_1", "en": "Once you select the unit, an orange outline will appear that shows you how far it can move in this turn.", "zh": "选择单位后会出现一个橙色轮廓，表示单位在本回合的移动范围。"}
+{"n": 9347, "k": "id_t_tutorial_5_turn_1_main_1c_2", "en": "The sheet on the right displays the unit's properties. You can mouse-over each of the icons to see more details in tooltips.", "zh": "右侧的资料页会显示单位的属性。你可以将鼠标悬停在各个图标上，查看工具提示中的更多详情。"}
+{"n": 9348, "k": "id_t_tutorial_5_turn_1_main_1d", "en": "You can now click anywhere within the orange outline to move the unit.", "zh": "现在，你可以点击橙色轮廓内的任意位置来移动单位。"}
+{"n": 9349, "k": "id_t_tutorial_5_turn_1_main_1d_1", "en": "Notice how, as soon as the unit has moved, the UNDO button goes green.", "zh": "注意，只要单位一移动，撤销按钮就会变绿。"}
+{"n": 9350, "k": "id_t_tutorial_5_turn_1_main_1d_2", "en": "You can move a unit multiple times, and you can undo all those moves. Try playing around to see what's possible.", "zh": "你可以多次移动一个单位，也可以撤销所有移动操作。试玩一下，看看能执行哪些操作。"}
+{"n": 9351, "k": "id_t_tutorial_5_turn_1_main_1e", "en": "A unit can move even farther by using extended movement.", "zh": "使用扩展移动可以将单位移动得更远。"}
+{"n": 9352, "k": "id_t_tutorial_5_turn_1_main_1e_1", "en": "To extend the unit's movement range use the mouse wheel or press SPACE.", "zh": "要扩展单位的移动范围，可以使用鼠标滚轮或按空格键。"}
+{"n": 9353, "k": "id_t_tutorial_5_turn_1_main_1e_2", "en": "The downside to extended movement is that the unit using it cannot also attack during the same turn.", "zh": "但扩展移动的不利之处在于，单位使用之后无法在同一回合中发动攻击。"}
+{"n": 9354, "k": "id_t_tutorial_5_turn_1_main_1f", "en": "It's time to get the tanks rolling! We are sending the US 1. Armored Division into enemy territory.", "zh": "该让坦克出动了！我们要派美国第1装甲师进入敌方领土。"}
+{"n": 9355, "k": "id_t_tutorial_5_turn_1_main_1f_1", "en": "In the process, we will push the front line forward, and uncover some of the greyed-out area called Fog of War.", "zh": "这个过程中，我们会把前线向前推进，并揭示一些被称为“战争迷雾”的灰色区域。"}
+{"n": 9356, "k": "id_t_tutorial_5_turn_1_main_2", "en": "We must start making our way towards the objectives for this scenario, so let's take a look at where they are.", "zh": "我们必须开始朝着此场景的目标前进，先来看看目标所处的位置吧。"}
+{"n": 9358, "k": "id_t_tutorial_5_turn_1_main_8", "en": "Now keep moving your units closer to the primary objective, using extended movement whenever possible.", "zh": "现在让你的单位逼近首要目标，情况允许的话就用扩展移动。"}
+{"n": 9359, "k": "id_t_tutorial_5_turn_1_main_8_1", "en": "Only after all of your units have moved, end the turn by pressing the End Turn button in the upper right.", "zh": "当你所有单位都移动后，按右上角的“结束回合”按钮即可结束本回合。"}
+{"n": 9360, "k": "id_t_tutorial_5_turn_2_main_1", "en": "Let's take a look at the 33 US ID again.", "zh": "我们再来看看美国第33步兵师。"}
+{"n": 9362, "k": "id_t_tutorial_5_turn_2_main_1_2", "en": "On the unit itself, the green X tells us that it's an inexperienced 'green' unit.", "zh": "在单位本身上，绿色的X表明这是毫无作战经验的“新兵”单位。"}
+{"n": 9363, "k": "id_t_tutorial_5_turn_2_main_1_3", "en": "Units gain XP in combat, and become 'regular' when they get to 100+ XP.", "zh": "单位在战斗中会获得经验值，当经验值达到100以上时就会变成“普通”单位。"}
+{"n": 9364, "k": "id_t_tutorial_5_turn_2_main_1a", "en": "The selected unit can move 3 hexes in most directions, but it cannot cross the river other then across a bridge.", "zh": "所选单位在大多数方向上都可以移动3个六边形网格，但不能渡河，除非河上有桥。"}
+{"n": 9365, "k": "id_t_tutorial_5_turn_2_main_1a_1", "en": "It starts the turn with 3 MPs (movement points) and it spends 1 MP per hex to move in clear terrain.", "zh": "回合开始时，单位拥有3移动点数（MP），在空地地形上每移动一个六边形网格消耗1移动点数。"}
+{"n": 9366, "k": "id_t_tutorial_5_turn_2_main_2", "en": "Anyway, onwards to victory!", "zh": "总之，向着胜利进发吧！"}
+{"n": 9367, "k": "id_t_tutorial_5_turn_2_main_2_1", "en": "By now, your units should be close to the primary objective. It's time to make contact with the enemy.", "zh": "现在，你的单位应该接近首要目标了，马上要与敌军接触。"}
+{"n": 9368, "k": "id_t_tutorial_5_turn_2_main_2_2", "en": "If the unit gets halted just short of the objective, this is because it ran into an enemy unit hidden in Fog of War.", "zh": "如果单位在接近目标时停止前进，那是因为遭遇到隐藏在战争迷雾中的敌方单位。"}
+{"n": 9369, "k": "id_t_tutorial_5_turn_2_main_3", "en": "Your units can only ever attack adjacent enemy units.", "zh": "你的单位只能攻击相邻的敌方单位。"}
+{"n": 9370, "k": "id_t_tutorial_5_turn_2_main_3_1", "en": "To initiate an attack, first make sure that your own unit is selected, then click on the enemy unit to attack.", "zh": "要发动攻击，首先确保选中自己的单位，然后点击要攻击的敌方单位。"}
+{"n": 9371, "k": "id_t_tutorial_5_turn_2_main_3_2", "en": "This location is our primary objective. If needed, use more than one unit to attack the enemy and capture it.", "zh": "这个位置就是我们的首要目标。需要的话，可以使用一个以上的单位攻击敌军并占领目标。"}
+{"n": 9372, "k": "id_t_tutorial_5_turn_2_main_4", "en": "The scenario will end after all the objectives have been taken.", "zh": "攻占所有目标后，场景将会结束。"}
+{"n": 9374, "k": "id_t_tutorial_5_turn_1_orders_1", "en": "Familiarize yourself with these controls, then press Next to proceed.", "zh": "熟悉这些控制，然后按“下一步”继续。"}
+{"n": 9375, "k": "id_t_tutorial_5_turn_1_orders_1c", "en": "Click on the unit to select it.", "zh": "点击单位将其选中。"}
+{"n": 9376, "k": "id_t_tutorial_5_turn_1_orders_1d", "en": "Move the unit, then undo.", "zh": "移动单位，然后撤销。"}
+{"n": 9377, "k": "id_t_tutorial_5_turn_1_orders_1e", "en": "Move the unit to the river bank using extended movement. Undo any previous moves if you need to.", "zh": "使用扩展移动将单位移至河岸边。需要时可以撤销此前的所有移动。"}
+{"n": 9378, "k": "id_t_tutorial_5_turn_1_orders_1f", "en": "Move the tank unit into the location indicated by the arrow.", "zh": "将坦克单位移至箭头所示的位置。"}
+{"n": 9379, "k": "id_t_tutorial_5_turn_1_orders_2", "en": "Click on each objective in the sheet to show its location on the map.", "zh": "点击资料页中的各个目标可以在地图上显示相应的位置。"}
+{"n": 9380, "k": "id_t_tutorial_5_turn_1_orders_8", "en": "Move all the units, then end the turn.", "zh": "移动所有单位，然后结束回合。"}
+{"n": 9381, "k": "id_t_tutorial_5_turn_2_orders_1a", "en": "Turn on the hex grid by pressing H.", "zh": "按下H键可以开启网格。"}
+{"n": 9382, "k": "id_t_tutorial_5_turn_2_orders_1a_1", "en": "Mouse-over the icons for Movement and Movement Points on the unit sheet.", "zh": "将鼠标悬停在单位资料页中的“移动”和“移动点数”图标上。"}
+{"n": 9383, "k": "id_t_tutorial_5_turn_2_orders_2", "en": "Locate the Move to Contact objective and move one of your units into it.", "zh": "找到“前往接触”目标，将你的一个单位移过去。"}
+{"n": 9384, "k": "id_t_tutorial_5_turn_2_orders_3", "en": "Attack the enemy unit.", "zh": "攻击敌方单位。"}
+{"n": 9385, "k": "id_t_tutorial_5_turn_2_orders_4", "en": "Continue moving towards the remaining objectives and eliminate all enemy units in your way.", "zh": "继续向其余目标移动，消灭行进路线上的所有敌方单位。"}
+{"n": 9386, "k": "id_t_tutorial_5_turn_3_orders_1", "en": "Complete the scenario.", "zh": "完成场景。"}
+{"n": 9387, "k": "id_t_tutorial_5_turn_1_tips_1", "en": "You can also pan using the WASD keys.", "zh": "你也可以使用WASD这几个键平移。"}
+{"n": 9388, "k": "id_t_tutorial_5_turn_1_tips_1a", "en": "You can also rotate using Q and E keys.", "zh": "你也可以使用Q和E键旋转。"}
+{"n": 9389, "k": "id_t_tutorial_5_turn_1_tips_1b", "en": "You can also zoom using U and I keys.", "zh": "你也可以使用U和I键缩放。"}
+{"n": 9390, "k": "id_t_tutorial_5_turn_1_tips_1c", "en": "Right-click if you want to to de-select the currently selected unit.", "zh": "点击右键可以取消选择当前选中的单位。"}
+{"n": 9391, "k": "id_t_tutorial_5_turn_1_tips_1d", "en": "The map is divided into HEXES, which is how the units move. Toggle the hex grid display by pressing H.", "zh": "地图分割成许多六边形网格，单位就在网格上移动。按下H键可以显示/隐藏网格。"}
+{"n": 9392, "k": "id_t_tutorial_5_turn_1_tips_1f", "en": "This move cannot be undone! Whenever Fog of War is uncovered by movement, undo is not allowed.", "zh": "这一步无法被撤销！只要移动时揭开了战争迷雾，就不允许执行撤销。"}
+{"n": 9393, "k": "id_t_tutorial_5_turn_1_tips_2", "en": "In any scenario, you must take all the primary objectives to win. Taking the bonuses is not necessary.", "zh": "在任何场景中，你都必须攻占所有首要目标才能胜利。额外目标并非一定要攻占。"}
+{"n": 9394, "k": "id_t_tutorial_5_turn_1_tips_8", "en": "If you're taking the Natchitoches bonus objective, you're doing it right.", "zh": "如果你要攻占“纳斯托什”额外目标，这么做就对了。"}
+{"n": 9395, "k": "id_t_tutorial_5_turn_2_tips_1", "en": "For detailed tooltips on XP and steps, mouse-over their icons in the unit sheet.", "zh": "有关经验值和战力的详细工具提示，将鼠标悬停在单位资料页的图标上即可查看。"}
+{"n": 9396, "k": "id_t_tutorial_5_turn_2_tips_1a", "en": "Hold T for Terrain View, which shows icons for rivers, bridges, and terrain.", "zh": "按住T键可以进入地形视图，其中会显示河流、桥梁和地形的图标。"}
+{"n": 9397, "k": "id_t_tutorial_5_turn_2_tips_2", "en": "Unlike in some other wargames, no 'ambush' or any other type of automatic combat happens in this situation.", "zh": "与其他一些战争游戏不同，这种情况下不会发生“伏击”或任何其他类型的自动战斗。"}
+{"n": 9398, "k": "id_t_tutorial_5_turn_2_tips_4", "en": "Make sure all your units have moved before pressing the End Turn button.", "zh": "按下“结束回合”按钮之前，确保所有单位都已移动。"}
+{"n": 9399, "k": "id_t_tutorial_6_turn_1_main_1", "en": "Amateurs talk strategy, professionals study logistics... or so the saying goes anyway.", "zh": "外行看策略，内行看后勤……反正俗话就是这么说的。"}
+{"n": 9400, "k": "id_t_tutorial_6_turn_1_main_1_1", "en": "Your units receive supplies at the start of each turn, but only if they are in a supplied location (hex).", "zh": "你的单位会在每回合开始时收到补给，但前提是处在补给位置（六边形网格）上。"}
+{"n": 9401, "k": "id_t_tutorial_6_turn_1_main_1_2", "en": "If left out of supply, units become less and less effective, and may even be lost completely after several turns.", "zh": "如果补给不足，单位的战斗力会越来越弱，甚至可能在几个回合后完全溃散。"}
+{"n": 9402, "k": "id_t_tutorial_6_turn_1_main_2", "en": "To see how the supplies get distributed, let's turn on Supply View.", "zh": "要查看补给配送情况，我们来开启补给视图。"}
+{"n": 9403, "k": "id_t_tutorial_6_turn_1_main_2b", "en": "In this view, supply icons are shown instead of the units. To go back to units, either right-click or press the Supply View button again.", "zh": "此视图中显示的是补给图标，而不是单位。要返回单位视图，点击右键或再次按“补给视图”按钮即可。"}
+{"n": 9404, "k": "id_t_tutorial_6_turn_1_main_3", "en": "Supply originates from a supply source, in this case the rail supply source indicated by the arrow.", "zh": "补给由补给源提供，在本例中是指箭头所示的铁路补给源。"}
+{"n": 9405, "k": "id_t_tutorial_6_turn_1_main_3_1", "en": "From there, it travels along rail (green barrel icons) for as long as there is an uninterrupted rail connection.", "zh": "只要铁路连接不中断，补给就能一直沿着铁路（绿色油桶图标）输送出去。"}
+{"n": 9406, "k": "id_t_tutorial_6_turn_1_main_3_2", "en": "Locations one hex away from the rail line are supplied (horizontal bar icons), but all others are not (red dot icons).", "zh": "距离铁路线一个网格的位置（横条图标）得到了补给，但所有其他位置（红点图标）则没有。"}
+{"n": 9407, "k": "id_t_tutorial_6_turn_1_main_6", "en": "We will now create a Supply Hub, from which trucks will be delivering supplies to locations farther away.", "zh": "我们现在要建立一个补给中枢，用卡车从这里将补给输送到更远的位置。"}
+{"n": 9408, "k": "id_t_tutorial_6_turn_1_main_6_1", "en": "In this view, blue barrel icons are shown in all locations where you can create a new supply hub.", "zh": "在此视图中，可以建立新补给中枢的所有位置都会显示蓝色油桶图标。"}
+{"n": 9409, "k": "id_t_tutorial_6_turn_1_main_7", "en": "The value on the newly-placed Supply Hub icon tells you how many Trucks have been committed (in this case 1).", "zh": "新放置的补给中枢图标上的数值表示已指派的卡车数量（在本例中为1）。"}
+{"n": 9410, "k": "id_t_tutorial_6_turn_1_main_7_1", "en": "A 1-truck hub has a range of 5 hexes, as shown by the numbers and the outline.", "zh": "如屏幕上的数字和轮廓所示，单卡车中枢的输送范围是5个六边形网格。"}
+{"n": 9411, "k": "id_t_tutorial_6_turn_1_main_10", "en": "Let us now take a look at what happens to units when they are out of supply.", "zh": "现在让我们来看看单位补给不足时会发生的情况。"}
+{"n": 9412, "k": "id_t_tutorial_6_turn_1_main_10_1", "en": "Inspect all the units, both friendly and enemy. Note how some of their steps are Suppressed (hollowed out dots).", "zh": "查看一下友方和敌方的所有单位。注意他们的部分战力是如何被压制的（中空的点）。"}
+{"n": 9413, "k": "id_t_tutorial_6_turn_1_main_10_2", "en": "Suppressed steps are combat-ineffective. They are still part of the unit though, and will recover over the following turns if the unit is in supply.", "zh": "战力被压制时会失去战斗力，但仍然属于这个单位，只要得到补给，就会在随后的回合中恢复过来。"}
+{"n": 9414, "k": "id_t_tutorial_6_turn_1_main_11", "en": "We will use the 5. US ID to cut off supply to an enemy unit and observe what happens over several turns.", "zh": "我们将用美国第5步兵师来切断一个敌方单位的补给，然后观察随后数回合发生的情况。"}
+{"n": 9415, "k": "id_t_tutorial_6_turn_1_main_11_1", "en": "This will cut the enemy unit off from its supply source.", "zh": "这将切断此敌方单位的补给源。"}
+{"n": 9416, "k": "id_t_tutorial_6_turn_1_main_11_2", "en": "It is not \"out of supply\" yet, but it will be when it tries to resupply at the start of its next turn.", "zh": "现在还没出现“补给不足”，但当这个单位在下回合开始后试图重新补给时就会出现。"}
+{"n": 9417, "k": "id_t_tutorial_6_turn_1_orders_1", "en": "Press Next to proceed.", "zh": "按“下一步”继续。"}
+{"n": 9418, "k": "id_t_tutorial_6_turn_1_orders_2", "en": "Press the Supply View button in the upper right corner of the screen.", "zh": "按下屏幕右上角的“补给视图”按钮。"}
+{"n": 9419, "k": "id_t_tutorial_6_turn_1_orders_6", "en": "Press the Create New Hub button.", "zh": "按下“建立新中枢”按钮。"}
+{"n": 9420, "k": "id_t_tutorial_6_turn_1_orders_7", "en": "Create a new Supply Hub by clicking on the rail hex indicated by the arrow.", "zh": "点击箭头所示的铁路网格，创建一个新的补给中枢。"}
+{"n": 9421, "k": "id_t_tutorial_6_turn_1_orders_7_1", "en": "Press ENTER or the Accept Supply Changes button to confirm.", "zh": "按下回车键或“接受对补给网络的变更”按钮确认。"}
+{"n": 9422, "k": "id_t_tutorial_6_turn_1_orders_11", "en": "Capture the Cut off Point objective by using extended movement.", "zh": "使用扩展移动占领“切断点”目标。"}
+{"n": 9423, "k": "id_t_tutorial_6_turn_1_tips_2", "en": "You can also hold V for Supply View.", "zh": "你也可以按住V键查看补给视图。"}
+{"n": 9424, "k": "id_t_tutorial_6_turn_1_tips_6", "en": "You are allowed to place Supply Hubs on the rail line itself, or up to 5 hexes away from it along a road.", "zh": "你可以将补给中枢放置在铁路线上，或距离铁路线最多5个网格的公路沿线上。"}
+{"n": 9425, "k": "id_t_tutorial_6_turn_1_tips_11", "en": "For extended movement, press SPACE or scroll with the mouse wheel.", "zh": "要进行扩展移动，按空格键或滚动鼠标滚轮。"}
+{"n": 9426, "k": "id_t_tutorial_6_turn_2_main_1", "en": "The enemy unit we cut off in the last turn is now out of supply, as you can tell by the red exclamation point icon.", "zh": "上一回合中被我们切断补给的敌方单位现在补给不足，这一点可以从红色感叹号图标看出来。"}
+{"n": 9427, "k": "id_t_tutorial_6_turn_2_main_1_1", "en": "But so is our own 5. US ID, just to the north of it, it seems!", "zh": "然而在对方的北面，我方的美国第5步兵师似乎也遭遇到同样的状况！"}
+{"n": 9428, "k": "id_t_tutorial_6_turn_2_main_1_2", "en": "On the first turn out of supply, the only effect is that previously suppressed steps do not recover like they otherwise would.", "zh": "在补给不足的第一回合，唯一的效果是此前被压制的战力不会像原本一样恢复。"}
+{"n": 9429, "k": "id_t_tutorial_6_turn_2_main_1_3", "en": "For this reason, the enemy unit still has 1 step suppressed, the same as in the last turn. Our own unit is unchanged.", "zh": "因此，敌方单位与上一回合相同，仍有1点战力被压制。我方单位没有变化。"}
+{"n": 9430, "k": "id_t_tutorial_6_turn_2_main_2", "en": "In Supply View, our unit is shown as 1-turn out of supply (red exclamation point), but also out of reach of the supply network (diamond-shaped icon).", "zh": "在补给视图中，我方单位显示为1回合补给不足（红色感叹号），但同样无法连接到补给网络（钻石形图标）。"}
+{"n": 9431, "k": "id_t_tutorial_6_turn_2_main_2_1", "en": "Note how our other unit, the 27. US ID, is not shown in Supply View at all.", "zh": "注意，我们另一个单位美国第27步兵师完全没显示在补给视图中。"}
+{"n": 9432, "k": "id_t_tutorial_6_turn_2_main_2_2", "en": "That unit has started the turn in-supply, and is beginning to recover at the rate of two steps per turn.", "zh": "此单位已经开始了回合内补给，会以每回合2点战力的速度恢复。"}
+{"n": 9433, "k": "id_t_tutorial_6_turn_2_main_3", "en": "Thankfully, the 5. US ID can supply itself for the turn by capturing the enemy Supply Hub nearby.", "zh": "谢天谢地，美国第5步兵师可以通过占领附近的敌方补给中枢，在本回合获得补给。"}
+{"n": 9434, "k": "id_t_tutorial_6_turn_2_main_3_1", "en": "Our unit is supplied for now, but if you look at the Supply View, you'll see that it's still outside the Supply Network.", "zh": "我方单位现在已经得到补给，但如果再看看补给网络，你就会发现它仍然在补给网络之外。"}
+{"n": 9435, "k": "id_t_tutorial_6_turn_2_main_3_2", "en": "Let's see whether we can do something about that...", "zh": "我们来看看能否做些什么……"}
+{"n": 9436, "k": "id_t_tutorial_6_turn_2_main_4", "en": "In order to resolve the supply problem more permanently, we will extend the range of our existing supply hub.", "zh": "为了更长久地解决补给问题，我们要扩展现有补给中枢的输送范围。"}
+{"n": 9437, "k": "id_t_tutorial_6_turn_2_main_4_1", "en": "Scroll with the mouse wheel to add or remove trucks. You can also use the UP and DOWN keys.", "zh": "使用鼠标滚轮可以添加或移除卡车。你也可以使用向上和向下键操作。"}
+{"n": 9438, "k": "id_t_tutorial_6_turn_2_main_5", "en": "Finally, let's move the 5. US ID next to the cut-off enemy unit. We will be observing, over the following turns, how it deteriorates without supplies.", "zh": "最后，我们将美国第5步兵师移动到被切断补给的敌方单位旁边。在接下来的回合里，我们将观察该单位在失去补给后的情况会如何恶化。"}
+{"n": 9439, "k": "id_t_tutorial_6_turn_2_main_5_1", "en": "Mouse-over the enemy unit to see the combat prediction. It shows our own predicted losses (left) vs. theirs (right).", "zh": "将鼠标悬停在敌方单位上可以查看作战预测。上面会显示我方预测的损失（左）与对方的损失（右）。"}
+{"n": 9440, "k": "id_t_tutorial_6_turn_2_main_5_2", "en": "At the moment the odds are not looking good for our green recruits. Let's wait this one out...", "zh": "目前，胜算对我们的新兵来说并不大。我们再等一等……"}
+{"n": 9441, "k": "id_t_tutorial_6_turn_2_orders_2", "en": "Hold V to quickly look at Supply View.", "zh": "按住V键快速查看补给视图。"}
+{"n": 9442, "k": "id_t_tutorial_6_turn_2_orders_3", "en": "Overrun the enemy Supply Hub by moving the 5. US ID into it.", "zh": "将美国第5步兵师移动到敌方补给中枢上，占领中枢。"}
+{"n": 9443, "k": "id_t_tutorial_6_turn_2_orders_4", "en": "Press the Supply Network button, then select our existing supply hub.", "zh": "按“补给网络”按钮，然后选择我们现有的补给中枢。"}
+{"n": 9444, "k": "id_t_tutorial_6_turn_2_orders_4_1", "en": "Add trucks up to the maximum (5), then press ENTER to accept changes.", "zh": "添加卡车至最大数量（5），然后按回车键接受变更。"}
+{"n": 9445, "k": "id_t_tutorial_6_turn_2_orders_5", "en": "Move our unit closer. Do NOT attack.", "zh": "将我方单位移近一些。不要攻击。"}
+{"n": 9446, "k": "id_t_tutorial_6_turn_2_tips_5", "en": "Do NOT attack, just End Turn.", "zh": "不要攻击，结束回合就行了。"}
+{"n": 9447, "k": "id_t_tutorial_6_turn_3_main_1", "en": "The effect on units depends on how long a unit has been out of supply, and its experience level.", "zh": "对单位的影响取决于单位补给不足的时长及其经验等级。"}
+{"n": 9448, "k": "id_t_tutorial_6_turn_3_main_1_1", "en": "At two turns out of supply, the unit loses its Action Point (it cannot attack), and some of its steps get suppressed, depending on its experience level.", "zh": "两回合补给不足后，单位会失去行动点数（即无法攻击），而且部分战力受到压制，具体取决于其经验等级。"}
+{"n": 9449, "k": "id_t_tutorial_6_turn_3_orders_1", "en": "Observe the out-of-supply effect on the enemy unit. Do NOT attack it.", "zh": "观察敌方单位身上的补给不足效果。不要攻击它。"}
+{"n": 9450, "k": "id_t_tutorial_6_turn_3_tips_1", "en": "Don't forget to check how the combat prediction improves this turn.", "zh": "别忘记检查此回合的作战预测有何改进。"}
+{"n": 9451, "k": "id_t_tutorial_6_turn_4_main_1", "en": "At three turns out of supply, besides not having its Action Point, ALL of the unit's steps are now suppressed.", "zh": "三回合补给不足后，除了没有行动点数之外，单位的所有战力现在全面受到压制。"}
+{"n": 9452, "k": "id_t_tutorial_6_turn_4_main_1_1", "en": "Such units also get 1 MP (movement point) less than normal. They cannot cross rivers, and do not capture enemy territory while moving.", "zh": "这种单位比正常情况还少1移动点数（MP）。他们无法渡河，移动时也无法占领敌方领土。"}
+{"n": 9453, "k": "id_t_tutorial_6_turn_4_tips_1", "en": "Note how the exclamation point icon is stronger with every turn out of supply.", "zh": "注意感叹号图标是如何随着每回合补给不足而越发显著的。"}
+{"n": 9454, "k": "id_t_tutorial_6_turn_5_main_1", "en": "If a unit is four or more turns out of supply, it will lose 3 steps per turn until it is completely lost.", "zh": "如果单位超过四个回合补给不足，则将每回合失去3点战力，直至完全失去为止。"}
+{"n": 9455, "k": "id_t_tutorial_6_turn_5_main_1_1", "en": "In this game, your success (or failure) will often come down to how well you manage your own supply network... and how you pick apart the enemy's.", "zh": "在这款游戏中，成败往往取决于你如何妥善管控己方补给网络......以及如何拆解敌方的补给网络。"}
+{"n": 9456, "k": "id_t_tutorial_6_turn_5_main_1_2", "en": "Good luck!", "zh": "祝你好运！"}
+{"n": 9457, "k": "id_t_tutorial_6_turn_5_orders_1", "en": "Capture the last objective to complete this training exercise.", "zh": "占领最后一个目标，完成本次训练。"}
+{"n": 9458, "k": "id_t_tutorial_7_turn_1_main_1", "en": "Each on-map unit is subordinated to a Headquarters, shown on the map as a frame displaying the HQ's national flag.", "zh": "地图上每个单位都隶属于一个总部，在地图上显示为一个插有国旗的底框。"}
+{"n": 9459, "k": "id_t_tutorial_7_turn_1_main_1_1", "en": "A dashed white line outlines the HQ's command range, and marks its units.", "zh": "总部的命令范围及其所属单位均由白色轮廓虚线圈出。"}
+{"n": 9460, "k": "id_t_tutorial_7_turn_1_main_2", "en": "While the HQ is selected, subordinate units that lie outside its command range are marked with a red dash.", "zh": "选中总部后，位于总部命令范围之外的下属单位以红色虚线标示。"}
+{"n": 9461, "k": "id_t_tutorial_7_turn_1_main_2_1", "en": "The white exclamation point means the same, except that it stays visible even when the HQ is not selected.", "zh": "白色感叹号也是相同的含义，只不过它即使在总部未被选中时也仍然可以看见。"}
+{"n": 9462, "k": "id_t_tutorial_7_turn_1_main_4", "en": "Let's take a closer look at the HQ itself.", "zh": "我们来仔细看看总部本身。"}
+{"n": 9463, "k": "id_t_tutorial_7_turn_1_main_4_1", "en": "The bar contains the five standard HQ branches: Engineering, Logistics, Operations, Intel, and Force Pool.", "zh": "总部条上包含五个标准总部分支：工程建设、后勤、作战、情报和兵库。"}
+{"n": 9464, "k": "id_t_tutorial_7_turn_1_main_4_2", "en": "Each branch, in turn, contains Actions that the HQ can perform, such as building a pontoon bridge.", "zh": "每个分支依次包含总部可以执行的行动，如架设浮桥等。"}
+{"n": 9465, "k": "id_t_tutorial_7_turn_1_main_6", "en": "Every HQ receives a certain number of Command Points (CPs) at the start of each turn.", "zh": "各总部在每回合开始时会获得一定数量的命令点数（CP）。"}
+{"n": 9466, "k": "id_t_tutorial_7_turn_1_main_6_1", "en": "In this case, the 2nd Army HQ started the turn with 8 CPs, and it still has all 8 of them, because it hasn't yet performed any actions this turn.", "zh": "就现在的例子来说，第2军总部在回合开始时有8个命令点数，目前全部剩余，因为本回合尚未执行任何行动。"}
+{"n": 9467, "k": "id_t_tutorial_7_turn_1_main_6_2", "en": "The cost for each action is shown on its button. For example, the Emergency Supply action costs 3 CPs to perform.", "zh": "每个行动的消耗显示在相应的按钮上。例如，执行应急补给行动需要消耗3个命令点数。"}
+{"n": 9468, "k": "id_t_tutorial_7_turn_1_main_7", "en": "The 6. US ID is out of supply. Let's see how the 2nd Army can use Emergency Supply to re-supply them.", "zh": "美国第6步兵师补给不足。让我们看看第2军能如何利用应急补给来对其进行重新补给。"}
+{"n": 9469, "k": "id_t_tutorial_7_turn_1_main_7_1", "en": "However, before that, the unit needs to be within 2nd Army's range to benefit from any HQ action.", "zh": "不过在那之前，此单位必须位于第2军的命令范围内才能从总部行动中受益。"}
+{"n": 9470, "k": "id_t_tutorial_7_turn_1_main_7_2", "en": "While a unit is selected, its parent HQ's bar is visible. Now that we moved our unit into range, this bar is also enabled.", "zh": "选中一个单位后，其隶属总部的总部条将会显现。现在我们将单位移动到了范围内，这时总部条同样已启用。"}
+{"n": 9471, "k": "id_t_tutorial_7_turn_1_main_8", "en": "There are two ways to perform any HQ action: by selecting the HQ, or by selecting the unit itself.", "zh": "执行总部行动的方法有两种：选择总部，或选择单位本身。"}
+{"n": 9472, "k": "id_t_tutorial_7_turn_1_main_8_1", "en": "With the HQ selected, first click on the Emergency Supply button, and then click on our unit to re-supply it.", "zh": "选中总部后，先点击“应急补给”按钮，然后点击我们要重新补给的单位。"}
+{"n": 9473, "k": "id_t_tutorial_7_turn_1_main_8_2", "en": "You can also test the alternative if you want! Undo your last action, then select the unit (not the HQ), and re-supply it.", "zh": "愿意的话，你也可以试试另一种方法！撤销上一个行动，然后选择单位（而不是总部），然后重新补给。"}
+{"n": 9474, "k": "id_t_tutorial_7_turn_1_main_9", "en": "Stragglers are disorganized remnants of defeated units that remain present on the battlefield.", "zh": "散兵是指单位被击败后仍留在战场上的溃散残兵。"}
+{"n": 9475, "k": "id_t_tutorial_7_turn_1_main_9_1", "en": "At the start of each turn, they move towards the nearest HQ or Supply Hub to be reorganized.", "zh": "每回合开始时，他们会向最近的总部或补给中枢移动来进行重组。"}
+{"n": 9476, "k": "id_t_tutorial_7_turn_1_main_9_2", "en": "Straggler reorg is the first thing every HQ does in a turn. It automatically spends 1 CP per straggler, before the player even gets to move.", "zh": "散兵重组是各个总部在每回合中的第一要务。在玩家开始移动之前，此项行动会自动为每个散兵花费1个命令点数。"}
+{"n": 9477, "k": "id_t_tutorial_7_turn_1_main_10", "en": "Enemy stragglers can be taken prisoner simply by rolling over them.", "zh": "只要经过敌方散兵身边，就能捕获他们作为战俘。"}
+{"n": 9478, "k": "id_t_tutorial_7_turn_1_main_10_1", "en": "HQs gather intel from prisoners and, as a result, an Intel Marker has appeared.", "zh": "总部会从战俘身上收集情报，由此出现情报标记。"}
+{"n": 9479, "k": "id_t_tutorial_7_turn_1_main_10_2", "en": "The marker indicates the presence of a previously unknown enemy infantry unit.", "zh": "这个标记表示存在此前未知的步兵单位。"}
+{"n": 9480, "k": "id_t_tutorial_7_turn_1_main_12", "en": "Units near the 1st Outpost objective are positioned on the bank of a major river.", "zh": "“第1前哨”目标附近的单位位于一条主河道的岸边。"}
+{"n": 9481, "k": "id_t_tutorial_7_turn_1_main_12_1", "en": "A direct attack across the river is not possible. We need to create a pontoon bridge to cross, and only then attack.", "zh": "你不可能直接越过河道攻击。我们需要架设一座浮桥渡河，只有这样才能发动攻击。"}
+{"n": 9482, "k": "id_t_tutorial_7_turn_1_main_12_2", "en": "Bridges take one turn to build. We have nothing else to do this turn, so let's press End Turn and move on.", "zh": "架设桥梁需要一个回合。此回合我们没有其他事情可做，那就按结束回合继续吧。"}
+{"n": 9483, "k": "id_t_tutorial_7_turn_1_orders_1", "en": "Click on the 2nd Army HQ to select it.", "zh": "点击第2军总部将其选中。"}
+{"n": 9484, "k": "id_t_tutorial_7_turn_1_orders_4", "en": "Click on the Show HQ Bar button.", "zh": "点击显示总部条按钮。"}
+{"n": 9485, "k": "id_t_tutorial_7_turn_1_orders_7", "en": "Move the 6. US ID to within HQ range.", "zh": "将美国第6步兵师移动到总部范围内。"}
+{"n": 9486, "k": "id_t_tutorial_7_turn_1_orders_8", "en": "Emergency Supply the 6. US ID.", "zh": "应急补给美国第6步兵师。"}
+{"n": 9487, "k": "id_t_tutorial_7_turn_1_orders_9", "en": "Attack the enemy unit beneath the arrow, but do NOT move the tank.", "zh": "攻击箭头下方的敌方单位，但不要移动坦克。"}
+{"n": 9488, "k": "id_t_tutorial_7_turn_1_orders_10", "en": "Collect all prisoners with the tank unit.", "zh": "用坦克单位接收所有战俘。"}
+{"n": 9489, "k": "id_t_tutorial_7_turn_1_orders_12", "en": "Select the HQ, and use the Create Bridge action to build a bridge nearby.", "zh": "选择总部，使用架设桥梁行动在附近架设一座桥梁。"}
+{"n": 9490, "k": "id_t_tutorial_7_turn_1_tips_1", "en": "You can also select the HQ by clicking on its selector button on the right.", "zh": "你也可以点击右侧的总部选择按钮来选中总部。"}
+{"n": 9491, "k": "id_t_tutorial_7_turn_1_tips_2", "en": "Unlike in some other wargames, a unit suffers no combat penalties for being outside of its HQ range.", "zh": "与其他一些战争游戏不同，不在隶属总部命令范围内的单位并不会受到作战惩罚。"}
+{"n": 9492, "k": "id_t_tutorial_7_turn_1_tips_4", "en": "Being a training HQ, the 2nd Army has only a handful of actions at its disposal.", "zh": "作为训练总部，第2军只能采取少数几种行动。"}
+{"n": 9493, "k": "id_t_tutorial_7_turn_1_tips_7", "en": "You could re-supply the unit right there in the HQ bar, but don't do it just yet.", "zh": "你可以就在总部条上重新补给此单位，但先别急着操作。"}
+{"n": 9494, "k": "id_t_tutorial_7_turn_1_tips_8", "en": "Either way, note how exactly 3 CPs get deducted from the HQ for this action.", "zh": "无论用哪种方法，要注意的是总部将有3个命令点数因该行动而扣除。"}
+{"n": 9495, "k": "id_t_tutorial_7_turn_1_tips_12", "en": "Hold T to see the bridge in Terrain View. It is shown as impassable (red).", "zh": "按住T键可以在地形视图下查看桥梁。这里显示为无法通行（红色）。"}
+{"n": 9496, "k": "id_t_tutorial_7_turn_2_main_1", "en": "Your troops can now cross the river but the predictions for direct attack are not favorable.", "zh": "你的单位现在可以渡河了，但直接攻击的预测对我们并不利。"}
+{"n": 9497, "k": "id_t_tutorial_7_turn_2_main_1_1", "en": "In situations like this, it's better to weaken the enemy first, before proceeding with the main attack.", "zh": "碰上这样的情况，最好是先削弱敌方，然后再发起总攻。"}
+{"n": 9498, "k": "id_t_tutorial_7_turn_2_main_1_2", "en": "We will be using the Feint Attack action, from the Operations branch of the 2nd Army HQ.", "zh": "我们将从第2军总部的作战分支中，使用佯攻行动。"}
+{"n": 9499, "k": "id_t_tutorial_7_turn_2_main_2", "en": "Press the button for Feint Attack on the HQ bar, then click on the enemy unit to go ahead with the feint.", "zh": "在总部条上按下“佯攻”按钮，然后点击敌方单位实施佯攻。"}
+{"n": 9500, "k": "id_t_tutorial_7_turn_2_main_2_1", "en": "One enemy step suppressed is not bad! Let's see if we can repeat this with the other infantry unit as well.", "zh": "有1点敌方战力被压制，效果还不错！让我们看看能否再用其他步兵单位来重复这项行动。"}
+{"n": 9501, "k": "id_t_tutorial_7_turn_2_main_2_2", "en": "Your tank can then proceed with a regular attack to kill the enemy unit. If possible, take the objective in this turn.", "zh": "然后你的坦克就能发动常规攻击，消灭此敌方单位了。可能的话，就在本回合攻占目标吧。"}
+{"n": 9502, "k": "id_t_tutorial_7_turn_2_main_3", "en": "Our infantry unit in the 2nd Outpost objective is at reduced strength.", "zh": "位于“第2前哨”目标上的我方步兵单位兵力有所下降。"}
+{"n": 9503, "k": "id_t_tutorial_7_turn_2_main_3_1", "en": "We would like the HQ to reinforce it, but the unit is out of range.", "zh": "我们希望总部予以增援，但此单位并不在范围内。"}
+{"n": 9504, "k": "id_t_tutorial_7_turn_2_main_3_2", "en": "We can't move the unit towards the HQ, as we don't want it leaving its post.", "zh": "由于不希望让此单位离开据点，所以我们无法将其向总部移动。"}
+{"n": 9505, "k": "id_t_tutorial_7_turn_2_main_3_3", "en": "Instead, we will move the HQ, which will put the unit in range all the same.", "zh": "但如果换成移动总部，我们同样能使此单位进入命令范围内。"}
+{"n": 9506, "k": "id_t_tutorial_7_turn_2_main_5", "en": "When an HQ moves, all its remaining CPs go to zero.", "zh": "当总部移动时，所有剩余的命令点数都会归零。"}
+{"n": 9507, "k": "id_t_tutorial_7_turn_2_main_5_1", "en": "This means no more actions for the HQ, except for Deploy Step which does not cost CP to begin with.", "zh": "这意味着除了不消耗命令点数的部署战力行动之外，总部无法再执行其他行动了。"}
+{"n": 9508, "k": "id_t_tutorial_7_turn_2_main_5_2", "en": "Deploy all four infantry steps to our unit guarding the 2nd Outpost.", "zh": "将所有四点步兵战力部署到我们守卫第2前哨的单位上。"}
+{"n": 9509, "k": "id_t_tutorial_7_turn_2_main_6", "en": "Click on the Enroute Units button in the upper right of the screen.", "zh": "点击屏幕右上角的“在途单位”按钮。"}
+{"n": 9510, "k": "id_t_tutorial_7_turn_2_main_6_1", "en": "If you are to receive any new units during a battle, they will be listed here.", "zh": "如果你会在战斗中获得新单位，这些单位会列于此处。"}
+{"n": 9511, "k": "id_t_tutorial_7_turn_2_main_7", "en": "Now click on Enroute HQs.", "zh": "现在点击在途总部。"}
+{"n": 9512, "k": "id_t_tutorial_7_turn_2_main_7_1", "en": "An HQ can be in the same hex as a friendly unit. When selected, use TAB to switch between unit and HQ.", "zh": "总部可以与友方单位处于同一六边形网格上。选择时，使用TAB键切换单位和总部。"}
+{"n": 9513, "k": "id_t_tutorial_7_turn_2_main_7_2", "en": "HQ bar color will change as you switch between unit and HQ. Black is always used for units, gold for HQs.", "zh": "总部条的颜色会随着你切换单位和总部而改变。黑色始终表示单位，金色则表示总部。"}
+{"n": 9514, "k": "id_t_tutorial_7_turn_2_main_8", "en": "This completes the tutorial.", "zh": "教程到此结束。"}
+{"n": 9515, "k": "id_t_tutorial_7_turn_2_main_8_1", "en": "If there are any objectives left to be taken, do so and then end the scenario.", "zh": "如果还有目标要攻占，请采取行动然后结束场景。"}
+{"n": 9516, "k": "id_t_tutorial_7_turn_2_orders_1", "en": "Select the 2nd Army HQ, and mouse over the Feint Attack button.", "zh": "选择第2军总部，然后将鼠标悬停在佯攻按钮上。"}
+{"n": 9517, "k": "id_t_tutorial_7_turn_2_orders_2", "en": "Move one of your infantry units across the river, to a hex next to the enemy.", "zh": "移动一个步兵单位渡河，到达敌方旁边的六边形网格上。"}
+{"n": 9518, "k": "id_t_tutorial_7_turn_2_orders_3", "en": "Press the Move HQ button, then move the 2nd Army HQ across the river.", "zh": "按下“移动总部”按钮，然后移动第2军总部渡河。"}
+{"n": 9519, "k": "id_t_tutorial_7_turn_2_orders_5", "en": "Click on Deploy Step and select US infantry from the pull-up menu.", "zh": "点击部署战力，然后从下拉菜单中选择美军步兵。"}
+{"n": 9520, "k": "id_t_tutorial_7_turn_2_orders_6", "en": "Select the 1. US Armd, then deploy it to the hex indicated by the orange icon.", "zh": "选择美国第1装甲师，然后部署到橙色图标所示的六边形网格上。"}
+{"n": 9521, "k": "id_t_tutorial_7_turn_2_orders_7", "en": "Select the Armoured Corps HQ, and deploy it to the same hex.", "zh": "选择装甲部队总部并部署到同一网格上。"}
+{"n": 9522, "k": "id_t_tutorial_7_turn_2_tips_2", "en": "To quickly access Operations, use the mouse-wheel while hovering over the enemy unit.", "zh": "要快速进入作战菜单，将鼠标悬停在敌方单位上时使用滚轮即可。"}
+{"n": 9523, "k": "id_t_tutorial_7_turn_2_tips_5", "en": "All the deployed steps are suppressed. They'll activate in the upcoming turns.", "zh": "所有新部署的战力会处于被压制状态，将在之后的回合中激活。"}
+{"n": 9524, "k": "id_t_tutorial_7_turn_2_tips_7", "en": "If the HQ bar does not fit on the screen press CTRL-1 to adjust.", "zh": "如果总部条与屏幕不相契合，按下CTRL和数字1键进行调整。"}
+{"n": 9527, "k": "id_t_tutorial_8_turn_1_main_1_2", "en": "This artillery 'spec' provides a strong punch but, being towed, is suppressed whenever the unit moves.", "zh": "该炮击“特种兵”能提供强大的火力，但当单位移动时，会因炮具被拖曳而受到压制。"}
+{"n": 9528, "k": "id_t_tutorial_8_turn_1_main_2", "en": "We are advancing through a corridor between two rivers, a major one to the north and a minor in the south.", "zh": "我们要穿越两条河道之间的走廊地带，北面是一条主河道，南面则是一条小河道。"}
+{"n": 9529, "k": "id_t_tutorial_8_turn_1_main_2_1", "en": "Units can attack across a minor river (thin line). They may cross if their turn started on the river bank, but they are stopped after the crossing.", "zh": "单位可以跨过小河道（细线表示）进行攻击。如果单位在回合开始时位于河岸边，则可以渡河，但渡河之后会停下。"}
+{"n": 9530, "k": "id_t_tutorial_8_turn_1_main_2_2", "en": "Major rivers (thick line) are impassable for attacks and movement, unless an HQ action is used.", "zh": "主河道（粗线表示）无法通行，除非采用总部行动，否则不能攻击和移动。"}
+{"n": 9531, "k": "id_t_tutorial_8_turn_1_main_3", "en": "Assault Crossing is an HQ action in the Engineering branch. It is used to attack an enemy unit across a major river.", "zh": "强渡是工程建设分支中的一项总部行动，用于渡过主河道对敌方单位发动攻击。"}
+{"n": 9532, "k": "id_t_tutorial_8_turn_1_main_4", "en": "River Crossing is another HQ action, used for crossing major rivers when unopposed.", "zh": "渡河是另一项总部行动，用于在没有敌人的情况下渡过主河道。"}
+{"n": 9533, "k": "id_t_tutorial_8_turn_1_main_5", "en": "If stragglers are concentrated in a hex, they slow down the movement of the units passing through.", "zh": "如果散兵集中在一个六边形网格中，会减缓经过此网格的单位移动速度。"}
+{"n": 9534, "k": "id_t_tutorial_8_turn_1_main_5_1", "en": "Moving a unit into such a hex will cost at least 3 MPs (movement points).", "zh": "将一个单位移动到此类网格上至少要消耗3移动点数（MP）。"}
+{"n": 9535, "k": "id_t_tutorial_8_turn_1_main_7", "en": "Press the Movement View button. This view exists mainly to show you enemy Zones of Control (ZoCs).", "zh": "按下“移动视图”按钮。此视图主要是用来显示敌方控制区域（ZoC）的。"}
+{"n": 9536, "k": "id_t_tutorial_8_turn_1_main_7_1", "en": "Entering an enemy ZoC will stop your unit cold by consuming all of its MPs.", "zh": "进入敌方控制区域会消耗我方单位的所有移动点数，使其骤然停下。"}
+{"n": 9537, "k": "id_t_tutorial_8_turn_1_main_7_2", "en": "The enemy unit in the swamp hex is exerting ZoCs into all the neighboring hexes within its own territory.", "zh": "位于沼泽六边形网格上的敌方单位正将控制区域影响到其所处领土相邻的所有网格中。"}
+{"n": 9538, "k": "id_t_tutorial_8_turn_1_main_9", "en": "Let's see if we can maneuver past the strong enemy unit in that swamp.", "zh": "让我们来看看能否在演习中越过那片沼泽里的强大敌方单位。"}
+{"n": 9539, "k": "id_t_tutorial_8_turn_1_main_9_1", "en": "Our unit has captured the hex, and thus removed the enemy ZoC. Other units may now freely pass through the hex.", "zh": "我方单位已占领网格，破除了敌方控制区域。其他单位现在可以自动通过该网格了。"}
+{"n": 9540, "k": "id_t_tutorial_8_turn_1_main_10", "en": "Sometimes, in order to bypass an enemy, several units will be needed to remove all the ZoCs that are in the way.", "zh": "有时候，为了绕过一个敌人，需要多个单位配合来破除路上的所有控制区域。"}
+{"n": 9541, "k": "id_t_tutorial_8_turn_1_main_10_1", "en": "The way should now be open for your remaining armored unit to bypass the enemy and break into their rear.", "zh": "现在道路已经打通，你的其余装甲单位可以绕过敌人，攻入他们的大后方了。"}
+{"n": 9542, "k": "id_t_tutorial_8_turn_1_main_11", "en": "Recon specialists capture adjacent hexes as the unit moves through enemy territory.", "zh": "侦察特种兵在通过敌方领土时，可以占领相邻的六边形网格。"}
+{"n": 9543, "k": "id_t_tutorial_8_turn_1_main_11_1", "en": "Note the extra hexes that were captured due to the recon spec. In a battle, this can be valuable real estate.", "zh": "注意那些因侦察特种兵而占领的额外网格。在战斗中，这会成为宝贵的战略资产。"}
+{"n": 9544, "k": "id_t_tutorial_8_turn_1_main_11_2", "en": "Anyway, job done! Let's take the Outmaneuver objective and move on.", "zh": "好了，到此结束！让我们攻占“谋略制胜”目标后再继续。"}
+{"n": 9545, "k": "id_t_tutorial_8_turn_1_main_12", "en": "Weak units (minus icon) do not exert ZoC. Units are marked as weak if they have retreated in this turn, or have less than 3 active steps.", "zh": "虚弱单位（减号图标表示）无法影响控制区域。在本回合撤退过或少于3个活跃战力的单位将被标记为虚弱。"}
+{"n": 9546, "k": "id_t_tutorial_8_turn_1_main_12_1", "en": "It is possible to bypass the weak unit indicated by the arrow, by moving your tanks along the rail line.", "zh": "让坦克沿着铁路移动，有可能绕过箭头指示的虚弱单位。"}
+{"n": 9547, "k": "id_t_tutorial_8_turn_1_main_12_2", "en": "Because ZoCs do not extend across rivers, the enemy unit on the other side of the river does not concern us either.", "zh": "由于控制区域不会延伸过河，所以河对岸的敌方单位并不会影响到我们。"}
+{"n": 9548, "k": "id_t_tutorial_8_turn_1_main_13", "en": "We stumbled upon another enemy unit hidden from us by Fog of War.", "zh": "我们偶遇了隐藏在战争迷雾中的另一个敌方单位。"}
+{"n": 9549, "k": "id_t_tutorial_8_turn_1_main_13_1", "en": "The enemy is not in Alexandria itself, but its ZoC is blocking the way.", "zh": "敌人并没有在亚历山大港内，但其控制区域阻断了去路。"}
+{"n": 9550, "k": "id_t_tutorial_8_turn_1_main_13_2", "en": "Units cannot enter ZoC using extended movement, so our unit cannot move forward, even though it has MPs left.", "zh": "单位无法使用扩展移动进入控制区域，所以我们的单位虽然有移动点数剩余，但却无法前进。"}
+{"n": 9551, "k": "id_t_tutorial_8_turn_1_main_14", "en": "In the upper left of the screen is the Air Recon theater asset. You can look for hidden enemy units by flying Air Recon over a selected hex.", "zh": "屏幕左上角是空中侦察战区资产。你可以对一个选定的六边形网格实施空中侦察，寻找隐藏的敌方单位。"}
+{"n": 9552, "k": "id_t_tutorial_8_turn_1_main_14b", "en": "Air Recon spots enemy units in, or next to, the selected hex. It also shows a 'no enemy unit' marker where it hasn't found any.", "zh": "空中侦察能发现所选网格上面或旁边的敌方单位，如果没发现敌人，还会显示“无敌方单位”标记。"}
+{"n": 9553, "k": "id_t_tutorial_8_turn_1_main_15", "en": "Paratroopers can be landed deep into enemy territory, up to 6 hexes away from the frontline.", "zh": "伞兵可以降落到敌境深处，最多距离前线6个网格。"}
+{"n": 9554, "k": "id_t_tutorial_8_turn_1_main_15_1", "en": "With this, you should have captured all the objectives. Press End Turn to complete this training exercise.", "zh": "这样一来，你应该已经占领所有目标了。按结束回合，完成本次训练。"}
+{"n": 9555, "k": "id_t_tutorial_8_turn_1_orders_2", "en": "Press the Terrain View button.", "zh": "按下“地形视图”按钮。"}
+{"n": 9556, "k": "id_t_tutorial_8_turn_1_orders_3", "en": "Use the Assault Crossing action to take the objective with the 35. US ID.", "zh": "使用强渡行动，派美国第35步兵师攻占目标。"}
+{"n": 9557, "k": "id_t_tutorial_8_turn_1_orders_4", "en": "Use the River Crossing action to take the objective with the 5. US ID.", "zh": "使用渡河行动，派美国第5步兵师攻占目标。"}
+{"n": 9558, "k": "id_t_tutorial_8_turn_1_orders_5", "en": "Move 33. US ID into the straggler hex.", "zh": "将美国第33步兵师移动到散兵网格上。"}
+{"n": 9559, "k": "id_t_tutorial_8_turn_1_orders_7", "en": "Press the Movement View button or press and hold Z.", "zh": "按下“移动视图”按钮或按住Z键。"}
+{"n": 9560, "k": "id_t_tutorial_8_turn_1_orders_9", "en": "Move the 27. US ID into the '1st ZoC' objective.", "zh": "将美国第27步兵师移动到“第1控制区域”目标上。"}
+{"n": 9561, "k": "id_t_tutorial_8_turn_1_orders_10", "en": "Move the 2. US Armored CCB into the '2nd ZoC' objective.", "zh": "将美国第2装甲师B战斗指挥部移动到“第2控制区域”目标上。"}
+{"n": 9562, "k": "id_t_tutorial_8_turn_1_orders_11", "en": "Move the 1. US Armd into the hex indicated by the arrow.", "zh": "将美国第1装甲师移动到箭头指示的网格上。"}
+{"n": 9563, "k": "id_t_tutorial_8_turn_1_orders_12", "en": "Move 2. US Armd CCA along the rail, past the weak unit, into Alexandria.", "zh": "将美国第2装甲师A战斗指挥部沿铁路移动，越过虚弱单位进入亚历山大港。"}
+{"n": 9564, "k": "id_t_tutorial_8_turn_1_orders_13", "en": "Press the Next button to move on, we'll get to Alexandria some other way.", "zh": "按“下一步”按钮继续移动，我们走其他路线前往亚历山大港。"}
+{"n": 9565, "k": "id_t_tutorial_8_turn_1_orders_14", "en": "Press the Air Recon button, then click on Alexandria to recon for enemy units.", "zh": "按“空中侦察”按钮，然后点击亚历山大港，侦察敌方单位情况。"}
+{"n": 9566, "k": "id_t_tutorial_8_turn_1_orders_15", "en": "Select the transport plane, then click on Alexandria to drop the 6. US ID there.", "zh": "选择运输机，然后点击亚历山大港，将美国第6步兵师降落到那里。"}
+{"n": 9567, "k": "id_t_tutorial_8_turn_1_tips_1", "en": "Select the unit and mouse over the unit sheet for detailed specialist properties.", "zh": "选择此单位并将鼠标悬停在单位资料页上，查看特种兵属性详情。"}
+{"n": 9568, "k": "id_t_tutorial_8_turn_1_tips_2", "en": "You can also hold T for Terrain View.", "zh": "你也可以按住T键查看地形视图。"}
+{"n": 9569, "k": "id_t_tutorial_8_turn_1_tips_3", "en": "Pressing ESC can get you out of any map view and back to the main map.", "zh": "按ESC键可以离开任意地图视图并返回主地图。"}
+{"n": 9570, "k": "id_t_tutorial_8_turn_1_tips_4", "en": "Unit can attack after a river crossing, but cannot move any further.", "zh": "单位渡河后可以攻击，但不能进一步移动了。"}
+{"n": 9571, "k": "id_t_tutorial_8_turn_1_tips_9", "en": "Unlike in some other wargames, ZoCs do not (!) extend across the front line.", "zh": "与其他一些战争游戏不同，控制区域不会（！）延伸过前线。"}
+{"n": 9572, "k": "id_t_tutorial_8_turn_1_tips_10", "en": "Hold Z for Movement View to confirm that enemy ZoCs have been removed.", "zh": "按住Z键进入移动视图，确认敌方控制区域已被破除。"}
+{"n": 9573, "k": "id_t_tutorial_8_turn_1_tips_14", "en": "Hold Z for Movement View. The 'no enemy unit' markers are seen there too.", "zh": "按住Z键进入移动视图。这里还会看到“无敌方单位”标记。"}
+{"n": 9574, "k": "id_t_tutorial_8_turn_1_tips_15", "en": "Note how paratroopers cannot be landed on hexes with enemy HQs in them.", "zh": "注意，伞兵无法降落到敌方总部坐落的六边形网格上。"}
+{"n": 9575, "k": "id_t_tutorial_91_turn_1_main_1", "en": "As a warmup, let's revisit Steps. These tiny dot icons represent unit strength in both manpower and equipment.", "zh": "我们来重新回顾一下战力热热身。这些小圆点图标表示单位在人员和装备方面的实力。"}
+{"n": 9576, "k": "id_t_tutorial_91_turn_1_main_1_1", "en": "Suppressed steps appear as hollow dots. They are the combat-ineffective part of the unit, and should recover over the next turns if the unit is in supply.", "zh": "被压制的战力显示为中空的圆点。它们表示单位中失去战斗力的人员，只要得到补给，就会在随后的回合中恢复过来。"}
+{"n": 9577, "k": "id_t_tutorial_91_turn_1_main_2", "en": "The numbers \"2:1\" on the enemy unit are the predicted combat losses: ours on the left, the enemy's to the right.", "zh": "敌方单位上的“2:1”是预测的战斗损失情况：左边代表我方，右边代表敌方。"}
+{"n": 9578, "k": "id_t_tutorial_91_turn_1_main_2_1", "en": "A more detailed rundown of the combat prediction is given in the Combat Sheet on the right hand side of the screen.", "zh": "屏幕右侧的作战页中会提供更详细的作战预测纲要。"}
+{"n": 9579, "k": "id_t_tutorial_91_turn_1_main_3", "en": "The topmost row in the combat sheet shows the combat values for each unit.", "zh": "作战页最上面一排显示各单位的战斗力。"}
+{"n": 9580, "k": "id_t_tutorial_91_turn_1_main_3_1", "en": "Combat Value is simply the number of active steps, times that unit's attack or defense value, respectively.", "zh": "只要简单地用活跃战力数值分别乘以该单位的攻击或防御数值，就能得出战斗力。"}
+{"n": 9581, "k": "id_t_tutorial_91_turn_1_main_3_2", "en": "When units have equal combat value, like they do here, we say that their Combat Ratio is 1:1.", "zh": "当双方单位的战斗力相当时，比如现在的情况，我们就说他们的战损比为1:1。"}
+{"n": 9582, "k": "id_t_tutorial_91_turn_1_main_8", "en": "The enemy unit is in Hill terrain, which provides defensive cover. This shows up as a -1 Shift in the combat sheet.", "zh": "敌方单位位于丘陵地形上，这种地形可以提供防御掩护。在作战页上，这显示为-1偏移。"}
+{"n": 9583, "k": "id_t_tutorial_91_turn_1_main_8_1", "en": "Shifts are powerful force multipliers. The above -1 'shifts' the starting 1:1 combat ratio to about 0.7:1.", "zh": "偏移是种强大的武力乘数。上面的-1将一开始1:1的战损比“偏移”成了大约0.7:1。"}
+{"n": 9584, "k": "id_t_tutorial_91_turn_1_main_9", "en": "The 6. US ID comes with a powerful artillery specialist, the 105mm M2A1.", "zh": "美国第6步兵师配有一个强大的火炮特种兵单位，即105毫米M2A1榴弹炮。"}
+{"n": 9585, "k": "id_t_tutorial_91_turn_1_main_9_1", "en": "The artillery specialist gives a +3 shift which makes the predicted losses more favorable.", "zh": "火炮特种兵能提供+3偏移，使预测的战损对己方更加有利。"}
+{"n": 9586, "k": "id_t_tutorial_91_turn_1_main_9_2", "en": "The other enemy unit, to the south, is entrenched in city terrain which makes artillery useless against it.", "zh": "南面的另一个敌方单位位于城市地形的壕沟中，这让炮术对它起不了作用。"}
+{"n": 9587, "k": "id_t_tutorial_91_turn_1_main_9_3", "en": "Together with other negative shifts, this results in truly horrible predicted losses. Do not attack!", "zh": "再结合其他负偏移，才导致了如此可怕的预测损失。不要攻击！"}
+{"n": 9588, "k": "id_t_tutorial_91_turn_1_main_12", "en": "The 35. US ID is a powerful one: it's a veteran unit, with one artillery and one armor specialist. A true combined arms formation!", "zh": "美国第35步兵师非常强大：这是一个老兵单位，配有火炮和装甲特种兵。这可是真正的混合兵力编制！"}
+{"n": 9589, "k": "id_t_tutorial_91_turn_1_main_12_1", "en": "The enemy unit in open terrain would be nearly wiped out by the combined artillery, armor, and experience shifts.", "zh": "开阔地形上的敌方单位会被混合火炮、装甲和经验偏移的单位消灭殆尽。"}
+{"n": 9590, "k": "id_t_tutorial_91_turn_1_main_12_2", "en": "The city is still tough, as neither armor nor artillery is of help there. Can we turn the tables by using one of the HQ actions?", "zh": "不过整座城市仍然固若金汤，因为装甲和火炮在那里毫无用武之地。能不能利用某项总部行动来扭转局势呢？"}
+{"n": 9591, "k": "id_t_tutorial_91_turn_1_main_14", "en": "Click on the enemy unit in the city to initiate the set piece attack.", "zh": "点击城市中的敌方单位，发起定位攻击。"}
+{"n": 9592, "k": "id_t_tutorial_91_turn_1_main_14_1", "en": "Bang! Due to uncertainty of combat, different things can happen here, but enemy entrenchment is sure to be reduced.", "zh": "砰！由于战斗存在不确定性，这里可能会出现各种不同状况，但敌方壕沟是一定会被减弱的。"}
+{"n": 9593, "k": "id_t_tutorial_91_turn_1_main_16", "en": "Mouse over the red box in its unit sheet. It explains how units that take losses are more likely to retreat.", "zh": "将鼠标悬停在单位资料页中的红框上。它指的是单位受到何种程度的损失才更有可能决定撤退。"}
+{"n": 9594, "k": "id_t_tutorial_91_turn_1_main_16_1", "en": "Note that this is expressed as a positive shift (a +1 retreat shift).", "zh": "注意，这是以正偏移（+1撤退偏移）来表示的。"}
+{"n": 9595, "k": "id_t_tutorial_91_turn_1_main_16_2", "en": "Positive shifts always favor the attacker, the negative ones favor the defender.", "zh": "正偏移始终对攻击方有利，负偏移则对防御方有利。"}
+{"n": 9596, "k": "id_t_tutorial_91_turn_1_main_17", "en": "Towed artillery specs are suppressed when their unit moves. They recover on enemy turn and contribute in defense.", "zh": "牵引式火炮特种兵会在单位移动时受到压制，在敌方回合即可恢复，能够协助防御。"}
+{"n": 9597, "k": "id_t_tutorial_91_turn_1_main_17_1", "en": "So, for the moment, our towed artillery specialist is useless in attack.", "zh": "所以目前看来，我们的牵引式火炮特种兵起不了攻击作用。"}
+{"n": 9598, "k": "id_t_tutorial_91_turn_1_main_17_2", "en": "Engineers are excellent against enemy entrenchment and for attacking across rivers. Mouse over the enemy unit and check the combat sheet for details.", "zh": "工兵最擅长对付敌方壕沟和实施渡河攻击。将鼠标悬停在敌方单位上，查看作战页详情。"}
+{"n": 9599, "k": "id_t_tutorial_91_turn_1_main_17_3", "en": "Do NOT attack with this unit (yet).", "zh": "不要用此单位攻击（时机未到）。"}
+{"n": 9600, "k": "id_t_tutorial_91_turn_1_main_19", "en": "The unit's armor is not effective (no armor shift) in attacking across the river. Mouse over the armor icon in combat sheet for a list of all blocking terrain.", "zh": "此单位的装甲在渡河攻击时无效（无装甲偏移）。将鼠标悬停在作战页中的装甲图标上，查看所有阻断地形列表。"}
+{"n": 9601, "k": "id_t_tutorial_91_turn_1_main_19_1", "en": "But artillery does work! The artillery spec did not get suppressed because it isn't towed.", "zh": "好在炮击管用！由于并非牵引式，所以该火炮特种兵未被压制。"}
+{"n": 9602, "k": "id_t_tutorial_91_turn_1_main_19_2", "en": "Do NOT attack from here either.", "zh": "但是也不要从这里攻击。"}
+{"n": 9603, "k": "id_t_tutorial_91_turn_1_main_20", "en": "Can we get some artillery fire from the tank unit, but without the costly attack across the river?", "zh": "能不能从坦克单位获得炮击火力，但又不必付出渡河攻击的代价呢？"}
+{"n": 9604, "k": "id_t_tutorial_91_turn_1_main_20_1", "en": "If the artillery fire did not suppress the enemy fully, use the Air Attack theater asset to further soften them up.", "zh": "如果炮击火力没有完全压制敌方，可以使用空袭战区资产将其削弱。"}
+{"n": 9605, "k": "id_t_tutorial_91_turn_1_main_20_2", "en": "Finally, hit them with the 33. US ID and take the objective. Job done!", "zh": "最后，派美国第33步兵师发动攻击，即可攻占目标。任务完成！"}
+{"n": 9606, "k": "id_t_tutorial_91_turn_1_main_22", "en": "Let's take a look at the enemy unit blocking our path down the rail line.", "zh": "让我们来看看这个阻断我们下游铁路线的敌方单位。"}
+{"n": 9607, "k": "id_t_tutorial_91_turn_1_main_22_1", "en": "This unit is level-2 entrenched, in other words it is Fortified. Notice the icon.", "zh": "该单位具备等级2壕沟，换句话说就是碉堡。注意这个图标。"}
+{"n": 9608, "k": "id_t_tutorial_91_turn_1_main_22_2", "en": "Set piece attacks with engineer specs are the best way to dislodge entrenched or fortified defenders.", "zh": "用工兵特种兵发动定位攻击，是驱除壕沟或碉堡防御部队的最好方法。"}
+{"n": 9609, "k": "id_t_tutorial_91_turn_1_main_24", "en": "The other tank should now use extended movement to get as close as possible to the Leesville primary objective.", "zh": "另一个坦克单位现在应该使用扩展移动，尽可能接近“利斯维尔”首要目标。"}
+{"n": 9610, "k": "id_t_tutorial_91_turn_1_orders_1", "en": "Select the 27. US ID and proceed.", "zh": "选择美国第27步兵师继续。"}
+{"n": 9611, "k": "id_t_tutorial_91_turn_1_orders_2", "en": "Mouse over the enemy unit to the south. Do NOT initiate combat.", "zh": "将鼠标悬停在南面的敌方单位上。不要发起战斗。"}
+{"n": 9612, "k": "id_t_tutorial_91_turn_1_orders_2b", "en": "Hold X to lock the combat sheet in place, then mouse over for tooltips.", "zh": "按住X键将作战页锁定在合适的位置，然后悬停鼠标查看工具提示。"}
+{"n": 9613, "k": "id_t_tutorial_91_turn_1_orders_8", "en": "Mouse over the enemy unit to the south east, as indicated by the arrow.", "zh": "将鼠标悬停在东南方向的敌方单位上，如箭头所示。"}
+{"n": 9614, "k": "id_t_tutorial_91_turn_1_orders_9", "en": "Mouse over enemy unit under arrow.", "zh": "将鼠标悬停在箭头下方的敌方单位上。"}
+{"n": 9615, "k": "id_t_tutorial_91_turn_1_orders_12", "en": "Mouse over the nearby enemy units.", "zh": "将鼠标悬停在附近敌方单位上。"}
+{"n": 9616, "k": "id_t_tutorial_91_turn_1_orders_14", "en": "With the 35. US ID selected, choose the Set Piece Attack action in the HQ bar.", "zh": "选中美国第35步兵师，然后在总部条中选择定位攻击行动。"}
+{"n": 9617, "k": "id_t_tutorial_91_turn_1_orders_16", "en": "Select the enemy unit you just attacked.", "zh": "选择你刚才攻击过的敌方单位。"}
+{"n": 9618, "k": "id_t_tutorial_91_turn_1_orders_17", "en": "Move the 33. US ID next to the bridge.", "zh": "将美国第33步兵师移动到桥梁旁边。"}
+{"n": 9619, "k": "id_t_tutorial_91_turn_1_orders_19", "en": "Move the 2. US Armd CCB one hex to the south, then mouse over the enemy unit in the Bridge Crossing objective.", "zh": "将美国第2装甲师B战斗指挥部向南移动一个网格，然后将鼠标悬停在“抢渡大桥”目标的敌方单位上。"}
+{"n": 9620, "k": "id_t_tutorial_91_turn_1_orders_20", "en": "Attack using the Suppressive Fire action from the HQ Operations branch.", "zh": "使用总部作战分支中的火力压制进行攻击。"}
+{"n": 9621, "k": "id_t_tutorial_91_turn_1_orders_22", "en": "Select the 5. US ID and perform a Set Piece Attack on the blocking unit.", "zh": "选择美国第5步兵师，对阻断单位实施定位攻击。"}
+{"n": 9622, "k": "id_t_tutorial_91_turn_1_orders_24", "en": "Clear the way with one of your tanks. Take the rail hex to remove the enemy ZoC and let the other unit through.", "zh": "用一个坦克单位开路，占领铁路六边形网格，破除敌方控制区域，让其他单位可以顺利通过。"}
+{"n": 9623, "k": "id_t_tutorial_91_turn_1_tips_3", "en": "For combat sheet tooltips, mouse over the enemy unit and hold X to lock the combat sheet in place.", "zh": "如需查看作战页工具提示，将鼠标悬停在敌方单位上，按住X键即可将作战页锁定在合适的位置。"}
+{"n": 9624, "k": "id_t_tutorial_91_turn_1_tips_8", "en": "Combat losses are predicted to be 3:0 with 2 enemy steps suppressed (shown as smaller number 2 in a circle).", "zh": "战斗损失情况预测为3:0，有2个敌方战力被压制（显示为较小的带圈数字2）。"}
+{"n": 9625, "k": "id_t_tutorial_91_turn_1_tips_12", "en": "The answer is yes. Press Next.", "zh": "答案是“可以”。按“下一步”。"}
+{"n": 9626, "k": "id_t_tutorial_91_turn_1_tips_14", "en": "As always with artillery, there is a risk that the city will be turned into ruins. This makes future attacks much harder.", "zh": "炮击历来都有可能让城市化为废墟。这会让将来的攻击更加艰难。"}
+{"n": 9627, "k": "id_t_tutorial_91_turn_1_tips_16", "en": "Initiate another Set Piece Attack if the enemy unit has not retreated yet.", "zh": "如果敌方单位还没有撤退，那就再发起一次定位攻击。"}
+{"n": 9628, "k": "id_t_tutorial_91_turn_1_tips_17", "en": "Hold X to lock combat sheet in place.", "zh": "按住X键将作战页锁定在合适的位置。"}
+{"n": 9629, "k": "id_t_tutorial_91_turn_1_tips_19", "en": "If you can't see your tank behind the Bridge Crossing label, press and hold L to temporarily hide labels.", "zh": "如果看不到“抢渡大桥”标签后面的坦克，按住L键可以暂时隐藏标签。"}
+{"n": 9630, "k": "id_t_tutorial_91_turn_1_tips_20", "en": "Why not attack with 33. US ID earlier? Because their valuable engineer spec is the first in line when losses are taken.", "zh": "为什么不更早用美国第33步兵发动攻击？因为宝贵的工兵特种兵排在战力损失序列的第一位。"}
+{"n": 9631, "k": "id_t_tutorial_91_turn_1_tips_24", "en": "By now you should have taken all of your objectives. If not, complete this tutorial on the next turn.", "zh": "现在你应该已经攻占所有的目标了。如果还没有，就在下一回合完成本教程吧。"}
+{"n": 9632, "k": "id_t_tutorial_92_turn_1_main_1", "en": "Supply delivery beyond rail lines is not always a given. The red bit in the icon shows the chance of Supply Disruption.", "zh": "铁路线以外的补给输送并非万无一失。图标中的红色部分表示补给中断的几率。"}
+{"n": 9633, "k": "id_t_tutorial_92_turn_1_main_1_1", "en": "At the start of each turn, supply may be disrupted in such hexes, leaving the unit out of supply for the turn.", "zh": "每回合开始时，此类六边形网格中的补给可能被中断，使单位在本回合补给不足。"}
+{"n": 9634, "k": "id_t_tutorial_92_turn_1_main_4", "en": "Truck assets are used to create supply hubs and extend their range.", "zh": "卡车资产用于建立补给中枢和扩展补给范围。"}
+{"n": 9635, "k": "id_t_tutorial_92_turn_1_main_4_1", "en": "If you have truck assets you can deploy in the current turn, they show up in the Trucks Available counter.", "zh": "如果拥有卡车，可以在当前回合进行部署，之后它们会显示在可用卡车计数器中。"}
+{"n": 9636, "k": "id_t_tutorial_92_turn_1_main_4_2", "en": "The three additional counters show how many trucks will become available on each of the following 3 turns.", "zh": "这三个额外的计数器表示随后3个回合中，每回合变为可用的卡车数目。"}
+{"n": 9637, "k": "id_t_tutorial_92_turn_1_main_5", "en": "You change the number of trucks in a supply hub by using the mouse wheel.", "zh": "你可以使用鼠标滚轮来变更补给中枢的卡车数目。"}
+{"n": 9638, "k": "id_t_tutorial_92_turn_1_main_5_1", "en": "To remove a hub completely, reduce its trucks to ZERO.", "zh": "要完全移除中枢，将卡车数目减少到零即可。"}
+{"n": 9639, "k": "id_t_tutorial_92_turn_1_main_5b", "en": "The trucks you just removed will become available on the next turn.", "zh": "你刚才移除的卡车将在下一回合变为可用。"}
+{"n": 9640, "k": "id_t_tutorial_92_turn_1_orders_1", "en": "Turn on Supply View.", "zh": "开启补给视图。"}
+{"n": 9641, "k": "id_t_tutorial_92_turn_1_orders_5", "en": "Go to Supply Network, remove the hub, and press ENTER to accept the changes.", "zh": "前往补给网络，移除中枢，然后按回车键接受变更。"}
+{"n": 9642, "k": "id_t_tutorial_92_turn_1_tips_1", "en": "Hold V for Supply View.", "zh": "按住V键进入补给视图。"}
+{"n": 9643, "k": "id_t_tutorial_92_turn_1_tips_5", "en": "Use UP/DOWN to change the number of trucks, instead of the mouse wheel.", "zh": "不用鼠标滚轮，改用向上/向下键变更卡车数目。"}
+{"n": 9644, "k": "id_t_tutorial_92_turn_2_main_1", "en": "Supply hubs should be placed on the rail line if possible, to have the least amount of disruption.", "zh": "补给中枢应尽可能放置在铁路线上，从而减少中断情况。"}
+{"n": 9645, "k": "id_t_tutorial_92_turn_2_main_1_1", "en": "In Supply View, confirm that there is no chance of disruption (red bits) in the area covered by the new hub.", "zh": "在补给视图中，确认新中枢覆盖的区域不会中断（红色部分）。"}
+{"n": 9646, "k": "id_t_tutorial_92_turn_2_main_2", "en": "The supply hub close to the bridge is cut off from the main supply network, as indicated by its red-colored icon.", "zh": "如红色图标所示，桥梁附近的补给中枢被从主补给网络上切断了。"}
+{"n": 9647, "k": "id_t_tutorial_92_turn_2_main_2_1", "en": "The hub cannot deliver supplies while in this state. You can check this by selecting it in Supply Network.", "zh": "这种状态下，中枢无法输送补给。你可以在补给网络中选中它来查看。"}
+{"n": 9648, "k": "id_t_tutorial_92_turn_2_main_2_2", "en": "So it works - except that the truck will become available with an additional one turn delay.", "zh": "也就是说它运转正常，只不过这辆卡车要额外延迟一回合才能用。"}
+{"n": 9649, "k": "id_t_tutorial_92_turn_2_main_3", "en": "Taking bonus objectives can grant you rewards, such as cards.", "zh": "攻占额外目标能获得卡牌等奖励。"}
+{"n": 9650, "k": "id_t_tutorial_92_turn_2_main_3_1", "en": "A truck card gives you an additional truck to increase the range of existing supply hubs or create new ones.", "zh": "卡车卡牌可以多为你提供一辆卡车，用于增加现有补给中枢的范围或建立新中枢。"}
+{"n": 9651, "k": "id_t_tutorial_92_turn_2_main_3c", "en": "Congratulations! You have been given a card reward. To use the card, drag it to the center of the screen.", "zh": "恭喜！你获得了一张卡牌的奖励。将卡牌拖动到屏幕中央即可使用。"}
+{"n": 9652, "k": "id_t_tutorial_92_turn_2_main_4", "en": "This location is supplied by air (note the plane icon). This type of supply source can only supply adjacent, clear terrain hexes.", "zh": "此位置由空中补给（注意飞机图标）。此类补给源只能补给相邻的空地地形网格。"}
+{"n": 9653, "k": "id_t_tutorial_92_turn_2_main_4b", "en": "Airfield supply sources cannot be extended with the use of supply hubs.", "zh": "机场补给源无法利用补给中枢来扩展。"}
+{"n": 9654, "k": "id_t_tutorial_92_turn_2_main_5", "en": "This location is next to a road supply source (note the truck icon). This type of supply source can be extended using supply hubs.", "zh": "此位置毗邻公路补给源（注意卡车图标）。此类补给源可以利用补给中枢来扩展。"}
+{"n": 9655, "k": "id_t_tutorial_92_turn_2_main_5b", "en": "Create one now, to make sure that our unit at the Recapture objective is in supply.", "zh": "立即建立一个中枢，确保我方位于“重新占领”目标上的单位得到补给。"}
+{"n": 9656, "k": "id_t_tutorial_92_turn_2_main_6", "en": "Theater supply, pointed to by the arrow, is currently at 100%. It can be lower, for example, during seaborne invasions.", "zh": "箭头所指向的战区补给目前为100%。这个数值可能会更低，例如在海上入侵期间。"}
+{"n": 9657, "k": "id_t_tutorial_92_turn_2_main_6_1", "en": "If this value is at 90%, for example, that means that there is a 10% chance of supply disruption already at the source.", "zh": "打个比方，假如此数值为90%，就意味着此补给源已经存在10%的补给中断几率。"}
+{"n": 9658, "k": "id_t_tutorial_92_turn_2_main_6_2", "en": "As supply moves through hubs and down to units, more disruption can be caused by weather, stragglers, etc. For the full list see manual section 3.4.", "zh": "当补给通过中枢向下面的单位输送时，可能会因为天气、散兵等原因造成更多中断。完整列表请见手册3.4节。"}
+{"n": 9659, "k": "id_t_tutorial_92_turn_2_main_7", "en": "To do that you, must own the hex next to the bridge.", "zh": "要做到这一点，你必须占领桥梁旁边的六边形网格。"}
+{"n": 9660, "k": "id_t_tutorial_92_turn_2_orders_1", "en": "Create a supply hub in the New Hub objective location.", "zh": "在“新中枢”目标位置建立一个补给中枢。"}
+{"n": 9661, "k": "id_t_tutorial_92_turn_2_orders_2", "en": "In Supply Network, try removing the one truck from the cut-off supply hub.", "zh": "在补给网络中，尝试从被切断的补给中枢移除一辆卡车。"}
+{"n": 9662, "k": "id_t_tutorial_92_turn_2_orders_3", "en": "Navigate to the Recapture objective. Use your nearby infantry to take it.", "zh": "找到“重新占领”目标。使用附近的步兵攻占目标。"}
+{"n": 9663, "k": "id_t_tutorial_92_turn_2_orders_4", "en": "Navigate to the Airfield objective.", "zh": "找到“机场”目标。"}
+{"n": 9664, "k": "id_t_tutorial_92_turn_2_orders_5", "en": "Navigate to Winnfield objective.", "zh": "找到“温菲尔德”目标。"}
+{"n": 9665, "k": "id_t_tutorial_92_turn_2_orders_7", "en": "Use 2nd Army HQ to repair the bridge.", "zh": "使用第2军总部修复桥梁。"}
+{"n": 9666, "k": "id_t_tutorial_92_turn_2_orders_7_1", "en": "End the turn.", "zh": "结束回合。"}
+{"n": 9667, "k": "id_t_tutorial_92_turn_2_tips_3", "en": "Press C to toggle the card deck.", "zh": "按下C键显示/隐藏卡牌组。"}
+{"n": 9668, "k": "id_t_tutorial_92_turn_2_tips_5", "en": "Road supply sources do not connect to the rail network, instead they treat it similar to a road.", "zh": "公路补给源不连接到铁路网络，而是以类似方式连接到公路。"}
+{"n": 9669, "k": "id_t_tutorial_92_turn_2_tips_6", "en": "Units on a supply source, or a supplied rail hex or hub, are never disrupted.", "zh": "位于补给源、有补给的铁路六边形网格或中枢上的单位绝不会补给中断。"}
+{"n": 9670, "k": "id_t_tutorial_92_turn_3_main_1", "en": "The Supply objective was captured by the enemy! As a result, theater supply has dropped down to 90%.", "zh": "“补给”目标被敌方占领了！结果战区补给降到了90%。"}
+{"n": 9671, "k": "id_t_tutorial_92_turn_3_main_1_1", "en": "Taking back this bonus objective will give us a +10% supply increase, bringing theater supply back to 100%.", "zh": "夺回这个额外目标会为我们带来+10%的补给提升，使战区补给回到100%。"}
+{"n": 9672, "k": "id_t_tutorial_92_turn_3_main_2", "en": "When a unit is deep behind enemy lines, you can use the Air Supply theater asset to supply them.", "zh": "当有单位深入敌人后方时，你可以使用空中补给战区资产来补给他们。"}
+{"n": 9673, "k": "id_t_tutorial_92_turn_3_main_2_1", "en": "This theater asset isn't always available.", "zh": "不过，这种战区资产并非随时可以使用。"}
+{"n": 9674, "k": "id_t_tutorial_92_turn_3_main_3", "en": "If there is a friendly supply source on the edge of the map, it will become available when a hex next to it is owned by the player.", "zh": "如果地图边缘上存在友方补给源，那么当玩家占据该补给源旁边的六边形网格时，就可以使用了。"}
+{"n": 9675, "k": "id_t_tutorial_92_turn_3_main_4", "en": "Take a look at the whole length of nearby enemy supply network. It has two rail sources on the map.", "zh": "看看附近敌方补给网络的总长度，它在地图上共有两个铁路源。"}
+{"n": 9676, "k": "id_t_tutorial_92_turn_3_main_4_1", "en": "Placement of supply sources is entirely at the scenario designer's discretion, so don't assume anything.", "zh": "补给源的位置是完全由场景设计师决定的，所以别乱猜了。"}
+{"n": 9677, "k": "id_t_tutorial_92_turn_3_main_4_2", "en": "Check Enemy Supply View regularly before planning your moves.", "zh": "在规划如何移动之前，最好定时查看敌方补给视图。"}
+{"n": 9678, "k": "id_t_tutorial_92_turn_3_orders_1", "en": "Using the 5. US ID, retake the Supply objective. You may need two turns to complete this task.", "zh": "使用美国第5步兵师重新攻占“补给”目标。你可能需要两个回合才能完成此任务。"}
+{"n": 9679, "k": "id_t_tutorial_92_turn_3_orders_2", "en": "Navigate to the Capture Last objective.", "zh": "找到“最终占领”目标。"}
+{"n": 9680, "k": "id_t_tutorial_92_turn_3_orders_2_1", "en": "Air Supply the 35. US ID.", "zh": "空中补给美国第35步兵师。"}
+{"n": 9681, "k": "id_t_tutorial_92_turn_3_orders_3", "en": "Take the Capture Last objective and turn on Supply View.", "zh": "攻占“最终占领”目标并开启补给视图。"}
+{"n": 9682, "k": "id_t_tutorial_92_turn_3_orders_4", "en": "Turn on Enemy Supply View.", "zh": "开启敌方补给视图。"}
+{"n": 9683, "k": "id_t_tutorial_92_turn_3_tips_4", "en": "Hold B for Enemy Supply View.", "zh": "按住B键进入敌方补给视图。"}
+{"n": 9684, "k": "id_t_tutorial_92_turn_4_main_1", "en": "Use your infantry to recapture the objective.", "zh": "使用你的步兵重新占领目标。"}
+{"n": 9685, "k": "id_t_tutorial_92_turn_4_main_1_1", "en": "The reward for capturing it is a +10% increase in Theater Supply. This will restore it to a full 100% again.", "zh": "占领目标的奖励是战区补给增加+10%。这样就能将补给再次恢复为100%了。"}
+{"n": 9686, "k": "id_t_tutorial_92_turn_4_main_2", "en": "Congratulations! This concludes your six scenario training course.", "zh": "恭喜！六大场景训练课程圆满结束。"}
+{"n": 9687, "k": "id_t_tutorial_92_turn_4_main_2_1", "en": "We recommend that you play the tutorial campaign next, for one final evaluation of your command skills before deployment.", "zh": "我们建议你接下来玩教程战役，以在实施部署之前对自己的指挥技能做个最终评估。"}
+{"n": 9688, "k": "id_t_tutorial_92_turn_4_main_2_2", "en": "Good luck!", "zh": "祝你好运！"}
+{"n": 9689, "k": "id_t_tutorial_92_turn_4_orders_1", "en": "Navigate to the Supply objective.", "zh": "找到“补给”目标。"}
+{"n": 9690, "k": "id_t_campaign_conference_turn_1_main_1", "en": "This is the Conference screen, where you can use your prestige to influence strategic decision making.", "zh": "这里是会议屏幕，你可以用声望在这里影响战略决策。"}
+{"n": 9691, "k": "id_t_campaign_conference_turn_1_main_1_1", "en": "Following a conference, you go on to play a couple of scenarios (battles).", "zh": "会议结束后，你要继续玩几个场景（战斗）。"}
+{"n": 9692, "k": "id_t_campaign_conference_turn_1_main_1_2", "en": "This is followed by another conference and so on, until the campaign is complete.", "zh": "之后又有另一场会议，以此类推，直到战役结束。"}
+{"n": 9693, "k": "id_t_campaign_conference_turn_1_main_2", "en": "The General Staff box shows all of our persistent HQs: those that carry over between the scenarios.", "zh": "参谋部框会显示我们所有多次出现的总部，即那些在各场景之间留存下来的总部。"}
+{"n": 9694, "k": "id_t_campaign_conference_turn_1_orders_2", "en": "Click on the T Force HQ.", "zh": "点击T军总部。"}
+{"n": 9695, "k": "id_t_campaign_conference_turn_1_main_2_1", "en": "In the upgrade window, find the Operations branch and buy the level-2 upgrade.", "zh": "在升级窗口，找到作战分支并购买等级2升级。"}
+{"n": 9696, "k": "id_t_campaign_conference_turn_1_main_2_2", "en": "These operational abilities will be crucial for the success of our first mission.", "zh": "这些作战技能对于成功完成我们第一项任务至关重要。"}
+{"n": 9697, "k": "id_t_campaign_conference_turn_1_orders_3", "en": "Toggle the card deck using the button in the bottom left.", "zh": "使用左下方的按钮显示/隐藏卡牌组。"}
+{"n": 9698, "k": "id_t_campaign_conference_turn_1_main_3", "en": "Cards are support options that you can buy at conferences, for later use during scenario play.", "zh": "卡牌是会议上可以购买、供之后在场景游戏中使用的支援选项。"}
+{"n": 9699, "k": "id_t_campaign_conference_turn_1_main_3_1", "en": "Pick any two cards you think might be useful by dragging them to empty card slots.", "zh": "将你认为有用的任意两张卡牌拖到空的卡牌槽位中。"}
+{"n": 9700, "k": "id_t_campaign_conference_turn_1_main_4", "en": "If you change your mind about prestige spending decisions, you can undo everything in one go.", "zh": "如果想更改声望花费的决定，可以一次性全部撤销。"}
+{"n": 9701, "k": "id_t_campaign_conference_turn_1_main_4_1", "en": "Press the Reset Conference button to go back to the start of this conference and try something different.", "zh": "按下“重置会议”按钮可以返回会议开始时，尝试不同的内容。"}
+{"n": 9702, "k": "id_t_campaign_conference_turn_1_main_5", "en": "You can upgrade your HQs and buy support cards only during a conference.", "zh": "你只有在会议期间才能升级总部以及购买支援卡牌。"}
+{"n": 9703, "k": "id_t_campaign_conference_turn_1_main_5_1", "en": "If you think you got everything you need, click End Conference to start playing the scenarios.", "zh": "如果觉得万事俱备后，点击“结束会议”开始游玩场景。"}
+{"n": 9704, "k": "id_t_campaign_segment_turn_1_main_1", "en": "This is the theater map, showing the scenarios that will be played in the Mediterranean.", "zh": "这是战区地图，显示将在地中海游玩的场景。"}
+{"n": 9705, "k": "id_t_campaign_segment_turn_1_main_1_1", "en": "Here you can select and play any one of the scenarios currently marked as playable. The others will unlock as you go along.", "zh": "你可以在这里选择和游玩任何当前标记为可玩的场景。其他场景则会在游戏过程中一一解锁。"}
+{"n": 9706, "k": "id_t_campaign_segment_turn_1_main_1_2", "en": "Press the Start Scenario button.", "zh": "按下“开始场景”按钮。"}
+{"n": 9707, "k": "id_t_campaign_segment_turn_1_main_1_3", "en": "Good luck!", "zh": "祝你好运！"}

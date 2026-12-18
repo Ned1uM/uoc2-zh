@@ -1,0 +1,34 @@
+{"n": 8846, "k": "id_super_tooltip_theater_plus", "en": "Add uses to this theater asset by using a card from your deck.\n", "zh": "使用你牌组中的卡牌，可以增加该战区资产的使用次数。", "text": "使用牌组中的卡牌增加此战区支援的使用次数。\n"}
+{"n": 8853, "k": "id_super_tooltip_theater_air_attack", "en": "Target a visible enemy unit (not in Fog of War) with air attack.\n", "zh": "将一个可见的敌方单位设为目标，对其进行空袭。", "text": "以可见的敌方单位（不在战争迷雾中）为空袭目标。\n"}
+{"n": 8854, "k": "id_super_tooltip_theater_air_attack_bullet_1", "en": "Following shifts apply to air attack results (see manual section 3.9):", "zh": "以下偏移将被应用于空袭的结果（见手册3.9节）：", "text": "以下偏移适用于空袭结果（见手册第 3.9 节）："}
+{"n": 8855, "k": "id_super_tooltip_theater_air_attack_bullet_2", "en": " • -1 if the weather is mud or snow", "zh": "• 天气为泥泞或冰雪时 -1", "text": " • 泥泞或积雪天气时 -1"}
+{"n": 8856, "k": "id_super_tooltip_theater_air_attack_bullet_3", "en": " • -1 if target in MTN, FOR, CTY", "zh": "• 目标位于山脉、森林、城市时 -1", "text": " • 目标位于山地、森林或城市时 -1"}
+{"n": 8857, "k": "id_super_tooltip_theater_air_attack_bullet_4", "en": " • -1 if target is entrenched/fort.", "zh": "• 目标于壕沟/堡垒中作战时 -1", "text": " • 目标处于堑壕或设防状态时 -1"}
+{"n": 8858, "k": "id_super_tooltip_theater_air_attack_bullet_5", "en": " • +1 if targeted unit is green", "zh": "• 目标为新兵单位时 +1", "text": " • 目标为新兵单位时 +1"}
+{"n": 8859, "k": "id_super_tooltip_theater_long_range_recon", "en": "Look for enemy units in Fog of War, place\nintel markers if found.\n", "zh": "在战争迷雾中寻找敌方单位，若发现敌方则放置情报标记。", "text": "在战争迷雾中搜索敌方单位，\n发现后放置情报标记。\n"}
+{"n": 8860, "k": "id_super_tooltip_theater_saturation_strike", "en": "Target a visible enemy unit with heavy air attack. Can damage\nunits in adjacent hexes, even friendlies.\n", "zh": "将一个可见的敌方单位设为目标，对其进行猛烈的空袭。可以对与网格相邻的单位造成伤害，哪怕是友军。", "text": "以可见的敌方单位为目标实施猛烈空袭。\n可能伤及相邻格中的单位，包括友军。\n"}
+{"n": 8861, "k": "id_super_tooltip_theater_saturation_strike_bullet_1", "en": "Following shifts apply to strike results (see manual section 3.9):", "zh": "以下偏移将被应用于打击的结果（见手册3.9节）：", "text": "以下偏移适用于打击结果（见手册第 3.9 节）："}
+{"n": 8862, "k": "id_super_tooltip_theater_saturation_strike_bullet_2", "en": " • -1 if the weather is mud or snow", "zh": "• 天气为泥泞或冰雪时 -1", "text": " • 泥泞或积雪天气时 -1"}
+{"n": 8863, "k": "id_super_tooltip_theater_saturation_strike_bullet_3", "en": " • -1 if target in MTN, FOR, CTY", "zh": "• 目标位于山脉、森林、城市时 -1", "text": " • 目标位于山地、森林或城市时 -1"}
+{"n": 8864, "k": "id_super_tooltip_theater_saturation_strike_bullet_4", "en": " • +1 if targeted unit is green", "zh": "• 目标为新兵单位时 +1", "text": " • 目标为新兵单位时 +1"}
+{"n": 8865, "k": "id_super_tooltip_theater_naval_bombardment", "en": "Target a visible enemy unit in a coastal hex with heavy naval bombardment.\n", "zh": "将一个可见的位于沿海网格的敌方单位设为目标，对其进行猛烈的炮艇轰炸。", "text": "以海岸格中可见的敌方单位为目标实施猛烈舰炮轰击。\n"}
+{"n": 8866, "k": "id_super_tooltip_theater_naval_bombardment_bullet_1", "en": "Following shifts apply to bomb. results (see manual section 3.9):", "zh": "以下偏移将被应用于轰炸结果（见手册3.9节）：", "text": "以下偏移适用于轰击结果（见手册第 3.9 节）："}
+{"n": 8867, "k": "id_super_tooltip_theater_naval_bombardment_bullet_2", "en": " • -1 if the weather is mud or snow", "zh": "• 天气为泥泞或冰雪时 -1", "text": " • 泥泞或积雪天气时 -1"}
+{"n": 8868, "k": "id_super_tooltip_theater_naval_bombardment_bullet_3", "en": " • -1 if target in MTN, FOR, CTY", "zh": "• 目标位于山脉、森林、城市时 -1", "text": " • 目标位于山地、森林或城市时 -1"}
+{"n": 8869, "k": "id_super_tooltip_theater_naval_bombardment_bullet_4", "en": " • +1 if targeted unit is green", "zh": "• 目标为新兵单位时 +1", "text": " • 目标为新兵单位时 +1"}
+{"n": 8871, "k": "id_super_tooltip_theater_details_air_supply", "en": "HQ force pool actions are not available to air supplied units.\n", "zh": "总部的兵库部署行动无法用于空中补给单位。", "text": "接受空运补给的单位不能使用司令部预备兵力池行动。\n"}
+{"n": 8872, "k": "id_super_tooltip_theater_flying_artillery", "en": "Target a visible enemy unit (not in Fog of War) with flying artillery.\n", "zh": "将一个可见的敌方单位（不在战争迷雾中）设为目标，对其进行空中炮击。", "text": "以可见的敌方单位（不在战争迷雾中）为目标实施空中炮击。\n"}
+{"n": 8873, "k": "id_super_tooltip_theater_details_flying_artillery", "en": "This type of attack generates high suppression results on the targeted unit.\nIf the target is in a city or a fixed fortification, there is a 50% chance that it is turned to ruins.\n", "zh": "这种类型的攻击对目标单位具有强效压制作用。如果目标位于城市或固定的防御工事中，则有50%几率将地形变为废墟。", "text": "此类攻击会对目标单位造成大量压制。若目标位于城市\n或永久工事中，有 50% 的概率将其变为废墟。\n"}
+{"n": 8874, "k": "id_super_tooltip_theater_flying_artillery_bullet_1", "en": "Following shifts apply to strike results (see manual section 3.9):", "zh": "以下偏移将被应用于打击的结果（见手册3.9节）：", "text": "以下偏移适用于打击结果（见手册第 3.9 节）："}
+{"n": 8875, "k": "id_super_tooltip_theater_flying_artillery_bullet_2", "en": " • -1 if the weather is mud or snow", "zh": " • 天气为泥泞或冰雪时 -1", "text": " • 泥泞或积雪天气时 -1"}
+{"n": 8876, "k": "id_super_tooltip_theater_flying_artillery_bullet_3", "en": " • -1 if target in MTN, FOR, CTY", "zh": " • 目标位于山脉、森林、城市时 -1", "text": " • 目标位于山地、森林或城市时 -1"}
+{"n": 8877, "k": "id_super_tooltip_theater_flying_artillery_bullet_4", "en": " • -1 if target is entrenched/fort.", "zh": " • 目标于壕沟/堡垒中作战时 -1", "text": " • 目标处于堑壕或设防状态时 -1"}
+{"n": 8878, "k": "id_super_tooltip_theater_flying_artillery_bullet_5", "en": " • +1 if targeted unit is green", "zh": " • 目标为新兵单位时 +1", "text": " • 目标为新兵单位时 +1"}
+{"n": 8879, "k": "id_super_tooltip_theater_precision_bombing", "en": "Destroy a bridge, or remove two trucks from an enemy supply hub.\n", "zh": "可摧毁一座桥梁，或从敌方补给中枢移除2辆卡车。", "text": "摧毁一座桥梁，或从敌方补给枢纽移除 2 辆卡车。\n"}
+{"n": 8880, "k": "id_super_tooltip_reminder_checkbox", "en": "If you change your mind later, you can re-enable this reminder in Options,\nunder Reminders.\n", "zh": "如果你之后改变了主意，你可以在选项中的“提醒”界面下重新开启此提醒。", "text": "如果以后改变主意，\n可在选项的“提醒”中重新启用此提醒。\n"}
+{"n": 8882, "k": "id_super_tooltip_reminder_end_conference", "en": "Consider this reminder carefully before ending the conference.\n", "zh": "在结束会议前请仔细考虑此提醒的内容。", "text": "结束战役会议前请仔细考虑此提醒。\n"}
+{"n": 8883, "k": "id_super_tooltip_reminder_cancel", "en": "Do not end the turn now, return to the map and continue playing.\n", "zh": "现在不要结束回合，回到地图继续游戏。", "text": "暂不结束回合，返回地图继续游戏。\n"}
+{"n": 8884, "k": "id_super_tooltip_game_hq_upgrade_later", "en": "Upgrade can be postponed until end of turn. If you need prestige,\ncheck if you can recoup a card or capture a bonus objective.\n", "zh": "升级会被推迟到回合结束。如果你需要声望，检查下你是否有可以回收的卡牌或可以完成的额外目标。", "text": "升级可以推迟到回合结束。如果需要声望，\n请检查是否能回收卡牌或占领额外目标。\n"}
+{"n": 8885, "k": "id_super_tooltip_game_hq_paid_option", "en": "This upgrade option costs prestige.\n", "zh": "此升级选项需要消耗声望。", "text": "此升级选项需要消耗声望。\n"}
+{"n": 8886, "k": "id_super_tooltip_game_hq_free_option", "en": "This upgrade option does not cost prestige.\n", "zh": "此升级选项不需要消耗声望。", "text": "此升级选项不需要消耗声望。\n"}
+{"n": 8888, "k": "id_super_tooltip_game_hq_upgrade_prestige_label", "en": "This option is available only when other upgrade\noptions are not possible for an HQ.\n", "zh": "此选项只有在总部的其他升级选项都不可用时方可使用。", "text": "仅当司令部无法使用\n其他升级选项时，此选项才可用。\n"}

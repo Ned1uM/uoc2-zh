@@ -1,0 +1,33 @@
+{"n": 9242, "k": "id_footer_beta", "en": "Beta Version: this feature is not yet available.\n", "zh": "Beta测试版：此功能尚不可用。", "text": "测试版：此功能尚不可用。\n"}
+{"n": 9243, "k": "id_footer_beta_partial", "en": "Beta Version: this feature is only partially complete.\n", "zh": "Beta测试版：此功能尚未开发完成。", "text": "测试版：此功能尚未完全开发。\n"}
+{"n": 9247, "k": "id_footer_use_card_face_down", "en": "Tip: while face down, card can't be used or moved to recoup bin.\n", "zh": "小贴士：当卡面朝下时，卡牌既无法被使用也无法被移至回收站。", "text": "提示：卡牌背面朝上时，不能使用，也不能移入回收栏。\n"}
+{"n": 9248, "k": "id_footer_use_card_not_possible", "en": "Tip: nothing to do here, cards are used in-game. Drag to recoup\nbin for prestige, or to empty its slot.\n", "zh": "小贴士：不是用在这里的，卡牌只能在游戏中使用。拖动到回收站以回收声望，或者腾出它的槽位。", "text": "提示：此处无法使用卡牌，卡牌在游戏中使用。\n拖到回收栏可回收声望或腾出槽位。\n"}
+{"n": 9249, "k": "id_footer_use_card_not_possible_free", "en": "Tip: nothing to do here, cards are used in-game. Drag to recoup\nbin if you need to empty its slot.\n", "zh": "小贴士：不是用在这里的，卡牌只能在游戏中使用。如果你想腾出它的槽位就拖动它到回收站。", "text": "提示：此处无法使用卡牌，卡牌在游戏中使用。\n如需腾出槽位，可拖到回收栏。\n"}
+{"n": 9250, "k": "id_footer_use_card_not_possible_deployment", "en": "Tip: nothing to do here, cards not usable during battle preparation.\n", "zh": "小贴士：不是用在这里的，卡牌在战场准备阶段无法使用。", "text": "提示：此处无法使用卡牌，卡牌不能在战斗准备阶段使用。\n"}
+{"n": 9251, "k": "id_footer_hq_bar_ctrl_1", "en": "Tip: if the HQ bar does not fit on the screen press CTRL-1 to adjust.\n", "zh": "小贴士：如果总部条与屏幕不相契合，按下CTRL和数字1键进行调整。", "text": "提示：如果司令部栏无法完整显示在屏幕上，按 CTRL-1 调整。\n"}
+{"n": 9253, "k": "id_footer_hq_attack", "en": "Tip: hover over enemy unit and use mouse wheel for this attack.\n", "zh": "小贴士：悬停在敌方单位上方并使用鼠标滚轮发动此次攻击。", "text": "提示：将鼠标悬停在敌方单位上并滚动滚轮，使用此攻击。\n"}
+{"n": 9254, "k": "id_footer_game_hq_upgrade_specialize", "en": "Tip: specialization means that CP cost of this action goes down by 1.\n", "zh": "小贴士：专精意味着执行此行动消耗的命令点数减少1。", "text": "提示：专精会使此行动的指挥点消耗减少 1 点。\n"}
+{"n": 9256, "k": "id_footer_unit_sheet_hold", "en": "Tip: for combat sheet, hold {} while hovering over enemy unit.\n", "zh": "小贴士：光标悬停在敌方单位上方时，按住{}展开作战页。", "text": "提示：将鼠标悬停在敌方单位上时按住 {}，查看战斗详情。\n"}
+{"n": 9258, "k": "id_footer_combat_sheet_shift_negative", "en": "Tip: shifts in favor of defender are negative (-) and shown in red.\n", "zh": "小贴士：对防御方有利的偏移为负偏移（-），显示为红色。", "text": "提示：有利于守方的偏移为负值（-），以红色显示。\n"}
+{"n": 9259, "k": "id_footer_combat_sheet_shift_positive", "en": "Tip: shifts in favor of attacker are positive (+) and shown in green.\n", "zh": "小贴士：对攻击方有利的偏移为正偏移（+），显示为绿色。", "text": "提示：有利于攻方的偏移为正值（+），以绿色显示。\n"}
+{"n": 9260, "k": "id_footer_combat_sheet_shift_neutral", "en": "Tip: cancelled or neutral shifts are always zero and shown in grey.\n", "zh": "小贴士：取消或中性的偏移持续为零，显示为灰色。", "text": "提示：抵消或中性的偏移始终为零，以灰色显示。\n"}
+{"n": 9262, "k": "id_footer_ignore_system_ui_scaling", "en": "Tip: try this if the game appears low-resolution or blurred.\n", "zh": "小贴士：如果游戏显示分辨率低或者模糊，可以尝试选择此项设置。", "text": "提示：如果游戏画面分辨率低或模糊，可尝试此项设置。\n"}
+{"n": 9263, "k": "id_footer_ui_scale_menu", "en": "Tip: try this if text appears too small on a high-res display.\n", "zh": "小贴士：如果在高清显示器上显示的文字过小，可以尝试选择此项设置。", "text": "提示：如果高分辨率显示器上的文字太小，可尝试此项设置。\n"}
+{"n": 9264, "k": "id_footer_combat_sheet_odds", "en": "Tip: a full explanation of combat odds is in the manual, section 3.3.\n", "zh": "小贴士：关于战斗预测信息的详尽说明可参考手册3.3节。", "text": "提示：战斗概率的完整说明见手册第 3.3 节。\n"}
+{"n": 9265, "k": "id_footer_hide_show_sidebar", "en": "Tip: you can also press CTRL-1 to select scenarios on the map.\n", "zh": "小贴士：你也可以按下CTRL-1来选择地图上的场景。", "text": "提示：也可按 CTRL-1 选择地图上的关卡。\n"}
+{"n": 9266, "k": "id_infantry_component", "en": "Infantry Component", "zh": "步兵成分", "text": "步兵组成部分"}
+{"n": 9267, "k": "id_armor_component", "en": "Armor Equipment", "zh": "装甲设备", "text": "装甲装备"}
+{"n": 9268, "k": "id_tooltip_eq_infantry_1", "en": "Equivalent to {} infantry step.", "zh": "等同于{}个步兵战力。", "text": "相当于 {} 个步兵兵力点。"}
+{"n": 9269, "k": "id_tooltip_eq_infantry_2", "en": "Can be combined with {} armor to create {} armor steps.", "zh": "可与{}套装甲设备组合，产生{}点装甲兵战力。", "text": "可与 {} 份装甲装备组合，产生 {} 个装甲兵力点。"}
+{"n": 9270, "k": "id_tooltip_eq_armor_1", "en": "Combines with infantry to create armor steps. 2x needed for\nfully armored units, 1x for mechanized.\n", "zh": "与步兵组合在一起以生成装甲兵战力。组建全副武装的装甲单位需要2个装甲兵战力，组建机械化的装甲单位需要1个装甲兵战力。", "text": "与步兵组合产生装甲兵力点。全装甲单位\n需要 2 份，机械化单位需要 1 份。\n"}
+{"n": 9276, "k": "id_tooltip_step_infantry", "en": "1x {} infantry component", "zh": "1x{}步兵成分", "text": "1 份 {} 步兵组成部分"}
+{"n": 9277, "k": "id_tooltip_step_armor", "en": "{}x {} armor equipment", "zh": "{}x {}装甲设备", "text": "{} 份 {} 装甲装备"}
+{"n": 9279, "k": "id_super_tooltip_scenario_editor_toolbox_add_campaign_hq", "en": "Use the mouse wheel to scroll the menu.\n", "zh": "使用鼠标滚轮来滚动菜单。", "text": "使用鼠标滚轮滚动菜单。\n"}
+{"n": 9284, "k": "id_super_tooltip_scenario_editor_toolbox_place_supply_source", "en": "Press SPACE to toggle factions.", "zh": "按空格键来切换阵营。", "text": "按空格键切换阵营。"}
+{"n": 9285, "k": "id_super_tooltip_scenario_editor_toolbox_place_supply", "en": "LMB: add a Hub, SHIFT+LMB: remove a Hub.\n", "zh": "鼠标左键：添加一个中枢，shift+鼠标左键：移除一个中枢。", "text": "鼠标左键：添加枢纽；SHIFT+鼠标左键：移除枢纽。\n"}
+{"n": 9286, "k": "id_super_tooltip_scenario_editor_toolbox_place_stragglers", "en": "LMB: add a Straggles, SHIFT+LMB: remove a Straggler.\n", "zh": "鼠标左键：添加一个散兵，shift+鼠标左键：移除一个散兵。", "text": "鼠标左键：添加失散官兵；SHIFT+鼠标左键：移除失散官兵。\n"}
+{"n": 9291, "k": "id_footer_esc_or_rmb_to_exit", "en": "Press Escape or RMB to exit this state", "zh": "按Escape键或鼠标右键退出此状态", "text": "按 Escape 或鼠标右键退出此状态"}
+{"n": 9293, "k": "id_super_tooltip_scenario_editor_toolbox_edit_env", "en": "Create new or edit existing environments.", "zh": "创建新环境或编辑已有环境。", "text": "创建新环境或编辑现有环境。"}
+{"n": 9294, "k": "id_tooltip_trucks", "en": "Trucks per turn", "zh": "每回合的卡车", "text": "每回合卡车数量"}
+{"n": 9295, "k": "id_super_tooltip_edit_campaign_delete_campaign_unit", "en": "Use the mouse wheel to cycle through deletable units.\n", "zh": "使用鼠标滚轮切换可删除的单位。", "text": "使用鼠标滚轮切换可删除的单位。\n"}
+{"n": 9296, "k": "id_super_tooltip_edit_campaign_delete_campaign_hq", "en": "Use the mouse wheel to cycle through deletable HQs.\n", "zh": "使用鼠标滚轮切换可删除的总部。", "text": "使用鼠标滚轮切换可删除的司令部。\n"}

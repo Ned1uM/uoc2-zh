@@ -1,0 +1,167 @@
+{
+  "files": 40,
+  "english_occurrences": 16805,
+  "chinese_occurrences": 16841,
+  "english_unique_keys": 16805,
+  "chinese_unique_keys": 16841,
+  "matched_english_occurrences": 16805,
+  "missing_chinese_occurrences": 0,
+  "chinese_only_occurrences": 36,
+  "issue_counts": {
+    "chinese_only": 36
+  },
+  "modules": {
+    "achievements": {
+      "english_occurrences": 20,
+      "matched_english_occurrences": 20
+    },
+    "army_text": {
+      "english_occurrences": 174,
+      "matched_english_occurrences": 174
+    },
+    "campaign": {
+      "english_occurrences": 247,
+      "matched_english_occurrences": 247
+    },
+    "campaign_ardennes": {
+      "english_occurrences": 6,
+      "matched_english_occurrences": 6
+    },
+    "campaign_balaton": {
+      "english_occurrences": 5,
+      "matched_english_occurrences": 5
+    },
+    "campaign_berlin": {
+      "english_occurrences": 6,
+      "matched_english_occurrences": 6
+    },
+    "campaign_desert": {
+      "english_occurrences": 7,
+      "matched_english_occurrences": 7
+    },
+    "campaign_don": {
+      "english_occurrences": 5,
+      "matched_english_occurrences": 5
+    },
+    "campaign_fox": {
+      "english_occurrences": 6,
+      "matched_english_occurrences": 6
+    },
+    "campaign_kursk": {
+      "english_occurrences": 6,
+      "matched_english_occurrences": 6
+    },
+    "campaign_moscow": {
+      "english_occurrences": 6,
+      "matched_english_occurrences": 6
+    },
+    "campaign_stalingrad": {
+      "english_occurrences": 6,
+      "matched_english_occurrences": 6
+    },
+    "campaign_zitadelle": {
+      "english_occurrences": 7,
+      "matched_english_occurrences": 7
+    },
+    "cards": {
+      "english_occurrences": 79,
+      "matched_english_occurrences": 79
+    },
+    "cinematic": {
+      "english_occurrences": 207,
+      "matched_english_occurrences": 207
+    },
+    "cities": {
+      "english_occurrences": 1972,
+      "matched_english_occurrences": 1972
+    },
+    "entities": {
+      "english_occurrences": 1398,
+      "matched_english_occurrences": 1398
+    },
+    "hqs": {
+      "english_occurrences": 824,
+      "matched_english_occurrences": 824
+    },
+    "in_world": {
+      "english_occurrences": 35,
+      "matched_english_occurrences": 35
+    },
+    "menus": {
+      "english_occurrences": 344,
+      "matched_english_occurrences": 344
+    },
+    "objectives": {
+      "english_occurrences": 1458,
+      "matched_english_occurrences": 1458
+    },
+    "reminders": {
+      "english_occurrences": 19,
+      "matched_english_occurrences": 19
+    },
+    "scenario_data": {
+      "english_occurrences": 560,
+      "matched_english_occurrences": 560
+    },
+    "scenarios": {
+      "english_occurrences": 219,
+      "matched_english_occurrences": 219
+    },
+    "scenarios_africa": {
+      "english_occurrences": 50,
+      "matched_english_occurrences": 50
+    },
+    "scenarios_ardennes": {
+      "english_occurrences": 29,
+      "matched_english_occurrences": 29
+    },
+    "scenarios_balaton": {
+      "english_occurrences": 14,
+      "matched_english_occurrences": 14
+    },
+    "scenarios_berlin": {
+      "english_occurrences": 50,
+      "matched_english_occurrences": 50
+    },
+    "scenarios_desert_rats": {
+      "english_occurrences": 42,
+      "matched_english_occurrences": 42
+    },
+    "scenarios_don": {
+      "english_occurrences": 22,
+      "matched_english_occurrences": 22
+    },
+    "scenarios_kursk": {
+      "english_occurrences": 32,
+      "matched_english_occurrences": 32
+    },
+    "scenarios_moscow": {
+      "english_occurrences": 22,
+      "matched_english_occurrences": 22
+    },
+    "scenarios_stalingrad": {
+      "english_occurrences": 48,
+      "matched_english_occurrences": 48
+    },
+    "scenarios_zitadelle": {
+      "english_occurrences": 30,
+      "matched_english_occurrences": 30
+    },
+    "tooltips": {
+      "english_occurrences": 1386,
+      "matched_english_occurrences": 1386
+    },
+    "tutorial": {
+      "english_occurrences": 366,
+      "matched_english_occurrences": 366
+    },
+    "ui": {
+      "english_occurrences": 656,
+      "matched_english_occurrences": 656
+    },
+    "units": {
+      "english_occurrences": 6442,
+      "matched_english_occurrences": 6442
+    }
+  }
+}

@@ -1,0 +1,262 @@
+[
+  {
+    "no": 4,
+    "version": "官方",
+    "text": "激活",
+    "font": "Bold",
+    "size": 15,
+    "width": 30.0,
+    "width150": 45.0,
+    "nominal_budget": null
+  },
+  {
+    "no": 4,
+    "version": "试译",
+    "text": "启用",
+    "font": "Bold",
+    "size": 15,
+    "width": 30.0,
+    "width150": 45.0,
+    "nominal_budget": null
+  },
+  {
+    "no": 5,
+    "version": "官方",
+    "text": "活跃",
+    "font": "Bold",
+    "size": 15,
+    "width": 30.0,
+    "width150": 45.0,
+    "nominal_budget": null
+  },
+  {
+    "no": 5,
+    "version": "试译",
+    "text": "已启用",
+    "font": "Bold",
+    "size": 15,
+    "width": 45.0,
+    "width150": 67.5,
+    "nominal_budget": null
+  },
+  {
+    "no": 6,
+    "version": "官方",
+    "text": "不活跃",
+    "font": "Bold",
+    "size": 15,
+    "width": 45.0,
+    "width150": 67.5,
+    "nominal_budget": null
+  },
+  {
+    "no": 6,
+    "version": "试译",
+    "text": "未启用",
+    "font": "Bold",
+    "size": 15,
+    "width": 45.0,
+    "width150": 67.5,
+    "nominal_budget": null
+  },
+  {
+    "no": 8,
+    "version": "官方",
+    "text": "兵库",
+    "font": "Bold",
+    "size": 15,
+    "width": 30.0,
+    "width150": 45.0,
+    "nominal_budget": 96
+  },
+  {
+    "no": 8,
+    "version": "试译",
+    "text": "预备兵力池",
+    "font": "Bold",
+    "size": 15,
+    "width": 75.0,
+    "width150": 112.5,
+    "nominal_budget": 96
+  },
+  {
+    "no": 9,
+    "version": "官方",
+    "text": "仅移动升级！",
+    "font": "Bold",
+    "size": 15,
+    "width": 90.0,
+    "width150": 135.0,
+    "nominal_budget": 297
+  },
+  {
+    "no": 9,
+    "version": "试译",
+    "text": "仅可升级移动力！",
+    "font": "Bold",
+    "size": 15,
+    "width": 120.0,
+    "width150": 180.0,
+    "nominal_budget": 297
+  },
+  {
+    "no": 10,
+    "version": "官方",
+    "text": "该总部的范围固定在5移动点数",
+    "font": "Bold",
+    "size": 15,
+    "width": 203.8,
+    "width150": 305.8,
+    "nominal_budget": 297
+  },
+  {
+    "no": 10,
+    "version": "试译",
+    "text": "该司令部的指挥范围固定为 5 点移动力",
+    "font": "Bold",
+    "size": 15,
+    "width": 255.6,
+    "width150": 383.5,
+    "nominal_budget": 297
+  },
+  {
+    "no": 11,
+    "version": "官方",
+    "text": "仅范围升级！",
+    "font": "Bold",
+    "size": 15,
+    "width": 90.0,
+    "width150": 135.0,
+    "nominal_budget": 297
+  },
+  {
+    "no": 11,
+    "version": "试译",
+    "text": "仅可升级指挥范围！",
+    "font": "Bold",
+    "size": 15,
+    "width": 135.0,
+    "width150": 202.5,
+    "nominal_budget": 297
+  },
+  {
+    "no": 12,
+    "version": "官方",
+    "text": "该总部的移动固定在3移动点数/回合",
+    "font": "Bold",
+    "size": 15,
+    "width": 239.7,
+    "width150": 359.5,
+    "nominal_budget": 297
+  },
+  {
+    "no": 12,
+    "version": "试译",
+    "text": "该司令部每回合的移动力固定为 3 点",
+    "font": "Bold",
+    "size": 15,
+    "width": 240.6,
+    "width150": 361.0,
+    "nominal_budget": 297
+  },
+  {
+    "no": 13,
+    "version": "官方",
+    "text": "12个命令点数/回合",
+    "font": "Regular",
+    "size": 14,
+    "width": 119.0,
+    "width150": 178.5,
+    "nominal_budget": 170
+  },
+  {
+    "no": 13,
+    "version": "试译",
+    "text": "每回合获得 12 指挥点",
+    "font": "Regular",
+    "size": 14,
+    "width": 133.8,
+    "width150": 200.7,
+    "nominal_budget": 170
+  },
+  {
+    "no": 14,
+    "version": "官方",
+    "text": "范围：12个移动点数（5辆卡车）",
+    "font": "Regular",
+    "size": 14,
+    "width": 205.3,
+    "width150": 308.0,
+    "nominal_budget": 170
+  },
+  {
+    "no": 14,
+    "version": "试译",
+    "text": "指挥范围12MP（5辆卡车）",
+    "font": "Regular",
+    "size": 14,
+    "width": 169.5,
+    "width150": 254.3,
+    "nominal_budget": 170
+  },
+  {
+    "no": 15,
+    "version": "官方",
+    "text": "苏联武装部队最高统帅部后备军",
+    "font": "Regular",
+    "size": 14,
+    "width": 196.0,
+    "width150": 294.0,
+    "nominal_budget": null
+  },
+  {
+    "no": 15,
+    "version": "试译",
+    "text": "统帅部预备队",
+    "font": "Regular",
+    "size": 14,
+    "width": 84.0,
+    "width150": 126.0,
+    "nominal_budget": null
+  },
+  {
+    "no": 16,
+    "version": "官方",
+    "text": "苏联武装部队最高统帅部后备军",
+    "font": "Regular",
+    "size": 14,
+    "width": 196.0,
+    "width150": 294.0,
+    "nominal_budget": null
+  },
+  {
+    "no": 16,
+    "version": "试译",
+    "text": "苏军最高统帅部预备队",
+    "font": "Regular",
+    "size": 14,
+    "width": 140.0,
+    "width150": 210.0,
+    "nominal_budget": null
+  },
+  {
+    "no": 17,
+    "version": "官方",
+    "text": "苏联武装部队最高统帅部后备军",
+    "font": "Regular",
+    "size": 14,
+    "width": 196.0,
+    "width150": 294.0,
+    "nominal_budget": null
+  },
+  {
+    "no": 17,
+    "version": "试译",
+    "text": "统帅部预备队",
+    "font": "Regular",
+    "size": 14,
+    "width": 84.0,
+    "width150": 126.0,
+    "nominal_budget": null
+  }
+]

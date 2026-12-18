@@ -1,0 +1,94 @@
+{"n": 9884, "k": "id_sheet_fort", "en": "fort.", "zh": "堡垒", "text": "堡垒"}
+{"n": 9885, "k": "id_sheet_weak", "en": "weak", "zh": "虚弱", "text": "虚弱"}
+{"n": 9886, "k": "id_sheet_overrun", "en": "OVERRUN", "zh": "奇袭", "text": "奇袭"}
+{"n": 9887, "k": "id_sheet_retreat", "en": "RETREAT", "zh": "撤退", "text": "撤退"}
+{"n": 9888, "k": "id_sheet_objectives", "en": "OBJECTIVES", "zh": "目标", "text": "目标"}
+{"n": 9889, "k": "id_sheet_bonus_objectives", "en": "BONUS OBJECTIVES", "zh": "额外目标", "text": "额外目标"}
+{"n": 9890, "k": "id_sheet_unit_survive_forever", "en": "Keep Unit Alive", "zh": "保持单位存活", "text": "保持单位存活"}
+{"n": 9892, "k": "id_sheet_unit_kill", "en": "Destroy Unit", "zh": "摧毁单位", "text": "摧毁单位"}
+{"n": 9898, "k": "id_sheet_hold", "en": "Hold Objective", "zh": "占据目标", "text": "占据目标"}
+{"n": 9901, "k": "id_sheet_take_and_hold", "en": "Take and Hold", "zh": "拿下并占据", "text": "拿下并占据"}
+{"n": 9908, "k": "id_sheet_score_sheet", "en": "SCORE SHEET", "zh": "分数页", "text": "分数页"}
+{"n": 9909, "k": "id_sheet_spec_attack", "en": "attack:", "zh": "攻击：", "text": "攻击："}
+{"n": 9910, "k": "id_sheet_spec_defense", "en": "defense:", "zh": "防御：", "text": "防御："}
+{"n": 9911, "k": "id_sheet_spec_armor", "en": "armor:", "zh": "装甲：", "text": "装甲："}
+{"n": 9912, "k": "id_sheet_spec_artillery", "en": "artillery:", "zh": "炮术：", "text": "火炮："}
+{"n": 9913, "k": "id_sheet_spec_flag_aa", "en": "AA", "zh": "防空炮", "text": "防空炮"}
+{"n": 9914, "k": "id_sheet_spec_flag_at", "en": "AT", "zh": "反坦克炮", "text": "反坦克炮"}
+{"n": 9915, "k": "id_sheet_spec_flag_engineers", "en": "ENG", "zh": "工程兵", "text": "工兵"}
+{"n": 9916, "k": "id_sheet_spec_flag_no_retreat", "en": "NO RET", "zh": "不能撤退", "text": "不能撤退"}
+{"n": 9917, "k": "id_sheet_spec_flag_recon", "en": "RECON", "zh": "侦察", "text": "侦察"}
+{"n": 9918, "k": "id_sheet_spec_flag_towed", "en": "TOWED", "zh": "牵引式", "text": "牵引式"}
+{"n": 9920, "k": "id_sheet_spec_flag_special", "en": "SPEC", "zh": "特种", "text": "特种"}
+{"n": 9921, "k": "id_sheet_spec_flag_lci", "en": "AMPH", "zh": "两栖", "text": "两栖"}
+{"n": 9922, "k": "id_sheet_spec_flag_ski", "en": "SKI", "zh": "雪橇", "text": "滑雪"}
+{"n": 9923, "k": "id_sheet_no_name", "en": "NO NAME", "zh": "无名称", "text": "无名称"}
+{"n": 9924, "k": "id_sheet_not_defined", "en": "NOT DEFINED", "zh": "未定义", "text": "未定义"}
+{"n": 9926, "k": "id_sheet_result_enemy_kia", "en": "KIA Enemy Units", "zh": "阵亡敌军数", "text": "被摧毁的敌军单位"}
+{"n": 9927, "k": "id_sheet_result_prisoners", "en": "Prisoners", "zh": "战俘数", "text": "战俘数"}
+{"n": 9928, "k": "id_sheet_result_casualties", "en": "Casualties", "zh": "伤亡数", "text": "伤亡数"}
+{"n": 9929, "k": "id_sheet_result_destruction", "en": "Destroyed Cities/Bridges", "zh": "摧毁城市/桥梁数", "text": "摧毁城市/桥梁数"}
+{"n": 9932, "k": "id_sheet_map_legend", "en": "Map Legend", "zh": "地图图例", "text": "地图图例"}
+{"n": 9947, "k": "id_terrain_fort_intact", "en": "Fort (destroyed)", "zh": "堡垒（被毁）", "text": "堡垒（被毁）"}
+{"n": 9948, "k": "id_hexside_river", "en": "Major/Minor River", "zh": "主/小河道", "text": "大河/小河"}
+{"n": 9949, "k": "id_hexside_impassable", "en": "Impassable Hexside", "zh": "无法通行网格边缘", "text": "无法通行网格边缘"}
+{"n": 9950, "k": "id_hexside_esc_ridge", "en": "Escarpment/Ridge", "zh": "峭壁/山脊", "text": "峭壁/山脊"}
+{"n": 9952, "k": "id_hexside_bridge", "en": "Bridge (destroyed)", "zh": "桥梁（被毁）", "text": "桥梁（被毁）"}
+{"n": 9953, "k": "id_hexside_bridge_pontoon", "en": "Pontoon (under constr.)", "zh": "浮桥（建造中）", "text": "浮桥（建造中）"}
+{"n": 9954, "k": "id_supply_legend_rail", "en": "Rail/Port", "zh": "铁路/港口", "text": "铁路/港口"}
+{"n": 9956, "k": "id_supply_legend_ship", "en": "Ship/Air", "zh": "舰船/空中", "text": "舰船/空中"}
+{"n": 9957, "k": "id_supply_legend_supply_hub", "en": "Supply Hub", "zh": "补给中枢", "text": "补给枢纽"}
+{"n": 9958, "k": "id_supply_legend_supply_hub_out_of_supply", "en": "Supply Hub (out of supply)", "zh": "补给中枢（补给不足）", "text": "补给枢纽（缺乏补给）"}
+{"n": 9959, "k": "id_supply_legend_supplied_rail", "en": "Rail-supplied Hex", "zh": "铁路补给网格", "text": "铁路补给网格"}
+{"n": 9960, "k": "id_supply_legend_supplied", "en": "Supplied Hex", "zh": "有补给网格", "text": "有补给网格"}
+{"n": 9961, "k": "id_supply_legend_supplied_not", "en": "Un-supplied Hex", "zh": "无补给网格", "text": "无补给网格"}
+{"n": 9962, "k": "id_supply_legend_supplied_units", "en": "Unit in Un-supplied Hex", "zh": "位于无补给网格的单位", "text": "位于无补给网格的单位"}
+{"n": 9963, "k": "id_supply_legend_supplied_hqs", "en": "HQ in Un-supplied Hex", "zh": "位于无补给网格的总部", "text": "位于无补给格的司令部"}
+{"n": 9964, "k": "id_supply_legend_hub_distance", "en": "Distance to Hub", "zh": "与中枢的距离", "text": "距补给枢纽的距离"}
+{"n": 9965, "k": "id_supply_legend_hub_deployable", "en": "Deploy Hub", "zh": "部署中枢", "text": "部署补给枢纽"}
+{"n": 9966, "k": "id_supply_legend_hub_not_deployable", "en": "Can't Deploy Hub", "zh": "无法部署中枢", "text": "无法部署补给枢纽"}
+{"n": 9967, "k": "id_movement_legend_zoc", "en": "Enemy Zone of Control", "zh": "敌人控制区域", "text": "敌方控制区"}
+{"n": 9969, "k": "id_movement_legend_unit_free", "en": "No Enemy Units in Hex", "zh": "网格无敌方单位", "text": "网格无敌方单位"}
+{"n": 9973, "k": "id_combat_sheet_combat", "en": "Attack", "zh": "攻击", "text": "攻击"}
+{"n": 9974, "k": "id_combat_sheet_pindown", "en": "Feint Attack", "zh": "佯攻", "text": "佯攻"}
+{"n": 9977, "k": "id_combat_sheet_counterattack", "en": "Counterattack", "zh": "反击", "text": "反击"}
+{"n": 9978, "k": "id_combat_sheet_assault_crossing", "en": "Assault Crossing", "zh": "强渡", "text": "强渡"}
+{"n": 9979, "k": "id_combat_sheet_naval_assault", "en": "Naval Assault", "zh": "海军袭击", "text": "海上登陆攻击"}
+{"n": 9980, "k": "id_combat_sheet_para_drop", "en": "Para Drop", "zh": "空降", "text": "空降"}
+{"n": 10047, "k": "id_combat_sheet_special_forces", "en": "spec.", "zh": "特种兵", "text": "特种兵"}
+{"n": 10057, "k": "id_map_view_banner_info", "en": "Right-click or ESCAPE to exit", "zh": "点击右键或ESCAPE键退出", "text": "点击右键或ESCAPE键退出"}
+{"n": 10058, "k": "id_edit_supply_banner_info", "en": "Enter to accept changes, ESC to cancel", "zh": "点击Enter接受更改；点击ESC取消更改", "text": "点击Enter接受更改；点击ESC取消更改"}
+{"n": 10065, "k": "id_deploy_supply_view", "en": "Supply Network: Create New Hub", "zh": "补给网络：建立新中枢", "text": "补给网络：创建新枢纽"}
+{"n": 10076, "k": "id_super_transferable_units_view", "en": "Transfer Steps (Long Range)", "zh": "转移战力（远距离）", "text": "转移兵力点（远距离）"}
+{"n": 10082, "k": "id_assault_crossing_units_view", "en": "Assault Crossing Units", "zh": "强渡单位", "text": "强渡单位"}
+{"n": 10097, "k": "id_enroute_unit_info_view", "en": "Unit Deployment Locations", "zh": "单位部署地点", "text": "单位部署地点"}
+{"n": 10098, "k": "id_enroute_hq_info_view", "en": "HQ Deployment Locations", "zh": "总部部署地点", "text": "司令部部署地点"}
+{"n": 10100, "k": "id_kampfgruppe_view", "en": "Deploy Kampfgruppe (Security Unit)", "zh": "部署战斗群（警卫队）", "text": "部署战斗群（警卫队）"}
+{"n": 10104, "k": "id_naval_landing_info_view", "en": "Naval Landing Locations", "zh": "炮舰着陆地点", "text": "海上登陆地点"}
+{"n": 10110, "k": "id_discard", "en": "Discard (¢20)", "zh": "丢弃（20美分）", "text": "弃置（¢20）"}
+{"n": 10111, "k": "id_map_editor_city_name", "en": "City name:", "zh": "城市名称：", "text": "城市名称："}
+{"n": 10127, "k": "id_edit_scenario_properties", "en": "Edit scenario properties", "zh": "编辑场景属性", "text": "编辑剧本属性"}
+{"n": 10128, "k": "id_edit_campaign_properties", "en": "Edit campaign properties", "zh": "编辑战役属性", "text": "编辑战役属性"}
+{"n": 10133, "k": "id_set_camera_position", "en": "Set start camera position", "zh": "设置镜头起始位置", "text": "设置镜头起始位置"}
+{"n": 10136, "k": "id_delete_selected_entity", "en": "Delete Selected Entity", "zh": "删除选中的实体", "text": "删除选中的实体"}
+{"n": 10145, "k": "id_edit_entity_deploy_uvs", "en": "Deploy UVs:", "zh": "部署坐标：", "text": "部署坐标："}
+{"n": 10147, "k": "id_edit_supply_source_value", "en": "Supply value:", "zh": "补给值：", "text": "补给值："}
+{"n": 10149, "k": "id_edit_objective_name_brief", "en": "name_brief:", "zh": "名称（简称）：", "text": "名称（简称）："}
+{"n": 10150, "k": "id_edit_objective_name_full", "en": "name_full:", "zh": "名称（全称）：", "text": "名称（全称）："}
+{"n": 10151, "k": "id_edit_objective_description", "en": "milestone:", "zh": "里程碑：", "text": "里程碑："}
+{"n": 10158, "k": "id_edit_objective_model_hold", "en": "Hold:", "zh": "占据：", "text": "占据："}
+{"n": 10159, "k": "id_edit_objective_model_unit_id", "en": "Unit ID:", "zh": "单位ID：", "text": "单位ID："}
+{"n": 10160, "k": "id_edit_objective_model_num", "en": "NUM:", "zh": "数量：", "text": "数量："}
+{"n": 10188, "k": "id_edit_hq_name_brief", "en": "HQ name_brief:", "zh": "总部name_brief：", "text": "司令部简称："}
+{"n": 10189, "k": "id_edit_hq_name_super_brief", "en": "HQ name_super_brief:", "zh": "总部name_super_brief：", "text": "司令部极简名称："}
+{"n": 10190, "k": "id_edit_hq_name_full", "en": "HQ name_full:", "zh": "总部name_full：", "text": "司令部全称："}
+{"n": 10191, "k": "id_edit_hq_xp", "en": "HQ XP:", "zh": "总部经验值：", "text": "司令部经验值："}
+{"n": 10192, "k": "id_edit_hq_max_cp", "en": "HQ max Command Points:", "zh": "总部最大命令点数：", "text": "司令部最大指挥点："}
+{"n": 10193, "k": "id_edit_hq_branches", "en": "HQ Branches:", "zh": "总部分支：", "text": "司令部分支："}
+{"n": 10204, "k": "id_edit_hq_force_pool", "en": "Force Pool:", "zh": "兵库：", "text": "预备兵力池："}
+{"n": 10205, "k": "id_edit_hq_fp_delay", "en": "Delay:", "zh": "延迟：", "text": "延迟："}
+{"n": 10206, "k": "id_edit_hq_fp_quantity", "en": "Quantity:", "zh": "质量：", "text": "数量："}
+{"n": 10209, "k": "id_edit_hq_delete_eq_spec", "en": "Delete from Force Pool", "zh": "从兵库中删除", "text": "从预备兵力池中删除"}
+{"n": 10214, "k": "id_edit_hq_wrn_nationality", "en": "HQ nationality must be set", "zh": "必须设置总部国籍", "text": "必须设置司令部国籍"}
+{"n": 10218, "k": "id_edit_unit_name_brief", "en": "Unit name_brief:", "zh": "单位name_brief：", "text": "单位简称："}
+{"n": 10219, "k": "id_edit_unit_name_full", "en": "Unit name_full:", "zh": "单位name_full：", "text": "单位全称："}

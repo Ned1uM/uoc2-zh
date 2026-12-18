@@ -1,0 +1,48 @@
+{"n": 8427, "k": "id_super_tooltip_sheet_items_TUN", "en": "Bog is a type of wetland terrain similar to swamp, but with frequent\nflooding and more standing water.\n", "zh": "泥沼是一种类似沼泽的湿地地形，但经常会出现洪涝，死水也更多。", "text": "泥沼是一种类似沼泽的湿地地形，\n但洪水更频繁，积水更多。\n"}
+{"n": 8428, "k": "id_super_tooltip_sheet_items_TUN_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8429, "k": "id_super_tooltip_sheet_items_TUN_bullet_1_1", "en": "• 2 MP/hex for infantry", "zh": "• 步兵消耗2移动点数/网格", "text": "• 步兵每格消耗2点移动力"}
+{"n": 8430, "k": "id_super_tooltip_sheet_items_TUN_bullet_1_2", "en": "• A (all MPs) for mobile units", "zh": "• 机动单位消耗所有移动点数", "text": "• 机动单位消耗全部移动力"}
+{"n": 8431, "k": "id_super_tooltip_sheet_items_TUN_bullet_1_3", "en": "• 3 MP/hex for supply and HQs", "zh": "• 补给和总部消耗3移动点数/网格", "text": "• 补给和司令部每格消耗3点移动力"}
+{"n": 8432, "k": "id_super_tooltip_sheet_items_TUN_bullet_1_4", "en": "• +2 MP in mud (all movement types)", "zh": "• 天气为泥泞时会多消耗2移动点数(所有移动类型)", "text": "• 泥泞时+2点移动力（所有移动类型）"}
+{"n": 8433, "k": "id_super_tooltip_sheet_items_TUN_details_2", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8434, "k": "id_super_tooltip_sheet_items_TUN_bullet_2_1", "en": "• -2 combat shift", "zh": "• -2战斗偏移", "text": "• -2战斗偏移"}
+{"n": 8435, "k": "id_super_tooltip_sheet_items_TUN_bullet_2_2", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}
+{"n": 8436, "k": "id_super_tooltip_sheet_items_TUN_bullet_2_3", "en": "• no arty shift when entrenched", "zh": "• 位于壕沟时无火炮偏移", "text": "• 防御方掘壕时无火炮偏移"}
+{"n": 8437, "k": "id_super_tooltip_sheet_items_TUN_details_3", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8438, "k": "id_super_tooltip_sheet_items_TUN_bullet_3_1", "en": "• -1 air attack shift", "zh": "• -1空袭偏移", "text": "• -1空袭偏移"}
+{"n": 8439, "k": "id_super_tooltip_sheet_items_TUN_bullet_3_2", "en": "• less suppression in feint attacks", "zh": "• 佯攻的压制效果减弱", "text": "• 佯攻的压制效果减弱"}
+{"n": 8441, "k": "id_super_tooltip_sheet_items_BOC", "en": "Bocage is a type of terrain consisting of fields separated by thick hedgerows,\ncharacteristic of the Normandy region of northern France.\n", "zh": "田地是一种由田野形成的地形，四周被浓密的树篱隔开，是法国北部诺曼底地区的典型地貌。", "text": "树篱地由浓密树篱分隔的田野组成，\n是法国北部诺曼底地区的典型地貌。\n"}
+{"n": 8442, "k": "id_super_tooltip_sheet_items_BOC_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8443, "k": "id_super_tooltip_sheet_items_BOC_bullet_1_1", "en": "• 2 MP/hex for infantry", "zh": "• 步兵消耗2移动点数/网格", "text": "• 步兵每格消耗2点移动力"}
+{"n": 8444, "k": "id_super_tooltip_sheet_items_BOC_bullet_1_2", "en": "• 2 MP/hex for mobile units", "zh": "• 机动单位消耗2移动点数/网格", "text": "• 机动单位每格消耗2点移动力"}
+{"n": 8445, "k": "id_super_tooltip_sheet_items_BOC_bullet_1_3", "en": "• 2 MP/hex for supply and HQs", "zh": "• 补给和总部消耗2移动点数/网格", "text": "• 补给和司令部每格消耗2点移动力"}
+{"n": 8446, "k": "id_super_tooltip_sheet_items_BOC_bullet_1_4", "en": "• +1 MP in mud (all movement types)", "zh": "• 天气为泥泞时会多消耗1移动点数（所有移动类型）", "text": "• 泥泞时+1点移动力（所有移动类型）"}
+{"n": 8447, "k": "id_super_tooltip_sheet_items_BOC_details_2", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8448, "k": "id_super_tooltip_sheet_items_BOC_bullet_2_1", "en": "• -1 combat shift", "zh": "• -1战斗偏移", "text": "• -1战斗偏移"}
+{"n": 8449, "k": "id_super_tooltip_sheet_items_BOC_details_3", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8450, "k": "id_super_tooltip_sheet_items_BOC_bullet_3_1", "en": "• less suppression in feint attacks", "zh": "• 佯攻的压制效果减弱", "text": "• 佯攻的压制效果减弱"}
+{"n": 8452, "k": "id_super_tooltip_sheet_items_SWP_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8453, "k": "id_super_tooltip_sheet_items_SWP_bullet_1_1", "en": "• 2 MP/hex for infantry", "zh": "• 步兵消耗2移动点数/网格", "text": "• 步兵每格消耗2点移动力"}
+{"n": 8454, "k": "id_super_tooltip_sheet_items_SWP_bullet_1_2", "en": "• 3 MP/hex for mobile units", "zh": "• 机动单位消耗3移动点数/网格", "text": "• 机动单位每格消耗3点移动力"}
+{"n": 8455, "k": "id_super_tooltip_sheet_items_SWP_bullet_1_3", "en": "• 3 MP/hex for supply and HQs", "zh": "• 补给和总部消耗3移动点数/网格", "text": "• 补给和司令部每格消耗3点移动力"}
+{"n": 8456, "k": "id_super_tooltip_sheet_items_SWP_bullet_1_4", "en": "• +1 MP in mud (all movement types)", "zh": "• 天气为泥泞时会多消耗1移动点数（所有移动类型）", "text": "• 泥泞时+1点移动力（所有移动类型）"}
+{"n": 8457, "k": "id_super_tooltip_sheet_items_SWP_details_2", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8458, "k": "id_super_tooltip_sheet_items_SWP_bullet_2_1", "en": "• -1 combat shift", "zh": "• -1战斗偏移", "text": "• -1战斗偏移"}
+{"n": 8459, "k": "id_super_tooltip_sheet_items_SWP_bullet_2_2", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}
+{"n": 8460, "k": "id_super_tooltip_sheet_items_SWP_bullet_2_3", "en": "• no arty shift when entrenched", "zh": "• 位于壕沟时无火炮偏移", "text": "• 防御方掘壕时无火炮偏移"}
+{"n": 8461, "k": "id_super_tooltip_sheet_items_SWP_details_3", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8462, "k": "id_super_tooltip_sheet_items_SWP_bullet_3_1", "en": "• less suppression in feint attacks", "zh": "• 佯攻的压制效果减弱", "text": "• 佯攻的压制效果减弱"}
+{"n": 8465, "k": "id_super_tooltip_sheet_items_SAL_details_1", "en": "Salt marshes have a movement cost of X (impassable) for all movement types.\n", "zh": "所有移动类型在盐沼的消耗为X（无法通行）。", "text": "所有移动类型在盐沼的消耗均为X（无法通行）。\n"}
+{"n": 8466, "k": "id_super_tooltip_sheet_items_FOR_details_1", "en": "Movement cost:\n", "zh": "移动消耗量：", "text": "移动消耗：\n"}
+{"n": 8467, "k": "id_super_tooltip_sheet_items_FOR_bullet_1_1", "en": "• 2 MP/hex for infantry", "zh": "• 步兵消耗2移动点数/网格", "text": "• 步兵每格消耗2点移动力"}
+{"n": 8468, "k": "id_super_tooltip_sheet_items_FOR_bullet_1_2", "en": "• 3 MP/hex for mobile units", "zh": "• 机动单位消耗3移动点数/网格", "text": "• 机动单位每格消耗3点移动力"}
+{"n": 8469, "k": "id_super_tooltip_sheet_items_FOR_bullet_1_3", "en": "• 2 MP/hex for supply and HQs", "zh": "• 补给和总部消耗2移动点数/网格", "text": "• 补给和司令部每格消耗2点移动力"}
+{"n": 8470, "k": "id_super_tooltip_sheet_items_FOR_bullet_1_4", "en": "• +1 MP in mud and snow (all movement types)", "zh": "• 天气为泥泞和冰雪多消耗1移动点数(所有移动类型)", "text": "• 泥泞和雪地时+1点移动力（所有移动类型）"}
+{"n": 8471, "k": "id_super_tooltip_sheet_items_FOR_details_2", "en": "Combat effects:\n", "zh": "战斗效果：", "text": "战斗效果：\n"}
+{"n": 8472, "k": "id_super_tooltip_sheet_items_FOR_bullet_2_1", "en": "• -1 combat shift", "zh": "• -1战斗偏移", "text": "• -1战斗偏移"}
+{"n": 8473, "k": "id_super_tooltip_sheet_items_FOR_bullet_2_2", "en": "• -1/-2 penalty shift for armored unit attacks", "zh": "• -1/-2装甲单位攻击的惩罚偏移", "text": "• -1/-2装甲单位攻击的惩罚偏移"}
+{"n": 8474, "k": "id_super_tooltip_sheet_items_FOR_bullet_2_3", "en": "• no armor shift", "zh": "• 无装甲偏移", "text": "• 无装甲偏移"}
+{"n": 8475, "k": "id_super_tooltip_sheet_items_FOR_bullet_2_4", "en": "• no arty shift when entrenched", "zh": "• 位于壕沟时无火炮偏移", "text": "• 防御方掘壕时无火炮偏移"}
+{"n": 8476, "k": "id_super_tooltip_sheet_items_FOR_details_3", "en": "HQ and card actions:\n", "zh": "总部和卡牌行动：", "text": "司令部和卡牌行动：\n"}
+{"n": 8477, "k": "id_super_tooltip_sheet_items_FOR_bullet_3_1", "en": "• -1 air attack shift", "zh": "• -1空袭偏移", "text": "• -1空袭偏移"}
+{"n": 8478, "k": "id_super_tooltip_sheet_items_FOR_bullet_3_2", "en": "• less suppression in feint attacks", "zh": "• 佯攻的压制效果减弱", "text": "• 佯攻的压制效果减弱"}

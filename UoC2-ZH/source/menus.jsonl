@@ -1,0 +1,341 @@
+{"n": 5017, "k": "id_back", "en": "Back", "zh": "返回"}
+{"n": 5018, "k": "id_cancel", "en": "Cancel", "zh": "取消"}
+{"n": 5019, "k": "id_continue", "en": "Continue", "zh": "继续"}
+{"n": 5020, "k": "id_close", "en": "Close", "zh": "关闭"}
+{"n": 5021, "k": "id_ok", "en": "OK", "zh": "确定"}
+{"n": 5022, "k": "id_next", "en": "Next", "zh": "下一个"}
+{"n": 5023, "k": "id_new_game", "en": "New Game", "zh": "新游戏"}
+{"n": 5024, "k": "id_new_campaign", "en": "New Campaign", "zh": "新战役"}
+{"n": 5025, "k": "id_new_scenario", "en": "New Scenario", "zh": "新场景"}
+{"n": 5026, "k": "id_open_save_dir", "en": "Open Saved Games Folder", "zh": "打开游戏存档文件夹"}
+{"n": 5027, "k": "id_open_manual_dir", "en": "Open Manuals Folder", "zh": "打开手册文件夹"}
+{"n": 5028, "k": "id_tutorial", "en": "Tutorial", "zh": "教程"}
+{"n": 5029, "k": "id_options", "en": "Options", "zh": "选项"}
+{"n": 5030, "k": "id_quit", "en": "Quit", "zh": "退出"}
+{"n": 5031, "k": "id_subgroup_tools", "en": "TOOLS", "zh": "工具"}
+{"n": 5032, "k": "id_scenario_editor", "en": "Scenario Editor", "zh": "场景编辑器"}
+{"n": 5033, "k": "id_map_editor", "en": "Map Editor", "zh": "地图编辑器"}
+{"n": 5034, "k": "id_subgroup_misc", "en": "MISC", "zh": "其它"}
+{"n": 5035, "k": "id_achievements", "en": "Achievements", "zh": "成就"}
+{"n": 5036, "k": "id_stats", "en": "Stats", "zh": "统计数据"}
+{"n": 5037, "k": "id_credits", "en": "Credits", "zh": "制作人员名单"}
+{"n": 5038, "k": "id_milestones", "en": "Milestones", "zh": "里程碑"}
+{"n": 5039, "k": "id_subgroup_achievements", "en": "ACHIEVEMENTS", "zh": "成就"}
+{"n": 5040, "k": "id_subgroup_milestones", "en": "MILESTONES", "zh": "里程碑"}
+{"n": 5041, "k": "id_subgroup_credits", "en": "CREDITS", "zh": "制作人员名单"}
+{"n": 5042, "k": "id_subgroup_support", "en": "SUPPORT", "zh": "支持"}
+{"n": 5043, "k": "id_subgroup_thanks", "en": "THANKS", "zh": "鸣谢"}
+{"n": 5044, "k": "id_subgroup_contributors", "en": "CONTRIBUTORS", "zh": "贡献者"}
+{"n": 5045, "k": "id_subgroup_loc", "en": "LOCALIZATION (RIOTLOC)", "zh": "本地化（RIOTLOC）"}
+{"n": 5046, "k": "id_subgroup_campaign_scenario", "en": "CAMPAIGN SCENARIO", "zh": "战役场景"}
+{"n": 5047, "k": "id_subgroup_standalone_scenario", "en": "STANDALONE SCENARIO", "zh": "独立场景"}
+{"n": 5048, "k": "id_subgroup_continue_campaign", "en": "CONTINUE CAMPAIGN", "zh": "继续战役"}
+{"n": 5049, "k": "id_subgroup_continue_scenario", "en": "CONTINUE SCENARIO", "zh": "继续场景"}
+{"n": 5050, "k": "id_subgroup_continue_autosaves", "en": "AUTO SAVES", "zh": "自动存档"}
+{"n": 5051, "k": "id_subgroup_new_campaign", "en": "NEW CAMPAIGN", "zh": "新战役"}
+{"n": 5052, "k": "id_subgroup_new_game", "en": "NEW SCENARIO", "zh": "新场景"}
+{"n": 5053, "k": "id_subgroup_test_play", "en": "TEST PLAY ({})", "zh": "游戏测试（{}）"}
+{"n": 5054, "k": "id_subgroup_tutorial", "en": "TUTORIAL CAMPAIGN", "zh": "教程战役"}
+{"n": 5055, "k": "id_subgroup_advanced_tutorials", "en": "ADVANCED TUTORIALS", "zh": "高级教程"}
+{"n": 5056, "k": "id_subgroup_basic_tutorials", "en": "BASIC TUTORIALS", "zh": "基础教程"}
+{"n": 5057, "k": "id_subgroup_new_scenario", "en": "NEW SCENARIO", "zh": "新场景"}
+{"n": 5058, "k": "id_subgroup_edit_scenario", "en": "EDIT STANDALONE SCENARIO", "zh": "编辑独立场景"}
+{"n": 5059, "k": "id_subgroup_edit_scenario_cmp", "en": "EDIT CAMPAIGN SCENARIO ({})", "zh": "编辑战役场景（{}）"}
+{"n": 5060, "k": "id_subgroup_copy_scenario_cmp", "en": "COPY TO STANDALONE ({})", "zh": "复制到独立场景（{}）"}
+{"n": 5061, "k": "id_subgroup_copy_scenario", "en": "COPY STANDALONE", "zh": "复制独立场景"}
+{"n": 5062, "k": "id_subgroup_new_map", "en": "NEW MAP", "zh": "新地图"}
+{"n": 5063, "k": "id_subgroup_edit_map", "en": "EDIT MAP", "zh": "编辑地图"}
+{"n": 5064, "k": "id_start_tutorial", "en": "Start Tutorial", "zh": "开始教程"}
+{"n": 5065, "k": "id_continue_tutorial", "en": "Continue", "zh": "继续"}
+{"n": 5066, "k": "id_start_over", "en": "Restart Tutorial", "zh": "重新开始教程"}
+{"n": 5067, "k": "id_new_standalone", "en": "Standalone Scenario", "zh": "独立场景"}
+{"n": 5068, "k": "id_new_in_campaign", "en": "Campaign \"{}\"", "zh": "战役“{}”"}
+{"n": 5069, "k": "id_new_map", "en": "New Map", "zh": "新地图"}
+{"n": 5070, "k": "id_edit_map", "en": "{}", "zh": "{}"}
+{"n": 5071, "k": "id_subtitle_opponent", "en": "OPPONENT", "zh": "对手"}
+{"n": 5072, "k": "id_subtitle_difficulty", "en": "DIFFICULTY", "zh": "难度"}
+{"n": 5073, "k": "id_subtitle_save_name", "en": "SAVE NAME", "zh": "保存名称"}
+{"n": 5074, "k": "id_subtitle_variant", "en": "VARIANT", "zh": "变体"}
+{"n": 5075, "k": "id_default_variant", "en": "default", "zh": "默认"}
+{"n": 5076, "k": "id_opponent_computer", "en": "Computer", "zh": "电脑"}
+{"n": 5077, "k": "id_opponent_hotseat", "en": "Hotseat", "zh": "热座"}
+{"n": 5078, "k": "id_wrn_save_name_invalid", "en": "Save name can only contain underscores and alphanumeric characters", "zh": "存档名称只能包含下划线和字母数字字符"}
+{"n": 5079, "k": "id_create_new_scenario", "en": "Create New Scenario", "zh": "建立新的场景"}
+{"n": 5080, "k": "id_subtitle_standalone_scenario", "en": "STANDALONE SCENARIO", "zh": "独立场景"}
+{"n": 5081, "k": "id_subtitle_campaign", "en": "CAMPAIGN \"{}\"", "zh": "战役“{}”"}
+{"n": 5082, "k": "id_new_scenario_name", "en": "Scenario Name (directory name):", "zh": "场景名称（路径名称）："}
+{"n": 5083, "k": "id_new_scenario_UV", "en": "UV (comma separated):", "zh": "坐标（用逗号分隔）："}
+{"n": 5084, "k": "id_new_scenario_faction_1", "en": "Faction 1:", "zh": "阵营1："}
+{"n": 5085, "k": "id_new_scenario_faction_2", "en": "Faction 2:", "zh": "阵营2："}
+{"n": 5086, "k": "id_new_scenario_map", "en": "Map: {}", "zh": "地图： {}"}
+{"n": 5087, "k": "id_create_new_map", "en": "Create New Map", "zh": "创建新的地图"}
+{"n": 5088, "k": "id_new_map_name", "en": "Map Name (directory name):", "zh": "地图名称（路径名称）："}
+{"n": 5089, "k": "id_new_map_size", "en": "Map size (in large tiles, comma separated)", "zh": "地图大小（以大方格为单位，用逗号分隔）"}
+{"n": 5090, "k": "id_new_map_all_sea", "en": "All sea map", "zh": "全部是海洋的地图"}
+{"n": 5091, "k": "id_reset_to_defaults", "en": "Reset to Defaults", "zh": "重置为默认"}
+{"n": 5092, "k": "id_general", "en": "General", "zh": "通用"}
+{"n": 5093, "k": "id_gameplay", "en": "Gameplay", "zh": "游戏玩法"}
+{"n": 5094, "k": "id_reminders", "en": "Reminders", "zh": "提醒"}
+{"n": 5095, "k": "id_controls1", "en": "Controls", "zh": "控制"}
+{"n": 5096, "k": "id_controls2", "en": "Controls/2", "zh": "控制/2"}
+{"n": 5097, "k": "id_controls3", "en": "Editor Controls", "zh": "编辑器控制"}
+{"n": 5098, "k": "id_video", "en": "Video", "zh": "视频"}
+{"n": 5099, "k": "id_audio", "en": "Audio", "zh": "音频"}
+{"n": 5100, "k": "id_debug", "en": "Debug", "zh": "调试"}
+{"n": 5101, "k": "id_vsync", "en": "VSync", "zh": "垂直同步"}
+{"n": 5102, "k": "id_fps_limit", "en": "Frame Rate limit:", "zh": "帧率限制："}
+{"n": 5103, "k": "id_unlimited", "en": "Unlimited", "zh": "无限制"}
+{"n": 5104, "k": "id_ignore_system_ui_scaling", "en": "Ignore System UI Scaling", "zh": "忽略系统用户界面缩放"}
+{"n": 5105, "k": "id_fullscreen", "en": "Fullscreen", "zh": "全屏"}
+{"n": 5106, "k": "id_window", "en": "Window", "zh": "窗口"}
+{"n": 5107, "k": "id_display", "en": "DISPLAY", "zh": "显示"}
+{"n": 5108, "k": "id_ui_scaling", "en": "UI SCALING", "zh": "用户界面缩放"}
+{"n": 5109, "k": "id_resolution_space", "en": "Resolution:", "zh": "分辨率："}
+{"n": 5110, "k": "id_apply_now", "en": "Resize Now", "zh": "立即调整大小"}
+{"n": 5111, "k": "id_wrn_aspect_ratio", "en": "Aspect ratio can't be smaller than {} or larger than {}", "zh": "长宽比不能低于{}或高于{}"}
+{"n": 5112, "k": "id_wrn_game_restart", "en": "This change requires the game to be restarted", "zh": "此更改将在重启游戏后生效"}
+{"n": 5113, "k": "id_space_x_space", "en": "x", "zh": "x"}
+{"n": 5115, "k": "id_language_space", "en": "Language:", "zh": "语言："}
+{"n": 5116, "k": "id_eng", "en": "English", "zh": "英语"}
+{"n": 5117, "k": "id_ger", "en": "German", "zh": "德语"}
+{"n": 5118, "k": "id_chi", "en": "Simplified Chinese", "zh": "简体中文"}
+{"n": 5119, "k": "id_rus", "en": "Russian", "zh": "俄语"}
+{"n": 5120, "k": "id_end_turn_reminders_caps", "en": "END TURN REMINDERS", "zh": "结束回合提醒"}
+{"n": 5121, "k": "id_show_parent_hq_range", "en": "Show Parent HQ Range for Selected Unit", "zh": "显示选定单位隶属总部范围"}
+{"n": 5122, "k": "id_expand_hq_bar", "en": "Expand HQ Bar at Start of Turn", "zh": "回合开始时扩展总部条"}
+{"n": 5123, "k": "id_allow_campaign_save_as", "en": "Allow 'Save As' in Campaigns", "zh": "允许在战役中使用“另存为”功能"}
+{"n": 5124, "k": "id_show_odds_on_combat_sheet", "en": "Show Odds on Combat Sheet", "zh": "在作战页上显示胜算"}
+{"n": 5125, "k": "id_one_more_turn_on_classic", "en": "Allow 'One More Turn' on Classic and Hard", "zh": "允许经典和困难模式中“多加一回合”"}
+{"n": 5126, "k": "id_reminder_enroute", "en": "Show Reminder for Enroute Units and HQs", "zh": "提醒关于在途单位和总部的信息"}
+{"n": 5127, "k": "id_reminder_pp_assets", "en": "Show Reminder for Naval Landings and Para Drops", "zh": "提醒关于登陆和空降的信息"}
+{"n": 5128, "k": "id_reminder_trucks", "en": "Show Reminder for Out-of-supply Units when Trucks are Available", "zh": "有可用卡车时提醒关于补给不足单位的信息"}
+{"n": 5129, "k": "id_reminder_theater_assets", "en": "Show Reminder for Unused Air Attacks", "zh": "提醒关于未使用的空袭的信息"}
+{"n": 5130, "k": "id_show_basic_control_tips", "en": "Show Basic Control Tips at Start of Scenario", "zh": "在场景开始时显示基本控制小贴士"}
+{"n": 5131, "k": "id_reminder_hq_engineering_level_3", "en": "Show HQ Engineering Reminder at End of Conference", "zh": "在会议结束时显示总部工程建设提醒"}
+{"n": 5132, "k": "id_objective_sheet", "en": "OBJECTIVE SHEET", "zh": "目标页"}
+{"n": 5133, "k": "id_tooltip_delay", "en": "TOOLTIP DELAY", "zh": "提示延迟"}
+{"n": 5134, "k": "id_use_system_mouse", "en": "Use System Mouse", "zh": "使用系统鼠标"}
+{"n": 5135, "k": "id_screen_edge_pan", "en": "Pan Map When Cursor at Screen Edge", "zh": "光标位于屏幕边缘时移动地图视角"}
+{"n": 5136, "k": "id_hotkeys", "en": "HOTKEYS", "zh": "热键"}
+{"n": 5137, "k": "id_hotkeys_scenario_editor", "en": "SCENARIO EDITOR HOTKEYS", "zh": "场景编辑器热键"}
+{"n": 5138, "k": "id_press_any_key", "en": "Press", "zh": "按下"}
+{"n": 5139, "k": "id_hotkey_save", "en": "Save Game", "zh": "保存游戏"}
+{"n": 5140, "k": "id_hotkey_save_as", "en": "Save As", "zh": "另存为"}
+{"n": 5141, "k": "id_hotkey_undo", "en": "Undo", "zh": "撤消"}
+{"n": 5142, "k": "id_hotkey_redo", "en": "Redo", "zh": "恢复"}
+{"n": 5143, "k": "id_hotkey_quit", "en": "Quit to Main Menu", "zh": "返回主菜单"}
+{"n": 5144, "k": "id_hotkey_camera_fwd", "en": "Camera Forward", "zh": "镜头前移"}
+{"n": 5145, "k": "id_hotkey_camera_back", "en": "Camera Back", "zh": "镜头后退"}
+{"n": 5146, "k": "id_hotkey_camera_left", "en": "Camera Left", "zh": "镜头向左"}
+{"n": 5147, "k": "id_hotkey_camera_right", "en": "Camera Right", "zh": "镜头向右"}
+{"n": 5148, "k": "id_hotkey_camera_ccw", "en": "Camera Rotate Right", "zh": "镜头右转"}
+{"n": 5149, "k": "id_hotkey_camera_cw", "en": "Camera Rotate Left", "zh": "镜头左转"}
+{"n": 5150, "k": "id_hotkey_toggle_grid", "en": "Toggle Hex Grid", "zh": "显示/隐藏网格"}
+{"n": 5151, "k": "id_hotkey_terrain_view", "en": "Terrain View", "zh": "地形视图"}
+{"n": 5152, "k": "id_hotkey_movement_view", "en": "Movement View", "zh": "移动视图"}
+{"n": 5153, "k": "id_hotkey_supply_view", "en": "Supply View", "zh": "补给视图"}
+{"n": 5154, "k": "id_hotkey_enemy_supply_view", "en": "Enemy Supply View", "zh": "敌方补给视图"}
+{"n": 5155, "k": "id_hotkey_hide_map_labels", "en": "Toggle Map Labels", "zh": "显示/隐藏地图标签"}
+{"n": 5156, "k": "id_hotkey_campaign", "en": "Return to Campaign", "zh": "返回战役"}
+{"n": 5157, "k": "id_hotkey_history_mode", "en": "History Mode", "zh": "历史模式"}
+{"n": 5158, "k": "id_hotkey_toggle_fow", "en": "Toggle FoW", "zh": "显示/隐藏战争迷雾"}
+{"n": 5159, "k": "id_hotkey_toggle_deck", "en": "Toggle Card Deck", "zh": "显示/隐藏卡牌组"}
+{"n": 5160, "k": "id_hotkey_weather_view", "en": "Hold for Weather View", "zh": "按住显示气候视图"}
+{"n": 5161, "k": "id_hotkey_orient_camera_north", "en": "Orient Camera North", "zh": "镜头向北"}
+{"n": 5162, "k": "id_hotkey_toggle_pause_ai", "en": "Pause AI", "zh": "暂停AI"}
+{"n": 5163, "k": "id_hotkey_hq_move", "en": "HQ Move", "zh": "总部移动"}
+{"n": 5164, "k": "id_hotkey_toggle_unit_hq", "en": "Switch Unit/HQ", "zh": "切换单位/总部"}
+{"n": 5165, "k": "id_hotkey_show_briefing", "en": "Show Briefing", "zh": "显示简介"}
+{"n": 5166, "k": "id_hotkey_add_supply_hub", "en": "Add supply hub truck", "zh": "添加补给中枢的卡车"}
+{"n": 5167, "k": "id_hotkey_remove_supply_hub", "en": "Remove supply hub truck", "zh": "移除补给中枢的卡车"}
+{"n": 5168, "k": "id_hotkey_camera_in", "en": "Zoom in", "zh": "放大"}
+{"n": 5169, "k": "id_hotkey_camera_out", "en": "Zoom out", "zh": "缩小"}
+{"n": 5170, "k": "id_hotkey_show_tips", "en": "Show Tips", "zh": "显示小贴士"}
+{"n": 5171, "k": "id_hotkey_next_unit", "en": "Next Unit", "zh": "下支单位"}
+{"n": 5172, "k": "id_hotkey_skip_unit", "en": "Skip Unit", "zh": "跳过单位"}
+{"n": 5173, "k": "id_hotkey_lock_combat_sheet", "en": "Lock Combat Sheet", "zh": "锁定作战页"}
+{"n": 5174, "k": "id_hotkey_sel_tab", "en": "Cycle Hex Objects", "zh": "循环六边形目标"}
+{"n": 5175, "k": "id_hotkey_env_edit", "en": "Edit Environments", "zh": "编辑环境"}
+{"n": 5176, "k": "id_hotkey_edit_current_env", "en": "Edit Current Environment", "zh": "编辑当前环境"}
+{"n": 5177, "k": "id_hotkey_propagate_variants", "en": "Propagate Variants", "zh": "应用至全部变量"}
+{"n": 5178, "k": "id_hotkey_ai_hints_view", "en": "AI Hints", "zh": "AI提示"}
+{"n": 5179, "k": "id_hotkey_toggle_hex_uvs", "en": "Toggle hex UVs", "zh": "显示/隐藏网格坐标"}
+{"n": 5180, "k": "id_controls4", "en": "Controller", "zh": "手柄"}
+{"n": 5181, "k": "id_controller_enabled", "en": "Enable Controller Input", "zh": "启用手柄输入"}
+{"n": 5182, "k": "id_dead_zone", "en": "Dead Zone", "zh": "死区"}
+{"n": 5183, "k": "id_mouse_base_speed", "en": "Mouse Base Speed", "zh": "鼠标基础速度"}
+{"n": 5184, "k": "id_mouse_max_speed", "en": "Mouse Max Speed", "zh": "鼠标最高速度"}
+{"n": 5185, "k": "id_mouse_accel_time", "en": "Mouse Acceleration Time", "zh": "鼠标加速时间"}
+{"n": 5186, "k": "id_trigger_press_threshold", "en": "Trigger Press Threshold", "zh": "扳机按下临界值"}
+{"n": 5187, "k": "id_trigger_release_threshold", "en": "Trigger Release Threshold", "zh": "扳机松开临界值"}
+{"n": 5188, "k": "id_video_preset_space", "en": "Video Quality Preset:", "zh": "画质预设："}
+{"n": 5189, "k": "id_very_high", "en": "Very High", "zh": "很高"}
+{"n": 5190, "k": "id_high", "en": "High", "zh": "高"}
+{"n": 5191, "k": "id_medium", "en": "Medium", "zh": "中"}
+{"n": 5192, "k": "id_low", "en": "Low", "zh": "低"}
+{"n": 5193, "k": "id_very_low", "en": "Very Low", "zh": "很低"}
+{"n": 5194, "k": "id_custom", "en": "Custom", "zh": "自定义"}
+{"n": 5195, "k": "id_advanced", "en": "ADVANCED", "zh": "高级"}
+{"n": 5196, "k": "id_colorblind_correction_space", "en": "Colorblind Correction:", "zh": "色盲矫正："}
+{"n": 5197, "k": "id_off", "en": "Off", "zh": "关闭"}
+{"n": 5198, "k": "id_protanope", "en": "Protanope", "zh": "红色盲"}
+{"n": 5199, "k": "id_deuteranope", "en": "Deuteranope", "zh": "绿色盲"}
+{"n": 5200, "k": "id_tritanope", "en": "Tritanope", "zh": "蓝色盲"}
+{"n": 5201, "k": "id_smoothing_space", "en": "Smoothing:", "zh": "平滑："}
+{"n": 5202, "k": "id_downsample", "en": "Downsampling", "zh": "降采样"}
+{"n": 5203, "k": "id_fxaa", "en": "FXAA", "zh": "FXAA"}
+{"n": 5204, "k": "id_ssaa2", "en": "2xSSAA", "zh": "2xSSAA"}
+{"n": 5205, "k": "id_ssaa4", "en": "4xSSAA", "zh": "4xSSAA"}
+{"n": 5206, "k": "id_texture_quality_space", "en": "Texture Quality:", "zh": "纹理质量："}
+{"n": 5207, "k": "id_anisotropic_filtering_space", "en": "Anisotropic Filtering:", "zh": "各向异性过滤："}
+{"n": 5208, "k": "id_terrain_quality_space", "en": "Terrain Quality:", "zh": "地形质量："}
+{"n": 5209, "k": "id_shadow_quality_space", "en": "Shadow Quality:", "zh": "阴影质量："}
+{"n": 5210, "k": "id_soft_shadows", "en": "Soft Shadows", "zh": "软阴影"}
+{"n": 5211, "k": "id_ambient_occlusion", "en": "Ambient Occlusion", "zh": "环境光遮蔽"}
+{"n": 5212, "k": "id_water_reflections", "en": "Water Reflections", "zh": "水面倒影"}
+{"n": 5213, "k": "id_bloom", "en": "Bloom", "zh": "花"}
+{"n": 5214, "k": "id_fog", "en": "Fog", "zh": "雾"}
+{"n": 5215, "k": "id_unit_drop_shadows", "en": "Unit Drop Shadows", "zh": "单位投影"}
+{"n": 5216, "k": "id_music_volume", "en": "MUSIC VOLUME", "zh": "音乐音量"}
+{"n": 5217, "k": "id_sound_effects_volume", "en": "SOUND EFFECTS VOLUME", "zh": "音效音量"}
+{"n": 5218, "k": "id_campaign_prestige", "en": "Prestige:", "zh": "声望："}
+{"n": 5219, "k": "id_score", "en": "Score:", "zh": "分数："}
+{"n": 5220, "k": "id_end_conference", "en": "End Conference", "zh": "结束会议"}
+{"n": 5221, "k": "id_main_menu_campaign", "en": "Main Menu", "zh": "主菜单"}
+{"n": 5222, "k": "id_wrn_scenario_save_failed", "en": "WARNING: saving the scenario failed. The scenario data might have been corrupted.\nSome of the scenario files might be open in the file system or another program,\npreventing the game from writing over them.\nAfter closing this dialog,\nclose any other program in which the scenario files might be opened and try saving until this message doesn't appear.\n", "zh": "警告：保存场景失败。场景数据可能已损坏。可能有文件系统或其他程序占用部分场景文件，因此游戏无法将其覆盖。请在关闭此对话框后关闭任何可能占用场景文件的其他程序，然后再尝试保存，直到此消息不再出现。"}
+{"n": 5223, "k": "id_wrn_difficult_campaign_track", "en": "WARNING: you are now playing an a-historical track in this theater.\nThis is substantially more difficult than the historical track.\n", "zh": "警告：你现在在本战区游玩的轨迹已脱离史实。相比真实的历史轨迹，其难度会大幅提高。"}
+{"n": 5224, "k": "id_skipped_scenarios_france", "en": "Because you successfully cleared the approaches to Antwerp during late summer you have been granted\n{} score and {} prestige. The scenario \"Scheldt\" will be skipped.\nThe Canadian 1st Army has advanced to the Maas and now holds at this river line.\n", "zh": "因为在夏季末成功清理了向安特卫普逼近的敌军，你获得了{}分及{}点声望。“斯海尔德河”场景将被跳过。加拿大第1集团军已经推进到了默兹河，现在正驻扎在河岸沿线。"}
+{"n": 5225, "k": "id_skipped_scenarios_italy", "en": "For your successful efforts in breaching the Gustav Line during January 1944 you have been granted\n{} score and {} prestige. The scenario \"4th Cassino\" will be skipped.\nAllied forces hold just north of Rome waiting for better weather.\n", "zh": "因为在1944年1月成功突破了古斯塔夫防线，你获得了{}分及{}点声望。“第4次卡西诺战役”场景将被跳过。盟军正驻扎在罗马北部，等待更好的天气到来。"}
+{"n": 5226, "k": "id_skipped_scenarios_south", "en": "For your successful efforts in capturing Sevastopol early, you have been granted {} score and {} prestige.\n", "zh": "因为成功在早期占领了塞瓦斯托波尔，你获得了{}分及{}点声望。"}
+{"n": 5228, "k": "id_wrn_corrupted_save_backup", "en": "The following save game is corrupted and can't be loaded: {}. Would you like to overwrite it with a backup save with\nthe following time stamp: {}?\n", "zh": "下列游戏存档已损坏，无法加载：{}。你想要用包含以下时间戳的备份存档覆盖它吗：{}？"}
+{"n": 5230, "k": "id_save_as_overwrite", "en": "Saved game '{}' already exists. Click OK to overwrite it.", "zh": "存档“{}”已存在。点击“确定”覆盖它。"}
+{"n": 5231, "k": "id_dialog_save_as", "en": "Save as:", "zh": "另存为："}
+{"n": 5232, "k": "id_restart_scenario", "en": "Restart selected scenario? This cannot be undone. You will be able to play\nthe scenario again from the start, but there will be a small score penalty.\n", "zh": "要重新开始选择的场景？这一步将无法被撤销。你将能够从头开始游玩场景，但会有一小部分的分数惩罚。"}
+{"n": 5233, "k": "id_restart_segment", "en": "Restart from last conference? This cannot be undone. Score will reset to {},\nand with a penalty of {} applied, the new score will be {}. Prestige will reset to {} (no penalties).\n", "zh": "从上一次会议重新开始？这一步将无法撤销。分数将重置为{}，并罚去{}分，新的分数将为{}。声望则重置为{}（无惩罚）。"}
+{"n": 5234, "k": "id_surrender_scenario", "en": "Surrender this game? There is no undo for this action.\n", "zh": "在游戏中投降？此操作将无法撤销。"}
+{"n": 5235, "k": "id_surrender_campaign", "en": "Surrender this game? There is no undo for this action. You will be able to\nrestart the scenario from the campaign map.\n", "zh": "在游戏中投降？此操作将无法撤销。你将能够从战役地图界面重新开始游玩场景。"}
+{"n": 5236, "k": "id_loading", "en": "Loading, please wait...", "zh": "正在加载，请稍候…"}
+{"n": 5237, "k": "id_confirmation_required", "en": "CONFIRMATION REQUIRED", "zh": "需要确认"}
+{"n": 5238, "k": "id_yes", "en": "Yes", "zh": "是"}
+{"n": 5239, "k": "id_no", "en": "No", "zh": "否"}
+{"n": 5240, "k": "id_save_changes", "en": "Save changes before exiting?", "zh": "退出前是否保存更改？"}
+{"n": 5241, "k": "id_do_you_want_to_save_changes", "en": "Do you want to save the changes?", "zh": "你想要保存更改吗？"}
+{"n": 5242, "k": "id_end_game", "en": "End game?", "zh": "结束游戏？"}
+{"n": 5243, "k": "id_victory", "en": "Victory", "zh": "胜利"}
+{"n": 5244, "k": "id_allies_victory", "en": "Allied Victory", "zh": "同盟国胜利"}
+{"n": 5245, "k": "id_axis_victory", "en": "Axis Victory", "zh": "轴心国胜利"}
+{"n": 5246, "k": "id_soviet_victory", "en": "Soviet Victory", "zh": "苏联胜利"}
+{"n": 5247, "k": "id_neutral_victory", "en": "Neutral Victory", "zh": "中立国胜利"}
+{"n": 5248, "k": "id_decisive_victory", "en": "Decisive Victory", "zh": "决定性胜利"}
+{"n": 5249, "k": "id_brilliant_victory", "en": "Brilliant Victory", "zh": "辉煌胜利"}
+{"n": 5250, "k": "id_allies_defeat", "en": "Allied Defeat", "zh": "同盟国失败"}
+{"n": 5251, "k": "id_axis_defeat", "en": "Axis Defeat", "zh": "轴心国失败"}
+{"n": 5252, "k": "id_soviet_defeat", "en": "Soviet Defeat", "zh": "苏联失败"}
+{"n": 5253, "k": "id_neutral_defeat", "en": "Neutral Defeat", "zh": "中立国失败"}
+{"n": 5254, "k": "id_allies_defeat_subgroup", "en": "ALLIED DEFEAT", "zh": "同盟国失败"}
+{"n": 5255, "k": "id_axis_defeat_subgroup", "en": "AXIS DEFEAT", "zh": "轴心国失败"}
+{"n": 5256, "k": "id_soviet_defeat_subgroup", "en": "SOVIET DEFEAT", "zh": "苏联失败"}
+{"n": 5257, "k": "id_neutral_defeat_subgroup", "en": "NEUTRAL DEFEAT", "zh": "中立国失败"}
+{"n": 5258, "k": "id_primaries_taken", "en": "Primary Objectives Taken on Time", "zh": "按时完成的首要目标"}
+{"n": 5259, "k": "id_primaries_not_taken", "en": "Primary Objectives Not Taken", "zh": "未完成的首要目标"}
+{"n": 5260, "k": "id_scenario_completed", "en": "Scenario Completed", "zh": "已完成场景"}
+{"n": 5261, "k": "id_subgroup_campaign", "en": "CAMPAIGN", "zh": "战役"}
+{"n": 5262, "k": "id_subgroup_stats", "en": "STATS", "zh": "统计数据"}
+{"n": 5263, "k": "id_subgroup_losses", "en": "LOSSES", "zh": "损失"}
+{"n": 5264, "k": "id_supply_colon", "en": "Supply:", "zh": "补给："}
+{"n": 5265, "k": "id_prisoners_colon", "en": "Prisoners:", "zh": "战俘数："}
+{"n": 5266, "k": "id_enemy_kia_colon", "en": "Enemy KIA:", "zh": "阵亡敌军数："}
+{"n": 5267, "k": "id_parentheses_units", "en": "(units)", "zh": "（单位）"}
+{"n": 5268, "k": "id_congrats", "en": "Congratulations!", "zh": "恭喜！"}
+{"n": 5269, "k": "id_wrn_scenario_exists", "en": "Scenario {} already exists!", "zh": "场景{}已存在！"}
+{"n": 5270, "k": "id_wrn_invalid_scenario_uv", "en": "Scenario UV consists of 2 comma separated numbers in range [{}, {}] to ({}, {})", "zh": "场景坐标由2个逗号隔开的数字组成[{}，{}]至（{}， {}）"}
+{"n": 5271, "k": "id_wrn_map_exists", "en": "Map {} already exists!", "zh": "地图{}已存在！"}
+{"n": 5272, "k": "id_wrn_factions", "en": "Faction can be 'allies', 'axis', 'soviet' or 'neutral'", "zh": "阵营可以是“盟军”、“轴心国”、“苏联”或“中立国”"}
+{"n": 5273, "k": "id_wrn_factions_equal", "en": "Faction 1 and Faction 2 can't be the same faction", "zh": "阵营1和阵营2不能是相同的阵营"}
+{"n": 5274, "k": "id_wrn_whitespaces_not_allowed", "en": "Whitespaces not allowed in names", "zh": "名称中不允许有空格"}
+{"n": 5275, "k": "id_save_game", "en": "Save Game", "zh": "保存游戏"}
+{"n": 5276, "k": "id_faction_turn_allies", "en": "Allied turn", "zh": "同盟国回合"}
+{"n": 5277, "k": "id_faction_turn_axis", "en": "Axis turn", "zh": "轴心国回合"}
+{"n": 5278, "k": "id_faction_turn_soviet", "en": "Soviet turn", "zh": "苏联回合"}
+{"n": 5279, "k": "id_faction_turn_neutral", "en": "Neutral turn", "zh": "中立国回合"}
+{"n": 5280, "k": "id_dont_show_tips_on_startup", "en": "Don't Show Tips on Startup", "zh": "不要在开始时显示小贴士"}
+{"n": 5281, "k": "id_proceed", "en": "Proceed", "zh": "继续"}
+{"n": 5282, "k": "id_one_more_turn", "en": "REQUEST ONE MORE TURN?", "zh": "请求多加一回合？"}
+{"n": 5283, "k": "id_one_more_turn_excl", "en": "One More Turn!", "zh": "多加一回合！"}
+{"n": 5284, "k": "id_one_more_turn_confirmation", "en": "Cost: {}. Additional time for operations will surely be granted, but\nyour prestige will suffer as a result. The prestige cost doubles every time\nsuch appeals to high command are needed in the campaign.\n", "zh": "消耗：{}。我们可以提供额外的作战时间，但你的声望会因此而受损。战役中，每次向最高统帅部提出此类恳求，威望消耗量都会翻倍。"}
+{"n": 5285, "k": "id_hq_upgrade_title", "en": "Upgrade {}", "zh": "升级{}"}
+{"n": 5286, "k": "id_hq_upgrade_available", "en": "Upgrade {}", "zh": "升级{}"}
+{"n": 5287, "k": "id_game_hq_upgrade_desc_cp_upgrade", "en": "+1 CP", "zh": "命令点数+1"}
+{"n": 5288, "k": "id_game_hq_upgrade_desc_free_specialization", "en": "SPECIALIZE", "zh": "专精"}
+{"n": 5289, "k": "id_game_hq_upgrade_desc_paid_specialization", "en": "SPECIALIZE", "zh": "专精"}
+{"n": 5290, "k": "id_game_hq_upgrade_desc_prestige", "en": "PRESTIGE", "zh": "声望"}
+{"n": 5291, "k": "id_game_hq_upgrade_free", "en": "FREE", "zh": "免费"}
+{"n": 5292, "k": "id_game_hq_upgrade_later", "en": "Later", "zh": "稍后"}
+{"n": 5293, "k": "id_scenario_briefing", "en": "Scenario Briefing", "zh": "场景简介"}
+{"n": 5294, "k": "id_scenario_length", "en": "Scenario Length:", "zh": "场景时长："}
+{"n": 5295, "k": "idp_n_turns/1", "en": "{} turn", "zh": "{}回合"}
+{"n": 5296, "k": "idp_n_turns/default", "en": "{} turns", "zh": "{}回合"}
+{"n": 5297, "k": "id_afhq_dispatch", "en": "AFHQ DISPATCH", "zh": "盟军总部派遣"}
+{"n": 5298, "k": "id_shaef_dispatch", "en": "SHAEF DISPATCH", "zh": "盟军远征军最高统帅部派遣"}
+{"n": 5299, "k": "id_okw_dispatch", "en": "OKW DISPATCH", "zh": "国防军最高统帅部派遣"}
+{"n": 5300, "k": "id_okh_dispatch", "en": "OKH DISPATCH", "zh": "国防军陆军总司令部派遣"}
+{"n": 5301, "k": "id_ghq_dispatch", "en": "GHQ DISPATCH", "zh": "总司令部派遣"}
+{"n": 5302, "k": "id_stavka_dispatch", "en": "STAVKA DISPATCH", "zh": "苏联武装部队最高统帅部派遣"}
+{"n": 5303, "k": "id_ob_sud_dispatch", "en": "OB SÜD DISPATCH", "zh": "南方司令部派遣"}
+{"n": 5304, "k": "id_commando_supremo_dispatch", "en": "COMANDO SUPREMO DISPATCH", "zh": "意大利最高统帅部派遣"}
+{"n": 5305, "k": "id_dak_dispatch", "en": "AFRIKAKORPS DISPATCH", "zh": "非洲军团派遣"}
+{"n": 5306, "k": "id_mec_dispatch", "en": "MIDDLE EAST COMMAND DISPATCH", "zh": "中东司令部派遣"}
+{"n": 5307, "k": "id_afhq", "en": "AFHQ", "zh": "盟军总部"}
+{"n": 5308, "k": "id_shaef", "en": "SHAEF", "zh": "盟军远征军最高统帅部"}
+{"n": 5309, "k": "id_okw", "en": "OKW", "zh": "国防军最高统帅部"}
+{"n": 5310, "k": "id_okh", "en": "OKH", "zh": "国防军陆军总司令部"}
+{"n": 5311, "k": "id_ghq", "en": "GHQ", "zh": "总司令部"}
+{"n": 5312, "k": "id_stavka", "en": "STAVKA", "zh": "苏联武装部队最高统帅部"}
+{"n": 5313, "k": "id_mec", "en": "MEC", "zh": "中东司令部"}
+{"n": 5314, "k": "id_ob_sud", "en": "OB Süd", "zh": "南方司令部"}
+{"n": 5315, "k": "id_dak", "en": "DAK", "zh": "德国非洲远征军"}
+{"n": 5316, "k": "id_commando_supremo", "en": "Comando Supremo", "zh": "意大利最高统帅部"}
+{"n": 5317, "k": "id_high_command", "en": "HIGH COMMAND", "zh": "最高统帅部"}
+{"n": 5318, "k": "id_prestige", "en": "prestige", "zh": "声望"}
+{"n": 5319, "k": "id_decisive_victory_colon", "en": "Decisive Victory:", "zh": "决定性胜利："}
+{"n": 5320, "k": "id_brilliant_victory_colon", "en": "Brilliant Victory:", "zh": "辉煌胜利："}
+{"n": 5321, "k": "id_adjustment_reinforcements", "en": "REINFORCEMENTS", "zh": "增援部队"}
+{"n": 5322, "k": "id_adjustment_landings", "en": "In order to ensure success in the upcoming operation, {} has reinforced the following units:", "zh": "为了确保在接下来的行动中获得成功，{}强化了以下单位："}
+{"n": 5323, "k": "id_adjustment_kia", "en": "The following units have been re-constituted by {} after being destroyed in battle:", "zh": "在被摧毁后，{}重新组建了以下单位："}
+{"n": 5324, "k": "id_adjustment_goodie_bag", "en": "Additional support has been provided:", "zh": "已提供额外支援："}
+{"n": 5325, "k": "idp_goodie_engineer_specs/1", "en": "{} engineer specialist per HQ", "zh": "每个总部{}个工兵特种兵战力"}
+{"n": 5326, "k": "idp_goodie_engineer_specs/default", "en": "{} engineer specialists per HQ", "zh": "每个总部{}个工兵特种兵战力"}
+{"n": 5327, "k": "idp_goodie_infantry_steps/1", "en": "{} infantry step per HQ", "zh": "每个总部{}个步兵战力"}
+{"n": 5328, "k": "idp_goodie_infantry_steps/default", "en": "{} infantry steps per HQ", "zh": "每个总部{}个步兵战力"}
+{"n": 5329, "k": "idp_goodie_trucks/1", "en": "{} truck asset", "zh": "{}辆卡车资产"}
+{"n": 5330, "k": "idp_goodie_trucks/default", "en": "{} truck assets", "zh": "{}辆卡车资产"}
+{"n": 5331, "k": "idp_goodie_air_attack/1", "en": "{} air attack per turn", "zh": "每回合{}次空袭"}
+{"n": 5332, "k": "idp_goodie_air_attack/default", "en": "{} air attacks per turn", "zh": "每回合{}次空袭"}
+{"n": 5333, "k": "idp_goodie_saturation_strike/1", "en": "{} use of saturation strike", "zh": "{}次饱和打击的使用"}
+{"n": 5334, "k": "idp_goodie_saturation_strike/default", "en": "{} saturation strike uses", "zh": "{}次饱和打击的使用"}
+{"n": 5335, "k": "idp_goodie_flying_artillery/1", "en": "{} use of flying artillery", "zh": "{}次空中炮击的使用"}
+{"n": 5336, "k": "idp_goodie_flying_artillery/default", "en": "{} flying artillery uses", "zh": "{}次空中炮击的使用"}
+{"n": 5337, "k": "id_adjustment_goodie_reason_easy", "en": "scenario restarted on easy", "zh": "以简单难度重新开始场景"}
+{"n": 5338, "k": "id_adjustment_goodie_reason_normal", "en": "scenario restarted on normal", "zh": "以普通难度重新开始场景"}
+{"n": 5339, "k": "id_continue_text", "en": "You are victorious. All primary objectives have been completed and there are no\nmore bonus objectives left. You can end the scenario now. You may also continue\nfor a few more turns if you want to (optional).\n", "zh": "你胜利了。已完成了全部首要目标，没有更多额外目标了。你现在可以结束这个场景了。如果你愿意，也可继续进行几个回合（可选）。"}
+{"n": 5340, "k": "id_end_scenario", "en": "End Scenario", "zh": "结束场景"}
+{"n": 5341, "k": "id_objectives_completed", "en": "Objectives Completed", "zh": "目标完成"}
+{"n": 5342, "k": "id_credits_game_design", "en": "Game Design and Programming", "zh": "游戏设计和程序设计"}
+{"n": 5343, "k": "id_credits_ai_programming", "en": "AI Programming", "zh": "AI程序设计"}
+{"n": 5344, "k": "id_credits_lead_artist", "en": "Lead Artist", "zh": "艺术总监"}
+{"n": 5345, "k": "id_credits_scenario_design", "en": "Scenario and Game Design", "zh": "场景和游戏设计"}
+{"n": 5346, "k": "id_credits_engine_programming", "en": "Engine and Graphics Programming", "zh": "引擎和图形编程"}
+{"n": 5347, "k": "id_credits_models_3d", "en": "3D and Character Modeling", "zh": "3D和角色建模"}
+{"n": 5348, "k": "id_credits_music", "en": "Music", "zh": "音乐"}
+{"n": 5349, "k": "id_credits_sound", "en": "Sound", "zh": "音效"}
+{"n": 5350, "k": "id_credits_marketing_and_pr", "en": "Marketing and PR", "zh": "市场营销和公关"}
+{"n": 5351, "k": "id_credits_additional_programming", "en": "Additional Programming", "zh": "其他程序设计"}
+{"n": 5352, "k": "id_credits_it_systems", "en": "IT and System Administration", "zh": "IT和系统管理"}
+{"n": 5353, "k": "id_credits_additional_research", "en": "Additional Research and Design", "zh": "其他调研和设计"}
+{"n": 5354, "k": "id_credits_russian_coord", "en": "Russian, Coordinator", "zh": "俄语兼协调员"}
+{"n": 5355, "k": "id_credits_russian", "en": "Russian", "zh": "俄语"}
+{"n": 5356, "k": "id_credits_german", "en": "German", "zh": "德语"}
+{"n": 5357, "k": "id_credits_schinese", "en": "Simplified Chinese", "zh": "简体中文"}
+{"n": 5358, "k": "id_credits_scenario_design_only", "en": "Scenario Design", "zh": "场景设计"}
+{"n": 5359, "k": "id_credits_scenario_design_only_2", "en": "Scenario Design", "zh": "场景设计"}
+{"n": 5360, "k": "id_credits_map_making", "en": "Map Making", "zh": "地图制作"}

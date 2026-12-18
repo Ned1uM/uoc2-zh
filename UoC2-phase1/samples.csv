@@ -1,0 +1,185 @@
+﻿词条 ID,英文原文,官方中文,精校译文,修改理由,英文来源,中文来源
+id_ui_scale_space,UI Scale:,用户界面比例：,界面缩放：,设置调整的是界面缩放百分比，“比例”也可能指宽高比。,_packages/base/localization/eng/menus.yml:113,_packages/base/localization/chi/strings.yml:10095
+id_wrn_corrupted_save,"The following save game is corrupted and can't be loaded: {}.
+",下列游戏存档已损坏，无法加载：{}。 ,"存档“{}”已损坏，无法加载。
+",把存档名放在句首，保留变量和末尾换行。原中文句尾有空格。,_packages/base/localization/eng/menus.yml:269,_packages/base/localization/chi/strings.yml:16753
+id_overwrite_save,Saved game '{}' already exists. Click OK to overwrite it and start a new game.,存档“{}”已存在。点击“确定”覆盖它并开始新游戏。,存档“{}”已存在。点击“确定”将覆盖该存档并开始新游戏。,明确一次确认会产生两个结果，与只覆盖存档的相邻提示区别开。,_packages/base/localization/eng/menus.yml:274,_packages/base/localization/chi/strings.yml:6957
+id_hq_branch_activate,ACTIVATE,激活,启用,鼠标悬停时显示的操作，与下面两个状态成组。,_packages/base/localization/eng/entities.yml:1146,_packages/base/localization/chi/strings.yml:4139
+id_hq_branch_active,Active,活跃,已启用,表示司令部分支的当前状态，区别于可点击的“启用”。,_packages/base/localization/eng/entities.yml:1147,_packages/base/localization/chi/strings.yml:4140
+id_hq_branch_inactive,Inactive,不活跃,未启用,与“已启用”对称，避免让玩家误以为该部门本回合没有活动。,_packages/base/localization/eng/entities.yml:1150,_packages/base/localization/chi/strings.yml:4143
+id_hq_branch_engineering,Engineering,工程建设,工兵,与情报、作战、后勤并列的司令部分支。手册第 40 页列出五个分支。,_packages/base/localization/eng/entities.yml:1148,_packages/base/localization/chi/strings.yml:4141
+id_hq_branch_force_pool,Force Pool,兵库,预备兵力池,可调入调出兵力和配属分队，名称需与单纯的预备队区分。手册第 40–41 页。,_packages/base/localization/eng/entities.yml:1149,_packages/base/localization/chi/strings.yml:4142
+id_movement_upgrades_only,MOVEMENT upgrades only!,仅移动升级！,仅可升级移动力！,指挥范围固定时出现，限定可升级的属性。,_packages/base/localization/eng/campaign.yml:379,_packages/base/localization/chi/strings.yml:5360
+id_this_hq_range_fixed,This HQ range is fixed at {} MP,该总部的范围固定在{}移动点数,该司令部的指挥范围固定为 {} 点移动力,MP 是计算指挥范围的单位。原文没有每回合限制，见手册第 37、67 页。,_packages/base/localization/eng/campaign.yml:380,_packages/base/localization/chi/strings.yml:9751
+id_range_upgrades_only,RANGE upgrades only!,仅范围升级！,仅可升级指挥范围！,与下一行配套，明确是哪一种范围。,_packages/base/localization/eng/campaign.yml:381,_packages/base/localization/chi/strings.yml:7078
+id_this_hq_movement_fixed,This HQ movement is fixed at {} MP/turn,该总部的移动固定在{}移动点数/回合,该司令部每回合的移动力固定为 {} 点,固定的是每回合的移动力，变量与回合单位都要保留。,_packages/base/localization/eng/campaign.yml:382,_packages/base/localization/chi/strings.yml:9750
+id_command_points_turn,{} Command Points / Turn,{}个命令点数/回合,每回合获得 {} 指挥点,在途司令部提示显示每回合的额度，统一 CP 译名。,_packages/base/localization/eng/tooltips.yml:3080,_packages/base/localization/chi/strings.yml:2480
+id_range_trucks,Range: {} MP ({} trucks),范围：{}个移动点数（{}辆卡车）,指挥范围{}MP（{}辆卡车）,控制器依次传入范围和卡车数。窄提示保留 MP，避免把范围直接当作格数。,_packages/base/localization/eng/tooltips.yml:3081,_packages/base/localization/chi/strings.yml:7077
+id_hq_name_brief_STAVKA_Reserves,Stavka Reserves,苏联武装部队最高统帅部后备军,统帅部预备队,窄列表采用简称，保留所属层级。原译 14 字，简称 6 字。,_packages/base/localization/eng/hqs.yml:292,_packages/base/localization/chi/strings.yml:4450
+id_hq_name_full_STAVKA_Reserves,Stavka Reserves,苏联武装部队最高统帅部后备军,苏军最高统帅部预备队,全称点明苏军及最高统帅部，Reserves 在此指预备队。,_packages/base/localization/eng/hqs.yml:503,_packages/base/localization/chi/strings.yml:4661
+id_stavka_reserves,STAVKA RESERVES,苏联武装部队最高统帅部后备军,统帅部预备队,与各国统帅机构的预备队标签并列，采用与第 15 条一致的短称，待核对阵营标识。,_packages/base/localization/eng/ui.yml:108,_packages/base/localization/chi/strings.yml:8180
+id_hq_name_brief_Steppe_Front,Steppe Front,南部草原方面军,草原方面军,与对应全称一致，删去原文没有的方位“南部”。,_packages/base/localization/eng/hqs.yml:309,_packages/base/localization/chi/strings.yml:4467
+id_hq_name_full_SW_Front,SW Front,西北方面军,西南方面军,同一司令部的简称为 Southwestern，国别为苏联。西北方面军另有 NW Front 一项。,_packages/base/localization/eng/hqs.yml:504,_packages/base/localization/chi/strings.yml:4662
+id_objective_name_brief_Destroy_SW_Front,Destroy SW Front,摧毁瑞士前线,歼灭西南方面军,出自巴巴罗萨战役的乌克兰关卡。沿用目标名称的命令语气，不把内部计分条件添入标题。,_packages/base/localization/eng/objectives.yml:297,_packages/base/localization/chi/strings.yml:5767
+id_unit_name_brief_10_dot__Guards_Rifle_Corps,10. Guards Rifle Corps,第10近卫步枪军团,近卫第10步兵军,苏军 Rifle Corps 采用“步兵军”，番号置于“近卫”之后，与坦克军平行。,_packages/base/localization/eng/units.yml:125,_packages/base/localization/chi/strings.yml:10339
+id_unit_name_brief_10_dot__Guards_Tank_Corps,10. Guards Tank Corps,第10近卫坦克军团,近卫第10坦克军,苏军 Corps 在此为军，保留近卫称号与番号。,_packages/base/localization/eng/units.yml:126,_packages/base/localization/chi/strings.yml:10340
+id_objective_name_brief_106_dot__PzBde,106. PzBde,第106装甲旅,第106装甲旅,保留原译。PzBde 所指的兵种、建制与番号都准确。,_packages/base/localization/eng/objectives.yml:1,_packages/base/localization/chi/strings.yml:5471
+id_super_tooltip_gamebar_prestige,"Prestige is the in-game currency, used to buy reinforcements, cards,
+and HQ upgrades.
+",声望即游戏中的货币，用于购买增援、卡牌以及升级总部。,"声望是游戏中的货币，可用来购买增援和卡牌，
+也可用于升级司令部。
+",区分购买物品与升级司令部，三项用途齐全。,_packages/base/localization/eng/tooltips.yml:333,_packages/base/localization/chi/strings.yml:8365
+id_super_tooltip_difficulty_bullet_extra_prestige, • extra prestige at conference: +{},• 会议中的额外声望：+{}, • 战役会议额外声望：+{},保留前导空格、项目符号、正号和变量，说明在何时获得加成。,_packages/base/localization/eng/tooltips.yml:1195,_packages/base/localization/chi/strings.yml:8298
+idp_super_tooltip_theater_uses_turn/default,Theater Asset: {} uses left in THIS TURN,战区资产：本回合中还剩{}个,战区支援：本回合还可使用 {} 次,计量的是使用次数。后面可能拼接整关的剩余次数，所以不加句号。本条取 default 分支。,_packages/base/localization/eng/tooltips.yml:1511,_packages/base/localization/chi/strings.yml:16892
+id_super_tooltip_hq_bar_deploy,"Deploy one step or specialist from the HQ force pool to a subordinate unit.
+",从兵库部署一个战力或特种兵战力到一个下属单位。,"从司令部预备兵力池中调出 1 个兵力点或 1 支配属分队，补入下属单位。
+",明确调出和接收双方，两个选项只能选其一。,_packages/base/localization/eng/tooltips.yml:1337,_packages/base/localization/chi/strings.yml:8392
+id_super_tooltip_hq_bar_reorg,"Reorganize one active step or specialist from a subordinate unit into the HQ force pool.
+",将一个活跃的战力或特种兵战力从下属单位重组到总部的兵库。,"将下属单位的 1 个兵力点或 1 支配属分队整编回司令部预备兵力池。仅限未受压制者。
+",与上一条方向相反。手册第 16、41 页说明 active 与受压制相对，条件适用于两个选项。,_packages/base/localization/eng/tooltips.yml:1339,_packages/base/localization/chi/strings.yml:8458
+id_super_tooltip_sheet_items_loss_queue_post,"Suppressed steps are always on the right (last to take combat losses).
+",被压制的战力永远排在右侧（战斗中最后损失）。,"受压制的兵力点始终列在右侧，战斗中最后才会损失。
+",右侧指损失顺序，避免误解为战场上的位置。,_packages/base/localization/eng/tooltips.yml:457,_packages/base/localization/chi/strings.yml:9042
+id_super_tooltip_sheet_items_supply_2,"No recovery of suppressed steps at start of turn.
+",回合开始时被压制的战力不会恢复。,"回合开始时，受压制的兵力点不会恢复。
+",保留否定词和结算时点，不扩大为整回合无法恢复。,_packages/base/localization/eng/tooltips.yml:551,_packages/base/localization/chi/strings.yml:9101
+id_super_tooltip_sheet_items_supply_legend_supplied_hqs_bullet_2_3,"• 3 turns: all CPs suppressed, all force pool steps turn into stragglers",• 3回合：所有命令点数被压制，所有兵库战力变成散兵,• 第 3 回合：所有指挥点均受压制，预备兵力池中的兵力全部转为失散官兵,手册第 38 页指司令部断补的第 3 回合。压制只影响可用点数，不表示永久扣除。,_packages/base/localization/eng/tooltips.yml:1054,_packages/base/localization/chi/strings.yml:9125
+id_super_tooltip_sheet_items_att_loss_details,"A step loss means that it's either KIA, or turns into stragglers.
+The same goes for specialists.
+",战力损失指的是阵亡或变成散兵。特种兵战力同理。,"每损失 1 个兵力点，相应人员就会阵亡或失散。
+配属分队也是如此。
+",损失有两种去向。将阵亡的主语落到人员上，避免写成点数阵亡。,_packages/base/localization/eng/tooltips.yml:570,_packages/base/localization/chi/strings.yml:8942
+id_super_tooltip_gamebar_edit_supply,"Select supply hubs and use the mouse wheel to adjust their range
+(number of trucks). Accept with ENTER or Accept button. Cancel
+with ESC or Cancel button.
+",在此视图中，你可以选择补给中枢，并使用鼠标滚轮调整它们的补给范围（卡车数量）。点击鼠标右键应用更改。按下ESC键或取消按钮即可随时取消。,"选中补给枢纽，滚动鼠标滚轮调整补给范围（卡车数量）。
+按 Enter 键或点击确认按钮应用更改。
+按 Esc 键或点击取消按钮放弃更改。
+",英文指定 Enter 或确认按钮。移除原译的右键操作，保留两种取消方式。实际按键行为待实测。,_packages/base/localization/eng/tooltips.yml:346,_packages/base/localization/chi/strings.yml:8353
+id_t_tutorial_5_turn_1_main_2_2,"Check out the objective sheet on the right. This scenario has one Primary, and two Bonus objectives.",查看右侧的目标页。此场景有一个首要目标和两个额外目标。,看看右侧的目标面板。本关有一个主要目标和两个额外目标。,先引导玩家看面板，再说明目标种类与数量。,_packages/base/localization/eng/tutorial.yml:38,_packages/base/localization/chi/strings.yml:9384
+id_t_tutorial_5_turn_2_main_1_1,The six yellow dots are called 'steps'. They represent the unit's strength in manpower and equipment.,这六个黄点被称为“战力”，表示单位在人员和装备方面的实力。,这六个黄点叫作“兵力点”，代表该单位的人员和装备实力。,把可计数的黄点与其含义对应起来，避免与综合战斗力混用。,_packages/base/localization/eng/tutorial.yml:49,_packages/base/localization/chi/strings.yml:9403
+id_t_tutorial_5_turn_3_main_1,"This scenario can go on for the full 5 turns, or you can end it early if the primary objectives have been taken, and there are no bonus objectives left.",此场景可以完整持续5个回合，或在攻占首要目标且不存在其余额外目标时提前结束。,本关最多持续 5 回合。如果已夺取全部主要目标，且没有剩余的额外目标，你也可以提前结束本关。,保留两个同时成立的条件和玩家可以选择提前结束的含义。,_packages/base/localization/eng/tutorial.yml:80,_packages/base/localization/chi/strings.yml:9424
+id_t_tutorial_8_turn_1_main_1,"As a warmup, let's take a look at the colorful icon on the 27. US ID. This is something called a Specialist step.",我们来看看美国第27步兵师上的彩色图标热热身吧。这个称之为特种兵战力。,先来热热身。看看美军第27步兵师的彩色图标，它代表一个“配属兵力点”。,衔接下一条的定义。Specialist 指配属部队，不限于特种作战人员。,_packages/base/localization/eng/tutorial.yml:463,_packages/base/localization/chi/strings.yml:9552
+id_t_tutorial_8_turn_1_main_1_1,It represents a smaller unit attached to the divisional level formation. Allied units can have up to 3 specialist steps.,它表示师级编队中配备的数目较少的单位。盟军单位最多可以拥有3个特种兵战力。,它代表配属给师级部队的一支小分队。盟军每个单位最多可有 3 个配属兵力点。,smaller 描述分队规模。保留盟军限定和每单位上限。,_packages/base/localization/eng/tutorial.yml:466,_packages/base/localization/chi/strings.yml:9568
+id_hq_army_text_moscow_8_1,"The defence of Moscow itself falls to the Western Front, which has been effectively
+rebuilt three times since the war commenced. While other fronts seek breakthroughs,
+Western Front must defend as a brick wall, then counterattack as a sledge. Concentrated
+artillery and a steady flow of reserves will take the place of subtlety.
+",西方面军承担着守卫莫斯科本身的重任。战争开始后，它已经经历了三次有效的重组。当其他方面军都在伺机进攻突破之际，西方面军必须宛如一道城墙般地坚守，并在之后如一柄大锤一样反攻。集中的火炮和稳定的后备军补充将取代一切低调而无效的战术。,"莫斯科城由西方方面军守卫。自开战以来，这支部队实际上已重建三次。
+其他方面军力求突破之际，西方方面军必须先如铜墙铁壁般坚守，
+再像重锤一样反击。此战用不着精巧的战术，
+靠的是集中的炮火和源源不断的预备队。
+",effectively 表示实际程度。保留先守后攻的比喻和末句的轻微反讽，删去原译擅加的“低调而无效”。,_packages/base/localization/eng/army_text.yml:583,_packages/base/localization/chi/strings.yml:4075
+id_hq_army_text_moscow_8_2,"Western Front is led by Gen. Georgy Zhukov, Stalin’s chief strategist and the Soviet Union’s
+most astute military leader. He is perhaps uniquely able to tell Stalin the truth without losing his life.
+",西方面军由格奥尔吉·朱可夫领导，他是斯大林的首席战略顾问，也是苏联最精明的军事领袖。他或许是唯一一个能够和斯大林说实话而不用丢掉小命的人。,"西方方面军由格奥尔吉·朱可夫将军指挥。他是斯大林的首席战略家，也是苏联最敏锐的军事统帅。
+他或许是唯一一个能对斯大林讲真话，还能保住性命的人。
+",补回将军称谓，保留 perhaps 的不确定语气及末句的黑色幽默。,_packages/base/localization/eng/army_text.yml:588,_packages/base/localization/chi/strings.yml:4076
+id_hq_army_text_blitzkrieg_14_1,"The Oberkommando des Heeres (OKH) is the German army’s supreme command.
+During this period, the Wehrmacht will undertake some of the most audacious
+operations in military history, conquering most of continental
+Europe in just 2 years.
+",国防军陆军总司令部（OKH）是德国陆军的最高统帅。在此期间，德国国防军将采取一些军事史上最大胆的行动，在短短2年内征服欧洲大陆的大部分领土。,"德国陆军总司令部（OKH）是德国陆军的最高指挥机关。
+在此期间，德国国防军将展开一系列军事行动，
+其大胆程度在军事史上也属罕见。
+短短两年间，德军便将征服欧洲大陆的大部分地区。
+",区分陆军指挥机关和国防军。保留时间跨度以及“欧洲大陆”的地域限定。,_packages/base/localization/eng/army_text.yml:679,_packages/base/localization/chi/strings.yml:4010
+id_hq_army_text_barbarossa_1_1,"Gen. Wilhelm Ritter von Leeb will command the northern prong of Barbarossa,
+which aims to 'liberate' the Baltic States and seize Leningrad.
+",威廉·里特·冯·勒布将军将指挥巴巴罗萨计划的北部分支，其目的是“解放”波罗的海诸国和占领列宁格勒。,"威廉·里特·冯·勒布将军将指挥“巴巴罗萨”行动的北路部队，
+目标是“解放”波罗的海三国，夺取列宁格勒。
+",北路指进军方向。“解放”沿用原文的讽刺引号。,_packages/base/localization/eng/army_text.yml:617,_packages/base/localization/chi/strings.yml:3980
+id_situation_s_3rd_rostov_c_stalingrad_p_base,"Operation Winter Storm has saved the 6th Army... parts of it. However the Soviets still managed to breach 
+Axis positions on the Don and have advanced as far as Rostov. In a bid to regain the initiative, 
+German High Command orders a counteroffensive, the aim of which is to eliminate the Red Army's spearheads 
+and subsequently push the frontline back to the Don. Both sides will pour every available asset into this battle, 
+as the final outcome of the campaign hangs in the balance.
+",冬季风暴行动解救了第6集团军……的一部分人。不过苏军还是突破了顿河的轴心国阵地，一直推进到罗斯托夫。为了重新掌握主动权，国防军最高统帅部下令发起反攻，其目标是消灭红军的先头部队，随后将前线重新推进至顿河。双方都会将一切可用的资源投入这场战斗，因为这场战役的最终结果还不确定。,"“冬季风暴”行动救出了第6集团军……确切地说，是其中一部分。
+然而，苏军还是突破了轴心国军队在顿河沿岸的阵地，一直推进到罗斯托夫。
+为夺回主动权，德军最高统帅部下令反攻，
+先消灭红军的先头部队，再将战线推回顿河。
+战役胜负尚未见分晓，双方都将倾尽全力投入此战。
+",保留开头的停顿与转折。遵循关卡设定，避免用真实历史改写分支剧情。,_packages/base/localization/eng/scenarios_stalingrad.yml:8,_packages/base/localization/chi/strings.yml:7650
+id_situation_s_uranus_c_don_p_base,"With the end goal of encircling German forces in Stalingrad, Operation Uranus was destined 
+to be a decisive moment in history. The Red Army would strike the Axis flanks on both sides 
+of the city. These flanks were manned by Romanian forces that suffered from a chronic lack of effective 
+anti-tank weapons. The Soviets went to great lengths to conceal their troop build-ups, however 
+the bulk of the enemy Panzer Divisions were heavily engaged in the ruins of Stalingrad, 
+rendering them unable to react either way.
+",天王星行动的最终目标是包围斯大林格勒的德军部队，它注定将成为历史上的一个决定性时刻。红军将从城市两侧包抄轴心国的侧翼。这些侧翼由罗马尼亚的部队把守，他们长期以来一直缺少有效的反坦克武器。苏军竭尽全力隐瞒了自己部队的集结，不过敌方的装甲师本来就深陷于斯大林格勒的废墟之中，所以无论怎么样他们都无法作出反应。,"“天王星”行动旨在合围斯大林格勒的德军，注定会成为历史的转折点。
+红军将从城市两侧打击轴心国军队的侧翼。
+负责防守两翼的罗马尼亚军队长期缺乏有效的反坦克武器。
+苏军为隐蔽集结煞费苦心。不过，敌军大部分装甲师
+当时正陷在斯大林格勒的废墟中苦战，
+无论如何也无力应对。
+",保留轴心国两翼的守军、苏军隐蔽集结，以及敌方大部分装甲师无力反应的转折。,_packages/base/localization/eng/scenarios_don.yml:7,_packages/base/localization/chi/strings.yml:7883
+id_dispatch_s_epirus_offensive_c_desert_p_base,"We have sent the Italian invaders reeling - now punish their hubris and launch a counteroffensive. 
+Your main objective is to push the enemy out of Epirus. If the opportunity arises, you are further 
+authorized to advance into Albania. Be aware the Italians are rushing substantial reinforcements to 
+the area, so time is of the essence. Finally, keep in mind that our army is not suited for too many 
+direct and bloody assaults: make diligent use of HQ actions! NOTE: The III Royal Hellenic Corps 
+has artillery in its force pool at your disposal.
+",我们把意大利入侵者打得元气大伤——现在该发动一次反攻，灭一灭他们的嚣张气焰了。你的主要目标是把敌人赶出伊庇鲁斯大区。上级已批准，一旦有机会，你可以继续进军阿尔巴尼亚。请注意，意大利已派出大量援军赶赴该地区，所以要抓紧时间。最后，请记住我们的军队不适合展开大量直接和血腥的进攻：请多使用总部行动！注意：希腊皇家第3军团的兵库中有火炮，你可以随时调遣。,"意大利入侵者已被我军打得节节败退。现在就发动反攻，打掉他们的嚣张气焰！
+你的主要目标是把敌军逐出伊庇鲁斯。如有战机，准你继续向阿尔巴尼亚推进。
+意军正紧急调派大批增援赶往这一地区，务必抓紧时间。
+最后，记住我军经不起接连不断的正面血战，
+一定要善用司令部行动！
+注意，希腊皇家第3军的预备兵力池中有炮兵可供调遣。
+",区分必须完成的目标和有条件的授权。保留末尾提示，并将 Corps 按军级建制处理。,_packages/base/localization/eng/scenarios_desert_rats.yml:1,_packages/base/localization/chi/strings.yml:2942
+id_dispatch_s_aida_c_fox_p_base,"Your orders are to pursue the fleeing enemy, allowing him no breathing room to regain his 
+composure. However, put bluntly, your troops are in a bit of a mess, and some formations had 
+to be left at Tobruk for security and replenishment purposes. That said, a haphazard advance 
+is preferable to engaging yet another well-prepared fortified defensive line. We’ll simply 
+have to figure it out as we go.
+",你的任务是追击正在逃窜的敌人，不给他们任何恢复元气的喘息空间。不过，老实说，你的部队状态有点糟糕，而且你不得不留一部分兵力保卫托布鲁克，或是让他们在那里进行休整。也就是说，随机应变地推进，要比与又一条准备充分的固守防线硬碰硬更加合适。我们必须一边作战，一边视情况制定计划。,"追击溃逃之敌，别给他们喘息整顿的机会。
+不过，直说吧，你的部队也有点乱了套，
+还有些部队不得不留在托布鲁克，担负警戒任务、补充兵员物资。
+即便如此，仓促推进也好过再去硬碰一道准备周全的坚固防线。
+咱们只能边走边想办法了。
+",保留说话人从下令到坦言困境的语气变化，末句表现临机应变。,_packages/base/localization/eng/scenarios_africa.yml:1,_packages/base/localization/chi/strings.yml:2879
+id_situation_s_prokhorovka_c_kursk_p_base,"Despite their misgivings about the strategic defense stance adopted by the Stavka, 
+the commanders of the Voronezh and Steppe Fronts have spent a productive few months 
+fortifying the southern face of the Kursk salient. There has been time to set up a 
+state-of-the-art defensive line, with endless minefields, massed anti-tank weaponry, 
+and well-supplied artillery. But the curse of the defender remains: you never know 
+where the enemy will strike.
+",沃罗涅日和草原方面军的指挥官尽管对苏联武装部队最高统帅部所采取的战略防御姿态持有疑议，但还是花了数月卓有成效地巩固了库尔斯克突出部南面的防御。他们建立了一条最顶级的防线，内含无尽的雷区、大批量的反坦克武器以及补给充足的火炮，只是依然无法让他们摆脱作为守军的诅咒：你永远不知道敌人会在哪里发起攻击。,"沃罗涅日方面军和草原方面军的指挥员对苏军最高统帅部采取的战略防御方针心存疑虑。
+不过，他们仍用几个月的时间大大加强了库尔斯克突出部南翼的防御。
+他们有充足的时间，按当时最先进的标准筑起一道防线。
+雷区连绵不绝，反坦克武器密集部署，炮兵也补给充足。
+可防守一方始终摆脱不了一个难题，
+那就是你永远不知道敌人会从哪里进攻。
+",保持两个方面军并列关系，末尾转入第二人称，保留作者对守军困境的调侃。,_packages/base/localization/eng/scenarios_kursk.yml:8,_packages/base/localization/chi/strings.yml:7815
+id_dispatch_s_bagration_c_berlin_p_base,"We know that the enemy is not expecting an attack here, and only has one weak tank division as mobile reserves. 
+We should also have air superiority, at least initially. Use these advantages to break through quickly in all 
+sections and move in to create pockets around Vitebsk, Mogilev, and Bobruisk, then pushing towards Minsk, which is 
+your ultimate objective.
+",已知敌人未预料到我们会在这里发起进攻，他们只在此部署了一个弱小的坦克师作为机动后备军。此外至少在初期，我们在空军上应该也占有优势。利用好这些优势迅速突破所有战区，包围维捷布斯克、莫吉廖夫和博布鲁伊斯克，然后朝最终目标明斯克推进。,"据我们掌握的情况，敌军没料到这里会遭到进攻，机动预备队也只有一个兵力薄弱的坦克师。
+至少在初期，我们应该还能掌握制空权。
+利用这些优势，在各地段迅速突破，分别合围维捷布斯克、莫吉廖夫和博布鲁伊斯克一带的敌军，
+随后向最终目标明斯克推进。
+",保留对制空权的估计和时间限定。形成包围圈的对象是三地一带的敌军，随后才向明斯克推进。,_packages/base/localization/eng/scenarios_berlin.yml:1,_packages/base/localization/chi/strings.yml:2886
+id_dispatch_s_losheim_gap_c_ardennes_p_base,"Your orders are simple: breach enemy lines and drive west without pause! We have achieved complete
+surprise: your troops will encounter only regimental-level opposition, and
+enemy air forces are grounded by the weather. But be warned: our supply situation is atrocious,
+and the battleground is a maze of muddy rivers and frozen forests. Avoid getting held up 
+at bottlenecks by making good use of the four battlegroups of the 1st SS Panzer-Division. 
+Be warned that reaching Werbomont will be nigh impossible.
+",你的任务很简单：突破敌军防线，然后马不停蹄向西推进！眼下状况完全满足奇袭条件：你的部队只会遭遇团级的抵抗，敌方空军也受天气影响无法起飞。但务必注意：我方补给状况非常糟糕，且战场基本就是一座泥泞河流与冰冻森林交织的迷宫。善加利用党卫军第1装甲师下的四个战斗群，避免被瓶颈地带牵制。另外，不要妄图抵达韦尔博蒙，那几乎是不可能完成的事情。,"命令很简单，突破敌军防线，马不停蹄向西推进！
+敌军完全措手不及。你部只会遇到团级抵抗，敌机也因天气原因无法起飞。
+但要当心，我军补给状况极差，
+泥泞的河道和冰封的森林纵横交错，整个战场如同迷宫。
+善用党卫军第1装甲师的四个战斗群，别让部队堵在狭窄地段。
+还要提醒你，想抵达韦尔博蒙几乎是不可能的。
+",奇袭已奏效。末句是难度警告，原译“不要妄图”把警告变成了禁令。地名与地图一致。,_packages/base/localization/eng/scenarios_ardennes.yml:1,_packages/base/localization/chi/strings.yml:2998
+id_designer_notes_s_wadi_akarit_c_west_p_base,"Historically, the US II. Corps and
+British 1st Army did not succeed in cutting off the Axis forces from retreating
+into the Tunisian bridgehead. But the retreat still proved costly for the Germans
+and Italians. And in the air and at sea, the tide had turned decisively in favor
+of the Allies. The writing was on the wall for Axis forces in Tunisia.
+",在历史上，美国第2军团和英国第1集团军未能成功阻止轴心国军队撤退到突尼斯桥头堡。但事实证明，此次撤退还是让德意联军损失惨重。无论在空中还是海上，形势都明显转为有利于盟军。对于在突尼斯的轴心国军队来说，败局已定。,"历史上，美军第2军和英军第1集团军
+未能截断轴心国军队撤往突尼斯桥头堡的退路。
+即便如此，德意两军仍在撤退中付出了沉重代价。
+在空中和海上，盟军都已取得决定性优势。
+突尼斯的轴心国军队败局已定。
+",区分美军的军与英军的集团军。“败局已定”传达结尾习语的判断。,_packages/base/localization/eng/scenarios.yml:2,_packages/base/localization/chi/strings.yml:2862

@@ -1,0 +1,42 @@
+{"n": 8798, "k": "id_super_tooltip_hq_bar_rearguard_bullet_2", "en": " • unit not weak or green", "zh": "• 单位非虚弱状态且不是新兵单位", "text": " • 单位既非虚弱也非新兵"}
+{"n": 8799, "k": "id_super_tooltip_hq_bar_rearguard_bullet_3", "en": " • unit must be in supply", "zh": "• 单位必须补给充足", "text": " • 单位必须补给正常"}
+{"n": 8801, "k": "id_super_tooltip_hq_bar_set_piece_attack_bullet_1", "en": "Requirements:", "zh": "要求：", "text": "要求："}
+{"n": 8802, "k": "id_super_tooltip_hq_bar_set_piece_attack_bullet_2", "en": " • unit not weak or green", "zh": "• 单位非虚弱状态且不是新兵单位", "text": " • 单位既非虚弱也非新兵"}
+{"n": 8803, "k": "id_super_tooltip_hq_bar_set_piece_attack_bullet_3", "en": " • infantry with active arty spec", "zh": "• 拥有活跃的炮兵特种兵战力的步兵单位", "text": " • 步兵单位具有未受压制的炮兵配属分队"}
+{"n": 8804, "k": "id_super_tooltip_hq_bar_set_piece_attack_bullet_4", "en": " • unit must have all MPs+AP", "zh": "• 单位移动点数和行动点数必须全满", "text": " • 单位须保有全部移动力和行动点"}
+{"n": 8805, "k": "id_super_tooltip_hq_bar_details_2_set_piece_attack", "en": "This action spends all attacker's MPs and AP. It also removes all of its own entrenchment.\n", "zh": "该行动将花费攻击方所有的移动点数和行动点数。同时也会移除他自己的所有防御工事。", "text": "此行动消耗攻击方所有移动力和行动点，并移除其全部堑壕。\n"}
+{"n": 8806, "k": "id_super_tooltip_hq_bar_details_pindown", "en": "Does not work across rivers.\n", "zh": "无法渡河执行此操作。", "text": "无法跨河执行。\n"}
+{"n": 8807, "k": "id_super_tooltip_hq_bar_pindown_bullet_1", "en": "Requirements:", "zh": "要求：", "text": "要求："}
+{"n": 8808, "k": "id_super_tooltip_hq_bar_pindown_bullet_2", "en": " • unit not green", "zh": "• 不是新兵单位", "text": " • 单位不是新兵"}
+{"n": 8809, "k": "id_super_tooltip_hq_bar_pindown_bullet_3", "en": " • at least one active step", "zh": "• 至少有一个活跃战力", "text": " • 至少有一个未受压制的兵力点"}
+{"n": 8810, "k": "id_super_tooltip_hq_bar_details_2_pindown", "en": "Inflicts 1 SUP on the attacker and spends its AP, but doesn't remove its own entrenchment.\n", "zh": "会压制攻击方的一个战力并使其花费掉行动点数，但不会移除自身的防御工事。", "text": "对攻击方造成 1 点压制并消耗其行动点，但不移除其堑壕。\n"}
+{"n": 8811, "k": "id_super_tooltip_hq_bar_no_retreat_bullet_1", "en": "Requirements:", "zh": "要求：", "text": "要求："}
+{"n": 8812, "k": "id_super_tooltip_hq_bar_no_retreat_bullet_2", "en": " • unit not weak or green", "zh": "• 单位非虚弱状态且不是新兵单位", "text": " • 单位既非虚弱也非新兵"}
+{"n": 8813, "k": "id_super_tooltip_hq_bar_no_retreat_bullet_3", "en": " • unit must be in supply", "zh": "• 单位必须补给充足", "text": " • 单位必须补给正常"}
+{"n": 8815, "k": "id_super_tooltip_hq_bar_suppressive_fire_bullet_1", "en": "Requirements:", "zh": "要求：", "text": "要求："}
+{"n": 8816, "k": "id_super_tooltip_hq_bar_suppressive_fire_bullet_2", "en": " • unit not weak or green", "zh": "• 单位非虚弱状态且不是新兵单位", "text": " • 单位既非虚弱也非新兵"}
+{"n": 8817, "k": "id_super_tooltip_hq_bar_suppressive_fire_bullet_3", "en": " • active arty specialist", "zh": "• 有活跃的炮兵特种兵战力", "text": " • 未受压制的炮兵配属分队"}
+{"n": 8818, "k": "id_super_tooltip_hq_bar_details_2_suppressive_fire", "en": "This action spends the attacking unit's AP, but doesn't remove its own entrenchment.\n", "zh": "该行动将花费进攻单位的行动点数，但不会移除其自身的防御工事。", "text": "此行动消耗攻击单位的行动点，但不移除其堑壕。\n"}
+{"n": 8820, "k": "id_super_tooltip_hq_bar_motor_pool_bullet_1", "en": "Requirements:", "zh": "要求：", "text": "要求："}
+{"n": 8821, "k": "id_super_tooltip_hq_bar_motor_pool_bullet_2", "en": " • infantry, non-mobile unit", "zh": "• 步兵，非机动单位", "text": " • 非机动步兵单位"}
+{"n": 8822, "k": "id_super_tooltip_hq_bar_motor_pool_bullet_3", "en": " • AP not locked or used", "zh": "• 行动点数未被锁定或使用", "text": " • 行动点未锁定或使用"}
+{"n": 8823, "k": "id_super_tooltip_hq_bar_motor_pool_bullet_4", "en": " • in terrain passable to mobile", "zh": "• 位于机动单位可通过的地形", "text": " • 位于机动单位可通行的地形"}
+{"n": 8824, "k": "id_super_tooltip_hq_bar_details_assault_crossing", "en": "Can not attack across rivers into ALP, MTN, SAL terrain.\n", "zh": "无法渡河攻击地形为山峰、山脉或盐沼的网格。", "text": "无法跨河攻击位于高山、山地或盐沼的目标。\n"}
+{"n": 8825, "k": "id_super_tooltip_hq_bar_assault_crossing_bullet_1", "en": "Requirements:", "zh": "要求：", "text": "要求："}
+{"n": 8826, "k": "id_super_tooltip_hq_bar_assault_crossing_bullet_2", "en": " • unit not weak or green", "zh": "• 单位非虚弱状态且不是新兵单位", "text": " • 单位既非虚弱也非新兵"}
+{"n": 8827, "k": "id_super_tooltip_hq_bar_assault_crossing_bullet_3", "en": " • infantry unit", "zh": "• 步兵单位", "text": " • 步兵单位"}
+{"n": 8828, "k": "id_super_tooltip_hq_bar_assault_crossing_bullet_4", "en": " • unit must have all MPs+AP", "zh": "• 单位移动点数和行动点数必须全满", "text": " • 单位须保有全部移动力和行动点"}
+{"n": 8829, "k": "id_super_tooltip_hq_bar_details_river_crossing", "en": "Can not cross rivers into ALP, MTN, SAL terrain.\n", "zh": "无法渡河至地形为山峰、山脉、盐沼的网格。", "text": "无法渡河进入高山、山地或盐沼。\n"}
+{"n": 8830, "k": "id_super_tooltip_hq_bar_river_crossing_bullet_1", "en": "Requirements:", "zh": "要求：", "text": "要求："}
+{"n": 8831, "k": "id_super_tooltip_hq_bar_river_crossing_bullet_2", "en": " • unit not weak or green", "zh": "• 单位非虚弱状态且不是新兵单位", "text": " • 单位既非虚弱也非新兵"}
+{"n": 8832, "k": "id_super_tooltip_hq_bar_river_crossing_bullet_3", "en": " • infantry unit", "zh": "• 步兵单位", "text": " • 步兵单位"}
+{"n": 8833, "k": "id_super_tooltip_hq_bar_river_crossing_bullet_4", "en": " • unit must have all MPs+AP", "zh": "• 单位移动点数和行动点数必须全满", "text": " • 单位须保有全部移动力和行动点"}
+{"n": 8834, "k": "id_super_tooltip_hq_bar_entrenchment_bullet_1", "en": "Requirements:", "zh": "要求：", "text": "要求："}
+{"n": 8835, "k": "id_super_tooltip_hq_bar_entrenchment_bullet_2", "en": " • unit must be in supply", "zh": "• 单位必须补给充足", "text": " • 单位必须补给正常"}
+{"n": 8836, "k": "id_super_tooltip_hq_bar_entrenchment_bullet_3", "en": " • at least one active step", "zh": "• 至少有一个活跃战力", "text": " • 至少有一个未受压制的兵力点"}
+{"n": 8837, "k": "id_super_tooltip_hq_bar_entrenchment_bullet_4", "en": " • unit must have all MPs+AP", "zh": "• 单位移动点数和行动点数必须全满", "text": " • 单位须保有全部移动力和行动点"}
+{"n": 8840, "k": "id_super_tooltip_hq_bar_super_transfer", "en": "Move one active step or specialist between subordinate units within\nHQ range.\n", "zh": "将一个活跃的战力或特种兵战力在总部范围内的下属单位间移动", "text": "在司令部指挥范围内的下属单位之间转移一个未受压制的兵力点\n或配属分队。\n"}
+{"n": 8842, "k": "id_super_tooltip_hq_bar_details_security_unit", "en": "Unit deploys anywhere in HQ range, steps active, but no AP/MP.\nAt end of scenario, the unit is automatically reorganized.\n", "zh": "单位被部署在总部范围内时可以保持活跃，但没有行动/移动点数。场景结束时，单位将自动重组。", "text": "单位可部署在指挥范围内的任何位置，兵力点未受压制，\n但没有行动点或移动力。关卡结束时单位会自动整编。\n"}
+{"n": 8843, "k": "id_super_tooltip_hq_bar_details_2_security_unit", "en": "CP cost equals the number of infantry steps deployed plus 1.\n", "zh": "消耗的命令点数等于部署的步兵战力数量加1。", "text": "指挥点消耗等于部署的步兵兵力点数量加 1。\n"}
+{"n": 8844, "k": "id_super_tooltip_hq_bar_details_kampfgruppe", "en": "The unit deploys anywhere in HQ range, steps active, but no AP/MP.\nAt end of scenario, the unit is automatically reorganized.\n", "zh": "单位被部署在总部范围内时可以保持活跃，但没有行动/移动点数。场景结束时，单位将自动重组。", "text": "单位可部署在指挥范围内的任何位置，兵力点未受压制，\n但没有行动点或移动力。关卡结束时单位会自动整编。\n"}
+{"n": 8845, "k": "id_super_tooltip_hq_bar_details_2_kampfgruppe", "en": "CP cost equals the number of infantry steps deployed plus 1.\n", "zh": "消耗的命令点数等于部署的步兵战力数量加1。", "text": "指挥点消耗等于部署的步兵兵力点数量加 1。\n"}

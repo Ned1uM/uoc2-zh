@@ -1,0 +1,112 @@
+{"n": 5173, "k": "id_hotkey_lock_combat_sheet", "en": "Lock Combat Sheet", "zh": "锁定作战页", "text": "锁定作战页"}
+{"n": 5174, "k": "id_hotkey_sel_tab", "en": "Cycle Hex Objects", "zh": "循环六边形目标", "text": "循环选择格内对象"}
+{"n": 5175, "k": "id_hotkey_env_edit", "en": "Edit Environments", "zh": "编辑环境", "text": "编辑环境"}
+{"n": 5178, "k": "id_hotkey_ai_hints_view", "en": "AI Hints", "zh": "AI提示", "text": "AI提示"}
+{"n": 5179, "k": "id_hotkey_toggle_hex_uvs", "en": "Toggle hex UVs", "zh": "显示/隐藏网格坐标", "text": "显示/隐藏网格坐标"}
+{"n": 5180, "k": "id_controls4", "en": "Controller", "zh": "手柄", "text": "手柄"}
+{"n": 5182, "k": "id_dead_zone", "en": "Dead Zone", "zh": "死区", "text": "死区"}
+{"n": 5183, "k": "id_mouse_base_speed", "en": "Mouse Base Speed", "zh": "鼠标基础速度", "text": "鼠标基础速度"}
+{"n": 5184, "k": "id_mouse_max_speed", "en": "Mouse Max Speed", "zh": "鼠标最高速度", "text": "鼠标最高速度"}
+{"n": 5189, "k": "id_very_high", "en": "Very High", "zh": "很高", "text": "很高"}
+{"n": 5190, "k": "id_high", "en": "High", "zh": "高", "text": "高"}
+{"n": 5191, "k": "id_medium", "en": "Medium", "zh": "中", "text": "中"}
+{"n": 5192, "k": "id_low", "en": "Low", "zh": "低", "text": "低"}
+{"n": 5193, "k": "id_very_low", "en": "Very Low", "zh": "很低", "text": "很低"}
+{"n": 5194, "k": "id_custom", "en": "Custom", "zh": "自定义", "text": "自定义"}
+{"n": 5195, "k": "id_advanced", "en": "ADVANCED", "zh": "高级", "text": "高级"}
+{"n": 5197, "k": "id_off", "en": "Off", "zh": "关闭", "text": "关闭"}
+{"n": 5198, "k": "id_protanope", "en": "Protanope", "zh": "红色盲", "text": "红色盲"}
+{"n": 5199, "k": "id_deuteranope", "en": "Deuteranope", "zh": "绿色盲", "text": "绿色盲"}
+{"n": 5200, "k": "id_tritanope", "en": "Tritanope", "zh": "蓝色盲", "text": "蓝色盲"}
+{"n": 5202, "k": "id_downsample", "en": "Downsampling", "zh": "降采样", "text": "降采样"}
+{"n": 5203, "k": "id_fxaa", "en": "FXAA", "zh": "FXAA", "text": "FXAA"}
+{"n": 5210, "k": "id_soft_shadows", "en": "Soft Shadows", "zh": "软阴影", "text": "软阴影"}
+{"n": 5211, "k": "id_ambient_occlusion", "en": "Ambient Occlusion", "zh": "环境光遮蔽", "text": "环境光遮蔽"}
+{"n": 5212, "k": "id_water_reflections", "en": "Water Reflections", "zh": "水面倒影", "text": "水面倒影"}
+{"n": 5213, "k": "id_bloom", "en": "Bloom", "zh": "花", "text": "泛光"}
+{"n": 5214, "k": "id_fog", "en": "Fog", "zh": "雾", "text": "雾"}
+{"n": 5215, "k": "id_unit_drop_shadows", "en": "Unit Drop Shadows", "zh": "单位投影", "text": "单位投影"}
+{"n": 5216, "k": "id_music_volume", "en": "MUSIC VOLUME", "zh": "音乐音量", "text": "音乐音量"}
+{"n": 5217, "k": "id_sound_effects_volume", "en": "SOUND EFFECTS VOLUME", "zh": "音效音量", "text": "音效音量"}
+{"n": 5220, "k": "id_end_conference", "en": "End Conference", "zh": "结束会议", "text": "结束会议"}
+{"n": 5221, "k": "id_main_menu_campaign", "en": "Main Menu", "zh": "主菜单", "text": "主菜单"}
+{"n": 5237, "k": "id_confirmation_required", "en": "CONFIRMATION REQUIRED", "zh": "需要确认", "text": "需要确认"}
+{"n": 5238, "k": "id_yes", "en": "Yes", "zh": "是", "text": "是"}
+{"n": 5239, "k": "id_no", "en": "No", "zh": "否", "text": "否"}
+{"n": 5243, "k": "id_victory", "en": "Victory", "zh": "胜利", "text": "胜利"}
+{"n": 5244, "k": "id_allies_victory", "en": "Allied Victory", "zh": "同盟国胜利", "text": "同盟国胜利"}
+{"n": 5245, "k": "id_axis_victory", "en": "Axis Victory", "zh": "轴心国胜利", "text": "轴心国胜利"}
+{"n": 5246, "k": "id_soviet_victory", "en": "Soviet Victory", "zh": "苏联胜利", "text": "苏联胜利"}
+{"n": 5247, "k": "id_neutral_victory", "en": "Neutral Victory", "zh": "中立国胜利", "text": "中立国胜利"}
+{"n": 5248, "k": "id_decisive_victory", "en": "Decisive Victory", "zh": "决定性胜利", "text": "决定性胜利"}
+{"n": 5249, "k": "id_brilliant_victory", "en": "Brilliant Victory", "zh": "辉煌胜利", "text": "辉煌胜利"}
+{"n": 5250, "k": "id_allies_defeat", "en": "Allied Defeat", "zh": "同盟国失败", "text": "同盟国失败"}
+{"n": 5251, "k": "id_axis_defeat", "en": "Axis Defeat", "zh": "轴心国失败", "text": "轴心国失败"}
+{"n": 5252, "k": "id_soviet_defeat", "en": "Soviet Defeat", "zh": "苏联失败", "text": "苏联失败"}
+{"n": 5253, "k": "id_neutral_defeat", "en": "Neutral Defeat", "zh": "中立国失败", "text": "中立国失败"}
+{"n": 5254, "k": "id_allies_defeat_subgroup", "en": "ALLIED DEFEAT", "zh": "同盟国失败", "text": "同盟国失败"}
+{"n": 5255, "k": "id_axis_defeat_subgroup", "en": "AXIS DEFEAT", "zh": "轴心国失败", "text": "轴心国失败"}
+{"n": 5256, "k": "id_soviet_defeat_subgroup", "en": "SOVIET DEFEAT", "zh": "苏联失败", "text": "苏联失败"}
+{"n": 5257, "k": "id_neutral_defeat_subgroup", "en": "NEUTRAL DEFEAT", "zh": "中立国失败", "text": "中立国失败"}
+{"n": 5260, "k": "id_scenario_completed", "en": "Scenario Completed", "zh": "已完成场景", "text": "关卡已完成"}
+{"n": 5261, "k": "id_subgroup_campaign", "en": "CAMPAIGN", "zh": "战役", "text": "战役"}
+{"n": 5262, "k": "id_subgroup_stats", "en": "STATS", "zh": "统计数据", "text": "统计数据"}
+{"n": 5263, "k": "id_subgroup_losses", "en": "LOSSES", "zh": "损失", "text": "损失"}
+{"n": 5275, "k": "id_save_game", "en": "Save Game", "zh": "保存游戏", "text": "保存游戏"}
+{"n": 5276, "k": "id_faction_turn_allies", "en": "Allied turn", "zh": "同盟国回合", "text": "同盟国回合"}
+{"n": 5277, "k": "id_faction_turn_axis", "en": "Axis turn", "zh": "轴心国回合", "text": "轴心国回合"}
+{"n": 5278, "k": "id_faction_turn_soviet", "en": "Soviet turn", "zh": "苏联回合", "text": "苏联回合"}
+{"n": 5279, "k": "id_faction_turn_neutral", "en": "Neutral turn", "zh": "中立国回合", "text": "中立国回合"}
+{"n": 5281, "k": "id_proceed", "en": "Proceed", "zh": "继续", "text": "继续"}
+{"n": 5288, "k": "id_game_hq_upgrade_desc_free_specialization", "en": "SPECIALIZE", "zh": "专精", "text": "专精"}
+{"n": 5289, "k": "id_game_hq_upgrade_desc_paid_specialization", "en": "SPECIALIZE", "zh": "专精", "text": "专精"}
+{"n": 5290, "k": "id_game_hq_upgrade_desc_prestige", "en": "PRESTIGE", "zh": "声望", "text": "声望"}
+{"n": 5291, "k": "id_game_hq_upgrade_free", "en": "FREE", "zh": "免费", "text": "免费"}
+{"n": 5292, "k": "id_game_hq_upgrade_later", "en": "Later", "zh": "稍后", "text": "稍后"}
+{"n": 5318, "k": "id_prestige", "en": "prestige", "zh": "声望", "text": "声望"}
+{"n": 5321, "k": "id_adjustment_reinforcements", "en": "REINFORCEMENTS", "zh": "增援部队", "text": "增援部队"}
+{"n": 5340, "k": "id_end_scenario", "en": "End Scenario", "zh": "结束场景", "text": "结束关卡"}
+{"n": 5341, "k": "id_objectives_completed", "en": "Objectives Completed", "zh": "目标完成", "text": "目标完成"}
+{"n": 5343, "k": "id_credits_ai_programming", "en": "AI Programming", "zh": "AI程序设计", "text": "AI程序设计"}
+{"n": 5344, "k": "id_credits_lead_artist", "en": "Lead Artist", "zh": "艺术总监", "text": "艺术总监"}
+{"n": 5348, "k": "id_credits_music", "en": "Music", "zh": "音乐", "text": "音乐"}
+{"n": 5349, "k": "id_credits_sound", "en": "Sound", "zh": "音效", "text": "音效"}
+{"n": 5350, "k": "id_credits_marketing_and_pr", "en": "Marketing and PR", "zh": "市场营销和公关", "text": "市场营销和公关"}
+{"n": 5355, "k": "id_credits_russian", "en": "Russian", "zh": "俄语", "text": "俄语"}
+{"n": 5356, "k": "id_credits_german", "en": "German", "zh": "德语", "text": "德语"}
+{"n": 5357, "k": "id_credits_schinese", "en": "Simplified Chinese", "zh": "简体中文", "text": "简体中文"}
+{"n": 5358, "k": "id_credits_scenario_design_only", "en": "Scenario Design", "zh": "场景设计", "text": "关卡设计"}
+{"n": 5359, "k": "id_credits_scenario_design_only_2", "en": "Scenario Design", "zh": "场景设计", "text": "关卡设计"}
+{"n": 5360, "k": "id_credits_map_making", "en": "Map Making", "zh": "地图制作", "text": "地图制作"}
+{"n": 9708, "k": "id_menu", "en": "MENU", "zh": "菜单", "text": "菜单"}
+{"n": 9709, "k": "id_turn", "en": "Turn", "zh": "回合", "text": "回合"}
+{"n": 9710, "k": "id_gamebar_prestige", "en": "PRESTIGE", "zh": "声望", "text": "声望"}
+{"n": 9712, "k": "id_transport", "en": "Transport", "zh": "运输", "text": "运输"}
+{"n": 9713, "k": "id_supply", "en": "Supply", "zh": "补给", "text": "补给"}
+{"n": 9714, "k": "id_history_mode_gamebar", "en": "HISTORY MODE", "zh": "历史模式", "text": "历史模式"}
+{"n": 9715, "k": "id_conference_gamebar", "en": "CONFERENCE", "zh": "会议", "text": "战役会议"}
+{"n": 9717, "k": "id_enemy_turn", "en": "ENEMY TURN", "zh": "敌方回合", "text": "敌方回合"}
+{"n": 9719, "k": "id_ai_opponent", "en": "AI Opponent Playing", "zh": "人机对战", "text": "AI对手行动中"}
+{"n": 9721, "k": "id_orders", "en": "ORDERS", "zh": "命令", "text": "命令"}
+{"n": 9722, "k": "id_tips", "en": "TIPS", "zh": "提示", "text": "提示"}
+{"n": 9723, "k": "id_save", "en": "Save", "zh": "保存", "text": "保存"}
+{"n": 9726, "k": "id_replay_from_start", "en": "Replay from Start", "zh": "从开始重放", "text": "从开始重放"}
+{"n": 9727, "k": "id_own_perspective", "en": "Own Perspective", "zh": "我方视角", "text": "我方视角"}
+{"n": 9728, "k": "id_enemy_perspective", "en": "Enemy Perspective", "zh": "敌方视角", "text": "敌方视角"}
+{"n": 9729, "k": "id_changing_perspective", "en": "Changing Perspective", "zh": "改变视角", "text": "改变视角"}
+{"n": 9730, "k": "id_leave_history_mode", "en": "Leave History Mode", "zh": "离开历史模式", "text": "离开历史模式"}
+{"n": 9731, "k": "id_history_mode_game_menu", "en": "History Mode", "zh": "历史模式", "text": "历史模式"}
+{"n": 9732, "k": "id_surrender_game_menu", "en": "Surrender", "zh": "投降", "text": "投降"}
+{"n": 9733, "k": "id_show_units_in_fow", "en": "Show Units in FoW", "zh": "显示战争迷雾中的单位", "text": "显示战争迷雾中的单位"}
+{"n": 9734, "k": "id_show_hexes", "en": "Show Hexes", "zh": "显示六边形网格", "text": "显示六边形网格"}
+{"n": 9735, "k": "id_show_fog_of_war", "en": "Show Fog of War", "zh": "显示战争迷雾", "text": "显示战争迷雾"}
+{"n": 9736, "k": "id_show_names_on_labels", "en": "Show Names on Labels", "zh": "在标签上显示名称", "text": "在标签上显示名称"}
+{"n": 9737, "k": "id_show_labels", "en": "Show Map Labels", "zh": "显示地图标签", "text": "显示地图标签"}
+{"n": 9738, "k": "id_super_tooltips", "en": "Super Tooltips", "zh": "超级工具提示", "text": "超级工具提示"}
+{"n": 9739, "k": "id_track_objectives", "en": "Track Objectives", "zh": "追踪目标", "text": "追踪目标"}
+{"n": 9740, "k": "id_track_score", "en": "Track Score", "zh": "追踪分数", "text": "追踪分数"}
+{"n": 9741, "k": "id_show_minimap", "en": "Show Minimap", "zh": "显示小地图", "text": "显示小地图"}
+{"n": 9742, "k": "id_show_info_sheet", "en": "Show Info Sheet", "zh": "显示信息表", "text": "显示信息表"}
+{"n": 9743, "k": "id_play_music", "en": "Play Music", "zh": "播放音乐", "text": "播放音乐"}
+{"n": 9744, "k": "id_play_sound_effects", "en": "Play Sound Effects", "zh": "播放音效", "text": "播放音效"}
+{"n": 9747, "k": "id_quit_to_desktop", "en": "Quit to Desktop", "zh": "退回桌面", "text": "退回桌面"}

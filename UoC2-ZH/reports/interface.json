@@ -1,0 +1,20 @@
+{
+  "coverage": {
+    "menus": {
+      "独立复核": 341,
+      "试译已确认": 3
+    },
+    "reminders": {
+      "独立复核": 19
+    },
+    "ui": {
+      "独立复核": 655,
+      "试译已确认": 1
+    }
+  },
+  "plural_groups": 22,
+  "plural_cases": 132,
+  "shared_labels": 10,
+  "format_examples": 7,
+  "game_tested": false
+}

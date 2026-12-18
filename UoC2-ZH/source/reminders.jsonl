@@ -1,0 +1,19 @@
+{"n": 6819, "k": "id_reminder_dialog_title", "en": "End Turn Reminder", "zh": "结束回合提醒"}
+{"n": 6820, "k": "id_reminder_dialog_end_turn", "en": "End Turn", "zh": "结束回合"}
+{"n": 6821, "k": "id_reminder_dialog_campaign_title", "en": "End Conference Reminder", "zh": "结束会议提醒"}
+{"n": 6822, "k": "id_reminder_dialog_campaign_end_conference", "en": "End Conference", "zh": "结束会议"}
+{"n": 6823, "k": "id_enroute_title", "en": "ENROUTE UNITS AND HQs", "zh": "在途单位和总部"}
+{"n": 6824, "k": "id_enroute_notification", "en": "There are enroute units and/or HQs available for deployment. Check out\nEnroute Units and HQ buttons in the upper right to see what's\navailable.\n", "zh": "有在途单位和/或总部可以部署。检查位于右上方的在途单位和总部按钮以查看可部署的单位。"}
+{"n": 6825, "k": "id_enroute_checkbox", "en": "Do not warn about enroute units and HQs in the future", "zh": "不再提醒关于在途单位和总部的信息"}
+{"n": 6826, "k": "id_pp_assets_title", "en": "NAVAL LANDINGS AND PARA DROPS", "zh": "登陆和空降"}
+{"n": 6827, "k": "id_pp_assets_notification", "en": "There are units embarked on ships that need to be landed and/or para units\nin the air that need to be dropped on target. If you skip this step, these\nunits will transfer to \"enroute\", which is probably not what you want.\n", "zh": "船上有单位需要登陆/空中有伞兵单位需要降落到目标地点。如果你跳过这一步，这些单位将变为“在途”状态，这可能不是你想要的结果。"}
+{"n": 6828, "k": "id_pp_assets_checkbox", "en": "Do not warn about naval landings and para drops in the future", "zh": "不再提醒关于登陆和空降的信息"}
+{"n": 6829, "k": "id_trucks_title", "en": "TRUCKS AVAILABLE", "zh": "可用卡车"}
+{"n": 6830, "k": "id_trucks_notification", "en": "There are units on the map that are currently outside of the supply network\n(i.e. they will probably be out of supply on next turn). Consider using some\nof the trucks that you have available to keep those units in supply.\n", "zh": "地图上有单位当前未被补给网络覆盖（也就是说，他们下回合有可能补给不足）。考虑使用一些可用的卡车以保证那些单位补给充足。"}
+{"n": 6831, "k": "id_trucks_checkbox", "en": "Do not warn the supply network in the future", "zh": "不再提醒关于补给网络的信息"}
+{"n": 6832, "k": "id_theater_assets_title", "en": "AIR ATTACKS", "zh": "空袭"}
+{"n": 6833, "k": "id_theater_assets_notification", "en": "There are Air Attacks available. Consider hitting an enemy unit with an\nair attack in this turn. The button for this is to the left on the screen.\n", "zh": "有可用的空袭。考虑在该回合使用空袭打击一个敌方单位。空袭按钮位于屏幕左侧。"}
+{"n": 6834, "k": "id_theater_assets_checkbox", "en": "Do not warn about air attacks in the future", "zh": "不再提醒关于空袭的信息"}
+{"n": 6835, "k": "id_hq_engineering_level_3_title", "en": "HQ ENGINEERING", "zh": "总部工程建设"}
+{"n": 6836, "k": "id_hq_engineering_level_3_notification", "en": "Due to the specific nature of upcoming battles it is strongly advised that\nthe following HQs be upgraded to Level-3 Engineering: {}. Remember that you\ncan reset the conference (undo) in order to find prestige for upgrades.\n", "zh": "考虑即将到来战斗的特殊状况，强烈建议将下列总部的工程建设等级升至3级：{}。请记住，你可以重置会议（撤销）来获得升级所需的声望。"}
+{"n": 6837, "k": "id_hq_engineering_level_3_checkbox", "en": "Do not warn about HQ Engineering upgrades in the future", "zh": "不再提醒关于总部工程建设升级的信息"}

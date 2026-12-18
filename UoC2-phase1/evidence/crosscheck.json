@@ -1,0 +1,748 @@
+{
+  "total": {
+    "ids": 16786,
+    "en": 16805,
+    "matched": 16805,
+    "words": 101531,
+    "newline_diff": 1427,
+    "format_rows": 204,
+    "fields": 259,
+    "same": 459,
+    "zh_extra": 36,
+    "whitespace": 1
+  },
+  "modules": {
+    "achievements": {
+      "ids": 20,
+      "en": 20,
+      "matched": 20,
+      "words": 109,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 0
+    },
+    "army_text": {
+      "ids": 174,
+      "en": 174,
+      "matched": 174,
+      "words": 8431,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 174
+    },
+    "campaign": {
+      "ids": 247,
+      "en": 247,
+      "matched": 247,
+      "words": 1490,
+      "format_rows": 2,
+      "fields": 2,
+      "same": 0,
+      "newline_diff": 26
+    },
+    "campaign_ardennes": {
+      "ids": 6,
+      "en": 6,
+      "matched": 6,
+      "words": 420,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 4
+    },
+    "campaign_balaton": {
+      "ids": 5,
+      "en": 5,
+      "matched": 5,
+      "words": 205,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 1,
+      "newline_diff": 3
+    },
+    "campaign_berlin": {
+      "ids": 6,
+      "en": 6,
+      "matched": 6,
+      "words": 292,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 1,
+      "newline_diff": 4
+    },
+    "campaign_desert": {
+      "ids": 7,
+      "en": 7,
+      "matched": 7,
+      "words": 381,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 1,
+      "newline_diff": 4
+    },
+    "campaign_don": {
+      "ids": 5,
+      "en": 5,
+      "matched": 5,
+      "words": 202,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 1,
+      "newline_diff": 3
+    },
+    "campaign_fox": {
+      "ids": 6,
+      "en": 6,
+      "matched": 6,
+      "words": 377,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 1,
+      "newline_diff": 4
+    },
+    "campaign_kursk": {
+      "ids": 6,
+      "en": 6,
+      "matched": 6,
+      "words": 281,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 1,
+      "newline_diff": 4
+    },
+    "campaign_moscow": {
+      "ids": 6,
+      "en": 6,
+      "matched": 6,
+      "words": 232,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 1,
+      "newline_diff": 4
+    },
+    "campaign_stalingrad": {
+      "ids": 6,
+      "en": 6,
+      "matched": 6,
+      "words": 281,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 1,
+      "newline_diff": 4
+    },
+    "campaign_zitadelle": {
+      "ids": 7,
+      "en": 7,
+      "matched": 7,
+      "words": 315,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 1,
+      "newline_diff": 5
+    },
+    "cards": {
+      "ids": 79,
+      "en": 79,
+      "matched": 79,
+      "words": 168,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 6,
+      "newline_diff": 0
+    },
+    "cinematic": {
+      "ids": 207,
+      "en": 207,
+      "matched": 207,
+      "words": 1321,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 0
+    },
+    "cities": {
+      "ids": 1972,
+      "en": 1972,
+      "matched": 1972,
+      "words": 2412,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 0
+    },
+    "entities": {
+      "ids": 1398,
+      "en": 1398,
+      "matched": 1398,
+      "words": 2782,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 41,
+      "newline_diff": 0
+    },
+    "hqs": {
+      "ids": 824,
+      "en": 824,
+      "matched": 824,
+      "words": 1318,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 276,
+      "newline_diff": 0
+    },
+    "in_world": {
+      "ids": 35,
+      "en": 35,
+      "matched": 35,
+      "words": 47,
+      "format_rows": 11,
+      "fields": 15,
+      "same": 0,
+      "newline_diff": 0
+    },
+    "menus": {
+      "ids": 337,
+      "en": 344,
+      "matched": 344,
+      "words": 1188,
+      "format_rows": 38,
+      "fields": 49,
+      "same": 5,
+      "newline_diff": 13,
+      "zh_extra": 3
+    },
+    "objectives": {
+      "ids": 1458,
+      "en": 1458,
+      "matched": 1458,
+      "words": 2228,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 3,
+      "newline_diff": 0
+    },
+    "reminders": {
+      "ids": 19,
+      "en": 19,
+      "matched": 19,
+      "words": 251,
+      "format_rows": 1,
+      "fields": 1,
+      "same": 0,
+      "newline_diff": 5
+    },
+    "scenario_data": {
+      "ids": 560,
+      "en": 560,
+      "matched": 560,
+      "words": 1088,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 1,
+      "newline_diff": 0
+    },
+    "scenarios": {
+      "ids": 219,
+      "en": 219,
+      "matched": 219,
+      "words": 14039,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 53
+    },
+    "scenarios_africa": {
+      "ids": 50,
+      "en": 50,
+      "matched": 50,
+      "words": 3866,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 50
+    },
+    "scenarios_ardennes": {
+      "ids": 29,
+      "en": 29,
+      "matched": 29,
+      "words": 2246,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 29
+    },
+    "scenarios_balaton": {
+      "ids": 14,
+      "en": 14,
+      "matched": 14,
+      "words": 943,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 14
+    },
+    "scenarios_berlin": {
+      "ids": 50,
+      "en": 50,
+      "matched": 50,
+      "words": 3372,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 50
+    },
+    "scenarios_desert_rats": {
+      "ids": 42,
+      "en": 42,
+      "matched": 42,
+      "words": 3692,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 42
+    },
+    "scenarios_don": {
+      "ids": 22,
+      "en": 22,
+      "matched": 22,
+      "words": 1577,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 22
+    },
+    "scenarios_kursk": {
+      "ids": 32,
+      "en": 32,
+      "matched": 32,
+      "words": 2140,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 32
+    },
+    "scenarios_moscow": {
+      "ids": 22,
+      "en": 22,
+      "matched": 22,
+      "words": 1229,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 22
+    },
+    "scenarios_stalingrad": {
+      "ids": 48,
+      "en": 48,
+      "matched": 48,
+      "words": 3673,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 48
+    },
+    "scenarios_zitadelle": {
+      "ids": 30,
+      "en": 30,
+      "matched": 30,
+      "words": 1906,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 30
+    },
+    "strings": {},
+    "tooltips": {
+      "ids": 1384,
+      "en": 1386,
+      "matched": 1386,
+      "words": 18124,
+      "format_rows": 20,
+      "fields": 24,
+      "same": 1,
+      "newline_diff": 778,
+      "whitespace": 1,
+      "zh_extra": 6
+    },
+    "tutorial": {
+      "ids": 366,
+      "en": 366,
+      "matched": 366,
+      "words": 5652,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 0,
+      "newline_diff": 0
+    },
+    "ui": {
+      "ids": 646,
+      "en": 656,
+      "matched": 656,
+      "words": 1670,
+      "format_rows": 132,
+      "fields": 168,
+      "same": 69,
+      "newline_diff": 0,
+      "zh_extra": 27
+    },
+    "units": {
+      "ids": 6442,
+      "en": 6442,
+      "matched": 6442,
+      "words": 11583,
+      "format_rows": 0,
+      "fields": 0,
+      "same": 48,
+      "newline_diff": 0
+    }
+  },
+  "zh_extra": [
+    {
+      "path": [
+        "idp_n_enemy_units_located",
+        "2"
+      ],
+      "zh": "已发现{}个敌军单位",
+      "line": 16830,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_enemy_units_located",
+        "3"
+      ],
+      "zh": "已发现{}个敌军单位",
+      "line": 16831,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_enemy_units_located",
+        "4"
+      ],
+      "zh": "已发现{}个敌军单位",
+      "line": 16832,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_enemy_units_located_start_turn",
+        "2"
+      ],
+      "zh": "情报：已发现{}个敌军单位",
+      "line": 16836,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_enemy_units_located_start_turn",
+        "3"
+      ],
+      "zh": "情报：已发现{}个敌军单位",
+      "line": 16837,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_enemy_units_located_start_turn",
+        "4"
+      ],
+      "zh": "情报：已发现{}个敌军单位",
+      "line": 16838,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_turns",
+        "2"
+      ],
+      "zh": "{}回合",
+      "line": 16847,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_turns",
+        "3"
+      ],
+      "zh": "{}回合",
+      "line": 16848,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_turns",
+        "4"
+      ],
+      "zh": "{}回合",
+      "line": 16849,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_turns_caps",
+        "2"
+      ],
+      "zh": "{}回合",
+      "line": 16853,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_turns_caps",
+        "3"
+      ],
+      "zh": "{}回合",
+      "line": 16854,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_turns_caps",
+        "4"
+      ],
+      "zh": "{}回合",
+      "line": 16855,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_turns_from_now",
+        "2"
+      ],
+      "zh": "剩余{}回合",
+      "line": 16859,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_turns_from_now",
+        "3"
+      ],
+      "zh": "剩余{}回合",
+      "line": 16860,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_turns_from_now",
+        "4"
+      ],
+      "zh": "剩余{}回合",
+      "line": 16861,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_units_supply_disrupted",
+        "2"
+      ],
+      "zh": "{}个单位：补给中断",
+      "line": 16865,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_units_supply_disrupted",
+        "3"
+      ],
+      "zh": "{}个单位：补给中断",
+      "line": 16866,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_n_units_supply_disrupted",
+        "4"
+      ],
+      "zh": "{}个单位：补给中断",
+      "line": 16867,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_sheet_extra_supplies_n_turns",
+        "2"
+      ],
+      "zh": "额外补给：{}回合",
+      "line": 16871,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_sheet_extra_supplies_n_turns",
+        "3"
+      ],
+      "zh": "额外补给：{}回合",
+      "line": 16872,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_sheet_extra_supplies_n_turns",
+        "4"
+      ],
+      "zh": "额外补给：{}回合",
+      "line": 16873,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_sheet_out_of_supply_n_turns",
+        "2"
+      ],
+      "zh": "补给不足：{}回合",
+      "line": 16877,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_sheet_out_of_supply_n_turns",
+        "3"
+      ],
+      "zh": "补给不足：{}回合",
+      "line": 16878,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_sheet_out_of_supply_n_turns",
+        "4"
+      ],
+      "zh": "补给不足：{}回合",
+      "line": 16879,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_super_tooltip_theater_uses_total",
+        "2"
+      ],
+      "zh": "，本场景中还剩{}个。",
+      "line": 16883,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_super_tooltip_theater_uses_total",
+        "3"
+      ],
+      "zh": "，本场景中还剩{}个。",
+      "line": 16884,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_super_tooltip_theater_uses_total",
+        "4"
+      ],
+      "zh": "，本场景中还剩{}个。",
+      "line": 16885,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_super_tooltip_theater_uses_turn",
+        "2"
+      ],
+      "zh": "战区资产：本回合中还剩{}个",
+      "line": 16889,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_super_tooltip_theater_uses_turn",
+        "3"
+      ],
+      "zh": "战区资产：本回合中还剩{}个",
+      "line": 16890,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_super_tooltip_theater_uses_turn",
+        "4"
+      ],
+      "zh": "战区资产：本回合中还剩{}个",
+      "line": 16891,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_supply_sabotage",
+        "2"
+      ],
+      "zh": "{}辆卡车在回合{}可供敌军使用",
+      "line": 16895,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_supply_sabotage",
+        "3"
+      ],
+      "zh": "{}辆卡车在回合{}可供敌军使用",
+      "line": 16896,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_supply_sabotage",
+        "4"
+      ],
+      "zh": "{}辆卡车在回合{}可供敌军使用",
+      "line": 16897,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_unit_delayed",
+        "2"
+      ],
+      "zh": "延迟{}回合",
+      "line": 16901,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_unit_delayed",
+        "3"
+      ],
+      "zh": "延迟{}回合",
+      "line": 16902,
+      "same_as_zh_default": true
+    },
+    {
+      "path": [
+        "idp_unit_delayed",
+        "4"
+      ],
+      "zh": "延迟{}回合",
+      "line": 16903,
+      "same_as_zh_default": true
+    }
+  ],
+  "format_differences": [],
+  "whitespace": [
+    [
+      "eng",
+      [
+        "id_super_tooltip_empty_string"
+      ],
+      " ",
+      "base/localization/eng/tooltips.yml",
+      2896
+    ],
+    [
+      "chi",
+      [
+        "id_super_tooltip_empty_string"
+      ],
+      " ",
+      "base/localization/chi/strings.yml",
+      8330
+    ]
+  ]
+}

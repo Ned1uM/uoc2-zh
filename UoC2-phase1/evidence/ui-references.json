@@ -1,0 +1,101 @@
+{
+  "id_command_points_turn": [
+    [
+      "lib\\uoc2\\game_world\\ctrl.pyc",
+      "GameWorldCtrl.slot_enroute_menu_tooltip",
+      4170
+    ]
+  ],
+  "id_range_trucks": [
+    [
+      "lib\\uoc2\\game_world\\ctrl.pyc",
+      "GameWorldCtrl.slot_enroute_menu_tooltip",
+      4170
+    ]
+  ],
+  "idp_super_tooltip_theater_uses_turn": [
+    [
+      "lib\\uoc2\\game_world\\theater_ctrl.pyc",
+      "TheaterCtrl._uses_node",
+      254
+    ]
+  ],
+  "id_movement_upgrades_only": [
+    [
+      "lib\\uoc2\\main_screen\\campaign_ctrl.pyc",
+      "CampaignCtrl._create_hq_upgrade",
+      2025
+    ]
+  ],
+  "id_this_hq_range_fixed": [
+    [
+      "lib\\uoc2\\main_screen\\campaign_ctrl.pyc",
+      "CampaignCtrl._create_hq_upgrade",
+      2025
+    ]
+  ],
+  "id_range_upgrades_only": [
+    [
+      "lib\\uoc2\\main_screen\\campaign_ctrl.pyc",
+      "CampaignCtrl._create_hq_upgrade",
+      2025
+    ]
+  ],
+  "id_this_hq_movement_fixed": [
+    [
+      "lib\\uoc2\\main_screen\\campaign_ctrl.pyc",
+      "CampaignCtrl._create_hq_upgrade",
+      2025
+    ]
+  ],
+  "id_hq_branch_active": [
+    [
+      "lib\\uoc2\\main_screen\\campaign_ctrl.pyc",
+      "CampaignCtrl._create_hq_upgrade",
+      2025
+    ],
+    [
+      "lib\\uoc2\\main_screen\\campaign_ctrl.pyc",
+      "CampaignCtrl._update_hq_upgrade_actions",
+      2188
+    ]
+  ],
+  "id_hq_branch_inactive": [
+    [
+      "lib\\uoc2\\main_screen\\campaign_ctrl.pyc",
+      "CampaignCtrl._create_hq_upgrade",
+      2025
+    ],
+    [
+      "lib\\uoc2\\main_screen\\campaign_ctrl.pyc",
+      "CampaignCtrl._update_hq_upgrade_hover",
+      2213
+    ]
+  ],
+  "id_hq_branch_activate": [
+    [
+      "lib\\uoc2\\main_screen\\campaign_ctrl.pyc",
+      "CampaignCtrl._update_hq_upgrade_hover",
+      2213
+    ]
+  ],
+  "id_overwrite_save": [
+    [
+      "lib\\uoc2\\main_screen\\ctrl.pyc",
+      "MainScreenCtrl._cr_new_game",
+      847
+    ],
+    [
+      "lib\\uoc2\\main_screen\\ctrl.pyc",
+      "MainScreenCtrl._cr_setup_campaign",
+      2142
+    ]
+  ],
+  "id_wrn_corrupted_save": [
+    [
+      "lib\\uoc2\\main_screen\\ctrl.pyc",
+      "MainScreenCtrl._cr_prepare_continue_selectors",
+      1455
+    ]
+  ]
+}
