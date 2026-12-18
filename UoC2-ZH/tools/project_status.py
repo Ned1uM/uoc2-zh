@@ -8,6 +8,15 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def scope_baseline(cfg):
+    if cfg["stage"] == "stable":
+        stable = read(W / "release" / cfg["stable"] / "manifest.json")
+        require(cfg["candidate"].rsplit("-rc.", 1)[0] == cfg["stable"]
+                and stable["source_candidate"] == cfg["candidate"], "正式版与来源候选不符")
+        return stable["source_version"]
+    return cfg["stable"]
+
+
 def load_project():
     cfg = read(W.parent / "PROJECT_STATUS.json")
     require(cfg["stage"] in {"planning", "building", "awaiting_game_test", "game_tested", "stable"},
@@ -18,7 +27,7 @@ def load_project():
     file = W / "reports" / cfg["scope"]
     require(sha(file) == cfg["scope_sha256"], "范围指纹变化，请核对已批准清单")
     scope = read(file)
-    require(scope["version"] == cfg["candidate"] and scope["base_tag"] == cfg["stable"]
+    require(scope["version"] == cfg["candidate"] and scope["base_tag"] == scope_baseline(cfg)
             and str(scope["build"]) == str(cfg["build"]), "范围版本或 Build 不匹配")
     groups = scope["scope"]
     require(isinstance(groups, dict) and groups and all(isinstance(v, list) for v in groups.values()),
@@ -44,7 +53,19 @@ def summary():
     require(stable["build"] == cfg["build"] and stable["version"] == cfg["stable"]
             and stable["game_tested"] == cfg["stable_game_tested"], "稳定版状态不符")
     print("稳定", cfg["stable"], "候选", cfg["candidate"], "Build", cfg["build"], cfg["stage"])
-    if cfg["stage"] in ("awaiting_game_test", "game_tested"):
+    if cfg["stage"] == "stable":
+        rc = read(W / "release" / cfg["candidate"] / "manifest.json")
+        require(stable["channel"] == "stable" and cfg["stable_game_tested"] and cfg["candidate_game_tested"]
+                and rc["version"] == cfg["candidate"] and rc["channel"] == "candidate"
+                and rc["source_version"] == scope_baseline(cfg) and rc["build"] == cfg["build"]
+                and all(stable[key] == rc[key] for key in ("zip_sha256", "yaml_sha256", "status_sha256",
+                                                          "deferred_sha256", "delta_sha256"))
+                and stable["status_sha256"] == sha(W / "translation_status.json")
+                and set(cfg["completed_groups"]) == groups.keys()
+                and (W / "reports" / cfg["evidence"]).is_file(), "正式版状态漂移，请核对验收记录")
+        print("已验收", ",".join(cfg["completed_groups"]), "范围", sum(map(len, groups.values())),
+              "改译", stable["changed_since_stable"], "暂定", stable["deferred"])
+    elif cfg["stage"] in ("awaiting_game_test", "game_tested"):
         rc = read(W / "release" / cfg["candidate"] / "manifest.json")
         require(rc["version"] == cfg["candidate"] and rc["source_version"] == cfg["stable"]
                 and rc["build"] == cfg["build"] and rc["source_zip_sha256"] == stable["zip_sha256"]

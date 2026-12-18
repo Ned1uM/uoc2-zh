@@ -1,10 +1,10 @@
 # 统一指挥 II · 简中精校工作区
 
-[稳定版 v1.0.0](release/v1.0.0/UoC2_ZH_Proofread-v1.0.0.zip) · [暂定清单](release/v1.0.0/后续版本待校对.csv) · [构建记录](release/v1.0.0/manifest.json) · [离线对照页](index.html)
+[稳定版 v1.1.0](release/v1.1.0/UoC2_ZH_Proofread-v1.1.0.zip) · [暂定清单](release/v1.1.0/后续版本待校对.csv) · [构建记录](release/v1.1.0/manifest.json) · [离线对照页](index.html)
 
-稳定版已通过用户实机试用和加载验收。参阅[安装说明](../README.md)、[版本记录](../VERSION.md)和[接手指南](SOL_HANDOFF.md)。[v1.1.0-rc.1 候选](release/v1.1.0-rc.1/UoC2_ZH_Proofread-v1.1.0-rc.1.zip) 已完成[离线验收](reports/v1.1.0-rc.1-acceptance.md)，尚待实机测试。下方重建流程不用于重制已验收稳定版。
+稳定版已通过用户实机试用和加载验收。参阅[安装说明](../README.md)、[版本记录](../VERSION.md)和[接手指南](SOL_HANDOFF.md)。[v1.1.0-rc.1 候选](release/v1.1.0-rc.1/UoC2_ZH_Proofread-v1.1.0-rc.1.zip) 已完成[离线验收](reports/v1.1.0-rc.1-acceptance.md)并原样转稳定版。下方重建流程不用于重制已验收稳定版。
 
-[首版离线核验](reports/v1-rc-readiness.md) 已确认候选与状态、版本及文件指纹一致。[实机试用与日志验收](reports/v1-rc-game-test.md) 记录本次实际加载结果及未测项目。
+[正式版实机试用与日志验收](reports/v1.1.0-acceptance.md) 记录实际加载结果及未测项目。[首版离线核验](reports/v1-rc-readiness.md)和[首版实机记录](reports/v1-rc-game-test.md)留作历史证据。
 
 获准测试时先检查工坊和本地同路径中文包冲突。解压后保持独立包目录，目标为 `%LOCALAPPDATA%\.uoc2\_packages\UoC2_ZH_Proofread\localization\chi\strings.yml`。不要覆盖已有包或游戏本体。使用简体中文核验，退出游戏后移走本次新增的独立目录即可撤回，核查原中文是否恢复。
 

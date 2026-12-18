@@ -1,0 +1,212 @@
+﻿序号,模块,键路径,英文,稳定版译文,候选译文,复核依据
+4984,in_world,id_msg_move_hq_kia,{} KIA,{}被摧毁,损失 {},关联战斗提示将 KIA 译为损失；保留数量，避免将司令部数值解释为兵力点。
+4985,in_world,id_msg_move_hq_sup,{} SUP,{}受压制,受压制 {},关联提示采用受压制数量，保留占位符。
+4994,in_world,id_msg_combat_cornered,CORNERED!,已困住！,遭围困！,CORNERED 表示部队遭围困，独立于 5001 不能撤退机制；明确结果受事。
+4997,in_world,id_msg_combat_city_in_ruins,CITY IN RUINS!,城市严重毁坏！,城市化为废墟！,城市成为废墟，采用简短结果提示。
+4998,in_world,id_msg_combat_fort_in_ruins,FORT IN RUINS!,堡垒严重毁坏！,堡垒化为废墟！,堡垒成为废墟，采用简短结果提示。
+5121,menus,id_show_parent_hq_range,Show Parent HQ Range for Selected Unit,显示所选单位所属司令部的指挥范围,显示所选单位的司令部指挥范围,原验收译文：'显示所选单位所属司令部的指挥范围'；原依据：按选项、触发时机与操作对象核对。。v1.1.0 联查：缩短菜单标签，保留所选单位所属司令部及指挥范围。
+5438,objectives,id_objective_name_brief_Australian,Limit Australian Losses,限制澳大利亚损失,限制澳军战损,限制澳军步兵战损，补足战损含义。
+5526,objectives,id_objective_name_brief_Breach_Central_Apennines,Breach Central Apennines,突破中部亚平宁山脉,突破亚平宁山脉中段,Breach 为突破，Central 修饰山脉中段，明确目标地域。
+5573,objectives,id_objective_name_brief_Capture_Retreating_Troops,Capture Retreating Troops,俘虏撤退的军队,俘获撤退部队,prisoners 条件为俘获人员，使用简洁动宾目标；同步里程碑 9148。
+5606,objectives,id_objective_name_brief_Clear_Berezina,Clear Berezina,清扫别列津纳河,肃清别列津纳河,清扫偏口语，改为肃清以表达清除敌军的目标。
+5607,objectives,id_objective_name_brief_Clear_Nikopol_Bridgehead,Clear Nikopol Bridgehead,清扫尼科波尔桥头堡,肃清尼科波尔桥头堡,清扫改为肃清，明确桥头堡为清除目标。
+5608,objectives,id_objective_name_brief_Clear_out_SS__Nordland_,Clear out SS ‘Nordland’,清扫党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,unit_kill 条件对应指定单位，Clear out 为肃清，保留现有部队识别名。
+5609,objectives,id_objective_name_brief_Clear_the_Cauldron,Clear the Cauldron,清扫口袋,肃清包围圈,prisoners 条件用于消灭包围中的敌军，军事语境 cauldron 为包围圈。
+5637,objectives,id_objective_name_brief_Deal_the_Final_Blow,Deal the Final Blow,给予最后一击,打出最后一击,保留最后一击语义，作为简短动宾目标。
+5643,objectives,id_objective_name_brief_Defeat_SS__Totenkopf_,Defeat SS ‘Totenkopf’,击败党卫军第3师“骷髅”,击败党卫军第3“骷髅”师,unit_kill 指定师，按 9140、13256 对齐番号和别称的位置。
+5654,objectives,id_objective_name_brief_Destroy_12_dot__GTC,Destroy 12. GTC,摧毁近卫第12坦克军,消灭近卫第12坦克军,指定部队消灭目标，与 5655、6681 等单位目标动词一致。
+5684,objectives,id_objective_name_brief_Draw_Soviet_Reserves,Draw Soviet Reserves,牵制苏军预备队,吸引苏军预备队,Draw 指吸引预备队投入，避免牵制之义。
+5705,objectives,id_objective_name_brief_Eliminate_Bulge,Eliminate Bulge,消灭突出部,消除突出部,take_hold 型目标为控制突出部所在位置，Eliminate Bulge 译消除突出部。
+5707,objectives,id_objective_name_brief_Eliminate_Pockets,Eliminate Pockets,消灭口袋,消灭被围敌军,prisoners 模型用于围歼敌军，Pockets 指包围中的敌军。
+5741,objectives,id_objective_name_brief_Force_Allied_commitment,Force Allied commitment,迫使盟军出击,迫使盟军投入兵力,commitment 指投入兵力，出击含义偏窄。
+5749,objectives,id_objective_name_brief_Free_French,Free French,自由法国,自由法军,loss_max_step 国籍 free_french，作为简短目标标签，用自由法军。
+5825,objectives,id_objective_name_brief_Hold_Tikhoretsk,Hold Tikhoretsk,占据季霍列茨克,守住季霍列茨克,守住对应 Hold，原译占据遗漏防守含义。
+5998,objectives,id_objective_name_brief_Limit_French_losses,Limit French losses,限制法国损失,限制法军战损,明确法军战损，避免泛指法国损失。
+5999,objectives,id_objective_name_brief_Limit_Losses,Limit Losses,限制损失,限制战损,限制战损符合损失上限。
+6000,objectives,id_objective_name_brief_Limit_losses,Limit losses,限制损失,限制战损,与大小写变体统一战损表达。
+6043,objectives,id_objective_name_brief_Maintain_Cohesion,Maintain Cohesion,保持凝聚力,保持部队完整,loss_max_step 条件为限制兵力损失，Cohesion 按部队完整表达并同步里程碑 9186。
+6072,objectives,id_objective_name_brief_Maul_XXX_Corps,Maul XXX Corps,击溃第30军,重创第30军,Maul 指重创，与 6071 同动词；不是将整个军完全击溃。
+6073,objectives,id_objective_name_brief_Maul_the_Red_Army,Maul the Red Army,击溃红军,重创红军,Maul 与 6071、6072 同义，采用重创。
+6101,objectives,id_objective_name_brief_Minimize_Casualties,Minimize Casualties,伤亡最小化,尽量减少伤亡,伤亡用自然动宾表达。
+6102,objectives,id_objective_name_brief_Minimize_Losses,Minimize Losses,损失最小化,尽量减少战损,战损区别于人员伤亡。
+6284,objectives,id_objective_name_brief_Preserve_Armor,Preserve Armor,保存装甲,保全装甲部队,装甲指装甲部队，保全表达限制战损。
+6285,objectives,id_objective_name_brief_Preserve_Forces,Preserve Forces,保存力量,保全部队,保全部队对应 preserve forces。
+6286,objectives,id_objective_name_brief_Preserve_German_Infantry,Preserve German Infantry,保存德国步兵,保全德军步兵,保全德军步兵对应战损上限。
+6288,objectives,id_objective_name_brief_Preserve_combat_capability,Preserve combat capability,保存战斗力,保持战斗力,限制战损以保持战斗能力，使用自然动宾标签。
+6289,objectives,id_objective_name_brief_Preserve_infantry,Preserve infantry,保存步兵,保全步兵,保全步兵对应限制战损。
+6290,objectives,id_objective_name_brief_Prevent_Collapse,Prevent Collapse,避免陷落,防止崩溃,collapse 指崩溃，陷落偏向地点。
+6291,objectives,id_objective_name_brief_Prevent_Mass_Evavuations,Prevent Mass Evacuations,防止大规模疏散,阻止大规模撤离,敦刻尔克 prisoners 条件，Evacuation 在战役里指军事撤离。
+6344,objectives,id_objective_name_brief_Replacements_Crisis,Replacements Crisis,替补危机,补员危机,损失上限目标，Replacements 指补充兵员，缩短标签。
+6380,objectives,id_objective_name_brief_Rout_Orel_Salient,Rout Orel Salient,击溃奥廖尔突出部,击溃奥廖尔突出部敌军,保留 Rout 的击溃含义，突出部是地点而非可击溃对象。
+6412,objectives,id_objective_name_brief_Save_Hungarians,Save Hungarians,营救匈牙利军,保全匈牙利军,loss_max_step 为匈牙利步兵损失上限，保全更准确对应 Save，联查 9012。
+6423,objectives,id_objective_name_brief_Secure_the_Don_I,Secure the Don I,守卫顿河I,确保顿河控制权 I,Secure 表示确保控制，改为确保顿河控制权并保留序号。
+6424,objectives,id_objective_name_brief_Secure_the_Don_II,Secure the Don II,守卫顿河II,确保顿河控制权 II,与第一项目标统一，保留第二项序号。
+6425,objectives,id_objective_name_brief_Secure_the_Don_III,Secure the Don III,守卫顿河III,确保顿河控制权 III,与前两项目标统一，保留第三项序号。
+6735,objectives,id_objective_name_full_Cut_the_Contentin,Cut the Contentin,切断科唐坦半岛,切断科唐坦半岛通道,目标是切断半岛的连接通道，补足 Cut 的对象，未添加新条件。
+6736,objectives,id_objective_name_full_Cut_the_main_supply_route_to_the_Gustav_Line,Cut the main supply route to the Gustav Line,切断古斯塔夫防线的主要供给线,切断通往古斯塔夫防线的主要补给线,统一补给线术语，保留主要及防线归属。
+6737,objectives,id_objective_name_full_Defeat_SS__Totenkopf_,Defeat SS ‘Totenkopf’,击败党卫军第3师“骷髅”,击败党卫军第3“骷髅”师,与同目标简名 5643 及里程碑 9140 对齐。
+6738,objectives,id_objective_name_full_Delay_arrival_of_1_dot__FjD,Delay arrival of 1. FjD,推迟第1空降师的到来,延缓第1空降师抵达,保留延迟到达的目标，不把它写成消灭部队。
+7832,scenarios_kursk,id_dispatch_s_melitopol_c_kursk_p_base,"Our initial contact with the Germans at the Molochnaya River has revealed significant 
+enemy reinforcements and a well-prepared defensive line. Melitopol remains the 
+primary focus and its loss is likely to cause the enemy defense to collapse. 
+However, you should consider the gap between the two rivers as a possible secondary 
+thrust. You can expect reinforcements once the Southwestern Front takes Zaporozhye 
+to the north.
+","在莫洛奇纳河与德军初次交战后，
+我们发现敌军有大量增援部队和一道准备充分的防线。
+梅利托波尔依然是我们进攻的主要焦点，
+一旦它失守，敌军的防线很可能也会跟着崩溃。不过，
+你应该考虑将两河间的缺口作为可能的次要进攻方向。
+西南方面军拿下北边的扎波罗热后，预计你就能获得增援。
+","我们在莫洛奇纳河与德军初次交战时发现，
+敌军已得到大量增援，并构筑了准备充分的防线。
+梅利托波尔仍是主要进攻目标，一旦失守，敌军防御很可能随之崩溃。
+不过，也应考虑从两条河流之间的缺口
+发动次要方向的攻势。西南方面军攻占北面的扎波罗热后，
+你可望得到增援。
+",主代理逐句联查：核对梅利托波尔主目标、两河缺口的可选次攻及北面攻占后增援条件。
+7834,scenarios_kursk,id_dispatch_s_early_smolensk_c_kursk_p_base,"Your immediate objective is to break through at Spas-Demensk. The Germans have had 
+18 months to prepare for this, so grab onto whatever success you can manage to bring 
+your mobile forces in for exploitation. Try to reach Yelnya and achieve a bridgehead across the Desna 
+River with this southern push. Begin the second stage of the operation in the north 
+once you are reinforced there.
+","你当前的目标是在斯帕斯—杰缅斯克突破。
+德军已准备了18个月，要抓住一切战果，
+让机动部队投入扩大战果。争取在南线推进中抵达叶尔尼亚，
+并在杰斯纳河对岸建立桥头堡。
+北线得到增援后，开始行动第二阶段。
+","你眼下的目标是在斯帕斯-杰缅斯克打开突破口。
+德军已有 18 个月时间准备防御，务必利用所取得的一切战果，
+投入机动部队扩大战果。争取从南线推进至叶尔尼亚，
+并在杰斯纳河对岸建立桥头堡。
+待北线得到增援后，再开始行动第二阶段。
+",主代理逐句联查：按实际目标 6486、6692 对齐地名；明确18个月准备、南线桥头堡及北线增援后条件。
+7836,scenarios_kursk,id_dispatch_s_smolensk1943_c_kursk_p_base,"The German position at Yelnya is relatively weak, offering a prime location for a 
+breakthrough. Try to cut the railway between Smolensk and Roslavl, and follow up 
+with pincer maneuvers towards both of the cities. The Kalinin Front has been 
+receiving significant reinforcements, and should now be able to break down the 
+defenses north of Smolensk, and meet your mobile troops advancing from the south. 
+","叶尔尼亚的德军阵地相对薄弱，是突破的理想位置。
+尝试切断斯摩棱斯克和罗斯拉夫之间的铁路，
+随后将这两座城市都包夹起来。卡里宁方面军已得到大量增援，
+现在应该能够击溃斯摩棱斯克以北的防线，
+与你从南部推进过来的机动部队会合。
+","叶尔尼亚的德军阵地相对薄弱，是突破的绝佳位置。
+争取切断斯摩棱斯克与罗斯拉夫之间的铁路，随后向两座城市
+分别实施钳形突击。卡里宁方面军一直在获得大量增援，
+现在应能攻破斯摩棱斯克以北的防线，
+并与从南面推进的机动部队会合。
+",主代理逐句联查：核对切铁路、两个城市及南北部队会合的先后关系。
+7846,scenarios_kursk,id_dispatch_s_dnieper_c_kursk_p_base,"The Germans are now firmly on their back foot, with apparent plans to run for the 
+Dnieper. This makes speed an essential component for success, and cities along the 
+river, an obvious objective. Reach Kiev, Dnepropetrovsk, Kremenchug, and Zaporozhye. 
+The latter two are of critical logistical importance, and you can expect the enemy 
+to put significant effort into protecting them. 
+","德军已彻底陷入被动局面，他们明显计划逃往第聂伯河。
+因此，速度将成为制胜的关键，
+而沿河的城市明显就是我们接下来的目标。
+抵达基辅、第聂伯罗彼得罗夫斯克、克勒曼楚还有扎波罗热。
+后两者的后勤价值极大，预计敌军会付出巨大努力保卫。
+","德军已陷入明显的被动局面，似乎打算撤往第聂伯河。
+因此行动速度是成功的关键，沿河各城显然是我们接下来的目标。
+抵达基辅、第聂伯罗彼得罗夫斯克、克勒曼楚和扎波罗热。
+后两座城市对后勤至关重要，
+预计敌军会投入大量兵力保卫它们。
+",主代理逐句联查：保留 apparent 的推测，明确最后两城为重要后勤目标，不增添回合限制。
+7854,scenarios_kursk,id_dispatch_s_krivoy_rog_c_kursk_p_base,"We are to keep driving the Germans west. The primary objective is to break out of 
+the bridgehead east of Kremenchug and dash to Krivoy Rog. Its loss will help shatter 
+enemy defenses in the area, and help you clear the remaining part of Dnepropetrovsk. 
+As a secondary concern, expand the bridgehead at Cherkassy and liberate the city, if 
+possible.
+","我们的计划是持续将德军往西赶。
+主要目标是突破克勒曼楚以东的桥头堡，冲向克里沃罗格，
+拿下这个地方有助于粉碎敌军在这里军防线，
+并且可以帮你扫清第聂伯罗彼得罗夫斯克的残敌。其次，
+如果可能的话，扩大切尔卡瑟的桥头堡，解放这座城市。
+","我们要继续把德军向西赶。主要目标是
+从克勒曼楚以东的桥头堡突围，直奔克里沃罗格。该城失守将有助于瓦解
+当地德军防御，并肃清第聂伯罗彼得罗夫斯克尚未控制的城区。
+次要任务是扩大切尔卡瑟的桥头堡，并在可能的情况下
+解放这座城市。
+",主代理逐句联查：break out of 指从己方桥头堡突围，纠正突破桥头堡及原候选错字；保留主要与可选次要任务。
+7859,scenarios_moscow,id_scenario_dispatch_s_rostov_offensive_c_moscow_p_base,"The 1st Panzer Army is advancing towards Rostov, covered only weakly on its left by the
+17th Army west of Voroshilovgrad. Hit that exposed left flank hard, and strike to Taganrog.
+Decisive action may just be able to cut off the panzer spearhead before it has a chance to
+retreat behind the Mius River line.
+","第1装甲集团军正在向罗斯托夫推进，
+只有伏罗希洛夫格勒以西的第17集团军能为其左翼提供些微掩护。
+狠狠进攻其暴露的左翼，并向塔甘罗格发动进攻。
+果断的行动也许能够在德国装甲先头部队有机会撤退至米乌斯河防线后方前切断他们的路线。
+","第1装甲集团军正在向罗斯托夫推进，其左翼仅受到
+伏罗希洛夫格勒以西第17集团军的微弱掩护。狠狠打击暴露的左翼，向塔甘罗格进攻。
+如果行动果断，或许能赶在德军装甲先头部队
+撤回米乌斯河防线以前切断其退路。
+",主代理逐句联查：按关卡目标罗斯托夫、塔甘罗格和伏罗希洛夫格勒核对，保留果断行动可能截断退路的条件。
+7863,scenarios_moscow,id_scenario_dispatch_s_moscow_offensive_right_c_moscow_p_base,"The Kalinin Front on your right is well-positioned to sever enemy supply lines, while
+the Western Front should bleed the enemy dry in battles of attrition. While the fortunes
+of war have turned, the enemy is far from defeated, and our manpower pools are
+deep but not endless.
+","你右翼的卡里宁方面军处于切断敌军补给线的有利位置，
+而西方方面军应通过消耗战耗尽敌军。
+虽然战局已经转变，但敌人远未战败，
+我军兵力储备虽深厚，也并非无穷无尽。
+","右翼的卡里宁方面军处于切断敌军补给线的有利位置，
+而西方方面军应通过消耗战耗尽敌军兵力。虽然战局已发生逆转，
+但敌军远未败亡；我军兵员储备虽充足，
+也并非无穷无尽。
+",主代理逐句联查：Sever enemy supply lines 与术语补给线一致，保留消耗战和兵员有限的警示。
+7869,scenarios_moscow,id_scenario_dispatch_s_demyansk_offensive_c_moscow_p_base,"After a month of relative calm, Northwestern Front must now use fresh reserves
+to support our broader counteroffensive. Enemy forces are stretched with their
+right flank on the Army Group boundary being the weakest. The terrain is awful,
+and all mobile and reserve formations are needed elsewhere. Use infiltration to isolate
+strongpoints, then reduce them with superior numbers one by one.
+","在相对平静一个月后，西北方面军必须投入新的预备队，
+支援更大规模的反攻。敌军防线绵长，
+集团军群交界处的右翼最为薄弱。地形恶劣，
+所有机动部队和预备队都在别处急需。
+通过渗透孤立敌军据点，再以优势兵力逐个消灭。
+","在相对平静的一个月后，西北方面军必须投入新的预备队，
+支援我方更大规模的反攻。敌军兵力分散，
+其中位于集团军群交界处的右翼最为薄弱。地形恶劣，
+所有机动部队和预备队都在别处急需。通过渗透孤立敌方据点，
+再凭优势兵力将其逐一拔除。
+",主代理逐句联查：保留敌军右翼薄弱、己方机动及预备部队另有任务、渗透后消灭的操作顺序。
+7877,scenarios_moscow,id_scenario_dispatch_s_kerch_landing_c_moscow_p_base,"Our forces have little experience in amphibious attacks, and you can expect no air
+support or modern tank units. We do have the element of surprise, however, and it is
+believed defending forces are only a thin screen. Take Kerch and Feodosiya quickly, and
+push on before the Axis forces can establish a coherent defensive line.  (Note your amphibious
+forces do not all have to land on the turn they appear. The Feodosiya landings will commence on Turn 2.)","我们的部队几乎没有两栖登陆作战的经验，而且不会有任何空中支援或是现代化的坦克单位。
+不过，我们确实能打敌人一个出其不意，而且我们相信，
+那里的守军只能构成一道薄薄的屏障。快速占领刻赤和费奥多西亚，
+并在轴心国部队建立起一条连贯的防线前向前推进。（注意，
+你的两栖登陆部队不必在他们出现的当回合就全部登陆。费奥多西亚登陆战将从第2回合开始。）","我军缺少两栖攻击经验，你也不能指望得到任何空中支援
+或现代化坦克单位。不过我们占据出其不意的优势，据信
+守军仅是一道薄弱的屏障。迅速占领刻赤和费奥多西亚，
+赶在轴心国部队构筑连贯防线前继续推进。（注意，两栖部队
+无须全部在出现的那一回合登陆。费奥多西亚登陆将于第 2 回合开始。）",主代理逐句联查：核对刻赤、费奥多西亚目标；保留无空中支援和现代化坦克、可延迟登陆及第2回合开始的提示。
+9012,tooltips,id_super_tooltip_milestone_stalingrad_friends_like_these,"Save Hungarians
+","营救匈牙利军
+","保全匈牙利军
+",原验收译文：'营救匈牙利军\n'；原依据：目标标签为营救匈牙利军，配置为损失上限，原文仅有目标名，不增添数值。。v1.1.0 联查：与 M32 6412 损失上限目标统一。
+9148,tooltips,id_super_tooltip_milestone_kursk_when_guests_wont_leave,"Complete Retreating Troops objective in Taman scenario
+","在塔曼关卡中达成“俘虏撤退的军队”目标
+","在塔曼关卡中达成“俘获撤退部队”目标
+",原验收译文：'在塔曼关卡中达成“俘虏撤退的军队”目标\n'；原依据：5573 实际目标名，对目标用达成。。v1.1.0 联查：M32 5573 对应实际目标短名，联查里程碑。
+9186,tooltips,id_super_tooltip_milestone_ardennes_der_steiner_kommt,"Maintain cohesion in the Last Stand in Berlin scenario
+","在柏林最后抵抗关卡中保持凝聚力
+","在柏林最后抵抗关卡中保持部队完整
+",原验收译文：'在柏林最后抵抗关卡中保持凝聚力\n'；原依据：7153 关卡名及 6043 目标名一致。。v1.1.0 联查：与 M32 6043 损失上限目标统一。
+9904,ui,id_sheet_take_by_hold,Take by Turn {} and Hold,最迟在第 {} 回合占领并守住,最迟第{}回合占领并守住,原验收译文：'最迟在第 {} 回合占领并守住'；原依据：最迟指定回合占领并守住。v1.1.0 联查：保留 by Turn 的含该回合、占领及守住条件，紧排数字。
+9905,ui,id_sheet_take_by_hold_1_turn,"Take by Turn {}, Hold for 1 Turn",最迟在第 {} 回合占领，守住 1 回合,最迟第{}回合占领，守住1回合,原验收译文：'最迟在第 {} 回合占领，守住 1 回合'；原依据：最迟指定回合占领并守住1回合。v1.1.0 联查：保留截止回合和持续1回合。
+9906,ui,id_sheet_take_by_hold_turns,"Take by Turn {}, Hold Until {}",最迟在第 {} 回合占领，守至第 {} 回合,最迟第{}回合占领，守至第{}回合,原验收译文：'最迟在第 {} 回合占领，守至第 {} 回合'；原依据：最迟首回合参数占领，守至第二参数回合。v1.1.0 联查：保留占领截止与守住时点，变量顺序不变。
+9907,ui,id_sheet_take_by,Take by Turn {},最迟在第 {} 回合占领,最迟第{}回合占领,原验收译文：'最迟在第 {} 回合占领'；原依据：最迟指定回合占领。v1.1.0 联查：保留 by Turn 的截至该回合。
+9981,ui,id_combat_sheet_attacker_suppression,ATT: 1 sup {}%; 2 sup {}%,攻击方：受压制 1 点的概率 {}%，2 点的概率 {}%,攻方受压制概率：1点 {}%，2点 {}%,原验收译文：'攻击方：受压制 1 点的概率 {}%，2 点的概率 {}%'；原依据：攻击方压制1点及2点概率依序。v1.1.0 联查：保留攻方、分别受压制1/2点与概率变量顺序，缩短战斗详情。
+9985,ui,id_combat_sheet_defender_suppression_odds,DFE: 1 sup {}%; 2 sup {}%,防御方：受压制 1 点的概率 {}%，2 点的概率 {}%,守方受压制概率：1点 {}%，2点 {}%,原验收译文：'防御方：受压制 1 点的概率 {}%，2 点的概率 {}%'；原依据：防御方压制1点及2点概率依序。v1.1.0 联查：同 9981 的显示方式，明确受压制方为守方。
+9986,ui,id_combat_sheet_defender_suppression_reason,DFE: {} sup 100% ({}),防御方：受压制 {} 点的概率为 100%（{}）,守方受压制 {} 点：100%（{}）,原验收译文：'防御方：受压制 {} 点的概率为 100%（{}）'；原依据：防御方指定点数必定压制，后项为原因。v1.1.0 联查：保留压制点数、必然发生的100%及原因字段。
+9991,ui,id_combat_sheet_defender_to_remove_entr,DFE entr/fort: {}% to reduce,防御方堑壕／堡垒：降低等级的概率为 {}%,守方堑壕／堡垒降级概率：{}%,原验收译文：'防御方堑壕／堡垒：降低等级的概率为 {}%'；原依据：防御方壕沟或堡垒减少概率。v1.1.0 联查：保留降级概率，统一临时防御工事名称。
+9992,ui,id_combat_sheet_defender_multi_remove_entr,DFE entr/fort: {}x {}% to reduce,防御方堑壕／堡垒降级：{} × {}%,守方堑壕／堡垒降级：{} × {}%,原验收译文：'防御方堑壕／堡垒降级：{} × {}%'；原依据：保持数量、单位和参数顺序，缩短图例。。v1.1.0 联查：复数降级显示保持两个变量及相乘关系。
+9993,ui,id_combat_sheet_defender_to_ruin_city,DFE city: {}% to ruin,防御方城市：变为废墟的概率为 {}%,守方城市成废墟概率：{}%,原验收译文：'防御方城市：变为废墟的概率为 {}%'；原依据：防御方城市变废墟概率。v1.1.0 联查：保留城市变为废墟的概率，缩短标签。
+9994,ui,id_combat_sheet_defender_to_ruin_fort,DFE fixed fortification: {}% to ruin,防御方固定工事：变为废墟的概率为 {}%,守方固定工事成废墟概率：{}%,原验收译文：'防御方固定工事：变为废墟的概率为 {}%'；原依据：防御方固定工事变废墟概率。v1.1.0 联查：与 9993 同显示格式，保留固定工事对象。
+9996,ui,id_combat_sheet_defender_entr_removed,DFE entr/fort: reduced by {},防御方壕沟/堡垒：减少{},守方堑壕／堡垒降低 {} 级,原验收译文：'防御方壕沟/堡垒：减少{}'；原依据：防御方壕沟或堡垒减少指定数值。v1.1.0 联查：与 9991、9992 对齐堑壕和堡垒，明确下降等级。
+9997,ui,id_combat_sheet_attacker_entr_removed,ATT entr/fort: removed,攻击方壕沟/堡垒：已移除,攻方堑壕／堡垒已移除,原验收译文：'攻击方壕沟/堡垒：已移除'；原依据：攻击方壕沟或堡垒移除。v1.1.0 联查：对齐堑壕／堡垒名称，保留攻方与已移除。
+10024,ui,id_combat_sheet_no_hq_attacks_while_hq_is_disbanded,No HQ attacks while HQ disbanded,司令部解散期间无法发动司令部攻击,司令部解散时无法发动攻击,原验收译文：'司令部解散期间无法发动司令部攻击'；原依据：复核司令部、补给、时点及叙述语气。。v1.1.0 联查：司令部攻击面板内保留解散导致的禁止攻击条件，去除重复主语。

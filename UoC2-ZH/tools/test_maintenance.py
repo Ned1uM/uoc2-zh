@@ -5,7 +5,7 @@ from pathlib import Path
 
 import build_candidate as build
 from candidate_checks import regression
-from project_status import check_scope, load_project
+from project_status import check_scope, load_project, scope_baseline, summary
 from review_risk import risk, sample, sample_plan
 from prepare import W, read
 
@@ -25,19 +25,27 @@ class MaintenanceTests(unittest.TestCase):
 
     def test_writes_blocked(self):
         cfg, groups = load_project()
+        base = scope_baseline(cfg)
         with self.assertRaisesRegex(ValueError, "版本"):
-            build.run("invalid", cfg["stable"], True)
+            build.run("invalid", base, True)
         with patch.object(build, "candidate_data") as prepare, patch.object(Path, "mkdir") as mkdir:
             with patch.object(Path, "exists", return_value=True):
                 with self.assertRaises(FileExistsError):
-                    build.run(cfg["candidate"], cfg["stable"], False)
+                    build.run(cfg["candidate"], base, False)
             with patch.object(Path, "exists", return_value=False), patch.object(
-                build, "load_project", return_value=({**cfg, "stage": "awaiting_game_test"}, groups)
+                build, "load_project", return_value=({**cfg, "stable": base, "stage": "awaiting_game_test"}, groups)
             ):
                 with self.assertRaisesRegex(ValueError, "不允许"):
-                    build.run(cfg["candidate"], cfg["stable"], False)
+                    build.run(cfg["candidate"], base, False)
             prepare.assert_not_called()
             mkdir.assert_not_called()
+
+    def test_stable_status(self):
+        cfg, _ = load_project()
+        if cfg["stage"] == "stable":
+            summary()
+            with self.assertRaisesRegex(ValueError, "来源候选"):
+                scope_baseline({**cfg, "candidate": "v0.0.0-rc.1"})
 
     def test_order_and_links(self):
         text = {r["n"]: r["text"] for r in read(W / "translation_status.json")["entries"]}

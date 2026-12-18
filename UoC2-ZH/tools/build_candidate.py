@@ -8,7 +8,7 @@ import zipfile
 
 from prepare import W, P, base, read, sha
 from preflight import check, parse, render
-from project_status import check_scope, load_project, require
+from project_status import check_scope, load_project, require, scope_baseline
 from candidate_checks import regression
 
 
@@ -115,8 +115,9 @@ def run(version, stable_version, verify_only):
         raise RuntimeError("依赖的源文件检查必须启用断言，禁止 -O")
     cfg, groups = load_project()
     version = version or cfg["candidate"]
-    stable_version = stable_version or cfg["stable"]
-    require((version, stable_version) == (cfg["candidate"], cfg["stable"]), "版本与冻结计划不一致")
+    base_version = scope_baseline(cfg)
+    stable_version = stable_version or base_version
+    require((version, stable_version) == (cfg["candidate"], base_version), "版本与冻结计划不一致")
     folder = W / "release" / version
     if not verify_only and folder.exists():
         raise FileExistsError(f"版本目录已存在，拒绝覆盖：{folder}")

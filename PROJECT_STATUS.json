@@ -1,10 +1,10 @@
 {
-  "stable": "v1.0.0",
+  "stable": "v1.1.0",
   "candidate": "v1.1.0-rc.1",
   "build": 25892462,
-  "stage": "awaiting_game_test",
+  "stage": "stable",
   "stable_game_tested": true,
-  "candidate_game_tested": false,
+  "candidate_game_tested": true,
   "scope": "v1.1.0-scope.json",
   "scope_sha256": "e035b40dacc3c549e62b287dd1fe3fcefdde0f184bad386c741e91e6b6375642",
   "completed_groups": [
@@ -19,8 +19,9 @@
     "旧四批",
     "D04",
     "全面复核",
-    "重复审校已冻结范围"
+    "重复审校已冻结范围",
+    "v1.2.0（尚未授权启动）"
   ],
-  "next_action": "等待用户另行授权实机验收，当前只维护工具与文档",
-  "evidence": "v1.1.0-rc.1-acceptance.md"
+  "next_action": "暂停于 v1.1.0 正式稳定版；等待用户决定是否启动 v1.2.0",
+  "evidence": "v1.1.0-acceptance.md"
 }

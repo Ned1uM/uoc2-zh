@@ -1,4 +1,17 @@
-# 当前稳定版 v1.0.0
+# 当前稳定版 v1.1.0
+
+| 项目 | 记录 |
+|---|---|
+| 分发 | 私人仓库，Git 标签 `v1.1.0` |
+| 适配 | Windows 本机 Steam Build 25892462，语言 chi |
+| 制品 | [安装包](UoC2-ZH/release/v1.1.0/UoC2_ZH_Proofread-v1.1.0.zip) · [清单](UoC2-ZH/release/v1.1.0/manifest.json) |
+| ZIP SHA-256 | `ee673c537d4ab12df6f80a91d2c798fd5c1225eda22140cfee59b9ffb40dc26f` |
+| strings.yml SHA-256 | `9b9f4d2ba4bfdf7fd3e7a8ff33a1adc3a73c8cb14b2116138bb4a0835ae6f67d` |
+| 来源 | [v1.1.0-rc.1](UoC2-ZH/release/v1.1.0-rc.1/manifest.json)，ZIP 及随包 CSV 逐字节沿用，仅 ZIP 外部文件名变化 |
+
+相对 v1.0.0 实际修改 73 条，覆盖 16,805 条英文对应译文和 36 条中文独有形式。累计 7,366 条复核或确认记录，6,300 条与原译不同，[474 条暂定](UoC2-ZH/release/v1.1.0/后续版本待校对.csv) 继续随包保存。[正式版验收](UoC2-ZH/reports/v1.1.0-acceptance.md) 记录安装指纹、实机加载、柏林战役试用及未测事项。已装候选的本机无需重装。已知排版反馈按台账暂缓处理。当前暂停于 v1.1.0，v1.2.0 等待用户决定。
+
+## 历史稳定版 v1.0.0
 
 | 项目 | 记录 |
 |---|---|
@@ -13,13 +26,13 @@
 
 [用户试用与日志](UoC2-ZH/reports/v1-rc-game-test.md)证实该文件被加载，用户反馈使用正常。原候选清单记录构建时尚未实测，稳定版清单补记后续验收。未逐项验证全部教程、动态参数、长文显示或卸载回退。未公开发布。
 
-## 下一版候选 v1.1.0-rc.1
+## 历史候选 v1.1.0-rc.1
 
-本候选已通过离线验收，等待授权实机测试，当前稳定安装仍为 v1.0.0。
+本候选已通过离线验收，后续经用户实机试用与日志验收原样确立为 v1.1.0。
 
 - [候选安装包](UoC2-ZH/release/v1.1.0-rc.1/UoC2_ZH_Proofread-v1.1.0-rc.1.zip) · [清单](UoC2-ZH/release/v1.1.0-rc.1/manifest.json) · [验收报告](UoC2-ZH/reports/v1.1.0-rc.1-acceptance.md)
 - 适配 Build 25892462。相对 v1.0.0 修改 73 条；完整覆盖 16,841 个分支。当前候选有 7,366 条复核或确认记录，474 条暂定。
-- ZIP SHA-256 `ee673c537d4ab12df6f80a91d2c798fd5c1225eda22140cfee59b9ffb40dc26f`；strings.yml SHA-256 `9b9f4d2ba4bfdf7fd3e7a8ff33a1adc3a73c8cb14b2116138bb4a0835ae6f67d`。候选未安装或启动游戏，未公开发布。
+- ZIP SHA-256 `ee673c537d4ab12df6f80a91d2c798fd5c1225eda22140cfee59b9ffb40dc26f`；strings.yml SHA-256 `9b9f4d2ba4bfdf7fd3e7a8ff33a1adc3a73c8cb14b2116138bb4a0835ae6f67d`。历史候选清单保留构建时状态，后续实机结果见正式版报告。
 
 ## 版本规则
 
