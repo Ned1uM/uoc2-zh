@@ -19,9 +19,9 @@ git status --short --branch
 
 ## 当前决策与交接提示词
 
-> 接手私人仓库 Ned1uM/uoc2-zh。核对工作树和远端，读两级 AGENTS.md、PROJECT_STATUS.json、UoC2-ZH/REVIEW_PLAN.md 与 PROGRESS.md 开头，以及本指南。先执行 project_status.py。仅按本次授权做事，状态文件和旧计划不授予权限。v1.1.0 是稳定版，v1.2.0-rc.1 已完成军制、番号和装备候选的离线验收，等待用户授权实机。维护结束核验差异，只把授权改动同步到同一私人仓库。
+> 接手私人仓库 Ned1uM/uoc2-zh。核对工作树和远端，读两级 AGENTS.md、PROJECT_STATUS.json、UoC2-ZH/REVIEW_PLAN.md 与 PROGRESS.md 开头，以及本指南。先执行 project_status.py。仅按本次授权做事，状态文件和旧计划不授予权限。v1.1.0 是稳定版，v1.3.0-rc.1 承接 v1.2.0-rc.1 军制、番号和装备修订，已完成地名和历史说明候选的离线验收。用户确认积累更新后再实机测试，禁止未经授权安装或启动。维护结束核验差异，只把授权改动同步到同一私人仓库。
 
-[项目状态](../PROJECT_STATUS.json)集中记录版本、Build、阶段、已完成组、冻结范围与下一步。v1.2.0 的[冻结范围](reports/v1.2.0-scope.json)以 v1.1.0 为基线，候选验收细节见[本轮报告](reports/v1.2.0-acceptance.md)，当前稳定版游戏加载看[正式版验收](reports/v1.1.0-acceptance.md)，版本规则看 [VERSION](../VERSION.md)。有冲突先查清单、标签和实际指纹，禁止改状态绕过失败。状态查询只读，不重跑整套发布检查。
+[项目状态](../PROJECT_STATUS.json)集中记录版本、Build、阶段、已完成组、冻结范围与下一步。v1.3.0 的[冻结范围](reports/v1.3.0-scope.json)以 v1.1.0 为稳定基线，记录继承 v1.2.0 的45条及本轮101条复核范围，候选验收细节见[本轮报告](reports/v1.3.0-acceptance.md)，当前稳定版游戏加载看[正式版验收](reports/v1.1.0-acceptance.md)，版本规则看 [VERSION](../VERSION.md)。有冲突先查清单、标签和实际指纹，禁止改状态绕过失败。状态查询只读，不重跑整套发布检查。
 
 ## 1　按需调用工具
 
@@ -50,7 +50,7 @@ git status --short --branch
 
 运行 `python -B -X utf8 tools/review_risk.py --sample reports/实际抽检计划.json`。人工核对试审证据、模板和风险，工具核对任务输入、回稿、原样保留与序号，任何遗漏在组外的记录均必查。改译或存疑混入抽检组会报错。抽中一处实质错误则全查同组，严重或重复错误全查整批。将样本与结论记在本次报告。
 
-**交付**　候选复验一次覆盖源文件与 Build、冻结范围、稳定包、当前状态、ZIP/YAML、随包表和定向回归。通过后不要为生成摘要再跑同一检查。程序输出只保留计数、异常及报告路径。离线通过不等于实机通过。仅在独立的首版标签工作树用 verify_v1.py --stable 验首版。当前 main 可按需使用 `build_candidate.py v1.2.0-rc.1 --base v1.1.0 --verify` 复验候选；旧版本用对应标签工作树验证。正式包指纹和当前安装见正式版验收。
+**交付**　候选复验一次覆盖源文件与 Build、冻结范围、稳定包、当前状态、ZIP/YAML、随包表和定向回归。通过后不要为生成摘要再跑同一检查。程序输出只保留计数、异常及报告路径。离线通过不等于实机通过。仅在独立的首版标签工作树用 verify_v1.py --stable 验首版。当前 main 可按需使用 `build_candidate.py v1.3.0-rc.1 --base v1.1.0 --verify` 复验候选；旧版本用对应标签工作树验证。正式包指纹和当前安装见正式版验收。
 
 ## 2　获准修复后的操作（候选已构建，按后续问题执行）
 

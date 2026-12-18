@@ -51,6 +51,20 @@ MATCHING_NAMES = [(4169, 4552), (4182, 4556), (4201, 4563), (4217, 4568),
                   (2895, 2896), (3045, 3046)]
 
 
+ROER_KEYS = (185, 6364, 6365, 7427, 7477, 7559, 7609, 8922, 8923)
+GEOGRAPHIC_NAMES = {
+    6364: "罗尔河大坝", 6365: "罗尔河", 2267: "鲁尔", 6384: "鲁尔",
+    6108: "米乌斯河口", 6762: "米乌斯河口",
+}
+GEOGRAPHIC_LINKS = [(957, 5465), (957, 7142), (992, 5490), (992, 7152),
+                    (1267, 5691), (1267, 7191), (1618, 5910), (1618, 7242),
+                    (1618, 7243), (1737, 5984), (1802, 6028), (1802, 6029),
+                    (1802, 6759), (2032, 6189), (2032, 6769), (2032, 7291),
+                    (2260, 6373), (2260, 7316), (2337, 6433), (2392, 6466),
+                    (2392, 6805), (2392, 7335), (2428, 6495), (2428, 7340),
+                    (2683, 6675), (8975, 8977)]
+
+
 def regression(text):
     for n, (args, wanted) in CASES.items():
         require(text[n].format(*args) == wanted, f"参数或语义回归 {n}")
@@ -62,3 +76,9 @@ def regression(text):
         require(text[n] == name, f"军制、番号或装备名称回归 {n}")
     for n, linked in MATCHING_NAMES:
         require(text[n] == text[linked], f"长短名称不一致 {n}/{linked}")
+    for n in ROER_KEYS:
+        require("罗尔河" in text[n] and "鲁尔河" not in text[n], f"Roer 地名回归 {n}")
+    for n, name in GEOGRAPHIC_NAMES.items():
+        require(text[n] == name, f"地图或目标名称回归 {n}")
+    for n, linked in GEOGRAPHIC_LINKS:
+        require(text[n] == text[linked], f"跨模块地名或历史说明不一致 {n}/{linked}")

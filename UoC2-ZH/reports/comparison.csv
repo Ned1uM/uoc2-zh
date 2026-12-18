@@ -1472,10 +1472,10 @@ Prepare for brutal frontal assaults in heavy forests and urban terrain, often in
 miserable weather.
 ",美国第9军将积极投入到西墙沿途的冬季苦战中。它需要抵达并渡过鲁尔河和莱茵河，这是一项枯燥但很有必要的行动，之后它将包围鲁尔并快速穿过德国中部。准备好面对茂密森林和城市地区残酷的正面攻击吧，那里的天气通常也十分恶劣。,"美国第9集团军将投入沿西墙展开的艰苦冬季战斗。
 它必须执行并不起眼却至关重要的任务：
-向鲁尔河和莱茵河推进并渡河，随后包围鲁尔地区，
+向罗尔河和莱茵河推进并渡河，随后包围鲁尔地区，
 迅速横穿德国中部。准备在茂密森林
 和城市地形中发动残酷的正面进攻，天气往往也十分恶劣。
-",改译,独立复核 RS_H,H05,逐句对照，核对番号、战役术语和语气,独立对照英文核对部队、指挥官及任务。,base/localization/eng/army_text.yml,806,4114
+",改译,独立复核 RS_H,H05,独立对照英文核对部队、指挥官及任务。；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,独立对照英文核对部队、指挥官及任务。；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,base/localization/eng/army_text.yml,806,4114
 186,army_text,id_hq_army_text_west_34_2,"The 9th is led by the self-effacing Lt Gen William H. Simpson, a Texan with a
 reputation for meticulous planning, methodical execution and complete dependability.
 ",第9军由谦逊的威廉·胡得·辛普森中将领导，他来自德克萨斯州，以细致入微的计划、有条不紊的行事作风和极为可靠的能力而闻名。,"第9集团军由谦逊的威廉·H·辛普森中将指挥。
@@ -2853,7 +2853,7 @@ limited scope.
 954,cities,id_cities_label_Basel,Basel,巴塞尔,巴塞尔,保留,待独立复核,D010,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,167,581
 955,cities,id_cities_label_Basra,Basra,巴士拉,巴士拉,保留,待独立复核,D010,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,168,582
 956,cities,id_cities_label_Bastia,Bastia,巴斯蒂亚,巴斯蒂亚,保留,待独立复核,D010,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,169,583
-957,cities,id_cities_label_Bastogne,Bastogne,巴斯通,巴斯通,保留,待独立复核,D010,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,170,584
+957,cities,id_cities_label_Bastogne,Bastogne,巴斯通,巴斯通,保留,独立复核 R_v130_geography,D010,对照英文地名与原译，音译或通用译名对应。,Bastogne 对照地图／目标／关卡键及历史说明 8925，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,170,584
 958,cities,id_cities_label_Bath,Bath,巴斯,巴斯,保留,待独立复核,D010,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,171,585
 959,cities,id_cities_label_Batumi,Batumi,巴统,巴统,保留,待独立复核,D010,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,172,586
 960,cities,id_cities_label_Bautzen,Bautzen,包岑,包岑,保留,待独立复核,D010,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,173,587
@@ -2888,7 +2888,7 @@ limited scope.
 989,cities,id_cities_label_Beregsz_sz,Beregszász,贝雷霍韦,贝雷霍韦,保留,待独立复核,D003,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,202,616
 990,cities,id_cities_label_Berezivka,Berezivka,別列佐夫卡,别列佐夫卡,改译,待独立复核,D003,原译含繁体字，改为简体。,,base/localization/eng/cities.yml,203,617
 991,cities,id_cities_label_Bergen,Bergen,卑尔根,卑尔根,保留,待独立复核,D003,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,204,618
-992,cities,id_cities_label_Berlin,Berlin,柏林,柏林,保留,待独立复核,D003,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,205,619
+992,cities,id_cities_label_Berlin,Berlin,柏林,柏林,保留,独立复核 R_v130_geography,D003,对照英文地名与原译，音译或通用译名对应。,Berlin 对照地图／目标／关卡键及历史说明 8937，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,205,619
 993,cities,id_cities_label_Bern,Bern,伯尔尼,伯尔尼,保留,待独立复核,D003,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,206,620
 994,cities,id_cities_label_Besan_on,Besançon,贝桑松,贝桑松,保留,待独立复核,D003,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,207,621
 995,cities,id_cities_label_Beuthen,Beuthen,比托姆,比托姆,保留,待独立复核,D003,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,208,622
@@ -3163,7 +3163,7 @@ limited scope.
 1264,cities,id_cities_label_Dubovskoye,Dubovskoye,杜博夫斯科耶,杜博夫斯科耶,保留,待独立复核,D004,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,477,891
 1265,cities,id_cities_label_Dubrovnik,Dubrovnik,杜布罗夫尼克,杜布罗夫尼克,保留,待独立复核,D004,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,478,892
 1266,cities,id_cities_label_Dunaf_ldv_r,Dunaföldvár,多瑙城堡,多瑙弗尔德堡,改译,独立复核 R_names,D004,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/cities.yml,479,893
-1267,cities,id_cities_label_Dunkerque,Dunkerque,敦刻尔克,敦刻尔克,保留,待独立复核,D004,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,480,894
+1267,cities,id_cities_label_Dunkerque,Dunkerque,敦刻尔克,敦刻尔克,保留,独立复核 R_v130_geography,D004,对照英文地名与原译，音译或通用译名对应。,法语 Dunkerque 和英语 Dunkirk 同地；地图1267、目标5691、关卡7191和8949一致。,base/localization/eng/cities.yml,480,894
 1268,cities,id_cities_label_Durr_s,Durrës,都拉斯,都拉斯,保留,待独立复核,D004,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,481,895
 1269,cities,id_cities_label_Dzhankoi,Dzhankoi,迪赞高尔,占科伊,改译,独立复核 R_names,D004,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/cities.yml,482,896
 1270,cities,id_cities_label_Echternach,Echternach,埃希特纳赫,埃希特纳赫,保留,待独立复核,D004,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,483,897
@@ -3514,7 +3514,7 @@ limited scope.
 1615,cities,id_cities_label_Ki_evo,Kičevo,基切沃,基切沃,保留,待独立复核,D005,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,828,1242
 1616,cities,id_cities_label_Kiel,Kiel,基尔,基尔,保留,待独立复核,D005,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,829,1243
 1617,cities,id_cities_label_Kielce,Kielce,凯尔采,凯尔采,保留,待独立复核,D005,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,830,1244
-1618,cities,id_cities_label_Kiev,Kiev,基辅,基辅,保留,待独立复核,D005,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,831,1245
+1618,cities,id_cities_label_Kiev,Kiev,基辅,基辅,保留,独立复核 R_v130_geography,D005,对照英文地名与原译，音译或通用译名对应。,Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,831,1245
 1619,cities,id_cities_label_Kilkis,Kilkis,基尔基斯,基尔基斯,保留,待独立复核,D005,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,832,1246
 1620,cities,id_cities_label_Kingisepp,Kingisepp,金吉谢普,金吉谢普,保留,待独立复核,D005,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,833,1247
 1621,cities,id_cities_label_Kirkuk,Kirkuk,基尔库克,基尔库克,保留,待独立复核,D005,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,834,1248
@@ -3633,8 +3633,8 @@ limited scope.
 1734,cities,id_cities_label_Leiria,Leiria,莱里亚,莱里亚,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,947,1361
 1735,cities,id_cities_label_Leksand,Leksand,莱克桑德,莱克桑德,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,948,1362
 1736,cities,id_cities_label_Leninakan,Leninakan,列宁纳坎,列宁纳坎,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,949,1363
-1737,cities,id_cities_label_Leningrad,Leningrad,列宁格勒,列宁格勒,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,950,1364
-1738,cities,id_cities_label_Leningrad_South,Leningrad South,列宁格勒南部,列宁格勒南部,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,951,1365
+1737,cities,id_cities_label_Leningrad,Leningrad,列宁格勒,列宁格勒,保留,独立复核 R_v130_geography,D006,对照英文地名与原译，音译或通用译名对应。,Leningrad 对照地图／目标／关卡键及历史说明 8981，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,950,1364
+1738,cities,id_cities_label_Leningrad_South,Leningrad South,列宁格勒南部,列宁格勒南部,保留,独立复核 R_v130_geography,D006,对照英文地名与原译，音译或通用译名对应。,Leningrad South 对照地图／目标／关卡键及历史说明 8981，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,951,1365
 1739,cities,id_cities_label_Leninsk,Leninsk,列宁斯克,列宁斯克,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,952,1366
 1740,cities,id_cities_label_Lens,Lens,伦斯,伦斯,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,953,1367
 1741,cities,id_cities_label_Les_Salines,Les Salines,圣安娜,莱萨利讷,改译,独立复核 R_names,D006,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/cities.yml,954,1368
@@ -3698,7 +3698,7 @@ limited scope.
 1799,cities,id_cities_label_Luxembourg,Luxembourg,卢森堡,卢森堡,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1012,1426
 1800,cities,id_cities_label_Luxor,Luxor,卢克索,卢克索,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1013,1427
 1801,cities,id_cities_label_Luzern,Luzern,卢塞恩,卢塞恩,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1014,1428
-1802,cities,id_cities_label_Lw_w,Lwów,利沃夫,利沃夫,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1015,1429
+1802,cities,id_cities_label_Lw_w,Lwów,利沃夫,利沃夫,保留,独立复核 R_v130_geography,D006,对照英文地名与原译，音译或通用译名对应。,波兰语 Lwów 和无附加符式 Lwow 同地；地图1802、目标6028/6029/6759与8943/8965一致。,base/localization/eng/cities.yml,1015,1429
 1803,cities,id_cities_label_Lyngdal,Lyngdal,灵达尔,灵达尔,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1016,1430
 1804,cities,id_cities_label_Lyon,Lyon,里昂,里昂,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1017,1431
 1805,cities,id_cities_label_M_dot_Gladbach,M.Gladbach,门兴格拉德巴赫,门兴格拉德巴赫,保留,待独立复核,D006,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1018,1432
@@ -3928,7 +3928,7 @@ limited scope.
 2029,cities,id_cities_label_Ochamchire,Ochamchire,欧卡姆奇尔,欧卡姆奇尔,保留,待独立复核,D007,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1242,1656
 2030,cities,id_cities_label_Oddur,Oddur,奧杜尔,奥杜尔,改译,待独立复核,D007,原译含繁体字，改为简体。,,base/localization/eng/cities.yml,1243,1657
 2031,cities,id_cities_label_Odense,Odense,欧登塞,欧登塞,保留,待独立复核,D007,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1244,1658
-2032,cities,id_cities_label_Odessa,Odessa,敖德萨,敖德萨,保留,待独立复核,D007,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1245,1659
+2032,cities,id_cities_label_Odessa,Odessa,敖德萨,敖德萨,保留,独立复核 R_v130_geography,D007,对照英文地名与原译，音译或通用译名对应。,Odessa 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,1245,1659
 2033,cities,id_cities_label_Odorheiu_Secuiesc,Odorheiu Secuiesc,奥多尔黑尤-塞库耶斯克,奥多尔黑尤-塞库耶斯克,保留,待独立复核,D007,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1246,1660
 2034,cities,id_cities_label_Olbia,Olbia,奥尔比亚,奥尔比亚,保留,待独立复核,D007,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1247,1661
 2035,cities,id_cities_label_Oldenburg,Oldenburg,奥尔登堡,奥尔登堡,保留,待独立复核,D007,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1248,1662
@@ -4156,14 +4156,14 @@ limited scope.
 2257,cities,id_cities_label_Roslavl,Roslavl,罗斯拉夫,罗斯拉夫,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1470,1884
 2258,cities,id_cities_label_Rossosh,Rossosh,罗索什,罗索什,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1471,1885
 2259,cities,id_cities_label_Rostock,Rostock,罗斯托克,罗斯托克,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1472,1886
-2260,cities,id_cities_label_Rostov,Rostov,罗斯托夫,罗斯托夫,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1473,1887
+2260,cities,id_cities_label_Rostov,Rostov,罗斯托夫,罗斯托夫,保留,独立复核 R_v130_geography,D008,对照英文地名与原译，音译或通用译名对应。,Rostov 对照地图／目标／关卡键及历史说明 8983，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,1473,1887
 2261,cities,id_cities_label_Rotterdam,Rotterdam,鹿特丹,鹿特丹,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1474,1888
 2262,cities,id_cities_label_Rouen,Rouen,鲁昂,鲁昂,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1475,1889
 2263,cities,id_cities_label_Rovigo,Rovigo,罗维戈,罗维戈,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1476,1890
 2264,cities,id_cities_label_Rozdil_singlequote_na,Rozdil'na,拉兹杰利纳亚,拉兹杰利纳亚,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1477,1891
 2265,cities,id_cities_label_Ru_omberok,Ružomberok,鲁容贝罗克,鲁容贝罗克,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1478,1892
 2266,cities,id_cities_label_Rugozero,Rugozero,鲁戈泽罗,鲁戈泽罗,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1479,1893
-2267,cities,id_cities_label_Ruhr,Ruhr,鲁尔,鲁尔,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1480,1894
+2267,cities,id_cities_label_Ruhr,Ruhr,鲁尔,鲁尔,保留,独立复核 R_v130_geography,D008,对照英文地名与原译，音译或通用译名对应。,Ruhr 对照地图／目标／关卡键及历史说明 8927，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,1480,1894
 2268,cities,id_cities_label_Ruoholahti,Ruoholahti,罗霍拉赫蒂,罗霍拉赫蒂,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1481,1895
 2269,cities,id_cities_label_Ruse,Ruse,鲁塞,鲁塞,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1482,1896
 2270,cities,id_cities_label_Rutba,Rutba,鲁特拜,鲁特拜,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1483,1897
@@ -4233,7 +4233,7 @@ limited scope.
 2334,cities,id_cities_label_Setif,Setif,塞提夫,塞提夫,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1547,1961
 2335,cities,id_cities_label_Settate,Settate,塞塔特,塞塔特,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1548,1962
 2336,cities,id_cities_label_Setubal,Setubal,塞图巴尔,塞图巴尔,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1549,1963
-2337,cities,id_cities_label_Sevastopol,Sevastopol,塞瓦斯托波尔,塞瓦斯托波尔,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1550,1964
+2337,cities,id_cities_label_Sevastopol,Sevastopol,塞瓦斯托波尔,塞瓦斯托波尔,保留,独立复核 R_v130_geography,D008,对照英文地名与原译，音译或通用译名对应。,Sevastopol 对照地图／目标／关卡键及历史说明 8971，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,1550,1964
 2338,cities,id_cities_label_Severynivka,Severynivka,谢韦里尼夫卡,谢韦里尼夫卡,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1551,1965
 2339,cities,id_cities_label_Seville,Seville,塞维利亚,塞维利亚,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1552,1966
 2340,cities,id_cities_label_Sfaki_,Sfakiá,斯法基亚,斯法基亚,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1553,1967
@@ -4288,7 +4288,7 @@ limited scope.
 2389,cities,id_cities_label_Slobozia,Slobozia,斯洛博齐亚,斯洛博齐亚,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1602,2016
 2390,cities,id_cities_label_Slutsk,Slutsk,斯卢茨克,斯卢茨克,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1603,2017
 2391,cities,id_cities_label_Smederevo,Smederevo,斯梅代雷沃,斯梅代雷沃,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1604,2018
-2392,cities,id_cities_label_Smolensk,Smolensk,斯摩棱斯克,斯摩棱斯克,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1605,2019
+2392,cities,id_cities_label_Smolensk,Smolensk,斯摩棱斯克,斯摩棱斯克,保留,独立复核 R_v130_geography,D008,对照英文地名与原译，音译或通用译名对应。,Smolensk 对照地图／目标／关卡键及历史说明 8975，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,1605,2019
 2393,cities,id_cities_label_Sochi,Sochi,索契,索契,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1606,2020
 2394,cities,id_cities_label_Socna,Socna,索克纳,索克纳,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1607,2021
 2395,cities,id_cities_label_Sofia,Sofia,索非亚,索非亚,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1608,2022
@@ -4324,7 +4324,7 @@ limited scope.
 2425,cities,id_cities_label_St_minus_Malo,St-Malo,圣马洛,圣马洛,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1638,2052
 2426,cities,id_cities_label_St_minus_Nazaire,St-Nazaire,圣纳泽尔,圣纳泽尔,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1639,2053
 2427,cities,id_cities_label_St_minus_Tropez,St-Tropez,圣特罗佩,圣特罗佩,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1640,2054
-2428,cities,id_cities_label_Stalingrad,Stalingrad,斯大林格勒,斯大林格勒,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1641,2055
+2428,cities,id_cities_label_Stalingrad,Stalingrad,斯大林格勒,斯大林格勒,保留,独立复核 R_v130_geography,D008,对照英文地名与原译，音译或通用译名对应。,Stalingrad 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。,base/localization/eng/cities.yml,1641,2055
 2429,cities,id_cities_label_Stalino,Stalino,斯大林诺,斯大林诺,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1642,2056
 2430,cities,id_cities_label_Stalinogorsk,Stalinogorsk,斯大林诺戈尔斯克,斯大林诺戈尔斯克,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1643,2057
 2431,cities,id_cities_label_Stanis_aw_w,Stanisławów,斯坦尼斯瓦夫,斯坦尼斯瓦夫,保留,待独立复核,D008,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1644,2058
@@ -4579,7 +4579,7 @@ limited scope.
 2680,cities,id_cities_label_Weston,Weston,韦斯顿,韦斯顿,保留,待独立复核,D009,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1893,2307
 2681,cities,id_cities_label_Weymouth,Weymouth,韦茅斯,韦茅斯,保留,待独立复核,D009,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1894,2308
 2682,cities,id_cities_label_Weywertz,Weywertz,魏沃茨,魏沃茨,保留,待独立复核,D009,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1895,2309
-2683,cities,id_cities_label_Wien,Wien,维也纳,维也纳,保留,待独立复核,D009,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1896,2310
+2683,cities,id_cities_label_Wien,Wien,维也纳,维也纳,保留,独立复核 R_v130_geography,D009,对照英文地名与原译，音译或通用译名对应。,德语 Wien 与历史说明8919的 Vienna 同地，城市2683及目标6675一致。,base/localization/eng/cities.yml,1896,2310
 2684,cities,id_cities_label_Wiener_Neustadt,Wiener Neustadt,维也纳新城,维也纳新城,保留,待独立复核,D009,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1897,2311
 2685,cities,id_cities_label_Wiesbaden,Wiesbaden,威斯巴登,威斯巴登,保留,待独立复核,D009,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1898,2312
 2686,cities,id_cities_label_Wilhelmshaven,Wilhelmshaven,威廉港,威廉港,保留,待独立复核,D009,对照英文地名与原译，音译或通用译名对应。,,base/localization/eng/cities.yml,1899,2313
@@ -7421,7 +7421,7 @@ for a few more turns if you want to (optional).
 5462,objectives,id_objective_name_brief_Barvenkovo,Barvenkovo,巴尔文科沃,巴尔文科沃,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,102,5572
 5463,objectives,id_objective_name_brief_Basra,Basra,巴士拉,巴士拉,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,103,5573
 5464,objectives,id_objective_name_brief_Bastia,Bastia,巴斯蒂亚,巴斯蒂亚,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,104,5574
-5465,objectives,id_objective_name_brief_Bastogne,Bastogne,巴斯通,巴斯通,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,105,5575
+5465,objectives,id_objective_name_brief_Bastogne,Bastogne,巴斯通,巴斯通,保留,独立复核 R_v130_geography,D011,对照英文与原译，名称或目标含义对应。,Bastogne 对照地图／目标／关卡键及历史说明 8925，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,105,5575
 5466,objectives,id_objective_name_brief_Batumi,Batumi,巴统,巴统,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,106,5576
 5467,objectives,id_objective_name_brief_Bayeux,Bayeux,巴约,巴约,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,107,5577
 5468,objectives,id_objective_name_brief_Beda_Fomm,Beda Fomm,贝达佛姆,贝达佛姆,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,108,5578
@@ -7446,7 +7446,7 @@ for a few more turns if you want to (optional).
 5487,objectives,id_objective_name_brief_Berent_,Berentú,巴伦图,巴伦图,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,127,5597
 5488,objectives,id_objective_name_brief_Bergen,Bergen,卑尔根,卑尔根,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,128,5598
 5489,objectives,id_objective_name_brief_Berislav_Bridge,Berislav Bridge,柏利斯拉夫大桥,柏利斯拉夫大桥,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,129,5599
-5490,objectives,id_objective_name_brief_Berlin,Berlin,柏林,柏林,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,130,5600
+5490,objectives,id_objective_name_brief_Berlin,Berlin,柏林,柏林,保留,独立复核 R_v130_geography,D011,对照英文与原译，名称或目标含义对应。,Berlin 对照地图／目标／关卡键及历史说明 8937，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,130,5600
 5491,objectives,id_objective_name_brief_Bern,Bern,伯尔尼,伯尔尼,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,131,5601
 5492,objectives,id_objective_name_brief_Besan_on,Besançon,贝桑松,贝桑松,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,132,5602
 5493,objectives,id_objective_name_brief_Bia_ystok,Białystok,比亚韦斯托克,比亚韦斯托克,保留,待独立复核,D011,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,133,5603
@@ -7647,11 +7647,11 @@ for a few more turns if you want to (optional).
 5688,objectives,id_objective_name_brief_Dukla_pass,Dukla pass,杜克拉隘口,杜克拉隘口,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,328,5798
 5689,objectives,id_objective_name_brief_Duna_jv_ros,Dunaújváros,多瑙新城,多瑙新城,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,329,5799
 5690,objectives,id_objective_name_brief_Dunaf_ldv_r,Dunaföldvár,多瑙城堡,多瑙弗尔德堡,改译,独立复核 R_names,D012,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,330,5800
-5691,objectives,id_objective_name_brief_Dunkerque,Dunkerque,敦刻尔克,敦刻尔克,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,331,5801
+5691,objectives,id_objective_name_brief_Dunkerque,Dunkerque,敦刻尔克,敦刻尔克,保留,独立复核 R_v130_geography,D012,对照英文与原译，名称或目标含义对应。,法语 Dunkerque 和英语 Dunkirk 同地；地图1267、目标5691、关卡7191和8949一致。,base/localization/eng/objectives.yml,331,5801
 5692,objectives,id_objective_name_brief_Dutch_Capitulation,Dutch Capitulation,荷兰投降,荷兰投降,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,332,5802
 5693,objectives,id_objective_name_brief_Eagle_singlequote_s_Nest,Eagle's Nest,鹰巢,鹰巢,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,333,5803
 5694,objectives,id_objective_name_brief_Eastern_Perimeter,Eastern Perimeter,东部边界,东部边界,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,334,5804
-5695,objectives,id_objective_name_brief_Eben_Emael,Eben Emael,埃本埃马尔,埃本埃马尔,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,335,5805
+5695,objectives,id_objective_name_brief_Eben_Emael,Eben Emael,埃本埃马尔,埃本埃马尔,保留,独立复核 R_v130_geography,D012,对照英文与原译，名称或目标含义对应。,Eben Emael 对照地图／目标／关卡键及历史说明 8947，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,335,5805
 5696,objectives,id_objective_name_brief_Echternach,Echternach,埃希特纳赫,埃希特纳赫,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,336,5806
 5697,objectives,id_objective_name_brief_Eindhoven,Eindhoven,埃因霍温,埃因霍温,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,337,5807
 5698,objectives,id_objective_name_brief_El_Adem,El Adem,阿德姆,阿德姆,保留,待独立复核,D012,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,338,5808
@@ -7866,8 +7866,8 @@ for a few more turns if you want to (optional).
 5907,objectives,id_objective_name_brief_Kidney_Ridge,Kidney Ridge,基德尼山岭,基德尼山岭,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,547,6017
 5908,objectives,id_objective_name_brief_Kiel,Kiel,基尔,基尔,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,548,6018
 5909,objectives,id_objective_name_brief_Kielce,Kielce,凯尔采,凯尔采,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,549,6019
-5910,objectives,id_objective_name_brief_Kiev,Kiev,基辅,基辅,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,550,6020
-5911,objectives,id_objective_name_brief_Kiev_Crossing,Kiev Crossing,基辅渡口,基辅渡口,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,551,6021
+5910,objectives,id_objective_name_brief_Kiev,Kiev,基辅,基辅,保留,独立复核 R_v130_geography,D013,对照英文与原译，名称或目标含义对应。,Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,550,6020
+5911,objectives,id_objective_name_brief_Kiev_Crossing,Kiev Crossing,基辅渡口,基辅渡口,保留,独立复核 R_v130_geography,D013,对照英文与原译，名称或目标含义对应。,Kiev Crossing 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,551,6021
 5912,objectives,id_objective_name_brief_Kingisepp,Kingisepp,金吉谢普,金吉谢普,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,552,6022
 5913,objectives,id_objective_name_brief_Kirishi,Kirishi,基里希,基里希,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,553,6023
 5914,objectives,id_objective_name_brief_Kirkuk,Kirkuk,基尔库克,基尔库克,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,554,6024
@@ -7940,7 +7940,7 @@ for a few more turns if you want to (optional).
 5981,objectives,id_objective_name_brief_Leeds,Leeds,利兹,利兹,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,621,6091
 5982,objectives,id_objective_name_brief_Leesville,Leesville,利斯维尔,利斯维尔,保留,独立复核 R_tut_goals,D013,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,按本机关卡 objectives.yml 中 name_brief 与教程目标名称核对。,base/localization/eng/objectives.yml,622,6092
 5983,objectives,id_objective_name_brief_Leipzig,Leipzig,莱比锡,莱比锡,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,623,6093
-5984,objectives,id_objective_name_brief_Leningrad,Leningrad,列宁格勒,列宁格勒,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,624,6094
+5984,objectives,id_objective_name_brief_Leningrad,Leningrad,列宁格勒,列宁格勒,保留,独立复核 R_v130_geography,D013,对照英文与原译，名称或目标含义对应。,Leningrad 对照地图／目标／关卡键及历史说明 8981，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,624,6094
 5985,objectives,id_objective_name_brief_Lepel,Lepel,列佩利,列佩利,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,625,6095
 5986,objectives,id_objective_name_brief_Lepetikha,Lepetikha,莱佩蒂哈,莱佩蒂哈,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,626,6096
 5987,objectives,id_objective_name_brief_Leros_Airfield,Leros Airfield,莱罗斯岛机场,莱罗斯岛机场,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,627,6097
@@ -7984,8 +7984,8 @@ for a few more turns if you want to (optional).
 6025,objectives,id_objective_name_brief_Luqa_Airfield,Luqa Airfield,卢加机场,卢加机场,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,665,6137
 6026,objectives,id_objective_name_brief_Luxembourg,Luxembourg,卢森堡,卢森堡,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,666,6138
 6027,objectives,id_objective_name_brief_Luzern,Luzern,卢塞恩,卢塞恩,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,667,6139
-6028,objectives,id_objective_name_brief_Lw_w,Lwów,利沃夫,利沃夫,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,668,6140
-6029,objectives,id_objective_name_brief_Lwow,Lwow,利沃夫,利沃夫,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,669,6141
+6028,objectives,id_objective_name_brief_Lw_w,Lwów,利沃夫,利沃夫,保留,独立复核 R_v130_geography,D013,对照英文与原译，名称或目标含义对应。,波兰语 Lwów 和无附加符式 Lwow 同地；地图1802、目标6028/6029/6759与8943/8965一致。,base/localization/eng/objectives.yml,668,6140
+6029,objectives,id_objective_name_brief_Lwow,Lwow,利沃夫,利沃夫,保留,独立复核 R_v130_geography,D013,对照英文与原译，名称或目标含义对应。,波兰语 Lwów 和无附加符式 Lwow 同地；地图1802、目标6028/6029/6759与8943/8965一致。,base/localization/eng/objectives.yml,669,6141
 6030,objectives,id_objective_name_brief_Lyon,Lyon,里昂,里昂,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,670,6142
 6031,objectives,id_objective_name_brief_Lysyanka,Lysyanka,雷相卡,利相卡,改译,独立复核 R_names,D013,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,671,6143
 6032,objectives,id_objective_name_brief_Lyuban,Lyuban,柳班,柳班,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,672,6144
@@ -8064,8 +8064,8 @@ for a few more turns if you want to (optional).
 6105,objectives,id_objective_name_brief_Miskolc,Miskolc,米什科尔茨,米什科尔茨,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,745,6217
 6106,objectives,id_objective_name_brief_Misurata,Misurata,米苏拉塔,米苏拉塔,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,746,6218
 6107,objectives,id_objective_name_brief_Miteiriya_Ridge,Miteiriya Ridge,米特里亚山岭,米特里亚山岭,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,747,6219
-6108,objectives,id_objective_name_brief_Mius_Liman,Mius Liman,米乌斯河河口,米乌斯河河口,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,748,6220
-6109,objectives,id_objective_name_brief_Modlin,Modlin,莫德林,莫德林,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,749,6221
+6108,objectives,id_objective_name_brief_Mius_Liman,Mius Liman,米乌斯河河口,米乌斯河口,改译,独立复核 R_v130_geography,D013,Mius Liman 为米乌斯河口，brief/full 对照6108/6762，省去重复河字。,Mius Liman 为米乌斯河口，brief/full 对照6108/6762，省去重复河字。,base/localization/eng/objectives.yml,748,6220
+6109,objectives,id_objective_name_brief_Modlin,Modlin,莫德林,莫德林,保留,独立复核 R_v130_geography,D013,对照英文与原译，名称或目标含义对应。,Modlin 对照地图／目标／关卡键及历史说明 8941，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,749,6221
 6110,objectives,id_objective_name_brief_Mogadishu,Mogadishu,摩加迪沙,摩加迪沙,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,750,6222
 6111,objectives,id_objective_name_brief_Mogilev,Mogilev,莫吉廖夫,莫吉廖夫,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,751,6223
 6112,objectives,id_objective_name_brief_Mogilev_minus_Podolskiy,Mogilev-Podolskiy,莫吉廖夫-波杜尔斯基,莫吉廖夫-波杜尔斯基,保留,待独立复核,D013,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,752,6224
@@ -8145,7 +8145,7 @@ for a few more turns if you want to (optional).
 6186,objectives,id_objective_name_brief_Novy_Oskol,Novy Oskol,新奥斯科尔,新奥斯科尔,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,826,6298
 6187,objectives,id_objective_name_brief_Oberhausen,Oberhausen,奥伯豪森,奥伯豪森,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,827,6299
 6188,objectives,id_objective_name_brief_Oboyan,Oboyan,奥博扬,奥博扬,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,828,6300
-6189,objectives,id_objective_name_brief_Odessa,Odessa,敖德萨,敖德萨,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,829,6301
+6189,objectives,id_objective_name_brief_Odessa,Odessa,敖德萨,敖德萨,保留,独立复核 R_v130_geography,D014,对照英文与原译，名称或目标含义对应。,Odessa 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,829,6301
 6190,objectives,id_objective_name_brief_Odessa_centre,Odessa centre,敖德萨中心,敖德萨中心,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,830,6302
 6191,objectives,id_objective_name_brief_Oisul,Oisul,奥伊苏尔,奥伊苏尔,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,831,6303
 6192,objectives,id_objective_name_brief_Ojt_zi_Pass,Ojtózi Pass,奥伊图兹隘口,奥伊图兹隘口,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,832,6304
@@ -8316,12 +8316,12 @@ for a few more turns if you want to (optional).
 6357,objectives,id_objective_name_brief_Road_to_Alexandria,Road to Alexandria,通往亚历山大港之路,通往亚历山大港之路,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,997,6469
 6358,objectives,id_objective_name_brief_Road_to_Bergen,Road to Bergen,通往卑尔根之路,通往卑尔根之路,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,998,6470
 6359,objectives,id_objective_name_brief_Road_to_Egypt,Road to Egypt,通往埃及之路,通往埃及之路,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,999,6471
-6360,objectives,id_objective_name_brief_Road_to_Kiev,Road to Kiev,通往基辅之路,通往基辅之路,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1000,6472
+6360,objectives,id_objective_name_brief_Road_to_Kiev,Road to Kiev,通往基辅之路,通往基辅之路,保留,独立复核 R_v130_geography,D014,对照英文与原译，名称或目标含义对应。,Road to Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,1000,6472
 6361,objectives,id_objective_name_brief_Rochefort,Rochefort,罗什福尔,罗什福尔,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1001,6473
 6362,objectives,id_objective_name_brief_Rocherat_minus_Krinkelt,Rocherat-Krinkelt,罗谢拉特-克林克尔特,罗谢拉特-克林克尔特,保留,待独立复核,D014,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1002,6474
 6363,objectives,id_objective_name_brief_Rodez,Rodez,罗德兹,罗德兹,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1003,6475
-6364,objectives,id_objective_name_brief_Roer_Dams,Roer Dams,鲁尔河大坝,鲁尔河大坝,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1004,6476
-6365,objectives,id_objective_name_brief_Roer_River,Roer River,鲁尔河,鲁尔河,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1005,6477
+6364,objectives,id_objective_name_brief_Roer_Dams,Roer Dams,鲁尔河大坝,罗尔河大坝,改译,独立复核 R_v130_geography,D015,Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,base/localization/eng/objectives.yml,1004,6476
+6365,objectives,id_objective_name_brief_Roer_River,Roer River,鲁尔河,罗尔河,改译,独立复核 R_v130_geography,D015,Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,base/localization/eng/objectives.yml,1005,6477
 6366,objectives,id_objective_name_brief_Rome,Rome,罗马,罗马,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1006,6478
 6367,objectives,id_objective_name_brief_Ropsha,Ropsha,罗普沙,罗普沙,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1007,6479
 6368,objectives,id_objective_name_brief_Roquebrune,Roquebrune,罗克布吕讷,罗克布吕讷,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1008,6480
@@ -8329,7 +8329,7 @@ for a few more turns if you want to (optional).
 6370,objectives,id_objective_name_brief_Roslavl_Bridgehead,Roslavl Bridgehead,罗斯拉夫桥头堡,罗斯拉夫桥头堡,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1010,6482
 6371,objectives,id_objective_name_brief_Rossosh,Rossosh,罗索什,罗索什,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1011,6483
 6372,objectives,id_objective_name_brief_Rostock,Rostock,罗斯托克,罗斯托克,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1012,6484
-6373,objectives,id_objective_name_brief_Rostov,Rostov,罗斯托夫,罗斯托夫,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1013,6485
+6373,objectives,id_objective_name_brief_Rostov,Rostov,罗斯托夫,罗斯托夫,保留,独立复核 R_v130_geography,D015,对照英文与原译，名称或目标含义对应。,Rostov 对照地图／目标／关卡键及历史说明 8983，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,1013,6485
 6374,objectives,id_objective_name_brief_Rotterdam,Rotterdam,鹿特丹,鹿特丹,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1014,6486
 6375,objectives,id_objective_name_brief_Rouen,Rouen,鲁昂,鲁昂,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1015,6487
 6376,objectives,id_objective_name_brief_Rout_1st_Panzer_Army,Rout 1st Panzer Army,击溃第1装甲集团军,击溃第1装甲集团军,保留,独立复核 R_M32,D015,对照英文与原译，名称或目标含义对应。,击溃第1装甲集团军与全称一致。,base/localization/eng/objectives.yml,1016,6488
@@ -8340,7 +8340,7 @@ for a few more turns if you want to (optional).
 6381,objectives,id_objective_name_brief_Rout_the_Invasion_Force,Rout the Invasion Force,击溃入侵部队,击溃入侵部队,保留,独立复核 R_M32,D015,对照英文与原译，名称或目标含义对应。,击溃入侵部队对应标题。,base/localization/eng/objectives.yml,1021,6493
 6382,objectives,id_objective_name_brief_Route_6,Route 6,6号公路,6号公路,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1022,6494
 6383,objectives,id_objective_name_brief_Route_76,Route 76,76号公路,76号公路,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1023,6495
-6384,objectives,id_objective_name_brief_Ruhr,Ruhr,鲁尔,鲁尔,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1024,6496
+6384,objectives,id_objective_name_brief_Ruhr,Ruhr,鲁尔,鲁尔,保留,独立复核 R_v130_geography,D015,对照英文与原译，名称或目标含义对应。,Ruhr 对照地图／目标／关卡键及历史说明 8927，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,1024,6496
 6385,objectives,id_objective_name_brief_Ruse,Ruse,鲁塞,鲁塞,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1025,6497
 6386,objectives,id_objective_name_brief_Rush_to_Ploesti,Rush to Ploesti,赶往普洛耶什蒂,赶往普洛耶什蒂,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1026,6498
 6387,objectives,id_objective_name_brief_Ruweisat_Ridge,Ruweisat Ridge,鲁韦萨特山岭,鲁韦萨特山岭,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1027,6499
@@ -8389,7 +8389,7 @@ for a few more turns if you want to (optional).
 6430,objectives,id_objective_name_brief_Sens,Sens,桑斯,桑斯,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1070,6542
 6431,objectives,id_objective_name_brief_Serafimovich,Serafimovich,塞拉菲莫维奇,塞拉菲莫维奇,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1071,6543
 6432,objectives,id_objective_name_brief_Servia_Pass,Servia Pass,塞尔维亚关口,塞尔维亚关口,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1072,6544
-6433,objectives,id_objective_name_brief_Sevastopol,Sevastopol,塞瓦斯托波尔,塞瓦斯托波尔,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1073,6545
+6433,objectives,id_objective_name_brief_Sevastopol,Sevastopol,塞瓦斯托波尔,塞瓦斯托波尔,保留,独立复核 R_v130_geography,D015,对照英文与原译，名称或目标含义对应。,Sevastopol 对照地图／目标／关卡键及历史说明 8971，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,1073,6545
 6434,objectives,id_objective_name_brief_Severynivka,Severynivka,谢韦里尼夫卡,谢韦里尼夫卡,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1074,6546
 6435,objectives,id_objective_name_brief_Sevsk,Sevsk,谢夫斯克,谢夫斯克,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1075,6547
 6436,objectives,id_objective_name_brief_Sfaki_,Sfakiá,斯法基亚,斯法基亚,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1076,6548
@@ -8422,7 +8422,7 @@ for a few more turns if you want to (optional).
 6463,objectives,id_objective_name_brief_Slavyansk,Slavyansk,斯拉维扬斯克,斯拉维扬斯克,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1103,6575
 6464,objectives,id_objective_name_brief_Sliema,Sliema,斯利马,斯利马,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1104,6576
 6465,objectives,id_objective_name_brief_Smela,Smela,斯梅拉,斯梅拉,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1105,6577
-6466,objectives,id_objective_name_brief_Smolensk,Smolensk,斯摩棱斯克,斯摩棱斯克,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1106,6578
+6466,objectives,id_objective_name_brief_Smolensk,Smolensk,斯摩棱斯克,斯摩棱斯克,保留,独立复核 R_v130_geography,D015,对照英文与原译，名称或目标含义对应。,Smolensk 对照地图／目标／关卡键及历史说明 8975，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,1106,6578
 6467,objectives,id_objective_name_brief_Sochi,Sochi,索契,索契,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1107,6579
 6468,objectives,id_objective_name_brief_Socna,Socna,索克纳,索克纳,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1108,6580
 6469,objectives,id_objective_name_brief_Sofia,Sofia,索非亚,索非亚,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1109,6581
@@ -8451,7 +8451,7 @@ for a few more turns if you want to (optional).
 6492,objectives,id_objective_name_brief_St_dot__Vith,St. Vith,圣维特,圣维特,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1132,6604
 6493,objectives,id_objective_name_brief_St_minus_Nazaire,St-Nazaire,圣纳泽尔,圣纳泽尔,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1133,6605
 6494,objectives,id_objective_name_brief_St_minus_Vith,St-Vith,圣维特,圣维特,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1134,6606
-6495,objectives,id_objective_name_brief_Stalingrad,Stalingrad,斯大林格勒,斯大林格勒,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1135,6607
+6495,objectives,id_objective_name_brief_Stalingrad,Stalingrad,斯大林格勒,斯大林格勒,保留,独立复核 R_v130_geography,D015,对照英文与原译，名称或目标含义对应。,Stalingrad 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,1135,6607
 6496,objectives,id_objective_name_brief_Stalino,Stalino,斯大林诺,斯大林诺,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1136,6608
 6497,objectives,id_objective_name_brief_Stalinogorsk,Stalinogorsk,斯大林诺戈尔斯克,斯大林诺戈尔斯克,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1137,6609
 6498,objectives,id_objective_name_brief_Stanislaw_w,Stanislawów,斯坦尼斯瓦沃夫,斯坦尼斯瓦沃夫,保留,独立复核 R_names,D015,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/objectives.yml,1138,6610
@@ -8534,7 +8534,7 @@ for a few more turns if you want to (optional).
 6575,objectives,id_objective_name_brief_Tiraspol,Tiraspol,蒂拉斯波尔,蒂拉斯波尔,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1215,6687
 6576,objectives,id_objective_name_brief_Tisza_Bridgehead,Tisza Bridgehead,蒂萨河桥头堡,蒂萨河桥头堡,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1216,6688
 6577,objectives,id_objective_name_brief_To_Kursk,To Kursk,前往库尔斯克,前往库尔斯克,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1217,6689
-6578,objectives,id_objective_name_brief_To_Leningrad,To Leningrad,前往列宁格勒,前往列宁格勒,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1218,6690
+6578,objectives,id_objective_name_brief_To_Leningrad,To Leningrad,前往列宁格勒,前往列宁格勒,保留,独立复核 R_v130_geography,D015,对照英文与原译，名称或目标含义对应。,To Leningrad 对照地图／目标／关卡键及历史说明 8981，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,1218,6690
 6579,objectives,id_objective_name_brief_To_Mogilev,To Mogilev,前往莫吉廖夫,前往莫吉廖夫,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1219,6691
 6580,objectives,id_objective_name_brief_To_Skopje,To Skopje,到斯科普里,到斯科普里,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1220,6692
 6581,objectives,id_objective_name_brief_Tobruk,Tobruk,托布鲁克,托布鲁克,保留,待独立复核,D015,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1221,6693
@@ -8631,7 +8631,7 @@ for a few more turns if you want to (optional).
 6672,objectives,id_objective_name_brief_Wesel_Crossing,Wesel Crossing,韦瑟尔渡口,韦瑟尔渡口,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1312,6784
 6673,objectives,id_objective_name_brief_West_meets_East,West meets East,东西方会师,东西方会师,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1313,6785
 6674,objectives,id_objective_name_brief_Western_Perimeter,Western Perimeter,西部边界,西部边界,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1314,6786
-6675,objectives,id_objective_name_brief_Wien,Wien,维也纳,维也纳,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1315,6787
+6675,objectives,id_objective_name_brief_Wien,Wien,维也纳,维也纳,保留,独立复核 R_v130_geography,D016,对照英文与原译，名称或目标含义对应。,德语 Wien 与历史说明8919的 Vienna 同地，城市2683及目标6675一致。,base/localization/eng/objectives.yml,1315,6787
 6676,objectives,id_objective_name_brief_Wilder_singlequote_s_Gap,Wilder's Gap,怀尔德峡谷,怀尔德峡谷,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1316,6788
 6677,objectives,id_objective_name_brief_Wilhelmshafen,Wilhelmshafen,威廉港,威廉港,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1317,6789
 6678,objectives,id_objective_name_brief_Wiltz,Wiltz,维尔茨,维尔茨,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1318,6790
@@ -8715,17 +8715,17 @@ for a few more turns if you want to (optional).
 6756,objectives,id_objective_name_full_Link_up_with_minor_landing_forces,Link up with minor landing forces,与登陆力量取得联系,与小股登陆部队会合,改译,独立复核 R_M33,D016,补出 minor 并译出 link up。,与小股登陆部队会合准确表达接合目标。,base/localization/eng/objectives.yml,1399,6868
 6757,objectives,id_objective_name_full_Lisichansk,Lisichansk,利西昌斯克,利西昌斯克,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1401,6869
 6758,objectives,id_objective_name_full_Luzern,Luzern,卢塞恩,卢塞恩,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1402,6870
-6759,objectives,id_objective_name_full_Lwow,Lwow,利沃夫,利沃夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1403,6871
+6759,objectives,id_objective_name_full_Lwow,Lwow,利沃夫,利沃夫,保留,独立复核 R_v130_geography,D016,对照英文与原译，名称或目标含义对应。,波兰语 Lwów 和无附加符式 Lwow 同地；地图1802、目标6028/6029/6759与8943/8965一致。,base/localization/eng/objectives.yml,1403,6871
 6760,objectives,id_objective_name_full_Mariupol,Mariupol,马里乌波尔,马里乌波尔,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1404,6872
 6761,objectives,id_objective_name_full_Melitopol_Approaches,Melitopol Approaches,梅利托波尔路线,梅利托波尔路线,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1405,6873
-6762,objectives,id_objective_name_full_Mius_Liman,Mius Liman,米乌斯河河口,米乌斯河河口,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1406,6874
+6762,objectives,id_objective_name_full_Mius_Liman,Mius Liman,米乌斯河河口,米乌斯河口,改译,独立复核 R_v130_geography,D016,Mius Liman 为米乌斯河口，brief/full 对照6108/6762，省去重复河字。,Mius Liman 为米乌斯河口，brief/full 对照6108/6762，省去重复河字。,base/localization/eng/objectives.yml,1406,6874
 6763,objectives,id_objective_name_full_Mogilev,Mogilev,莫吉廖夫,莫吉廖夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1407,6875
 6764,objectives,id_objective_name_full_Mogilev_minus_Podolskiy,Mogilev-Podolskiy,莫吉廖夫-波杜尔斯基,莫吉廖夫-波杜尔斯基,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1408,6876
 6765,objectives,id_objective_name_full_Mtsensk,Mtsensk,姆岑斯克,姆岑斯克,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1409,6877
 6766,objectives,id_objective_name_full_NULL,NULL_STR,NULL_STR,NULL_STR,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1410,6878
 6767,objectives,id_objective_name_full_NULL_underscore_STR,NULL_STR,NULL_STR,NULL_STR,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1411,6879
 6768,objectives,id_objective_name_full_Nikolayev,Nikolayev,尼古拉耶夫,尼古拉耶夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1412,6880
-6769,objectives,id_objective_name_full_Odessa,Odessa,敖德萨,敖德萨,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1413,6881
+6769,objectives,id_objective_name_full_Odessa,Odessa,敖德萨,敖德萨,保留,独立复核 R_v130_geography,D016,对照英文与原译，名称或目标含义对应。,Odessa 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,1413,6881
 6770,objectives,id_objective_name_full_Orel,Orel,奥廖尔,奥廖尔,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1414,6882
 6771,objectives,id_objective_name_full_P_rnu,Pärnu,派尔努,派尔努,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1415,6883
 6772,objectives,id_objective_name_full_Palanga,Palanga,帕兰加,帕兰加,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1416,6884
@@ -8751,7 +8751,7 @@ for a few more turns if you want to (optional).
 6792,objectives,id_objective_name_full_Rheine,Rheine,赖讷,赖讷,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1436,6904
 6793,objectives,id_objective_name_full_Riga,Riga,里加,里加,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1437,6905
 6794,objectives,id_objective_name_full_Rimini,Rimini,里米尼,里米尼,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1438,6906
-6795,objectives,id_objective_name_full_Road_to_Kiev,Road to Kiev,通往基辅之路,通往基辅之路,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1439,6907
+6795,objectives,id_objective_name_full_Road_to_Kiev,Road to Kiev,通往基辅之路,通往基辅之路,保留,独立复核 R_v130_geography,D016,对照英文与原译，名称或目标含义对应。,Road to Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,1439,6907
 6796,objectives,id_objective_name_full_Rome_minus_Pescara_Road,Rome-Pescara Road,罗马——佩斯卡拉公路,罗马——佩斯卡拉公路,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1440,6908
 6797,objectives,id_objective_name_full_Roslavl_Bridgehead,Roslavl Bridgehead,罗斯拉夫桥头堡,罗斯拉夫桥头堡,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1441,6909
 6798,objectives,id_objective_name_full_Rout_1st_Panzer_Army,Rout 1st Panzer Army,击溃第1装甲集团军,击溃第1装甲集团军,保留,独立复核 R_M32,D016,对照英文与原译，名称或目标含义对应。,与简名统一第1装甲集团军。,base/localization/eng/objectives.yml,1442,6910
@@ -8761,7 +8761,7 @@ for a few more turns if you want to (optional).
 6802,objectives,id_objective_name_full_Saur_minus_Mogila,Saur-Mogila,索尔-莫吉拉,索尔-莫吉拉,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1446,6914
 6803,objectives,id_objective_name_full_Secure_left_flank,Secure left flank,保护左翼,保护左翼,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,保护左翼表达确保左翼安全。,base/localization/eng/objectives.yml,1447,6915
 6804,objectives,id_objective_name_full_Secure_right_flank,Secure right flank,保护右翼,保护右翼,保留,独立复核 R_M33,D016,对照英文与原译，名称或目标含义对应。,保护右翼表达确保右翼安全。,base/localization/eng/objectives.yml,1448,6916
-6805,objectives,id_objective_name_full_Smolensk,Smolensk,斯摩棱斯克,斯摩棱斯克,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1449,6917
+6805,objectives,id_objective_name_full_Smolensk,Smolensk,斯摩棱斯克,斯摩棱斯克,保留,独立复核 R_v130_geography,D016,对照英文与原译，名称或目标含义对应。,Smolensk 对照地图／目标／关卡键及历史说明 8975，保持地名及方向、渡口或行动含义。,base/localization/eng/objectives.yml,1449,6917
 6806,objectives,id_objective_name_full_Stalino,Stalino,斯大林诺,斯大林诺,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1450,6918
 6807,objectives,id_objective_name_full_Starokonstantinov,Starokonstantinov,旧康斯坦丁诺夫,旧康斯坦丁诺夫,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1451,6919
 6808,objectives,id_objective_name_full_Strasbourg,Strasbourg,斯特拉斯堡,斯特拉斯堡,保留,待独立复核,D016,对照英文与原译，名称或目标含义对应。,,base/localization/eng/objectives.yml,1452,6920
@@ -9113,7 +9113,7 @@ can reset the conference (undo) in order to find prestige for upgrades.
 7126,scenario_data,id_scenario_name_s_4th_kharkov_c_zitadelle_p_base,4th Kharkov,第4次哈尔科夫战役,第4次哈尔科夫战役,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,289,7226
 7127,scenario_data,id_scenario_name_s_4th_monte_cassino_c_west_p_base,4th Cassino,第4次卡西诺战役,第4次卡西诺战役,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,290,7227
 7128,scenario_data,id_scenario_name_s_advance_on_antwerp_c_west_p_base,Advance to Antwerp,进军安特卫普,进军安特卫普,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,291,7228
-7129,scenario_data,id_scenario_name_s_advance_on_the_ruhr_c_west_p_base,Push to the Ruhr,进军鲁尔,进军鲁尔,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,292,7229
+7129,scenario_data,id_scenario_name_s_advance_on_the_ruhr_c_west_p_base,Push to the Ruhr,进军鲁尔,进军鲁尔,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Push to the Ruhr 对照地图／目标／关卡键及历史说明 8927，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,292,7229
 7130,scenario_data,id_scenario_name_s_aida_c_fox_p_base,Unternehmen Aïda,阿伊达行动,阿伊达行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,293,7230
 7131,scenario_data,id_scenario_name_s_alam_el_halfa_c_fox_p_base,Alam el Halfa,阿拉姆哈勒法,阿拉姆哈勒法,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,294,7231
 7132,scenario_data,id_scenario_name_s_alsace_lorraine_c_west_p_base,Saar-Vosges Offensive,萨尔河谷-孚日山脉进攻战,萨尔河谷-孚日山脉进攻战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,295,7232
@@ -9126,7 +9126,7 @@ can reset the conference (undo) in order to find prestige for upgrades.
 7139,scenario_data,id_scenario_name_s_balaton_c_berlin_p_base,Balaton,巴拉顿湖战役,巴拉顿湖战役,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,302,7239
 7140,scenario_data,id_scenario_name_s_banat_crisis_c_balaton_p_base,Bánát Crisis,巴纳特危机,巴纳特危机,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,303,7240
 7141,scenario_data,id_scenario_name_s_barvenkovo_offensive_c_moscow_p_base,Barvenkovo Offensive,巴尔文科沃进攻战,巴尔文科沃进攻战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,304,7241
-7142,scenario_data,id_scenario_name_s_bastogne_c_ardennes_p_base,Bastogne,巴斯通,巴斯通,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,305,7242
+7142,scenario_data,id_scenario_name_s_bastogne_c_ardennes_p_base,Bastogne,巴斯通,巴斯通,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Bastogne 对照地图／目标／关卡键及历史说明 8925，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,305,7242
 7143,scenario_data,id_scenario_name_s_battle_for_bavaria_c_west_p_base,Battle for Bavaria,巴伐利亚州之战,巴伐利亚州之战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,306,7243
 7144,scenario_data,id_scenario_name_s_battle_for_hungary_c_balaton_p_base,Battle for Hungary,匈牙利之战,匈牙利之战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,307,7244
 7145,scenario_data,id_scenario_name_s_battle_for_london_c_blitzkrieg_p_base,Battle of Britain,不列颠之战,不列颠之战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,308,7245
@@ -9136,7 +9136,7 @@ can reset the conference (undo) in order to find prestige for upgrades.
 7149,scenario_data,id_scenario_name_s_batumi_c_stalingrad_p_base,Batumi,巴统,巴统,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,312,7249
 7150,scenario_data,id_scenario_name_s_belfort_gap_c_west_p_base,Belfort Gap,贝尔福隘口,贝尔福隘口,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,313,7250
 7151,scenario_data,id_scenario_name_s_belomorsk_c_zitadelle_p_base,Belomorsk,白海城,白海城,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,314,7251
-7152,scenario_data,id_scenario_name_s_berlin_c_berlin_p_base,Berlin,柏林,柏林,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,315,7252
+7152,scenario_data,id_scenario_name_s_berlin_c_berlin_p_base,Berlin,柏林,柏林,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Berlin 对照地图／目标／关卡键及历史说明 8937，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,315,7252
 7153,scenario_data,id_scenario_name_s_berlinaxis_c_ardennes_p_base,Last Stand in Berlin,柏林最后抵抗,柏林最后抵抗,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,316,7253
 7154,scenario_data,id_scenario_name_s_bobruisk_gap_c_zitadelle_p_base,Bobruisk Gap,博布鲁伊斯克缺口之战,博布鲁伊斯克缺口之战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,317,7254
 7155,scenario_data,id_scenario_name_s_bocage_c_west_p_base,Battle of the Bocage,波卡基之战,树篱区之战,改译,独立复核 R_names,D018,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/scenario_data.yml,318,7255
@@ -9168,16 +9168,16 @@ can reset the conference (undo) in order to find prestige for upgrades.
 7181,scenario_data,id_scenario_name_s_disaster_in_cyrenaica_c_desert_p_base,Disaster in Cyrenaica,昔兰尼加的灾难,昔兰尼加的灾难,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,344,7281
 7182,scenario_data,id_scenario_name_s_disaster_on_the_don_c_stalingrad_p_base,Disaster on the Don,顿河大劫,顿河大劫,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,345,7282
 7183,scenario_data,id_scenario_name_s_disaster_on_the_volga_c_stalingrad_p_base,Disaster on the Volga,伏尔加河大劫,伏尔加河大劫,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,346,7283
-7184,scenario_data,id_scenario_name_s_dnieper_c_don_p_base,Dnieper,第聂伯河,第聂伯河,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,347,7284
-7185,scenario_data,id_scenario_name_s_dnieper_c_kursk_p_base,Rush for the Dnieper,第聂伯河,奔向第聂伯河,改译,待独立复核,D018,补出 Rush for。,,base/localization/eng/scenario_data.yml,348,7285
-7186,scenario_data,id_scenario_name_s_dnieper_crossings_c_barbarossa_p_base,Dnieper Crossings,第聂伯河渡口,第聂伯河渡口,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,349,7286
+7184,scenario_data,id_scenario_name_s_dnieper_c_don_p_base,Dnieper,第聂伯河,第聂伯河,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Dnieper 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,347,7284
+7185,scenario_data,id_scenario_name_s_dnieper_c_kursk_p_base,Rush for the Dnieper,第聂伯河,奔向第聂伯河,改译,独立复核 R_v130_geography,D018,补出 Rush for。,Rush for the Dnieper 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,348,7285
+7186,scenario_data,id_scenario_name_s_dnieper_crossings_c_barbarossa_p_base,Dnieper Crossings,第聂伯河渡口,第聂伯河渡口,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Dnieper Crossings 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,349,7286
 7187,scenario_data,id_scenario_name_s_donbas_c_barbarossa_p_base,Donbas Blitz,顿巴斯闪电战,顿巴斯闪电战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,350,7287
 7188,scenario_data,id_scenario_name_s_donbass43_c_kursk_p_base,Donbass,顿巴斯,顿巴斯,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,351,7288
 7189,scenario_data,id_scenario_name_s_dragoon_c_west_p_base,Dragoon,龙骑兵,龙骑兵,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,352,7289
 7190,scenario_data,id_scenario_name_s_drive_to_the_baltic_c_west_p_base,Operation Stapler,订书机行动,订书机行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,353,7290
-7191,scenario_data,id_scenario_name_s_dunkerque_c_blitzkrieg_p_base,Dunkirk,敦刻尔克,敦刻尔克,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,354,7291
+7191,scenario_data,id_scenario_name_s_dunkerque_c_blitzkrieg_p_base,Dunkirk,敦刻尔克,敦刻尔克,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,法语 Dunkerque 和英语 Dunkirk 同地；地图1267、目标5691、关卡7191和8949一致。,base/localization/eng/scenario_data.yml,354,7291
 7192,scenario_data,id_scenario_name_s_dvina_demyansk_c_barbarossa_p_base,Dvina - Demyansk,道加瓦河 - 德米扬斯克,道加瓦河—杰米扬斯克,改译,待独立复核,D018,与地图 Demyansk 统一。,,base/localization/eng/scenario_data.yml,355,7292
-7193,scenario_data,id_scenario_name_s_early_smolensk_c_kursk_p_base,Road to Smolensk,早期斯摩棱斯克,通往斯摩棱斯克之路,改译,待独立复核,D018,按英文修正标题。,,base/localization/eng/scenario_data.yml,356,7294
+7193,scenario_data,id_scenario_name_s_early_smolensk_c_kursk_p_base,Road to Smolensk,早期斯摩棱斯克,通往斯摩棱斯克之路,改译,独立复核 R_v130_geography,D018,按英文修正标题。,Road to Smolensk 对照地图／目标／关卡键及历史说明 8975，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,356,7294
 7194,scenario_data,id_scenario_name_s_east_pommern_c_berlin_p_base,East Pomerania,东波美拉尼亚战役,东波美拉尼亚战役,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,357,7295
 7195,scenario_data,id_scenario_name_s_edelweiss_c_stalingrad_p_base,Edelweiss,雪绒花,雪绒花,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,358,7296
 7196,scenario_data,id_scenario_name_s_el_agheila_c_desert_p_base,El Agheila,阿盖拉,阿盖拉,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,359,7297
@@ -9219,16 +9219,16 @@ can reset the conference (undo) in order to find prestige for upgrades.
 7232,scenario_data,id_scenario_name_s_importer_c_fox_p_base,Importer,引入者,引入者,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,395,7333
 7233,scenario_data,id_scenario_name_s_into_the_caucasus_c_stalingrad_p_base,Grozny,格罗兹尼,格罗兹尼,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,396,7334
 7234,scenario_data,id_scenario_name_s_into_yugoslavia_c_berlin_p_base,Into Yugoslavia,攻入南斯拉夫,攻入南斯拉夫,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,397,7335
-7235,scenario_data,id_scenario_name_s_izyum_mius_c_kursk_p_base,Izyum-Mius,伊久姆-米乌斯河,伊久姆-米乌斯河,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,398,7336
+7235,scenario_data,id_scenario_name_s_izyum_mius_c_kursk_p_base,Izyum-Mius,伊久姆-米乌斯河,伊久姆-米乌斯河,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Izyum-Mius 对照地图／目标／关卡键及历史说明 8983，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,398,7336
 7236,scenario_data,id_scenario_name_s_jatkosota_c_barbarossa_p_base,Jatkosota,继续战争,继续战争,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,399,7337
 7237,scenario_data,id_scenario_name_s_kalach_c_stalingrad_p_base,Kalach,卡拉奇,卡拉奇,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,400,7338
 7238,scenario_data,id_scenario_name_s_kasserine_axis_c_kasserine_axis_p_base,Kasserine,卡塞林,卡塞林,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,401,7339
 7239,scenario_data,id_scenario_name_s_kasserine_c_fox_p_base,Kasserine Pass,卡赛林隘口战役,卡塞林隘口战役,改译,待独立复核,D018,与 Kasserine 地图译名统一。,,base/localization/eng/scenario_data.yml,402,7340
 7240,scenario_data,id_scenario_name_s_kerch_landing_c_moscow_p_base,Kerch Landing,刻赤登陆战,刻赤登陆战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,403,7341
 7241,scenario_data,id_scenario_name_s_kharkov_c_barbarossa_p_base,1st Kharkov,第一次哈尔科夫战役,第一次哈尔科夫战役,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,404,7342
-7242,scenario_data,id_scenario_name_s_kiev_c_barbarossa_p_base,Kiev,基辅,基辅,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,405,7343
-7243,scenario_data,id_scenario_name_s_kiev_c_kursk_p_base,Kiev,基辅,基辅,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,406,7344
-7244,scenario_data,id_scenario_name_s_kiev_zhitomir_c_zitadelle_p_base,Kiev-Zhitomir,基辅-日托米尔,基辅-日托米尔,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,407,7345
+7242,scenario_data,id_scenario_name_s_kiev_c_barbarossa_p_base,Kiev,基辅,基辅,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,405,7343
+7243,scenario_data,id_scenario_name_s_kiev_c_kursk_p_base,Kiev,基辅,基辅,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,406,7344
+7244,scenario_data,id_scenario_name_s_kiev_zhitomir_c_zitadelle_p_base,Kiev-Zhitomir,基辅-日托米尔,基辅-日托米尔,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Kiev-Zhitomir 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,407,7345
 7245,scenario_data,id_scenario_name_s_koenigsberg_c_berlin_p_base,Insterburg-Königsberg,因斯特堡-柯尼斯堡战役,因斯特堡-柯尼斯堡战役,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,408,7346
 7246,scenario_data,id_scenario_name_s_koltso_c_don_p_base,Koltso,指环行动,指环行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,409,7347
 7247,scenario_data,id_scenario_name_s_korsun_c_zitadelle_p_base,Korsun Pocket,科尔松口袋战役,科尔松包围圈,改译,独立复核 R_M31_links,D018,Korsun Pocket：逐项联查 9164 与本关 7936 简报，pocket 译包围圈。,Korsun Pocket：逐项联查 9164 与本关 7936 简报，pocket 译包围圈。,base/localization/eng/scenario_data.yml,410,7348
@@ -9241,7 +9241,7 @@ can reset the conference (undo) in order to find prestige for upgrades.
 7254,scenario_data,id_scenario_name_s_kutuzov_c_kursk_p_base,Kutuzov,库图佐夫行动,库图佐夫行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,417,7355
 7255,scenario_data,id_scenario_name_s_lancer_c_desert_p_base,Lancer,枪骑兵行动,枪骑兵行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,418,7356
 7256,scenario_data,id_scenario_name_s_leningrad_app_c_barbarossa_p_base,Leningrad Approaches,列宁格勒围城战,列宁格勒外围,改译,独立复核 R_names,D018,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/scenario_data.yml,419,7357
-7257,scenario_data,id_scenario_name_s_leningrad_novgorod_c_berlin_p_base,Leningrad-Novgorod,列宁格勒-诺夫哥罗德战役,列宁格勒-诺夫哥罗德战役,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,420,7358
+7257,scenario_data,id_scenario_name_s_leningrad_novgorod_c_berlin_p_base,Leningrad-Novgorod,列宁格勒-诺夫哥罗德战役,列宁格勒-诺夫哥罗德战役,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Leningrad-Novgorod 对照地图／目标／关卡键及历史说明 8981，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,420,7358
 7258,scenario_data,id_scenario_name_s_liberation_of_bohemia_c_west_p_base,Liberation of Bohemia,波西米亚解放战,波西米亚解放战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,421,7359
 7259,scenario_data,id_scenario_name_s_lichtschalter_c_fox_p_base,Lichtschalter,电灯开关行动,电灯开关行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,422,7360
 7260,scenario_data,id_scenario_name_s_little_saturn_c_don_p_base,Little Saturn,小土星行动,小土星行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,423,7361
@@ -9262,7 +9262,7 @@ can reset the conference (undo) in order to find prestige for upgrades.
 7275,scenario_data,id_scenario_name_s_merkur_c_blitzkrieg_p_base,Merkur,默克,水星行动,改译,独立复核 R_M28_links,D018,M28 8956 配置关联 Merkur 关卡；同关简报 7570 英文明确 Unternehmen Merkur，官方中文明确水星行动，统一关卡标签。,M28 8956 配置关联 Merkur 关卡；同关简报 7570 英文明确 Unternehmen Merkur，官方中文明确水星行动，统一关卡标签。,base/localization/eng/scenario_data.yml,438,7376
 7276,scenario_data,id_scenario_name_s_mesopotamian_blitz_c_fox_p_base,Mesopotamian Blitz,美索不达米亚闪电战,美索不达米亚闪电战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,439,7377
 7277,scenario_data,id_scenario_name_s_mishurin_rog_c_zitadelle_p_base,Mishurin Rog Bridgehead,米苏林罗格桥头堡,米苏林罗格桥头堡,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,440,7378
-7278,scenario_data,id_scenario_name_s_modlin_c_blitzkrieg_p_base,Mława to Modlin,从姆瓦瓦到莫德林,从姆瓦瓦到莫德林,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,441,7379
+7278,scenario_data,id_scenario_name_s_modlin_c_blitzkrieg_p_base,Mława to Modlin,从姆瓦瓦到莫德林,从姆瓦瓦到莫德林,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Mława to Modlin 对照地图／目标／关卡键及历史说明 8941，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,441,7379
 7279,scenario_data,id_scenario_name_s_monte_cassino_c_west_p_base,Monte Cassino,卡西诺山战役,卡西诺山战役,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,442,7380
 7280,scenario_data,id_scenario_name_s_moscow_defensive_c_moscow_p_base,Defense of Moscow,莫斯科保卫战,莫斯科保卫战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,443,7381
 7281,scenario_data,id_scenario_name_s_moscow_offensive_left_c_moscow_p_base,Left Wing Offensive,左翼进攻战,左翼进攻战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,444,7382
@@ -9275,7 +9275,7 @@ can reset the conference (undo) in order to find prestige for upgrades.
 7288,scenario_data,id_scenario_name_s_normandy_breakout_c_west_p_base,Normandy Breakout,诺曼底突围战,诺曼底突围战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,451,7389
 7289,scenario_data,id_scenario_name_s_novorossiysk_c_kursk_p_base,Novorossiysk,诺沃西比尔斯克,新罗西斯克,改译,待独立复核,D018,与地图及目标译名一致。,,base/localization/eng/scenario_data.yml,452,7390
 7290,scenario_data,id_scenario_name_s_novorossiysk_c_stalingrad_p_base,Novorossiysk,诺沃西比尔斯克,新罗西斯克,改译,待独立复核,D018,与地图及目标译名一致。,,base/localization/eng/scenario_data.yml,453,7391
-7291,scenario_data,id_scenario_name_s_odessa_c_barbarossa_p_base,Odessa,敖德萨,敖德萨,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,454,7392
+7291,scenario_data,id_scenario_name_s_odessa_c_barbarossa_p_base,Odessa,敖德萨,敖德萨,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Odessa 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,454,7392
 7292,scenario_data,id_scenario_name_s_orel_bryansk_c_zitadelle_p_base,Orel-Bryansk,奥廖尔-布良斯克,奥廖尔-布良斯克,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,455,7393
 7293,scenario_data,id_scenario_name_s_ostrogozhsk_rossosh_c_don_p_base,Ostrogozhsk-Rossosh,奥斯特罗戈日斯克-罗索什,奥斯特罗戈日斯克-罗索什,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,456,7394
 7294,scenario_data,id_scenario_name_s_overlord_c_west_p_base,Overlord,霸王行动,霸王行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,457,7395
@@ -9300,10 +9300,10 @@ can reset the conference (undo) in order to find prestige for upgrades.
 7313,scenario_data,id_scenario_name_s_road_from_rimini_c_west_p_base,Road from Rimini,里米尼之路,里米尼之路,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,476,7414
 7314,scenario_data,id_scenario_name_s_road_to_stalingrad_c_stalingrad_p_base,Road to Stalingrad,通往斯大林格勒之路,通往斯大林格勒之路,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,477,7415
 7315,scenario_data,id_scenario_name_s_roads_to_keren_c_desert_p_base,Roads to Keren,通往克伦之路,通往克伦之路,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,478,7416
-7316,scenario_data,id_scenario_name_s_rostov_c_barbarossa_p_base,Rostov,罗斯托夫,罗斯托夫,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,479,7417
+7316,scenario_data,id_scenario_name_s_rostov_c_barbarossa_p_base,Rostov,罗斯托夫,罗斯托夫,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Rostov 对照地图／目标／关卡键及历史说明 8983，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,479,7417
 7317,scenario_data,id_scenario_name_s_rostov_offensive_c_moscow_p_base,Rostov Offensive,罗斯托夫进攻战,罗斯托夫进攻战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,480,7418
 7318,scenario_data,id_scenario_name_s_rostov_race_c_don_p_base,Race to Rostov,赶往罗斯托夫,赶往罗斯托夫,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,481,7419
-7319,scenario_data,id_scenario_name_s_ruhr_assault_c_west_p_base,Ruhr Assault,鲁尔突袭,鲁尔突袭,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,482,7420
+7319,scenario_data,id_scenario_name_s_ruhr_assault_c_west_p_base,Ruhr Assault,鲁尔突袭,鲁尔突袭,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Ruhr Assault 对照地图／目标／关卡键及历史说明 8927，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,482,7420
 7320,scenario_data,id_scenario_name_s_rule_britannia_c_blitzkrieg_p_base,Midlands Blitz,米德兰兹闪电战,米德兰兹闪电战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,483,7421
 7321,scenario_data,id_scenario_name_s_rumyantsev_c_kursk_p_base,Rumyantsev,鲁缅采夫行动,鲁缅采夫行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,484,7422
 7322,scenario_data,id_scenario_name_s_rush_for_the_apennines_c_west_p_base,Rush for the Apennines,奔向亚平宁山脉,奔向亚平宁山脉,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,485,7423
@@ -9314,17 +9314,17 @@ can reset the conference (undo) in order to find prestige for upgrades.
 7327,scenario_data,id_scenario_name_s_schelde_c_west_p_base,Scheldt,斯海尔德河,斯海尔德河,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,490,7428
 7328,scenario_data,id_scenario_name_s_schlusselburg_c_barbarossa_p_base,Schlüsselburg,什利谢利堡,什利谢利堡,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,491,7429
 7329,scenario_data,id_scenario_name_s_seelowe_c_blitzkrieg_p_base,Seelöwe,海狮计划,海狮计划,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,492,7430
-7330,scenario_data,id_scenario_name_s_sevastopol_assault_c_barbarossa_p_base,Sevastopol Assault,塞瓦斯托波尔突袭战,塞瓦斯托波尔突袭战,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,493,7431
+7330,scenario_data,id_scenario_name_s_sevastopol_assault_c_barbarossa_p_base,Sevastopol Assault,塞瓦斯托波尔突袭战,塞瓦斯托波尔突袭战,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Sevastopol Assault 对照地图／目标／关卡键及历史说明 8971，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,493,7431
 7331,scenario_data,id_scenario_name_s_seydlitz_c_seydlitz_p_base,Seydlitz,塞德利茨,塞德利茨,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,494,7432
 7332,scenario_data,id_scenario_name_s_siauliai_madona_c_berlin_p_base,Šiauliai-Madona,希奥利艾-马多纳战役,希奥利艾-马多纳战役,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,495,7433
 7333,scenario_data,id_scenario_name_s_sickle_stroke_c_blitzkrieg_p_base,Sickle Stroke,镰割行动,镰割行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,496,7434
 7334,scenario_data,id_scenario_name_s_smolensk1943_c_kursk_p_base,Suvorov,苏沃洛夫行动,苏沃洛夫行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,497,7435
-7335,scenario_data,id_scenario_name_s_smolensk_c_barbarossa_p_base,Smolensk,斯摩棱斯克,斯摩棱斯克,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,498,7436
+7335,scenario_data,id_scenario_name_s_smolensk_c_barbarossa_p_base,Smolensk,斯摩棱斯克,斯摩棱斯克,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Smolensk 对照地图／目标／关卡键及历史说明 8975，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,498,7436
 7336,scenario_data,id_scenario_name_s_sonnenblume_c_fox_p_base,Sonnenblume,向日葵行动,向日葵行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,499,7437
 7337,scenario_data,id_scenario_name_s_sonnenwende_c_ardennes_p_base,Sonnenwende,至日行动,至日行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,500,7438
 7338,scenario_data,id_scenario_name_s_southern_germany_c_west_p_base,Alpine Redoubt,山地筑堡,阿尔卑斯要塞,改译,独立复核 R_names,D018,地图与关卡同名项、方位、术语及语义复查。,地图与关卡同名项、方位、术语及语义复查。,base/localization/eng/scenario_data.yml,501,7439
 7339,scenario_data,id_scenario_name_s_st_vith_c_ardennes_p_base,St. Vith,圣维特,圣维特,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,502,7440
-7340,scenario_data,id_scenario_name_s_stalingrad_c_stalingrad_p_base,Stalingrad,斯大林格勒,斯大林格勒,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,503,7441
+7340,scenario_data,id_scenario_name_s_stalingrad_c_stalingrad_p_base,Stalingrad,斯大林格勒,斯大林格勒,保留,独立复核 R_v130_geography,D018,对照英文与原译，关卡名称或日期对应。,Stalingrad 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。,base/localization/eng/scenario_data.yml,503,7441
 7341,scenario_data,id_scenario_name_s_star_c_don_p_base,Star,恒星行动,恒星行动,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,504,7442
 7342,scenario_data,id_scenario_name_s_sudan_c_fox_p_base,Sudan,苏丹,苏丹,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,505,7443
 7343,scenario_data,id_scenario_name_s_suez_c_fox_p_base,Suez,苏伊士,苏伊士,保留,待独立复核,D018,对照英文与原译，关卡名称或日期对应。,,base/localization/eng/scenario_data.yml,506,7444
@@ -9451,7 +9451,7 @@ Pocket, killing or capturing as many enemy forces as possible.
 7424,scenarios,id_dispatch_s_gothic_line_c_west_p_base,"This is it commander: Your last great obstacle before the Alps. Our enemy has fortified the Apennine mountain range. Named ""The Gothic Line"", your orders are to break through these defenses along the coast and through the central Apennine passes. If you are unable to exploit these gains before autumn sets in, we will most likely be stuck here for the foreseeable future.   ",就是这里，指挥官：阿尔卑斯前最后的障碍。我们的敌人加强了亚平宁山脉的防御。名叫“哥德防线”。你的任务是突破这些沿岸防线和中部亚平宁关口。如果不能在入秋之前有所斩获，在不久的将来，我们就有极大可能困于此地。,指挥官，这就是阿尔卑斯山前最后的重大障碍。敌人在亚平宁山脉修筑了名为“哥特防线”的防御工事。你的命令是沿海岸及穿过亚平宁山中部隘口突破这些防线。如果无法在秋季到来前扩大战果，我们很可能在可预见的未来一直困在这里。   ,改译,待独立复核,J02,对照原文核对任务、地名和军制。,,base/localization/eng/scenarios.yml,147,2963
 7425,scenarios,id_dispatch_s_hgm_c_barbarossa_p_base,"Army Group Center, our largest formation in the East, is at your disposal. The Soviets have been foolish enough to deploy a great deal of their forces within the Bialystok bulge. The mobile forces of Panzer Groups 2 and 3 should converge behind this enemy concentration and then immediately drive east towards Minsk. Leave any pocketed enemies to your infantry. Under no circumstances should you waste your tanks in mop-up operations. Kick in the door, commander!",中央集团军群——我们部署于东部地区规模最大的编队——现在听候你调遣。愚蠢的苏联人将他们大量的兵力部署在了比亚韦斯托克突出部。第二和第三装甲集群的机动部队应当在敌方集结地的后方会合，然后立刻挥师东进，直捣明斯克。将任何被包围的敌人交给你的步兵来处理。绝对不要把你的坦克浪费在扫尾工作上。踹开他们的大门吧，指挥官！,中央集团军群——我们部署于东部地区规模最大的编队——现在听候你调遣。愚蠢的苏联人将他们大量的兵力部署在了比亚韦斯托克突出部。第二和第三装甲集群的机动部队应当在敌方集结地的后方会合，然后立刻挥师东进，直捣明斯克。将任何被包围的敌人交给你的步兵来处理。绝对不要把你的坦克浪费在扫尾工作上。踹开他们的大门吧，指挥官！,保留,待独立复核,J02,对照原文核对作战叙述与任务。,,base/localization/eng/scenarios.yml,153,2967
 7426,scenarios,id_dispatch_s_hgn_c_barbarossa_p_base,"The divisions of Army Group North await your orders. Your general objective is to annihilate the Soviet Northwestern Front. It is equally crucial that your forces reach and cross the Daugava River before the Soviets can mobilize reserves and block such a crossing (turn 4/5). You can expect smaller local counterattacks and a few air attacks, but these will doubtless prove to be mere nuisances. Do not hesitate. Do not hold back. The Red Army must be dealt a swift and deadly blow.",北方集团军群的师部正在等候你的命令。你的主要目标是击溃苏联西北方面军。还有一个同样至关重要的任务：你的部队必须赶在苏联动员其后备军（回合4）以及封锁河道（回合5）前抵达并渡过道加瓦河。预计会遭遇较小规模的局部反击和一些空袭，但毫无疑问这些都将不足为害。不要犹豫。不要退缩。我们必须给予红军又快又致命的一击。,北方集团军群各师正等待你的命令。你的主要目标是歼灭苏联西北方面军。同样重要的是，你的部队必须赶在苏军动员预备队并封锁渡河地点之前（第4／5回合）抵达并渡过道加瓦河。预计会遭遇小规模局部反击和一些空袭，但这些无疑只是小麻烦。不要犹豫，不要退缩。必须迅速给予红军致命一击。,改译,待独立复核,J02,对照原文核对任务、地名和军制。,,base/localization/eng/scenarios.yml,160,2968
-7427,scenarios,id_dispatch_s_hurtgen_c_west_p_base,"Your objective to clear the Hürtgen Forest may seem very limited commander, but make no mistake: This will be a tough nut to crack. We are releasing additional bomber formations to facilitate your advance. However the weather might limit their usefulness. Should you spot an opportunity to capture the Roer River Dams, seize it immediately! Finally - make sure not to lose any ground in the quiet sector of the Ardennes.",你的目标是肃清许特根森林。这个目标虽然看起来不大，但记住不要搞砸了：这个任务可不容易。我们正在部署更多的轰炸机编队，帮你解决前进路上的问题。然而它们的效果可能会受到天气的影响。一旦有机会占领鲁尔河大坝，就立即行动。最后，切记不要丢掉阿登的领地。,指挥官，肃清许特根森林这一目标看似有限，但不要误以为容易：这将是一场硬仗。我们将调拨更多轰炸机编队支援你的推进，但天气可能限制其作用。一旦发现夺取鲁尔河大坝的机会，立即行动！最后，务必守住平静的阿登地段，不要丢失阵地。,改译,待独立复核,J02,对照原文核对任务、地名和军制。,,base/localization/eng/scenarios.yml,167,2969
+7427,scenarios,id_dispatch_s_hurtgen_c_west_p_base,"Your objective to clear the Hürtgen Forest may seem very limited commander, but make no mistake: This will be a tough nut to crack. We are releasing additional bomber formations to facilitate your advance. However the weather might limit their usefulness. Should you spot an opportunity to capture the Roer River Dams, seize it immediately! Finally - make sure not to lose any ground in the quiet sector of the Ardennes.",你的目标是肃清许特根森林。这个目标虽然看起来不大，但记住不要搞砸了：这个任务可不容易。我们正在部署更多的轰炸机编队，帮你解决前进路上的问题。然而它们的效果可能会受到天气的影响。一旦有机会占领鲁尔河大坝，就立即行动。最后，切记不要丢掉阿登的领地。,指挥官，肃清许特根森林这一目标看似有限，但不要误以为容易：这将是一场硬仗。我们将调拨更多轰炸机编队支援你的推进，但天气可能限制其作用。一旦发现夺取罗尔河大坝的机会，立即行动！最后，务必守住平静的阿登地段，不要丢失阵地。,改译,独立复核 R_v130_roer_briefings,J02,Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,base/localization/eng/scenarios.yml,167,2969
 7428,scenarios,id_dispatch_s_husky_c_west_p_base,"Your forces lay ready off the shores of Sicily. Once the beaches are secured, British 8th Army should advance on your main objective: Messina. US 7th Army will provide flanking support. German units constitute a large threat until your forces have a secure foothold. NOTE: You will have to land one unit by sea before your paratroopers can drop.",你的军队已经在西西里海岸准备就绪。一旦占领这些海滩，英国第8集团军将进击你的主要目标——墨西拿。美国第7军将提供侧袭支援。在没有找到安全的据点前，德军单位将对你的部队构成巨大的威胁。注意：你必须先在海边登陆一个单位，然后才能空降伞兵。,你的部队已在西西里岛近海待命。巩固滩头后，英国第8集团军应向主要目标墨西拿推进，美国第7集团军提供侧翼支援。在你的部队站稳脚跟之前，德军将构成重大威胁。注意：你必须先从海上登陆一个单位，才能投放伞兵。,改译,待独立复核,J02,对照原文核对任务、地名和军制。,,base/localization/eng/scenarios.yml,173,2970
 7429,scenarios,id_dispatch_s_kasserine_axis_c_kasserine_axis_p_base,"Your orders are to break through the American lines near Sidi Bou Zid and Gafsa. Once this is achieved you are to strike west. Should you manage to reach the supply center at Tébessa, Allied forces in northern Tunisia will have to fallback or risk envelopment from the south.",你的任务是突破西迪布兹德和加夫萨附近的美军防线。一旦目标达成，你将向西进攻。如果能设法抵达位于泰贝萨的补给中心，突尼斯北部的盟军部队就会不得不撤退，否则将面临被我军从南部包抄的风险。,你的任务是突破西迪布兹德和加夫萨附近的美军防线。一旦目标达成，你将向西进攻。如果能设法抵达位于泰贝萨的补给中心，突尼斯北部的盟军部队就会不得不撤退，否则将面临被我军从南部包抄的风险。,保留,待独立复核,J02,对照原文核对作战叙述与任务。,,base/localization/eng/scenarios.yml,178,2977
 7430,scenarios,id_dispatch_s_liberation_of_bohemia_c_west_p_base,After months of rest your forces are once again ready for offensive operations. US 5th Army is arriving from the Balkans after the recent victory of Tito’s Partisans. Be aware that enemy armored formations diverted from the Eastern Front have been spotted approaching from the east and northeast. US 5th should deal with this threat while British 8th Army must immediately attempt to march on Prague before the Red Army can beat you to it.   ,经过几个月的休整，你的部队再一次做好了进攻的准备。在最近铁托的游击队传来捷报后，美国第5陆军正从巴尔干半岛赶来。请注意，我们发现从东线调转过来的敌军装甲部队正从东面和东北方向逼近。美国第5陆军应该能够处理这一威胁，而英国第8集团军则必须立刻尝试推进，抢在红军前攻下布拉格。,经过数月休整，你的部队再次做好进攻准备。铁托游击队最近获胜后，美国第5集团军正从巴尔干半岛赶来。注意，我们发现从东线调来的敌军装甲部队正从东面和东北面逼近。美国第5集团军应对付这一威胁，英国第8集团军则必须立即尝试向布拉格进军，抢在红军之前抵达。   ,改译,待独立复核,J02,对照原文核对任务、地名和军制。,,base/localization/eng/scenarios.yml,183,2992
@@ -9635,9 +9635,9 @@ here, but a firm command of the core concepts is crucial.
 its assault. US 9th Army will not be able to join in for another two weeks,
 as the Germans have flooded Roer.
 ",是时候解决莱茵河的问题了。加拿大第1集团军已经准备好发动袭击。但因为德军在鲁尔河泄洪，美国第9军还需要两周时间才能加入战斗。,"该向莱茵河推进了。加拿大第1集团军已准备好发起进攻。
-德军放水淹没了鲁尔河沿岸地区，
+德军放水淹没了罗尔河沿岸地区，
 美军第9集团军还要再等两周才能参战。
-",改译,独立复核 R_P01,J05,第9集团军延后两周,第9集团军延后两周,base/localization/eng/scenarios.yml,451,3097
+",改译,独立复核 R_P01,J05,第9集团军延后两周；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,第9集团军延后两周；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,base/localization/eng/scenarios.yml,451,3097
 7478,scenarios,id_dispatch_s_volturno_line_c_west_p_base,"The Germans have begun establishing defensive
 lines along the routes leading into northern Italy. You must not allow them
 time to fortify these lines. This will not be an easy task, however, since autumn
@@ -9879,7 +9879,7 @@ off to the bloody battles in the bocage for the past two months.
 7556,scenarios,id_situation_s_gothic_line_c_west_p_base,German forces have fallen back to the Apennines - their last viable line of defence in Italy. The Gothic Line promises to be the most formidable obstacle yet faced by the Allies in the Mediterranean Theater. Difficulties are further compounded by the siphoning off of troops to the ongoing campaign in France. ,德军最终退回亚平宁山脉，这是他们在意大利最后的防线。哥德防线本有望成为地中海战区盟军所面对的最强大障碍。而受到法国境内战役波及的部队越来越多，使得局面更加恶化。,德军已退守亚平宁山脉，这是他们在意大利最后一条可行的防线。哥特防线很可能成为盟军在地中海战区迄今遇到的最坚固障碍。部队被抽调去参加法国正在进行的战役，更加重了困难。 ,改译,待独立复核,J07,对照原文核对战况、军制与因果。,,base/localization/eng/scenarios.yml,868,7742
 7557,scenarios,id_situation_s_hgm_c_barbarossa_p_base,"The main focal point of Operation Barbarossa lies with German Army Group Center. With a Panzer Group placed on each side of an enemy bulge centered on Bialystok, the scene is set for a grand encirclement...",德国中央集团军群是巴巴罗萨计划的主要焦点所在。德军在以比亚韦斯托克为中心的敌方突出部两侧各部署了一个装甲集群，一场宏大的包围战由此拉开了序幕……,德国中央集团军群是巴巴罗萨计划的主要焦点所在。德军在以比亚韦斯托克为中心的敌方突出部两侧各部署了一个装甲集群，一场宏大的包围战由此拉开了序幕……,保留,待独立复核,J07,对照原文核对战况、军制与因果。,,base/localization/eng/scenarios.yml,873,7746
 7558,scenarios,id_situation_s_hgn_c_barbarossa_p_base,"Although the smallest of the three German Army Groups, ""North"" still faces a daunting set of objectives. First on its list is to destroy the Soviet Northwestern Front while racing to cross the Daugava (Dvina) River. The aforementioned Soviet Front is in competent hands, but spread thin and with little in the way of immediate reserves.",虽然北方集团军群是三个集团军群中规模最小的一个，但它仍然肩负着完成一系列让人望而却步任务的使命。其首要目标是击溃苏联西北方面军，同时快马加鞭渡过道加瓦河。这里提到的苏联方面军实力强劲，但阵型分布得较为细长，且几乎没有能够立刻调动的后备军。,北方集团军群虽是三个德军集团军群中规模最小的，仍面临艰巨的任务。首先必须消灭苏联西北方面军，同时迅速渡过道加瓦河（西德维纳河）。该方面军指挥得当，但兵力分散，几乎没有可立即投入的预备队。,改译,待独立复核,J07,对照原文核对战况、军制与因果。,,base/localization/eng/scenarios.yml,876,7747
-7559,scenarios,id_situation_s_hurtgen_c_west_p_base,"Having broken through the Siegfried Line in and around Aachen, US Forces now seek to continue their advance by clearing the western side of the Roer River. A tantalizing additional prize would be the seizure of the Roer River Dams. This would prevent the Germans from delaying future Allied offensives in the area with flooding.  ",突破亚琛及周围的齐格菲防线后，美军准备肃清鲁尔河西侧的敌军，从而继续推进。如果能同时占领鲁尔河大坝就更加锦上添花了，因为这能防止德军用水淹该地区的方式来拖延盟军未来的攻势。,突破亚琛及周围的齐格菲防线后，美军准备肃清鲁尔河西侧的敌军，从而继续推进。如果能同时占领鲁尔河大坝就更加锦上添花了，因为这能防止德军用水淹该地区的方式来拖延盟军未来的攻势。,保留,待独立复核,J07,对照原文核对战况、军制与因果。,,base/localization/eng/scenarios.yml,881,7748
+7559,scenarios,id_situation_s_hurtgen_c_west_p_base,"Having broken through the Siegfried Line in and around Aachen, US Forces now seek to continue their advance by clearing the western side of the Roer River. A tantalizing additional prize would be the seizure of the Roer River Dams. This would prevent the Germans from delaying future Allied offensives in the area with flooding.  ",突破亚琛及周围的齐格菲防线后，美军准备肃清鲁尔河西侧的敌军，从而继续推进。如果能同时占领鲁尔河大坝就更加锦上添花了，因为这能防止德军用水淹该地区的方式来拖延盟军未来的攻势。,突破亚琛及周围的齐格菲防线后，美军准备肃清罗尔河西侧的敌军，从而继续推进。如果能同时占领罗尔河大坝就更加锦上添花了，因为这能防止德军用水淹该地区的方式来拖延盟军未来的攻势。,改译,独立复核 R_v130_roer_briefings,J07,Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,base/localization/eng/scenarios.yml,881,7748
 7560,scenarios,id_situation_s_husky_c_west_p_base,"For the first time since the evacuation of Greece
 in April 1941, western allied forces are returning to mainland Europe in strength.
 Operation Husky - the invasion of Sicily - is about to commence. The skies above
@@ -10027,7 +10027,7 @@ Army westward.
 斯大林对他眼中的背叛怒不可遏，
 并为“抢在原子弹之前”命令红军向西进攻。
 ",改译,待独立复核,J08,对照原文核对战况、军制及教程术语。,,base/localization/eng/scenarios.yml,1156,7882
-7609,scenarios,id_situation_s_veritable_and_grenade_c_west_p_base,"As the winter of 1945 comes to an end, 21st Army Group is ready to resume its advance on the Rhine. in the north, the Canadian 1st Army will start the offensive with Operation Veritable. Operation Grenade, the southern pincer launched by US 9th Army, has been postponed until the flooding of the Roer River subsides.",到1945年冬末，第21集团军已准备好继续向莱茵河推进。北方的加拿大第1集团军即将发起代号为“真实行动”的攻势。由美国第9军在南方发动的钳制作战——“手榴弹行动”则被推迟，要一直等到鲁尔河的洪水消退后才能继续进行。,1945年冬季即将结束，第21集团军群准备继续向莱茵河推进。北面的加拿大第1集团军将发起“真实”行动。由美国第9集团军在南面发动钳击的“手榴弹”行动则推迟至鲁尔河洪水消退之后。,改译,独立复核 R_P01,J08,对照原文核对战况、军制及教程术语。,集团军群与南北钳击,base/localization/eng/scenarios.yml,1163,7884
+7609,scenarios,id_situation_s_veritable_and_grenade_c_west_p_base,"As the winter of 1945 comes to an end, 21st Army Group is ready to resume its advance on the Rhine. in the north, the Canadian 1st Army will start the offensive with Operation Veritable. Operation Grenade, the southern pincer launched by US 9th Army, has been postponed until the flooding of the Roer River subsides.",到1945年冬末，第21集团军已准备好继续向莱茵河推进。北方的加拿大第1集团军即将发起代号为“真实行动”的攻势。由美国第9军在南方发动的钳制作战——“手榴弹行动”则被推迟，要一直等到鲁尔河的洪水消退后才能继续进行。,1945年冬季即将结束，第21集团军群准备继续向莱茵河推进。北面的加拿大第1集团军将发起“真实”行动。由美国第9集团军在南面发动钳击的“手榴弹”行动则推迟至罗尔河洪水消退之后。,改译,独立复核 R_P01,J08,集团军群与南北钳击；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,集团军群与南北钳击；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,base/localization/eng/scenarios.yml,1163,7884
 7610,scenarios,id_situation_s_volturno_line_c_west_p_base,"The Germans have managed to establish
 a stable front from the Tyrrhenian to the Adriatic. This line - the ""Volturno Line""
 - is the first of many such prepared defensive lines that the Allies will have to
@@ -16102,16 +16102,16 @@ harsh German reprisals. Prince Bernhard of The Netherlands would later state tha
 8917,tooltips,id_super_tooltip_milestone_west_fortress_buster_details,"During the latter stages of the war Hitler many times designated important regions,
 towns or cities as ""Festungs"" (fortresses). Areas such as these were to be held to the
 last man. Their success varied considerably.
-",在战争后期，希特勒多次将一些重要的区域、乡镇或城市指定为“要塞”（堡垒）。像这样的地区哪怕只剩下一个人也必须坚守，而其成效差异很大。,"战争后期，希特勒多次将重要地区、
-城镇指定为“要塞”，要求守军战斗
+",在战争后期，希特勒多次将一些重要的区域、乡镇或城市指定为“要塞”（堡垒）。像这样的地区哪怕只剩下一个人也必须坚守，而其成效差异很大。,"战争后期，希特勒多次将重要地区、城镇或
+城市指定为“要塞”，要求这些地方的守军战斗
 到最后一人。各处坚守的成效差异很大。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1674,8755
+",改译,独立复核 R_v130_history,T09,Festungs包含地区、城镇和城市，命令守至最后一人。,Festungs包含地区、城镇和城市，命令守至最后一人。,base/localization/eng/tooltips.yml,1674,8755
 8918,tooltips,id_super_tooltip_milestone_west_viennese_waltz,"Complete Final Vienna Award scenario.
 ",完成维也纳最终裁决场景。,"完成维也纳最终裁决关卡。
 ",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,Final Vienna Award 对应维也纳最终裁决，保留完成。,base/localization/eng/tooltips.yml,1679,8780
 8919,tooltips,id_super_tooltip_milestone_west_viennese_waltz_details,"Historically Vienna fell to the Soviets in mid April 1945.
 ",历史上维也纳于1945年4月中旬被苏联攻陷。,"历史上，维也纳于 1945 年 4 月中旬被苏军占领。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1681,8781
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,1945年4月中旬及维也纳苏军占领准确。,base/localization/eng/tooltips.yml,1681,8781
 8920,tooltips,id_super_tooltip_milestone_west_oath_of_kufra,"Complete Lorraine scenario.
 ",完成洛林场景。,"完成洛林关卡。
 ",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,Lorraine 对应洛林，配置未指定目标。,base/localization/eng/tooltips.yml,1684,8765
@@ -16125,17 +16125,17 @@ years later the 2nd French Armored Division (commanded by Leclerc) would liberat
 三年多后，勒克莱尔指挥的法国第2装甲师解放了斯特拉斯堡。
 ",改译,独立复核 R_H01,T09,采用通行人名译法，373 为库夫拉的誓言；Swear 为发言者要求部下宣誓，保留命令语气和后续兑现。,采用通行人名译法，373 为库夫拉的誓言；Swear 为发言者要求部下宣誓，保留命令语气和后续兑现。,base/localization/eng/tooltips.yml,1686,8766
 8922,tooltips,id_super_tooltip_milestone_west_I_ll_be_dam_med,"Take the Roer dams in Hurtgen scenario.
-",在许特根场景中占领鲁尔河大坝。,"在许特根关卡中占领鲁尔河大坝。
-",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,roer_dams 对应鲁尔河大坝，Take 译占领；6 回合未见于英文，不增译。,base/localization/eng/tooltips.yml,1692,8734
+",在许特根场景中占领鲁尔河大坝。,"在许特根关卡中占领罗尔河大坝。
+",改译,独立复核 R_M28,T04,roer_dams 对应鲁尔河大坝，Take 译占领；6 回合未见于英文，不增译。；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,roer_dams 对应鲁尔河大坝，Take 译占领；6 回合未见于英文，不增译。；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,base/localization/eng/tooltips.yml,1692,8734
 8923,tooltips,id_super_tooltip_milestone_west_I_ll_be_dam_med_details,"The Roer Dams were a highly prized target for the Allies as their destruction would cause
 floodings that could severely impede offensive operations in the area. Historically
 the Germans succeeded in blowing the dams and thus caused a two week delay in operations 
 for the US 9th Army.
-",鲁尔河大坝是盟军非常重视的一个目标，因为如果大坝被毁，所引发的洪水可能会严重妨碍该地区的进攻行动。历史上德军成功炸毁了大坝，美国第9陆军的行动因此推迟了两个星期。,"鲁尔河大坝是盟军非常重视的目标，
+",鲁尔河大坝是盟军非常重视的一个目标，因为如果大坝被毁，所引发的洪水可能会严重妨碍该地区的进攻行动。历史上德军成功炸毁了大坝，美国第9陆军的行动因此推迟了两个星期。,"罗尔河大坝是盟军非常重视的目标，
 因为大坝被毁引发的洪水可能严重妨碍
 该地区的进攻。历史上德军成功炸毁大坝，
 使美军第9集团军的行动推迟了两周。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1694,8735
+",改译,独立复核 R_v130_history,T09,Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。,base/localization/eng/tooltips.yml,1694,8735
 8924,tooltips,id_super_tooltip_milestone_west_nuts,"Complete Battle of the Bulge scenario.
 ",完成坦克大决战场景。,"完成突出部战役关卡。
 ",改译,独立复核 R_M28,T04,按配置对应关卡 7147（突出部战役）统一名称，核对原文达成条件。,按配置对应关卡 7147（突出部战役）统一名称，核对原文达成条件。,base/localization/eng/tooltips.yml,1700,8763
@@ -16145,7 +16145,7 @@ back by besieged general Anthony McAuliffe.
 ",1944年12月22日，德国上将冯吕特维茨打算劝降被围困于巴斯通的美军第101空降师。受困的安东尼·麦考利夫将军只回答了一个字：“呸！”,"1944 年 12 月 22 日，德国将军冯·吕特维茨
 向被围困在巴斯通的美军第101空降师提出投降条件。
 受围的安东尼·麦考利夫将军只回了一句：“胡扯！”
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1702,8764
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,日期、冯·吕特维茨、巴斯通、第101空降师与麦考利夫拒降引语准确。,base/localization/eng/tooltips.yml,1702,8764
 8926,tooltips,id_super_tooltip_milestone_west_conquest_of_the_ruhr,"Complete Ruhr Assault scenario.
 ",完成鲁尔突袭场景。,"完成鲁尔突袭关卡。
 ",改译,独立复核 R_M28,T04,按配置对应关卡 7319（鲁尔突袭）统一名称，核对原文达成条件。,按配置对应关卡 7319（鲁尔突袭）统一名称，核对原文达成条件。,base/localization/eng/tooltips.yml,1707,8746
@@ -16153,7 +16153,7 @@ back by besieged general Anthony McAuliffe.
 means losing the war for them.
 ",鲁尔是德国最大的资源和工业中心。对他们来说，这片区域失守即意味着战败。,"鲁尔是德国最大的资源和工业中心。
 对德国而言，失去这一地区就意味着输掉战争。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1709,8747
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,Ruhr工业及资源中心与输掉战争的因果完整。,base/localization/eng/tooltips.yml,1709,8747
 8928,tooltips,id_super_tooltip_milestone_west_bohemia,"Complete Liberation of Bohemia scenario.
 ",完成波西米亚解放战场景。,"完成波西米亚解放战关卡。
 ",改译,独立复核 R_M28,T04,按配置对应关卡 7258（波西米亚解放战）统一名称，核对原文达成条件。,按配置对应关卡 7258（波西米亚解放战）统一名称，核对原文达成条件。,base/localization/eng/tooltips.yml,1713,8742
@@ -16165,23 +16165,23 @@ as a “protectorate” by Germany in 1939. Finally liberated by the Red Army in
 和英国抛弃，1939 年又被德国完全占领，
 成为“保护国”。1945 年 4 月至 5 月，
 红军终于解放了这里，但它随后事实上沦为苏联的傀儡国家。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1715,8743
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,1938慕尼黑、1939保护国及1945年4至5月解放、傀儡国家语气完整。,base/localization/eng/tooltips.yml,1715,8743
 8930,tooltips,id_super_tooltip_milestone_west_to_the_moon,"Complete Operation Stapler scenario
 ",完成订书机行动场景,"完成“订书机行动”关卡
 ",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,按配置对应关卡 7190（订书机行动）统一名称，核对原文达成条件。,base/localization/eng/tooltips.yml,1721,8774
 8931,tooltips,id_super_tooltip_milestone_west_to_the_moon_details,"After the war, both east and west scrambled to capture high ranking German scientists.
 The most well known of these went on to work for the National Aeronautics and Space Administration.
 Which in turn was heavily influenced by German rocket scientists during the moon race.
-",战后，东西方都争抢着俘虏德国高级科学家。其中最著名的一批后来在美国国家航空航天局继续他们的工作。登月竞赛期间，这些德国火箭科学家对北美航天局产生了重大的影响。,"战后，东西方都争相争取德国高级科学家。
+",战后，东西方都争抢着俘虏德国高级科学家。其中最著名的一批后来在美国国家航空航天局继续他们的工作。登月竞赛期间，这些德国火箭科学家对北美航天局产生了重大的影响。,"战后，东西方都争相搜罗德国高级科学家。
 其中最有名的一批后来进入美国国家航空航天局工作。
 在登月竞赛期间，德国火箭科学家对该机构产生了重大影响。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1723,8775
+",改译,独立复核 R_v130_history,T09,争夺德国科学家、NASA及登月竞赛的关系。,争夺德国科学家、NASA及登月竞赛的关系。,base/localization/eng/tooltips.yml,1723,8775
 8932,tooltips,id_super_tooltip_milestone_west_le_sang_vert,"Complete Alpine Redoubt scenario
 ",完成山地筑堡场景,"完成阿尔卑斯要塞关卡
 ",改译,独立复核 R_M28,T04,按配置对应关卡 7338（阿尔卑斯要塞）统一名称，核对原文达成条件。,按配置对应关卡 7338（阿尔卑斯要塞）统一名称，核对原文达成条件。,base/localization/eng/tooltips.yml,1728,8756
 8933,tooltips,id_super_tooltip_milestone_west_le_sang_vert_details,"French Alpine Troops (Chasseurs Alpins) are said to have ""Green Blood"".
 ",法国山地部队（Chasseurs Alpins）据说流淌着“绿色血液”。,"据说法国山地猎兵（Chasseurs Alpins）流淌着“绿色血液”。
-",改译,待独立复核,T04,核对目标、地名及关卡术语。,,base/localization/eng/tooltips.yml,1730,8757
+",改译,独立复核 R_v130_history,T04,核对目标、地名及关卡术语。,法国山地猎兵、绿色血液引语和法文准确。,base/localization/eng/tooltips.yml,1730,8757
 8934,tooltips,id_super_tooltip_milestone_west_victory_in_the_west,"Complete End at the Elbe scenario.
 ",完成终焉易北河场景。,"完成止步易北河关卡。
 ",改译,独立复核 R_M28,T04,7344 已复核为止步易北河，采用同一关卡名。,7344 已复核为止步易北河，采用同一关卡名。,base/localization/eng/tooltips.yml,1733,8778
@@ -16191,7 +16191,7 @@ premature conclusion.
 ",1940年，当德军在欧洲大陆大败法国和英国部队时，德国宣传部称之为“在西方的胜利”。事实证明，这个结论下得有点为时过早。,"1940 年，德军将英法部队逐出欧洲大陆时，
 德国宣传将其称为“西线胜利”。
 事实证明，这个结论下得有些早。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1735,8779
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,1940英法被逐出大陆，德国宣传西线胜利，反讽完整。,base/localization/eng/tooltips.yml,1735,8779
 8936,tooltips,id_super_tooltip_milestone_west_unter_den_linden,"Complete Dash to Berlin scenario.
 ",完成争夺柏林场景。,"完成争夺柏林关卡。
 ",改译,独立复核 R_M28,T04,配置绑定 7308，按当前关卡名称争夺柏林对齐。,配置绑定 7308，按当前关卡名称争夺柏林对齐。,base/localization/eng/tooltips.yml,1740,8776
@@ -16199,7 +16199,7 @@ premature conclusion.
 Berlin as it lay deep inside the agreed upon Soviet zone of occupation.
 ",历史上，西方盟国决定不做任何向柏林进军的尝试，因为它位于商定好的苏联占领区的深处。,"历史上，西方盟军决定不尝试向柏林进军，
 因为柏林位于双方商定的苏联占领区深处。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1742,8777
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,已商定苏联占领区及西方不进军柏林。,base/localization/eng/tooltips.yml,1742,8777
 8938,tooltips,id_super_tooltip_milestone_west_a_third_front,"Complete Unthinkable scenario.
 ",完成不可思议场景。,"完成“不可思议”关卡。
 ",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,Unthinkable 为代号不可思议，保留完成。,base/localization/eng/tooltips.yml,1746,8738
@@ -16209,7 +16209,7 @@ of the Third Reich.
 ",历史上，不可思议行动如它的名字所示，是英国为了应对第三帝国倒台后西方盟国与苏联之间可能爆发战争的情况而拟定的应急计划。,"历史上，“不可思议行动”是英国
 为第三帝国崩溃后苏联与西方盟国可能发生战争
 而制定的应急计划，其名称倒是恰如其分。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1748,8739
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,不可思议行动、第三帝国崩溃后应急方案和反讽。,base/localization/eng/tooltips.yml,1748,8739
 8940,tooltips,id_super_tooltip_milestone_blitzkrieg_modlin,"Capture Modlin in Mława to Modlin scenario.
 ",在从姆瓦瓦到莫德林场景中占领莫德林。,"在从姆瓦瓦到莫德林关卡中占领莫德林。
 ",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,Modlin 为莫德林，take 对应占领；关卡名与配置一致。,base/localization/eng/tooltips.yml,1753,8578
@@ -16219,7 +16219,7 @@ the 29th of September 1939.
 ",历史上，莫德林堡垒是波兰最后投降的阵地之一。在经历了两个星期的英勇抵抗后，其守军于1939年9月29日放下了武器。,"莫德林要塞是波兰最后投降的阵地之一。
 经过两个多星期的英勇抵抗，
 守军于 1939 年 9 月 29 日放下武器。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1755,8579
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,莫德林要塞坚守两周以上及1939年9月29日投降。,base/localization/eng/tooltips.yml,1755,8579
 8942,tooltips,id_super_tooltip_milestone_blitzkrieg_well_be_back,"Capture Lwów in The Polish Plain scenario.
 ",在波兰平原场景中占领利沃夫。,"在波兰平原关卡中占领利沃夫。
 ",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,Lwów 对应利沃夫，take 对应占领；8 回合参数不自行加入。,base/localization/eng/tooltips.yml,1760,8590
@@ -16231,15 +16231,15 @@ upon the city itself.
 但根据《苏德互不侵犯条约》，
 战事结束后该地区将移交苏联，
 因此德军选择不直接进攻这座城市。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1762,8591
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,利沃夫与地图同地，苏德条约和德军不攻城完整。,base/localization/eng/tooltips.yml,1762,8591
 8944,tooltips,id_super_tooltip_milestone_blitzkrieg_baedekers_guide_to_norway,"Complete Trondheim scenario.
 ",完成特隆赫姆场景。,"完成特隆赫姆关卡。
 ",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,Trondheim 对应特隆赫姆，配置未指定目标。,base/localization/eng/tooltips.yml,1768,8572
 8945,tooltips,id_super_tooltip_milestone_blitzkrieg_baedekers_guide_to_norway_details,"The German invasion of Norway was so rushed that commanding general Von Falkenhorst
 was forced to use a tourist guide while planning the operation.
-",德军对挪威的入侵过于仓促，以至于指挥的冯·法尔肯霍斯特将军在制定行动计划时不得不请一名导游协助。,"德国入侵挪威的准备十分仓促，以至于指挥官冯·法尔肯霍斯特
+",德军对挪威的入侵过于仓促，以至于指挥的冯·法尔肯霍斯特将军在制定行动计划时不得不请一名导游协助。,"德国入侵挪威的准备十分仓促，以至于负责指挥的冯·法尔肯霍斯特
 将军在制定计划时不得不使用一本旅游指南。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1770,8573
+",改译,独立复核 R_v130_history,T09,冯·法尔肯霍斯特负责挪威入侵，调整语序。,冯·法尔肯霍斯特负责挪威入侵，调整语序。,base/localization/eng/tooltips.yml,1770,8573
 8946,tooltips,id_super_tooltip_milestone_blitzkrieg_sturmgruppe_granit,"Capture Eben Emael in Low Countries scenario.
 ",在低地国家场景中占领埃本埃马尔。,"在低地国家关卡中占领埃本埃马尔。
 ",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,Eben Emael 对应埃本埃马尔，保留占领；1 回合参数未见于英文。,base/localization/eng/tooltips.yml,1774,8586
@@ -16253,7 +16253,7 @@ troops crossed the Meuse and its canals in multiple other locations.
 使用革命性的聚能装药，取得了空降部队最早的重大成就之一。
 尽管战绩惊人，德军还在其他多处渡过默兹河
 及其运河，因此这次行动本身的意义较小。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1776,8587
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,70名伞兵工兵、滑翔机、聚能装药及默兹河其他渡口。,base/localization/eng/tooltips.yml,1776,8587
 8948,tooltips,id_super_tooltip_milestone_blitzkrieg_evacuation_assistance,"Capture Dunkirk in Dunkirk scenario.
 ",在敦刻尔克场景中占领敦刻尔克。,"在敦刻尔克关卡中占领敦刻尔克。
 ",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,Dunkirk 对应敦刻尔克，take 对应占领。,base/localization/eng/tooltips.yml,1783,8576
@@ -16263,7 +16263,7 @@ In the end almost 340.000 troops were evacuated across the Channel.
 ",历史上，被困在敦刻尔克的英、法和比利时军队顽强抵抗，并且以高明技巧来掩护其战友的撤退。到最后，几乎有34万部队撤退到了英吉利海峡的另一头。,"历史上，被困在敦刻尔克附近的英、法、
 比军队顽强而熟练地作战，掩护战友撤退。
 最终近 34 万名军人撤过英吉利海峡。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1785,8577
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,敦刻尔克英法比军掩护撤退，约34万人。,base/localization/eng/tooltips.yml,1785,8577
 8950,tooltips,id_super_tooltip_milestone_blitzkrieg_years_in_weeks,"Complete Fall Rot West scenario.
 ",完成西线红色行动场景。,"完成“西线红色行动”关卡。
 ",改译,独立复核 R_M28,T04,按配置对应关卡 7206（西线红色行动）统一名称，核对原文达成条件。,按配置对应关卡 7206（西线红色行动）统一名称，核对原文达成条件。,base/localization/eng/tooltips.yml,1790,8592
@@ -16273,7 +16273,7 @@ in the previous world war.
 ",1940年夏天，德军仅仅用了6个星期就击败了法国，此举震惊了世界。在上一次世界大战中，皇帝的军队花了4年也未能完成此举。,"1940 年夏天，德军仅用 6 周就击败法国，
 震惊了世界。在上一次世界大战中，
 德皇的军队花了 4 年也未能做到。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1792,8593
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,1940年6周与上一场大战4年对照。,base/localization/eng/tooltips.yml,1792,8593
 8952,tooltips,id_super_tooltip_milestone_blitzkrieg_monuments_of_stupidity,"Complete Fall Rot East scenario.
 ",完成东线红色行动场景。,"完成“东线红色行动”关卡。
 ",改译,独立复核 R_M28,T04,按配置对应关卡 7205（东线红色行动）统一名称，核对原文达成条件。,按配置对应关卡 7205（东线红色行动）统一名称，核对原文达成条件。,base/localization/eng/tooltips.yml,1797,8580
@@ -16289,7 +16289,7 @@ bystanders.
 以及面对迅速变化的局势时迟缓的反应。
 不过，一旦侧翼被绕过，
 工事及守军也只能束手旁观。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1799,8581
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,马奇诺防线迫使经比利时进攻、延缓渡河，法国通信问题完整。,base/localization/eng/tooltips.yml,1799,8581
 8954,tooltips,id_super_tooltip_milestone_blitzkrieg_banker_buster,"Complete Tannenbaum scenario.
 ",完成圣诞树行动场景。,"完成“圣诞树行动”关卡。
 ",改译,独立复核 R_M28,T04,按配置对应关卡 7347（圣诞树行动）统一名称，核对原文达成条件。,按配置对应关卡 7347（圣诞树行动）统一名称，核对原文达成条件。,base/localization/eng/tooltips.yml,1807,8574
@@ -16301,7 +16301,7 @@ mountain fortresses equipped to hold out indefinitely.
 瑞士制定了一项激进的防御计划：一旦遇袭，
 便放弃主要城市，退守阿尔卑斯山的“国家堡垒”，
 在那里依托山地要塞无限期坚守。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1809,8575
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,瑞士国家堡垒、撤出城市及阿尔卑斯山坚守条件。,base/localization/eng/tooltips.yml,1809,8575
 8956,tooltips,id_super_tooltip_milestone_blitzkrieg_rot_scheint_die_sonne,"Capture Maleme in Merkur Scenario.
 ",在默克场景中夺取马莱迈。,"在“水星行动”关卡中占领马莱迈。
 ",改译,独立复核 R_M28,T04,7275 名称与本关简报 7570 中 Unternehmen Merkur、官方简报水星行动相互核实并联查修正；保留源提示的占领马莱迈。配置未单列该目标，目标文件含 6049 马莱迈机场。,7275 名称与本关简报 7570 中 Unternehmen Merkur、官方简报水星行动相互核实并联查修正；保留源提示的占领马莱迈。配置未单列该目标，目标文件含 6049 马莱迈机场。,base/localization/eng/tooltips.yml,1815,8582
@@ -16313,7 +16313,7 @@ airborne drops from then on.
 第7航空师虽然攻占了克里特岛，
 却蒙受了毁灭性损失，此后希特勒禁止
 再用他们执行战役规模的空降。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1817,8583
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,德国伞兵进行曲、第7航空师克里特岛伤亡及战役级空降禁令。,base/localization/eng/tooltips.yml,1817,8583
 8958,tooltips,id_super_tooltip_milestone_blitzkrieg_taming_a_tiger,"Complete Unternehmen Tiger scenario.
 ",完成老虎行动场景。,"完成“老虎行动”关卡。
 ",改译,独立复核 R_M28,T04,核对目标、地名及关卡术语。,按配置对应关卡 7375（老虎行动）统一名称，核对原文达成条件。,base/localization/eng/tooltips.yml,1823,8588
@@ -16325,7 +16325,7 @@ proved to be an irreplaceable safe-haven.
 这需要极其谨慎的外交，瑞典在战争中
 对轴心国和盟国都作出过让步。对于
 从被占领的丹麦逃出的人们，瑞典是不可替代的避难所。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1825,8589
+",改译,独立复核 R_v130_history,T09,对照史实叙述与英文，修正漏误和措辞。,瑞典中立、向双方让步及丹麦避难者。,base/localization/eng/tooltips.yml,1825,8589
 8960,tooltips,id_super_tooltip_milestone_blitzkrieg_rule_britannia,"Complete Midlands Blitz scenario.
 ",完成米德兰兹闪电战场景。,"完成米德兰兹闪电战关卡。
 ",改译,独立复核 R_M28,T04,按配置对应关卡 7320（米德兰兹闪电战）统一名称，核对原文达成条件。,按配置对应关卡 7320（米德兰兹闪电战）统一名称，核对原文达成条件。,base/localization/eng/tooltips.yml,1831,8584
@@ -16333,21 +16333,21 @@ proved to be an irreplaceable safe-haven.
 World War 2 can it be said that it was truly surpassed by her Allies in the USN.
 All in all it is unthinkable that the Germans could have succeeded in a Cross
 Channel invasion - regardless of other factors.
-",几世纪以来，英国皇家海军一直是海上无可争辩的的霸主。一直到二战中期才真正被其盟友中的美国海军超越。总而言之，撇开其他因素不谈，德军能够成功发动一次跨海峡的入侵在当时是根本想像不到的。,"几个世纪以来，英国皇家海军一直是无
-可争议的海上霸主。直到二战中期，
-盟友美国海军才真正超越它。总之，即使不考虑
-其他因素，也很难想象德军能成功跨海峡入侵。
-",改译,待独立复核,T09,对照史实叙述与英文，修正漏误和措辞。,,base/localization/eng/tooltips.yml,1833,8585
+",几世纪以来，英国皇家海军一直是海上无可争辩的的霸主。一直到二战中期才真正被其盟友中的美国海军超越。总而言之，撇开其他因素不谈，德军能够成功发动一次跨海峡的入侵在当时是根本想像不到的。,"几个世纪以来，英国皇家海军一直是无可争议的
+海上霸主。直到二战中期，盟友美国海军才真正超越它。
+总之，即使不考虑其他因素，
+也很难想象德军能成功跨海峡入侵。
+",改译,独立复核 R_v130_history,T09,英国皇家海军和美国海军比较，跨海峡入侵判断。,英国皇家海军和美国海军比较，跨海峡入侵判断。,base/localization/eng/tooltips.yml,1833,8585
 8962,tooltips,id_super_tooltip_milestone_barbarossa_the_world_holds_its_breath,Complete Heeresgruppe Nord scenario,完成北方集团军群场景,完成北方集团军群关卡,改译,独立复核 R_M29,T04,核对目标、地名及关卡术语。,Complete 为完成关卡，与北方集团军群标签一致。,base/localization/eng/tooltips.yml,1839,8541
-8963,tooltips,id_super_tooltip_milestone_barbarossa_the_world_holds_its_breath_details,"Before launching Barbarossa, Adolf Hitler is quoted as having said “The world will hold its breath”. The operation was the largest invasion in history and if the Wehrmacht could defeat the Soviet Union, this would leave the Third Reich as the undisputed ruler of the European continent. And so the world did indeed hold its breath…",在发动巴巴罗萨计划前，阿道夫·希特勒曾说道：“世界将会屏住呼吸。”该行动是历史上规模最大的入侵行动，倘若德国国防军能够击败苏联，第三帝国就能成为欧洲大陆无可争辩的主宰。所以世界确实屏住了呼吸……,据说阿道夫·希特勒发动“巴巴罗萨”前曾说：“世界将屏住呼吸。”这是历史上规模最大的入侵；若德军能够击败苏联，第三帝国将成为欧洲大陆无可争议的主宰。世界也的确屏住了呼吸……,改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1841,8542
+8963,tooltips,id_super_tooltip_milestone_barbarossa_the_world_holds_its_breath_details,"Before launching Barbarossa, Adolf Hitler is quoted as having said “The world will hold its breath”. The operation was the largest invasion in history and if the Wehrmacht could defeat the Soviet Union, this would leave the Third Reich as the undisputed ruler of the European continent. And so the world did indeed hold its breath…",在发动巴巴罗萨计划前，阿道夫·希特勒曾说道：“世界将会屏住呼吸。”该行动是历史上规模最大的入侵行动，倘若德国国防军能够击败苏联，第三帝国就能成为欧洲大陆无可争辩的主宰。所以世界确实屏住了呼吸……,据说阿道夫·希特勒发动“巴巴罗萨”前曾说：“世界将屏住呼吸。”这是历史上规模最大的入侵；若德军能够击败苏联，第三帝国将成为欧洲大陆无可争议的主宰。世界也的确屏住了呼吸……,改译,独立复核 R_v130_history,T11,对照历史说明与原文。,希特勒引语归属具有不确定性，巴巴罗萨及假设判断。,base/localization/eng/tooltips.yml,1841,8542
 8964,tooltips,id_super_tooltip_milestone_barbarossa_were_back,Take Lwow in Army Group South scenario,在南方集团军群场景中占领利沃夫,在南方集团军群关卡中占领利沃夫,改译,独立复核 R_M29,T04,核对目标、地名及关卡术语。,Take 为占领，关卡及利沃夫名称一致。,base/localization/eng/tooltips.yml,1847,8543
-8965,tooltips,id_super_tooltip_milestone_barbarossa_were_back_details,"In 1939 the Soviet Union and the Third Reich destroyed the Polish state and split its territory between them. During the invasion German forces reached Lwow, but withdrew since the city lay within the agreed upon Soviet zone. Now it’s 1941 and the Wehrmacht returns. With no intention of withdrawals.",1939年，苏联和第三帝国摧毁了波兰这个国家，并瓜分了其领土。在入侵期间，德军抵达了利沃夫，但由于这座城市位于商定好的苏联控制区内，于是德军选择了退让。现在时值1941年，德国国防军回来了。这一次他们完全没有退让的意图。,1939 年，苏联和第三帝国摧毁波兰国家，瓜分其领土。入侵期间德军抵达利沃夫，但因该城位于商定的苏联控制区内而撤退。现在是 1941 年，德军回来了，这次无意撤退。,改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1849,8544
+8965,tooltips,id_super_tooltip_milestone_barbarossa_were_back_details,"In 1939 the Soviet Union and the Third Reich destroyed the Polish state and split its territory between them. During the invasion German forces reached Lwow, but withdrew since the city lay within the agreed upon Soviet zone. Now it’s 1941 and the Wehrmacht returns. With no intention of withdrawals.",1939年，苏联和第三帝国摧毁了波兰这个国家，并瓜分了其领土。在入侵期间，德军抵达了利沃夫，但由于这座城市位于商定好的苏联控制区内，于是德军选择了退让。现在时值1941年，德国国防军回来了。这一次他们完全没有退让的意图。,1939 年，苏联和第三帝国摧毁波兰国家，瓜分其领土。入侵期间德军抵达利沃夫，但因该城位于商定的苏联控制区内而撤退。现在是 1941 年，德军回来了，这次无意撤退。,改译,独立复核 R_v130_history,T11,对照历史说明与原文。,1939利沃夫撤离与1941重返，对照8943。,base/localization/eng/tooltips.yml,1849,8544
 8966,tooltips,id_super_tooltip_milestone_barbarossa_sieg_im_osten,Take and hold Noginsk in Gates of Moscow scenario,在莫斯科大门场景中拿下并守住诺金斯克,在莫斯科大门关卡中占领并守住诺金斯克,改译,独立复核 R_M29,T04,核对目标、地名及关卡术语。,Take and hold 同时表达占领和守住。,base/localization/eng/tooltips.yml,1855,8533
 8967,tooltips,id_super_tooltip_milestone_barbarossa_sieg_im_osten_details,"Having declared “Sieg im Westen” after the fall of France, the propaganda arm of the Third
 Reich had anticipated making a similar proclamation in the east before the end of 1941.
 ",第三帝国的宣传部门曾于法国沦陷后发表了“西线的胜利”宣言，他们期望在1941年年底之前能在东线也做一个类似的宣告。,"第三帝国的宣传部门在法国陷落后宣布了“西线胜利”，
 并期待在 1941 年底前在东线发表类似声明。
-",改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1857,8534
+",改译,独立复核 R_v130_history,T11,对照历史说明与原文。,西线宣传口号与8935一致，东线预期完整。,base/localization/eng/tooltips.yml,1857,8534
 8968,tooltips,id_super_tooltip_milestone_barbarossa_less_rotten_than_expected,"Complete Gates of Moscow scenario without capturing Noginsk
 ",在不占领诺金斯克的情况下完成莫斯科大门场景,"在不占领诺金斯克的情况下完成莫斯科大门关卡
 ",改译,独立复核 R_M29,T04,核对目标、地名及关卡术语。,without capturing 为不占领，保留末尾换行。,base/localization/eng/tooltips.yml,1861,8527
@@ -16363,7 +16363,7 @@ But eventually the tide would turn.
 这被证明是二战中最大的误判之一。
 苏联人民将承受难以置信的苦难
 和失败，但局势最终会逆转。
-",改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1863,8528
+",改译,独立复核 R_v130_history,T11,对照历史说明与原文。,引语归属不确定性、德军误判、苏联人民苦难及局势逆转。,base/localization/eng/tooltips.yml,1863,8528
 8970,tooltips,id_super_tooltip_milestone_barbarossa_charge_of_the_heavy_brigade,"Take Sevastopol in Sevastopol Assault
 ",在塞瓦斯托波尔突袭战场景中占领塞瓦斯托波尔,"在塞瓦斯托波尔突袭战关卡中占领塞瓦斯托波尔
 ",改译,独立复核 R_M29,T04,补全关卡标签“塞瓦斯托波尔突袭战”，保留占领。,补全关卡标签“塞瓦斯托波尔突袭战”，保留占领。,base/localization/eng/tooltips.yml,1871,8521
@@ -16371,9 +16371,9 @@ But eventually the tide would turn.
 Wehrmacht and a symbol of Soviet resistance. Take it ahead of the historically timeframe for
 this special commendation.
 ",历史上，塞瓦斯托波尔顽强地坚守了将近九个月，它成为了德国国防军的心头刺，以及苏军顽强抵抗的标志。超越历史的时间框架提前拿下它可以获得此特殊嘉奖。,"历史上，塞瓦斯托波尔英勇坚守近九个月，
-是德军的一根眼中钉，也是苏军抵抗的象征。
+是德军的眼中钉，也是苏军抵抗的象征。
 比历史上更早攻占它，即可获得这项特别嘉奖。
-",改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1873,8522
+",改译,独立复核 R_v130_history,T11,塞瓦斯托波尔近9个月及提前占领的嘉奖条件。,塞瓦斯托波尔近9个月及提前占领的嘉奖条件。,base/localization/eng/tooltips.yml,1873,8522
 8972,tooltips,id_super_tooltip_milestone_barbarossa_romanian_blitz,"Capture Odessa in Odessa scenario
 ",在敖德萨场景中占领敖德萨,"在敖德萨关卡中占领敖德萨中心
 ",改译,独立复核 R_M29,T04,配置目标标签为敖德萨中心，使用该目标全名。,配置目标标签为敖德萨中心，使用该目标全名。,base/localization/eng/tooltips.yml,1878,8531
@@ -16383,9 +16383,9 @@ losses - though even these would pale at Stalingrad, where the Romanian Army was
 destroyed.
 ",罗马尼亚军在包围敖德萨时付出了约九万两千伤亡的代价，而该要塞直到苏军撤离才被占下。在蒙受了如此严重的损失后，罗马尼亚军一直没有完全恢复过来——虽然这与在斯大林格勒时的情况相比不值一提，在那里，罗马尼亚军本质上被完全歼灭了。,"罗马尼亚军围攻敖德萨时伤亡约 9.2 万人，
 直到苏军撤离后才占领该要塞。罗马尼亚军始终未从
-如此严重的损失中完全恢复；但与斯大林格勒相比，
-这仍相形见绌，在那里罗马尼亚军事实上被摧毁。
-",改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1880,8532
+如此严重的损失中完全恢复；而斯大林格勒的损失更为惨重，
+罗马尼亚军在那里事实上被摧毁。
+",改译,独立复核 R_v130_history,T11,敖德萨92000伤亡与斯大林格勒惨重损失的比较。,敖德萨92000伤亡与斯大林格勒惨重损失的比较。,base/localization/eng/tooltips.yml,1880,8532
 8974,tooltips,id_super_tooltip_milestone_barbarossa_the_guards_reborn,"Complete Yelnya scenario without holding Yelnya
 ",在不据守叶尔尼亚的情况下完成叶尔尼亚场景,"在未守住叶尔尼亚的情况下完成叶尔尼亚关卡
 ",改译,独立复核 R_M29,T04,do_not_take 为真，按术语表及 8966、8976 统一 Hold 为守住。,do_not_take 为真，按术语表及 8966、8976 统一 Hold 为守住。,base/localization/eng/tooltips.yml,1886,8539
@@ -16401,7 +16401,7 @@ operations near Smolensk.
 转而诉诸俄罗斯民族主义、自豪感和历史。于是“近卫”
 等沙俄时代的称谓重获新生。首批获得这一荣誉称号的苏军单位，
 是参加斯摩棱斯克附近进攻作战的几个师。
-",改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1888,8540
+",改译,独立复核 R_v130_history,T11,对照历史说明与原文。,斯大林诉诸俄罗斯民族主义、沙俄近卫称号及斯摩棱斯克进攻。,base/localization/eng/tooltips.yml,1888,8540
 8976,tooltips,id_super_tooltip_milestone_barbarossa_red_guards_repulsed,"Hold Yelnya in Yelnya scenario
 ",在叶尔尼亚场景中据守叶尔尼亚,"在叶尔尼亚关卡中守住叶尔尼亚
 ",改译,独立复核 R_M29,T04,与 8974 对照正向条件，Hold 按术语表用守住。,与 8974 对照正向条件，Hold 按术语表用守住。,base/localization/eng/tooltips.yml,1896,8529
@@ -16417,7 +16417,7 @@ operations near Smolensk.
 转而诉诸俄罗斯民族主义、自豪感和历史。于是“近卫”
 等沙俄时代的称谓重获新生。首批获得这一荣誉称号的苏军单位，
 是参加斯摩棱斯克附近进攻作战的几个师。
-",改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1898,8530
+",改译,独立复核 R_v130_history,T11,对照历史说明与原文。,与8975同段历史说明，译文一致。,base/localization/eng/tooltips.yml,1898,8530
 8978,tooltips,id_super_tooltip_milestone_barbarossa_hakkaa_paalle,"Take Petrozavodsk in Jatkosota scenario
 ",在继续战争场景中占领彼得罗扎沃茨克,"在继续战争关卡中占领彼得罗扎沃茨克
 ",改译,独立复核 R_M29,T04,核对目标、地名及关卡术语。,Jatkosota 对应继续战争，保留占领。,base/localization/eng/tooltips.yml,1906,8523
@@ -16433,7 +16433,7 @@ Another memorable Finnish outburst was “tulta munille!” - “fire for the nu
 芬兰军的战斗口号“hakkaa päälle pohjan poika”
 大致意为“砍倒他们，北方之子”。
 另一句令人难忘的呐喊是“tulta munille!”——“朝卵蛋开火！”
-",改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1908,8524
+",改译,独立复核 R_v130_history,T11,对照历史说明与原文。,芬兰继续战争、1939边界及两句外语口号完整。,base/localization/eng/tooltips.yml,1908,8524
 8980,tooltips,id_super_tooltip_milestone_barbarossa_the_900_days,"Complete Schlüsselburg scenario
 ",完成什利谢利堡场景,"完成什利谢利堡关卡
 ",改译,独立复核 R_M29,T04,核对目标、地名及关卡术语。,Complete 为完成，什利谢利堡与关卡标签一致。,base/localization/eng/tooltips.yml,1916,8537
@@ -16445,7 +16445,7 @@ and its population - off the face of the earth.
 “革命的摇篮”经历了难以言表的恐怖，
 直到 1944 年才完全解围。希特勒从未打算占领
 这座城市，而是计划将它连同居民一起从地球上抹去。
-",改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1918,8538
+",改译,独立复核 R_v130_history,T11,对照历史说明与原文。,列宁格勒1944完全解围及抹去城市和居民的叙述。,base/localization/eng/tooltips.yml,1918,8538
 8982,tooltips,id_super_tooltip_milestone_barbarossa_a_bridge_way_too_far,"Take Don Bridgehead objective in Rostov
 ",在罗斯托夫场景中占领顿河桥头堡,"在罗斯托夫关卡中占领“顿河桥头堡”目标
 ",改译,独立复核 R_M29,T04,目标配置对应 5677，保留占领及目标名称。,目标配置对应 5677，保留占领及目标名称。,base/localization/eng/tooltips.yml,1924,8519
@@ -16453,11 +16453,11 @@ and its population - off the face of the earth.
 detachments even managed to seize bridges over the Don River, but the Germans were unable
 to reinforce these positions and they had to be given up. Within days, 1st Panzer Army was
 forced to abandon Rostov altogether and withdraw to their start lines on the Mius River.
-",1941年11月，一支不堪负荷而精疲力尽的第1装甲集团军部队设法攻占了罗斯托夫。有两个小分队甚至成功占据了顿河上的大桥，但由于德军实在无力支援这些阵地，最后不得不选择了放弃。几天之内，第1装甲集团军被迫完全放弃了罗斯托夫，并撤退到了他们位于米乌斯河的起始防线。,"1941 年 11 月，兵力损耗、战线过长的第1装甲集团军攻占了罗斯托夫。
+",1941年11月，一支不堪负荷而精疲力尽的第1装甲集团军部队设法攻占了罗斯托夫。有两个小分队甚至成功占据了顿河上的大桥，但由于德军实在无力支援这些阵地，最后不得不选择了放弃。几天之内，第1装甲集团军被迫完全放弃了罗斯托夫，并撤退到了他们位于米乌斯河的起始防线。,"1941 年 11 月，兵力损耗、部署过度延伸的第1装甲集团军攻占了罗斯托夫。
 两个小分队甚至夺取了顿河上的桥梁，
 但德军无力增援这些阵地，只得放弃。几天后，
 第1装甲集团军被迫完全撤出罗斯托夫，退回米乌斯河出发阵地。
-",改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1926,8520
+",改译,独立复核 R_v130_history,T11,1941年11月、顿河桥梁、罗斯托夫撤退与米乌斯河。,1941年11月、顿河桥梁、罗斯托夫撤退与米乌斯河。,base/localization/eng/tooltips.yml,1926,8520
 8984,tooltips,id_super_tooltip_milestone_barbarossa_south_by_southwest,"Complete ""Kiev"" battle
 ",完成“基辅”场景,"完成“基辅”之战
 ",改译,独立复核 R_M29,T04,英文用 battle，配置对应基辅关卡，保留引号及完成条件。,英文用 battle，配置对应基辅关卡，保留引号及完成条件。,base/localization/eng/tooltips.yml,1932,8535
@@ -16469,7 +16469,7 @@ commander, Gen. Mikhail Kirponos, was killed in action trying to break the encir
 和第聂伯河的苏军，形成军事史上规模最大的包围圈。
 苏军西南方面军几乎全军覆没，约 50 万人被俘。
 方面军司令米哈伊尔·基尔波诺斯将军在试图突围时阵亡。
-",改译,待独立复核,T11,对照历史说明与原文。,,base/localization/eng/tooltips.yml,1934,8536
+",改译,独立复核 R_v130_history,T11,对照历史说明与原文。,1941年9月基辅第聂伯河、装甲集群、约50万俘虏及基尔波诺斯阵亡。,base/localization/eng/tooltips.yml,1934,8536
 8986,tooltips,id_super_tooltip_milestone_moscow_hero_of_the_soviet_union,"Complete Tikhvin Offensive scenario
 ",完成季赫温进攻战场景,"完成季赫温进攻战关卡
 ",改译,独立复核 R_M29,T04,补全季赫温进攻战关卡名称。,补全季赫温进攻战关卡名称。,base/localization/eng/tooltips.yml,1940,8691

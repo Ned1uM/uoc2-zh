@@ -4,10 +4,10 @@
  "total": 16805,
  "covered": 16805,
  "unread": 0,
- "reviewed": 7454,
+ "reviewed": 7551,
  "states": {
-  "保留": 10000,
-  "改译": 6339,
+  "保留": 9995,
+  "改译": 6344,
   "存疑": 466
  },
  "modules": {
@@ -92,8 +92,8 @@
    "改译": 121
   },
   "objectives": {
-   "保留": 1343,
-   "改译": 114,
+   "保留": 1339,
+   "改译": 118,
    "存疑": 1
   },
   "reminders": {
@@ -105,8 +105,8 @@
    "改译": 45
   },
   "scenarios": {
-   "保留": 68,
-   "改译": 151
+   "保留": 67,
+   "改译": 152
   },
   "scenarios_africa": {
    "改译": 50
@@ -3240,13 +3240,12 @@
    "source": "base/localization/eng/army_text.yml",
    "line": 806,
    "chi_line": 4114,
-   "review_note": "独立对照英文核对部队、指挥官及任务。",
+   "review_note": "独立对照英文核对部队、指挥官及任务。；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
    "state": "改译",
    "batch": "H05",
-   "text": "美国第9集团军将投入沿西墙展开的艰苦冬季战斗。\n它必须执行并不起眼却至关重要的任务：\n向鲁尔河和莱茵河推进并渡河，随后包围鲁尔地区，\n迅速横穿德国中部。准备在茂密森林\n和城市地形中发动残酷的正面进攻，天气往往也十分恶劣。\n",
-   "note": "逐句对照，核对番号、战役术语和语气",
-   "review": "独立复核 RS_H",
-   "soft_wrap": true
+   "text": "美国第9集团军将投入沿西墙展开的艰苦冬季战斗。\n它必须执行并不起眼却至关重要的任务：\n向罗尔河和莱茵河推进并渡河，随后包围鲁尔地区，\n迅速横穿德国中部。准备在茂密森林\n和城市地形中发动残酷的正面进攻，天气往往也十分恶劣。\n",
+   "note": "独立对照英文核对部队、指挥官及任务。；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
+   "review": "独立复核 RS_H"
   },
   {
    "n": 186,
@@ -15599,12 +15598,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 170,
    "chi_line": 584,
-   "review_note": "",
+   "review_note": "Bastogne 对照地图／目标／关卡键及历史说明 8925，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D010",
    "text": "巴斯通",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 958,
@@ -16159,12 +16158,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 205,
    "chi_line": 619,
-   "review_note": "",
+   "review_note": "Berlin 对照地图／目标／关卡键及历史说明 8937，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D003",
    "text": "柏林",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 993,
@@ -20559,12 +20558,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 480,
    "chi_line": 894,
-   "review_note": "",
+   "review_note": "法语 Dunkerque 和英语 Dunkirk 同地；地图1267、目标5691、关卡7191和8949一致。",
    "state": "保留",
    "batch": "D004",
    "text": "敦刻尔克",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 1268,
@@ -26175,12 +26174,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 831,
    "chi_line": 1245,
-   "review_note": "",
+   "review_note": "Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D005",
    "text": "基辅",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 1619,
@@ -28079,12 +28078,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 950,
    "chi_line": 1364,
-   "review_note": "",
+   "review_note": "Leningrad 对照地图／目标／关卡键及历史说明 8981，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D006",
    "text": "列宁格勒",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 1738,
@@ -28095,12 +28094,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 951,
    "chi_line": 1365,
-   "review_note": "",
+   "review_note": "Leningrad South 对照地图／目标／关卡键及历史说明 8981，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D006",
    "text": "列宁格勒南部",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 1739,
@@ -29119,12 +29118,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1015,
    "chi_line": 1429,
-   "review_note": "",
+   "review_note": "波兰语 Lwów 和无附加符式 Lwow 同地；地图1802、目标6028/6029/6759与8943/8965一致。",
    "state": "保留",
    "batch": "D006",
    "text": "利沃夫",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 1803,
@@ -32799,12 +32798,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1245,
    "chi_line": 1659,
-   "review_note": "",
+   "review_note": "Odessa 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D007",
    "text": "敖德萨",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 2033,
@@ -36447,12 +36446,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1473,
    "chi_line": 1887,
-   "review_note": "",
+   "review_note": "Rostov 对照地图／目标／关卡键及历史说明 8983，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D008",
    "text": "罗斯托夫",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 2261,
@@ -36559,12 +36558,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1480,
    "chi_line": 1894,
-   "review_note": "",
+   "review_note": "Ruhr 对照地图／目标／关卡键及历史说明 8927，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D008",
    "text": "鲁尔",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 2268,
@@ -37679,12 +37678,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1550,
    "chi_line": 1964,
-   "review_note": "",
+   "review_note": "Sevastopol 对照地图／目标／关卡键及历史说明 8971，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D008",
    "text": "塞瓦斯托波尔",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 2338,
@@ -38559,12 +38558,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1605,
    "chi_line": 2019,
-   "review_note": "",
+   "review_note": "Smolensk 对照地图／目标／关卡键及历史说明 8975，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D008",
    "text": "斯摩棱斯克",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 2393,
@@ -39135,12 +39134,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1641,
    "chi_line": 2055,
-   "review_note": "",
+   "review_note": "Stalingrad 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D008",
    "text": "斯大林格勒",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 2429,
@@ -43215,12 +43214,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1896,
    "chi_line": 2310,
-   "review_note": "",
+   "review_note": "德语 Wien 与历史说明8919的 Vienna 同地，城市2683及目标6675一致。",
    "state": "保留",
    "batch": "D009",
    "text": "维也纳",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 2684,
@@ -87727,12 +87726,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 105,
    "chi_line": 5575,
-   "review_note": "",
+   "review_note": "Bastogne 对照地图／目标／关卡键及历史说明 8925，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D011",
    "text": "巴斯通",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 5466,
@@ -88127,12 +88126,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 130,
    "chi_line": 5600,
-   "review_note": "",
+   "review_note": "Berlin 对照地图／目标／关卡键及历史说明 8937，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D011",
    "text": "柏林",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 5491,
@@ -91343,12 +91342,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 331,
    "chi_line": 5801,
-   "review_note": "",
+   "review_note": "法语 Dunkerque 和英语 Dunkirk 同地；地图1267、目标5691、关卡7191和8949一致。",
    "state": "保留",
    "batch": "D012",
    "text": "敦刻尔克",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 5692,
@@ -91407,12 +91406,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 335,
    "chi_line": 5805,
-   "review_note": "",
+   "review_note": "Eben Emael 对照地图／目标／关卡键及历史说明 8947，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D012",
    "text": "埃本埃马尔",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 5696,
@@ -94847,12 +94846,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 550,
    "chi_line": 6020,
-   "review_note": "",
+   "review_note": "Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D013",
    "text": "基辅",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 5911,
@@ -94863,12 +94862,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 551,
    "chi_line": 6021,
-   "review_note": "",
+   "review_note": "Kiev Crossing 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D013",
    "text": "基辅渡口",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 5912,
@@ -96031,12 +96030,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 624,
    "chi_line": 6094,
-   "review_note": "",
+   "review_note": "Leningrad 对照地图／目标／关卡键及历史说明 8981，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D013",
    "text": "列宁格勒",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 5985,
@@ -96735,12 +96734,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 668,
    "chi_line": 6140,
-   "review_note": "",
+   "review_note": "波兰语 Lwów 和无附加符式 Lwow 同地；地图1802、目标6028/6029/6759与8943/8965一致。",
    "state": "保留",
    "batch": "D013",
    "text": "利沃夫",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6029,
@@ -96751,12 +96750,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 669,
    "chi_line": 6141,
-   "review_note": "",
+   "review_note": "波兰语 Lwów 和无附加符式 Lwow 同地；地图1802、目标6028/6029/6759与8943/8965一致。",
    "state": "保留",
    "batch": "D013",
    "text": "利沃夫",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6030,
@@ -98015,12 +98014,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 748,
    "chi_line": 6220,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "Mius Liman 为米乌斯河口，brief/full 对照6108/6762，省去重复河字。",
+   "state": "改译",
    "batch": "D013",
-   "text": "米乌斯河河口",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "米乌斯河口",
+   "note": "Mius Liman 为米乌斯河口，brief/full 对照6108/6762，省去重复河字。",
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6109,
@@ -98031,12 +98030,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 749,
    "chi_line": 6221,
-   "review_note": "",
+   "review_note": "Modlin 对照地图／目标／关卡键及历史说明 8941，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D013",
    "text": "莫德林",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6110,
@@ -99311,12 +99310,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 829,
    "chi_line": 6301,
-   "review_note": "",
+   "review_note": "Odessa 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D014",
    "text": "敖德萨",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6190,
@@ -102047,12 +102046,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1000,
    "chi_line": 6472,
-   "review_note": "",
+   "review_note": "Road to Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D014",
    "text": "通往基辅之路",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6361,
@@ -102111,12 +102110,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1004,
    "chi_line": 6476,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
+   "state": "改译",
    "batch": "D015",
-   "text": "鲁尔河大坝",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "罗尔河大坝",
+   "note": "Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6365,
@@ -102127,12 +102126,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1005,
    "chi_line": 6477,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
+   "state": "改译",
    "batch": "D015",
-   "text": "鲁尔河",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "罗尔河",
+   "note": "Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6366,
@@ -102255,12 +102254,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1013,
    "chi_line": 6485,
-   "review_note": "",
+   "review_note": "Rostov 对照地图／目标／关卡键及历史说明 8983，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D015",
    "text": "罗斯托夫",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6374,
@@ -102431,12 +102430,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1024,
    "chi_line": 6496,
-   "review_note": "",
+   "review_note": "Ruhr 对照地图／目标／关卡键及历史说明 8927，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D015",
    "text": "鲁尔",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6385,
@@ -103215,12 +103214,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1073,
    "chi_line": 6545,
-   "review_note": "",
+   "review_note": "Sevastopol 对照地图／目标／关卡键及历史说明 8971，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D015",
    "text": "塞瓦斯托波尔",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6434,
@@ -103743,12 +103742,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1106,
    "chi_line": 6578,
-   "review_note": "",
+   "review_note": "Smolensk 对照地图／目标／关卡键及历史说明 8975，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D015",
    "text": "斯摩棱斯克",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6467,
@@ -104207,12 +104206,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1135,
    "chi_line": 6607,
-   "review_note": "",
+   "review_note": "Stalingrad 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D015",
    "text": "斯大林格勒",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6496,
@@ -105535,12 +105534,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1218,
    "chi_line": 6690,
-   "review_note": "",
+   "review_note": "To Leningrad 对照地图／目标／关卡键及历史说明 8981，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D015",
    "text": "前往列宁格勒",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6579,
@@ -107087,12 +107086,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1315,
    "chi_line": 6787,
-   "review_note": "",
+   "review_note": "德语 Wien 与历史说明8919的 Vienna 同地，城市2683及目标6675一致。",
    "state": "保留",
    "batch": "D016",
    "text": "维也纳",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6676,
@@ -108431,12 +108430,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1403,
    "chi_line": 6871,
-   "review_note": "",
+   "review_note": "波兰语 Lwów 和无附加符式 Lwow 同地；地图1802、目标6028/6029/6759与8943/8965一致。",
    "state": "保留",
    "batch": "D016",
    "text": "利沃夫",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6760,
@@ -108479,12 +108478,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1406,
    "chi_line": 6874,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "Mius Liman 为米乌斯河口，brief/full 对照6108/6762，省去重复河字。",
+   "state": "改译",
    "batch": "D016",
-   "text": "米乌斯河河口",
-   "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "text": "米乌斯河口",
+   "note": "Mius Liman 为米乌斯河口，brief/full 对照6108/6762，省去重复河字。",
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6763,
@@ -108591,12 +108590,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1413,
    "chi_line": 6881,
-   "review_note": "",
+   "review_note": "Odessa 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D016",
    "text": "敖德萨",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6770,
@@ -109007,12 +109006,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1439,
    "chi_line": 6907,
-   "review_note": "",
+   "review_note": "Road to Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D016",
    "text": "通往基辅之路",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6796,
@@ -109167,12 +109166,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1449,
    "chi_line": 6917,
-   "review_note": "",
+   "review_note": "Smolensk 对照地图／目标／关卡键及历史说明 8975，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D016",
    "text": "斯摩棱斯克",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 6806,
@@ -114351,12 +114350,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 292,
    "chi_line": 7229,
-   "review_note": "",
+   "review_note": "Push to the Ruhr 对照地图／目标／关卡键及历史说明 8927，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "进军鲁尔",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7130,
@@ -114559,12 +114558,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 305,
    "chi_line": 7242,
-   "review_note": "",
+   "review_note": "Bastogne 对照地图／目标／关卡键及历史说明 8925，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "巴斯通",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7143,
@@ -114719,12 +114718,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 315,
    "chi_line": 7252,
-   "review_note": "",
+   "review_note": "Berlin 对照地图／目标／关卡键及历史说明 8937，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "柏林",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7153,
@@ -115231,12 +115230,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 347,
    "chi_line": 7284,
-   "review_note": "",
+   "review_note": "Dnieper 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "第聂伯河",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7185,
@@ -115247,12 +115246,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 348,
    "chi_line": 7285,
-   "review_note": "",
+   "review_note": "Rush for the Dnieper 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "改译",
    "batch": "D018",
    "text": "奔向第聂伯河",
    "note": "补出 Rush for。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7186,
@@ -115263,12 +115262,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 349,
    "chi_line": 7286,
-   "review_note": "",
+   "review_note": "Dnieper Crossings 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "第聂伯河渡口",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7187,
@@ -115343,12 +115342,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 354,
    "chi_line": 7291,
-   "review_note": "",
+   "review_note": "法语 Dunkerque 和英语 Dunkirk 同地；地图1267、目标5691、关卡7191和8949一致。",
    "state": "保留",
    "batch": "D018",
    "text": "敦刻尔克",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7192,
@@ -115375,12 +115374,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 356,
    "chi_line": 7294,
-   "review_note": "",
+   "review_note": "Road to Smolensk 对照地图／目标／关卡键及历史说明 8975，保持地名及方向、渡口或行动含义。",
    "state": "改译",
    "batch": "D018",
    "text": "通往斯摩棱斯克之路",
    "note": "按英文修正标题。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7194,
@@ -116047,12 +116046,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 398,
    "chi_line": 7336,
-   "review_note": "",
+   "review_note": "Izyum-Mius 对照地图／目标／关卡键及历史说明 8983，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "伊久姆-米乌斯河",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7236,
@@ -116159,12 +116158,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 405,
    "chi_line": 7343,
-   "review_note": "",
+   "review_note": "Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "基辅",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7243,
@@ -116175,12 +116174,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 406,
    "chi_line": 7344,
-   "review_note": "",
+   "review_note": "Kiev 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "基辅",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7244,
@@ -116191,12 +116190,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 407,
    "chi_line": 7345,
-   "review_note": "",
+   "review_note": "Kiev-Zhitomir 对照地图／目标／关卡键及历史说明 8985，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "基辅-日托米尔",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7245,
@@ -116399,12 +116398,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 420,
    "chi_line": 7358,
-   "review_note": "",
+   "review_note": "Leningrad-Novgorod 对照地图／目标／关卡键及历史说明 8981，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "列宁格勒-诺夫哥罗德战役",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7258,
@@ -116735,12 +116734,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 441,
    "chi_line": 7379,
-   "review_note": "",
+   "review_note": "Mława to Modlin 对照地图／目标／关卡键及历史说明 8941，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "从姆瓦瓦到莫德林",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7279,
@@ -116943,12 +116942,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 454,
    "chi_line": 7392,
-   "review_note": "",
+   "review_note": "Odessa 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "敖德萨",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7292,
@@ -117343,12 +117342,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 479,
    "chi_line": 7417,
-   "review_note": "",
+   "review_note": "Rostov 对照地图／目标／关卡键及历史说明 8983，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "罗斯托夫",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7317,
@@ -117391,12 +117390,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 482,
    "chi_line": 7420,
-   "review_note": "",
+   "review_note": "Ruhr Assault 对照地图／目标／关卡键及历史说明 8927，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "鲁尔突袭",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7320,
@@ -117567,12 +117566,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 493,
    "chi_line": 7431,
-   "review_note": "",
+   "review_note": "Sevastopol Assault 对照地图／目标／关卡键及历史说明 8971，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "塞瓦斯托波尔突袭战",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7331,
@@ -117647,12 +117646,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 498,
    "chi_line": 7436,
-   "review_note": "",
+   "review_note": "Smolensk 对照地图／目标／关卡键及历史说明 8975，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "斯摩棱斯克",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7336,
@@ -117727,12 +117726,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 503,
    "chi_line": 7441,
-   "review_note": "",
+   "review_note": "Stalingrad 对照地图／目标／关卡键及历史说明 8973，保持地名及方向、渡口或行动含义。",
    "state": "保留",
    "batch": "D018",
    "text": "斯大林格勒",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_geography"
   },
   {
    "n": 7341,
@@ -119121,12 +119120,12 @@
    "source": "base/localization/eng/scenarios.yml",
    "line": 167,
    "chi_line": 2969,
-   "review_note": "",
+   "review_note": "Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
    "state": "改译",
    "batch": "J02",
-   "text": "指挥官，肃清许特根森林这一目标看似有限，但不要误以为容易：这将是一场硬仗。我们将调拨更多轰炸机编队支援你的推进，但天气可能限制其作用。一旦发现夺取鲁尔河大坝的机会，立即行动！最后，务必守住平静的阿登地段，不要丢失阵地。",
-   "note": "对照原文核对任务、地名和军制。",
-   "review": "待独立复核"
+   "text": "指挥官，肃清许特根森林这一目标看似有限，但不要误以为容易：这将是一场硬仗。我们将调拨更多轰炸机编队支援你的推进，但天气可能限制其作用。一旦发现夺取罗尔河大坝的机会，立即行动！最后，务必守住平静的阿登地段，不要丢失阵地。",
+   "note": "Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
+   "review": "独立复核 R_v130_roer_briefings"
   },
   {
    "n": 7428,
@@ -119933,11 +119932,11 @@
    "source": "base/localization/eng/scenarios.yml",
    "line": 451,
    "chi_line": 3097,
-   "review_note": "第9集团军延后两周",
+   "review_note": "第9集团军延后两周；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
    "state": "改译",
    "batch": "J05",
-   "text": "该向莱茵河推进了。加拿大第1集团军已准备好发起进攻。\n德军放水淹没了鲁尔河沿岸地区，\n美军第9集团军还要再等两周才能参战。\n",
-   "note": "第9集团军延后两周",
+   "text": "该向莱茵河推进了。加拿大第1集团军已准备好发起进攻。\n德军放水淹没了罗尔河沿岸地区，\n美军第9集团军还要再等两周才能参战。\n",
+   "note": "第9集团军延后两周；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
    "review": "独立复核 R_P01"
   },
   {
@@ -121260,12 +121259,12 @@
    "source": "base/localization/eng/scenarios.yml",
    "line": 881,
    "chi_line": 7748,
-   "review_note": "",
-   "state": "保留",
+   "review_note": "Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
+   "state": "改译",
    "batch": "J07",
-   "text": "突破亚琛及周围的齐格菲防线后，美军准备肃清鲁尔河西侧的敌军，从而继续推进。如果能同时占领鲁尔河大坝就更加锦上添花了，因为这能防止德军用水淹该地区的方式来拖延盟军未来的攻势。",
-   "note": "对照原文核对战况、军制与因果。",
-   "review": "待独立复核"
+   "text": "突破亚琛及周围的齐格菲防线后，美军准备肃清罗尔河西侧的敌军，从而继续推进。如果能同时占领罗尔河大坝就更加锦上添花了，因为这能防止德军用水淹该地区的方式来拖延盟军未来的攻势。",
+   "note": "Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
+   "review": "独立复核 R_v130_roer_briefings"
   },
   {
    "n": 7560,
@@ -122071,11 +122070,11 @@
    "source": "base/localization/eng/scenarios.yml",
    "line": 1163,
    "chi_line": 7884,
-   "review_note": "集团军群与南北钳击",
+   "review_note": "集团军群与南北钳击；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
    "state": "改译",
    "batch": "J08",
-   "text": "1945年冬季即将结束，第21集团军群准备继续向莱茵河推进。北面的加拿大第1集团军将发起“真实”行动。由美国第9集团军在南面发动钳击的“手榴弹”行动则推迟至鲁尔河洪水消退之后。",
-   "note": "对照原文核对战况、军制及教程术语。",
+   "text": "1945年冬季即将结束，第21集团军群准备继续向莱茵河推进。北面的加拿大第1集团军将发起“真实”行动。由美国第9集团军在南面发动钳击的“手榴弹”行动则推迟至罗尔河洪水消退之后。",
+   "note": "集团军群与南北钳击；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
    "review": "独立复核 R_P01"
   },
   {
@@ -143295,13 +143294,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1674,
    "chi_line": 8755,
-   "review_note": "",
+   "review_note": "Festungs包含地区、城镇和城市，命令守至最后一人。",
    "state": "改译",
    "batch": "T09",
-   "text": "战争后期，希特勒多次将重要地区、\n城镇指定为“要塞”，要求守军战斗\n到最后一人。各处坚守的成效差异很大。\n",
-   "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "战争后期，希特勒多次将重要地区、城镇或\n城市指定为“要塞”，要求这些地方的守军战斗\n到最后一人。各处坚守的成效差异很大。\n",
+   "note": "Festungs包含地区、城镇和城市，命令守至最后一人。",
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8918,
@@ -143328,12 +143326,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1681,
    "chi_line": 8781,
-   "review_note": "",
+   "review_note": "1945年4月中旬及维也纳苏军占领准确。",
    "state": "改译",
    "batch": "T09",
    "text": "历史上，维也纳于 1945 年 4 月中旬被苏军占领。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8920,
@@ -143376,11 +143374,11 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1692,
    "chi_line": 8734,
-   "review_note": "roer_dams 对应鲁尔河大坝，Take 译占领；6 回合未见于英文，不增译。",
+   "review_note": "roer_dams 对应鲁尔河大坝，Take 译占领；6 回合未见于英文，不增译。；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
    "state": "改译",
    "batch": "T04",
-   "text": "在许特根关卡中占领鲁尔河大坝。\n",
-   "note": "核对目标、地名及关卡术语。",
+   "text": "在许特根关卡中占领罗尔河大坝。\n",
+   "note": "roer_dams 对应鲁尔河大坝，Take 译占领；6 回合未见于英文，不增译。；v1.3.0 关联地名复验：Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
    "review": "独立复核 R_M28"
   },
   {
@@ -143392,13 +143390,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1694,
    "chi_line": 8735,
-   "review_note": "",
+   "review_note": "Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
    "state": "改译",
    "batch": "T09",
-   "text": "鲁尔河大坝是盟军非常重视的目标，\n因为大坝被毁引发的洪水可能严重妨碍\n该地区的进攻。历史上德军成功炸毁大坝，\n使美军第9集团军的行动推迟了两周。\n",
-   "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "罗尔河大坝是盟军非常重视的目标，\n因为大坝被毁引发的洪水可能严重妨碍\n该地区的进攻。历史上德军成功炸毁大坝，\n使美军第9集团军的行动推迟了两周。\n",
+   "note": "Roer/Rur 是默兹河支流，与鲁尔工业区 Ruhr 为不同地理实体；采用战史见载的罗尔河译法，联查目标、大坝、战役简报及里程碑。",
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8924,
@@ -143425,12 +143422,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1702,
    "chi_line": 8764,
-   "review_note": "",
+   "review_note": "日期、冯·吕特维茨、巴斯通、第101空降师与麦考利夫拒降引语准确。",
    "state": "改译",
    "batch": "T09",
    "text": "1944 年 12 月 22 日，德国将军冯·吕特维茨\n向被围困在巴斯通的美军第101空降师提出投降条件。\n受围的安东尼·麦考利夫将军只回了一句：“胡扯！”\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143458,12 +143455,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1709,
    "chi_line": 8747,
-   "review_note": "",
+   "review_note": "Ruhr工业及资源中心与输掉战争的因果完整。",
    "state": "改译",
    "batch": "T09",
    "text": "鲁尔是德国最大的资源和工业中心。\n对德国而言，失去这一地区就意味着输掉战争。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143491,12 +143488,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1715,
    "chi_line": 8743,
-   "review_note": "",
+   "review_note": "1938慕尼黑、1939保护国及1945年4至5月解放、傀儡国家语气完整。",
    "state": "改译",
    "batch": "T09",
    "text": "二战期间，今天的捷克地区命运坎坷：1938 年慕尼黑会议上被法国\n和英国抛弃，1939 年又被德国完全占领，\n成为“保护国”。1945 年 4 月至 5 月，\n红军终于解放了这里，但它随后事实上沦为苏联的傀儡国家。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143524,13 +143521,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1723,
    "chi_line": 8775,
-   "review_note": "",
+   "review_note": "争夺德国科学家、NASA及登月竞赛的关系。",
    "state": "改译",
    "batch": "T09",
-   "text": "战后，东西方都争相争取德国高级科学家。\n其中最有名的一批后来进入美国国家航空航天局工作。\n在登月竞赛期间，德国火箭科学家对该机构产生了重大影响。\n",
-   "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "战后，东西方都争相搜罗德国高级科学家。\n其中最有名的一批后来进入美国国家航空航天局工作。\n在登月竞赛期间，德国火箭科学家对该机构产生了重大影响。\n",
+   "note": "争夺德国科学家、NASA及登月竞赛的关系。",
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8932,
@@ -143557,12 +143553,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1730,
    "chi_line": 8757,
-   "review_note": "",
+   "review_note": "法国山地猎兵、绿色血液引语和法文准确。",
    "state": "改译",
    "batch": "T04",
    "text": "据说法国山地猎兵（Chasseurs Alpins）流淌着“绿色血液”。\n",
    "note": "核对目标、地名及关卡术语。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8934,
@@ -143589,12 +143585,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1735,
    "chi_line": 8779,
-   "review_note": "",
+   "review_note": "1940英法被逐出大陆，德国宣传西线胜利，反讽完整。",
    "state": "改译",
    "batch": "T09",
    "text": "1940 年，德军将英法部队逐出欧洲大陆时，\n德国宣传将其称为“西线胜利”。\n事实证明，这个结论下得有些早。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143622,12 +143618,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1742,
    "chi_line": 8777,
-   "review_note": "",
+   "review_note": "已商定苏联占领区及西方不进军柏林。",
    "state": "改译",
    "batch": "T09",
    "text": "历史上，西方盟军决定不尝试向柏林进军，\n因为柏林位于双方商定的苏联占领区深处。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143655,12 +143651,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1748,
    "chi_line": 8739,
-   "review_note": "",
+   "review_note": "不可思议行动、第三帝国崩溃后应急方案和反讽。",
    "state": "改译",
    "batch": "T09",
    "text": "历史上，“不可思议行动”是英国\n为第三帝国崩溃后苏联与西方盟国可能发生战争\n而制定的应急计划，其名称倒是恰如其分。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143688,12 +143684,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1755,
    "chi_line": 8579,
-   "review_note": "",
+   "review_note": "莫德林要塞坚守两周以上及1939年9月29日投降。",
    "state": "改译",
    "batch": "T09",
    "text": "莫德林要塞是波兰最后投降的阵地之一。\n经过两个多星期的英勇抵抗，\n守军于 1939 年 9 月 29 日放下武器。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143721,12 +143717,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1762,
    "chi_line": 8591,
-   "review_note": "",
+   "review_note": "利沃夫与地图同地，苏德条约和德军不攻城完整。",
    "state": "改译",
    "batch": "T09",
    "text": "入侵波兰期间，德军包围了利沃夫。\n但根据《苏德互不侵犯条约》，\n战事结束后该地区将移交苏联，\n因此德军选择不直接进攻这座城市。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143754,13 +143750,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1770,
    "chi_line": 8573,
-   "review_note": "",
+   "review_note": "冯·法尔肯霍斯特负责挪威入侵，调整语序。",
    "state": "改译",
    "batch": "T09",
-   "text": "德国入侵挪威的准备十分仓促，以至于指挥官冯·法尔肯霍斯特\n将军在制定计划时不得不使用一本旅游指南。\n",
-   "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "德国入侵挪威的准备十分仓促，以至于负责指挥的冯·法尔肯霍斯特\n将军在制定计划时不得不使用一本旅游指南。\n",
+   "note": "冯·法尔肯霍斯特负责挪威入侵，调整语序。",
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8946,
@@ -143787,12 +143782,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1776,
    "chi_line": 8587,
-   "review_note": "",
+   "review_note": "70名伞兵工兵、滑翔机、聚能装药及默兹河其他渡口。",
    "state": "改译",
    "batch": "T09",
    "text": "“花岗岩”突击队的伞兵工兵仅凭 70 人\n就攻克了比利时庞大的埃本埃马尔要塞。他们乘滑翔机着陆，\n使用革命性的聚能装药，取得了空降部队最早的重大成就之一。\n尽管战绩惊人，德军还在其他多处渡过默兹河\n及其运河，因此这次行动本身的意义较小。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143820,12 +143815,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1785,
    "chi_line": 8577,
-   "review_note": "",
+   "review_note": "敦刻尔克英法比军掩护撤退，约34万人。",
    "state": "改译",
    "batch": "T09",
    "text": "历史上，被困在敦刻尔克附近的英、法、\n比军队顽强而熟练地作战，掩护战友撤退。\n最终近 34 万名军人撤过英吉利海峡。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143853,12 +143848,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1792,
    "chi_line": 8593,
-   "review_note": "",
+   "review_note": "1940年6周与上一场大战4年对照。",
    "state": "改译",
    "batch": "T09",
    "text": "1940 年夏天，德军仅用 6 周就击败法国，\n震惊了世界。在上一次世界大战中，\n德皇的军队花了 4 年也未能做到。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143886,12 +143881,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1799,
    "chi_line": 8581,
-   "review_note": "",
+   "review_note": "马奇诺防线迫使经比利时进攻、延缓渡河，法国通信问题完整。",
    "state": "改译",
    "batch": "T09",
    "text": "马奇诺防线虽常遭嘲笑，实际上却完成了使命：\n迫使德军经比利时进攻，并延缓其渡过默兹河。\n真正失败的是法国最高统帅部过时的通信网络，\n以及面对迅速变化的局势时迟缓的反应。\n不过，一旦侧翼被绕过，\n工事及守军也只能束手旁观。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143919,12 +143914,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1809,
    "chi_line": 8575,
-   "review_note": "",
+   "review_note": "瑞士国家堡垒、撤出城市及阿尔卑斯山坚守条件。",
    "state": "改译",
    "batch": "T09",
    "text": "法国陷落后，希特勒不止一次威胁入侵瑞士。\n瑞士制定了一项激进的防御计划：一旦遇袭，\n便放弃主要城市，退守阿尔卑斯山的“国家堡垒”，\n在那里依托山地要塞无限期坚守。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143952,12 +143947,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1817,
    "chi_line": 8583,
-   "review_note": "",
+   "review_note": "德国伞兵进行曲、第7航空师克里特岛伤亡及战役级空降禁令。",
    "state": "改译",
    "batch": "T09",
    "text": "这首曲子也称为“伞兵之歌”，是德国伞兵的进行曲。\n第7航空师虽然攻占了克里特岛，\n却蒙受了毁灭性损失，此后希特勒禁止\n再用他们执行战役规模的空降。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -143985,12 +143980,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1825,
    "chi_line": 8589,
-   "review_note": "",
+   "review_note": "瑞典中立、向双方让步及丹麦避难者。",
    "state": "改译",
    "batch": "T09",
    "text": "历史上，瑞典在整个二战期间保持中立。\n这需要极其谨慎的外交，瑞典在战争中\n对轴心国和盟国都作出过让步。对于\n从被占领的丹麦逃出的人们，瑞典是不可替代的避难所。\n",
    "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -144018,13 +144013,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1833,
    "chi_line": 8585,
-   "review_note": "",
+   "review_note": "英国皇家海军和美国海军比较，跨海峡入侵判断。",
    "state": "改译",
    "batch": "T09",
-   "text": "几个世纪以来，英国皇家海军一直是无\n可争议的海上霸主。直到二战中期，\n盟友美国海军才真正超越它。总之，即使不考虑\n其他因素，也很难想象德军能成功跨海峡入侵。\n",
-   "note": "对照史实叙述与英文，修正漏误和措辞。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "几个世纪以来，英国皇家海军一直是无可争议的\n海上霸主。直到二战中期，盟友美国海军才真正超越它。\n总之，即使不考虑其他因素，\n也很难想象德军能成功跨海峡入侵。\n",
+   "note": "英国皇家海军和美国海军比较，跨海峡入侵判断。",
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8962,
@@ -144051,12 +144045,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1841,
    "chi_line": 8542,
-   "review_note": "",
+   "review_note": "希特勒引语归属具有不确定性，巴巴罗萨及假设判断。",
    "state": "改译",
    "batch": "T11",
    "text": "据说阿道夫·希特勒发动“巴巴罗萨”前曾说：“世界将屏住呼吸。”这是历史上规模最大的入侵；若德军能够击败苏联，第三帝国将成为欧洲大陆无可争议的主宰。世界也的确屏住了呼吸……",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8964,
@@ -144083,12 +144077,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1849,
    "chi_line": 8544,
-   "review_note": "",
+   "review_note": "1939利沃夫撤离与1941重返，对照8943。",
    "state": "改译",
    "batch": "T11",
    "text": "1939 年，苏联和第三帝国摧毁波兰国家，瓜分其领土。入侵期间德军抵达利沃夫，但因该城位于商定的苏联控制区内而撤退。现在是 1941 年，德军回来了，这次无意撤退。",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8966,
@@ -144115,12 +144109,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1857,
    "chi_line": 8534,
-   "review_note": "",
+   "review_note": "西线宣传口号与8935一致，东线预期完整。",
    "state": "改译",
    "batch": "T11",
    "text": "第三帝国的宣传部门在法国陷落后宣布了“西线胜利”，\n并期待在 1941 年底前在东线发表类似声明。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -144148,12 +144142,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1863,
    "chi_line": 8528,
-   "review_note": "",
+   "review_note": "引语归属不确定性、德军误判、苏联人民苦难及局势逆转。",
    "state": "改译",
    "batch": "T11",
    "text": "“我们只需踹开大门，整座腐朽的建筑就会坍塌。”\n虽然这句话归于希特勒，但在“巴巴罗萨”\n开始前，德军高级指挥层普遍抱有类似想法。\n这被证明是二战中最大的误判之一。\n苏联人民将承受难以置信的苦难\n和失败，但局势最终会逆转。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -144181,13 +144175,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1873,
    "chi_line": 8522,
-   "review_note": "",
+   "review_note": "塞瓦斯托波尔近9个月及提前占领的嘉奖条件。",
    "state": "改译",
    "batch": "T11",
-   "text": "历史上，塞瓦斯托波尔英勇坚守近九个月，\n是德军的一根眼中钉，也是苏军抵抗的象征。\n比历史上更早攻占它，即可获得这项特别嘉奖。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "历史上，塞瓦斯托波尔英勇坚守近九个月，\n是德军的眼中钉，也是苏军抵抗的象征。\n比历史上更早攻占它，即可获得这项特别嘉奖。\n",
+   "note": "塞瓦斯托波尔近9个月及提前占领的嘉奖条件。",
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8972,
@@ -144214,13 +144207,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1880,
    "chi_line": 8532,
-   "review_note": "",
+   "review_note": "敖德萨92000伤亡与斯大林格勒惨重损失的比较。",
    "state": "改译",
    "batch": "T11",
-   "text": "罗马尼亚军围攻敖德萨时伤亡约 9.2 万人，\n直到苏军撤离后才占领该要塞。罗马尼亚军始终未从\n如此严重的损失中完全恢复；但与斯大林格勒相比，\n这仍相形见绌，在那里罗马尼亚军事实上被摧毁。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "罗马尼亚军围攻敖德萨时伤亡约 9.2 万人，\n直到苏军撤离后才占领该要塞。罗马尼亚军始终未从\n如此严重的损失中完全恢复；而斯大林格勒的损失更为惨重，\n罗马尼亚军在那里事实上被摧毁。\n",
+   "note": "敖德萨92000伤亡与斯大林格勒惨重损失的比较。",
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8974,
@@ -144247,12 +144239,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1888,
    "chi_line": 8540,
-   "review_note": "",
+   "review_note": "斯大林诉诸俄罗斯民族主义、沙俄近卫称号及斯摩棱斯克进攻。",
    "state": "改译",
    "batch": "T11",
    "text": "红军自成立以来便受到高度政治化的困扰，\n而苏联社会的方方面面同样如此。但随着德军势如破竹，\n斯大林意识到追求“共产主义纯洁性”的时代已经过去，\n转而诉诸俄罗斯民族主义、自豪感和历史。于是“近卫”\n等沙俄时代的称谓重获新生。首批获得这一荣誉称号的苏军单位，\n是参加斯摩棱斯克附近进攻作战的几个师。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -144280,12 +144272,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1898,
    "chi_line": 8530,
-   "review_note": "",
+   "review_note": "与8975同段历史说明，译文一致。",
    "state": "改译",
    "batch": "T11",
    "text": "红军自成立以来便受到高度政治化的困扰，\n而苏联社会的方方面面同样如此。但随着德军势如破竹，\n斯大林意识到追求“共产主义纯洁性”的时代已经过去，\n转而诉诸俄罗斯民族主义、自豪感和历史。于是“近卫”\n等沙俄时代的称谓重获新生。首批获得这一荣誉称号的苏军单位，\n是参加斯摩棱斯克附近进攻作战的几个师。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -144313,12 +144305,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1908,
    "chi_line": 8524,
-   "review_note": "",
+   "review_note": "芬兰继续战争、1939边界及两句外语口号完整。",
    "state": "改译",
    "batch": "T11",
    "text": "继续战争（Jatkosota）期间，芬兰军深入拉多加卡累利阿。\n许多芬兰士兵认为抵达 1939 年边界就已完成使命，\n最初拒绝继续进攻。但芬兰最高指挥部希望抵达更有利的防线，否决了抗议。\n芬兰军的战斗口号“hakkaa päälle pohjan poika”\n大致意为“砍倒他们，北方之子”。\n另一句令人难忘的呐喊是“tulta munille!”——“朝卵蛋开火！”\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -144346,12 +144338,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1918,
    "chi_line": 8538,
-   "review_note": "",
+   "review_note": "列宁格勒1944完全解围及抹去城市和居民的叙述。",
    "state": "改译",
    "batch": "T11",
    "text": "列宁格勒围城战是人类历史上持续最久、伤亡最惨重的围城之一。\n“革命的摇篮”经历了难以言表的恐怖，\n直到 1944 年才完全解围。希特勒从未打算占领\n这座城市，而是计划将它连同居民一起从地球上抹去。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {
@@ -144379,13 +144371,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1926,
    "chi_line": 8520,
-   "review_note": "",
+   "review_note": "1941年11月、顿河桥梁、罗斯托夫撤退与米乌斯河。",
    "state": "改译",
    "batch": "T11",
-   "text": "1941 年 11 月，兵力损耗、战线过长的第1装甲集团军攻占了罗斯托夫。\n两个小分队甚至夺取了顿河上的桥梁，\n但德军无力增援这些阵地，只得放弃。几天后，\n第1装甲集团军被迫完全撤出罗斯托夫，退回米乌斯河出发阵地。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "1941 年 11 月，兵力损耗、部署过度延伸的第1装甲集团军攻占了罗斯托夫。\n两个小分队甚至夺取了顿河上的桥梁，\n但德军无力增援这些阵地，只得放弃。几天后，\n第1装甲集团军被迫完全撤出罗斯托夫，退回米乌斯河出发阵地。\n",
+   "note": "1941年11月、顿河桥梁、罗斯托夫撤退与米乌斯河。",
+   "review": "独立复核 R_v130_history"
   },
   {
    "n": 8984,
@@ -144412,12 +144403,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1934,
    "chi_line": 8536,
-   "review_note": "",
+   "review_note": "1941年9月基辅第聂伯河、装甲集群、约50万俘虏及基尔波诺斯阵亡。",
    "state": "改译",
    "batch": "T11",
    "text": "1941 年 9 月，两个装甲集群夹击守卫基辅\n和第聂伯河的苏军，形成军事史上规模最大的包围圈。\n苏军西南方面军几乎全军覆没，约 50 万人被俘。\n方面军司令米哈伊尔·基尔波诺斯将军在试图突围时阵亡。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v130_history",
    "soft_wrap": true
   },
   {

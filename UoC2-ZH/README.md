@@ -2,7 +2,7 @@
 
 [稳定版 v1.1.0](release/v1.1.0/UoC2_ZH_Proofread-v1.1.0.zip) · [暂定清单](release/v1.1.0/后续版本待校对.csv) · [构建记录](release/v1.1.0/manifest.json) · [离线对照页](index.html)
 
-稳定版已通过用户实机试用和加载验收。参阅[安装说明](../README.md)、[版本记录](../VERSION.md)和[接手指南](SOL_HANDOFF.md)。[v1.2.0-rc.1 候选](release/v1.2.0-rc.1/UoC2_ZH_Proofread-v1.2.0-rc.1.zip) 已完成[离线验收](reports/v1.2.0-acceptance.md)，等待授权实机。下方重建流程不用于重制已验收稳定版。
+稳定版已通过用户实机试用和加载验收。参阅[安装说明](../README.md)、[版本记录](../VERSION.md)和[接手指南](SOL_HANDOFF.md)。[v1.3.0-rc.1 候选](release/v1.3.0-rc.1/UoC2_ZH_Proofread-v1.3.0-rc.1.zip) 已完成[离线验收](reports/v1.3.0-acceptance.md)，承接 v1.2.0 的45条改译并加入18条地名及历史说明修订；实机测试待用户积累更新后授权。下方重建流程不用于重制已验收稳定版。
 
 [正式版实机试用与日志验收](reports/v1.1.0-acceptance.md) 记录实际加载结果及未测项目。[首版离线核验](reports/v1-rc-readiness.md)和[首版实机记录](reports/v1-rc-game-test.md)留作历史证据。
 
