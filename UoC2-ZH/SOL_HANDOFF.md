@@ -19,26 +19,36 @@ git status --short --branch
 
 ## 当前决策与交接提示词
 
-> 接手私人仓库 Ned1uM/uoc2-zh。首先核对唯一维护工作树、远端 main、v1.0.0 和 v1.1.0-rc.1 标签。阅读两级 AGENTS.md、VERSION.md、ROADMAP.md、UoC2-ZH 的 REVIEW_PLAN.md 开头、PROGRESS.md、SOL_HANDOFF.md、实机及候选验收报告。首版保持稳定，新候选 v1.1.0-rc.1 已通过离线验收，等待授权后实机测试。不要重做已完成的 M32–M34、简报和界面范围；按本次授权处理具体任务。只问状态时只读。
+> 接手私人仓库 Ned1uM/uoc2-zh。核对工作树和远端，读两级 AGENTS.md、PROJECT_STATUS.json、UoC2-ZH/REVIEW_PLAN.md 与 PROGRESS.md 开头，以及本指南。先执行 project_status.py。仅按本次授权做事，状态文件和旧计划不授予权限。已有候选等待用户许可实测，勿重审、构建、安装、启动或推进下一版。维护结束核验差异，只把授权改动同步到同一私人仓库。
 
-- **现况**　[v1.0.0](../VERSION.md) 沿用用户已试用的完整 ZIP，见[加载验收](reports/v1-rc-game-test.md)。[v1.1.0-rc.1](reports/v1.1.0-rc.1-acceptance.md) 相对稳定版实际修订 73 条，尚未安装或实测。对应制品、目录及标签固定，游戏仍使用 v1.0.0。
-- **有用户反馈时**　按[反馈台账](../FEEDBACK.md)和[维护流程](../MAINTENANCE.md)判断影响与可复现性。暂定 474 条留待后续。暂停旧四批、D04 与全面历史长文审查。
-- **明确授权新版本后**　按[路线图](../ROADMAP.md)冻结范围与验收场景，先查游戏更新，再按任务分级，最多一名子代理。按[发布清单](../RELEASE_CHECKLIST.md)验收并同步。私人仓库同步不包含对外发布权限。
+[项目状态](../PROJECT_STATUS.json)集中记录版本、Build、阶段、已完成组、冻结范围与下一步。验收细节按 evidence 定位，游戏加载看[实机记录](reports/v1-rc-game-test.md)，版本规则看 [VERSION](../VERSION.md)。有冲突先查清单、标签和实际指纹，禁止改状态绕过失败。状态查询只读，不重跑整套发布检查。
 
-## 1　只读检查当前候选与稳定版
+## 1　按需调用工具
 
-完成第 0 节检查后，在 Git 仓库根目录打开 PowerShell，执行以下命令，后文均在仓库内的 UoC2-ZH 运行。使用本机 Python 3.14 和相邻 UoC2-phase1/vendor，不运行 prepare.py 重建任务。
+在仓库根目录执行 `Set-Location -LiteralPath '.\UoC2-ZH'`。以下均用本机 Python 3.14、相邻 UoC2-phase1/vendor。不要启动 prepare.py 重建冻结任务。命令按需选择，无需全部执行。
 
-```powershell
-Set-Location -LiteralPath '.\UoC2-ZH'
-python -B -X utf8 tools/build_candidate.py v1.1.0-rc.1 --base v1.0.0 --verify
+| 目的 | 只读命令 |
+|---|---|
+| 续接和确认边界 | `python -B -X utf8 tools/project_status.py` |
+| 单条反馈或关联项 | `python -B -X utf8 tools/review_risk.py --ids 5609 9906`（替换示例序号） |
+| 全局风险分布，仅在规划需要时 | `python -B -X utf8 tools/review_risk.py` |
+| 复核队列对账 | `python -B -X utf8 tools/check_queue.py --summary` |
+| 候选交付、安装前或校验输入变化 | `python -B -X utf8 tools/build_candidate.py --verify` |
+| 工具变更后运行回归测试 | `python -B -X utf8 tools/test_maintenance.py` |
+
+**反馈路径**　按[台账](../FEEDBACK.md)核实版本、场景、键和复现证据。只处理获准问题及必要关联。P4 默认跳过，指定序号可重新查看风险。行宽、数字和专名提示不代表错译。确认无新问题就结束。筛选器不创建任务、修改译文或认定合格。
+
+**计划精校路径**　获准后才按[分级验收](REVIEW_PLAN.md#分级验收与额度控制)选任务。复杂机制、战术长文和小规模问题由 Sol 直审。短标签或普通句子符合条件才用 Luna Low 或 Medium；疑难按证据需要交 Terra Medium。最多一名子代理。只传本批英中、候选、术语和必要语境，回传异常与依据。不得为凑数量扩批。
+
+**抽检**　仅在同类小样达标后，对已交回且未合并的低风险任务使用。把实际任务号、试审报告定位、比例和各模板原样保留序号保存到 reports 下独立 JSON，示例如下。
+
+```json
+{"task":"EXAMPLE","pilot_passed":true,"evidence":"实际报告与段落","percent":10,"groups":{"同语境按钮":[101,102]}}
 ```
 
-只读命令检查 Steam Build 25892462、冻结英中文件、当前状态指纹、清单、ZIP、YAML 全量回读及相对稳定版差异。候选有 16,805 条英文对应译文及 36 条中文独有形式，474 条暂定已计入。当前 main 的状态文件属于 v1.1.0-rc.1；若要完整核验历史稳定版，使用 v1.0.0 标签的独立工作树，运行 `python -B -X utf8 tools/verify_v1.py --stable`。当次安装是否匹配，按第 3 节比较实际文件哈希并检查冲突。复核率不是完成条件。
+运行 `python -B -X utf8 tools/review_risk.py --sample reports/实际抽检计划.json`。人工核对试审证据、模板和风险，工具核对任务输入、回稿、原样保留与序号，任何遗漏在组外的记录均必查。改译或存疑混入抽检组会报错。抽中一处实质错误则全查同组，严重或重复错误全查整批。将样本与结论记在本次报告。
 
-- 通过且没有新修订，维持稳定版和已安装状态。需要重新安装或进一步实机测试时，按本次授权进入第 3 节。仅要求说明或准备时，到离线核验为止。
-- 找不到稳定版或指纹不一致时，先检查工作树与标签，核对 VERSION.md 和原始候选。包哈希不符先保留异常副本查因，不要安装。
-- 游戏源或 Build 变化，停止使用旧包。运行 tools/delta.py，按 [README](README.md) 的增量流程核对路径、键、键型及原文，更新基线和构建工具中的版本与数量断言后再验证。不得直接关闭断言、套用旧序号或仅改版本号。
+**交付**　候选复验一次覆盖源文件与 Build、冻结范围、稳定包、当前状态、ZIP/YAML、随包表和定向回归。通过后不要为生成摘要再跑同一检查。程序输出只保留计数、异常及报告路径。离线通过不等于实机通过。仅在独立的首版标签工作树用 verify_v1.py --stable 验首版，当前 main 的状态属于候选。
 
 ## 2　获准修复后的操作（候选已构建，按后续问题执行）
 
@@ -56,13 +66,13 @@ foreach ($script in 'check_queue','preflight','check_terms','check_interface','c
 }
 ```
 
-队列未完成项需核实，已转交且有暂定译文可随包。preflight 仅在内存试写。build_v1.py 与 verify_v1.py 只处理首版。新版本使用 `tools/build_candidate.py <新候选版本> --base v1.0.0`，独立保存包、待校对表、相对稳定版差异及清单，拒绝覆盖同名版本；再加 `--verify` 只读验证。已有 v1.1.0-rc.1 不重复构建。保留旧标签和原始报告。
+队列未完成项需核实，已转交且有暂定译文可保留。正式交付按[发布清单](../RELEASE_CHECKLIST.md)全量检查。只有获准制作新候选时，按[维护流程](../MAINTENANCE.md)准备状态和范围。现有候选目录和标签固定不动，首版工具不用于新包。
 
 ## 3　安装与启用（仅获准后）
 
 1. 确认游戏已退出。依本次目标版本的清单和对应验证命令核对制品。检查其他 Steam 库、新订阅和最新日志中列出的外部包。工坊可能先于本地加载，注意 strings.yml、strings.patch.yml 及其他定义相同键的文件。不要擅自退订、删除或改名其他包。若目标已存在且完全一致，跳过安装。获准升级时按[维护流程](../MAINTENANCE.md)将旧独立包备份到加载目录之外，再安装新包；若遇其他内容或冲突，先报告具体路径并确认处置。
 2. 打开 ZIP，将里面唯一的 UoC2_ZH_Proofread 文件夹完整复制到 %LOCALAPPDATA%\.uoc2\_packages。只创建本包，拒绝覆盖。不要复制 ZIP 本身、额外套版本目录、把 chi 直接放在 _packages 下或替换 Steam 本体。
-3. 用以下只读命令核对已安装文件，输出须与本次 manifest.json 的 yaml_sha256 一致。核验 v1.0.0 时再跑 verify_v1.py --stable 应显示“本包”。
+3. 用以下只读命令核对已安装文件，输出须与本次 manifest.json 的 yaml_sha256 一致。按本次目标核对指纹；旧版与新候选共用相同目录，不能只看包名或共用菜单。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath "$env:LOCALAPPDATA\.uoc2\_packages\UoC2_ZH_Proofread\localization\chi\strings.yml"
@@ -73,7 +83,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "$env:LOCALAPPDATA\.uoc2\_packages\U
 ## 4　验收、排错和撤回
 
 - 记录启动时间。检查 %LOCALAPPDATA%\.uoc2\log.txt 本次启动段中是否列出 UoC2_ZH_Proofread，有无 YAML、重复 ID、缺键、格式错误。旧日志出现过工坊 3742542328，不能据此认定当前启用。仅看到目录也不能证明译文胜出。
-- 在编辑器入口与独立剧本菜单实看两项。id_scenario_editor 从“场景编辑器”变为“剧本编辑器”，id_new_standalone 从“独立场景”变为“独立剧本”。另可核对 id_opponent_hotseat 从“热座”变为“同机轮流对战”。若基线更新，先用当前状态重新选对照。
+- 在编辑器入口与独立剧本菜单实看两项。id_scenario_editor 从“场景编辑器”变为“剧本编辑器”，id_new_standalone 从“独立场景”变为“独立剧本”。另可核对 id_opponent_hotseat 从“热座”变为“同机轮流对战”。这些只区分原版与汉化。区分候选与稳定版还要查安装指纹，并按随包差异表核对实际变化，如战损、回合条件和战斗面板。
 - 在允许的测试范围内检查教程按钮与文字一致、目标回合和数字、复数或动态参数、历史长段落换行。关注 ERR、原样显示的花括号、截断、崩溃。若需改动存档或用户设置，先取得相应许可。无法观察的项目写未验证。
 - 未生效先查语言、目录嵌套、安装哈希、工坊优先级及日志。加载失败先恢复原环境，修复源分片再构建。禁止修改游戏程序。
 - 卸载或获准做回退测试时，退出游戏，核实路径、文件清单和指纹，只将本次新增的独立包移到工作区内未占用的备份目录，不能在 _packages 内改名充当停用。重新启动确认原译恢复。按用户要求决定是否重新装回。

@@ -8,9 +8,10 @@ import zipfile
 
 from prepare import W, P, base, read, sha
 from preflight import check, parse, render
+from project_status import check_scope, load_project, require
+from candidate_checks import regression
 
 
-BUILD = 25892462
 PACKAGE_PATH = "UoC2_ZH_Proofread/localization/chi/strings.yml"
 BACKLOG = "后续版本待校对.csv"
 DELTA = "相比稳定版的改动.csv"
@@ -24,38 +25,43 @@ def digest(data):
 
 def archive_yaml(path):
     with zipfile.ZipFile(path) as archive:
-        assert archive.namelist() == [PACKAGE_PATH] and archive.testzip() is None
+        require(archive.namelist() == [PACKAGE_PATH], "ZIP 路径或条目数量不符")
+        # Reading the sole member to EOF checks its CRC as well.
         return archive.read(PACKAGE_PATH)
 
 
-def baseline(version):
+def baseline(version, build):
     folder = W / "release" / version
     manifest = read(folder / "manifest.json")
-    assert manifest["version"] == version and manifest["channel"] == "stable"
-    assert manifest["build"] == BUILD and manifest["game_tested"]
+    require(manifest["version"] == version and manifest["channel"] == "stable", "稳定版清单版本或渠道不符")
+    require(manifest["build"] == build and manifest["game_tested"], "稳定版未实测或 Build 不符")
+    require(manifest["archive"] == f"UoC2_ZH_Proofread-{version}.zip", "稳定包名称不匹配")
     archive = folder / manifest["archive"]
-    assert sha(archive) == manifest["zip_sha256"]
+    require(sha(archive) == manifest["zip_sha256"], "稳定版 ZIP 指纹不符")
     data = archive_yaml(archive)
-    assert digest(data) == manifest["yaml_sha256"]
+    require(digest(data) == manifest["yaml_sha256"], "稳定版 YAML 指纹不符")
     return manifest, parse(data, version)
 
 
-def candidate_data(stable_version):
-    base()
+def candidate_data(stable_version, build, groups):
+    frozen, _, _ = base()
+    old_info, old = baseline(stable_version, build)
     steamapps = P.parents[2]
     acf = (steamapps / "appmanifest_809230.acf").read_text("utf8")
-    assert re.search(r'"buildid"\s+"25892462"', acf), "Steam 版本变化"
+    require(re.search(rf'"buildid"\s+"{build}"', acf), "Steam 版本变化")
     status_path = W / "translation_status.json"
     fingerprint = sha(status_path)
     rows, data, expected, _ = render()
-    assert sha(status_path) == fingerprint, "构建期间状态变化"
+    require(sha(status_path) == fingerprint, "构建期间状态变化")
     english = [r for r in rows if r["en"] is not None]
-    assert len(english) == 16805 and len(rows) == 16841
-    assert all(r["state"] in ("改译", "保留", "存疑") for r in english)
-    assert all(r["text"].strip() or r["text"] == r["zh"] == r["en"] for r in rows)
-    old_info, old = baseline(stable_version)
-    assert set(old) == set(expected), "稳定版与候选键不一致"
-    assert all(old[k][2] == expected[k][1] for k in old), "候选键型变化"
+    require(len(english) == old_info["english"] and len(rows) == old_info["entries"] == len(frozen),
+            "分支数量与冻结基线不符")
+    require(all(type(row["n"]) is int and row["n"] == n and frozen[n]["k"] == row["k"] for n, row in enumerate(rows, 1)),
+            "序号与冻结键不匹配")
+    require(all(r["state"] in ("改译", "保留", "存疑") for r in english), "存在未完成初审的英文分支")
+    require(all(r["text"].strip() or r["text"] == r["zh"] == r["en"] for r in rows), "出现空白译文")
+    require(set(old) == set(expected), "稳定版与候选键不一致")
+    require(all(old[k][2] == expected[k][1] for k in old), "候选键型变化")
     pending = [r for r in english if r["state"] == "存疑"]
     backlog = [(r["n"], r["module"], r["k"], r["en"], r["zh"], r["text"],
                 "沿用原译" if r["text"] == r["zh"] else "采用修订", r["note"], r.get("review_note", ""), r["batch"])
@@ -65,13 +71,15 @@ def candidate_data(stable_version):
         previous = old[tuple(row["k"].split("/"))][0]
         if previous != row["text"]:
             changes.append((row["n"], row["module"], row["k"], row["en"], previous, row["text"], row.get("review_note") or row["note"]))
-    assert changes, "候选必须与稳定版存在实际译文差异"
-    info = dict(build=BUILD, entries=len(rows), english=len(english),
+    check_scope(groups, frozen, (r[0] for r in changes))
+    require(changes, "候选必须与稳定版存在实际译文差异")
+    info = dict(build=build, entries=len(rows), english=len(english),
                 changed=sum(r["text"] != r["zh"] for r in english), deferred=len(backlog),
                 status_sha256=fingerprint, yaml_sha256=digest(data), source_version=stable_version,
                 source_zip_sha256=old_info["zip_sha256"], source_yaml_sha256=old_info["yaml_sha256"],
                 changed_since_stable=len(changes), game_tested=False)
-    return data, expected, backlog, changes, info
+    keys = {r["n"]: tuple(r["k"].split("/")) for r in rows}
+    return data, expected, backlog, changes, info, keys
 
 
 def write_csv(path, header, records):
@@ -83,33 +91,39 @@ def verify_csv(path, header, records):
     with path.open(encoding="utf-8-sig", newline="") as file:
         actual = list(csv.reader(file))
     expected = [list(header), *[["" if value is None else str(value) for value in row] for row in records]]
-    assert actual == expected, f"CSV 不一致：{path.name}"
+    require(actual == expected, f"CSV 不一致：{path.name}")
 
 
-def verify_files(folder, version, expected, backlog, changes, info):
+def verify_files(folder, version, expected, backlog, changes, info, keys):
     manifest = read(folder / "manifest.json")
-    assert manifest["version"] == version and manifest["channel"] == "candidate"
-    assert all(manifest[k] == v for k, v in info.items()), "候选清单与状态不一致"
+    require(manifest["version"] == version and manifest["channel"] == "candidate", "候选清单版本或渠道不符")
+    require(all(manifest[k] == v for k, v in info.items()), "候选清单与状态不一致")
     archive = folder / f"UoC2_ZH_Proofread-{version}.zip"
-    assert manifest["archive"] == archive.name and sha(archive) == manifest["zip_sha256"]
+    require(manifest["archive"] == archive.name and sha(archive) == manifest["zip_sha256"], "候选包名称或指纹不符")
     data = archive_yaml(archive)
-    assert digest(data) == manifest["yaml_sha256"]
-    check(data, expected)
+    require(digest(data) == manifest["yaml_sha256"], "候选 YAML 指纹不符")
+    decoded = check(data, expected)
+    regression({n: decoded[k][0] for n, k in keys.items()})
     for name, hash_key, header, records in ((BACKLOG, "deferred_sha256", BACKLOG_HEADER, backlog),
                                             (DELTA, "delta_sha256", DELTA_HEADER, changes)):
-        assert sha(folder / name) == manifest[hash_key]
+        require(sha(folder / name) == manifest[hash_key], "随包 CSV 指纹不符")
         verify_csv(folder / name, header, records)
 
 
 def run(version, stable_version, verify_only):
-    assert __debug__, "禁止关闭断言"
-    assert re.fullmatch(r"v\d+\.\d+\.\d+-rc\.\d+", version), "候选版本格式无效"
-    assert re.fullmatch(r"v\d+\.\d+\.\d+", stable_version), "稳定版版本格式无效"
+    if not __debug__:
+        raise RuntimeError("依赖的源文件检查必须启用断言，禁止 -O")
+    cfg, groups = load_project()
+    version = version or cfg["candidate"]
+    stable_version = stable_version or cfg["stable"]
+    require((version, stable_version) == (cfg["candidate"], cfg["stable"]), "版本与冻结计划不一致")
     folder = W / "release" / version
-    data, expected, backlog, changes, info = candidate_data(stable_version)
+    if not verify_only and folder.exists():
+        raise FileExistsError(f"版本目录已存在，拒绝覆盖：{folder}")
     if not verify_only:
-        if folder.exists():
-            raise FileExistsError(f"版本目录已存在，拒绝覆盖：{folder}")
+        require(cfg["stage"] == "building", "状态不允许构建")
+    data, expected, backlog, changes, info, keys = candidate_data(stable_version, cfg["build"], groups)
+    if not verify_only:
         # Keep an incomplete build for diagnosis; the published version directory
         # appears only after its contents have passed verification.
         stage = folder.with_name(version + ".building")
@@ -122,16 +136,21 @@ def run(version, stable_version, verify_only):
         manifest = dict(info, version=version, channel="candidate", archive=archive.name,
                         zip_sha256=sha(archive), deferred_sha256=sha(stage / BACKLOG), delta_sha256=sha(stage / DELTA))
         (stage / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", "utf8")
-        verify_files(stage, version, expected, backlog, changes, info)
+        verify_files(stage, version, expected, backlog, changes, info, keys)
+        require(sha(W / "translation_status.json") == info["status_sha256"] and load_project() == (cfg, groups),
+                "构建时工作状态或范围已变化")
         stage.rename(folder)
-    verify_files(folder, version, expected, backlog, changes, info)
+    else:
+        verify_files(folder, version, expected, backlog, changes, info, keys)
     print("候选离线验收通过", version, "分支", info["entries"], "相对稳定版改动", len(changes), "暂定", len(backlog))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("version", help="候选版本，例如 v1.1.0-rc.1")
-    parser.add_argument("--base", default="v1.0.0", help="对应稳定基线")
+    parser.add_argument("version", nargs="?", help="候选版本，例如 v1.1.0-rc.1")
+    parser.add_argument("--base", help="对应稳定基线")
     parser.add_argument("--verify", action="store_true", help="只读核验现有候选")
     args = parser.parse_args()
+    if not args.version and not args.verify:
+        parser.error("构建必须显式指定候选号")
     run(args.version, args.base, args.verify)

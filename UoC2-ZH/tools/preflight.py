@@ -12,6 +12,7 @@ def check(data,expected):
   if controls(v)!=controls(ref):raise ValueError('controls')
   if v.count('\n')!=ref.count('\n') or v.endswith('\n')!=ref.endswith('\n'):raise ValueError('break')
   if v!=ref:raise ValueError('text')
+ return d
 def tests():
  expected={('a',):('x {0}', 'tag:yaml.org,2002:str')}
  for data,cause in [('{}','keys'),('a: x\na: y','duplicate'),('a: "x {1}"','fields'),('a: "x {0:.2f}"','fields'),('a: "x {0} //"','controls'),('a: "x {0}\\n"','break'),('a: null','invalid value'),('a: ""','invalid value')]:

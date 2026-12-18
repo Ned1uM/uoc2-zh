@@ -1,0 +1,62 @@
+"""Read-only handoff and scope checks. Never grants permission to act."""
+import re
+from prepare import W, read, sha
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def load_project():
+    cfg = read(W.parent / "PROJECT_STATUS.json")
+    require(cfg["stage"] in {"planning", "building", "awaiting_game_test", "game_tested", "stable"},
+            "未知项目阶段")
+    require(re.fullmatch(r"v\d+\.\d+\.\d+", cfg["stable"]), "稳定版号无效")
+    require(re.fullmatch(r"v\d+\.\d+\.\d+-rc\.\d+", cfg["candidate"]), "候选号无效")
+    require(re.fullmatch(r"[\w.-]+\.json", cfg["scope"]), "范围文件名无效")
+    file = W / "reports" / cfg["scope"]
+    require(sha(file) == cfg["scope_sha256"], "范围指纹变化，请核对已批准清单")
+    scope = read(file)
+    require(scope["version"] == cfg["candidate"] and scope["base_tag"] == cfg["stable"]
+            and str(scope["build"]) == str(cfg["build"]), "范围版本或 Build 不匹配")
+    groups = scope["scope"]
+    require(isinstance(groups, dict) and groups and all(isinstance(v, list) for v in groups.values()),
+            "无有效分组")
+    ids = [n for group in groups.values() for n in group]
+    require(ids and all(type(n) is int and n > 0 for n in ids) and len(ids) == len(set(ids)),
+            "冻结范围序号无效或重复")
+    require(set(cfg["completed_groups"]) <= groups.keys(), "完成记录与范围冲突")
+    return cfg, groups
+
+
+def check_scope(groups, available, changed):
+    allowed = {n for group in groups.values() for n in group}
+    missing = allowed - set(available)
+    outside = set(changed) - allowed
+    require(not missing, f"冻结序号不存在 {sorted(missing)[:10]}")
+    require(not outside, f"越界改译 {sorted(outside)[:10]}")
+
+
+def summary():
+    cfg, groups = load_project()
+    stable = read(W / "release" / cfg["stable"] / "manifest.json")
+    require(stable["build"] == cfg["build"] and stable["version"] == cfg["stable"]
+            and stable["game_tested"] == cfg["stable_game_tested"], "稳定版状态不符")
+    print("稳定", cfg["stable"], "候选", cfg["candidate"], "Build", cfg["build"], cfg["stage"])
+    if cfg["stage"] in ("awaiting_game_test", "game_tested"):
+        rc = read(W / "release" / cfg["candidate"] / "manifest.json")
+        require(rc["version"] == cfg["candidate"] and rc["source_version"] == cfg["stable"]
+                and rc["build"] == cfg["build"] and rc["source_zip_sha256"] == stable["zip_sha256"]
+                and rc["status_sha256"] == sha(W / "translation_status.json")
+                and cfg["candidate_game_tested"] == (cfg["stage"] == "game_tested")
+                and set(cfg["completed_groups"]) == groups.keys()
+                and (W / "reports" / cfg["evidence"]).is_file(), "候选状态漂移，请核对验收记录")
+        print("已完成", ",".join(cfg["completed_groups"]), "范围", sum(map(len, groups.values())),
+              "改译", rc["changed_since_stable"], "暂定", rc["deferred"])
+    print("暂停", "、".join(cfg["paused"]))
+    print(cfg["next_action"])
+
+
+if __name__ == "__main__":
+    summary()

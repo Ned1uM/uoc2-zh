@@ -2,6 +2,16 @@
 
 先看 [当前版本](VERSION.md)、[实机证据](UoC2-ZH/reports/v1-rc-game-test.md)和 [Sol 指南](UoC2-ZH/SOL_HANDOFF.md)。只在私人仓库工作树维护。以下 Python 命令从 UoC2-ZH 执行。用户设置、游戏本体、存档和旧归档不作为写入目标。
 
+## 状态维护与复用
+
+[PROJECT_STATUS.json](PROJECT_STATUS.json) 是工作进度入口。稳定版与候选指向各自的 release 清单，scope 和 evidence 均相对于 UoC2-ZH/reports。统计从清单读取。只在阶段、完成组、范围或下一步变化时更新状态。日常反馈只更新对应记录，不在所有指南复制计数。路线图只在目标变化时改，发布时更新版本页、修改记录和下载入口。
+
+- 当前 awaiting_game_test 表示已完成离线交付，等待实机授权。工具维护不得改变该阶段。project_status.py 快速比对版本、工作数据指纹、范围及验收记录，完整包验证另用 --verify。
+- 以后获准制作同一 Build 的新候选时，先保留稳定包和历史候选。新建范围 JSON，字段沿用 [示例](UoC2-ZH/reports/v1.1.0-scope.json)，按实际候选号填写 version、base_tag、build 及互不重叠的序号分组。相对稳定版累计改动全部要在范围中，包括已保留的上个候选改动和必要联动项。不可为了通过检查自动扩围。
+- 在仓库根目录用 `Get-FileHash -Algorithm SHA256 -LiteralPath 'UoC2-ZH/reports/实际范围文件.json'` 核对范围，记录小写指纹 scope_sha256。更新 candidate、scope、completed_groups、下一步与候选验收信息，明确获准且准备构建时才使用 building 阶段。工具只允许构建与状态一致、尚不存在的目录。若无翻译差异，不生成候选。
+- 构建已在暂存目录完成完整检查再改名。输入未变时直接采用构建结果，复验用于独立检出、安装前或疑似损坏。验收报告完成后再登记等待实测。通过实机验收后将阶段记为 game_tested，candidate_game_tested 设为 true，并把 evidence 指向实机报告，不改历史制品。获准转稳定时校验 ZIP/YAML 同一性并沿用已测字节，按清单交付。
+- 官方源变化必须先迁移冻结数据、映射和回归样例。当前工具只接受同 Build、同键集、同键型基线。若新版本有意更改定向样例，先审查语义和场景并在同次提交更新测试依据，不能直接删除失败检查。
+
 ## 使用问题
 
 1. 记录 [反馈](FEEDBACK.md)。用 `python -B -X utf8 tools/verify_v1.py --stable` 在匹配首版的工作树检查源版本、包与安装指纹。新开发状态与旧清单不一致时，回到对应标签的独立检出核验旧包，勿用新状态重建旧版。

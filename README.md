@@ -15,5 +15,7 @@
 
 ## 项目导航
 
+[项目状态与下一步](PROJECT_STATUS.json) · [复核及额度控制](UoC2-ZH/REVIEW_PLAN.md)
+
 - [路线图](ROADMAP.md) · [反馈台账](FEEDBACK.md) · [发布验收](RELEASE_CHECKLIST.md)
 - [Sol 接手指南](UoC2-ZH/SOL_HANDOFF.md) · [工作区](UoC2-ZH/README.md) · [第一阶段资料](UoC2-phase1/README.md)
