@@ -17,6 +17,7 @@ terms = {
     r'\bZangen\b': '灿根',
     r'\bKotelnikovo\b': '科捷利尼科沃',
     r'\bRoer\b': '罗尔河',
+    r'\bHellfire Pass\b': '地狱火隘口',
 }
 def targets(row):
     en = ' '.join((row['en'] or '').split())

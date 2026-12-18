@@ -1,25 +1,25 @@
 {
   "stable": "v1.1.0",
-  "candidate": "v1.3.0-rc.1",
+  "candidate": "v1.4.0-rc.1",
   "build": 25892462,
   "stage": "awaiting_game_test",
   "stable_game_tested": true,
   "candidate_game_tested": false,
-  "scope": "v1.3.0-scope.json",
-  "scope_sha256": "dabe283733bda822ba8396aa9ff9046ea216f0c8edeb3e540ee89ff0c20a64ae",
+  "scope": "v1.4.0-scope.json",
+  "scope_sha256": "3e63ab7a84001295bbc159ff6d208e21e215a97a4f112e9b46315705e215f34e",
   "completed_groups": [
-    "v120_carried_changes",
-    "linked_geography",
-    "historical_milestones",
-    "roer_related_briefings"
+    "v130_carried_changes",
+    "remaining_history_tooltips",
+    "cross_module_short_labels",
+    "hellfire_alias"
   ],
   "paused": [
     "旧四批",
-    "全面复核",
-    "重复审校无新信号的已验收范围",
+    "未冻结的剩余复核",
+    "无新信号的已验收范围",
     "既有排版反馈按台账暂缓",
-    "安装与实机测试（等待用户后续授权）"
+    "安装和实机测试（用户暂缓）"
   ],
-  "next_action": "用户要求积累更新后再实机测试。v1.3.0-rc.1 已完成离线验收；取得下一轮开发或实测授权后继续。当前稳定版 v1.1.0。",
-  "evidence": "v1.3.0-acceptance.md"
+  "next_action": "v1.4.0-rc.1 已完成离线验收，用户暂缓实机。后续获准再按模块覆盖表推进剩余复核或测试候选；稳定版 v1.1.0。",
+  "evidence": "v1.4.0-acceptance.md"
 }

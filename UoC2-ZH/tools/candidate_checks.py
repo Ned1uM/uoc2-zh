@@ -66,6 +66,7 @@ GEOGRAPHIC_LINKS = [(957, 5465), (957, 7142), (992, 5490), (992, 7152),
 
 
 def regression(text):
+    require(text[312] == "地狱火隘口" and "地狱火隘口" in text[9037], "哈法雅山口绰号回归")
     for n, (args, wanted) in CASES.items():
         require(text[n].format(*args) == wanted, f"参数或语义回归 {n}")
     for n, linked in LINKS:

@@ -4,10 +4,10 @@
  "total": 16805,
  "covered": 16805,
  "unread": 0,
- "reviewed": 7551,
+ "reviewed": 7741,
  "states": {
-  "保留": 9995,
-  "改译": 6344,
+  "保留": 9994,
+  "改译": 6345,
   "存疑": 466
  },
  "modules": {
@@ -19,8 +19,8 @@
    "改译": 174
   },
   "campaign": {
-   "保留": 101,
-   "改译": 146
+   "保留": 100,
+   "改译": 147
   },
   "campaign_ardennes": {
    "改译": 6
@@ -5278,11 +5278,11 @@
    "source": "base/localization/eng/campaign.yml",
    "line": 176,
    "chi_line": 5239,
-   "review_note": "对照英文核对条件、名称和语义，译文可用。",
-   "state": "保留",
+   "review_note": "对照英文核对条件、名称和语义，译文可用。；v1.4.0 复验：9037明确 Halfaya Pass 的绰号 hellfire pass，同步地狱火隘口，避免火山口误读。",
+   "state": "改译",
    "batch": "E02",
-   "text": "狱火山口",
-   "note": "按战役界面、里程碑典故、地名及行动条件对照，保留标题式短语。",
+   "text": "地狱火隘口",
+   "note": "对照英文核对条件、名称和语义，译文可用。；v1.4.0 复验：9037明确 Halfaya Pass 的绰号 hellfire pass，同步地狱火隘口，避免火山口误读。",
    "review": "独立复核 RB_E02"
   },
   {
@@ -14686,12 +14686,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 113,
    "chi_line": 527,
-   "review_note": "",
+   "review_note": "城市地图标签，伏尔加河口城市，阿斯特拉罕对应 Astrakhan，区别于阿斯特拉罕州。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D010",
    "text": "阿斯特拉罕",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 901,
@@ -15630,12 +15630,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 172,
    "chi_line": 586,
-   "review_note": "",
+   "review_note": "城市地图标签，格鲁吉亚黑海港市 Batumi，巴统为通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D010",
    "text": "巴统",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 960,
@@ -15902,12 +15902,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 189,
    "chi_line": 603,
-   "review_note": "",
+   "review_note": "城市地图标签，白海沿岸 Belomorsk，键中 Beloromorsk 拼写有差异，白海城为地名意译，建议主代理核实译名惯例。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：白海城见GeoNames中文别名，游戏地图键拼写差异不改变英文显示名。",
    "state": "保留",
    "batch": "D003",
    "text": "白海城",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 977,
@@ -16846,12 +16846,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 248,
    "chi_line": 662,
-   "review_note": "",
+   "review_note": "城市地图标签，法国西南 Bordeaux，波尔多对应城市名称。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D003",
    "text": "波尔多",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1036,
@@ -17518,12 +17518,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 290,
    "chi_line": 704,
-   "review_note": "",
+   "review_note": "城市地图标签，布良斯克对应 Bryansk，两个战役场景与目标短名一致。；主代理核验组内4个键全部对应同一地名，2个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D003",
    "text": "布良斯克",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1078,
@@ -18062,12 +18062,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 324,
    "chi_line": 738,
-   "review_note": "",
+   "review_note": "城市地图标签，埃及首都 Cairo，开罗为通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。",
    "state": "保留",
    "batch": "D003",
    "text": "开罗",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1112,
@@ -18750,12 +18750,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 367,
    "chi_line": 781,
-   "review_note": "",
+   "review_note": "城市地图标签，法国港口 Cherbourg，瑟堡对应港市。；主代理核验组内3个键全部对应同一地名，1个关卡与5个实际目标引用存在。",
    "state": "保留",
    "batch": "D003",
    "text": "瑟堡",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1155,
@@ -20766,12 +20766,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 493,
    "chi_line": 907,
-   "review_note": "",
+   "review_note": "城市地图标签，利比亚 El Agheila，沙漠场景阿盖拉音译可对应，建议核实当地通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：阿盖拉是北非战史既有译法，沙漠战役同名关卡和目标直接对应。",
    "state": "保留",
    "batch": "D004",
    "text": "阿盖拉",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1281,
@@ -22750,12 +22750,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 617,
    "chi_line": 1031,
-   "review_note": "",
+   "review_note": "城市地图标签，埃塞俄比亚 Gondar，非洲之狐场景贡德尔与音节对应，建议核实与贡达尔的译名取舍。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：贡德尔为联合国教科文组织中文遗产名称，地名现译可沿用。",
    "state": "保留",
    "batch": "D004",
    "text": "贡德尔",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1405,
@@ -23198,12 +23198,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 645,
    "chi_line": 1059,
-   "review_note": "",
+   "review_note": "城市地图标签，高加索 Grozny 对应格罗兹尼，场景键为进入高加索，地理一致。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。",
    "state": "保留",
    "batch": "D004",
    "text": "格罗兹尼",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1433,
@@ -24974,12 +24974,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 756,
    "chi_line": 1170,
-   "review_note": "",
+   "review_note": "城市地图标签，斯大林格勒场景 Kalach 对应顿河畔卡拉奇，短名卡拉奇易与巴基斯坦城市混淆，建议主代理核实是否需加顿河限定。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。 子代理所提疑问已核实：9093的顿河卡拉奇桥与斯大林格勒关卡、地图和目标均指同一地区，短标签保留卡拉奇。",
    "state": "保留",
    "batch": "D005",
    "text": "卡拉奇",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1544,
@@ -25598,12 +25598,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 795,
    "chi_line": 1209,
-   "review_note": "",
+   "review_note": "城市地图标签，突尼斯山口战役场景 Kasserine，卡塞林音译对应，建议核实卡塞林城与山口短名关系。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。 子代理所提疑问已核实：原文Kasserine 为城镇/关卡名，而 Kasserine Pass 单独显示卡塞林隘口；不把隘口加进城名。",
    "state": "保留",
    "batch": "D005",
    "text": "卡塞林",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1583,
@@ -26942,12 +26942,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 879,
    "chi_line": 1293,
-   "review_note": "",
+   "review_note": "城市地图标签，克拉斯诺达尔对应 Krasnodar，顿河战役关联为高加索地区城市。；主代理核验组内3个键全部对应同一地名，1个关卡与5个实际目标引用存在。",
    "state": "保留",
    "batch": "D005",
    "text": "克拉斯诺达尔",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1667,
@@ -29198,12 +29198,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1020,
    "chi_line": 1434,
-   "review_note": "",
+   "review_note": "城市地图标签，德语 München 对应慕尼黑，场景键以 munchen 转写。；主代理核验组内3个键全部对应同一地名，1个关卡与4个实际目标引用存在。",
    "state": "保留",
    "batch": "D006",
    "text": "慕尼黑",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1808,
@@ -29934,12 +29934,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1066,
    "chi_line": 1480,
-   "review_note": "",
+   "review_note": "城市地图标签，法国 Marseille 对应马赛，场景键 marseilles 为英语异拼。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D006",
    "text": "马赛",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1854,
@@ -30270,12 +30270,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1087,
    "chi_line": 1501,
-   "review_note": "",
+   "review_note": "城市地图标签，Melitopol 对应梅利托波尔，库尔斯克场景键与目标短名同指该地，建议核实地图关联是否仅复用名称。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：库尔斯克战役melitopol关卡实际目标引用同名键，保持梅利托波尔。",
    "state": "保留",
    "batch": "D006",
    "text": "梅利托波尔",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 1875,
@@ -32590,12 +32590,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1232,
    "chi_line": 1646,
-   "review_note": "",
+   "review_note": "城市地图标签，Novorossiysk 为黑海新罗西斯克，非西伯利亚新西伯利亚；两场景键与目标均已区分。；主代理核验组内4个键全部对应同一地名，2个关卡与3个实际目标引用存在。",
    "state": "改译",
    "batch": "D007",
    "text": "新罗西斯克",
    "note": "Novorossiysk 为新罗西斯克，原译误为新西伯利亚。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2020,
@@ -34494,12 +34494,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1351,
    "chi_line": 1765,
-   "review_note": "",
+   "review_note": "城市地图标签，罗马尼亚 Ploesti 对应普洛耶什蒂，场景键 ploiesti 为带 i 拼写，建议核实通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：罗马尼亚国际广播电台中文译名普洛耶什蒂，Ploesti 与 Ploiești 异拼同城。",
    "state": "保留",
    "batch": "D007",
    "text": "普洛耶什蒂",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2139,
@@ -35262,12 +35262,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1399,
    "chi_line": 1813,
-   "review_note": "",
+   "review_note": "城市地图标签，俄国 Pskov 对应普斯科夫，巴巴罗萨场景与短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D007",
    "text": "普斯科夫",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2187,
@@ -37390,12 +37390,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1532,
    "chi_line": 1946,
-   "review_note": "",
+   "review_note": "城市地图标签，Schlüsselburg 为列宁格勒附近什利谢利堡，德语历史名称与场景键 schlusselburg 对应，建议核实历史译名惯例。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。 子代理所提疑问已核实：中文卫国战争战史使用什利谢利堡，德语与俄语名称对应同一城。",
    "state": "保留",
    "batch": "D008",
    "text": "什利谢利堡",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2320,
@@ -39054,12 +39054,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1636,
    "chi_line": 2050,
-   "review_note": "",
+   "review_note": "城市地图标签，比利时 St. Vith 对应圣维特，键中 St_dot_ 表示缩写句点，译文保留圣名含义。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D008",
    "text": "圣维特",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2424,
@@ -39614,12 +39614,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1671,
    "chi_line": 2085,
-   "review_note": "",
+   "review_note": "城市地图标签，埃及 Suez 对应苏伊士，非洲之狐场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。",
    "state": "保留",
    "batch": "D008",
    "text": "苏伊士",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2459,
@@ -40158,12 +40158,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1705,
    "chi_line": 2119,
-   "review_note": "",
+   "review_note": "城市地图标签，塔曼半岛地区 Taman 对应塔曼，库尔斯克场景复用该地名，建议核实地理指向。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。 子代理所提疑问已核实：库尔斯克塔曼关卡、其他目标引用及9149历史说明共同指塔曼半岛/当地短名；保留塔曼。",
    "state": "保留",
    "batch": "D009",
    "text": "塔曼",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2493,
@@ -40670,12 +40670,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1737,
    "chi_line": 2151,
-   "review_note": "",
+   "review_note": "城市地图标签，俄国 Tikhvin 对应季赫温，巴巴罗萨场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D009",
    "text": "季赫温",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2525,
@@ -41214,12 +41214,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1771,
    "chi_line": 2185,
-   "review_note": "",
+   "review_note": "城市地图标签，沙漠场景 Tripoli 指利比亚的黎波里，区别于黎巴嫩同名城市。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D009",
    "text": "的黎波里",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2559,
@@ -41310,12 +41310,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1777,
    "chi_line": 2191,
-   "review_note": "",
+   "review_note": "城市地图标签，挪威 Trondheim 对应特隆赫姆，闪电战场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D009",
    "text": "特隆赫姆",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2565,
@@ -41518,12 +41518,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1790,
    "chi_line": 2204,
-   "review_note": "",
+   "review_note": "城市地图标签，突尼斯市 Tunis 对应突尼斯，西线场景中与国家同名，短栏可用。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D009",
    "text": "突尼斯",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2578,
@@ -43550,12 +43550,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1917,
    "chi_line": 2331,
-   "review_note": "",
+   "review_note": "城市地图标签，俄国 Yelnya 对应叶尔尼亚，巴巴罗萨场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D009",
    "text": "叶尔尼亚",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2705,
@@ -43582,12 +43582,12 @@
    "source": "base/localization/eng/cities.yml",
    "line": 1919,
    "chi_line": 2333,
-   "review_note": "",
+   "review_note": "城市地图标签，亚美尼亚 Yerevan 对应埃里温，斯大林格勒场景键复用该地名，建议核实场景地理关联。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：斯大林格勒yerevan关卡实际目标引用同名键，亚美尼亚首都埃里温的通行译名准确。",
    "state": "保留",
    "batch": "D009",
    "text": "埃里温",
    "note": "对照英文地名与原译，音译或通用译名对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 2707,
@@ -87262,12 +87262,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 76,
    "chi_line": 5546,
-   "review_note": "",
+   "review_note": "目标栏短名，伏尔加河口城市，阿斯特拉罕对应 Astrakhan，区别于阿斯特拉罕州。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D011",
    "text": "阿斯特拉罕",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5437,
@@ -87742,12 +87742,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 106,
    "chi_line": 5576,
-   "review_note": "",
+   "review_note": "目标栏短名，格鲁吉亚黑海港市 Batumi，巴统为通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D011",
    "text": "巴统",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5467,
@@ -87902,12 +87902,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 116,
    "chi_line": 5586,
-   "review_note": "",
+   "review_note": "目标栏短名，白海沿岸 Belomorsk，键中 Beloromorsk 拼写有差异，白海城为地名意译，建议主代理核实译名惯例。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：白海城见GeoNames中文别名，游戏地图键拼写差异不改变英文显示名。",
    "state": "保留",
    "batch": "D011",
    "text": "白海城",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5477,
@@ -88558,12 +88558,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 157,
    "chi_line": 5627,
-   "review_note": "",
+   "review_note": "目标栏短名，法国西南 Bordeaux，波尔多对应城市名称。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D011",
    "text": "波尔多",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5518,
@@ -89022,12 +89022,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 186,
    "chi_line": 5656,
-   "review_note": "",
+   "review_note": "目标栏短名，布良斯克对应 Bryansk，两个战役场景与目标短名一致。；主代理核验组内4个键全部对应同一地名，2个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D011",
    "text": "布良斯克",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5547,
@@ -89358,12 +89358,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 207,
    "chi_line": 5677,
-   "review_note": "",
+   "review_note": "目标栏短名，埃及首都 Cairo，开罗为通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。",
    "state": "保留",
    "batch": "D011",
    "text": "开罗",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5568,
@@ -89806,12 +89806,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 235,
    "chi_line": 5705,
-   "review_note": "",
+   "review_note": "目标栏短名，法国港口 Cherbourg，瑟堡对应港市。；主代理核验组内3个键全部对应同一地名，1个关卡与5个实际目标引用存在。",
    "state": "保留",
    "batch": "D011",
    "text": "瑟堡",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5596,
@@ -91486,12 +91486,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 340,
    "chi_line": 5810,
-   "review_note": "",
+   "review_note": "目标栏短名，利比亚 El Agheila，沙漠场景阿盖拉音译可对应，建议核实当地通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：阿盖拉是北非战史既有译法，沙漠战役同名关卡和目标直接对应。",
    "state": "保留",
    "batch": "D012",
    "text": "阿盖拉",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5701,
@@ -92798,12 +92798,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 422,
    "chi_line": 5892,
-   "review_note": "",
+   "review_note": "目标栏短名，埃塞俄比亚 Gondar，非洲之狐场景贡德尔与音节对应，建议核实与贡达尔的译名取舍。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：贡德尔为联合国教科文组织中文遗产名称，地名现译可沿用。",
    "state": "保留",
    "batch": "D012",
    "text": "贡德尔",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5783,
@@ -93070,12 +93070,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 439,
    "chi_line": 5909,
-   "review_note": "",
+   "review_note": "目标栏短名，高加索 Grozny 对应格罗兹尼，场景键为进入高加索，地理一致。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。",
    "state": "保留",
    "batch": "D012",
    "text": "格罗兹尼",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5800,
@@ -93998,12 +93998,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 497,
    "chi_line": 5967,
-   "review_note": "",
+   "review_note": "目标栏短名，斯大林格勒场景 Kalach 对应顿河畔卡拉奇，短名卡拉奇易与巴基斯坦城市混淆，建议主代理核实是否需加顿河限定。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。 子代理所提疑问已核实：9093的顿河卡拉奇桥与斯大林格勒关卡、地图和目标均指同一地区，短标签保留卡拉奇。",
    "state": "保留",
    "batch": "D012",
    "text": "卡拉奇",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5858,
@@ -94350,12 +94350,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 519,
    "chi_line": 5989,
-   "review_note": "",
+   "review_note": "目标栏短名，突尼斯山口战役场景 Kasserine，卡塞林音译对应，建议核实卡塞林城与山口短名关系。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。 子代理所提疑问已核实：原文Kasserine 为城镇/关卡名，而 Kasserine Pass 单独显示卡塞林隘口；不把隘口加进城名。",
    "state": "保留",
    "batch": "D013",
    "text": "卡塞林",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5880,
@@ -95390,12 +95390,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 584,
    "chi_line": 6054,
-   "review_note": "",
+   "review_note": "目标栏短名，克拉斯诺达尔对应 Krasnodar，顿河战役关联为高加索地区城市。；主代理核验组内3个键全部对应同一地名，1个关卡与5个实际目标引用存在。",
    "state": "保留",
    "batch": "D013",
    "text": "克拉斯诺达尔",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 5945,
@@ -96862,12 +96862,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 676,
    "chi_line": 6148,
-   "review_note": "",
+   "review_note": "目标栏短名，德语 München 对应慕尼黑，场景键以 munchen 转写。；主代理核验组内3个键全部对应同一地名，1个关卡与4个实际目标引用存在。",
    "state": "保留",
    "batch": "D013",
    "text": "慕尼黑",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6037,
@@ -97358,12 +97358,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 707,
    "chi_line": 6179,
-   "review_note": "",
+   "review_note": "目标栏短名，法国 Marseille 对应马赛，场景键 marseilles 为英语异拼。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D013",
    "text": "马赛",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6068,
@@ -97678,12 +97678,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 727,
    "chi_line": 6199,
-   "review_note": "",
+   "review_note": "目标栏短名，Melitopol 对应梅利托波尔，库尔斯克场景键与目标短名同指该地，建议核实地图关联是否仅复用名称。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：库尔斯克战役melitopol关卡实际目标引用同名键，保持梅利托波尔。",
    "state": "保留",
    "batch": "D013",
    "text": "梅利托波尔",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6088,
@@ -99230,12 +99230,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 824,
    "chi_line": 6296,
-   "review_note": "",
+   "review_note": "目标栏短名，Novorossiysk 为黑海新罗西斯克，非西伯利亚新西伯利亚；两场景键与目标均已区分。；主代理核验组内4个键全部对应同一地名，2个关卡与3个实际目标引用存在。",
    "state": "改译",
    "batch": "D014",
    "text": "新罗西斯克",
    "note": "与城市名称一致。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6185,
@@ -100382,12 +100382,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 896,
    "chi_line": 6368,
-   "review_note": "",
+   "review_note": "目标栏短名，罗马尼亚 Ploesti 对应普洛耶什蒂，场景键 ploiesti 为带 i 拼写，建议核实通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：罗马尼亚国际广播电台中文译名普洛耶什蒂，Ploesti 与 Ploiești 异拼同城。",
    "state": "保留",
    "batch": "D014",
    "text": "普洛耶什蒂",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6257,
@@ -101086,12 +101086,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 940,
    "chi_line": 6412,
-   "review_note": "",
+   "review_note": "目标栏短名，俄国 Pskov 对应普斯科夫，巴巴罗萨场景与短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D014",
    "text": "普斯科夫",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6301,
@@ -103006,12 +103006,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1060,
    "chi_line": 6532,
-   "review_note": "",
+   "review_note": "目标栏短名，Schlüsselburg 为列宁格勒附近什利谢利堡，德语历史名称与场景键 schlusselburg 对应，建议核实历史译名惯例。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。 子代理所提疑问已核实：中文卫国战争战史使用什利谢利堡，德语与俄语名称对应同一城。",
    "state": "保留",
    "batch": "D015",
    "text": "什利谢利堡",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6421,
@@ -104158,12 +104158,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1132,
    "chi_line": 6604,
-   "review_note": "",
+   "review_note": "目标栏短名，比利时 St. Vith 对应圣维特，键中 St_dot_ 表示缩写句点，译文保留圣名含义。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D015",
    "text": "圣维特",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6493,
@@ -104558,12 +104558,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1157,
    "chi_line": 6629,
-   "review_note": "",
+   "review_note": "目标栏短名，埃及 Suez 对应苏伊士，非洲之狐场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。",
    "state": "保留",
    "batch": "D015",
    "text": "苏伊士",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6518,
@@ -104958,12 +104958,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1182,
    "chi_line": 6654,
-   "review_note": "",
+   "review_note": "目标栏短名，塔曼半岛地区 Taman 对应塔曼，库尔斯克场景复用该地名，建议核实地理指向。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。 子代理所提疑问已核实：库尔斯克塔曼关卡、其他目标引用及9149历史说明共同指塔曼半岛/当地短名；保留塔曼。",
    "state": "保留",
    "batch": "D015",
    "text": "塔曼",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6543,
@@ -105406,12 +105406,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1210,
    "chi_line": 6682,
-   "review_note": "",
+   "review_note": "目标栏短名，俄国 Tikhvin 对应季赫温，巴巴罗萨场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D015",
    "text": "季赫温",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6571,
@@ -105822,12 +105822,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1236,
    "chi_line": 6708,
-   "review_note": "",
+   "review_note": "目标栏短名，沙漠场景 Tripoli 指利比亚的黎波里，区别于黎巴嫩同名城市。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D015",
    "text": "的黎波里",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6597,
@@ -105838,12 +105838,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1237,
    "chi_line": 6709,
-   "review_note": "",
+   "review_note": "目标栏短名，挪威 Trondheim 对应特隆赫姆，闪电战场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D015",
    "text": "特隆赫姆",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6598,
@@ -106046,12 +106046,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1250,
    "chi_line": 6722,
-   "review_note": "",
+   "review_note": "目标栏短名，突尼斯市 Tunis 对应突尼斯，西线场景中与国家同名，短栏可用。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D015",
    "text": "突尼斯",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6611,
@@ -107358,12 +107358,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1332,
    "chi_line": 6804,
-   "review_note": "",
+   "review_note": "目标栏短名，俄国 Yelnya 对应叶尔尼亚，巴巴罗萨场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D016",
    "text": "叶尔尼亚",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6693,
@@ -107374,12 +107374,12 @@
    "source": "base/localization/eng/objectives.yml",
    "line": 1333,
    "chi_line": 6805,
-   "review_note": "",
+   "review_note": "目标栏短名，亚美尼亚 Yerevan 对应埃里温，斯大林格勒场景键复用该地名，建议核实场景地理关联。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：斯大林格勒yerevan关卡实际目标引用同名键，亚美尼亚首都埃里温的通行译名准确。",
    "state": "保留",
    "batch": "D016",
    "text": "埃里温",
    "note": "对照英文与原译，名称或目标含义对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 6694,
@@ -114446,12 +114446,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 298,
    "chi_line": 7235,
-   "review_note": "",
+   "review_note": "关卡地名键 stalingrad_p_base，伏尔加河口城市，阿斯特拉罕对应 Astrakhan，区别于阿斯特拉罕州。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "阿斯特拉罕",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7136,
@@ -114670,12 +114670,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 312,
    "chi_line": 7249,
-   "review_note": "",
+   "review_note": "关卡地名键 stalingrad_p_base，格鲁吉亚黑海港市 Batumi，巴统为通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "巴统",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7150,
@@ -114702,12 +114702,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 314,
    "chi_line": 7251,
-   "review_note": "",
+   "review_note": "关卡地名键 zitadelle_p_base，白海沿岸 Belomorsk，键中 Beloromorsk 拼写有差异，白海城为地名意译，建议主代理核实译名惯例。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：白海城见GeoNames中文别名，游戏地图键拼写差异不改变英文显示名。",
    "state": "保留",
    "batch": "D018",
    "text": "白海城",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7152,
@@ -114782,12 +114782,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 319,
    "chi_line": 7256,
-   "review_note": "",
+   "review_note": "关卡地名键 ardennes_p_base，法国西南 Bordeaux，波尔多对应城市名称。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "波尔多",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7157,
@@ -114798,12 +114798,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 320,
    "chi_line": 7257,
-   "review_note": "",
+   "review_note": "关卡地名键 barbarossa_p_base，布良斯克对应 Bryansk，两个战役场景与目标短名一致。；主代理核验组内4个键全部对应同一地名，2个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "布良斯克",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7158,
@@ -114814,12 +114814,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 321,
    "chi_line": 7258,
-   "review_note": "",
+   "review_note": "关卡地名键 kursk_p_base，布良斯克对应 Bryansk，两个战役场景与目标短名一致。；主代理核验组内4个键全部对应同一地名，2个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "布良斯克",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7159,
@@ -114846,12 +114846,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 323,
    "chi_line": 7260,
-   "review_note": "",
+   "review_note": "关卡地名键 fox_p_base，埃及首都 Cairo，开罗为通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "开罗",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7161,
@@ -114926,12 +114926,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 328,
    "chi_line": 7265,
-   "review_note": "",
+   "review_note": "关卡地名键 ardennes_p_base，法国港口 Cherbourg，瑟堡对应港市。；主代理核验组内3个键全部对应同一地名，1个关卡与5个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "瑟堡",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7166,
@@ -115422,12 +115422,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 359,
    "chi_line": 7297,
-   "review_note": "",
+   "review_note": "关卡地名键 desert_p_base，利比亚 El Agheila，沙漠场景阿盖拉音译可对应，建议核实当地通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：阿盖拉是北非战史既有译法，沙漠战役同名关卡和目标直接对应。",
    "state": "保留",
    "batch": "D018",
    "text": "阿盖拉",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7197,
@@ -115822,12 +115822,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 384,
    "chi_line": 7322,
-   "review_note": "",
+   "review_note": "关卡地名键 fox_p_base，埃塞俄比亚 Gondar，非洲之狐场景贡德尔与音节对应，建议核实与贡达尔的译名取舍。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：贡德尔为联合国教科文组织中文遗产名称，地名现译可沿用。",
    "state": "保留",
    "batch": "D018",
    "text": "贡德尔",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7222,
@@ -116014,12 +116014,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 396,
    "chi_line": 7334,
-   "review_note": "",
+   "review_note": "关卡地名键 stalingrad_p_base，高加索 Grozny 对应格罗兹尼，场景键为进入高加索，地理一致。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "格罗兹尼",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7234,
@@ -116078,12 +116078,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 400,
    "chi_line": 7338,
-   "review_note": "",
+   "review_note": "关卡地名键 stalingrad_p_base，斯大林格勒场景 Kalach 对应顿河畔卡拉奇，短名卡拉奇易与巴基斯坦城市混淆，建议主代理核实是否需加顿河限定。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。 子代理所提疑问已核实：9093的顿河卡拉奇桥与斯大林格勒关卡、地图和目标均指同一地区，短标签保留卡拉奇。",
    "state": "保留",
    "batch": "D018",
    "text": "卡拉奇",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7238,
@@ -116094,12 +116094,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 401,
    "chi_line": 7339,
-   "review_note": "",
+   "review_note": "关卡地名键 kasserine_axis_p_base，突尼斯山口战役场景 Kasserine，卡塞林音译对应，建议核实卡塞林城与山口短名关系。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。 子代理所提疑问已核实：原文Kasserine 为城镇/关卡名，而 Kasserine Pass 单独显示卡塞林隘口；不把隘口加进城名。",
    "state": "保留",
    "batch": "D018",
    "text": "卡塞林",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7239,
@@ -116286,12 +116286,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 413,
    "chi_line": 7351,
-   "review_note": "",
+   "review_note": "关卡地名键 don_p_base，克拉斯诺达尔对应 Krasnodar，顿河战役关联为高加索地区城市。；主代理核验组内3个键全部对应同一地名，1个关卡与5个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "克拉斯诺达尔",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7251,
@@ -116638,12 +116638,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 435,
    "chi_line": 7373,
-   "review_note": "",
+   "review_note": "关卡地名键 ardennes_p_base，法国 Marseille 对应马赛，场景键 marseilles 为英语异拼。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "马赛",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7273,
@@ -116670,12 +116670,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 437,
    "chi_line": 7375,
-   "review_note": "",
+   "review_note": "关卡地名键 kursk_p_base，Melitopol 对应梅利托波尔，库尔斯克场景键与目标短名同指该地，建议核实地图关联是否仅复用名称。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：库尔斯克战役melitopol关卡实际目标引用同名键，保持梅利托波尔。",
    "state": "保留",
    "batch": "D018",
    "text": "梅利托波尔",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7275,
@@ -116814,12 +116814,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 446,
    "chi_line": 7384,
-   "review_note": "",
+   "review_note": "关卡地名键 barbarossa_p_base，德语 München 对应慕尼黑，场景键以 munchen 转写。；主代理核验组内3个键全部对应同一地名，1个关卡与4个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "慕尼黑",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7284,
@@ -116910,12 +116910,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 452,
    "chi_line": 7390,
-   "review_note": "",
+   "review_note": "关卡地名键 kursk_p_base，Novorossiysk 为黑海新罗西斯克，非西伯利亚新西伯利亚；两场景键与目标均已区分。；主代理核验组内4个键全部对应同一地名，2个关卡与3个实际目标引用存在。",
    "state": "改译",
    "batch": "D018",
    "text": "新罗西斯克",
    "note": "与地图及目标译名一致。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7290,
@@ -116926,12 +116926,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 453,
    "chi_line": 7391,
-   "review_note": "",
+   "review_note": "关卡地名键 stalingrad_p_base，Novorossiysk 为黑海新罗西斯克，非西伯利亚新西伯利亚；两场景键与目标均已区分。；主代理核验组内4个键全部对应同一地名，2个关卡与3个实际目标引用存在。",
    "state": "改译",
    "batch": "D018",
    "text": "新罗西斯克",
    "note": "与地图及目标译名一致。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7291,
@@ -117038,12 +117038,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 460,
    "chi_line": 7398,
-   "review_note": "",
+   "review_note": "关卡地名键 balaton_p_base，罗马尼亚 Ploesti 对应普洛耶什蒂，场景键 ploiesti 为带 i 拼写，建议核实通行译名。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：罗马尼亚国际广播电台中文译名普洛耶什蒂，Ploesti 与 Ploiești 异拼同城。",
    "state": "保留",
    "batch": "D018",
    "text": "普洛耶什蒂",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7298,
@@ -117150,12 +117150,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 467,
    "chi_line": 7405,
-   "review_note": "",
+   "review_note": "关卡地名键 barbarossa_p_base，俄国 Pskov 对应普斯科夫，巴巴罗萨场景与短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "普斯科夫",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7305,
@@ -117534,12 +117534,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 491,
    "chi_line": 7429,
-   "review_note": "",
+   "review_note": "关卡地名键 barbarossa_p_base，Schlüsselburg 为列宁格勒附近什利谢利堡，德语历史名称与场景键 schlusselburg 对应，建议核实历史译名惯例。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。 子代理所提疑问已核实：中文卫国战争战史使用什利谢利堡，德语与俄语名称对应同一城。",
    "state": "保留",
    "batch": "D018",
    "text": "什利谢利堡",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7329,
@@ -117710,12 +117710,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 502,
    "chi_line": 7440,
-   "review_note": "",
+   "review_note": "关卡地名键 ardennes_p_base，比利时 St. Vith 对应圣维特，键中 St_dot_ 表示缩写句点，译文保留圣名含义。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "圣维特",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7340,
@@ -117774,12 +117774,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 506,
    "chi_line": 7444,
-   "review_note": "",
+   "review_note": "关卡地名键 fox_p_base，埃及 Suez 对应苏伊士，非洲之狐场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "苏伊士",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7344,
@@ -117822,12 +117822,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 509,
    "chi_line": 7447,
-   "review_note": "",
+   "review_note": "关卡地名键 kursk_p_base，塔曼半岛地区 Taman 对应塔曼，库尔斯克场景复用该地名，建议核实地理指向。；主代理核验组内3个键全部对应同一地名，1个关卡与2个实际目标引用存在。 子代理所提疑问已核实：库尔斯克塔曼关卡、其他目标引用及9149历史说明共同指塔曼半岛/当地短名；保留塔曼。",
    "state": "保留",
    "batch": "D018",
    "text": "塔曼",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7347,
@@ -117886,12 +117886,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 513,
    "chi_line": 7451,
-   "review_note": "",
+   "review_note": "关卡地名键 barbarossa_p_base，俄国 Tikhvin 对应季赫温，巴巴罗萨场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "季赫温",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7351,
@@ -117966,12 +117966,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 518,
    "chi_line": 7456,
-   "review_note": "",
+   "review_note": "关卡地名键 desert_p_base，沙漠场景 Tripoli 指利比亚的黎波里，区别于黎巴嫩同名城市。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "的黎波里",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7356,
@@ -117998,12 +117998,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 520,
    "chi_line": 7458,
-   "review_note": "",
+   "review_note": "关卡地名键 blitzkrieg_p_base，挪威 Trondheim 对应特隆赫姆，闪电战场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "特隆赫姆",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7358,
@@ -118014,12 +118014,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 521,
    "chi_line": 7459,
-   "review_note": "",
+   "review_note": "关卡地名键 west_p_base，突尼斯市 Tunis 对应突尼斯，西线场景中与国家同名，短栏可用。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "突尼斯",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7359,
@@ -118590,12 +118590,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 557,
    "chi_line": 7495,
-   "review_note": "",
+   "review_note": "关卡地名键 barbarossa_p_base，俄国 Yelnya 对应叶尔尼亚，巴巴罗萨场景与目标短名一致。；主代理核验组内3个键全部对应同一地名，1个关卡与3个实际目标引用存在。",
    "state": "保留",
    "batch": "D018",
    "text": "叶尔尼亚",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7395,
@@ -118606,12 +118606,12 @@
    "source": "base/localization/eng/scenario_data.yml",
    "line": 558,
    "chi_line": 7496,
-   "review_note": "",
+   "review_note": "关卡地名键 stalingrad_p_base，亚美尼亚 Yerevan 对应埃里温，斯大林格勒场景键复用该地名，建议核实场景地理关联。；主代理核验组内3个键全部对应同一地名，1个关卡与1个实际目标引用存在。 子代理所提疑问已核实：斯大林格勒yerevan关卡实际目标引用同名键，亚美尼亚首都埃里温的通行译名准确。",
    "state": "保留",
    "batch": "D018",
    "text": "埃里温",
    "note": "对照英文与原译，关卡名称或日期对应。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_linked_labels"
   },
   {
    "n": 7396,
@@ -144436,12 +144436,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1942,
    "chi_line": 8692,
-   "review_note": "",
+   "review_note": "季赫温、拉多加湖、冰路、1941年11月和一月内收复，补给因果完整。",
    "state": "改译",
    "batch": "T11",
    "text": "季赫温是“生命之路”的关键地点，少量补给经此运抵拉多加湖岸，\n再通过水路或冰上道路送往被围困的列宁格勒。\n1941 年 11 月德军占领季赫温，红军迅速调兵，\n仅一个月后便将其夺回。这场胜利使列宁格勒免于彻底断粮。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144469,12 +144469,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1950,
    "chi_line": 8694,
-   "review_note": "",
+   "review_note": "图拉方向过度延伸、苏军冬季反攻及第2装甲集团军脱身、数师被摧毁关系准确。",
    "state": "改译",
    "batch": "T11",
    "text": "德军试图包围莫斯科时，图拉方向的兵力因战线过长陷入险境。\n苏军冬季进攻在此取得最显著的战果，解放大片领土\n并减轻了图拉的压力。德军第2装甲集团军成功脱身，\n但数个德军师在该地区的战斗中事实上被摧毁。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144502,12 +144502,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1958,
    "chi_line": 8696,
-   "review_note": "",
+   "review_note": "沃尔霍夫方面军解围、1944完全解除围城及80万平民死亡原因齐全。",
    "state": "改译",
    "batch": "T11",
    "text": "沃尔霍夫方面军为解救列宁格勒而成立。\n它反复发动进攻，试图打破德军包围，却都远未成功。\n直到 1944 年，包围才被完全解除。\n估计有 80 万列宁格勒平民死于饥饿、疾病、严寒及德军频繁轰击。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144535,12 +144535,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1966,
    "chi_line": 8690,
-   "review_note": "",
+   "review_note": "勒热夫突出部、1942至1943、约百万伤亡、为库尔斯克腾出兵力准确。",
    "state": "改译",
    "batch": "T11",
    "text": "苏军冬季反攻后，德军战线出现了以勒热夫为支点的大型突出部。\n1942 年至 1943 年，红军缺乏精妙战术，\n反复攻击这一突出部，在“勒热夫绞肉机”中伤亡约百万人，\n却没有明显收获。德军最终于 1943 年放弃勒热夫，\n以缩短战线并为即将到来的库尔斯克战役腾出兵力。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144568,12 +144568,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1975,
    "chi_line": 8688,
-   "review_note": "",
+   "review_note": "南方面军预定第聂伯河目标与实际巴尔文科沃突破、三集团军被摧毁区分清楚。",
    "state": "改译",
    "batch": "T11",
    "text": "苏军从波罗的海到黑海的冬季反攻计划\n在各方面都过于雄心勃勃。南方面军原本要抵达第聂伯河，\n孤立克里米亚和顿巴斯的全部轴心国部队。实际上，\n苏军只在巴尔文科沃附近取得有限突破，三个集团军因\n而陷入难以固守的阵地，并在德军春季进攻中被摧毁。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144601,12 +144601,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1984,
    "chi_line": 8702,
-   "review_note": "",
+   "review_note": "刻赤、塞瓦斯托波尔、盾章授予对象和左上臂佩戴位置准确。",
    "state": "改译",
    "batch": "T11",
    "text": "为了进攻刻赤半岛并随后突击塞瓦斯托波尔，\n德军和罗马尼亚军集中了该战区前所未见的炮兵火力。\n压倒性的火力发挥了决定性作用。\n克里米亚行动胜利结束后，德军\n向大多数参战老兵颁发了“克里米亚盾章”，\n这是一种佩戴在左上臂的特殊徽章。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144634,12 +144634,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 1994,
    "chi_line": 8724,
-   "review_note": "",
+   "review_note": "哈尔科夫人口比较、四场大战及近两年占领完整。",
    "state": "改译",
    "batch": "T11",
    "text": "按人口计算，今天乌克兰的哈尔科夫是德军占领过的最大苏联城市。\n它在战争中遭受了惨重苦难，即使以东线标准衡量\n也是如此。至少四场重大战役以该城为中心，\n它还经历了近两年的残酷占领。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144667,13 +144667,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2002,
    "chi_line": 8720,
-   "review_note": "",
+   "review_note": "Winter German 是失去机动能力的易攻目标，按 immobile 加强原义；蓝色方案与引语不变。",
    "state": "改译",
    "batch": "T11",
-   "text": "战争期间，苏军士兵常谈论“冬季德军”和“夏季德军”。\n大致而言，前者被视为行动迟缓、易受攻击的猎物，\n后者则被视为几乎不可阻挡的力量。\n尽管过于简化，这种看法仍有些道理。“蓝色方案”\n初期的行动确实出自“夏季德军”之手。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "战争期间，苏军士兵常谈论“冬季德军”和“夏季德军”。\n大致而言，前者被视为无法机动、易受攻击的猎物，\n后者则被视为几乎不可阻挡的力量。\n尽管过于简化，这种看法仍有些道理。“蓝色方案”\n初期的行动确实出自“夏季德军”之手。\n",
+   "note": "Winter German 是失去机动能力的易攻目标，按 immobile 加强原义；蓝色方案与引语不变。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9002,
@@ -144700,12 +144699,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2011,
    "chi_line": 8718,
-   "review_note": "",
+   "review_note": "保罗斯第6集团军、希特勒引语、顿河渡河前受阻和伏尔加目标完整。",
    "state": "改译",
    "batch": "T12",
    "text": "保罗斯获任第6集团军司令时，\n希特勒说他凭这支部队可以“攻上天堂”。\n第6集团军确实是德军在战争中投入的最大集团军。\n然而，在向伏尔加河推进时，这支以步兵为主的部队\n也因战线过长而超出极限。最终，保罗斯的部队尚未渡过顿河\n就被迫停下来，更不用说抵达伏尔加河了。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144733,12 +144732,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2021,
    "chi_line": 8716,
-   "review_note": "",
+   "review_note": "战役级机动转巷战，街屋层室逐级争夺和米/公里反差准确。",
    "state": "改译",
    "batch": "T12",
    "text": "二战的大部分时间里，\n德军在战役级机动战方面占据优势。\n但保罗斯的第6集团军抵达斯大林格勒后，\n夏季的大范围机动被无情的近距离战斗取代：\n逐街、逐屋、逐层，最后逐个房间争夺。\n每日推进距离由公里变成米，德军很快\n将城内战斗称为“老鼠战”……这一名称很贴切，\n战斗波及城市每个角落，甚至包括下水道。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144766,12 +144765,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2033,
    "chi_line": 8714,
-   "review_note": "",
+   "review_note": "11号避难所、1929年、5642米、希特勒愤怒及传闻不确定性完整。",
    "state": "改译",
    "batch": "T12",
    "text": "“11号避难所”是苏联于 1929 年\n在厄尔布鲁士山修建的山间小屋。\n许多战争故事与它有关，但很少能得到证实。\n已知的是，希特勒听说第1山地师部分人员“绕道”\n在海拔 5642 米的欧洲最高峰厄尔布鲁士山顶插上纳粹旗帜时大发雷霆。\n虽然这为宣传新闻片提供了精彩画面，\n却浪费了其他地方急需的精锐山地兵的时间。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144799,12 +144798,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2044,
    "chi_line": 8712,
-   "review_note": "",
+   "review_note": "第16摩托化步兵师、胡尔胡塔、里海和铁路突袭，以及货列出现时机的反讽、撤退因果完整。",
    "state": "改译",
    "batch": "T12",
    "text": "9 月中旬，德军第16摩托化步兵师\n在里海沙漠的胡尔胡塔附近设立前进基地，\n并从这里分别向伏尔加河下游和里海派出分队。\n这些部队虽从未看到里海，却抵达了巴库－阿斯特拉罕铁路。\n他们炸毁了一列不合时宜出现的苏联货运列车，\n随后迅速撤离这一暴露的阵地。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144832,12 +144831,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2054,
    "chi_line": 8726,
-   "review_note": "",
+   "review_note": "霍特第4装甲集团军、圣诞节、冬季风暴取消与顿河湾防线因果完整。",
    "state": "改译",
    "batch": "T12",
    "text": "有几天，被困斯大林格勒的轴心国部队听见赫尔曼·霍特第4装甲集团军\n从西南方向逼近的炮声，希望随之高涨。\n但圣诞节过去后，炮声渐渐消失，\n获救的希望也随之破灭。包围圈中的士兵\n并不知道，随着顿河湾轴心国防线崩溃，\n曼施坦因已取消“冬季风暴”。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144865,12 +144864,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2064,
    "chi_line": 8700,
-   "review_note": "",
+   "review_note": "1941至1943多国盟军评价、匈第2集团军缺陷及奥斯特罗戈日斯克—罗索什攻势完整。",
    "state": "改译",
    "batch": "T12",
    "text": "战争期间及战后，许多人都大肆宣扬轴心国东线盟军的“无能”。\n这些说法很多言过其实，甚至完全错误。\n1941 至 1943 年，罗马尼亚、意大利\n和匈牙利部队表现良好，许多时候甚至非常出色。\n问题通常出现在面对大量苏军中型或重型装甲部队时。\n不过，匈牙利第2集团军确实是一支表现极差的部队：\n凝聚力、经验、训练、士气、运输工具、武器……样样欠缺。\n它与意军一起首当其冲地遭受苏军奥斯特罗戈日斯克－罗索什攻势，\n迅速崩溃，结果并不出人意料。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144898,13 +144897,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2077,
    "chi_line": 8704,
-   "review_note": "",
+   "review_note": "苏军把德军赶过蓝色方案原出发阵地；保留曼施坦因1943年2至3月胜利与作者反讽，消除方向歧义。",
    "state": "改译",
    "batch": "T12",
-   "text": "在旁观者看来，似乎没有什么能阻止红军：\n德军被击退到前一年夏天发动“蓝色方案”\n的出发阵地之后。但苏军自己的战线也已过度延伸。\n尽管埃里希·冯·曼施坦因的能力有许多可讨论之处，\n他的组织能力和战役经验无疑是轴心国 1943 年 2 月至 3 月\n在哈尔科夫附近获胜的核心。\n这也成为德军在战争中最后一次“真正”\n的胜利。而红军通往柏林的道路仍漫长而血腥……\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "在旁观者看来，似乎没有什么能阻止红军：\n红军把德军赶过前一年夏天发动“蓝色方案”\n时的出发阵地。但苏军自己的战线也已过度延伸。\n尽管埃里希·冯·曼施坦因的能力有许多可讨论之处，\n他的组织能力和战役经验无疑是轴心国 1943 年 2 月至 3 月\n在哈尔科夫附近获胜的核心。\n这也成为德军在战争中最后一次“真正”\n的胜利。而红军通往柏林的道路仍漫长而血腥……\n",
+   "note": "苏军把德军赶过蓝色方案原出发阵地；保留曼施坦因1943年2至3月胜利与作者反讽，消除方向歧义。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9016,
@@ -144931,13 +144929,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2089,
    "chi_line": 8706,
-   "review_note": "",
+   "review_note": "与9015共用起首语义；保留冬季风暴成功与第6集团军幸存的反事实推测。",
    "state": "改译",
    "batch": "T12",
-   "text": "在旁观者看来，似乎没有什么能阻止红军：\n德军被击退到前一年夏天发动“蓝色方案”\n的出发阵地之后。但苏军战线也危险地过度延伸。\n尽管埃里希·冯·曼施坦因的能力有许多\n可讨论之处，他的组织能力\n和战役经验无疑是轴心国 1943 年 2 月至 3 月成功反击的核心。\n如果“冬季风暴”成功，第6集团军\n以某种形式幸存下来，结果又会如何，\n仍只能猜测……轴心国的结局很可能不会好多少。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "在旁观者看来，似乎没有什么能阻止红军：\n红军把德军赶过前一年夏天发动“蓝色方案”\n时的出发阵地。但苏军战线也危险地过度延伸。\n尽管埃里希·冯·曼施坦因的能力有许多\n可讨论之处，他的组织能力\n和战役经验无疑是轴心国 1943 年 2 月至 3 月成功反击的核心。\n如果“冬季风暴”成功，第6集团军\n以某种形式幸存下来，结果又会如何，\n仍只能猜测……轴心国的结局很可能不会好多少。\n",
+   "note": "与9015共用起首语义；保留冬季风暴成功与第6集团军幸存的反事实推测。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9018,
@@ -144964,12 +144961,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2102,
    "chi_line": 8728,
-   "review_note": "",
+   "review_note": "阿尔汉格尔斯克—阿斯特拉罕目标、租借物资、波斯与中亚、90公里准确。",
    "state": "改译",
    "batch": "T12",
    "text": "“阿尔汉格尔斯克－阿斯特拉罕”线是“巴巴罗萨”\n的既定目标，因此夺取南端既有军事价值，\n也有相当大的宣传价值。阿斯特拉罕是里海重要港口，\n接收大量从波斯北运的租借物资和来自中亚的补给。\n德军第16摩托化师一支部队曾突袭至距\n该城 90 公里处。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -144997,13 +144994,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2112,
    "chi_line": 8708,
-   "review_note": "",
+   "review_note": "黑海舰队四类行动、假设港口被占后的自沉及罗马尼亚湖引语准确，调整船只断句。",
    "state": "改译",
    "batch": "T12",
-   "text": "尽管损失惨重，苏联黑海舰队始终是南方轴心国军队的眼中钉。\n它为苦战中的沿海守军提供补给，炮击轴心国阵地，\n在敌后登陆部队并干扰敌军补给线。\n若苏联在黑海的最后港口被占领，\n剩余舰只将被迫自沉，黑海也会成为轴心国船\n只可以安全航行的“罗马尼亚湖”。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "尽管损失惨重，苏联黑海舰队始终是南方轴心国军队的眼中钉。\n它为苦战中的沿海守军提供补给，炮击轴心国阵地，\n在敌后登陆部队并干扰敌军补给线。\n若苏联在黑海的最后港口被占领，\n剩余舰只将被迫自沉，黑海也会成为\n轴心国船只可以安全航行的“罗马尼亚湖”。\n",
+   "note": "黑海舰队四类行动、假设港口被占后的自沉及罗马尼亚湖引语准确，调整船只断句。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9022,
@@ -145030,12 +145026,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2122,
    "chi_line": 8722,
-   "review_note": "",
+   "review_note": "隆美尔在埃及获胜并同高加索德军会师为假设，波斯崎岖地形与希腊侧翼机动对照准确。",
    "state": "改译",
    "batch": "T12",
    "text": "虽然这一情况远未实现，纸上谈兵的军事家\n仍常猜测：如果隆美尔在埃及获胜，\n并与从高加索南下的德军会合，会发生什么？\n考虑到当时波斯大部分地区地形极其崎岖、基础设施简陋，\n任何此类战役或许都会类似德军征服希腊的行动：\n利用偏远山路迂回包抄敌军。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145063,12 +145059,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2132,
    "chi_line": 8710,
-   "review_note": "",
+   "review_note": "克拉斯诺达尔—里海与巴黎—慕尼黑距离对照、补给线和巴库铁路后果完整。",
    "state": "改译",
    "batch": "T12",
    "text": "北高加索的地形在许多方面非常适合装甲部队快速移动。\n即便如此，从克拉斯诺达尔到里海的距离\n也大致相当于巴黎到慕尼黑。\n在补给线过长的情况下走完这段距离将是一项重大成就。\n德军若抵达里海，苏联便会失去巴库\n与全国其他地区之间的一条关键铁路连接。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145096,12 +145092,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2142,
    "chi_line": 8698,
-   "review_note": "",
+   "review_note": "巴库石油、1942目标及其重要性不确定、西伯利亚增产、盟军轰炸假设准确。",
    "state": "改译",
    "batch": "T12",
    "text": "巴库是苏联石油生产中心，\n也是德国 1942 年进攻的最终目标。\n不过，占领它是否真能起决定性作用并不明确。\n苏联能够扩大西伯利亚的石油生产，也确实这样做了。\n西方盟军肯定还会尝试用驻扎中东的重型轰炸机摧毁石油设施。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145129,12 +145125,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2151,
    "chi_line": 8605,
-   "review_note": "",
+   "review_note": "丘吉尔致印度总督的引语、克伦胜利及对阻止印度独立的批判语气保留。",
    "state": "改译",
    "batch": "T12",
    "text": "“印度部队在厄立特里亚的成就令整个帝国振奋。”\n克伦战役胜利后不久，温斯顿·丘吉尔\n在给印度总督的信中写道。整个二战期间，\n印度部队都是英国战争努力的重要组成部分，\n很难想象没有他们英国还能获胜。因此，\n英国在战后试图阻止印度独立，更显得可耻。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145162,12 +145158,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2161,
    "chi_line": 8601,
-   "review_note": "",
+   "review_note": "安巴阿拉吉、奥斯塔公爵投降、埃塞俄比亚后续战斗和盟军转部署准确。",
    "state": "改译",
    "batch": "T12",
    "text": "随着安巴阿拉吉陷落、奥斯塔公爵投降，\n意大利建立非洲帝国的野心彻底破灭。\n埃塞俄比亚的小规模战斗还会持续数月，但结果已无悬念，\n大部分盟军部队可以重新部署到西部沙漠。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145195,13 +145191,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2169,
    "chi_line": 8609,
-   "review_note": "",
+   "review_note": "HMS Terror 围绕两门15英寸炮设计，调整射击平台语序；罗盘行动、水雷空袭与自沉保留。",
    "state": "改译",
    "batch": "T12",
-   "text": "大多数海军舰艇装配为其量身设计的火炮；浅水重炮舰“恐怖”\n号则是为一对火炮量身建造的船。它的单座炮塔装有两门 15 英寸炮，\n船体被设计为容纳它们的最小实用稳定海上射击平台。\n“罗盘行动”期间，包括巴迪亚和托布鲁克的战斗，\n它提供了出色的火力支援。隆美尔首次反攻期间，\n该舰受水雷和空袭损伤，在德尔纳外海自沉。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "大多数军舰的火炮是为舰艇设计的；浅水重炮舰“恐怖”号\n则是为一对火炮而建造。其单座炮塔装有两门 15 英寸炮，\n船体仅需提供尽可能小而实用的稳定海上射击平台。\n“罗盘行动”期间，包括巴迪亚和托布鲁克的战斗，\n它提供了出色的火力支援。隆美尔首次反攻期间，\n该舰受水雷和空袭损伤，在德尔纳外海自沉。\n",
+   "note": "HMS Terror 围绕两门15英寸炮设计，调整射击平台语序；罗盘行动、水雷空袭与自沉保留。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9034,
@@ -145228,12 +145223,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2179,
    "chi_line": 8599,
-   "review_note": "",
+   "review_note": "班加西障碍赛、托布鲁克之鼠引语以及澳军自嘲保留。",
    "state": "改译",
    "batch": "T12",
    "text": "澳大利亚士兵以典型的坚忍和军人式黑色幽默，\n将从昔兰尼加撤退到托布鲁克称为“班加西障碍赛”。\n德军后来称守军为老鼠，试图羞辱他们，\n澳大利亚人却欣然接受这个称呼，自称“托布鲁克之鼠”。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145261,13 +145256,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2187,
    "chi_line": 8607,
-   "review_note": "",
+   "review_note": "Halfaya Pass 实为哈法雅山口，绰号 Hellfire Pass 译地狱火隘口；联查里程碑312。",
    "state": "改译",
    "batch": "T12",
-   "text": "“战斧行动”中，“巴赫战斗群”将英军\n和印军逐出哈法雅山口。这个重要且争夺激烈的山口\n在战斗中获得了“地狱火山口”的绰号。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "“战斧行动”中，“巴赫战斗群”将英军\n和印军逐出哈法雅山口。这个重要且争夺激烈的山口\n在战斗中获得了“地狱火隘口”的绰号。\n",
+   "note": "Halfaya Pass 实为哈法雅山口，绰号 Hellfire Pass 译地狱火隘口；联查里程碑312。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9038,
@@ -145294,13 +145288,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2194,
    "chi_line": 8619,
-   "review_note": "",
+   "review_note": "希腊首相、最后通牒、Óchi 和10月28日纪念日准确，避免拆开最后通牒。",
    "state": "改译",
    "batch": "T12",
-   "text": "宣战前，意大利向希腊首相扬尼斯·梅塔克萨斯发出荒谬的最\n后通牒。他只回答了一个词：“Óchi”（不）。\n此后，希腊将 10 月 28 日作为“不”日纪念。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "宣战前，意大利向希腊首相扬尼斯·梅塔克萨斯发出荒谬的最后通牒。\n他只回答了一个词：“Óchi”（不）。\n此后，希腊将 10 月 28 日作为“不”日纪念。\n",
+   "note": "希腊首相、最后通牒、Óchi 和10月28日纪念日准确，避免拆开最后通牒。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9040,
@@ -145327,12 +145320,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2201,
    "chi_line": 8625,
-   "review_note": "",
+   "review_note": "希腊反攻未拿下发罗拉港、意军增援及天气导致失败准确。",
    "state": "改译",
    "batch": "T12",
    "text": "尽管表现令人钦佩，希腊军队在伊庇鲁斯和阿尔巴尼亚的反攻\n仍未能达成占领意大利重要港口发罗拉的目标。\n意军增援和恶劣天气让足智多谋的希腊军队也难以应付。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145360,13 +145353,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2208,
    "chi_line": 8621,
-   "review_note": "",
+   "review_note": "英军第7摩托化旅第2步枪营抵挡第15装甲师，concentric attacks 用多路向心进攻；10月26至27及六磅炮保留。",
    "state": "改译",
    "batch": "T12",
-   "text": "斯奈普前哨防御战是英军漫长历史中最传奇的战斗之一。\n10 月 26 日至 27 日，\n第7摩托化旅第2步枪营抵挡了几乎整个第15装甲师\n从四面发起的进攻。凭借仅十余门 6 磅反坦克炮，\n这支小部队对阿拉曼战役产生了极大的影响。\n维克托·特纳中校因战斗中的表现获颁维多利亚十字勋章。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "斯奈普前哨防御战是英军漫长历史中最传奇的战斗之一。\n10 月 26 日至 27 日，\n第7摩托化旅第2步枪营抵挡了几乎整个第15装甲师\n发起的多路向心进攻。凭借仅十余门 6 磅反坦克炮，\n这支小部队对阿拉曼战役产生了极大的影响。\n维克托·特纳中校因战斗中的表现获颁维多利亚十字勋章。\n",
+   "note": "英军第7摩托化旅第2步枪营抵挡第15装甲师，concentric attacks 用多路向心进攻；10月26至27及六磅炮保留。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9044,
@@ -145393,12 +145385,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2218,
    "chi_line": 8613,
-   "review_note": "",
+   "review_note": "诗歌五行结构、马特鲁港及作者不详完整。",
    "state": "改译",
    "batch": "T12",
    "text": "……家乡的人们，你们是否常常想起\n沙中那些没有墓碑的坟茔，\n我们勇敢忠诚的战友长眠在那里，\n在马特鲁港的沙漠深处……\n摘自《马特鲁港的坟墓》，作者不详。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9046,
@@ -145425,12 +145417,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2227,
    "chi_line": 8617,
-   "review_note": "",
+   "review_note": "蒙哥马利1942年10月23日、1943年1月12日、第8集团军和号召的黎波里准确。",
    "state": "改译",
    "batch": "T12",
    "text": "“自 1942 年 10 月 23 日埃及战役开始以来，\n没有什么阻止过我们。现在也不会有什么能阻止我们。\n有些人起初必须留下，但我们最终都会加入追击。向的黎波里前进！”\n——伯纳德·L·蒙哥马利于 1943 年 1 月 12 日发给第8集团军全体官兵的消息（节选）。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145458,12 +145450,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2235,
    "chi_line": 8603,
-   "review_note": "",
+   "review_note": "150多个关卡、瓦迪阿卡利特及丘吉尔关于开始和结束的引语逻辑完整。",
    "state": "改译",
    "batch": "T12",
    "text": "自本体游戏的开篇关卡“瓦迪阿卡利特”\n以来，我们已制作了 150 多个关卡。\n正如温斯顿·丘吉尔的不朽名言：“这不是结束，\n甚至不是结束的开始，但或许是开始的结束。”\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145491,12 +145483,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2243,
    "chi_line": 8615,
-   "review_note": "",
+   "review_note": "尼日利亚第23旅经摩加迪沙和哈勒尔至亚的斯亚贝巴、2000公里/50多日准确。",
    "state": "改译",
    "batch": "T12",
    "text": "尼日利亚第23旅从肯尼亚边境推进到摩加迪沙，\n沿“帝国公路”北上哈勒尔，最后从哈勒尔疾进亚的斯亚贝巴。\n全旅在 50 多天里行进了 2000 多公里，\n至今仍是历史上跨越如此距离最快的军事推进。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145524,13 +145516,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2251,
    "chi_line": 8623,
-   "review_note": "",
+   "review_note": "坎宁安、撤离舰只损失、三年和三百年传统引语完整，称谓不跨行拆分。",
    "state": "改译",
    "batch": "T12",
-   "text": "随后的克里特岛战役期间，陆军警告安德鲁·坎宁安海军上\n将继续撤离可能损失过多舰只。\n他答道：“海军建一艘船需要三年，\n建立一种新传统需要三百年。撤离将继续进行。”\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "随后的克里特岛战役期间，陆军警告海军上将安德鲁·坎宁安，\n继续撤离可能损失过多舰只。\n他答道：“海军建一艘船需要三年，\n建立一种新传统需要三百年。撤离将继续进行。”\n",
+   "note": "坎宁安、撤离舰只损失、三年和三百年传统引语完整，称谓不跨行拆分。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9054,
@@ -145557,12 +145548,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2259,
    "chi_line": 8611,
-   "review_note": "",
+   "review_note": "十字军坦克与十字军东征典故区分，1365年10月和塞浦路斯彼得一世按原文保留。",
    "state": "改译",
    "batch": "T12",
    "text": "“十字军行动”首次大规模使用英国新型“十字军”坦克。\n它虽比以往的英国巡洋坦克有所改进，却并非能改变战局的武器。\n1365 年 10 月，塞浦路斯的彼得一世领导了中东地区第十次\n也是最后一次十字军东征，也称“洗劫亚历山大港”。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145590,12 +145581,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2267,
    "chi_line": 8595,
-   "review_note": "",
+   "review_note": "西部沙漠部队3.5万余、少于2000伤亡、意第10集团军约15万及罗盘行动讽刺准确。",
    "state": "改译",
    "batch": "T10",
    "text": "西部沙漠部队仅凭 3.5 万余人、付出不到 2000 人的伤亡，\n就消灭或俘获了意大利第10集团军近 15 万人。\n“罗盘行动”是二战中效率最高的胜利之一；\n加上墨索里尼在希腊的拙劣进攻，意大利军队\n从此成了刻薄笑话的对象，尽管这些笑话大多并不公允。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145623,12 +145614,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2276,
    "chi_line": 8627,
-   "review_note": "",
+   "review_note": "Husky、Firebrand、Brimstone 三行动区分，和关卡哈士奇、火把和硫磺一致。",
    "state": "改译",
    "batch": "T10",
    "text": "北非得到控制后，英国成功说服美国高层入侵意大利。\n双方提出了若干计划，\n历史上选中的是“哈士奇行动”；“火把”\n和“硫磺”行动则都成了历史的假设。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145656,12 +145647,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2284,
    "chi_line": 8629,
-   "review_note": "",
+   "review_note": "1943年9月、科西嘉17座空军基地、USS Corsica 戏称及提早夺取两岛假设准确。",
    "state": "改译",
    "batch": "T10",
    "text": "1943 年 9 月解放科西嘉岛后，\n盟军在岛上建立了至少 17 座空军基地，\n岛屿很快被戏称为“科西嘉号航空母舰”。\n这些基地用于打击意大利北部和法国南部。若能更早夺取撒丁岛\n和科西嘉岛，盟军或许可以加快意大利战役的进程。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145689,12 +145680,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2293,
    "chi_line": 8597,
-   "review_note": "",
+   "review_note": "1943年5月18日丘吉尔对美国国会讲话、希特勒下士和侮辱性引语保留原文语气。",
    "state": "改译",
    "batch": "T10",
    "text": "“非洲战争结束了。墨索里尼的非洲帝国\n和希特勒下士的战略都已破灭。”温斯顿·丘吉尔\n在 1943 年 5 月 18 日对美国国会的演讲中说道。\n他接着说：“德国佬不是掐着你的喉咙，就是趴在你的脚下。”\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145722,12 +145713,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2301,
    "chi_line": 8650,
-   "review_note": "",
+   "review_note": "莱托—福尔贝克一战东非部队、非洲军团进行曲与口号关系准确。",
    "state": "改译",
    "batch": "T10",
    "text": "这首歌曲向一战期间冯·莱托－福尔贝克\n在东非作战的部队致敬。隆美尔的非洲军团很快\n将其作为进行曲，歌名显然也成了战斗口号。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145755,12 +145746,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2308,
    "chi_line": 8655,
-   "review_note": "",
+   "review_note": "1941年4月8日、三名将领及三指挥车、隆美尔眼镜与马克斯/莫里茨里程碑准确。",
    "state": "改译",
    "batch": "T10",
    "text": "截至 1941 年 4 月 8 日，隆美尔已俘获三名英军\n将领及其大型指挥车。他在其中一辆车里找到一副防沙太阳镜，\n说道：“我想，缴获战利品是允许的，即便对将军也是如此。”\n这副眼镜成了他的“沙漠之狐”形象不可分割的一部分。\n他将一辆车分配给施特赖希中将，另外两辆留给司令部人员使用，\n分别命名为“马克斯”和“莫里茨”，并在此后两年继续使用。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145788,12 +145779,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2318,
    "chi_line": 8660,
-   "review_note": "",
+   "review_note": "马尔塞尤纪念铭文、158次战果、Bf 109 G-2 和1942年9月30日故障死亡保留。",
    "state": "改译",
    "batch": "T10",
    "text": "“他倒在这里，未曾被击败。”这是汉斯－约阿希姆·马尔塞尤纪念碑上的铭文。\n这位或许是有史以来最出色的战斗机飞行员被称为“非洲之星”，\n共取得 158 次空战胜利。1942 年 9 月 30 日，\n他的 Bf 109 G-2 发动机故障，令他在西迪阿卜杜勒拉赫曼附近丧生。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145821,12 +145812,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2326,
    "chi_line": 8670,
-   "review_note": "",
+   "review_note": "莫斯海德与奥金莱克围绕第9师旅级战斗群的对话及粗硬语气准确。",
    "state": "改译",
    "batch": "T10",
    "text": "……阿拉曼附近战斗初期，奥金莱克要求澳大利亚\n将军莫斯海德从第9师抽调一个旅级战斗群时，\n得到了上述答复。“如果我下命令呢？”奥金莱克继续问。\n“下命令试试就知道了。”对方生硬地回答。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145854,12 +145845,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2334,
    "chi_line": 8657,
-   "review_note": "",
+   "review_note": "阿斯马拉、不到10万、5万意裔、厄立特里亚7.5万及小罗马称号准确。",
    "state": "改译",
    "batch": "T10",
    "text": "墨索里尼向西方盟国宣战的前一年，阿斯马拉有不到 10 万居民。\n意大利风格的建筑和 5 万多名意大利裔“定居者”，\n让这座城市被称为“小罗马”（Piccola Roma）。\n当时整个厄立特里亚共有 7.5 万名意大利人。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145887,12 +145878,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2342,
    "chi_line": 8652,
-   "review_note": "",
+   "review_note": "新罗马帝国幻想、地中海意大利内湖和 Mare Nostrum 原语保留。",
    "state": "改译",
    "batch": "T10",
    "text": "墨索里尼和意大利法西斯的一个荒诞而宏大的目标是建立新的罗马帝国。\n他们幻想控制整个地中海沿岸，让地中海成为意大利的内湖……\n“我们的海”（Mare Nostrum）。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145920,13 +145911,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2349,
    "chi_line": 8648,
-   "review_note": "",
+   "review_note": "加扎拉第30军从沙漠突围 relatively unscathed 表示损失较小，避免译成队形完整。",
    "state": "改译",
    "batch": "T10",
-   "text": "1942 年隆美尔向托布鲁克突破，\n使英军第30军滞留在加扎拉附近的阵地。\n由于此时战线变化不定，第30军向南转入沙漠，\n较为完整地穿过轴心国防线，才避免了彻底的灾难。\n这次大胆的撤退被称为“加扎拉疾驰”。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "1942 年隆美尔向托布鲁克突破，\n使英军第30军滞留在加扎拉附近的阵地。\n由于此时战线变化不定，第30军向南转入沙漠，\n穿过轴心国防线且损失不大，才避免了彻底的灾难。\n这次大胆的撤退被称为“加扎拉疾驰”。\n",
+   "note": "加扎拉第30军从沙漠突围 relatively unscathed 表示损失较小，避免译成队形完整。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9078,
@@ -145953,12 +145943,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2358,
    "chi_line": 8668,
-   "review_note": "",
+   "review_note": "白马、开罗胜利游行幻想及墨索里尼结局按游戏原文叙述，保持反讽。",
    "state": "改译",
    "batch": "T10",
    "text": "加扎拉的胜利和随后向埃及的闪电推进看似前景大好，\n墨索里尼亲自飞往北非，期待迅速征服埃及。\n他还带来一匹白马，准备骑着它参加开罗的胜利游行……\n轴心国始终没有抵达开罗。战争结束时，\n墨索里尼遭遇了不光彩的命运：\n愤怒的同胞将他殴打致死，并倒吊起来。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -145986,13 +145976,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2368,
    "chi_line": 8666,
-   "review_note": "",
+   "review_note": "1941年11月23日、西迪雷泽格、第30军、南非第5旅及亡灵星期日准确；消除几场之一的病句。",
    "state": "改译",
    "batch": "T10",
-   "text": "1941 年 11 月 23 日，\n隆美尔在西迪雷泽格附近攻击英军第30军。\n战斗中发生了沙漠战争至此规模最大的几场装甲交战之一；\n当天结束时，南非第5旅几乎全军覆没。巧合的是，\n这一天正是德国新教纪念逝者的“亡灵星期日”（Totensonntag）。\n",
-   "note": "对照历史说明与原文。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "1941 年 11 月 23 日，\n隆美尔在西迪雷泽格附近攻击英军第30军。\n战斗中爆发了沙漠战争迄今规模最大的几场装甲交战；\n当天结束时，南非第5旅几乎全军覆没。巧合的是，\n这一天正是德国新教纪念逝者的“亡灵星期日”（Totensonntag）。\n",
+   "note": "1941年11月23日、西迪雷泽格、第30军、南非第5旅及亡灵星期日准确；消除几场之一的病句。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9082,
@@ -146019,12 +146008,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2377,
    "chi_line": 8646,
-   "review_note": "",
+   "review_note": "第二次阿拉曼战役前蒙哥马利讲话、摧毁北非轴心国部队及号召语气完整。",
    "state": "改译",
    "batch": "T10",
    "text": "“我要让每个人都明白，艰难的日子已经过去，\n结束了！首相给我们的任务是摧毁北非的轴心国部队……\n这是可以做到的，我们也一定会做到！”\n——伯纳德·蒙哥马利将军在第二次阿拉曼战役前对部队的讲话。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146052,12 +146041,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2385,
    "chi_line": 8664,
-   "review_note": "",
+   "review_note": "经验不足的美军、卡塞林隘口、奥兰和火炬登陆反事实后果准确。",
    "state": "改译",
    "batch": "T10",
    "text": "卡塞林隘口之战令经验不足的美军震惊，\n但实际上这次进攻并未取得很大进展。\n如果占领奥兰，将给盟军“火炬”登陆造成重大挫折。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146085,12 +146074,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2392,
    "chi_line": 8662,
-   "review_note": "",
+   "review_note": "亚历山大港而非马耳他为皇家海军主基地，失港后果完整。",
    "state": "改译",
    "batch": "T10",
    "text": "两次世界大战之间，英国皇家海军选择在亚历山大港\n而非马耳他建立地中海主基地。占领亚历山大港将有效地\n把皇家海军逐出东地中海，使那里成为意大利的海域。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146118,12 +146107,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2399,
    "chi_line": 8642,
-   "review_note": "",
+   "review_note": "泰贝萨适合大包围、补给缴获与托布鲁克类比准确。",
    "state": "改译",
    "batch": "T10",
    "text": "隆美尔认为泰贝萨是在突尼斯取得决定性胜利的关键：\n它的位置适合实施大范围包围，而且储存着大量补给，\n隆美尔希望像在托布鲁克一样缴获这些物资。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146151,12 +146140,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2406,
    "chi_line": 8644,
-   "review_note": "",
+   "review_note": "隆美尔向中东油田推进仅为假设，若成功则影响盟军石油供应。",
    "state": "改译",
    "batch": "T10",
    "text": "隆美尔的军队穿过埃及、挺进中东油田的可能性，\n是这场战争中颇有意思的假设之一。\n一旦成功，将切断盟军相当一部分石油供应。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146184,12 +146173,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2413,
    "chi_line": 8639,
-   "review_note": "",
+   "review_note": "天王星行动、万尼亚大叔引语、顿河卡拉奇大桥及合围斯大林格勒准确。",
    "state": "改译",
    "batch": "T10",
    "text": "“天王星行动”期间，一列向前推进的苏联坦克兵遇\n到两名德国士兵和一名坐在车上的农民。\n解决德军后，他们问农民：“万尼亚大叔，\n去桥上怎么走？”农民为他们指明方向，\n他们最终抵达顿河上的卡拉奇大桥，完成了对斯大林格勒的合围。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146217,12 +146206,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2422,
    "chi_line": 8635,
-   "review_note": "",
+   "review_note": "塔特辛斯卡亚机场、小土星、巴达诺夫第24坦克军及近卫第2坦克军改称准确。",
    "state": "改译",
    "batch": "T10",
    "text": "塔特辛斯卡亚机场是为斯大林格勒被围德军提供补给的主要机场之一。\n“小土星行动”期间，巴达诺夫\n将军指挥的苏联第24坦克军突袭机场，\n严重削弱了德国空军补给和支援受困第6集团军的能力。\n为表彰战功，第24坦克军改称近卫第2坦克军。\n",
    "note": "对照历史说明与原文。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146250,12 +146239,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2431,
    "chi_line": 8637,
-   "review_note": "",
+   "review_note": "德军A集团军群撤出高加索、第17集团军库班留守与第1装甲集团军经罗斯托夫撤退完整。",
    "state": "改译",
    "batch": "T13",
    "text": "德军 A 集团军群撤出高加索时，\n德军最高指挥部命令第17集团军留在库班，\n第1装甲集团军则经罗斯托夫向北进入顿巴斯。\n苏军知道，若能在此行动完成前抵达罗斯托夫，\n第1装甲集团军的坦克便无法参加随后顿巴斯及更远地区的战斗。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146283,12 +146272,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2440,
    "chi_line": 8631,
-   "review_note": "",
+   "review_note": "瓦图京米乌斯河迂回失败后改为第聂伯河目标、隔绝轴心军主力的假设完整。",
    "state": "改译",
    "batch": "T13",
    "text": "苏军将领瓦图京对进展未如计划感到失望，\n于是提出更宏大的目标：取消失败的米乌斯河防线迂回行动，\n改为一路推进到第聂伯河。若计划成功，\n数支轴心国集团军的主力将被完全孤立。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146316,12 +146305,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2448,
    "chi_line": 8633,
-   "review_note": "",
+   "review_note": "冬春泥泞季、乌克兰黑土与大规模机动困难及批判语气准确。",
    "state": "改译",
    "batch": "T13",
    "text": "冬去春来，臭名昭著的“泥泞季节”\n逐渐但必然地终结了东线机动战。\n乌克兰黑土形成的广阔黏稠泥海提醒双方一个古老的事实：\n试图在春季的乌克兰发动大规模战役行动十分愚蠢。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146349,12 +146338,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2456,
    "chi_line": 8518,
-   "review_note": "",
+   "review_note": "第二次维也纳仲裁、塞凯伊角匈牙利语飞地、当地一战士兵评价准确。",
    "state": "改译",
    "batch": "T13",
    "text": "第二次维也纳仲裁中匈牙利从罗马尼亚获得的领土包括所谓“塞凯伊角”：\n一块由匈牙利语人口居住、周围多为罗马尼亚人的飞地。\n许多匈牙利军官来自塞凯伊地区，\n一战期间当地征募的士兵以勇敢忠诚闻名。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146382,12 +146371,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2464,
    "chi_line": 8516,
-   "review_note": "",
+   "review_note": "布达佩斯解围、情报和电话断绝、大学生征兵惨重伤亡完整。",
    "state": "改译",
    "batch": "T13",
    "text": "外部部队尝试解救布达佩斯守军时，\n城内局势迅速恶化。关于苏军行动的情报零散不全，\n电话线切断后通信也开始中断。\n匈牙利当局为稳定局势孤注一掷，\n将大学生征召入伍。他们的伤亡极为惨重。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146415,13 +146404,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2473,
    "chi_line": 8510,
-   "review_note": "",
+   "review_note": "low fuel and ammo reserves 指储备不足，区分缺乏空中支援和有经验步兵。",
    "state": "改译",
    "batch": "T13",
-   "text": "自 1943 年起，轴心国进攻遇到坚决抵抗时屡屡受挫。\n缺乏足够的空中支援、经验丰富的步兵以及燃料和弹药储备，\n严重削弱了德军战斗力。到 1944 年底，\n不能再指望轴心国像 1940 至 1942 年那样快速远距离推进。\n",
-   "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "自 1943 年起，轴心国进攻遇到坚决抵抗时屡屡受挫。\n空中支援不足、缺乏经验丰富的步兵，以及燃料和弹药储备不足，\n严重削弱了德军战斗力。到 1944 年底，\n不能再指望轴心国像 1940 至 1942 年那样快速远距离推进。\n",
+   "note": "low fuel and ammo reserves 指储备不足，区分缺乏空中支援和有经验步兵。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9108,
@@ -146448,12 +146436,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2481,
    "chi_line": 8514,
-   "review_note": "",
+   "review_note": "柏林攻势将至、最后轴心盟友及油田、德国最后装甲预备队损失准确。",
    "state": "改译",
    "batch": "T13",
    "text": "面对即将到来的红军柏林进攻，德军最高指挥部决心让最\n后一个轴心国小盟友继续作战，并控制手中最后的油田，\n因此批准了德军和党卫军在战争结束前的最\n后一次大规模进攻。历史上，这个计划注定失败，\n只导致帝国最后的装甲预备队被彻底摧毁。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146481,12 +146469,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2490,
    "chi_line": 8512,
-   "review_note": "",
+   "review_note": "1941至1944罗马尼亚石油与盟友地位、倒戈及反政变失败准确。",
    "state": "改译",
    "batch": "T13",
    "text": "1941 至 1944 年间，\n罗马尼亚是德国最大的石油来源，也是其东线最大的盟友。\n随着盟军轰炸加强和轴心国领土不断丧失，这一供应国\n对德国的战争努力愈发重要。罗马尼亚转投盟军后，\n德国拼命发动反政变，试图扭转这场意外的背叛，但最终失败。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146514,12 +146502,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2499,
    "chi_line": 8558,
-   "review_note": "",
+   "review_note": "乌克兰第1和第2方面军合击、1943年9月渡河行动终结及德军解围信念破灭准确。",
    "state": "改译",
    "batch": "T13",
    "text": "乌克兰第1和第2方面军协同打击，切断了分隔两军的德军突出部。\n这不仅最终结束了苏军自 1943 年 9 月开始的渡过第聂伯河的努力，\n也打破了德军士兵相信被包围不等于失败、\n补给和救援必会到来的信念。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146547,12 +146535,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2507,
    "chi_line": 8556,
-   "review_note": "",
+   "review_note": "白俄罗斯失败、巴格拉季昂行动、中央集团军群、近6万战俘及21将领准确。",
    "state": "改译",
    "batch": "T13",
    "text": "1943 年底至 1944 年初在白俄罗斯接连失利后，\n红军以规模庞大、精心准备的“巴格拉季昂行动”\n反击，给予中央集团军群毁灭性打击。\n为了让盟友相信德国历史上最惨重的陆战失败确实发生，\n莫斯科举行了近 6 万名战俘参加的大型游行，其中包括 21 名将军。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146580,12 +146568,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2516,
    "chi_line": 8552,
-   "review_note": "",
+   "review_note": "1943年1月火花行动与约一年后解除威胁，180公里进军准确。",
    "state": "改译",
    "batch": "T13",
    "text": "1943 年 1 月“火花行动”终于突破列宁格勒包围圈，\n几乎整整一年后，列宁格勒和沃尔霍夫方面军终于将敌军从\n这座苏联最大工业中心附近赶走。尽管地形和冬季条件不利于坦克，\n红军仍在短短数周内推进了 180 公里。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146613,12 +146601,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2524,
    "chi_line": 8546,
-   "review_note": "",
+   "review_note": "维斯瓦河—奥得河行动、隐蔽、三周450公里与距柏林70公里完整。",
    "state": "改译",
    "batch": "T13",
    "text": "与“巴格拉季昂行动”一样，\n维斯瓦河－奥得河战役也是红军隐蔽准备的重大成功。\n进攻开始时的强大打击令德军大吃一惊。苏军机械化部队从桥头堡出发，\n三周内推进多达 450 公里，穿过今天波兰的大部分地区，\n渡过奥得河后才被阻止，此时距柏林仅 70 公里。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146646,13 +146634,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2533,
    "chi_line": 8560,
-   "review_note": "",
+   "review_note": "主要且难攻的目标柏林防御相对薄弱、红军分割包围野战主力及两周陷落，修复不自然断词。",
    "state": "改译",
    "batch": "T13",
-   "text": "柏林战役被视为红军战役与战略能力的巅峰：\n它展示了红军组织大规模精锐进攻力量\n并有效运用的能力。红军分割、包围\n并粉碎野战中的敌军主力，使主要难题柏林相\n对缺乏防御，并在行动开始两周后陷落。\n",
-   "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "柏林战役被视为红军战役与战略能力的巅峰：\n它展示了红军组织大规模精锐进攻力量\n并有效运用的能力。红军分割、包围\n并粉碎野战中的敌军主力，使主要且难攻的目标柏林\n防御相对薄弱，在行动开始两周后陷落。\n",
+   "note": "主要且难攻的目标柏林防御相对薄弱、红军分割包围野战主力及两周陷落，修复不自然断词。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9122,
@@ -146679,13 +146666,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2542,
    "chi_line": 8562,
-   "review_note": "",
+   "review_note": "利耶帕亚、1941年6月、布列斯特比较、弃城及1945年5月9日解放准确，重排断词。",
    "state": "改译",
    "batch": "T13",
-   "text": "1941 年 6 月，防御坚固的利耶帕亚海军基地一度成\n为刚越过苏联边境的德军眼中钉。虽然不\n如布列斯特要塞有名，守军造成的麻烦却不相上下；\n由于最终奉命弃城，这里没有成为传奇的最后抵抗阵地。\n直到 1945 年 5 月 9 日德军全面投降后，该城才获解放。\n",
-   "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "1941 年 6 月，防御坚固的利耶帕亚海军基地一度\n成为刚越过苏联边境的德军眼中钉。虽然\n不如布列斯特要塞有名，守军造成的麻烦却不相上下；\n由于最终奉命弃城，这里没有成为传奇的最后抵抗阵地。\n直到 1945 年 5 月 9 日德军全面投降后，该城才获解放。\n",
+   "note": "利耶帕亚、1941年6月、布列斯特比较、弃城及1945年5月9日解放准确，重排断词。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9124,
@@ -146712,12 +146698,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2551,
    "chi_line": 8568,
-   "review_note": "",
+   "review_note": "切尔尼亚霍夫斯基1941坦克师长、1944年37岁、1945年2月梅尔萨克炮弹致死完整。",
    "state": "改译",
    "batch": "T13",
    "text": "伊万·切尔尼亚霍夫斯基 1941 年以上校和坦克师长身份参战，\n成为红军新星。他指挥部队取得红军最早的一些胜利，\n例如 1941 年索利齐反击，之后又赢得一系列胜利。1944 年，\n他年仅 37 岁便成为最年轻的方面军司令。1945 年 2 月，\n他在东普鲁士梅尔萨克被一枚偶然落下的炮弹击伤身亡。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146745,12 +146731,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2560,
    "chi_line": 8554,
-   "review_note": "",
+   "review_note": "乌曼—博托沙尼攻势、坦克集团军机动适应性和缴获燃料使进军罗马尼亚超过计划准确。",
    "state": "改译",
    "batch": "T13",
    "text": "乌曼－博托沙尼攻势标志着苏军坦克集团军的质量显著提高。\n它们已成为高度灵活的编队，能够迅速深入敌境、\n及时跨越障碍、迂回包抄并随机应变。\n苏军大量缴获并迅速使用德军燃料，\n得以抵达罗马尼亚，远远超出最初计划。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146778,12 +146764,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2569,
    "chi_line": 8570,
-   "review_note": "",
+   "review_note": "斯洛伐克起义暗号、捷克语及中文释义，提前通过喀尔巴阡山的反事实准确。",
    "state": "改译",
    "batch": "T13",
    "text": "斯洛伐克民族起义始于向所有部队发送预定的秘密信号：\n“Začněte s vystěhováním!”\n（开始驱逐！）。随后的战役屡遭挫折，问题重重，\n最终注定失败。但起义也可能有截然不同的结果：\n为苏军提前越过喀尔巴阡山开路，或许还会使匈牙利更早陷落。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146811,12 +146797,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2578,
    "chi_line": 8564,
-   "review_note": "",
+   "review_note": "斯大林十次突击及第九次突击所含地区和行动准确。",
    "state": "改译",
    "batch": "T13",
    "text": "“斯大林十次突击”指苏联 1944 年发动的十次决定性进攻，\n推动了第三帝国的崩溃。“第九次突击”\n是喀尔巴阡战略行动、斯洛伐克和罗马尼亚战役\n以及最终解放贝尔格莱德和布达佩斯的综合成果。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146844,12 +146830,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2586,
    "chi_line": 8566,
-   "review_note": "",
+   "review_note": "保加利亚解放马其顿科索沃及塞尔维亚、牵制希腊撤退德军，贡献评价准确。",
    "state": "改译",
    "batch": "T13",
    "text": "保加利亚对解放南斯拉夫和击败巴尔干\n及匈牙利的德军作出重大贡献，却常被忽视。\n其行动解放了马其顿、科索沃和塞尔维亚大部，\n牵制并部分围困了从希腊撤退的德军，\n阻止他们参加贝尔格莱德及其他前线的战斗。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146877,12 +146863,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2595,
    "chi_line": 8550,
-   "review_note": "",
+   "review_note": "波兹南与布雷斯劳防守至战末及提早陷落影响不确定性准确。",
    "state": "改译",
    "batch": "T13",
    "text": "布雷斯劳要塞与波兹南一样，是较为著名的坚守城市：\n据守的德军直到战争接近结束才投降，\n执行了希特勒坚守到底的命令。不过，\n很难说布雷斯劳若提早陷落，是否会影响战争持续时间。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146910,12 +146896,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2603,
    "chi_line": 8548,
-   "review_note": "",
+   "review_note": "5月9日、布拉格解放、丁香花与二战结束象征准确。",
    "state": "改译",
    "batch": "T13",
    "text": "5 月 9 日，即德国正式投降次日，\n捷克斯洛伐克首都布拉格终于被苏联和捷克斯洛伐克军队解放。\n当地居民献上鲜花欢迎解放者，其中包括丁香花。\n丁香花后来与捷克斯洛伐克的二战结束及红军解放联系在一起。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146943,12 +146929,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2611,
    "chi_line": 8678,
-   "review_note": "",
+   "review_note": "库尔斯克南翼、数十万人数千武器、普罗霍罗夫卡高潮及随后停止行动准确。",
    "state": "改译",
    "batch": "T13",
    "text": "库尔斯克战役南翼，\n数十万人操纵数千辆坦克、火炮和飞机激烈交战。\n德军协调不佳，在预设防御面前受阻；\n红军则竭力应付采取防御姿态带来的后果。\n普罗霍罗夫卡成为“堡垒行动”的顶点；\n随后苏军新攻势和意大利局势的发展迫\n使德军放弃最终徒劳的努力。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -146976,12 +146962,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2622,
    "chi_line": 8684,
-   "review_note": "",
+   "review_note": "党卫军第2装甲军救火队比喻及一师损失加快失败的假设准确。",
    "state": "改译",
    "batch": "T13",
    "text": "“堡垒行动”失败后，\n装备精良的党卫军第2装甲军成了救火队，\n试图阻止前线各处出现的新攻势。即使该军\n只有一个师全军覆没，也会大大加快其努力的最终失败。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147009,12 +146995,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2630,
    "chi_line": 8674,
-   "review_note": "",
+   "review_note": "苏沃洛夫行动前斯大林视察、战略意义及红军两年困难保留游戏原文。",
    "state": "改译",
    "batch": "T13",
    "text": "通向“苏沃洛夫行动”的进攻期间，\n约瑟夫·斯大林亲自视察前线，\n这是他整个战争中唯一一次前线视察，凸显了该地段的战略意义，\n也说明过去两年红军击败该处敌军所面临的巨大困难。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147042,12 +147028,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2638,
    "chi_line": 8682,
-   "review_note": "",
+   "review_note": "哈尔科夫1941年10月失守，1942年铁木辛哥、1943年瓦图京与科涅夫三次进攻对照准确。",
    "state": "改译",
    "batch": "T13",
    "text": "哈尔科夫 1941 年 10 月失守后，红军多次试图解放该城：\n铁木辛哥 1942 年 5 月的行动以惨败告终，\n瓦图京 1943 年 2 月大胆推进但未成功，\n直到同年 8 月科涅夫的草原方面军才艰难取得胜利。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147075,12 +147061,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2646,
    "chi_line": 8672,
-   "review_note": "",
+   "review_note": "切尔尼亚霍夫斯基第60集团军、日进20公里、涅任与普里卢基及越区被斥准确。",
    "state": "改译",
    "batch": "T13",
    "text": "红军新星、第60集团军司令切尔尼亚霍夫斯基将军迅速扩大战果，\n在切尔尼戈夫－普里皮亚季行动中连续数周每天推进 20 公里。\n他的主要目标是涅任，却大胆进入沃罗涅日方面军地段，\n向南抵达普里卢基，后来因此受到一番斥责。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147108,12 +147094,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2654,
    "chi_line": 8686,
-   "review_note": "",
+   "review_note": "塔曼半岛1943年半年阵地战、9月决定性胜利但未能围歼德军的原意完整。",
    "state": "改译",
    "batch": "T13",
    "text": "1943 年有半年时间，塔曼半岛对双方都是难题：\n它牵制大量兵力，成为艰苦阵地战的舞台。9 月红军终于\n在该地区取得决定性胜利，却未能完全包围这块德军飞地。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147141,12 +147127,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2661,
    "chi_line": 8680,
-   "review_note": "",
+   "review_note": "克里沃罗格与尼科波尔锰矿铁路、科涅夫第1乌克兰方面军及1944解放准确。",
    "state": "改译",
    "batch": "T13",
    "text": "克里沃罗格本身是重要工业中心，还位于通往尼科波尔突出部的补给铁路上，\n后者出产制造装甲所需的宝贵锰矿。德军了解该城的重要性，\n投入一切可用兵力反击科涅夫的乌克兰第1方面军。\n克里沃罗格直到 1944 年才获解放。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147174,13 +147160,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2669,
    "chi_line": 8676,
-   "review_note": "",
+   "review_note": "柳捷日和布克林弯曲部、基辅解放与黑豹防线崩溃，调整结末句使成长表述自然。",
    "state": "改译",
    "batch": "T13",
-   "text": "红军从第聂伯河柳捷日和布克林弯曲部桥头堡突围时遇\n到一些困难，但随后迅速且相对顺利地解放基辅，\n德军引以为傲的黑豹防线也迅速崩溃。\n这标志着艰难但最终大获成功的 1943 年战役结束，\n也开启了红军成长为一支无人曾相信它能成为的力量的崭新篇章。\n",
-   "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "红军从第聂伯河柳捷日和布克林弯曲部桥头堡突围时遇\n到一些困难，但随后迅速且相对顺利地解放基辅，\n德军引以为傲的黑豹防线也迅速崩溃。\n这标志着艰难但最终大获成功的 1943 年战役结束，\n也为红军开启了一个崭新篇章，成长为昔日无人料想的强大力量。\n",
+   "note": "柳捷日和布克林弯曲部、基辅解放与黑豹防线崩溃，调整结末句使成长表述自然。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9154,
@@ -147207,12 +147192,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2678,
    "chi_line": 8787,
-   "review_note": "",
+   "review_note": "第9集团军进入波内里及“小斯大林格勒”绰号完整。",
    "state": "改译",
    "batch": "T13",
    "text": "第9集团军试图攻破苏军主防线，\n最终苦战进入波内里小镇。\n据称双方步兵战斗异常惨烈，\n士兵将这场战斗称为“小斯大林格勒”。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147240,12 +147225,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2686,
    "chi_line": 8801,
-   "review_note": "",
+   "review_note": "罗兰行动无增援前提、党卫军第2及第3装甲军、普罗霍罗夫卡目标准确。",
    "state": "改译",
    "batch": "T13",
    "text": "得知不会再有增援后，德军发动“罗兰行动”，\n最后一次试图从“堡垒行动”中取得一些成果。\n历史上，参加行动的党卫军第2装甲军\n和第3装甲军未能重新推动德军向普罗霍罗夫卡进军。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147273,13 +147258,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2694,
    "chi_line": 8791,
-   "review_note": "",
+   "review_note": "豹式坦克在大德意志师首度大规模使用、机械故障和缺陷零件，保留大猫首演双关。",
    "state": "改译",
    "batch": "T13",
-   "text": "“堡垒行动”期间，豹式坦克在“大德意志”\n师编制中首次大规模出现在东线。故障\n和缺陷零件困扰着它，这只大猫的盛大首演有些失败。\n",
-   "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "“堡垒行动”期间，豹式坦克在“大德意志”\n师编制中首次大规模出现在东线。机械故障\n和有缺陷的零件不断带来麻烦，这只大猫的首次亮相并不成功。\n",
+   "note": "豹式坦克在大德意志师首度大规模使用、机械故障和缺陷零件，保留大猫首演双关。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9160,
@@ -147306,12 +147290,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2701,
    "chi_line": 8793,
-   "review_note": "",
+   "review_note": "季赫温1941德军占领一个月及红军反攻，和8987地名与时长一致。",
    "state": "改译",
    "batch": "T13",
    "text": "1941 年德军占领季赫温，\n仅坚守一个月便被红军反攻逐出。\n这是苏军 1941 年冬最早的重要胜利之一。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147339,12 +147323,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2708,
    "chi_line": 8789,
-   "review_note": "",
+   "review_note": "莫德尔防御专家、步兵开路战术与后来纵深作战比较，列宁格勒假设与库尔斯克反例准确。",
    "state": "改译",
    "batch": "T13",
    "text": "莫德尔元帅无疑是德军最重要的指挥官之一，\n多次证明自己是防御专家。他谨慎地依靠步兵\n为装甲部队开路，类似后来完善的苏联纵深作战学说；\n这种方法在列宁格勒等其他地区或许更有效，\n在库尔斯克突出部却并非如此。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147372,12 +147356,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2717,
    "chi_line": 8799,
-   "review_note": "",
+   "review_note": "科尔松突围、申德罗夫卡与利相卡、炮兵骑兵袭扰及地狱之门引语准确。",
    "state": "改译",
    "batch": "T13",
    "text": "解围尝试失败后，\n科尔松包围圈内的部队显然只能自行突围。\n他们在申德罗夫卡附近突破苏军防线，\n向利相卡推进。由于苏军炮兵和骑兵袭扰撤逃德军，\n这条通道后来恶名昭著，被称为“地狱之门”。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147405,12 +147389,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2726,
    "chi_line": 8795,
-   "review_note": "",
+   "review_note": "柳捷日渡河、科罗斯坚和日托米尔突出部、第4装甲集团军劳斯反击及兵力耗尽准确。",
    "state": "改译",
    "batch": "T13",
    "text": "红军在柳捷日渡过第聂伯河，突破基辅以北德军阵地，\n形成一直延伸至科罗斯坚和日托米尔的突出部。\n第4装甲集团军司令劳斯随后\n将装甲增援投入多次缺乏明确目标的小规模进攻。\n随着当地德军预备队耗尽，重新夺取柳捷日或基辅等地仍遥不可及。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147438,12 +147422,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2735,
    "chi_line": 8785,
-   "review_note": "",
+   "review_note": "1943年9月墨西拿海峡、卡拉布里亚、雷焦卡拉布里亚及假想战局完整。",
    "state": "改译",
    "batch": "T13",
    "text": "1943 年 9 月，英军跨越墨西拿海峡，\n在卡拉布里亚登陆。仅仅几个月后，从山顶便能看\n到西西里海岸和雷焦卡拉布里亚，却看不到盟军士兵。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147471,12 +147455,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2742,
    "chi_line": 8797,
-   "review_note": "",
+   "review_note": "意大利共同交战政府、维托里奥·埃马努埃莱三世、布林迪西及俘获假设准确。",
    "state": "改译",
    "batch": "T13",
    "text": "意大利共同交战政府得到国王维托里奥·埃马努埃莱三世支持，\n首都设在意大利南部布林迪西。\n若德军能抓住国王，他无疑将是极有价值的俘虏。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147504,12 +147488,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2749,
    "chi_line": 8783,
-   "review_note": "",
+   "review_note": "西西里登陆造成堡垒行动可能提早结束、装甲军调意大利的反事实准确。",
    "state": "改译",
    "batch": "T13",
    "text": "盟军入侵西西里时，“堡垒行动”确有提前结束的可能，\n德军坦克部队可能作为紧急预备队调往意大利。\n历史上这并未发生，但如果德军投入更多兵力抵抗，\n盟军是否还能成功仍是一个问题。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147537,13 +147521,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2757,
    "chi_line": 8506,
-   "review_note": "",
+   "review_note": "伦德施泰特1944年12月16日当日命令和宣传口号，修正日日令重复。",
    "state": "改译",
    "batch": "T13",
-   "text": "“西线的士兵们！你们伟大的时刻到了。\n大规模进攻部队已开始向英美军队进攻。\n我不必再多说，你们自己也感受得到：我们赌上一切！\n你们肩负着神圣的义务，为我们的祖国和元首竭尽全力，\n完成超越人类能力的壮举！”——格尔德·冯·伦德施泰特，\n1944 年 12 月 16 日日令。\n",
-   "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "“西线的士兵们！你们伟大的时刻到了。\n大规模进攻部队已开始向英美军队进攻。\n我不必再多说，你们自己也感受得到：我们赌上一切！\n你们肩负着神圣的义务，为我们的祖国和元首竭尽全力，\n完成超越人类能力的壮举！”——格尔德·冯·伦德施泰特，\n1944 年 12 月 16 日当日命令。\n",
+   "note": "伦德施泰特1944年12月16日当日命令和宣传口号，修正日日令重复。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9176,
@@ -147570,13 +147553,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2767,
    "chi_line": 8500,
-   "review_note": "",
+   "review_note": "派普战斗群4000/120/800、马尔梅迪罪行、12月24弃重装备与1976结局，commuted 译获改判。",
    "state": "改译",
    "batch": "T13",
-   "text": "作为第6装甲集团军的先锋，“派普战斗群”\n约有 4000 人、120 辆坦克和 800 辆车辆。\n东线老兵约亨·派普上校目的明确而残暴地推进，\n沿途犯下大量战争罪行，臭名昭著的马尔梅迪大屠杀\n只是其中之一。但第6装甲集团军其余部队推进迟缓，\n派普部队很快被切断补给，燃料耗尽。12 月 24 日，\n残部炸毁重装备，徒步逃走。派普战后幸存，死刑被减刑，\n但最终于 1976 年法国国庆日被法国共产党人杀害。\n",
-   "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "作为第6装甲集团军的先锋，“派普战斗群”\n约有 4000 人、120 辆坦克和 800 辆车辆。\n东线老兵约亨·派普上校目的明确而残暴地推进，\n沿途犯下大量战争罪行，臭名昭著的马尔梅迪大屠杀\n只是其中之一。但第6装甲集团军其余部队推进迟缓，\n派普部队很快被切断补给，燃料耗尽。12 月 24 日，\n残部炸毁重装备，徒步逃走。派普战后幸存，死刑获改判，\n但最终于 1976 年法国国庆日被法国共产党人杀害。\n",
+   "note": "派普战斗群4000/120/800、马尔梅迪罪行、12月24弃重装备与1976结局，commuted 译获改判。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9178,
@@ -147603,12 +147585,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2779,
    "chi_line": 8504,
-   "review_note": "",
+   "review_note": "12月22巴斯通劝降、炮兵军威胁与重炮支援第5装甲集团军事实反差准确。",
    "state": "改译",
    "batch": "T13",
    "text": "12 月 22 日德军要求巴斯通美军守军投降时，\n威胁使用整整一个炮兵军将其歼灭。\n但这只是空话：重炮早已向西转移，\n支援第5装甲集团军继续推进。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147636,12 +147618,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2787,
    "chi_line": 8508,
-   "review_note": "",
+   "review_note": "1940年无法想象葡萄牙作为西欧最后战场、伊比利亚海岸假想剧情按原文保留。",
    "state": "改译",
    "batch": "T13",
    "text": "1940 年谁也无法想象中立的葡萄牙会成\n为西欧的最后战场，\n更无法想象英国首相所说要战斗的海滩会\n在伊比利亚半岛的大西洋海岸。\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147669,13 +147651,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2795,
    "chi_line": 8498,
-   "review_note": "",
+   "review_note": "镰刀锤子旗 still flies 表示已仍在飘扬的结局，修正将来时偏差。",
    "state": "改译",
    "batch": "T13",
-   "text": "第三帝国即将崩溃，柏林之战注定会结束战争。\n问题只是需要多久、付出多大代价。你已尽力阻挡敌军，\n但镰刀锤子旗仍将飘扬在国会大厦上空。\n",
-   "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
-   "soft_wrap": true
+   "text": "第三帝国即将崩溃，柏林之战注定会结束战争。\n问题只是需要多久、付出多大代价。你已尽力阻挡敌军，\n但镰刀锤子旗仍飘扬在国会大厦上空。\n",
+   "note": "镰刀锤子旗 still flies 表示已仍在飘扬的结局，修正将来时偏差。",
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9184,
@@ -147702,12 +147683,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2802,
    "chi_line": 8502,
-   "review_note": "",
+   "review_note": "La Decima 特种部队、座右铭、意大利社会共和国反事实语气完整。",
    "state": "改译",
    "batch": "T13",
    "text": "“永远记得大胆行动！”这是意大利第十突击艇支队的座右铭。\n这支特种部队在战争中多次为意大利的胜利和秘密海上行动发挥关键作用。\n若意大利社会共和国的其他部队也具有他们的大胆和对胜利的无情追求，\n盟军便将面临一场噩梦……也许他们已经如此了……\n",
    "note": "对照英文与官方历史说明。",
-   "review": "待独立复核",
+   "review": "独立复核 R_v140_remaining_history",
    "soft_wrap": true
   },
   {
@@ -147735,12 +147716,12 @@
    "source": "base/localization/eng/tooltips.yml",
    "line": 2810,
    "chi_line": 8496,
-   "review_note": "",
+   "review_note": "三次 Nein 否定与感叹号逐次对应。",
    "state": "改译",
    "batch": "T06",
    "text": "不！不！不！\n",
    "note": "对照目标、条件及界面术语。",
-   "review": "待独立复核"
+   "review": "独立复核 R_v140_remaining_history"
   },
   {
    "n": 9188,

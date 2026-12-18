@@ -11,7 +11,12 @@
 
 相对 v1.0.0 实际修改 73 条，覆盖 16,805 条英文对应译文和 36 条中文独有形式。累计 7,366 条复核或确认记录，6,300 条与原译不同，[474 条暂定](UoC2-ZH/release/v1.1.0/后续版本待校对.csv) 继续随包保存。[正式版验收](UoC2-ZH/reports/v1.1.0-acceptance.md) 记录安装指纹、实机加载、柏林战役试用及未测事项。已安装该版本的本机无需重装。已知排版反馈按台账暂缓处理。
 
-## 当前候选 v1.3.0-rc.1
+## 当前候选 v1.4.0-rc.1
+
+- [安装包](UoC2-ZH/release/v1.4.0-rc.1/UoC2_ZH_Proofread-v1.4.0-rc.1.zip) · [清单](UoC2-ZH/release/v1.4.0-rc.1/manifest.json) · [离线验收](UoC2-ZH/reports/v1.4.0-acceptance.md)。适配 Build 25892462，较 v1.3.0-rc.1 新改20条，相对 v1.1.0 累计83条。累计7,741条复核或确认记录，466条暂定。提示文本模块已全部复核。用户暂缓实机。
+- ZIP SHA-256 `18c06b7c0100b6992cdcb051e26c35b6e56fb9617c330e2674062029b7de14fb`；strings.yml SHA-256 `ca3b152fc6f9c67caced054937fa8e8f05415bb3823bca7548b26e12c9126ac1`。
+
+## 前候选 v1.3.0-rc.1（保留，待实机）
 
 - [安装包](UoC2-ZH/release/v1.3.0-rc.1/UoC2_ZH_Proofread-v1.3.0-rc.1.zip) · [清单](UoC2-ZH/release/v1.3.0-rc.1/manifest.json) · [离线验收](UoC2-ZH/reports/v1.3.0-acceptance.md)。适配 Build 25892462，较 v1.2.0-rc.1 新改18条，相对 v1.1.0 累计63条。累计7,551条复核或确认记录，466条暂定。按用户要求积累更新后再实机测试。
 - ZIP SHA-256 `7efa47a5d29a734bbfb42384c20aa681fff34278756376de9051973540196d45`；strings.yml SHA-256 `d2cc9070661b4e25979c12595d127ec04067550d621399e949f624f8212b3bd1`。

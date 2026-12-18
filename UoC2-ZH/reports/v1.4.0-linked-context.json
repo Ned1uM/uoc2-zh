@@ -1,0 +1,910 @@
+[
+  {
+    "en": "Astrakhan",
+    "text": "阿斯特拉罕",
+    "ids": [
+      900,
+      5436,
+      7135
+    ],
+    "keys": [
+      "id_cities_label_Astrakhan",
+      "id_objective_name_brief_Astrakhan",
+      "id_scenario_name_s_astrakhan_c_stalingrad_p_base"
+    ],
+    "original_chinese": [
+      "阿斯特拉罕",
+      "阿斯特拉罕",
+      "阿斯特拉罕"
+    ],
+    "scenario_files": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/astrakhan/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/astrakhan/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/astrakhan/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Batumi",
+    "text": "巴统",
+    "ids": [
+      959,
+      5466,
+      7149
+    ],
+    "keys": [
+      "id_cities_label_Batumi",
+      "id_objective_name_brief_Batumi",
+      "id_scenario_name_s_batumi_c_stalingrad_p_base"
+    ],
+    "original_chinese": [
+      "巴统",
+      "巴统",
+      "巴统"
+    ],
+    "scenario_files": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/batumi/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/batumi/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/batumi/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Belomorsk",
+    "text": "白海城",
+    "ids": [
+      976,
+      5476,
+      7151
+    ],
+    "keys": [
+      "id_cities_label_Beloromorsk",
+      "id_objective_name_brief_Belomorsk",
+      "id_scenario_name_s_belomorsk_c_zitadelle_p_base"
+    ],
+    "original_chinese": [
+      "白海城",
+      "白海城",
+      "白海城"
+    ],
+    "scenario_files": [
+      "dlc8/data/campaigns/zitadelle.usc/scenarios/belomorsk/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc8/data/campaigns/zitadelle.usc/scenarios/belomorsk/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc8/data/campaigns/zitadelle.usc/scenarios/belomorsk/objectives.yml"
+    ],
+    "main_evidence": "白海城见GeoNames中文别名，游戏地图键拼写差异不改变英文显示名。",
+    "external_source": "https://www.geonames.org/577922"
+  },
+  {
+    "en": "Bordeaux",
+    "text": "波尔多",
+    "ids": [
+      1035,
+      5517,
+      7156
+    ],
+    "keys": [
+      "id_cities_label_Bordeaux",
+      "id_objective_name_brief_Bordeaux",
+      "id_scenario_name_s_bordeaux_c_ardennes_p_base"
+    ],
+    "original_chinese": [
+      "波尔多",
+      "波尔多",
+      "波尔多"
+    ],
+    "scenario_files": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/bordeaux/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/bordeaux/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/bordeaux/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Bryansk",
+    "text": "布良斯克",
+    "ids": [
+      1077,
+      5546,
+      7157,
+      7158
+    ],
+    "keys": [
+      "id_cities_label_Bryansk",
+      "id_objective_name_brief_Bryansk",
+      "id_scenario_name_s_bryansk_c_barbarossa_p_base",
+      "id_scenario_name_s_bryansk_c_kursk_p_base"
+    ],
+    "original_chinese": [
+      "布良斯克",
+      "布良斯克",
+      "布良斯克",
+      "布良斯克"
+    ],
+    "scenario_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/bryansk/objectives.yml",
+      "dlc8/data/campaigns/kursk.usc/scenarios/bryansk/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/bryansk/objectives.yml",
+      "dlc8/data/campaigns/zitadelle.usc/scenarios/orel_bryansk/objectives.yml",
+      "dlc8/data/campaigns/kursk.usc/scenarios/bryansk/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/bryansk/objectives.yml",
+      "dlc8/data/campaigns/kursk.usc/scenarios/bryansk/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Cairo",
+    "text": "开罗",
+    "ids": [
+      1111,
+      5567,
+      7160
+    ],
+    "keys": [
+      "id_cities_label_Cairo",
+      "id_objective_name_brief_Cairo",
+      "id_scenario_name_s_cairo_c_fox_p_base"
+    ],
+    "original_chinese": [
+      "开罗",
+      "开罗",
+      "开罗"
+    ],
+    "scenario_files": [
+      "dlc7/data/campaigns/fox.usc/scenarios/cairo/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc7/data/campaigns/fox.usc/scenarios/cairo/objectives.yml",
+      "dlc7/data/campaigns/fox.usc/scenarios/dash_to_suez/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc7/data/campaigns/fox.usc/scenarios/cairo/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Cherbourg",
+    "text": "瑟堡",
+    "ids": [
+      1154,
+      5595,
+      7165
+    ],
+    "keys": [
+      "id_cities_label_Cherbourg",
+      "id_objective_name_brief_Cherbourg",
+      "id_scenario_name_s_cherbourg_c_ardennes_p_base"
+    ],
+    "original_chinese": [
+      "瑟堡",
+      "瑟堡",
+      "瑟堡"
+    ],
+    "scenario_files": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/cherbourg/objectives.yml"
+    ],
+    "objective_references": [
+      "base/data/campaigns/west.usc/scenarios/overlord/objectives.yml",
+      "base/data/campaigns/france.usc/scenarios/overlord/objectives.yml",
+      "dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_rot_west/objectives.yml",
+      "dlc1/data/campaigns/blitzkrieg.usc/scenarios/fortress_brittany/objectives.yml",
+      "dlc10/data/campaigns/ardennes.usc/scenarios/cherbourg/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/cherbourg/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "El Agheila",
+    "text": "阿盖拉",
+    "ids": [
+      1280,
+      5700,
+      7196
+    ],
+    "keys": [
+      "id_cities_label_El_Agheila",
+      "id_objective_name_brief_El_Agheila",
+      "id_scenario_name_s_el_agheila_c_desert_p_base"
+    ],
+    "original_chinese": [
+      "阿盖拉",
+      "阿盖拉",
+      "阿盖拉"
+    ],
+    "scenario_files": [
+      "dlc6/data/campaigns/desert.usc/scenarios/el_agheila/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc6/data/campaigns/desert.usc/scenarios/el_agheila/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc6/data/campaigns/desert.usc/scenarios/el_agheila/objectives.yml"
+    ],
+    "main_evidence": "阿盖拉是北非战史既有译法，沙漠战役同名关卡和目标直接对应。",
+    "external_source": "https://mil.news.sina.com.cn/pc/2003-09-25/29/429.html"
+  },
+  {
+    "en": "Gondar",
+    "text": "贡德尔",
+    "ids": [
+      1404,
+      5782,
+      7221
+    ],
+    "keys": [
+      "id_cities_label_Gondar",
+      "id_objective_name_brief_Gondar",
+      "id_scenario_name_s_gondar_c_fox_p_base"
+    ],
+    "original_chinese": [
+      "贡德尔",
+      "贡德尔",
+      "贡德尔"
+    ],
+    "scenario_files": [
+      "dlc7/data/campaigns/fox.usc/scenarios/gondar/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc7/data/campaigns/fox.usc/scenarios/gondar/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc7/data/campaigns/fox.usc/scenarios/gondar/objectives.yml"
+    ],
+    "main_evidence": "贡德尔为联合国教科文组织中文遗产名称，地名现译可沿用。",
+    "external_source": "https://whc.unesco.org/zh/list/19"
+  },
+  {
+    "en": "Grozny",
+    "text": "格罗兹尼",
+    "ids": [
+      1432,
+      5799,
+      7233
+    ],
+    "keys": [
+      "id_cities_label_Grozny",
+      "id_objective_name_brief_Grozny",
+      "id_scenario_name_s_into_the_caucasus_c_stalingrad_p_base"
+    ],
+    "original_chinese": [
+      "格罗兹尼",
+      "格罗兹尼",
+      "格罗兹尼"
+    ],
+    "scenario_files": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/into_the_caucasus/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/caspian_shores/objectives.yml",
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/into_the_caucasus/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/into_the_caucasus/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Kalach",
+    "text": "卡拉奇",
+    "ids": [
+      1543,
+      5857,
+      7237
+    ],
+    "keys": [
+      "id_cities_label_Kalach",
+      "id_objective_name_brief_Kalach",
+      "id_scenario_name_s_kalach_c_stalingrad_p_base"
+    ],
+    "original_chinese": [
+      "卡拉奇",
+      "卡拉奇",
+      "卡拉奇"
+    ],
+    "scenario_files": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/kalach/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/objectives.yml",
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/road_to_stalingrad/objectives.yml"
+    ],
+    "shared_files": [],
+    "main_evidence": "9093的顿河卡拉奇桥与斯大林格勒关卡、地图和目标均指同一地区，短标签保留卡拉奇。",
+    "external_source": null
+  },
+  {
+    "en": "Kasserine",
+    "text": "卡塞林",
+    "ids": [
+      1582,
+      5879,
+      7238
+    ],
+    "keys": [
+      "id_cities_label_Kasserine",
+      "id_objective_name_brief_Kasserine",
+      "id_scenario_name_s_kasserine_axis_c_kasserine_axis_p_base"
+    ],
+    "original_chinese": [
+      "卡塞林",
+      "卡塞林",
+      "卡塞林"
+    ],
+    "scenario_files": [
+      "base/data/scenarios/kasserine_axis.usc/scenarios/kasserine_axis/objectives.yml"
+    ],
+    "objective_references": [
+      "base/data/scenarios/kasserine_axis.usc/scenarios/kasserine_axis/objectives.yml",
+      "dlc6/data/campaigns/desert.usc/scenarios/catalyst/objectives.yml",
+      "dlc7/data/campaigns/fox.usc/scenarios/lichtschalter/objectives.yml"
+    ],
+    "shared_files": [
+      "base/data/scenarios/kasserine_axis.usc/scenarios/kasserine_axis/objectives.yml"
+    ],
+    "main_evidence": "原文Kasserine 为城镇/关卡名，而 Kasserine Pass 单独显示卡塞林隘口；不把隘口加进城名。",
+    "external_source": null
+  },
+  {
+    "en": "Krasnodar",
+    "text": "克拉斯诺达尔",
+    "ids": [
+      1666,
+      5944,
+      7250
+    ],
+    "keys": [
+      "id_cities_label_Krasnodar",
+      "id_objective_name_brief_Krasnodar",
+      "id_scenario_name_s_krasnodar_c_don_p_base"
+    ],
+    "original_chinese": [
+      "克拉斯诺达尔",
+      "克拉斯诺达尔",
+      "克拉斯诺达尔"
+    ],
+    "scenario_files": [
+      "dlc5/data/campaigns/don.usc/scenarios/krasnodar/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/caspian_shores/objectives.yml",
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/edelweiss/objectives.yml",
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/unternehmen_blucher/objectives.yml",
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/caspian_shores/variants/krasnodar/objectives.yml",
+      "dlc5/data/campaigns/don.usc/scenarios/krasnodar/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc5/data/campaigns/don.usc/scenarios/krasnodar/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "München",
+    "text": "慕尼黑",
+    "ids": [
+      1807,
+      6036,
+      7283
+    ],
+    "keys": [
+      "id_cities_label_M_nchen",
+      "id_objective_name_brief_M_nchen",
+      "id_scenario_name_s_munchen_c_barbarossa_p_base"
+    ],
+    "original_chinese": [
+      "慕尼黑",
+      "慕尼黑",
+      "慕尼黑"
+    ],
+    "scenario_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/munchen/objectives.yml"
+    ],
+    "objective_references": [
+      "base/data/campaigns/west.usc/scenarios/battle_for_bavaria/objectives.yml",
+      "base/data/campaigns/west.usc/scenarios/rhine_crossings_south/objectives.yml",
+      "base/data/campaigns/france.usc/scenarios/battle_for_bavaria/objectives.yml",
+      "base/data/campaigns/france.usc/scenarios/rhine_crossings_south/objectives.yml"
+    ],
+    "shared_files": [],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Marseille",
+    "text": "马赛",
+    "ids": [
+      1853,
+      6067,
+      7272
+    ],
+    "keys": [
+      "id_cities_label_Marseille",
+      "id_objective_name_brief_Marseille",
+      "id_scenario_name_s_marseilles_c_ardennes_p_base"
+    ],
+    "original_chinese": [
+      "马赛",
+      "马赛",
+      "马赛"
+    ],
+    "scenario_files": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/objectives.yml"
+    ],
+    "objective_references": [
+      "base/data/campaigns/west.usc/scenarios/dragoon/objectives.yml",
+      "base/data/campaigns/france.usc/scenarios/dragoon/objectives.yml",
+      "dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Melitopol",
+    "text": "梅利托波尔",
+    "ids": [
+      1874,
+      6087,
+      7274
+    ],
+    "keys": [
+      "id_cities_label_Melitopol",
+      "id_objective_name_brief_Melitopol",
+      "id_scenario_name_s_melitopol_c_kursk_p_base"
+    ],
+    "original_chinese": [
+      "梅利托波尔",
+      "梅利托波尔",
+      "梅利托波尔"
+    ],
+    "scenario_files": [
+      "dlc8/data/campaigns/kursk.usc/scenarios/melitopol/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc8/data/campaigns/kursk.usc/scenarios/melitopol/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc8/data/campaigns/kursk.usc/scenarios/melitopol/objectives.yml"
+    ],
+    "main_evidence": "库尔斯克战役melitopol关卡实际目标引用同名键，保持梅利托波尔。",
+    "external_source": null
+  },
+  {
+    "en": "Novorossiysk",
+    "text": "新罗西斯克",
+    "ids": [
+      2019,
+      6184,
+      7289,
+      7290
+    ],
+    "keys": [
+      "id_cities_label_Novorossiysk",
+      "id_objective_name_brief_Novorossiysk",
+      "id_scenario_name_s_novorossiysk_c_kursk_p_base",
+      "id_scenario_name_s_novorossiysk_c_stalingrad_p_base"
+    ],
+    "original_chinese": [
+      "诺沃西比尔斯克",
+      "诺沃西比尔斯克",
+      "诺沃西比尔斯克",
+      "诺沃西比尔斯克"
+    ],
+    "scenario_files": [
+      "dlc8/data/campaigns/kursk.usc/scenarios/novorossiysk/objectives.yml",
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/novorossiysk/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/novorossiysk/objectives.yml",
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/unternehmen_blucher/objectives.yml",
+      "dlc5/data/campaigns/don.usc/scenarios/krasnodar/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/novorossiysk/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Ploesti",
+    "text": "普洛耶什蒂",
+    "ids": [
+      2138,
+      6256,
+      7297
+    ],
+    "keys": [
+      "id_cities_label_Ploesti",
+      "id_objective_name_brief_Ploesti",
+      "id_scenario_name_s_ploiesti_c_balaton_p_base"
+    ],
+    "original_chinese": [
+      "普洛耶什蒂",
+      "普洛耶什蒂",
+      "普洛耶什蒂"
+    ],
+    "scenario_files": [
+      "dlc9/data/campaigns/balaton.usc/scenarios/ploiesti/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc9/data/campaigns/balaton.usc/scenarios/ploiesti/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc9/data/campaigns/balaton.usc/scenarios/ploiesti/objectives.yml"
+    ],
+    "main_evidence": "罗马尼亚国际广播电台中文译名普洛耶什蒂，Ploesti 与 Ploiești 异拼同城。",
+    "external_source": "https://www.rri.ro/zh-hans/%E8%87%AA%E5%88%B6%E4%B8%93%E9%A2%98/city-break/2021%E5%B9%B45%E6%9C%8814%E6%97%A5%EF%BC%9A%E6%B8%B8%E8%A7%88%E6%99%AE%E6%B4%9B%E8%80%B6%E4%BB%80%E8%92%82%E5%B8%82%EF%BC%88ploiesti%EF%BC%89-id681455.html"
+  },
+  {
+    "en": "Pskov",
+    "text": "普斯科夫",
+    "ids": [
+      2186,
+      6300,
+      7304
+    ],
+    "keys": [
+      "id_cities_label_Pskov",
+      "id_objective_name_brief_Pskov",
+      "id_scenario_name_s_pskov_c_barbarossa_p_base"
+    ],
+    "original_chinese": [
+      "普斯科夫",
+      "普斯科夫",
+      "普斯科夫"
+    ],
+    "scenario_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/pskov/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/pskov/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/pskov/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Schlüsselburg",
+    "text": "什利谢利堡",
+    "ids": [
+      2319,
+      6420,
+      7328
+    ],
+    "keys": [
+      "id_cities_label_Schl_sselburg",
+      "id_objective_name_brief_Schl_sselburg",
+      "id_scenario_name_s_schlusselburg_c_barbarossa_p_base"
+    ],
+    "original_chinese": [
+      "什利谢利堡",
+      "什利谢利堡",
+      "什利谢利堡"
+    ],
+    "scenario_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/schlusselburg/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/schlusselburg/objectives.yml",
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/tikhvin/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/schlusselburg/objectives.yml"
+    ],
+    "main_evidence": "中文卫国战争战史使用什利谢利堡，德语与俄语名称对应同一城。",
+    "external_source": "https://historyrussia.org/images/Broshura/RIO_voina_CHINA_fin.pdf#page=42"
+  },
+  {
+    "en": "St. Vith",
+    "text": "圣维特",
+    "ids": [
+      2423,
+      6492,
+      7339
+    ],
+    "keys": [
+      "id_cities_label_St_dot__Vith",
+      "id_objective_name_brief_St_dot__Vith",
+      "id_scenario_name_s_st_vith_c_ardennes_p_base"
+    ],
+    "original_chinese": [
+      "圣维特",
+      "圣维特",
+      "圣维特"
+    ],
+    "scenario_files": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/st_vith/objectives.yml"
+    ],
+    "objective_references": [
+      "base/data/scenarios/wacht_am_rhein.usc/scenarios/wacht_am_rhein/objectives.yml",
+      "dlc10/data/campaigns/ardennes.usc/scenarios/bastogne/objectives.yml",
+      "dlc10/data/campaigns/ardennes.usc/scenarios/st_vith/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/st_vith/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Suez",
+    "text": "苏伊士",
+    "ids": [
+      2458,
+      6517,
+      7343
+    ],
+    "keys": [
+      "id_cities_label_Suez",
+      "id_objective_name_brief_Suez",
+      "id_scenario_name_s_suez_c_fox_p_base"
+    ],
+    "original_chinese": [
+      "苏伊士",
+      "苏伊士",
+      "苏伊士"
+    ],
+    "scenario_files": [
+      "dlc7/data/campaigns/fox.usc/scenarios/suez/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc7/data/campaigns/fox.usc/scenarios/dash_to_suez/objectives.yml",
+      "dlc7/data/campaigns/fox.usc/scenarios/suez/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc7/data/campaigns/fox.usc/scenarios/suez/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Taman",
+    "text": "塔曼",
+    "ids": [
+      2492,
+      6542,
+      7346
+    ],
+    "keys": [
+      "id_cities_label_Taman",
+      "id_objective_name_brief_Taman",
+      "id_scenario_name_s_taman_c_kursk_p_base"
+    ],
+    "original_chinese": [
+      "塔曼",
+      "塔曼",
+      "塔曼"
+    ],
+    "scenario_files": [
+      "dlc8/data/campaigns/kursk.usc/scenarios/taman/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/unternehmen_blucher/objectives.yml",
+      "dlc5/data/campaigns/don.usc/scenarios/krasnodar/objectives.yml"
+    ],
+    "shared_files": [],
+    "main_evidence": "库尔斯克塔曼关卡、其他目标引用及9149历史说明共同指塔曼半岛/当地短名；保留塔曼。",
+    "external_source": null
+  },
+  {
+    "en": "Tikhvin",
+    "text": "季赫温",
+    "ids": [
+      2524,
+      6570,
+      7350
+    ],
+    "keys": [
+      "id_cities_label_Tikhvin",
+      "id_objective_name_brief_Tikhvin",
+      "id_scenario_name_s_tikhvin_c_barbarossa_p_base"
+    ],
+    "original_chinese": [
+      "季赫温",
+      "季赫温",
+      "季赫温"
+    ],
+    "scenario_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/tikhvin/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/tikhvin/objectives.yml",
+      "dlc3/data/campaigns/moscow.usc/scenarios/tikhvin_offensive/objectives.yml",
+      "dlc8/data/campaigns/zitadelle.usc/scenarios/nordlicht/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/tikhvin/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Tripoli",
+    "text": "的黎波里",
+    "ids": [
+      2558,
+      6596,
+      7355
+    ],
+    "keys": [
+      "id_cities_label_Tripoli",
+      "id_objective_name_brief_Tripoli",
+      "id_scenario_name_s_tripoli_c_desert_p_base"
+    ],
+    "original_chinese": [
+      "的黎波里",
+      "的黎波里",
+      "的黎波里"
+    ],
+    "scenario_files": [
+      "dlc6/data/campaigns/desert.usc/scenarios/tripoli/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc6/data/campaigns/desert.usc/scenarios/lancer/objectives.yml",
+      "dlc6/data/campaigns/desert.usc/scenarios/tripoli/objectives.yml",
+      "dlc7/data/campaigns/fox.usc/scenarios/tripolitania/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc6/data/campaigns/desert.usc/scenarios/tripoli/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Trondheim",
+    "text": "特隆赫姆",
+    "ids": [
+      2564,
+      6597,
+      7357
+    ],
+    "keys": [
+      "id_cities_label_Trondheim",
+      "id_objective_name_brief_Trondheim",
+      "id_scenario_name_s_trondheim_c_blitzkrieg_p_base"
+    ],
+    "original_chinese": [
+      "特隆赫姆",
+      "特隆赫姆",
+      "特隆赫姆"
+    ],
+    "scenario_files": [
+      "dlc1/data/campaigns/blitzkrieg.usc/scenarios/trondheim/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc1/data/campaigns/blitzkrieg.usc/scenarios/trondheim/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc1/data/campaigns/blitzkrieg.usc/scenarios/trondheim/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Tunis",
+    "text": "突尼斯",
+    "ids": [
+      2577,
+      6610,
+      7358
+    ],
+    "keys": [
+      "id_cities_label_Tunis",
+      "id_objective_name_brief_Tunis",
+      "id_scenario_name_s_tunis_c_west_p_base"
+    ],
+    "original_chinese": [
+      "突尼斯",
+      "突尼斯",
+      "突尼斯"
+    ],
+    "scenario_files": [
+      "base/data/campaigns/west.usc/scenarios/tunis/objectives.yml"
+    ],
+    "objective_references": [
+      "base/data/campaigns/west.usc/scenarios/tunis/objectives.yml",
+      "dlc6/data/campaigns/desert.usc/scenarios/catalyst/objectives.yml",
+      "dlc7/data/campaigns/fox.usc/scenarios/tunisia/objectives.yml"
+    ],
+    "shared_files": [
+      "base/data/campaigns/west.usc/scenarios/tunis/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Yelnya",
+    "text": "叶尔尼亚",
+    "ids": [
+      2704,
+      6692,
+      7394
+    ],
+    "keys": [
+      "id_cities_label_Yelnya",
+      "id_objective_name_brief_Yelnya",
+      "id_scenario_name_s_yelnya_c_barbarossa_p_base"
+    ],
+    "original_chinese": [
+      "叶尔尼亚",
+      "叶尔尼亚",
+      "叶尔尼亚"
+    ],
+    "scenario_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/yelnya/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/smolensk/objectives.yml",
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/yelnya/objectives.yml",
+      "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc2/data/campaigns/barbarossa.usc/scenarios/yelnya/objectives.yml"
+    ],
+    "main_evidence": "同一地名在地图、目标及关卡键的当前译名一致；真实目标引用及关卡文件存在。",
+    "external_source": null
+  },
+  {
+    "en": "Yerevan",
+    "text": "埃里温",
+    "ids": [
+      2706,
+      6693,
+      7395
+    ],
+    "keys": [
+      "id_cities_label_Yerevan",
+      "id_objective_name_brief_Yerevan",
+      "id_scenario_name_s_yerevan_c_stalingrad_p_base"
+    ],
+    "original_chinese": [
+      "埃里温",
+      "埃里温",
+      "埃里温"
+    ],
+    "scenario_files": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/objectives.yml"
+    ],
+    "objective_references": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/objectives.yml"
+    ],
+    "shared_files": [
+      "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/objectives.yml"
+    ],
+    "main_evidence": "斯大林格勒yerevan关卡实际目标引用同名键，亚美尼亚首都埃里温的通行译名准确。",
+    "external_source": null
+  }
+]
