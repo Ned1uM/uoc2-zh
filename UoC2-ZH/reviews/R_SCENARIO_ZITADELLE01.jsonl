@@ -1,0 +1,29 @@
+{"n": 7926, "note": "堡垒失败、苏军预备队反攻、德撤别尔哥罗德，须遏制先头部队撤离哈尔科夫，保护撤路与降低损失。 对照id_dispatch_s_4th_kharkov_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "“堡垒”行动失败后，我军损失惨重、疲惫不堪，\n苏军投入预备队发动强力反攻，我军别无选择只能撤退。\n我们已经放弃别尔哥罗德，红军此刻正在从西面绕过哈尔科夫。\n若想安全撤离该城，必须遏制敌军先头部队。\n幸好这里的地形非常适合坦克作战。\n保持撤退路线畅通，并尽可能减少损失。\n"}
+{"n": 7927, "note": "第4装甲集团军在库尔斯克败后受苏军反攻及预备队南下，哈尔科夫可能再度易手。 对照id_situation_s_4th_kharkov_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "由于没能消灭库尔斯克南部的红军部队，\n第4装甲集团军现在面临被苏军猛烈反扑的威胁。\n苏军投入了大量预备队，此刻正向南推进，\n直逼哈尔科夫。鉴于德军部队已完全精疲力尽，\n看样子这座城市要再度易手了。\n"}
+{"n": 7928, "note": "芬兰批准切断摩尔曼斯克铁路，北方增援南调、确保白海城至苏姆斯基波萨德铁路及谢格扎供给通道。 对照id_dispatch_s_belomorsk_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7929, "note": "1941银狐未能断铁路、北芬兰少战、第9集团军调列宁格勒后芬德联军向白海城再攻，完整。 对照id_situation_s_belomorsk_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7930, "note": "苏军楔入第9/第2集团军、德国增援将到、哈尔佩接替莫德尔，人物绰号原译符合语境。 对照id_dispatch_s_bobruisk_gap_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7931, "note": "苏军八月以来推进普里皮特沼泽与博布鲁伊斯克、德军两集团军间缺口，趁疲态反击。 对照id_situation_s_bobruisk_gap_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7932, "note": "美第5集团军薄弱，速趋墨西拿海峡或走弱防山口，阿奎师事件与文体保持。 对照id_dispatch_s_apennine_blitz_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7933, "note": "那不勒斯突袭后美军混乱、盟军增兵并恢复意军，德第10集团军拟利用。 对照id_situation_s_apennine_blitz_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7934, "note": "法德增援到来、基辅以西多次反击损伤苏军、夺回聚落，用老兵装甲编队。 对照id_dispatch_s_kiev_zhitomir_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7935, "note": "苏军抵科罗斯坚/日托米尔而停，劳斯第4装甲集团军、巴尔克第48军赶来并反攻，游戏现译装甲军符合语境。 对照id_situation_s_kiev_zhitomir_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7936, "note": "科尔松包围圈困军级兵力，空运不足、苏军围攻，增援赶到需立即解围且不抛下任何人。 对照id_dispatch_s_korsun_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7937, "note": "1944年1月下旬科尔松突出部六师遭围，空运补给曼施坦因解围；Pocket 应采用包围圈，联查7247科尔松包围圈。 对照id_situation_s_korsun_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "1944年1月下旬，德军\n在科尔松-切尔卡瑟地区出现一个暴露的突出部。\n苏联指挥官看到了机会，迅速将大约6个德国师围进了以科尔松镇\n为中心的包围圈。向被困部队供应补给的空运行动就此开始，\n曼施坦因也下令紧急展开解围进攻行动，解救被困部队……\n"}
+{"n": 7938, "note": "苏军察觉进攻、炮击加剧，不接受延期；莫德尔担心奥廖尔反攻，保部分装甲为紧急预备队。 对照id_dispatch_s_zitadelle_north_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7939, "note": "奥廖尔集结数月、第9获精锐，莫德尔担心苏军集结而拖延、可能致命。 对照id_situation_s_zitadelle_north_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7940, "note": "昨日预攻发现敌有准备；步兵预备不足；zitadelle_south/objectives.yml 中奥博扬及普罗霍罗夫卡均 primary:false，二者均属额外目标。 对照id_dispatch_s_zitadelle_south_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "我们昨天发动了初步进攻，很快发现敌军\n已做好迎击准备，因此要面对极其顽强的抵抗。\n我军步兵预备队不足，只能主要依靠装甲部队。\n作为额外目标，占领奥博扬或普罗霍罗夫卡，\n应能给予红军决定性打击。\n向热哈韦茨实施的佯攻仍是较低优先级。\n"}
+{"n": 7941, "note": "原 Army Group Kempf 指既有肯普夫战役集群（4276、4289、4592），与第4装甲集团军构成南翼；大德意志、党卫军第2装甲军。 对照id_situation_s_zitadelle_south_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "“堡垒”行动南翼的夹击任务由第4装甲集团军和肯普夫战役集群承担。\n这两支部队拥有德军当前最优秀的一些装甲编队，\n包括大德意志师和党卫军第2装甲军。\n尽管空中侦察发现苏军防线严密筑垒，\n但进攻已经不能再拖延。若北翼攻势失败，\n所有希望就只能寄托在这一装甲先头部队身上。\n"}
+{"n": 7942, "note": "第9集团军抵达北方后方，进攻前必须孤立列宁格勒、会合芬军、每回合部署芬军司令部新抵兵力点，机制明确。 对照id_dispatch_s_nordlicht_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7943, "note": "1942北极光因苏军攻势未实施，苏军已突破封锁，第9集团军到达后重启旧案。 对照id_situation_s_nordlicht_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7944, "note": "豪塞尔第2党卫军装甲军到意大利、凯塞林反击，贝内文托分割英美，夺那不勒斯与萨莱诺，牵制英军。 对照id_dispatch_s_napoli_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7945, "note": "美第5英第8由萨莱诺塔兰托北推，已取那不勒斯；不知党卫军第2装甲军及增援调入。 对照id_situation_s_napoli_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7946, "note": "莫德尔第2装甲集团军撤奥廖尔突出部，苏军预备队及空援破防，须坚持足够时长掩护有序撤退。 对照id_dispatch_s_orel_bryansk_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "莫德尔现已获得第2装甲集团军的指挥权，\n并下令撤离奥廖尔突出部，不过，苏军正从四面八方逼近。\n敌方投入了装甲预备队来执行此次进攻，\n并且拥有压倒性的空军支援，第2装甲集团军的防线已被其攻破。\n我方部队必须坚持足够长的时间才能确保突出部有序撤离。\n"}
+{"n": 7947, "note": "库尔斯克攻势停滞、苏军多航空集团军支援奥廖尔攻势，莫德尔预留坦克有助及时撤离。 对照id_situation_s_orel_bryansk_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7948, "note": "雾中盟军后方登陆切主要补给路线、集团军群困南意，摧毁萨莱诺滩头、肃清普利亚，可在先占机场后利用补给。 对照id_dispatch_s_salerno_taranto_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7949, "note": "英第8在普利亚孤立、萨莱诺第二次登陆打乱德计划、巴尔干紧急增援。 对照id_situation_s_salerno_taranto_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7950, "note": "苏军战略攻势解列宁格勒围灭北方集团军群，朱可夫季赫温方面军、沃尔霍夫空降断补、莫德尔紧急接管。 对照id_dispatch_s_feuerzauber_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7951, "note": "芬德于沃尔霍夫会合封锁列宁格勒，季赫温奥拉宁鲍姆苏军集结，预计大规模反击。 对照id_situation_s_feuerzauber_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7953, "note": "科斯罗德岛胜后拟破丘吉尔爱琴海目标，莱罗斯守军遇空袭，联合步兵伞兵赴登陆区。 对照id_situation_s_unternehmen_taifun_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7954, "note": "苏坦克渡第聂伯奔克里沃罗格，法国调来的预备队提供装甲补充及部队，趁苏军暴露过度延伸反击。 对照id_dispatch_s_mishurin_rog_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "苏军坦克已渡过第聂伯河，正全速开往克里沃罗格，\n直逼我军后方。幸好德国的预备队正从法国赶来，\n提供更多装甲兵力补充，\n并增派部队发动反攻以稳定战局。抓住机会，\n趁苏军装甲编队阵地暴露、过度延伸时予以重击！\n"}
+{"n": 7955, "note": "一支苏军坦克集团军（tank army）从克勒曼楚东渡，趋克里沃罗格分割两集团军，德西线增援反击。 对照id_situation_s_mishurin_rog_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "苏军的一支坦克集团军已渡过克勒曼楚东侧的第聂伯河，\n现在正迅速逼近克里沃罗格，在第8集团军\n和第1装甲集团军间凿出了一个缺口。\n由于欧洲天气日渐恶劣，盟军似乎不太可能入侵法国。\n德军已从西边调集了增援部队，准备发动装甲反击来稳定局面。\n"}

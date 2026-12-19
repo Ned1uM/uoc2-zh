@@ -56,7 +56,7 @@
 {"n": 1906, "note": "Mitrovica：地图标签及俄德译名可对应现译“米特罗维察”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0030_0034.yml"}
 {"n": 1907, "note": "Mlawa：地图标签及俄德译名可对应现译“姆瓦瓦”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0030_0023.yml"}
 {"n": 1909, "text": "摩德纳", "note": "europe_10 Modena：意大利 Modena 常用译名。 俄文旁证 Модена；base/data/maps/europe_10/features/cities/0023_0032.yml"}
-{"n": 1912, "text": "莫吉廖夫-波多利斯基", "note": "europe_10 Mogilev-Podolsky：乌克兰历史俄语地名，保留完整限定词。 俄文旁证 Могилёв-Подольский；base/data/maps/europe_10/features/cities/0035_0028.yml"}
+{"n": 1912, "text": "莫吉廖夫-波杜尔斯基", "note": "europe_10 Mogilev-Podolsky：乌克兰历史俄语地名，保留完整限定词。 俄文旁证 Могилёв-Подольский；base/data/maps/europe_10/features/cities/0035_0028.yml 同图目标6112、6764和任务简报7716已审译名对齐。"}
 {"n": 1913, "note": "Molodechno：地图标签及俄德译名可对应现译“莫洛德奇诺”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0034_0022.yml"}
 {"n": 1919, "note": "Montargis：地图标签及俄德译名可对应现译“蒙塔日”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0018_0027.yml"}
 {"n": 1920, "note": "Montauban：地图标签及俄德译名可对应现译“蒙托邦”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0015_0031.yml"}
@@ -546,3 +546,5 @@
 {"n": 2755, "note": "Łuck：地图标签及俄德译名可对应现译“卢茨克”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0034_0026.yml"}
 {"n": 2746, "note": "Šabac：地图标签及俄德译名可对应现译“沙巴茨”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0030_0032.yml"}
 {"n": 2749, "note": "Šibenik：地图标签及俄德译名可对应现译“西比尼克”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0027_0033.yml"}
+{"n": 1994, "text": "尼古拉耶夫斯克", "note": "欧洲图0048_0024及斯大林格勒图0006_0002均引用同一键，德文Nikolajewsk对应英文，俄文为旧称Слобода Николаевская，保留游戏历史短名。"}
+{"n": 2604, "text": "瓦丹", "note": "欧洲图0026_0049邻利比亚Socna，确认Vaddan是Waddan异写，俄文Ваддан与Getty地名库支持瓦丹：https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=1090725"}

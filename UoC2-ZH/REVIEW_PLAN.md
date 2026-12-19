@@ -8,6 +8,8 @@
 - 新分片只用 n、note 和可选 text。裁决待决项须写完整 text 并撤下对应 pending 行。旧项有证据才在原生效行更新完整 text 和新 note，裁决时去掉存疑标记，保留原始回稿和 Git 历史。直审存疑只记在 review_queue/任务号.pending.jsonl，附 n、state=存疑、note，不写生效分片。
 - 分片按批同步，不移动或清空。实时数和查询由工具叠加分片生成。PROGRESS.md、translation_status.json 和 CSV 只反映上次合并，离线页以导出为准。节点操作见[Sol 指南](SOL_HANDOFF.md)。
 
+最终节点的所有常规复核已完成且剩余项均为存疑时，用户明确同意保留暂定译文，方可使用 `tools/merge.py --apply --final-with-deferred`。保持原进度计数，仅接受实际验收与必要旧项修正。当前收尾记录见 [v1.5.0 验收](reports/v1.5.0-acceptance.md)。
+
 ## 分级验收与额度控制
 
 只处理本次授权范围。先查[反馈](../FEEDBACK.md)、现有记录与关联键。按同一语境、军制或术语分组，不设批量下限。先排除确认样本、已有分片、已派和待裁决项。无新证据不重审。风险分类只是线索，不能自动认定错译或审校通过。

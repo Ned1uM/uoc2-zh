@@ -895,8 +895,8 @@ holding its breath.
 2900,id_sov_towed_arty_dlc9_full,数字差异,122mm M1938,M1938 122毫米榴弹炮
 2925,id_bul_s_towed_arty_dlc9_brief,拉丁字母,D-30 Krup 150mm,D-30 Krup 150毫米牵引式火炮
 2926,id_bul_s_towed_arty_dlc9_full,拉丁字母,D-30 Krup 150mm,D-30 Krup 150毫米牵引式火炮
-2927,id_bul_s_towed_at_dlc9_opt_brief,拉丁字母,SHKODA 37 80mm,SHKODA 37 80毫米牵引式火炮
-2928,id_bul_s_towed_at_dlc9_opt_full,拉丁字母,SHKODA 37 80mm,SHKODA 37 80毫米牵引式火炮
+2927,id_bul_s_towed_at_dlc9_opt_brief,拉丁字母,SHKODA 37 80mm,SHKODA 37型80毫米火炮
+2928,id_bul_s_towed_at_dlc9_opt_full,拉丁字母,SHKODA 37 80mm,SHKODA 37型80毫米火炮
 2951,id_cz_s_towed_at_dlc9_opt_brief,数字差异,75mm KPÚV vz. 40,KPÚV vz. 40 75毫米反坦克炮
 2952,id_cz_s_towed_at_dlc9_opt_full,数字差异,75mm KPÚV vz. 40,KPÚV vz. 40 75毫米反坦克炮
 2964,id_pol_s_towed_arty_dlc9_brief,数字差异,152 mm wz. 1937 MŁ-20,M1937（ML-20）152毫米榴弹炮
@@ -919,8 +919,8 @@ holding its breath.
 3059,id_sov_towed_gun_dlc8_full,拉丁字母/数字差异,76mm ZiS-3,ZIS-3型76毫米加农炮
 3085,id_ger_arty_dlc7_full,拉丁字母/数字差异,15 cm sIG 33 auf Fahrgestell Panzerkampfwagen II (Sf),二号150毫米sIG 33自行重步兵炮
 3087,id_ger_pzx_spec_dlc7_full,拉丁字母,Sd.Kfz. 265 Panzerbefehlswagen,Sd.Kfz. 265 装甲指挥车
-3090,id_ger_ger_towed_arty_dlc7_opt_brief,数字差异,21cm NbW 42,42式210毫米烟雾发射器
-3091,id_ger_ger_towed_arty_dlc7_opt_full,数字差异,21cm Nebelwerfer 42,42式210毫米烟雾发射器
+3090,id_ger_ger_towed_arty_dlc7_opt_brief,拉丁字母/数字差异,21cm NbW 42,210毫米42型NbW火箭炮
+3091,id_ger_ger_towed_arty_dlc7_opt_full,行宽增长/拉丁字母/数字差异,21cm Nebelwerfer 42,210毫米42型Nebelwerfer火箭炮
 3092,id_ger_asg_dlc7_brief,行宽增长,StuG IIID,三号突击炮（D型）
 3093,id_ger_asg_dlc7_full,行宽增长,StuG IIID,三号突击炮（D型）
 3121,id_uk_at_dlc7_full,拉丁字母,"Porteé ""Deacon""",“执事”（Porteé）
@@ -933,8 +933,8 @@ holding its breath.
 3283,id_ger_at_dlc6_full,拉丁字母,Marder III,黄鼠狼III
 3306,id_sov_a_armx_lease_dlc4_brief,行宽增长,Lend Lease M3c Lee,租借法案援助的M3c“李”
 3307,id_sov_a_armx_lease_dlc4_full,行宽增长,Lend Lease M3c Lee,租借法案援助的M3c“李”
-3308,id_sov_a_towed_arty_dlc4_brief,数字差异,122mm M1931/37,31/37式122毫米榴弹炮
-3309,id_sov_a_towed_arty_dlc4_full,数字差异,122mm howitzer M1931/37 (A-19),M1931/37式122毫米榴弹炮（A-19型）
+3308,id_sov_a_towed_arty_dlc4_brief,数字差异,122mm M1931/37,M1931/37式122毫米火炮
+3309,id_sov_a_towed_arty_dlc4_full,数字差异,122mm howitzer M1931/37 (A-19),M1931/37式122毫米火炮（A-19型）
 3310,id_sov_a_towed_at_dlc4_brief,数字差异,45mm M1942,42式45毫米反坦克炮
 3311,id_sov_a_towed_at_dlc4_full,数字差异,45mm M1942,42式45毫米反坦克炮
 3316,id_sov_armx_lease_dlc4_brief,行宽增长,Lend Lease M3c Lee,租借法案援助的M3c“李”
@@ -953,8 +953,8 @@ holding its breath.
 3383,id_sov_towed_gun_dlc3_full,数字差异,76mm divisional gun M1936,M1936年式76毫米师属火炮
 3384,id_sov_towed_at_dlc3_brief,数字差异,45mm M1937,37式45毫米反坦克炮
 3385,id_sov_towed_at_dlc3_full,数字差异,45mm M1937,37式45毫米反坦克炮
-3386,id_sov_towed_arty_dlc3_brief,数字差异,122mm M1931/37,31/37式122毫米榴弹炮
-3387,id_sov_towed_arty_dlc3_full,数字差异,122mm howitzer M1931/37 (A-19),M1931/37式122毫米榴弹炮（A-19型）
+3386,id_sov_towed_arty_dlc3_brief,数字差异,122mm M1931/37,M1931/37式122毫米火炮
+3387,id_sov_towed_arty_dlc3_full,数字差异,122mm howitzer M1931/37 (A-19),M1931/37式122毫米火炮（A-19型）
 3398,id_ger_towed_at_dlc3_brief,拉丁字母/数字差异,50mm Pak 38,Pak38型50毫米反坦克炮
 3399,id_ger_towed_at_dlc3_full,拉丁字母/数字差异,50mm Pak 38 (L/60),Pak38型50毫米反坦克炮（L/60）
 3410,id_ita_towed_at_41_brief,数字差异,47/32 mod. 1935,35式47/32型炮
@@ -971,8 +971,8 @@ holding its breath.
 3451,id_sov_towed_at_41_full,数字差异,45mm M1937,1937年式45mm反坦克炮
 3458,id_sov_stz_41_brief,拉丁字母,STZ-5 'Ni',STZ-5“恐怖”坦克
 3459,id_sov_stz_41_full,拉丁字母,STZ-5 'Ni',STZ-5“恐怖”坦克
-3496,id_ger_towed_arty_41_opt_brief,拉丁字母/数字差异,21 cm Mörser 18,Mrs 18 210毫米炮
-3497,id_ger_towed_arty_41_opt_full,拉丁字母/数字差异,21 cm Mörser 18,Mrs 18 210毫米重型榴弹炮
+3496,id_ger_towed_arty_41_opt_brief,行宽增长/拉丁字母/数字差异,21 cm Mörser 18,Mrs 18型210毫米重型榴弹炮
+3497,id_ger_towed_arty_41_opt_full,拉丁字母/数字差异,21 cm Mörser 18,Mrs 18型210毫米重型榴弹炮
 3498,id_ger_recon_41_brief,拉丁字母,Sd.Kfz. 232,Sd.Kfz.232装甲车
 3499,id_ger_recon_41_full,拉丁字母,Sd.Kfz. 232 (8 Rad),Sd.Kfz.232 8轮重装甲车
 3500,id_ger_asg_41_brief,拉丁字母,StuG IIIB,StuG IIIB
@@ -984,8 +984,8 @@ holding its breath.
 3575,id_uk_gort_full,数字差异,"John Vereker, 6th Viscount Gort",第六代戈特子爵约翰·维里克
 3590,id_nl_arty_towed_40_brief,数字差异,10-veld,105毫米野战炮
 3591,id_nl_arty_towed_40_full,数字差异,10-veld Bofors 105mm,博福斯105毫米野战炮
-3594,id_bel_arty_towed_40_brief,拉丁字母,155 L Mod. 1917,155L Mod.1917
-3595,id_bel_arty_towed_40_full,数字差异,Canon de 155 L Modele 1917,施耐德1917年式155毫米榴弹炮
+3594,id_bel_arty_towed_40_brief,拉丁字母,155 L Mod. 1917,155 L Mod.1917
+3595,id_bel_arty_towed_40_full,数字差异,Canon de 155 L Modele 1917,1917年式155毫米长身管火炮
 3607,id_card_fw_190a_desc,拉丁字母,Fw 190A aaa,Fw 190A aaa
 3708,id_ger_at_42_brief,拉丁字母,StuG IIIG,StuG IIIG
 3712,id_ger_bod_42_brief,行宽增长,German Bodenständige,德军固定守备部队
@@ -997,8 +997,8 @@ holding its breath.
 3771,id_ger_pzx_40_opt_full,行宽增长,Tauchpanzer III,三号潜水型坦克
 3772,id_ger_towed_arty_42_brief,拉丁字母,leFH 18,leFH 18
 3773,id_ger_towed_arty_42_full,拉丁字母/数字差异,10.5cm leFH 18,105毫米LeFH18榴弹炮
-3774,id_ger_towed_arty_42_opt_brief,拉丁字母,15cm NbW 41,15cm NbW 41
-3775,id_ger_towed_arty_42_opt_full,拉丁字母,15cm Nebelwerfer 41,15cm Nebelwerfer 41
+3774,id_ger_towed_arty_42_opt_brief,拉丁字母/数字差异,15cm NbW 41,150毫米41型NbW火箭炮
+3775,id_ger_towed_arty_42_opt_full,拉丁字母/数字差异,15cm Nebelwerfer 41,150毫米41型Nebelwerfer火箭炮
 3778,id_ger_vg_44_brief,行宽增长,German Volksgrenadier,德国国民掷弹兵
 3779,id_ger_asg_40_brief,拉丁字母,StuG IIIA,StuG IIIA
 3785,id_ger_recon_39_brief,拉丁字母,Sd.Kfz. 222,Sd.Kfz.222
@@ -1013,8 +1013,8 @@ holding its breath.
 3803,id_uk_armx_40_brief,拉丁字母,Vickers MkVIb,维克斯 Mk VIb
 3804,id_uk_armx_40_full,拉丁字母,Vickers MkVIb,维克斯 Mk VIb
 3841,id_hq_range_and_movement,行宽增长,Range and Movement,指挥范围与移动力
-3936,id_sov_towed_arty_42_brief,数字差异,122mm M1931/37,M1931/37式122毫米榴弹炮
-3937,id_sov_towed_arty_42_full,数字差异,122mm howitzer M1931/37 (A-19),M1931/37式122毫米榴弹炮（A-19型）
+3936,id_sov_towed_arty_42_brief,数字差异,122mm M1931/37,M1931/37式122毫米火炮
+3937,id_sov_towed_arty_42_full,数字差异,122mm howitzer M1931/37 (A-19),M1931/37式122毫米火炮（A-19型）
 3938,id_sov_towed_arty_42_opt_brief,数字差异,203mm M1931,M1931式203毫米榴弹炮
 3939,id_sov_towed_arty_42_opt_full,数字差异,203mm howitzer M1931 (B-4),B-4型M1931式203毫米榴弹炮
 3940,id_sov_towed_at_42_brief,数字差异,76mm gun M1942,M1942式76毫米野炮
@@ -1023,8 +1023,8 @@ holding its breath.
 3986,id_uk_armx_44_full,拉丁字母,"Cruiser, Mk.VIII, Cromwell",Mk.VIII“克伦威尔”巡洋坦克
 4019,id_uk_spec_42_brief,行宽增长,Royal Marines,皇家海军陆战队
 4020,id_uk_spec_42_full,行宽增长,Royal Marines,皇家海军陆战队
-4065,id_swiss_towed_arty_40_brief,拉丁字母,105mm Mod 36,105毫米Mod 36型榴弹炮
-4066,id_swiss_towed_arty_40_full,拉丁字母,105mm Mod 36,105毫米Mod 36型榴弹炮
+4065,id_swiss_towed_arty_40_brief,拉丁字母,105mm Mod 36,105毫米Mod 36型火炮
+4066,id_swiss_towed_arty_40_full,拉丁字母,105mm Mod 36,105毫米Mod 36型火炮
 4067,id_sws_towed_at_40_brief,拉丁字母,47mm Mod 31,47毫米Mod 31型反坦克炮
 4068,id_sws_towed_at_40_full,拉丁字母,47mm Mod 31,47毫米Mod 31型反坦克炮
 4102,id_fr_col_40_brief,行宽增长,French Colonial,法国殖民地部队
@@ -1284,6 +1284,7 @@ Allied forces hold just north of Rome waiting for better weather.
 6423,id_objective_name_brief_Secure_the_Don_I,行宽增长,Secure the Don I,确保顿河控制权 I
 6424,id_objective_name_brief_Secure_the_Don_II,行宽增长,Secure the Don II,确保顿河控制权 II
 6425,id_objective_name_brief_Secure_the_Don_III,行宽增长/拉丁字母,Secure the Don III,确保顿河控制权 III
+6474,id_objective_name_brief_Souk_el_Arba,行宽增长,Souk el Arba,苏克艾尔阿尔巴
 6720,id_objective_name_full_19th_Army_HQ,行宽增长,19th Army HQ,第19集团军司令部
 6735,id_objective_name_full_Cut_the_Contentin,行宽增长,Cut the Contentin,切断科唐坦半岛通道
 6737,id_objective_name_full_Defeat_SS__Totenkopf_,数字差异,Defeat SS ‘Totenkopf’,击败党卫军第3“骷髅”师
@@ -1585,6 +1586,7 @@ of the Allies. The writing was on the wall for Axis forces in Tunisia.
 7425,id_dispatch_s_hgm_c_barbarossa_p_base,数字差异,"Army Group Center, our largest formation in the East, is at your disposal. The Soviets have been foolish enough to deploy a great deal of their forces within the Bialystok bulge. The mobile forces of Panzer Groups 2 and 3 should converge behind this enemy concentration and then immediately drive east towards Minsk. Leave any pocketed enemies to your infantry. Under no circumstances should you waste your tanks in mop-up operations. Kick in the door, commander!",中央集团军群——我们部署于东部地区规模最大的编队——现在听候你调遣。愚蠢的苏联人将他们大量的兵力部署在了比亚韦斯托克突出部。第二和第三装甲集群的机动部队应当在敌方集结地的后方会合，然后立刻挥师东进，直捣明斯克。将任何被包围的敌人交给你的步兵来处理。绝对不要把你的坦克浪费在扫尾工作上。踹开他们的大门吧，指挥官！
 7438,id_dispatch_s_merkur_c_blitzkrieg_p_base,数字差异,"One final task remains before we look eastwards commander: the invasion of Crete. Due to the special circumstances of the operation, you will be commanding your forces at regimental and battalion level. Luftflotte IV insists that it has fully suppressed the island's defenders and that the airfields and surrounding drop zones are safe for landings. But… something feels off...",指挥官，在我们向东前还有最后一个任务：入侵克里特岛。由于这次行动情况特殊，你将指挥团和营级的部队。第4航空舰队坚称它已经彻底压制住了岛上的防御，可以在机场和周围的空降区安全着陆。但是……感觉有点不太对劲……
 7443,id_dispatch_s_overlord_c_west_p_base,数字差异,"""Soldiers, Sailors and Airmen of the Allied Expeditionary Force! You are about to embark upon the Great Crusade, towards which we have striven these many months. The eyes of the world are upon you. The hopes and prayers of liberty-loving people everywhere march with you.""- Dwight D. Eisenhower, June 6th 1944 (excerpt)  ",“盟军远征军的诸位士兵、海员以及飞行员！你们即将进行伟大的圣战，这也是我们这几个月以来奋斗的目标。全世界的人们都在注视着你们。所有热爱自由之人的希望和祈祷将与你们一同前进。”——德怀特·艾森豪威尔，1944年6月6日（节选）
+7444,id_dispatch_s_panzerschlacht_paris_c_blitzkrieg_p_base,拉丁字母,"Strike quickly towards Paris before the French can organize their defences, and continue on to the English Channel! Take care with the enemy forces assembling around Reims: the French Char and Somua tanks are better than anything we have. Use the Luftwaffe to paralyse any serious counterattacks in this sector.",在法军能够组织起防御前快速进攻巴黎，然后继续马不停蹄地向英吉利海峡进军！当心在兰斯周围集结起来的敌军：法国的Char坦克和索玛坦克比我们现有的任何装备都要优秀。使用德国空军瘫痪任何该区域内的猛烈反击。
 7456,id_dispatch_s_schelde_c_west_p_base,数字差异,Our bid to cross the Rhine has failed. With it went any chance for a quick end to the war. We must now look to our supplies before continuing offensive operations elsewhere. You captured Antwerp back in early September. But - inexcusably - the waterways leading into the port have not yet been cleared of German forces. On the contrary: The enemy has had plenty of time to dig in. ,我们渡过莱茵河的尝试失败了，迅速结束战争的机会也随之消失。继续在其他地方进攻前，我们必须解决补给问题。你早在9月初就占领了安特卫普，但通往港口的水道至今仍未肃清德军，这是不可原谅的。相反，敌人已有充足时间构筑防御阵地。 
 7464,id_dispatch_s_tunis_c_west_p_base,数字差异,"US II. Corps stands ready to attack towards Mateur.
 After a few days of reorganizing, British 1st Army will be ready to launch our main
@@ -1604,7 +1606,7 @@ of the eastern Dorsal range and then cut off the Axis line of retreat from Wadi
 Akarit. Be wary of overextending your forces though - at this stage in the desert
 war there is no need for unnecessary risks.
 ","我军正向突尼斯中部推进，准备会合。美国第2军
-和英国第1集团军将尝试强渡东多萨尔山脉的隘口，
+和英国第1集团军将尝试强行突破东多萨尔山脉的隘口，
 切断轴心国部队从瓦迪阿卡里特撤退的路线。
 注意不要过度延伸兵力；沙漠战争到了
 这个阶段，无需冒不必要的风险。
@@ -1626,12 +1628,11 @@ north of Leningrad - but no further.
 其司令部预备兵力池中的兵力点。准备就绪后，
 向列宁格勒以北的芬兰旧边界猛攻，但不要越过边界。
 "
-7505,id_scenario_situation_s_bryansk_c_barbarossa_p_base,数字差异,"To the south of Vyazma, the southern flank of ""Taifun"" prepares to strike at Bryansk. Panzer Group 2 faces a weak spot in the Soviet Line and Guderian eyes an opportunity for yet another ""mad dash"". But it remains to be seen whether the infantry can keep up, whether the weather will hold, and whether the Soviets have more reserves...",在维亚济马南侧，“台风”行动的南翼准备袭击布良斯克。摆在第二装甲集群面前的是苏军战线的一个薄弱点，而古德里安则看到了又一个“疯狂冲刺”的机会。但步兵能否跟上，天气是否会保持不变，苏军是否还有更多的后备军……这些都还有待观察。
 7507,id_scenario_situation_s_dnieper_crossings_c_barbarossa_p_base,数字差异,"By mid-August, Army Group South has reached the banks of the mighty lower Dnieper River. The Red Army, reeling from defeat at the Uman pocket, struggles to piece together a connected defence of the river line. In some places they offer ferocious resistance; in others, complete ineptitude. The Germans seek to take crossings on the hop, while reducing the last stubborn pockets of defenders on the river's west bank.",到8月中旬，南方集团军群已抵达第聂伯河下游。红军在乌曼包围圈遭受失败后元气大伤，正竭力建立连贯的沿河防线。有些地方抵抗猛烈，有些地方却毫无章法。德军试图趁敌立足未稳夺取渡口，同时清除西岸最后顽抗的被围守军。
+7510,id_scenario_situation_s_gates_of_moscow_c_barbarossa_p_base,数字差异,"For almost a month Operation ""Taifun"" floundered in the mud of the rasputitsa. But as the calendar neared mid-November the ground finally froze and the advance resumed. However, the Wehrmacht found itself at the end almost untenable supply lines. The roads and rails of Russia barely had the capacity to deliver enough food and ammunition - let alone winter clothing. The Soviets on the other hand, were falling back towards the center of their supply network while doing all they could to arm more of their millions of trained reservists.",“台风”行动在泥泞季节陷入困顿近一个月。直到11月中旬临近，地面终于冻结，攻势得以恢复。然而，德国国防军已处在几乎无法维持的漫长补给线末端。俄国道路和铁路勉强能够输送足够的食物与弹药，更遑论冬季衣物。与此同时，苏军正向其补给网络的中枢撤退，并竭力为数以百万计受过训练的预备役人员配备武器。
 7511,id_scenario_situation_s_hgs_c_barbarossa_p_base,数字差异,"The Red Army has chosen to concentrate its largest striking power south of the Pripet Marshes. On paper, Army Group South will face some 3,700 Soviet tanks. In practice, the Red Army lacks the capability to keep these forces maintained and coordinated in action. Still, the German armies in this sector face the toughest task in Operation Barbarossa.",红军选择了在平斯克沼泽南部集结起其规模最大的攻击力量。理论上，南方集团军群将面对约3700辆苏军坦克。而实际上，红军并没有足够的能力来维系这些部队或是协调它们的行动。不过话虽如此，这片地区的德军所面对的依然是巴巴罗萨计划中最艰巨的任务。
 7516,id_scenario_situation_s_munchen_c_barbarossa_p_base,数字差异,"During 1940 Romania was forced to cede vast areas of territory to the Soviet Union, Hungary and Bulgaria. This national humiliation lay the foundations for a right-wing overthrow of the Romanian monarchy. By the summer of 1941, Romania with its substantial oil fields, was a crucial member of the Axis. As Operation Barbarossa started the country did not immediately join the fray, but it was clear this was merely a matter of time. And on the 2nd of July, Romanian and German forces launched ""Operation München"" and crossed the border into Bessarabia.",1940年，罗马尼亚被迫向苏联、匈牙利和保加利亚割让大片领土。这一民族耻辱为右翼推翻罗马尼亚君主政体奠定了基础。到1941年夏，拥有大量油田的罗马尼亚已成为轴心国的重要成员。“巴巴罗萨”行动开始时，罗马尼亚没有立即参战，但显然只是时间问题。7月2日，罗德部队发起“慕尼黑”行动，越境进入比萨拉比亚。
 7524,id_scenario_situation_s_ukraine_c_barbarossa_p_base,数字差异,"Unlike the situation further north, the Russian defenders in the Ukraine have been battered but not broken. Panzer Group 1 has pierced the Soviet defences at Zhitomir, and are within sight of the spires of Kiev. The Germans face a decision: storm Kiev now, or swing the Panzers south to encircle the Russian Southwestern Front.",与更北部的战局不同，乌克兰的俄罗斯守军虽然遭到了连续猛攻，但并未溃败。第一装甲集群穿透了日托米尔的苏军防线，目之所及范围内已经能够望见基辅的塔尖了。德军需要做出一个抉择：是现在就猛攻基辅，还是让装甲部队赶往南方包围苏联西南方面军。
-7531,id_situation_c_west_p_base,数字差异,"After 3 dark years of countless disasters at the hands of the Axis powers, the fortunes of war seem to have turned. In North Africa, Commonwealth forces have advanced 2000 kilometers since the battles of El Alamein. Meanwhile green American troops have recovered from their ordeals at Kasserine Pass. And so, the long march to Berlin begins.",在轴心国的摧残下，我们经历了三年的黑暗和无尽的灾难。如今，战局似乎迎来了转机。在北非，自阿拉曼战役之后，联邦军已经行进了2000公里。同时，历经了凯赛林隘口之战的美军也已经恢复元气。前往柏林的长征就这样正式拉开帷幕。
 7540,id_situation_s_battle_of_the_bulge_c_west_p_base,数字差异,"December 16th 1944 dawned with a rude awakening for the Allies. Three German Armies struck the weakest point in the American lines. Hoping for a repeat of their success in 1940, the Germans deployed almost every armored formation still available to them. But heroic American delaying actions quickly blunted the advance. By Christmas morning, the Germans were losing the initiative.",1944年12月16日黎明，盟军遭遇了当头一击。三个德军集团军攻击美军防线最薄弱的地段。为重现1940年的成功，德军投入了几乎所有可用的装甲部队。但美军英勇的迟滞行动迅速挫伤了攻势。到圣诞节早晨，德军正在失去主动权。
 7544,id_situation_s_danzig_corridor_c_blitzkrieg_p_base,数字差异,"At 04:44 on the 1st of September 1939, the obsolete German battleship Schleswig-Holstein trained its guns on Polish positions in Westerplatte. One minute later it fired the opening shots of what would become the bloodiest war in human history. Outnumbered, outgunned and only partially mobilized, the Polish defenders brace as the Wehrmacht is unleashed upon them.",1939年9月1日4时44分，老旧的德国战列舰“石勒苏益格-荷尔斯泰因”号将炮口对准韦斯特普拉特的波军阵地。一分钟后，它打响了人类历史上最血腥战争的第一炮。波兰守军兵力和火力均处劣势，且仅完成部分动员，正准备迎击德国国防军。
 7549,id_situation_s_fall_rot_east_c_blitzkrieg_p_base,数字差异,"The astonishing success of Panzergruppe Kleist in May forever changed warfare, and established the supremacy of fully motorized armies. Utilizing this experience, the Wehrmacht continues to keep its panzer divisions concentrated in specialized commands. ""Panzergruppe Guderian"" is tasked with driving deep into the interior of France, surrounding the Maginot line and seizing enough territory to force France to capitulate.",克莱斯特装甲集群在5月取得的惊人成功永久改变了战争，确立了完全摩托化军队的优势。德国国防军吸取经验，继续将装甲师集中在专门的指挥机构下。“古德里安装甲集群”奉命深入法国腹地，包围马奇诺防线并占领足够领土，迫使法国投降。
@@ -1723,7 +1724,7 @@ arrival. On the 1st of July, the two bedraggled armies locked horns...
 ","英军在马特鲁港溃败后，隆美尔继续鞭策着他精疲力尽的部队。
 拦在他们面前的，是盟军于尼罗河三角洲前的最后一道防线。
 这些阵地从南边不可逾越的盖塔拉洼地，一直延伸到海岸上的一座小火车站：
-阿拉曼。隆美尔希望能仅凭士气来弥补其部队和后勤的堪忧状态。与此同时，
+阿拉曼。隆美尔希望能仅凭攻势的惯性来弥补其部队和后勤的堪忧状态。与此同时，
 英军挠破了脑袋，誓要赶在“沙漠之狐”抵达前部署好整条战线上的人员。
 7月1日，战斗在这两支凌乱不堪的军队间打响……
 "
@@ -1745,7 +1746,7 @@ size and for the first time had adequate fuel and ammunition for a sustained fig
 both sides were fully reconstituted. Rommel would strike first, hoping to exploit the desert 
 flank of the Gazala Line.
 ","1942年1月，在经历了许多个月的激战之后，双方都暂停了主要行动，
-以便休整自己的部队。同月，德国空军将第二航空队部署到了西西里岛，
+以便休整自己的部队。同月，德国空军将第2航空军部署到了西西里岛，
 很大程度上削弱了马耳他封锁轴心国补给车队的能力。
 隆美尔的部队规模继续扩大，并且首次拥有了数量足以应
 对持久战的燃料和弹药。到了5月，双方均已完全重组。
@@ -1765,6 +1766,15 @@ for your forces in North Africa.
 瓦莱塔港口设施受损，我们无法有效保障三个军同时进攻，
 因此意大利第5军已撤出战线。注意：
 此处购买的兵力点与北非部队使用同一个预备兵力池。
+"
+7645,id_dispatch_s_lichtschalter_c_fox_p_base,拉丁字母,"The Americans are numerous and well supplied, but they have no concept of modern warfare. Your 
+forces include some of our new Tiger tanks, as well as nebelwerfer rocket launchers. The Americans 
+will have no effective answer to either. Recapturing Algiers would be a severe setback to the Allied 
+cause, and will secure our position in North Africa indefinitely.
+","美军兵多且补给充足，但对现代战争一窍不通。
+你的部队装备了我们新式的虎式坦克和Nebelwerfer 火箭炮，
+美军对这两者都没有有效的应对手段。夺回阿尔及尔将
+使盟军事业遭受严重挫折，并长期确保我们在北非的地位。
 "
 7651,id_dispatch_s_sudan_c_fox_p_base,数字差异,"XX Corps is assembled in Port Sudan and ready to strike south in a two-pronged advance. The majority
 of your mobile units should thrust down the interior rail line towards Kassala, while the rest of 
@@ -1806,8 +1816,8 @@ the European mainland, and the Italian XX Corps from Suez, high command is confi
 the tide of battle. And you must do so before Tripoli falls, as this would spell disaster for our entire 
 African campaign. Your orders are simple: fend off the incoming Allied attacks and then throw them back 
 to the borders of Tunisia.
-","的黎波里塔尼亚的局势十分危急！不过重型增援即将
-从欧洲内陆赶来，意大利第20军也正从苏伊士朝这里进发，
+","的黎波里塔尼亚的局势十分危急！不过大批增援部队即将
+从欧洲大陆赶来，意大利第20军也正从苏伊士朝这里进发，
 最高统帅部相信你能够扭转战局。你必须赶在的黎波里陷落前实现此目标，
 否则我们的整个非洲战役都将陷入灾难。你的任务很简单：
 击退即将到来的盟军进攻，然后将他们赶回突尼斯边境。
@@ -1828,7 +1838,7 @@ the Vosges mountains, taking Alsace’s capital Strasbourg in late November. The
 with the beginning of German operations in Ardennes, opening a potential window for pushing the Allies 
 back in the region.
 ","1944年秋季期间，美军和法军部队逐步将德国国防军赶出了洛林和孚日山脉，
-并于11月底占领了阿尔萨斯首都斯特拉斯堡。
+并于11月底占领了阿尔萨斯首府斯特拉斯堡。
 德军于阿登地区展开行动后，他们的推进步伐才停了下来。
 这也让德军终于有机会再次逼退该地区的盟军。
 "
@@ -1836,7 +1846,7 @@ back in the region.
 Division close in on Lyon, with our new Swiss allies regrouping around Geneva. Time is short, however. Allied 
 forces are hastily preparing a large offensive in Italy and transferring reinforcements to Marseilles. Throw 
 your RSI forces into the main attack while the Heer reorganizes. Avanti!
-","C集团军群现已决定向尼斯和马赛发起进攻。第2、第9以及“莱尔”装甲师正逼近里昂，
+","C集团军群现已决定向尼斯和马赛发起进攻。第2、第9装甲师及装甲教导师正逼近里昂，
 而我们新加入的瑞士盟友则正于日内瓦一带集结。然而时间紧迫。
 盟军正匆忙准备在意大利发起一场大型攻势，并且在往马赛调派增援部队。
 在陆军重组期间，将你的意大利社会共和国（RSI）部队投入主攻。前进！
@@ -1845,10 +1855,10 @@ your RSI forces into the main attack while the Heer reorganizes. Avanti!
 at every opportunity. It is evident they are determined to retreat to Bordeaux and unite their forces. With the 
 Spanish movements across the border, the Allies have begun parachuting reinforcements north of Bayonne, 
 intensifying their efforts to eliminate the pockets around Atlantic ports. We must act quickly.
-","尽管盟军抓住一切机会百般阻挠，意大利社会共和国（RSI）和凯塞林的装甲后备军还是迅速向着图卢兹逼近。
+","尽管盟军抓住一切机会百般阻挠，意大利社会共和国（RSI）和凯塞林的装甲预备队还是迅速向着图卢兹逼近。
 显然，盟军已决心撤退到波尔多，并在那里集结他们的部队。
 随着西班牙军队跨越边境的行动，盟军已开始在贝永以北空降增援部队，
-加紧清除大西洋沿岸港口一带的口袋。我们必须迅速采取行动。
+加紧清除大西洋沿岸港口一带的被围部队。我们必须迅速采取行动。
 "
 7696,id_situation_s_torda_c_balaton_p_base,数字差异,"In late August 1944, Romania, a major German ally on the Eastern Front, was crushed along with the 6th 
 Army by an enormous Soviet offensive. The country then promptly switched sides, tearing a massive hole 
@@ -1961,8 +1971,8 @@ But, after a wild 450-kilometre march, with strong enemy resistance in Pomerania
 Breslau, the final strike had to be postponed. Until now.
 ","1月和2月维斯瓦河进攻战的巨大成功让红军和波兰军打进了德国本土，
 在屈斯特林占领并守住了一座桥头堡，那里距柏林不过70公里之遥。
-然而，经过了450公里的狂野行军，再加上在波美拉尼亚以及在波兹南
-和布雷斯劳的口袋遭遇了敌军猛烈的抵抗，最终的进攻不得不推迟。直到现在。
+然而，经过了450公里的迅猛推进，再加上在波美拉尼亚以及在波兹南
+和布雷斯劳的包围圈中遭遇了敌军猛烈的抵抗，最终的进攻不得不推迟。直到现在。
 "
 7747,id_situation_s_kurland_pocket_c_berlin_p_base,数字差异,"The relatively intact condition of Army Group North in 1944 and often difficult terrain spelled more trouble 
 for the Red Army in the Baltics than anywhere else. While most of Belarus was liberated between late June and 
@@ -1971,7 +1981,7 @@ ultimately leading to a stalemate in a pocket in Courland that tied up large for
 ","1944年的北方集团军群状态相对完好，同时还据守着险要的地形，
 这让红军在波罗的海沿岸地区遇到了比其他地方更多的麻烦。白俄罗斯的大部分地区在6月下旬
 到8月初就得到了解放，但同样的事情到了波罗的海沿岸地区却额外历经了四个月的进攻、
-反击和阵地战，最终导致双方的大量兵力都僵持在了库尔兰的一个口袋。
+反击和阵地战，最终导致双方的大量兵力都僵持在了库尔兰的包围圈。
 "
 7749,id_situation_s_tallinn_cesis_c_berlin_p_base,数字差异,"The operation to liberate Novgorod and lift the siege of Leningrad in January 1944, as well as a series of 
 smaller offensives made it possible for the Red Army to advance hundreds of kilometers and reach Estonia and 
@@ -1995,7 +2005,7 @@ pause, however, have presented a chance for the Red Army to break the stalemate 
 Front and Separate Coastal Army are ready to attack into the heart of the peninsula. Germans, ever so 
 confident of their defensive positions, are to be unpleasantly surprised by the following battle.
 ","1943年，轴心国部队在克里米亚被推进的红军切断了退路。到了1944年4月，
-乌克兰第4方面军和独立海岸集团军已做好了攻入半岛腹地的准备。
+乌克兰第4方面军和独立滨海集团军已做好了攻入半岛腹地的准备。
 德军向来对自己的防御阵地充满信心，不过接下来的战斗要让他们大吃一惊了。
 "
 7753,id_situation_s_carpathian_campaign_c_berlin_p_base,数字差异,"By the end of August, situation is dire for the Axis in the Carpathians. The 6th Army has virtually 
@@ -2014,7 +2024,7 @@ section of the front, exactly according to Stavka’s plan. It is mid-July, and 
 roll towards Lvov. Their final goal? Crossing the Vistula.
 ","巴格拉季昂行动之前，利沃夫-桑多梅日的战略进攻一度被德军视
 为苏军进攻的一个主要支点，而现在，它的目标是解放乌克兰西部并攻入波兰东部。
-随着中央集团军群的崩溃，德国国防军正从科涅夫战线的北段抽调后备军，
+随着中央集团军群的崩溃，德国国防军正从科涅夫战线的北段抽调预备队，
 而这正中了苏军最高统帅部的下怀。此时正是7月中旬，
 苏军坦克已做好了向利沃夫推进的准备。它们的最终目标？渡过维斯瓦河。
 "
@@ -2031,7 +2041,7 @@ Berlin sends its final big panzer reserve to Hungary, for what seems the last ma
 the war. Right as the Soviets are preparing to resume their advance towards Vienna.
 ","在苏军攻占布达佩斯，以及德军3次尝试解围失败后，
 斯洛伐克和匈牙利的战线稳定了一个月左右。到了3月，情况即将发生改变，
-因为柏林将最后一支大型装甲后备军派往了匈牙利，看样子是打算发动轴心国
+因为柏林将最后一批大规模装甲预备力量派往了匈牙利，看样子是打算发动轴心国
 在战争中发动的最后一场大规模进攻。而此时苏军正准备继续向维也纳推进。
 "
 7760,id_dispatch_s_epirus_offensive_c_desert_p_base,数字差异,"We have sent the Italian invaders reeling - now punish their hubris and launch a counteroffensive. 
@@ -2052,9 +2062,9 @@ from Italian-occupied Albania, was launched on Mussolini's orders with more wish
 actual preparation. Il Duce’s woefully inadequate forces were stopped cold by the tenacious Greek 
 defenders.  In just over a fortnight the offensive had floundered, and the Greek Army counterattacked.
 ","1940年10月28日，意大利毫无理由地对希腊宣战。
-墨索里尼发起了这场侵略，下令在意属阿尔巴尼亚集结兵力，可惜他空有野心，
+墨索里尼发起了这场侵略，从意属阿尔巴尼亚发起进攻，可惜他空有野心，
 准备却不足。坚强不屈的希腊守军迅速阻止了墨索里尼兵力不足的部队。
-意大利军在短短两周内就陷入了困境，而希腊军队发起了反攻。
+意大利军在短短两周多时间内就陷入了困境，而希腊军队发起了反攻。
 "
 7765,id_situation_s_battleaxe_c_desert_p_base,数字差异,"Due to the stubborn Australian defence of Tobruk, Rommel's first offensive in North Africa came to a 
 halt after taking Sollum. Axis supply lines simply could not sustain further advances without Tobruk's 
@@ -2078,7 +2088,7 @@ for a breakout near Wadi Akarit. This force should administer a coup-de-grace ag
 for Tunis, while your other forces pin down the enemy.
 ","你负责“催化剂”行动：彻底清除非洲大陆的轴心国部队。
 为此，“火炬”行动的盟军已归你指挥。英国第5军目前
-在北部陷于泥泞，增援正在途中。美军正向中部推进，
+在北部陷于泥泞，增援正在途中。美军正在中部推进，
 对抗重组中的德国非洲军。这些士兵经验不足，
 起初可能损失惨重，但美国第2军的预备兵力池里有大量新兵。
 最后，第8集团军已在瓦迪阿卡利特附近准备突破；
@@ -2104,7 +2114,7 @@ the line in its current condition.
 由于希腊的严峻局势，目前没有合适的部队能接替他们。
 更糟的是情报显示，在埃尔温·隆美尔的指挥下，
 意大利军已得到了德国部队的支持。考虑到他激进的指挥风格，
-你应该开始往梅契里和巴卡撤退。眼下你现在的部队是无法守住防线的。
+你应该开始往梅契里和巴卡撤退。你目前的部队是无法守住防线的。
 "
 7779,id_situation_s_disaster_in_cyrenaica_c_desert_p_base,数字差异,"With supply lines stretched beyond capacity and most formations in dire need of rest or replenishment, XIII 
 Corps halted its advance near Beda Fomm after destroying the Italian 10th Army. Plans to complete the conquest 
@@ -2113,10 +2123,10 @@ seemed imminent. A static ""Cyrenaica Command"" took over the defense of Cyrenai
 units were ill-equipped to handle the arrival of fresh German mechanized formations lead by General Erwin Rommel... 
 the same Rommel who dashed through France while in charge of the infamous ""Ghost Division"".
 ","由于补给线被拉到供应范围之外，大部分部队不是急需休息，就是需要补充装备，
-英国第13军在消灭了意大利第10军后还是停留在贝达佛姆附近。
-不过相比完成利比亚的任务，给希腊派去增援更为重要。英国第13军的老兵部队前往希腊后，
-取代代之的是虚弱的“昔兰尼加指挥部”和未经考验、零零散散的部队。
-这个指挥部缺乏精良装备，难以招架埃尔温·隆美尔将军率领的德国机械化新锐部队……
+英国第13军在消灭了意大利第10集团军后还是停留在贝达佛姆附近。
+鉴于德国可能即将干预希腊，盟军转而关注希腊并向其派遣增援，征服利比亚的计划搁置。
+由静态的“昔兰尼加指挥部”接管防务，其部队未经考验且十分分散。
+这些部队装备不足，难以招架埃尔温·隆美尔将军率领的德国机械化新锐部队……
 隆美尔在入侵法国时曾经负责指挥“幽灵师”，所到之处，人人闻风丧胆。
 "
 7782,id_dispatch_s_el_alamein_2_c_desert_p_base,数字差异,"Almost a year has passed since your last command. During this period Rommel managed to push our forces all 
@@ -2153,7 +2163,7 @@ troops (and civilians). Informed of the chaos within the enemy's ranks, General 
 reorganzed his forces for a swift pursuit. Furthermore, the timetable for the naval landings in British 
 Somaliland (Operation Appearance) was accelerated to coincide with this advance.
 ","到了1941年2月末，阿比西尼亚东南部和意属索马里兰的意大利军即
-将分崩离析。甚至内陆深处的意大利部队也面临逃兵和
+将分崩离析。甚至内陆深处的意大利部队也面临士兵逃亡和
 当地部队（以及平民）叛乱的问题。得知敌军内部的混乱状况后，
 坎宁安将军立即重组部队进行追击。此外，
 海军登陆英属索马里兰（出场行动）的时间也提前到与这次追击同时进行。
@@ -2163,11 +2173,11 @@ positions near Kassala. Defeats suffered by Italian forces in North Africa and G
 help in sight for these troops. To avoid disaster, the Duke of Aosta decided on a general withdrawal back 
 to the more defensible terrain in Abyssinia and Eritrea. This withdrawal would prove wise, as veteran 
 Commonwealth reinforcements began arriving from North Africa in January 1941.
-","到了1940年12月，在夏季攻入苏丹的意大利部队现在暴露
-在他们位于卡萨拉附近的阵地。意大利部队在北非和希腊吃了败仗，
+","到了1940年12月，在夏季攻入苏丹的意大利部队如今在卡萨拉附近的阵地
+失去了掩护。意大利部队在北非和希腊吃了败仗，
 这意味着他们没希望得到支援了。为了避免全军覆没，
 奥斯塔公爵决定所有部队撤退到阿比西尼亚和厄立特里亚境内更容易防守的地形。
-这次撤退是明智的，因为老兵联邦增援部队在1941年1月开始从北非赶来。
+这次撤退是明智的，因为英联邦的老兵增援部队在1941年1月开始从北非赶来。
 "
 7798,id_dispatch_s_pugilist_c_desert_p_base,数字差异,"Following their failed counterattack in February the Axis have dug in like ticks on the ""Mareth Line"". Now 
 the time has come to break this position. XXX Corps will tie down the Axis forces with a frontal assault while 
@@ -2175,10 +2185,10 @@ the New Zealand Corps launches an extreme flanking move south through ""Wilder's
 Group has scouted this location and insists it is the best place to breach the escarpment undetected. You 
 are to charge through the gap and envelop the Mareth Line. If you manage to also cross the Wadi Akarit, we 
 will be in open terrain and able to link up with forces from the Torch landings much sooner than expected.
-","在二月的反击失败后，轴心国就就像虱子一样黏在“马雷斯防线”上。
+","在二月的反击失败后，轴心国死守“马雷斯防线”上。
 现在是时候攻破这个阵地了。英国第30军会发起正面进攻来牵制轴心国部队，
 而新西兰军团会通过“怀尔德峡谷”朝南部全力侧翼推进。
-长距离沙漠群前来侦察过，他们坚称这里是秘密突破这座峭壁的最佳地点。
+远程沙漠侦察部队前来侦察过，他们坚称这里是秘密突破这座峭壁的最佳地点。
 你要穿过这个峡谷并包围马雷斯防线。如果你还能设法穿过瓦迪阿卡利特，
 我们就会来到开阔的地形，能尽早与火炬登陆行动的部队会合。
 "
@@ -2187,19 +2197,19 @@ Despite commitment of 20 of the new Tiger tanks, it failed miserably. Axis force
 wounds on the Mareth Line, awaiting an inevitable attack by 8th Army. In mid-March, that attack came as 
 Montgomery's forces launched Operation Pugilist: a frontal assault on the Axis positions, supported by a 
 wide flanking move. This was to be the last operation of the ""Desert War"" proper.
-","1943年2月23日，隆美尔对梅德宁附近的联邦军发动破坏性进攻。
+","1943年2月23日，隆美尔对梅德宁附近的英联邦军发动先制攻击。
 虽然投入了20辆新的虎式坦克，隆美尔还是遭遇完败。
-轴心国部队回到马雷斯防线恢复元气，等待第8军必然到来的进攻。
+轴心国部队回到马雷斯防线恢复元气，等待第8集团军必然到来的进攻。
 在三月中旬，蒙哥马利的部队发动拳击手行动——对轴心国阵地的正面攻击，
-同时有大量侧翼兵力支援。这是“沙漠战争”真正意义上的最终行动。
+同时以大范围侧翼迂回配合。这是“沙漠战争”真正意义上的最终行动。
 "
 7801,id_situation_s_tripoli_c_desert_p_base,数字差异,"With XXX Corps spearheading the pursuit alone since Alamein, it was intended that an additional corps be 
 brought forward to support it in its final drive on Tripoli. However, a Mediterranean storm wreaked havoc in 
 8th Army's rear, destroying desperately needed supplies in its supply ports. Because of this, Montgomery had 
 to scale back the planned offensive and take personal command of the troops on the coast, while XXX Corps 
-prepared to exploit the desert flank.","由于英国第30军在阿拉曼战役后先一步去追击敌人，
+prepared to exploit the desert flank.","由于英国第30军在阿拉曼战役后便一直独自领头追击敌人，
 上级本打算当它在的黎波里打响最后一战时派其他部队前去支援。不过，
-一场地中海风暴重创了第8军的后方，摧毁了它的补给港口中英军急
+一场地中海风暴重创了第8集团军的后方，摧毁了它的补给港口中英军急
 需的补给。遭此劫难，蒙哥马利不得不缩小计划好的攻势，
 亲自上阵指挥海岸的部队，而第30军则准备从沙漠侧翼进攻。"
 7810,id_situation_s_gallop_c_don_p_base,数字差异,"By late January 1943 the recent loss of hundreds of thousands of Axis troops left the Germans 
@@ -2218,11 +2228,11 @@ pocket stalled without success. The first attempt failed due to the Soviets unde
 Axis troops had been trapped within the pocket. The second attempt floundered because 2nd Guards Army was 
 diverted to help deal with ‘Wintergewitter’ - the German relief attempt. It is now mid-January and the 
 Soviets launch their third and final effort to crush Paulus’ 6th Army.
-","虽然苏军最高统帅部一直打算优先收紧斯大林格勒口袋，但前两次尝试都以失败告终。
-第一次失败是因为苏军低估了到底有多少轴心国部队被困在了这个口袋内。
-第二次失败则是因为第2近卫集团军被调去帮忙应对“冬季风暴”行动——即德军尝试替自己人解围的行动。
-现在到了1月中旬，苏军发动了他们第三次，
-同时也是最后一次粉碎保罗斯第6集团军的行动。
+","虽然苏军最高统帅部一直优先考虑肃清斯大林格勒包围圈，但前两次尝试都未能成功。
+第一次是因为苏军低估了包围圈内轴心国军队的兵力。
+第二次则是因为近卫第2集团军被调去应对德军解围行动“冬季风暴”。
+如今已是1月中旬，苏军发动第三次、
+也就是最后一次歼灭保卢斯第6集团军的攻势。
 "
 7818,id_situation_s_ostrogozhsk_rossosh_c_don_p_base,数字差异,"January 1943 saw the launch of additional Soviet offensives. In the upper reaches of the Don, the 
 Voronezh Front would conduct the Ostrogozhsk-Rossosh offensive. This was planned as a two-stage operation: 
@@ -2238,11 +2248,11 @@ section of the front has been nonetheless preparing to defend against a possible
 of last year’s Fall Blau. The beginning of July saw the enemy reveal its true 
 intentions, meaning that the South and Southwest Fronts now need to work hard to 
 relieve the German pressure at Kursk.
-","战线的南部分区尽管被认为不太可能成
-为德军夏季进攻的目标，还是做好了防御准备，
-以免重蹈去年蓝色行动的覆辙。7月初，
-敌人露出了真实的意图，这意味着南方面军和西南方面军现
-在需要努力减轻德军对库尔斯克施加的压力。
+","战线南段虽被认为不太可能成为德军夏季攻势的主要目标，
+仍已做好防御准备，
+以应对去年“蓝色”行动可能重演的情况。7月初，
+敌军暴露了真正意图，南方面军和西南方面军
+现在必须努力减轻库尔斯克承受的德军压力。
 "
 7831,id_situation_s_donbass43_c_kursk_p_base,数字差异,"Somewhat rushed and discovered by the enemy, the late-July Mius Offensive yielded 
 mixed results. Despite some gains around Saur-Mogila and significant losses inflicted 
@@ -2266,7 +2276,7 @@ initial positions, they may find the next attempt to be more challenging.
 在解放顿巴斯的进攻中意外迅速地取得了一系列胜利。
 托尔布欣的坦克和骑兵机械化集群粉碎了撤退德军依托
 该地区河流立足的每次尝试。但他们
-已深入最初阵地350公里，下一次尝试或许会更加困难。
+已从出发阵地向前推进350公里，下一次尝试或许会更加困难。
 "
 7835,id_situation_s_early_smolensk_c_kursk_p_base,数字差异,"The salient around Smolensk and the towns east of it remains a palpable threat to 
 Moscow even after the German retreat from Rzhev and Vyazma earlier this year. With 
@@ -2309,7 +2319,7 @@ directly order a revision of the Front’s plans. Orders are orders.
 ","沃罗涅日方面军（现乌克兰第1方面军）尽管自9月下旬
 就一直占据第聂伯河的左岸以及两个右岸的桥头堡，
 但一直束手束脚、进展甚微。究其原因，基辅
-以南布克林弯曲部桥头堡的地形实在不适合坦克作战，情况已糟糕到
+以南布克林河湾桥头堡的地形实在不适合坦克作战，情况已糟糕到
 需要苏军最高统帅部直接下令修改方面军作战计划的地步。命令就是命令。
 "
 7871,id_scenario_dispatch_s_rzhev_offensive_c_moscow_p_base,数字差异,"Kalinin and Western Fronts have been pushing the invaders back since early December.
@@ -2331,8 +2341,8 @@ advance through Voroshilovgrad is not advised.
 ","蓝色行动的第二阶段即将开始。第4装甲集团军应继续往南推进，
 并同时守住顿河。他们因在沃罗涅日附近作战而停滞不前，
 这会让他们在此次行动中耗尽兵力。与此同时，
-第1装甲集团军奉命向斯塔洛柏斯克进发，
-随后将尝试与第4装甲集团军会合来困住几支苏联军队。
+第1装甲集团军奉命向斯塔罗别尔斯克进发，
+随后将尝试与第4装甲集团军会合来包围数个苏军集团军。
 你应该调遣剩下的兵力稳步前行，肃清任何残余的红军部队，
 最后挺进罗斯托夫。请注意：不建议首先进军伏罗希洛夫格勒。
 "
@@ -2384,7 +2394,7 @@ defence.
 登陆部队只有少量突击驳船和缴获的渔船，
 因此必须依靠德国空军阻挡更强大的苏联黑海舰队。
 上岸后，德军计划
-在红军组织起有效防御前夺取诺沃罗西斯克和克拉斯诺达尔。
+在红军组织起有效防御前夺取新罗西斯克和克拉斯诺达尔。
 "
 7910,id_situation_s_caspian_shores_c_stalingrad_p_base,数字差异,"With the unexpectedly rapid success of the Kuban landings, the Germans shift
 Fourth Panzer Army to the Krasnodar area to spearhead the conquest of the
@@ -2419,7 +2429,7 @@ mountains all around.
 ","曼施坦因的第11集团军正沿黑海海岸肃清最
 后的苏联海军基地。一旦成功，
 苏联黑海舰队将不得不自沉，轴心国将打通
-从罗马尼亚和保加利亚一直通往诺沃罗西斯克
+从罗马尼亚和保加利亚一直通往新罗西斯克
 及巴统的海运航线。但地形极有利于守军：
 每座苏联港口都位于狭窄的海岸地带，周围高山环绕。
 "
@@ -2429,10 +2439,10 @@ surprise parachute attack, using the First Parachute Division (rebuilt after
 Crete) and an elite brigade headed by Gen. Ramcke. The Soviets scramble to defend
 Baku, while amassing a full Tank Army to counterattack the German northern flank.
 ","由于冬天即将到来，德国国防军马不停蹄地朝巴库前进。
-库尔特 斯徒登特将军制定了占领巴库油田且不破坏它的计划：
+库尔特·施图登特将军制定了占领巴库油田且不破坏它的计划：
 派第1伞兵师（在克里特岛战役后重组）和拉姆克
 将军率领的精英旅发动伞兵奇袭。苏军匆忙赶去守卫巴库，
-同时集结一支全坦克军队对抗德军北翼。
+同时集结一个坦克集团军对抗德军北翼。
 "
 7917,id_dispatch_s_baku_coup_c_stalingrad_p_base,数字差异,"Baku is within reach, but we need it captured intact. Student’s paratroopers
 can seize the refinery and town, but they will need quick relief by our panzers.
@@ -2441,11 +2451,11 @@ recon activity. This may presage some local counterattacks, but it’s surely
 nothing the Italians can’t handle. Keep your eye on the main prize! NOTE: you
 have until turn 4 to land your paratroopers at Baku.
 ","巴库近在咫尺，但我们得在不破坏它的情况下占领它。
-斯徒登特的伞兵可以占领炼油厂和镇子，
+施图登特的伞兵可以占领炼油厂和镇子，
 但他们得尽快得到我方装甲部队的支援。
-驻守在北肩的意大利第8集团军报告称苏军的侦察活动日渐频繁。
+防守北翼的意大利第8集团军报告称苏军的侦察活动日渐频繁。
 这可能预示当地会发起一些反击，不过意大利军队肯定可以轻松应对。
-要紧盯最重要的目标！注意：你最晚得在第4回合让伞兵降落到巴库。
+要紧盯最重要的目标！注意：你最迟须在第4回合将伞兵空降至巴库。
 "
 7918,id_situation_s_gewitterwolke_c_stalingrad_p_base,数字差异,"Despite their stunning success in the Caucasus, by November Axis supply lines
 are tenuous to non-existent, and vast stretches of the front are thinly held. As
@@ -2456,9 +2466,9 @@ to restore communications.
 ","尽管轴心国在高加索取得了骄人战果，
 但他们脆弱的补给线在11月就快崩溃了，
 而且大部分战线都只有少量兵力驻守。随着皑皑白雪覆盖战场，
-红军对顿河沿岸发起大规模进攻，将两支德军部队的部分士兵困
+红军对顿河沿岸发起大规模进攻，将德国两个军的部分部队困
 在此处，并切断罗斯托夫南部的主铁路线。
-德国国防军情急之下凑起一支临时部队去恢复通讯。
+德国国防军情急之下凑起一支临时部队去恢复交通线。
 "
 7921,id_dispatch_s_christmas_chir_c_stalingrad_p_base,数字差异,"The Second Hungarian and Third Romanian Armies are comparatively unscathed by
 the previous months’ fighting. Their attack will probably not get very far, and
@@ -2512,7 +2522,7 @@ has ordered emergency relief attacks to free the cut-off formations...
 ","1944年1月下旬，德军
 在科尔松-切尔卡瑟地区出现一个暴露的突出部。
 苏联指挥官看到了机会，迅速将大约6个德国师围进了以科尔松镇
-为中心的口袋。向被困部队供应补给的空运行动就此开始，
+为中心的包围圈。向被困部队供应补给的空运行动就此开始，
 曼施坦因也下令紧急展开解围进攻行动，解救被困部队……
 "
 7941,id_situation_s_zitadelle_south_c_zitadelle_p_base,数字差异,"The southern pincer of Zitadelle is the responsibility of the 4th Panzer Army
@@ -2521,12 +2531,12 @@ Germans, including the Großdeutschland division and II. SS Panzerkorps. Despite
 reconnaissance reporting ominously well-fortified Soviet lines, the attack must start without
 further delays. If the northern attack fails, all hope will rest on this armored
 spearhead.
-","堡垒行动的南侧钳口由第4装甲集团军和坎普夫集团军群组成。
-其中不乏德军当前可调动的部分最优秀的装甲编队，
+","“堡垒”行动南翼的夹击任务由第4装甲集团军和肯普夫战役集群承担。
+这两支部队拥有德军当前最优秀的一些装甲编队，
 包括大德意志师和党卫军第2装甲军。
-尽管空中侦察带回了不好的消息，称苏军战线戒备森严，
-但进攻已刻不容缓。如果北翼的进攻失败了，
-那么所有希望就只能寄托在这支装甲先头部队身上了。
+尽管空中侦察发现苏军防线严密筑垒，
+但进攻已经不能再拖延。若北翼攻势失败，
+所有希望就只能寄托在这一装甲先头部队身上。
 "
 7944,id_dispatch_s_napoli_c_zitadelle_p_base,数字差异,"The transfer of Hausser’s II. SS Panzerkorps to Italy has enabled Kesselring
 to plan a surprise counterattack against the Allies. Drive a wedge between the
@@ -3444,20 +3454,29 @@ advance of 5th Panzer Army.
 10378,id_unit_name_brief_101_dot__DIT,拉丁字母,101. DIT,101. DIT
 10476,id_unit_name_brief_10_dot__GA,行宽增长,10. GA,近卫第10集团军
 10632,id_unit_name_brief_11_dot__Gyalogdand_r,行宽增长,11. Gyalogdandár,匈牙利第11步兵旅
+10644,id_unit_name_brief_11_dot__NKVD,行宽增长,11. NKVD,内务人民委员部第11步兵师
+10715,id_unit_name_brief_126_dot__L_Mountain_Corps,行宽增长,126. L Mountain Corps,第126轻型山地步兵军
+10721,id_unit_name_brief_127_dot__L_Mountain_Corps,行宽增长,127. L Mountain Corps,第127轻型山地步兵军
 10742,id_unit_name_brief_12_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,12. Army (1),第12集团军（1）
 10743,id_unit_name_brief_12_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,12. Army (2),第12集团军（2）
 10744,id_unit_name_brief_12_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,12. Army (3),第12集团军（3）
 10745,id_unit_name_brief_12_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,12. Army (4),第12集团军（4）
 10746,id_unit_name_brief_12_dot__Army__lparenthesis_5_rparenthesis_,行宽增长,12. Army (5),第12集团军（5）
+10852,id_unit_name_brief_136_dot__z_dot_b_dot_V_dot_,行宽增长,136. z.b.V.,第136特遣部队
 10866,id_unit_name_brief_13_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,13. Army (1),第13集团军（1）
 10867,id_unit_name_brief_13_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,13. Army (2),第13集团军（2）
 10868,id_unit_name_brief_13_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,13. Army (3),第13集团军（3）
+11041,id_unit_name_brief_15_dot__Lett_dot__SS,行宽增长,15. Lett. SS,党卫军第15拉脱维亚武装掷弹兵师
+11042,id_unit_name_brief_15_dot__Lett_dot__SS__lparenthesis_Rst_rparenthesis_,行宽增长,15. Lett. SS (Rst),党卫军第15拉脱维亚武装掷弹兵师（残部）
 11149,id_unit_name_brief_16_dot__PDP,拉丁字母,16. PDP,16. PDP
 11288,id_unit_name_brief_18_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,18. Army (1),第18集团军（1）
 11289,id_unit_name_brief_18_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,18. Army (2),第18集团军（2）
 11290,id_unit_name_brief_18_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,18. Army (3),第18集团军（3）
+11379,id_unit_name_brief_19_dot__Lett_dot__SS,行宽增长,19. Lett. SS,党卫军第19拉脱维亚武装掷弹兵师
 11401,id_unit_name_brief_1__CC_dot_NN_dot___doublequote_23_Marzo_doublequote_,数字差异,"1ª CC.NN. ""23 Marzo""",第1“3月23日”黑衫师
+11427,id_unit_name_brief_1_dot__BG,行宽增长,1. BG,波兰第1山地旅
 11469,id_unit_name_brief_1_dot__DLINA,拉丁字母,1. DLINA,1. DLINA
+11482,id_unit_name_brief_1_dot__FJg,行宽增长,1. FJg,第1伞兵猎兵师
 11488,id_unit_name_brief_1_dot__Fjg_dot__Rgt_dot_,行宽增长,1. Fjg. Rgt.,第1空降猎兵团
 11491,id_unit_name_brief_1_dot__GA,行宽增长,1. GA,近卫第1集团军
 11492,id_unit_name_brief_1_dot__GA_Reserves,行宽增长,1. GA Reserves,近卫第1集团军预备队
@@ -3468,14 +3487,19 @@ advance of 5th Panzer Army.
 11510,id_unit_name_brief_1_dot__Gds_Army__lparenthesis_1_rparenthesis_,行宽增长,1. Gds Army (1),近卫第1集团军（1）
 11511,id_unit_name_brief_1_dot__Gds_Army__lparenthesis_2_rparenthesis_,行宽增长,1. Gds Army (2),近卫第1集团军（2）
 11512,id_unit_name_brief_1_dot__Gds_Army__lparenthesis_3_rparenthesis_,行宽增长,1. Gds Army (3),近卫第1集团军（3）
-11516,id_unit_name_brief_1_dot__Gebirgs_dot_,拉丁字母,1. Gebirgs.,第1Gebirgs.
-11557,id_unit_name_brief_1_dot__Komp_dot__I_dot__slash_FjR1,数字差异,1. Komp. I./FjR1,德国第1连第1营/第1空降猎兵团
+11520,id_unit_name_brief_1_dot__Grp_dot__Munte,行宽增长,1. Grp. Munte,罗马尼亚第1山地集群
+11556,id_unit_name_brief_1_dot__Kav_dot__Bde,行宽增长,1. Kav. Bde,匈牙利第1骑兵旅
+11557,id_unit_name_brief_1_dot__Komp_dot__I_dot__slash_FjR1,数字差异,1. Komp. I./FjR1,第1空降猎兵团第1营第1连
+11577,id_unit_name_brief_1_dot__MTN,行宽增长,1. MTN,匈牙利第1山地部队
 11579,id_unit_name_brief_1_dot__Marine_Rgt_dot_,行宽增长,1. Marine Rgt.,第1海军步兵团
-11588,id_unit_name_brief_1_dot__PL_Mtn,拉丁字母,1. PL Mtn,1. PL Mtn
+11588,id_unit_name_brief_1_dot__PL_Mtn,行宽增长,1. PL Mtn,波兰第1山地部队
 11589,id_unit_name_brief_1_dot__P____Pluk,行宽增长,1. Pěší Pluk,捷克斯洛伐克第1步兵团
-11652,id_unit_name_brief_1_plus_2_dot__Komp_dot__I_dot__slash_FjR1,数字差异,1+2. Komp. I./FjR1,德国1+2连第1营/第1空降猎兵团
+11652,id_unit_name_brief_1_plus_2_dot__Komp_dot__I_dot__slash_FjR1,数字差异,1+2. Komp. I./FjR1,第1空降猎兵团第1营第1、2连
+11653,id_unit_name_brief_1_plus__32_Army_Tank_Bde_dot_,行宽增长,1+ 32 Army Tank Bde.,第1、32陆军坦克旅
 11657,id_unit_name_brief_1_slash_109_dot__Regiment,数字差异,1/109. Regiment,第109步兵团第1营
+11658,id_unit_name_brief_1_slash_10__Regina_RF,行宽增长/数字差异,1/10ª Regina RF,“里贾纳”第10步兵团第1营
 11659,id_unit_name_brief_1_slash_110_dot__Regiment,数字差异,1/110. Regiment,第110步兵团第1营
+11661,id_unit_name_brief_1_slash_2nd_Punjab_Reg_dot_,数字差异,1/2nd Punjab Reg.,第2旁遮普团第1营
 11830,id_unit_name_brief_21_dot__Army_Reserves,行宽增长,21. Army Reserves,第21集团军预备队
 11831,id_unit_name_brief_21_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,21. Army (1),第21集团军（1）
 11832,id_unit_name_brief_21_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,21. Army (2),第21集团军（2）
@@ -3498,19 +3522,23 @@ advance of 5th Panzer Army.
 12354,id_unit_name_brief_290_dot__NKVD_Rifle_Reg_dot___lparenthesis_1_rparenthesis_,行宽增长,290. NKVD Rifle Reg. (1),内务人民委员部第290步兵团（1）
 12355,id_unit_name_brief_290_dot__NKVD_Rifle_Reg_dot___lparenthesis_2_rparenthesis_,行宽增长,290. NKVD Rifle Reg. (2),内务人民委员部第290步兵团（2）
 12425,id_unit_name_brief_2__CC_dot_NN_dot___doublequote_28_Ottobre_doublequote_,数字差异,"2ª CC.NN. ""28 Ottobre""",第2“10月28日”黑衫师
-12455,id_unit_name_brief_2_dot__DC__singlequote_EFTdF_singlequote_,拉丁字母,2. DC 'EFTdF',第2“EFTdF”装甲师
+12434,id_unit_name_brief_2_dot__BG,行宽增长,2. BG,波兰第2山地旅
+12455,id_unit_name_brief_2_dot__DC__singlequote_EFTdF_singlequote_,拉丁字母,2. DC 'EFTdF',第2“EFTdF”快速师
 12468,id_unit_name_brief_2_dot__DSP__lparenthesis_pol_rparenthesis_,拉丁字母,2. DSP (pol),2. DSP (pol)
+12476,id_unit_name_brief_2_dot__FFB,行宽增长,2. FFB,第2自由法国旅
 12484,id_unit_name_brief_2_dot__GA,行宽增长,2. GA,近卫第2集团军
+12494,id_unit_name_brief_2_dot__Grp_dot__Munte,行宽增长,2. Grp. Munte,罗马尼亚第2山地集群
+12513,id_unit_name_brief_2_dot__Kav_dot__Bde,行宽增长,2. Kav. Bde,匈牙利第2骑兵旅
 12522,id_unit_name_brief_2_dot__Marine_Rgt_dot_,行宽增长,2. Marine Rgt.,第2海军步兵团
 12523,id_unit_name_brief_2_dot__Metaxas,行宽增长,2. Metaxas,梅塔克萨斯防线（2）
-12531,id_unit_name_brief_2_dot__PL_Mtn,拉丁字母,2. PL Mtn,2. PL Mtn
+12531,id_unit_name_brief_2_dot__PL_Mtn,行宽增长,2. PL Mtn,波兰第2山地部队
 12532,id_unit_name_brief_2_dot__P____Pluk,行宽增长,2. Pěší Pluk,捷克斯洛伐克第2步兵团
 12571,id_unit_name_brief_2_slash_109_dot__Regiment,数字差异,2/109. Regiment,第109步兵团第2营
 12572,id_unit_name_brief_2_slash_110_dot__Regiment,数字差异,2/110. Regiment,第110步兵团第2营
 12573,id_unit_name_brief_2_slash_119_dot__Regiment,数字差异,2/119. Regiment,第119步兵团第2营
 12574,id_unit_name_brief_2_slash_120_dot__Regiment,数字差异,2/120. Regiment,第120步兵团第2营
-12575,id_unit_name_brief_2_slash_1_dot__ChA,数字差异,2/1. ChA,2/1.阿登空军师第1团
-13005,id_unit_name_brief_375_dot__ITB,拉丁字母,375. ITB,375. ITB
+12875,id_unit_name_brief_34_dot__SS_minus_Frw_minus_GrD__singlequote_LN_singlequote_,行宽增长,34. SS-Frw-GrD 'LN',党卫军第34志愿掷弹兵师（LN）
+13005,id_unit_name_brief_375_dot__ITB,行宽增长,375. ITB,第375独立坦克营
 13017,id_unit_name_brief_37_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,37. Army (1),第37集团军（1）
 13018,id_unit_name_brief_37_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,37. Army (2),第37集团军（2）
 13019,id_unit_name_brief_37_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,37. Army (3),第37集团军（3）
@@ -3521,20 +3549,25 @@ advance of 5th Panzer Army.
 13069,id_unit_name_brief_38_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,38. Army (3),第38集团军（3）
 13070,id_unit_name_brief_38_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,38. Army (4),第38集团军（4）
 13071,id_unit_name_brief_38_dot__Army__lparenthesis_5_rparenthesis_,行宽增长,38. Army (5),第38集团军（5）
-13165,id_unit_name_brief_3_dot__DC__singlequote_PADA_singlequote_,拉丁字母,3. DC 'PADA',第3“PADA”装甲师
+13088,id_unit_name_brief_38_dot__SS_minus_GrD__singlequote_N_singlequote_,行宽增长,38. SS-GrD 'N',党卫军第38掷弹兵师（N）
+13154,id_unit_name_brief_3_dot__BG,行宽增长,3. BG,波兰第3山地旅
+13165,id_unit_name_brief_3_dot__DC__singlequote_PADA_singlequote_,拉丁字母,3. DC 'PADA',第3“PADA”快速师
 13185,id_unit_name_brief_3_dot__FjD,行宽增长,3. FjD,第3空降猎兵师
 13186,id_unit_name_brief_3_dot__GA,行宽增长,3. GA,近卫第3集团军
-13218,id_unit_name_brief_3_dot__Komp_dot__I_dot__slash_FjR1,数字差异,3. Komp. I./FjR1,德国第3连第1营/第1空降猎兵团
+13218,id_unit_name_brief_3_dot__Komp_dot__I_dot__slash_FjR1,数字差异,3. Komp. I./FjR1,德国第1空降猎兵团第1营第3连
+13228,id_unit_name_brief_3_dot__Marine_Reg_dot_,行宽增长,3. Marine Reg.,第3海军步兵团
 13229,id_unit_name_brief_3_dot__Marine_Rgt_dot_,行宽增长,3. Marine Rgt.,第3海军步兵团
 13230,id_unit_name_brief_3_dot__Metaxas,行宽增长,3. Metaxas,梅塔克萨斯防线（3）
 13236,id_unit_name_brief_3_dot__P____Pluk,行宽增长,3. Pěší Pluk,捷克斯洛伐克第3步兵团
 13251,id_unit_name_brief_3_dot__RdM,拉丁字母,3. RdM,RdM第3军
+13264,id_unit_name_brief_3_dot__T_CC,行宽增长,3. T CC,第3“T”战斗指挥部
 13276,id_unit_name_brief_3_slash_109_dot__Regiment,数字差异,3/109. Regiment,第109步兵团第3营
 13277,id_unit_name_brief_3_slash_110_dot__Regiment,数字差异,3/110. Regiment,第110步兵团第3营
+13278,id_unit_name_brief_3_slash_15th_Punjab_Reg_dot_,数字差异,3/15th Punjab Reg.,第15旁遮普团第3营
 13279,id_unit_name_brief_3_slash_18_dot__Regiment,数字差异,3/18. Regiment,第18步兵团第3营
-13280,id_unit_name_brief_3_slash_1_dot__ChA,数字差异,3/1. ChA,3/1.阿登空军师第1团
 13281,id_unit_name_brief_3_slash_395_dot__Regiment,数字差异,3/395. Regiment,第395步兵团第3营
 13282,id_unit_name_brief_3_slash_39_dot__Regiment,数字差异,3/39. Regiment,第39团第3营
+13308,id_unit_name_brief_406_dot__z_dot_b_dot_V_dot_,行宽增长,406. z.b.V.,第406特遣部队
 13317,id_unit_name_brief_40_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,40. Army (1),第40集团军（1）
 13318,id_unit_name_brief_40_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,40. Army (2),第40集团军（2）
 13319,id_unit_name_brief_40_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,40. Army (3),第40集团军（3）
@@ -3545,7 +3578,8 @@ advance of 5th Panzer Army.
 13405,id_unit_name_brief_44_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,44. Army (2),第44集团军（2）
 13406,id_unit_name_brief_44_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,44. Army (3),第44集团军（3）
 13407,id_unit_name_brief_44_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,44. Army (4),第44集团军（4）
-13417,id_unit_name_brief_44_dot__ID__singlequote_HuD_singlequote_,拉丁字母,44. ID 'HuD',第44HuD步兵师
+13415,id_unit_name_brief_44_dot__ID__doublequote_HuD_doublequote_,拉丁字母,"44. ID ""HuD""",第44“HuD”步兵师
+13417,id_unit_name_brief_44_dot__ID__singlequote_HuD_singlequote_,拉丁字母,44. ID 'HuD',第44“HuD”步兵师
 13462,id_unit_name_brief_46_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,46. Army (1),第46集团军（1）
 13463,id_unit_name_brief_46_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,46. Army (2),第46集团军（2）
 13464,id_unit_name_brief_46_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,46. Army (3),第46集团军（3）
@@ -3555,10 +3589,9 @@ advance of 5th Panzer Army.
 13488,id_unit_name_brief_47_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,47. Army (4),第47集团军（4）
 13547,id_unit_name_brief_4__CC_dot_NN_dot___doublequote_3_Gennaio_doublequote_,数字差异,"4ª CC.NN. ""3 Gennaio""",第4“1月3日”黑衫师
 13580,id_unit_name_brief_4_dot__GA,行宽增长,4. GA,近卫第4集团军
-13612,id_unit_name_brief_4_dot__Komp_dot__I_dot__slash_FjR1,数字差异,4. Komp. I./FjR1,德国第4连第1营/第1空降猎兵团
+13612,id_unit_name_brief_4_dot__Komp_dot__I_dot__slash_FjR1,数字差异,4. Komp. I./FjR1,德国第1空降猎兵团第1营第4连
 13619,id_unit_name_brief_4_dot__Metaxas,行宽增长,4. Metaxas,梅塔克萨斯防线（4）
 13624,id_unit_name_brief_4_dot__P____Pluk,行宽增长,4. Pěší Pluk,捷克斯洛伐克第4步兵团
-13640,id_unit_name_brief_4_dot__SS_minus_Pzgr__singlequote_POL_singlequote_,拉丁字母,4. SS-Pzgr 'POL',党卫队第4“POL”装甲掷弹兵师
 13706,id_unit_name_brief_51_dot__Army_Reserves,行宽增长,51. Army Reserves,第51集团军预备队
 13707,id_unit_name_brief_51_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,51. Army (1),第51集团军（1）
 13708,id_unit_name_brief_51_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,51. Army (2),第51集团军（2）
@@ -3583,6 +3616,7 @@ advance of 5th Panzer Army.
 13921,id_unit_name_brief_5_dot__FjD,行宽增长,5. FjD,第5空降猎兵师
 13922,id_unit_name_brief_5_dot__GA,行宽增长,5. GA,近卫第5集团军
 13969,id_unit_name_brief_5_dot__P____Pluk,行宽增长,5. Pěší Pluk,捷克斯洛伐克第5步兵团
+13996,id_unit_name_brief_5e_DBIM,行宽增长,5e DBIM,第5山地步兵半旅
 14007,id_unit_name_brief_60_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,60. Army (1),第60集团军（1）
 14008,id_unit_name_brief_60_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,60. Army (2),第60集团军（2）
 14009,id_unit_name_brief_60_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,60. Army (3),第60集团军（3）
@@ -3618,17 +3652,20 @@ advance of 5th Panzer Army.
 14172,id_unit_name_brief_6_dot__Army__lparenthesis_5_rparenthesis_,行宽增长,6. Army (5),第6集团军（5）
 14191,id_unit_name_brief_6_dot__FjD,行宽增长,6. FjD,第6空降猎兵师
 14192,id_unit_name_brief_6_dot__GA,行宽增长,6. GA,近卫第6集团军
-14205,id_unit_name_brief_6_dot__Gebirgs_dot_,拉丁字母,6. Gebirgs.,第6Gebirgs.
+14227,id_unit_name_brief_6_dot__Leg_dot__Etrangere,行宽增长,6. Leg. Etrangere,法国外籍军团第6部队
 14230,id_unit_name_brief_6_dot__Metaxas,行宽增长,6. Metaxas,梅塔克萨斯防线（6）
 14234,id_unit_name_brief_6_dot__P____Pluk,行宽增长,6. Pěší Pluk,捷克斯洛伐克第6步兵团
+14420,id_unit_name_brief_7__CC_dot_NN_dot___singlequote_F_dot__Battisti_singlequote_,行宽增长,7ª CC.NN. 'F. Battisti',第7“F. 巴蒂斯蒂”黑衫军部队
 14449,id_unit_name_brief_7_dot__GA,行宽增长,7. GA,近卫第7集团军
 14457,id_unit_name_brief_7_dot__Gds_Army__lparenthesis_1_rparenthesis_,行宽增长,7. Gds Army (1),近卫第7集团军（1）
 14458,id_unit_name_brief_7_dot__Gds_Army__lparenthesis_2_rparenthesis_,行宽增长,7. Gds Army (2),近卫第7集团军（2）
 14459,id_unit_name_brief_7_dot__Gds_Army__lparenthesis_3_rparenthesis_,行宽增长,7. Gds Army (3),近卫第7集团军（3）
 14482,id_unit_name_brief_7_dot__Metaxas,行宽增长,7. Metaxas,梅塔克萨斯防线（7）
+14574,id_unit_name_brief_83_dot__Naval_Br,行宽增长,83. Naval Br,第83海军步兵旅
 14640,id_unit_name_brief_8_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,8. Army (1),第8集团军（1）
 14641,id_unit_name_brief_8_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,8. Army (2),第8集团军（2）
 14661,id_unit_name_brief_8_dot__GA,行宽增长,8. GA,近卫第8集团军
+14714,id_unit_name_brief_8th_Durham_Light,行宽增长,8th Durham Light,第8达拉谟轻步兵部队
 14806,id_unit_name_brief_9_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,9. Army (1),第9集团军（1）
 14807,id_unit_name_brief_9_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,9. Army (2),第9集团军（2）
 14808,id_unit_name_brief_9_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,9. Army (3),第9集团军（3）
@@ -3636,11 +3673,6 @@ advance of 5th Panzer Army.
 14827,id_unit_name_brief_9_dot__GA,行宽增长,9. GA,近卫第9集团军
 14852,id_unit_name_brief_9_dot__Metaxas,行宽增长,9. Metaxas,梅塔克萨斯防线（9）
 14892,id_unit_name_brief_AHSP,拉丁字母,AHSP,AHSP
-14896,id_unit_name_brief_Abs_dot__Benigni,拉丁字母,Abs. Benigni,Abs. Benigni
-14898,id_unit_name_brief_Abs_dot__Nord,拉丁字母,Abs. Nord,Abs. Nord
-14899,id_unit_name_brief_Abs_dot__Tunis,拉丁字母,Abs. Tunis,Abs. Tunis
-14900,id_unit_name_brief_Abs_dot___singlequote_Bizerte_singlequote_,拉丁字母,Abs. 'Bizerte',Abs. 'Bizerte'
-14901,id_unit_name_brief_Abs_dot___singlequote_Tunis_singlequote_,拉丁字母,Abs. 'Tunis',Abs. 'Tunis'
 14903,id_unit_name_brief_Abyssinian_irregulars_I,数字差异,Abyssinian irregulars I,阿比西尼亚第1非正规军
 14904,id_unit_name_brief_Abyssinian_irregulars_II,数字差异,Abyssinian irregulars II,阿比西尼亚第2非正规军
 14925,id_unit_name_brief_Aufk_dot_Abt_dot__580__lparenthesis__plus__rparenthesis_,行宽增长,Aufk.Abt. 580 (+),第580侦察营（加强）
@@ -3657,10 +3689,7 @@ advance of 5th Panzer Army.
 15047,id_unit_name_brief_Cairo_Garrison_III,拉丁字母,Cairo Garrison III,开罗驻军III
 15052,id_unit_name_brief_Canal_Troops_III,拉丁字母,Canal Troops III,运河部队III
 15063,id_unit_name_brief_Centauro__lparenthesis_parts_rparenthesis_,行宽增长,Centauro (parts),半人马（部分兵力）
-15070,id_unit_name_brief_Coastal_Army_I,数字差异,Coastal Army I,第1海岸集团军
-15071,id_unit_name_brief_Coastal_Army_II,数字差异,Coastal Army II,第2海岸集团军
-15072,id_unit_name_brief_Coastal_Army_III,数字差异,Coastal Army III,第3海岸集团军
-15073,id_unit_name_brief_Coastal_Army_IV,数字差异,Coastal Army IV,第4海岸集团军
+15072,id_unit_name_brief_Coastal_Army_III,拉丁字母,Coastal Army III,滨海集团军III
 15077,id_unit_name_brief_Corpul_II_dot_,数字差异,Corpul II.,罗马尼亚第2军
 15078,id_unit_name_brief_Corpul_IV_dot_,数字差异,Corpul IV.,罗马尼亚第4军
 15079,id_unit_name_brief_Corpul_VII_dot_,数字差异,Corpul VII.,罗马尼亚第7军
@@ -3669,9 +3698,9 @@ advance of 5th Panzer Army.
 15156,id_unit_name_brief_Divizia_1,行宽增长,Divizia 1,罗马尼亚第1师
 15157,id_unit_name_brief_Divizia_10,行宽增长,Divizia 10,罗马尼亚第10师
 15295,id_unit_name_brief_Escarpment_Force_II,数字差异,Escarpment Force II,陡崖第2部队
-15316,id_unit_name_brief_FGr_Bde,拉丁字母,FGr Bde,FGr Bde
 15321,id_unit_name_brief_FJ_minus_Btl_dot__3,数字差异,III./FJR. 5,第5伞兵团第3营
 15322,id_unit_name_brief_FJ_minus_Pionier_minus_Btl_dot__11,数字差异,"F-Pionier-Btl.,  XI. Fk",第11航空军伞兵工兵营
+15323,id_unit_name_brief_FJ_minus_PzGr_2_HG,行宽增长,FJ-PzGr 2 HG,第2“赫尔曼·戈林”伞兵装甲掷弹兵部队
 15331,id_unit_name_brief_FPB,拉丁字母,FPB,FPB
 15356,id_unit_name_brief_FR_XIX_Corps,数字差异,FR XIX Corps,法国第19军
 15360,id_unit_name_brief_FWS,拉丁字母,FWS,FWS
@@ -3679,10 +3708,12 @@ advance of 5th Panzer Army.
 15443,id_unit_name_brief_GJR_dot__138,行宽增长,GJR. 138,第138山地猎兵团
 15467,id_unit_name_brief_GjR_100,行宽增长,GjR 100,第100山地猎兵团
 15468,id_unit_name_brief_GjR_85,行宽增长,GjR 85,第85山地猎兵团
+15484,id_unit_name_brief_Gr_dot__B_ttcher,行宽增长,Gr. Böttcher,伯特歇尔战斗群
 15644,id_unit_name_brief_HG_Bedford,行宽增长,HG Bedford,贝德福德本土防卫队
 15645,id_unit_name_brief_HG_Birmingham,行宽增长,HG Birmingham,伯明翰本土防卫队
 15646,id_unit_name_brief_HG_Boston,行宽增长,HG Boston,波士顿本土防卫队
 15647,id_unit_name_brief_HG_Cambridge,行宽增长,HG Cambridge,剑桥本土防卫队
+15648,id_unit_name_brief_HG_Cardiff,行宽增长,HG Cardiff,加的夫本土防卫队
 15649,id_unit_name_brief_HG_Cheltenham,行宽增长,HG Cheltenham,切尔滕纳姆本土防卫队
 15650,id_unit_name_brief_HG_Coventry,行宽增长,HG Coventry,考文垂本土防卫队
 15651,id_unit_name_brief_HG_Derby,行宽增长,HG Derby,德比本土防卫队
@@ -3690,24 +3721,26 @@ advance of 5th Panzer Army.
 15654,id_unit_name_brief_HG_Great_Yarmouth,行宽增长,HG Great Yarmouth,大雅茅斯本土防卫队
 15655,id_unit_name_brief_HG_Grimsby,行宽增长,HG Grimsby,格里姆比本土防卫队
 15656,id_unit_name_brief_HG_Hull,行宽增长,HG Hull,赫尔本土防卫队
+15657,id_unit_name_brief_HG_Leeds,行宽增长,HG Leeds,利兹本土防卫队
 15658,id_unit_name_brief_HG_Leicester,行宽增长,HG Leicester,莱斯特本土防卫队
 15659,id_unit_name_brief_HG_Lincoln,行宽增长,HG Lincoln,林肯本土防卫队
 15660,id_unit_name_brief_HG_Liverpool,行宽增长,HG Liverpool,利物浦本土防卫队
-15663,id_unit_name_brief_HG_London_III,拉丁字母,HG London III,伦敦国土警卫队III
+15663,id_unit_name_brief_HG_London_III,拉丁字母,HG London III,伦敦本土防卫队III
 15667,id_unit_name_brief_HG_Lowestoft,行宽增长,HG Lowestoft,洛斯托夫特本土防卫队
 15668,id_unit_name_brief_HG_Luton,行宽增长,HG Luton,卢顿本土防卫队
 15669,id_unit_name_brief_HG_Manchester,行宽增长,HG Manchester,曼彻斯特本土防卫队
 15670,id_unit_name_brief_HG_Northampton,行宽增长,HG Northampton,北安普敦本土防卫队
+15671,id_unit_name_brief_HG_Norwich,行宽增长,HG Norwich,诺里奇本土防卫队
 15672,id_unit_name_brief_HG_Nottingham,行宽增长,HG Nottingham,诺丁汉本土防卫队
 15673,id_unit_name_brief_HG_Oxford,行宽增长,HG Oxford,牛津本土防卫队
 15674,id_unit_name_brief_HG_Plymouth,行宽增长,HG Plymouth,普利茅斯本土防卫队
 15675,id_unit_name_brief_HG_Sheffield,行宽增长,HG Sheffield,谢菲尔德本土防卫队
+15676,id_unit_name_brief_HG_Swansea,行宽增长,HG Swansea,斯旺西本土防卫队
 15677,id_unit_name_brief_HG_Worcester,行宽增长,HG Worcester,伍斯特本土防卫队
-15678,id_unit_name_brief_HMK_Garde,拉丁字母,HMK Garde,HMK加尔德
 15683,id_unit_name_brief_Heerestruppen_Btl_dot__1,行宽增长,Heerestruppen Btl. 1,陆军直属第1营
 15684,id_unit_name_brief_Heerestruppen_Btl_dot__2,行宽增长,Heerestruppen Btl. 2,陆军直属第2营
-15708,id_unit_name_brief_ID_dot___singlequote_FvS_singlequote_,拉丁字母,ID. 'FvS',FvS步兵师
-15710,id_unit_name_brief_ID_dot___singlequote_UvH_singlequote_,拉丁字母,ID. 'UvH',UvH步兵师
+15708,id_unit_name_brief_ID_dot___singlequote_FvS_singlequote_,行宽增长,ID. 'FvS',“费迪南德·冯·席尔”步兵师
+15710,id_unit_name_brief_ID_dot___singlequote_UvH_singlequote_,行宽增长,ID. 'UvH',“乌尔里希·冯·胡腾”步兵师
 15711,id_unit_name_brief_III___,数字差异,III ΜΠ,希腊第3步兵师
 15712,id_unit_name_brief_III_dot__Brigata_coloniale,数字差异,III. Brigata coloniale,第3殖民地旅
 15713,id_unit_name_brief_III_dot__MP,数字差异,III. MP,希腊第3步兵师
@@ -3720,17 +3753,18 @@ advance of 5th Panzer Army.
 15720,id_unit_name_brief_II___,数字差异,II ΜΠ,希腊第2步兵师
 15721,id_unit_name_brief_II_dot__Brig_dot__cav_dot__coloniale,数字差异,II. Brig. cav. coloniale,第2殖民地骑兵旅
 15722,id_unit_name_brief_II_dot__Brigata_coloniale,数字差异,II. Brigata coloniale,第2殖民地旅
-15724,id_unit_name_brief_II_dot__KR_Mitte,数字差异,II. KR Mitte,第2中央骑兵团
+15723,id_unit_name_brief_II_dot__FK,数字差异,II. FK,第2伞兵军
+15724,id_unit_name_brief_II_dot__KR_Mitte,行宽增长/数字差异,II. KR Mitte,中央骑兵团第2部队
 15725,id_unit_name_brief_II_dot__MP,数字差异,II. MP,希腊第2步兵师
 15726,id_unit_name_brief_II_dot__SS_minus_PzK,数字差异,II. SS-PzK,党卫军第2装甲军
 15727,id_unit_name_brief_II_dot__slash_FjR2,数字差异,II./FjR2,第2伞兵团第2营
 15728,id_unit_name_brief_II_dot__slash_FjR_1,数字差异,II./FjR 1,第1伞兵团第2营
 15729,id_unit_name_brief_II_dot__slash_FjR_3,数字差异,II./FjR 3,第3伞兵团第2营
 15730,id_unit_name_brief_II_dot__slash_LLStR,行宽增长/数字差异,II./LLStR,空降突击团第2营
-15731,id_unit_name_brief_II_slash_42_Inf_Bat_dot_,数字差异,II/42 Inf Bat.,第42团2营
-15732,id_unit_name_brief_II_slash_72_Inf_Bat_dot_,数字差异,II/72 Inf Bat.,第72团2营
+15731,id_unit_name_brief_II_slash_42_Inf_Bat_dot_,行宽增长/数字差异,II/42 Inf Bat.,第42步兵团第2营
+15732,id_unit_name_brief_II_slash_72_Inf_Bat_dot_,行宽增长/数字差异,II/72 Inf Bat.,第72步兵团第2营
 15733,id_unit_name_brief_II_slash_IR_16,数字差异,II/IR 16,第16步兵团2营
-15734,id_unit_name_brief_II_slash_IR_65__doublequote_Luftlande_doublequote_,数字差异,"II/IR 65 ""Luftlande""",第65步兵团第2营（空降）
+15734,id_unit_name_brief_II_slash_IR_65__doublequote_Luftlande_doublequote_,数字差异,"II/IR 65 ""Luftlande""",第65步兵团第2营（机降）
 15740,id_unit_name_brief_IR_dot__102_slash_24,数字差异,IR. 102/24,第24师第102步兵团
 15741,id_unit_name_brief_IR_dot__105_slash_72,数字差异,IR. 105/72,第72师第105步兵团
 15742,id_unit_name_brief_IR_dot__121_slash_50,数字差异,IR. 121/50,第50师第121步兵团
@@ -3779,10 +3813,12 @@ advance of 5th Panzer Army.
 15805,id_unit_name_brief_I_slash_KJA__doublequote_Brandenburg_doublequote_,数字差异,"I/KJA ""Brandenburg""",空降猎兵团“勃兰登堡”1营
 15815,id_unit_name_brief_Italian_Elements,行宽增长,Italian Elements,意大利部队的一部
 15878,id_unit_name_brief_KG_XXXX_PzK,数字差异,KG XXXX PzK,第40装甲军战斗群
+15971,id_unit_name_brief_Kpf_dot__Kdt_dot__Tarnopol,行宽增长,Kpf. Kdt. Tarnopol,塔诺波尔战斗指挥部
+15972,id_unit_name_brief_Kpf_dot__minus_Kdt_dot___singlequote_Mitte_singlequote_,行宽增长,Kpf.-Kdt. 'Mitte',中央战斗指挥部
+15973,id_unit_name_brief_Kpf_dot__minus_Kdt_dot___singlequote_S_d_singlequote_,行宽增长,Kpf.-Kdt. 'Süd',南部战斗指挥部
 15977,id_unit_name_brief_Kresowa_BK,行宽增长,Kresowa BK,克雷索瓦骑兵旅
 15978,id_unit_name_brief_LI_dot__AK,数字差异,LI. AK,第51军
 15981,id_unit_name_brief_LOW,拉丁字母,LOW,LOW
-15984,id_unit_name_brief_LSSAH,数字差异,LSSAH,武装党卫队第1师“阿道夫·希特勒警卫旗队”
 15986,id_unit_name_brief_LVIII_dot__PzK,数字差异,LVIII. PzK,第58装甲军
 15991,id_unit_name_brief_LXXIV_dot__AK,数字差异,LXXIV. AK,第74军
 15992,id_unit_name_brief_LXXV_dot__Btl_coloniale,数字差异,LXXV. Btl coloniale,第75殖民地营
@@ -3791,7 +3827,8 @@ advance of 5th Panzer Army.
 15995,id_unit_name_brief_LXXXVI_dot__AK,数字差异,LXXXVI. AK,第86军
 15996,id_unit_name_brief_LXX_dot__Brigata_coloniale,数字差异,LXX. Brigata coloniale,第70殖民地旅
 15997,id_unit_name_brief_L_Brig_dot__Speciale,数字差异,L Brig. Speciale,第50特种旅
-16000,id_unit_name_brief_L_dot__Brigata__singlequote_Imperiali_singlequote_,数字差异,L. Brigata 'Imperiali',第50“帝国旅”
+16000,id_unit_name_brief_L_dot__Brigata__singlequote_Imperiali_singlequote_,数字差异,L. Brigata 'Imperiali',第50“帝国”旅
+16009,id_unit_name_brief_Lettische_SS_minus_FB,行宽增长,Lettische SS-FB,拉脱维亚党卫军志愿旅
 16020,id_unit_name_brief_Maltese_Irregulars_III,拉丁字母,Maltese Irregulars III,马耳他非正规军III
 16030,id_unit_name_brief_Mazowiecka_BK,行宽增长,Mazowiecka BK,马佐夫舍骑兵旅
 16031,id_unit_name_brief_Merdjayoun_Sector_I,数字差异,Merdjayoun Sector I,迈尔季欧云第1分区
@@ -3800,6 +3837,9 @@ advance of 5th Panzer Army.
 16034,id_unit_name_brief_Merille_tribes_III,数字差异,Merille tribes III,梅里尔第3部落
 16036,id_unit_name_brief_Metsavennad_KN,数字差异,Metsavennad KN,森林兄弟（2）
 16059,id_unit_name_brief_Nowogr_dzka_BK,行宽增长,Nowogródzka BK,新格鲁代克骑兵旅
+16061,id_unit_name_brief_OW_Ko_cierzyna,行宽增长,OW Kościerzyna,科希切日纳OW部队
+16079,id_unit_name_brief_Ost_dot__595,行宽增长,Ost. 595,第595东部部队
+16094,id_unit_name_brief_Panzer_minus_Reg_dot__HG,行宽增长,Panzer-Reg. HG,“赫尔曼·戈林”装甲团
 16097,id_unit_name_brief_Partisans_I,数字差异,Partisans I,第1游击队
 16098,id_unit_name_brief_Partisans_II,数字差异,Partisans II,第2游击队
 16099,id_unit_name_brief_Partisans_III,数字差异,Partisans III,第3游击队
@@ -3815,13 +3855,14 @@ advance of 5th Panzer Army.
 16125,id_unit_name_brief_Pomorze_BK,行宽增长,Pomorze BK,波美拉尼亚骑兵旅
 16157,id_unit_name_brief_PzFAD__singlequote_Tatra_singlequote_,行宽增长,PzFAD 'Tatra',“塔特拉”装甲野战训练师
 16170,id_unit_name_brief_PzGr_minus_Reg_dot___singlequote_Afrika_singlequote_,行宽增长,PzGr-Reg. 'Afrika',“非洲”装甲掷弹兵团
+16179,id_unit_name_brief_PzJg_minus_Br_dot__HG,行宽增长,PzJg-Br. HG,“赫尔曼·戈林”坦克歼击旅
 16201,id_unit_name_brief_Pzgr_minus_Brig_dot__10,行宽增长,Pzgr-Brig. 10,第10装甲掷弹兵旅
 16221,id_unit_name_brief_Pzgr_minus_Reg_dot__47__lparenthesis__plus__rparenthesis_,行宽增长,Pzgr-Reg. 47 (+),第47装甲掷弹兵团（加强）
-16228,id_unit_name_brief_RAF_Ground_Crews_III,拉丁字母,RAF Ground Crews III,英国皇家空军地面部队III
-16277,id_unit_name_brief_Raja_JP_dot__5,拉丁字母,Raja JP. 5,Raja JP. 5
-16278,id_unit_name_brief_Raja_JP_dot__6,拉丁字母,Raja JP. 6,Raja JP.6
-16279,id_unit_name_brief_Raja_JP_dot__8,拉丁字母,Raja JP. 8,Raja JP.8
-16281,id_unit_name_brief_Rdf_dot__Jg_dot__10,数字差异,Rdf. Jg. 10,自行车猎兵师
+16228,id_unit_name_brief_RAF_Ground_Crews_III,拉丁字母,RAF Ground Crews III,英国皇家空军地勤人员III
+16277,id_unit_name_brief_Raja_JP_dot__5,行宽增长,Raja JP. 5,第5边防猎兵营
+16278,id_unit_name_brief_Raja_JP_dot__6,行宽增长,Raja JP. 6,第6边防猎兵营
+16279,id_unit_name_brief_Raja_JP_dot__8,行宽增长,Raja JP. 8,第8边防猎兵营
+16281,id_unit_name_brief_Rdf_dot__Jg_dot__10,行宽增长,Rdf. Jg. 10,第10自行车猎兵部队
 16285,id_unit_name_brief_Red_Ball_Express_III,拉丁字母,Red Ball Express III,红球快递III
 16322,id_unit_name_brief_Regimentsstab_z_dot_b_dot_V_dot__200,行宽增长,Regimentsstab z.b.V. 200,第200特遣团团部
 16357,id_unit_name_brief_SF_Epinal,行宽增长,SF Epinal,埃皮纳勒设防区
@@ -3837,6 +3878,8 @@ advance of 5th Panzer Army.
 16484,id_unit_name_brief_Sector_Reserve_III,拉丁字母,Sector Reserve III,第III区预备队
 16486,id_unit_name_brief_Sevastopol_Fortress__lparenthesis_III_rparenthesis_,拉丁字母,Sevastopol Fortress (III),塞瓦斯托波尔要塞（III）
 16516,id_unit_name_brief_Sperrvbd_dot___singlequote_Bode_singlequote_,行宽增长,Sperrvbd. 'Bode',“博德”阻击部队
+16533,id_unit_name_brief_Stu_dot_Brig_dot__R_dot_F_dot__SS,行宽增长,Stu.Brig. R.F. SS,“RF SS”突击旅
+16544,id_unit_name_brief_Szent_L_szl__H,行宽增长,Szent László H,“圣拉斯洛”步兵师
 16545,id_unit_name_brief_TANCAZO,拉丁字母,TANCAZO,TANCAZO
 16546,id_unit_name_brief_TBF,拉丁字母,TBF,TBF
 16547,id_unit_name_brief_TBO_,拉丁字母,TBO ,TBO 
@@ -3856,8 +3899,8 @@ advance of 5th Panzer Army.
 16614,id_unit_name_brief_V_dot__MP,数字差异,V. MP,希腊第5步兵师
 16618,id_unit_name_brief_Victoria_Lines_III,拉丁字母,Victoria Lines III,维多利亚防线III
 16641,id_unit_name_brief_WBON,拉丁字母,WBON,WBON
-16642,id_unit_name_brief_WGB_der_SS__lparenthesis_ital_dot__Nr_dot__1_rparenthesis_,数字差异,WGB der SS (ital. Nr. 1),党卫军武装掷弹兵旅
-16643,id_unit_name_brief_WG_SS_minus_Skanderbeg,数字差异,WG SS-Skanderbeg,党卫军第21“斯坎德培”武装山地师
+16642,id_unit_name_brief_WGB_der_SS__lparenthesis_ital_dot__Nr_dot__1_rparenthesis_,行宽增长,WGB der SS (ital. Nr. 1),党卫军第1意大利武装掷弹兵旅
+16645,id_unit_name_brief_Waffen_minus_Geb_dot___singlequote_Kama_singlequote_,行宽增长,Waffen-Geb. 'Kama',“卡马”武装山地部队
 16671,id_unit_name_brief_XCII_dot__Brigata_coloniale,数字差异,XCII. Brigata coloniale,第92殖民地旅
 16672,id_unit_name_brief_XCI_dot__Brigata_coloniale,数字差异,XCI. Brigata coloniale,第91殖民地旅
 16673,id_unit_name_brief_XIII_Corps,数字差异,XIII Corps,英国第13军
@@ -3896,7 +3939,7 @@ advance of 5th Panzer Army.
 16706,id_unit_name_brief_XXV_dot__Brigata_coloniale,数字差异,XXV. Brigata coloniale,第25殖民地旅
 16707,id_unit_name_brief_XXXXVII_dot__PzK,数字差异,XXXXVII. PzK,第47装甲军
 16708,id_unit_name_brief_XXX_Corps,数字差异,XXX Corps,英国第30军
-16709,id_unit_name_brief_XXX_dot__CA,数字差异,XXX. CA,第30加拿大
+16709,id_unit_name_brief_XXX_dot__CA,数字差异,XXX. CA,第30军
 16710,id_unit_name_brief_XXX_dot__Corpo__lparenthesis_remnants_rparenthesis_,数字差异,XXX. Corpo (remnants),第30军（残部）
 16711,id_unit_name_brief_XX_dot__AK__lparenthesis_Remnants_rparenthesis_,数字差异,XX. AK (Remnants),第20军（残部）
 16712,id_unit_name_brief_XX_dot__Brigata_coloniale,数字差异,XX. Brigata coloniale,第20殖民地旅
@@ -3910,5 +3953,6 @@ advance of 5th Panzer Army.
 16726,id_unit_name_brief__doublequote_3_Gennaio_doublequote__CCNN,数字差异,"""3 Gennaio"" CCNN",“1月3日”黑衫师
 16741,id_unit_name_brief_aaa,拉丁字母,aaa,aaa
 16750,id_unit_name_brief_cro_underscore_inf_underscore_44,拉丁字母,cro_inf_44,cro_inf_44
+16788,id_unit_name_full_2_dot__Divisione_Granatieri__singlequote_Littorio_singlequote_,行宽增长,2. Divisione Granatieri 'Littorio',第2“利托里奥”掷弹兵师
 16803,id_unit_name_full_NULL,拉丁字母,NULL_STR,NULL_STR
 16804,id_unit_name_full_NULL_underscore_STR,拉丁字母,NULL_STR,NULL_STR

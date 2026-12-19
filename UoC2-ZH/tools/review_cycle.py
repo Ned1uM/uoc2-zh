@@ -15,8 +15,11 @@ def target(merged):
     return min(TOTAL, START + ((merged - START) // STEP + 1) * STEP)
 
 
-def gate(merged, current, stage):
-    require(merged < current <= TOTAL and current >= target(merged), "未到集中合并节点")
+def gate(merged, current, stage, final_deferred=0, final_fixes=0):
+    goal = target(merged)
+    final_review = goal == TOTAL and 0 < final_deferred == TOTAL - current
+    progress = merged < current or (final_review and final_fixes > 0 and merged == current)
+    require(progress and current <= TOTAL and (current >= goal or final_review), "未到集中合并节点")
     require(stage == "planning", "集中合并前须进入 planning")
 
 

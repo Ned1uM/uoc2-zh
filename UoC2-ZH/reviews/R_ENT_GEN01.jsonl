@@ -593,3 +593,6 @@
 {"n": 4060, "note": "William Hood Simpson / SIMPSON：将领资源短全名及俄德拼写均可对应现译“威廉·胡德·辛普森”，保留；base/data/entity_types/generals/us_simpson.yml"}
 {"n": 4071, "note": "TRUSCOTT / Lucian Truscott：将领资源短全名及俄德拼写均可对应现译“特拉斯科特”，保留；base/data/entity_types/generals/us_truscott.yml"}
 {"n": 4072, "note": "Lucian Truscott / TRUSCOTT：将领资源短全名及俄德拼写均可对应现译“卢西恩·特拉斯科特”，保留；base/data/entity_types/generals/us_truscott.yml"}
+{"n": 3379, "text": "亚尼·古斯塔夫", "note": "源匈牙利姓名顺序，Vitéz为姓名附称号；人物栏采用中译姓名，保留现行姓名与原文检索；源资源 base/localization/eng/entities.yml；俄文 Густав Яни。"}
+{"n": 3544, "text": "M. Đ. 内迪奇", "note": "短名两首字母与全名和俄文配对，保留缩写及姓氏；源资源 base/localization/eng/entities.yml；俄文 М. Д. НЕДИЧ。"}
+{"n": 3545, "text": "米卢廷·Đ. 内迪奇", "note": "全名直接给出Milutin及中间缩写，俄文印证姓名；保留原中间字母；源资源 base/localization/eng/entities.yml；俄文 Милутин Недич。"}

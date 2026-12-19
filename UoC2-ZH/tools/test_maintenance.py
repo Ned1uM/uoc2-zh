@@ -19,6 +19,14 @@ class CycleTests(unittest.TestCase):
                 gate(a,b,"planning")
         gate(7741,11102,"planning")
         gate(14463,16805,"planning")
+        gate(14463,16747,"planning",58)
+        gate(16747,16747,"planning",58,1)
+        with self.assertRaises(ValueError):
+            gate(16747,16747,"planning",58)
+        with self.assertRaises(ValueError):
+            gate(14463,16747,"planning",57)
+        with self.assertRaises(ValueError):
+            gate(7741,11101,"planning",1)
         with self.assertRaises(ValueError):
             gate(7741,11102,"awaiting_game_test")
 

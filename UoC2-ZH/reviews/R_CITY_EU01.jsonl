@@ -539,3 +539,12 @@
 {"n": 1773, "note": "Ljungby：地图标签及俄德译名可对应现译“永比”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0027_0019.yml"}
 {"n": 1774, "note": "Lodeynoye Pole：地图标签及俄德译名可对应现译“洛杰伊诺耶波列”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0037_0015.yml"}
 {"n": 1782, "note": "Losonc：地图标签及俄德译名可对应现译“卢切内茨”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0030_0028.yml"}
+{"n": 823, "text": "艾克斯", "note": "欧洲图0018_0032同格马赛，明确为普罗旺斯艾克斯，原短名足以识别。"}
+{"n": 879, "text": "阿波罗尼亚", "note": "欧洲图0031_0045与昔兰尼同格，确认是昔兰尼加古港阿波罗尼亚。"}
+{"n": 941, "text": "巴尔", "note": "欧洲图0029_0035与波德戈里察、斯库台同格，确定黑山港城Bar，通行音译巴尔。"}
+{"n": 1003, "text": "比利萨瓦尔", "note": "欧洲图0053_0035北邻Parsabad，与伊朗边境Bileh Savar相符，俄文Билесовар支持原音译。"}
+{"n": 1243, "text": "乔什", "note": "欧洲图0022_0045西邻Nalut、Dehibat，历史资料将Djoch写作جوش，位于纳卢特东部附近，德语Djoch源标签按阿拉伯地名音译为乔什：https://elearn.univ-tlemcen.dz/pluginfile.php/286093/mod_resource/content/1/الامداد%20بالسلاح.pdf#page=307"}
+{"n": 1321, "text": "法奇亚", "note": "欧洲图0025_0047同格Bu Ngem，确认El-Faschía在利比亚中北部，俄文Фаша、目标5732、单位15291同名，沿用译名：https://geographic.org/geographic_names/name.php?fid=3747&uni=-4467045"}
+{"n": 1401, "text": "戈尔", "note": "欧洲图0024_0014邻Lærdalsøyri，确认挪威Gol，俄文Гол而非Gul，按源音译戈尔。"}
+{"n": 1495, "text": "梅尔辛", "note": "欧洲图0042_0040邻Tarsus，历史Icel/Içel名称对应梅尔辛地区，保留可辨识现译。"}
+{"n": 1583, "text": "卡斯泰利", "note": "欧洲总图0033_0042邻Chania、Rethimno等克里特地名，俄译Кисамос为同城基萨莫斯，沿用战时Kastelli名称，和目标5881一致。"}

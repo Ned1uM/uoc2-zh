@@ -1,24 +1,24 @@
 {
   "stable": "v1.1.0",
-  "candidate": "v1.4.0-rc.1",
+  "candidate": "v1.5.0-rc.2",
   "build": 25892462,
-  "stage": "planning",
+  "stage": "awaiting_game_test",
   "stable_game_tested": true,
   "candidate_game_tested": false,
-  "scope": "v1.4.0-scope.json",
-  "scope_sha256": "3e63ab7a84001295bbc159ff6d208e21e215a97a4f112e9b46315705e215f34e",
+  "scope": "v1.5.0-scope.json",
+  "scope_sha256": "4c4674cd2d7e3bd32b2a0041544ab6da19716701396ea65b980f2b04772438bf",
   "completed_groups": [
-    "v130_carried_changes",
-    "remaining_history_tooltips",
-    "cross_module_short_labels",
-    "hellfire_alias"
+    "other_localization",
+    "locations_and_objectives",
+    "equipment_and_people",
+    "units_and_hqs",
+    "scenario_text"
   ],
   "paused": [
-    "旧四批",
-    "无新信号的已验收范围",
+    "60条证据不足的存疑项",
     "既有排版反馈按台账暂缓",
-    "安装和实机测试（用户暂缓）"
+    "实机测试由用户负责"
   ],
-  "next_action": "第二次集中合并完成，14,492/16,805 条复核或确认记录（86.24%），超过 14,463 节点 29 条。下一节点 16,805；按风险复核剩余词条并处理有依据的待决项，暂不构建版本，实机暂缓。",
-  "evidence": "v1.4.0-acceptance.md"
+  "next_action": "v1.5.0-rc.2 离线验收通过。16,747/16,805 条已有复核或确认记录（99.65%），60 条暂定（两条已计入历史记录）。等待用户安装与实机验收，通过后原字节转正式版。",
+  "evidence": "v1.5.0-acceptance.md"
 }

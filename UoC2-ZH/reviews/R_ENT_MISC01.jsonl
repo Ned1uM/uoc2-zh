@@ -287,3 +287,23 @@
 {"n": 4155, "note": "Bulgarian：游戏资源原始标签，俄文 Болгары，现译“保加利亚”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
 {"n": 4156, "note": "Romanian：游戏资源原始标签，俄文 Румыны，现译“罗马尼亚”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
 {"n": 4157, "note": "Yugoslav：游戏资源原始标签，俄文 Югославы，现译“南斯拉夫”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
+{"n": 3090, "text": "210毫米42型NbW火箭炮", "note": "同型号短全名，本作新复核7645明确使用火箭发射器，保留Nebelwerfer/NbW识别号；源资源 base/localization/eng/entities.yml。"}
+{"n": 3091, "text": "210毫米42型Nebelwerfer火箭炮", "note": "同型号短全名，本作新复核7645明确使用火箭发射器，保留Nebelwerfer/NbW识别号；源资源 base/localization/eng/entities.yml。"}
+{"n": 3774, "text": "150毫米41型NbW火箭炮", "note": "与210毫米型号同系列、7645游戏简报火箭炮类别；保留短长型号；源资源 base/localization/eng/entities.yml。"}
+{"n": 3775, "text": "150毫米41型Nebelwerfer火箭炮", "note": "与210毫米型号同系列、7645游戏简报火箭炮类别；保留短长型号；源资源 base/localization/eng/entities.yml。"}
+{"n": 3120, "text": "执事", "note": "同一英军反坦克配属，Deacon车辆代号译执事，保留Porteé以对应英文型号；源资源 base/localization/eng/entities.yml。"}
+{"n": 3121, "text": "“执事”（Porteé）", "note": "同一英军反坦克配属，Deacon车辆代号译执事，保留Porteé以对应英文型号；源资源 base/localization/eng/entities.yml。"}
+{"n": 3308, "text": "M1931/37式122毫米火炮", "note": "三个资源同一122毫米M1931/37型号；用中性火炮避免源英文炮种争议；源资源 base/localization/eng/entities.yml；俄文 122-мм пушка А-19。"}
+{"n": 3386, "text": "M1931/37式122毫米火炮", "note": "三个资源同一122毫米M1931/37型号；用中性火炮避免源英文炮种争议；源资源 base/localization/eng/entities.yml；俄文 122-мм пушка А-19。"}
+{"n": 3936, "text": "M1931/37式122毫米火炮", "note": "三个资源同一122毫米M1931/37型号；用中性火炮避免源英文炮种争议；源资源 base/localization/eng/entities.yml；俄文 122-мм пушка А-19。"}
+{"n": 3309, "text": "M1931/37式122毫米火炮（A-19型）", "note": "与短名一致，保留A-19明确型号，源炮种争议采用中性火炮；源资源 base/localization/eng/entities.yml；俄文 122-мм пушка обр. 1931/37 гг. (А-19)。"}
+{"n": 3387, "text": "M1931/37式122毫米火炮（A-19型）", "note": "与短名一致，保留A-19明确型号，源炮种争议采用中性火炮；源资源 base/localization/eng/entities.yml；俄文 122-мм пушка обр. 1931/37 гг. (А-19)。"}
+{"n": 3937, "text": "M1931/37式122毫米火炮（A-19型）", "note": "与短名一致，保留A-19明确型号，源炮种争议采用中性火炮；源资源 base/localization/eng/entities.yml；俄文 122-мм пушка обр. 1931/37 гг. (А-19)。"}
+{"n": 3496, "text": "Mrs 18型210毫米重型榴弹炮", "note": "短全名同为21 cm Mörser 18，沿用同一重型榴弹炮名称；源资源 base/localization/eng/entities.yml；俄文 21-см мортира Mörser 18。"}
+{"n": 3497, "text": "Mrs 18型210毫米重型榴弹炮", "note": "短全名同为21 cm Mörser 18，沿用同一重型榴弹炮名称；源资源 base/localization/eng/entities.yml；俄文 21-см мортира Mörser 18。"}
+{"n": 3594, "text": "155 L Mod.1917", "note": "型号短名保留L及年份，对应长名法语Canon；源资源 base/localization/eng/entities.yml。"}
+{"n": 3595, "text": "1917年式155毫米长身管火炮", "note": "长名Canon de 155 L，L与短名对应且类别采用火炮，消除未经源确认的榴弹炮类别；源资源 base/localization/eng/entities.yml；俄文 155-мм пушка образца 1917 года。"}
+{"n": 3596, "text": "T-13 B3", "note": "比利时反坦克资源内短名T-13 B3、长名T-13各自保留原标识；源资源 base/localization/eng/entities.yml。"}
+{"n": 3597, "text": "T-13", "note": "比利时反坦克资源内短名T-13 B3、长名T-13各自保留原标识；源资源 base/localization/eng/entities.yml。"}
+{"n": 3606, "text": "Fw 190A", "note": "英文原型号完整；其相邻长名异常后缀不影响短名；源资源 base/localization/eng/entities.yml。"}
+{"n": 3607, "text": "Fw 190A aaa", "note": "三个本机语言资源均含原后缀aaa，未查到有效引用，因此按源保留全部字符，登记源资源异常（不擅删）。"}

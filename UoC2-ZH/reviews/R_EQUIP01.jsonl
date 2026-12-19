@@ -308,3 +308,11 @@
 {"n": 4068, "note": "同实体 47mm Mod 31，与长/短名序号 4067, 4068 对应；本机实体定义 base/data/entity_types/specialists/sws_a_towed_at_dlc10.yml。本机瑞士 sws_towed_at_40 与 sws_a_towed_at_dlc10 两定义均为牵引反坦克类型，原译榴弹炮误导武器作用；保留源口径及型号。 主代理已核实原回稿疑问。", "text": "47毫米Mod 31型反坦克炮"}
 {"n": 4074, "note": "同实体 Spahis，与长/短名序号 4074, 4075 对应；本机实体定义 base/data/entity_types/specialists/vf_recon_42.yml。按原文型号、装备类别或部队名称核对，保留“斯帕希骑兵团”。"}
 {"n": 4075, "note": "同实体 Spahis，与长/短名序号 4074, 4075 对应；本机实体定义 base/data/entity_types/specialists/vf_recon_42.yml。按原文型号、装备类别或部队名称核对，保留“斯帕希骑兵团”。"}
+{"n": 2927, "text": "SHKODA 37型80毫米火炮", "note": "两项同一保加利亚牵引反坦克配属，型号照源，不另指定未经证实的炮种；源资源 base/localization/eng/entities.yml。"}
+{"n": 2928, "text": "SHKODA 37型80毫米火炮", "note": "两项同一保加利亚牵引反坦克配属，型号照源，不另指定未经证实的炮种；源资源 base/localization/eng/entities.yml。"}
+{"n": 4065, "text": "105毫米Mod 36型火炮", "note": "同瑞士牵引炮兵定义；称火炮即可保留105毫米Mod 36型号并避免未经源确认炮种；源资源 base/localization/eng/entities.yml。"}
+{"n": 4066, "text": "105毫米Mod 36型火炮", "note": "同瑞士牵引炮兵定义；称火炮即可保留105毫米Mod 36型号并避免未经源确认炮种；源资源 base/localization/eng/entities.yml；俄文 105-мм пушка Mod 36。"}
+{"n": 4069, "text": "侨民旅", "note": "瑞士特殊分队同一英文Expat Brigade，按词义为侨民，避免将国籍推定为外国；源资源 base/localization/eng/entities.yml。"}
+{"n": 4070, "text": "侨民旅", "note": "瑞士特殊分队同一英文Expat Brigade，按词义为侨民，避免将国籍推定为外国；源资源 base/localization/eng/entities.yml。"}
+{"n": 2875, "text": "克勒拉希骑兵", "note": "罗马尼亚侦察配属模型与同名骑兵侦察单位一致，罗马尼亚国防部军档指南记录骑兵侦察编制 https://amnr.defense.ro/webroot/fileslib/upload/files/Servicii/GHID%20ANMR_PTR%20NET.pdf#page=532；保留称号音译。"}
+{"n": 2876, "text": "克勒拉希骑兵", "note": "同2875侦察配属短全名，名称一致。"}

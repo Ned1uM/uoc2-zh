@@ -1,0 +1,27 @@
+{"n": 7400, "note": "鲁尔德军机动师东调、步兵损耗或国民突击队、空中无敌机及云层；最后一句明确空中支援有利条件。 对照 id_dispatch_name_s_ruhr_assault_c_west_p_base（base/localization/eng/scenarios.yml）。", "text": "指挥官，我们的机会来了。德军大部分机动师已被调往东线，鲁尔地区的兵力暂时薄弱；其步兵不是损耗严重，就是由乌合之众般的国民突击队组成。此外，天空既无德国空军干扰，也无云层遮蔽，我军航空兵可以充分发挥作用。"}
+{"n": 7401, "note": "古斯塔夫防线与安齐奥滩头堡集结火力，夺取卡西诺山通罗马，阻断轴心国沿6号公路退却；条件和路线完整。 对照 id_dispatch_s_4th_monte_cassino_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7403, "note": "英军第2集团军北翼过艾瑟尔河向鲁尔，美军第1集团军逼近莱茵河，宽战线与防御地形影响后者。 对照 id_dispatch_s_advance_on_the_ruhr_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7405, "text": "你的部队分为三个集群：英国第8集团军正穿过卡拉布利亚向前推进，同时在塔兰托登陆。最后，美国第5集团军正在萨莱诺附近登陆。我们原以为阻力不大，但现在的报告表明，德军已经为意大利投降做好了准备。强大的敌军可能会对你在萨莱诺附近的登陆作出反应。", "note": "三组兵力的卡拉布利亚推进、塔兰托登陆、萨勒诺登陆均完整；意大利投降后敌军可能反应的条件正确。 对照 id_dispatch_s_avalanche_c_west_p_base（base/localization/eng/scenarios.yml）。 和地图2293、目标6396同地名对齐。"}
+{"n": 7408, "note": "遏制突破尚非获胜，先解救巴斯通第101空降师再收复领土；阿登方向牵制其他前线兵力。 对照 id_dispatch_s_battle_of_the_bulge_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7409, "note": "突破贝尔福隘口（7150）、夺取米卢斯绕过孚日德军；有余裕则北袭科尔马，原译目标与条件准确。 对照 id_dispatch_s_belfort_gap_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7410, "note": "瑟堡登陆战果、树篱和补给阻滞、谨慎择进路与有限重型轰炸机资源均译出。 对照 id_dispatch_s_bocage_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7414, "note": "北翼推进易北河并阻止敌要员经德国北部港口逃跑；订书机行动与7190、8930一致，夺取丹麦机场以封锁挪威海路。 对照 id_dispatch_s_drive_to_the_baltic_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7423, "note": "荷兰德军威胁鲁尔攻势后方，居民因必需补给中断而受影响；occupation troops 为占领部队，fresh 不必然是新兵。 对照 id_dispatch_s_fortress_holland_c_west_p_base（base/localization/eng/scenarios.yml）。", "text": "在我们即将进军鲁尔之际，荷兰的德军对我军后方构成威胁。荷兰这一地区又已被切断必要补给，若长期受到围困，当地居民将遭受灾难。敌军由尚未经受实战考验的生力占领部队与老兵部队残部混编而成。"}
+{"n": 7424, "note": "哥特防线沿海和中央山口突破，秋季前须扩大战果；原译时限及后果完整。 对照 id_dispatch_s_gothic_line_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7428, "note": "英国第8集团军趋墨西拿（1886、6095）、美国第7集团军侧翼支援；空降前须先有一单位海运登陆的硬条件明确。 对照 id_dispatch_s_husky_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7430, "note": "巴尔干方向美国第5集团军处理东面和东北面装甲威胁，英国第8集团军抢在红军前到布拉格。 对照 id_dispatch_s_liberation_of_bohemia_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7431, "note": "与216、7261、8910卢布尔雅那缺口一致；第5集团军留在意大利及边界、近邻国家可能军事反应。 对照 id_dispatch_s_ljubljana_gap_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7432, "note": "目标结束意大利社会共和国，敌军含受训意大利师与被围第10集团军；第8集团军东移，己方有限，萨洛要员目标正确。 对照 id_dispatch_s_lombardy_liguria_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7433, "note": "南锡、摩泽尔河、南翼迂回梅茨及第7集团军向斯特拉斯堡的路线准确；萨维尔纳隘口统一目标6414。 对照 id_dispatch_s_lorraine_c_west_p_base（base/localization/eng/scenarios.yml）。", "text": "事实证明，梅茨的敌军阵地几乎坚不可摧。但解放南锡\n并渡过摩泽尔河后，第3集团军有机会从南面迂回该城。\n与此同时，第7集团军的目标是突破萨维尔纳隘口，\n向斯特拉斯堡进发。注意，阴沉的天气意味着空中支援有限。\n"}
+{"n": 7435, "note": "推进莱茵河且尽可能在对岸建立立足点；敌方地形天气优势、己方火力优势及装甲东调均译出。 对照 id_dispatch_s_lumberjack_and_undertone_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7443, "note": "1944年6月6日艾森豪威尔致盟军远征军动员令的陆海空称呼、伟大使命、世界关注、自由人民祝愿等内容完整。 对照 id_dispatch_s_overlord_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7445, "note": "第5集团军装甲借博洛尼亚以西缺口展开，趋向原奥地利与南斯拉夫边界；flood 为快速展开进军，非自然水灾。 对照 id_dispatch_s_po_valley_c_west_p_base（base/localization/eng/scenarios.yml）。", "text": "轴心国部队终于到了崩溃边缘。美国山地部队与巴西远征军一道，\n突破了博洛尼亚以西的亚平宁山脉防线。第5集团军的装甲部队\n可经此缺口迂回该阵地，在波河平原纵横驰骋。\n你的命令是迅速席卷波河平原，冲向原奥地利边境和南斯拉夫边境。\n"}
+{"n": 7448, "note": "美军第3集团军快速突破避免陷于梅茨南锡增援；第7集团军由南应对德国第19集团军残部。 对照 id_dispatch_s_race_across_france_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7450, "note": "英军第2集团军在韦瑟尔进行两栖和空降突击渡莱茵河，第1集团军已渡河，包围鲁尔目标明确。 对照 id_dispatch_s_rhine_crossing_north_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7451, "note": "德军沿河薄弱，择渡点后歼灭残余并尽可能快速前进；第6集团军群最终行动正确。 对照 id_dispatch_s_rhine_crossings_south_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7456, "note": "渡莱茵河失败、战争不能速结、补给优先；安特卫普九月占领但航道德军未肃清，原译准确。 对照 id_dispatch_s_schelde_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7459, "note": "德军师级部队已损耗至残部，即使小规模在阿尔卑斯山固守仍危险；增派山地部队和不给筑垒时间的要求。 对照 id_dispatch_s_southern_germany_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7476, "note": "假想战役巴顿第3、登普西第2集团军反击、波兰部队及时会合条件及8月初维斯瓦河目标完整，终战背景按原文处理。 对照 id_dispatch_s_unthinkable_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7478, "note": "北意大利道路防线、不给筑垒时间、秋季泥泞阻碍和阳光意大利反差，保留五行。 对照 id_dispatch_s_volturno_line_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7480, "note": "超级机密情报、明斯特敌军集结、美国第9集团军接防，允许暂退三城、德空军仅约3回合，数字及条件正确。 对照 id_dispatch_s_wacht_im_nordrhein_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7481, "note": "美第2军英第1集团军过东多萨尔山脉隘口与切断瓦迪阿卡里特退路；force passes 是强行突破隘口而非渡河。 对照 id_dispatch_s_wadi_akarit_c_west_p_base（base/localization/eng/scenarios.yml）。", "text": "我军正向突尼斯中部推进，准备会合。美国第2军\n和英国第1集团军将尝试强行突破东多萨尔山脉的隘口，\n切断轴心国部队从瓦迪阿卡里特撤退的路线。\n注意不要过度延伸兵力；沙漠战争到了\n这个阶段，无需冒不必要的风险。\n"}

@@ -2,6 +2,8 @@
 
 Gemini 网页版承担子代理复核，Codex 继续担任主代理。本地 Git 仓库是唯一维护工作树。
 
+本流程保留为历史协作方法。最后的复核由用户指定 Codex 直接完成，第三批 602 条冻结清单已由 Codex 直审，未取得 Gemini 回稿。见 [最终验收](reports/v1.5.0-acceptance.md)。
+
 ## 每批流程
 
 1. Codex 按 [REVIEW_PLAN.md](REVIEW_PLAN.md) 排除已审、已派和待决项，从本机游戏资源截取必要上下文，冻结 `review_queue/任务号.input.jsonl`，保存对应 `reports/任务号-context.jsonl`。

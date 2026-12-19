@@ -75,7 +75,7 @@
 {"n": 6414, "note": "关卡实际目标 Saverne Gap 对应“萨维尔纳隘口”，base/data/campaigns/west.usc/scenarios/lorraine/objectives.yml 的 name_brief 指向该键；核对专名、编号、方向或行动标识。 保留当前可识别译名。"}
 {"n": 6415, "note": "关卡实际目标 Savona 对应“萨沃纳”，base/data/campaigns/west.usc/scenarios/po_valley/objectives.yml 的 name_brief 指向该键；核对专名、编号、方向或行动标识。 保留当前可识别译名。"}
 {"n": 6454, "note": "关卡实际目标 Siegen 对应“锡根”，base/data/campaigns/west.usc/scenarios/ruhr_assault/objectives.yml 的 name_brief 指向该键；核对专名、编号、方向或行动标识。 保留当前可识别译名。"}
-{"n": 6474, "note": "关卡实际目标 Souk el Arba 对应“苏格艾尔巴”，base/data/campaigns/tutorial.usc/scenarios/tutorial_95/objectives.yml 的 name_brief 指向该键；核对专名、编号、方向或行动标识。 保留当前可识别译名。"}
+{"n": 6474, "note": "关卡实际目标 Souk el Arba 对应“苏格艾尔巴”，base/data/campaigns/tutorial.usc/scenarios/tutorial_95/objectives.yml 的 name_brief 指向该键；核对专名、编号、方向或行动标识。 保留当前可识别译名。 复查同地名地图键2405及目标引用，统一为苏克艾尔阿尔巴。", "text": "苏克艾尔阿尔巴"}
 {"n": 6494, "note": "关卡实际目标 St-Vith 对应“圣维特”，base/data/campaigns/west.usc/scenarios/hurtgen/objectives.yml 的 name_brief 指向该键；核对专名、编号、方向或行动标识。 保留当前可识别译名。"}
 {"n": 6507, "note": "关卡实际目标 Stendal 对应“施滕达尔”，base/data/campaigns/west.usc/scenarios/drive_to_the_baltic/objectives.yml 的 name_brief 指向该键；核对专名、编号、方向或行动标识。 保留当前可识别译名。"}
 {"n": 6512, "note": "关卡实际目标 Strassbourg 对应“斯特拉斯堡”，base/data/campaigns/west.usc/scenarios/battle_of_the_bulge/objectives.yml 的 name_brief 指向该键；核对专名、编号、方向或行动标识。 保留当前可识别译名。"}

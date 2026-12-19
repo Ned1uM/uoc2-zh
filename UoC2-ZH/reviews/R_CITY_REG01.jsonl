@@ -301,3 +301,14 @@
 {"n": 2669, "note": "Vyoshenskaya：地图标签与原文及俄德译名相符，现译“维申斯卡娅”可识别，保留合理译法；base/data/maps/stalingrad/features/cities/0000_0002.yml"}
 {"n": 2733, "note": "Zhutovo：地图标签与原文及俄德译名相符，现译“朱托沃”可识别，保留合理译法；base/data/maps/stalingrad/features/cities/0002_0005.yml"}
 {"n": 948, "note": "Bardia：地图标签与原文及俄德译名相符，现译“巴迪亚”可识别，保留合理译法；base/data/maps/tobruk/features/cities/0010_0004.yml"}
+{"n": 853, "text": "阿路拉", "note": "东非0015_0007同格Bargal，明确是索马里沿岸 Alula，现译可识别。"}
+{"n": 981, "text": "班达卡西姆", "note": "东非0014_0007位于索马里北岸；联合国1954历史地图同时使用 Bender Cassim 与 Iet，俄译为同地现代Bosaso，保留游戏采用历史名：https://digitallibrary.un.org/record/1298918/files/T_1200-EN.pdf#page=58"}
+{"n": 990, "text": "别列佐夫卡", "note": "克里米亚0003_0002与Znamianka、Petrivka同格，德文Beresiwka与俄文Берёзовка对应战时俄语别列佐夫卡，保留。"}
+{"n": 1127, "text": "迦太基", "note": "游戏路易斯安那图0002_0004位于得州，德文Karthago，确为德克萨斯州Carthage；已有中文同名迦太基，保留：https://www.tshaonline.org/handbook/entries/carthage-tx；https://zh.wikipedia.org/wiki/迦太基_(德克薩斯州)"}
+{"n": 1785, "text": "洛兹诺耶", "note": "斯大林格勒0004_0003同格Gorodishche、Kotluban，英文Loznoye与俄文Лозное同音，德文Lesnoje异写不影响定位，保留。"}
+{"n": 1908, "text": "摩卡", "note": "东非0009_0006与Assab、Raheita及Obock等红海港口同格，俄文Мокка，是也门红海南部摩卡港。"}
+{"n": 2017, "text": "新阿尔汉格尔斯克", "note": "乌克兰0001_0002邻Korsun、Cherkassy，俄文Новоархангельск，战时历史名采用俄语对应译名。"}
+{"n": 2118, "text": "彼得里夫卡", "note": "克里米亚0003_0002与Berezivka、Znamianka同格，乌语Petrivka对应俄语Petrovka，现译按英文乌语形式，合理。"}
+{"n": 2264, "text": "拉兹杰利纳亚", "note": "克里米亚地图0002_0003；俄文Раздельная是英文Rozdilna的历史俄语同名，保持对应游戏1940年代命名。"}
+{"n": 2491, "text": "塔利诺耶", "note": "乌克兰图0000_0002邻Uman，俄文Тальное及德文Talne同一地点，采用游戏英文俄语历史名的现译。"}
+{"n": 2624, "text": "韦利科多林斯凯", "note": "克里米亚图0003_0003邻Odessa、Mayaky，德文Welykodolynske及俄文Великодолинское确认同地，按英文乌克兰语形式修正末尾斯凯。"}

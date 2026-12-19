@@ -1,0 +1,29 @@
+{"n": 7398, "note": "none 是无设计者附注的标识，译为无。 对照 id_designer_notes_s_tunis_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7460, "note": "Ruhr pocket 是被围德军所在的鲁尔包围圈，同6261、7169；rest of forces 指其余部队。 对照 id_dispatch_s_sweep_to_the_elbe_c_west_p_base（base/localization/eng/scenarios.yml）。", "text": "就是这里，指挥官：通往荣耀的最后一战！消灭鲁尔包围圈内残余的德军。率其余部队继续推进，直至抵达波罗的海、易北河和捷克斯洛伐克。"}
+{"n": 7465, "note": "红河渡河、向蓝队推进接敌与演习对手均完整，保留三行。 对照 id_dispatch_s_tutorial_5_c_tutorial_5_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7466, "note": "Defend Point 是教程目标5644防御点；outflank 是迂回包抄敌军，先取得进攻优势。 对照 id_dispatch_s_tutorial_6_c_tutorial_6_p_base（base/localization/eng/scenarios.yml）。", "text": "我们位于“防御点”目标的单位推进过快，已超出补给范围。\n与此同时，我们需要迂回包抄一支强大的敌军，在进攻前取得优势。\n"}
+{"n": 7467, "note": "上一场战斗造成部分单位与主力隔绝、敌军渗透河对岸前哨，要求迅速恢复局面。 对照 id_dispatch_s_tutorial_7_c_tutorial_7_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7468, "note": "地形可像敌军一样阻滞机动，选用适宜移动技巧能完成复杂机动；四行内容齐全。 对照 id_dispatch_s_tutorial_8_c_tutorial_8_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7469, "note": "目标进路防御坚固，要求限时、低伤亡突破并结合司令部与战斗进阶操作。 对照 id_dispatch_s_tutorial_91_c_tutorial_91_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7470, "note": "后勤教学强调充足补给、无需细算而应掌握核心原理，原译准确。 对照 id_dispatch_s_tutorial_92_c_tutorial_92_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7472, "note": "en route 对应已审10143在途；上岸后在指定位置部署在途司令部，路易斯安那训练单位展示核心单位延续。 对照 id_dispatch_s_tutorial_94_c_tutorial_p_base（base/localization/eng/scenarios.yml）。", "text": "本任务的主要课程是如何实施两栖登陆。单位上岸后，在指定地点部署在途司令部以提供支援。来自路易斯安那州的训练单位也在途中，以展示核心单位在关卡间的延续。"}
+{"n": 7473, "note": "Bonus objectives 对应额外目标，非胜利条件；取舍与鼓励玩家争分夺秒的含义完整。 对照 id_dispatch_s_tutorial_95_c_tutorial_p_base（base/localization/eng/scenarios.yml）。", "text": "额外目标并非胜利的必要条件，而且通常会让你面临困难的选择。专注于一个目标可能让你错过另一个。不过没关系，不必因未能完成某个额外目标而沮丧。本来就无法事事尽如人意。现在，争分夺秒吧！"}
+{"n": 7492, "note": "第2装甲集群由科诺托普南下、第1由克列缅丘格桥头堡北上，保留情报指出几乎无机动预备队的程度。 对照 id_scenario_dispatch_s_kiev_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7529, "note": "与已审1、375、6842西线大捷一致；法兰西短战役删除意大利战区，里程碑和成就无法解锁。 对照 id_situation_c_france_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7530, "note": "Upon conducting 指经过大规模演习后即将参与北非火炬行动，保留后续从南部登陆的条件。 对照 id_situation_c_tutorial_p_base（base/localization/eng/scenarios.yml）。", "text": "完成大规模军事演习后，美军即将与英军共同实施“火炬行动”，\n进攻维希法国在北非的殖民地。倘若行动成功，\n盟军将能够从南面登陆欧洲大陆。"}
+{"n": 7535, "note": "加拿大第1集团军保障侧翼，英国第2集团军进军鲁尔，美国部队由南部抵莱茵河，方向与番号完整。 对照 id_situation_s_advance_on_the_ruhr_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7550, "note": "Dunkirk pocket 处理完毕，国防军南转巴黎和港口；reserves 应按术语表译为预备队。 对照 id_situation_s_fall_rot_west_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。", "text": "肃清敦刻尔克附近包围圈内的敌军后，德国国防军转向南面，进攻巴黎和法国的大西洋沿岸港口。这些港口对德国潜艇的作战至关重要。法军虽遭重创且缺少预备队，但远未溃败。"}
+{"n": 7557, "note": "中央集团军群为主要焦点，比亚韦斯托克突出部两侧各一个装甲集群；包围战态势准确。 对照 id_situation_s_hgm_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7571, "note": "北翼集团军群较南翼主攻弱，但承担包围波兰陆军与华沙的北翼钳形攻势。 对照 id_situation_s_modlin_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。", "text": "北方集团军群（B）的兵力弱于在南方担任主攻的友军集团军群，但其任务仍至关重要。在德军包围波兰军队与首都华沙的计划中，它将从北翼实施夹击。"}
+{"n": 7592, "note": "城市毁坏、工业遭围与军队溃散三个让步条件和仍拒绝投降的主句完整。 对照 id_situation_s_sweep_to_the_elbe_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7596, "note": "突尼斯北部桥头堡缩小、后撤无路、补给和预备队短缺与最后抵抗均正确。 对照 id_situation_s_tunis_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7598, "note": "野战后勤、补给分配与扩展网络及缺乏补给状态，遵循术语表。 对照 id_situation_s_tutorial_6_c_tutorial_6_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7599, "note": "HQ 教程介绍指挥控制以及特殊行动能力，不误写成普通作战命令。 对照 id_situation_s_tutorial_7_c_tutorial_7_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7600, "note": "移动虽常见，进阶技巧可使几近停滞的攻势延续；原译逻辑齐全。 对照 id_situation_s_tutorial_8_c_tutorial_8_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7601, "note": "正面攻击可能低效或高损失，系列进攻结合司令部行动有利于克服防御。 对照 id_situation_s_tutorial_91_c_tutorial_91_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7602, "note": "上级后勤教程涉及补给分配以外的细节，原译系列特色及教程作用准确。 对照 id_situation_s_tutorial_92_c_tutorial_92_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7603, "note": "美国战前和平征兵、1941年9月路易斯安那演习及评估后勤、理论、指挥三项内容正确。 对照 id_situation_s_tutorial_93_c_tutorial_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7604, "note": "1942年底地中海战略作为直接登陆的折中，北非登陆建立后续行动基地。 对照 id_situation_s_tutorial_94_c_tutorial_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7605, "note": "火炬行动摩洛哥、阿尔及尔、奥兰三路推进，突尼斯距离太远且须抢在德军前抵达。 对照 id_situation_s_tutorial_95_c_tutorial_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7861, "note": "莫斯科防御战强调远东生力集团军、不计代价和击溃敌人，现译磨损语义可更明确。 对照 id_scenario_dispatch_s_moscow_defensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。", "text": "敌人已兵临莫斯科城下。现在不是讲求巧妙战术或花哨机动的时候。\n来自远东的强大生力集团军已交由你指挥。用好它们，\n不计代价，毫不留情地在雪地里击溃德军。\n"}
+{"n": 7952, "note": "莱罗斯岛登陆任务、意大利驻军缴械、俘虏英军以及制空优势完整。 对照 id_dispatch_s_unternehmen_taifun_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}

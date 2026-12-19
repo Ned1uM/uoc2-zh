@@ -8,12 +8,17 @@ def controls(s):return re.findall(r'//|<[^>\n]+>|#[0-9a-fA-F]{6}|\x1b|\t|•',s)
 def csvfile(name,headers,rows):
  with (W/'reports'/name).open('w',encoding='utf-8-sig',newline='') as f:
   wr=csv.writer(f);wr.writerow(headers);wr.writerows(rows)
-def run():
- from review_cycle import snapshot, gate
+def run(final_with_deferred=False):
+ from review_cycle import snapshot, gate, LEGACY
  from project_status import load_project, require
  from check_queue import check
  rows, merged, added = snapshot()
- gate(merged, merged+added, load_project()[0]['stage'])
+ deferred=0
+ if final_with_deferred:
+  require(not any(r['review'] in ('待初审','待独立复核') for r in rows.values()), '仍有未复核词条')
+  deferred=sum(n not in LEGACY and r['review']=='待裁决' for n,r in rows.items())
+ fixes=sum(r['review'].startswith('待合并复核 ') for r in rows.values())-added
+ gate(merged, merged+added, load_project()[0]['stage'], deferred, fixes)
  check(complete=True,quiet=True)
  src,modules,approved=base()
  seen={};stats=defaultdict(Counter);issues=[];stage=Counter()
@@ -102,8 +107,12 @@ if __name__=='__main__':
  import argparse
  parser=argparse.ArgumentParser()
  parser.add_argument('--apply',action='store_true',help='达到节点后集中写入工作稿')
- if parser.parse_args().apply:
-  run()
+ parser.add_argument('--final-with-deferred',action='store_true',help='用户明确批准后，仅在全部初审与独立复核完成时允许最终暂定项集中合并')
+ args=parser.parse_args()
+ if args.final_with_deferred and not args.apply:
+  parser.error('--final-with-deferred 需与 --apply 同时使用')
+ if args.apply:
+  run(args.final_with_deferred)
  else:
   from review_cycle import progress
   progress()

@@ -1,0 +1,6 @@
+{"n": 4514, "note": "XIV 为14，Pz 为Panzer；同模块名称4695及部队16683 XIV. PzK 对应第14装甲军，当前无直接HQ引用但缩写译义明确。 英文来源：base/localization/eng/hqs.yml"}
+{"n": 4695, "note": "同键短名4514及16683的第14装甲军一致，完整名称仍未增加原文之外的国籍。 英文来源：base/localization/eng/hqs.yml"}
+{"n": 4677, "note": "与已验收短名4478 US 7th 美军第7集团军一致；7th 番号与美军国别无误。 英文来源：base/localization/eng/hqs.yml"}
+{"n": 4846, "note": "CDN 是同类加拿大单位的极短国别识别码，游戏其他极短名保持字面代码；当前无直接引用，保留原始字符串。 英文来源：base/localization/eng/hqs.yml"}
+{"n": 4952, "note": "与4478、4677同组美军第7集团军，极短标签美第7保留国别与数字，避免扩写。 英文来源：base/localization/eng/hqs.yml"}
+{"n": 4971, "note": "与4514、4695同源 XIV Pz，极短标识保留原始罗马数字与Pz缩写。 英文来源：base/localization/eng/hqs.yml"}

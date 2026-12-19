@@ -1,0 +1,602 @@
+{"n": 15966, "note": "Korück 582.：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第582后方地区指挥部”；dlc4/data/scenarios/seydlitz.usc/units.yml（ger_sich_dlc4）；俄文 Korück 582."}
+{"n": 15967, "note": "Korück 590.：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第590后方地区指挥部”；dlc4/data/scenarios/seydlitz.usc/units.yml（ger_sich_dlc4）；俄文 Korück 590."}
+{"n": 16779, "note": "zbV. 805：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第805特遣队”；base/data/scenarios/nordwind.usc/units.yml（ger_bod_44）；俄文 zbV. 805"}
+{"n": 16780, "note": "zbV. 905：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第905特遣队”；base/data/scenarios/nordwind.usc/units.yml（ger_bod_44）；俄文 zbV. 905"}
+{"n": 10520, "note": "10. SS-PzD：沿用党卫军名称，PzD 为装甲师；现采用“党卫军第10装甲师”；base/data/scenarios/wacht_am_rhein.usc/units.yml（ss_pz_43）；俄文 10. SS-PzD", "text": "党卫军第10装甲师"}
+{"n": 14867, "note": "9. SS-PzD：沿用党卫军名称，PzD 为装甲师；现采用“党卫军第9装甲师”；base/data/scenarios/wacht_am_rhein.usc/units.yml（ss_pz_43）；俄文 9. SS-PzD", "text": "党卫军第9装甲师"}
+{"n": 16727, "note": "\"Algiers\"：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““阿尔及尔””；base/data/scenarios/kasserine_axis.usc/units.yml（ff_inf_42）；俄文 «Algiers»"}
+{"n": 14445, "note": "7. FJD：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第7空降猎兵师”；base/data/scenarios/nordwind.usc/units.yml（ger_fsjg_42）；俄文 7. FJD"}
+{"n": 10509, "note": "10. PzD \"Gerhardt\"：PzD 为装甲师，保持名称和番号；现采用“第10“格哈特”装甲师”；base/data/scenarios/kasserine_axis.usc/units.yml（ger_pz_42）；俄文 10. PzD «Gerhardt»"}
+{"n": 10510, "note": "10. PzD \"Reimann\"：PzD 为装甲师，保持名称和番号；现采用“第10“黎曼”装甲师”；base/data/scenarios/kasserine_axis.usc/units.yml（ger_pz_42）；俄文 10. PzD «Reimann»"}
+{"n": 11865, "note": "21. PzD \"Schuette\"：PzD 为装甲师，保持名称和番号；现采用“第21“舒特”装甲师”；base/data/scenarios/kasserine_axis.usc/units.yml（ger_pz_42）；俄文 21. PzD «Schuette»"}
+{"n": 11866, "note": "21. PzD \"Stenkhoff\"：PzD 为装甲师，保持名称和番号；现采用“第21“斯滕霍夫”装甲师”；base/data/scenarios/kasserine_axis.usc/units.yml（ger_pz_42）；俄文 21. PzD «Stenkhoff»"}
+{"n": 15007, "note": "Brig. Ramcke：旅级称号与序号、国别和单位资源一致；现采用“拉姆克旅”；base/data/scenarios/kasserine_axis.usc/units.yml（ger_fsjg_42）；俄文 Brig. Ramcke"}
+{"n": 15149, "note": "Division 'Brandenburg'：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“勃兰登堡师”；base/data/campaigns/france.usc/units.yml（ger_mot_42）；俄文 Division «Brandenburg»"}
+{"n": 15147, "note": "Division Bärwalde：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“贝尔瓦尔德师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 Division Bärwalde"}
+{"n": 16798, "note": "Division Hermann Göring：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“赫尔曼·戈林师”；base/data/campaigns/france.usc/units.yml（ger_fsjg_42）；同组HG Div.=赫尔曼·戈林师；俄文 Division Hermann Göring"}
+{"n": 15148, "note": "Division Köslin：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“科沙林师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 Division Köslin"}
+{"n": 16799, "note": "Division von Broich：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“布罗伊希师”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；同组Div. v.Broich=布罗伊希师；俄文 Division von Broich"}
+{"n": 15154, "note": "Division z.b.V. Afrika：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“非洲特遣师”；dlc6/data/campaigns/desert.usc/units.yml（ger_inf_dlc6）；俄文 Division z.b.V. Afrika"}
+{"n": 15285, "note": "Divs. z.b.V. 'Stephan'：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““斯蒂芬”特遣师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 Divs. z.b.V. 'Stephan'"}
+{"n": 15315, "note": "FG Br.：旅级称号与序号、国别和单位资源一致；现采用“元首掷弹兵旅”；base/data/scenarios/wacht_am_rhein.usc/units.yml（ger_pzgr_42）；俄文 FG Br."}
+{"n": 15314, "note": "FGB：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“元首掷弹兵旅”；base/data/campaigns/france.usc/units.yml（ger_pzgr_42）；俄文 FGB"}
+{"n": 15320, "note": "FJ-Brigade \"Ramcke\"：旅级称号与序号、国别和单位资源一致；现采用““拉姆克”空降猎兵旅”；dlc7/data/campaigns/fox.usc/units.yml（ger_fsjg_dlc7）；俄文 FJ-Brigade «Ramcke»"}
+{"n": 15366, "note": "Fallschirmjäger Rgt.：团级名称与序号及单位资源对应；现采用“空降猎兵团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_fsjg_40）；俄文 Fallschirmjäger Rgt."}
+{"n": 16800, "note": "Fallschirmjäger-Regiment 'Barenthin'：团级名称与序号及单位资源对应；现采用“巴瑞信空降猎兵团”；base/data/campaigns/france.usc/units.yml（ger_fsjg_42）；同组FjR 'Barenthin'=巴瑞信空降猎兵团；俄文 Fallschirmjäger-Regiment «Barenthin»"}
+{"n": 15372, "note": "Fest. Frankfurt：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“法兰克福要塞”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_res_dlc10）；俄文 Fest. Frankfurt"}
+{"n": 15373, "note": "Fest. Rgt.：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“要塞团”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 Fest. Rgt."}
+{"n": 15375, "note": "Festung Brigade Belfort：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“贝尔福要塞旅”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Festung Brigade Belfort"}
+{"n": 15376, "note": "Festung Cherbourg：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“瑟堡要塞”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Festung Cherbourg"}
+{"n": 15379, "note": "Festung Lorient：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“洛里昂要塞”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 Festung Lorient"}
+{"n": 15380, "note": "Festung Lorient II：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“洛里昂要塞II”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 Festung Lorient II"}
+{"n": 15386, "note": "Festung St-Nazaire II：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“圣纳泽尔要塞II”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 Festung St-Nazaire II"}
+{"n": 15382, "note": "Festung St.Malo：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“圣马洛要塞”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 Festung St.Malo"}
+{"n": 15383, "note": "Festung St.Nazaire：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“圣纳泽尔要塞”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Festung St.Nazaire"}
+{"n": 15387, "note": "Festung Walcheren：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“瓦尔赫伦岛要塞”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Festung Walcheren"}
+{"n": 15392, "note": "FjD 'Erdmann'：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“埃德曼空降猎兵师”；base/data/campaigns/france.usc/units.yml（ger_fsjg_42）；俄文 FjD «Erdmann»"}
+{"n": 15403, "note": "Fjg-PzGrD HG：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““赫尔曼·戈林”伞兵装甲掷弹兵师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 Fjg-PzGrD ‘Hermann Göring’"}
+{"n": 15404, "note": "Fjg-PzGrD HG (Ma)：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““赫尔曼·戈林”伞兵装甲掷弹兵师（主力）”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 Fjg-PzGrD ‘Hermann Göring’ (Ma)"}
+{"n": 15418, "note": "Flak-Gr. von Arnim：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“冯·阿尼姆防空集群”；dlc9/data/campaigns/balaton.usc/units.yml（ger_lwf_dlc9）；俄文 Flak-Gr. von Arnim"}
+{"n": 15430, "note": "Fritz Göring：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“弗里茨·戈林”；base/data/campaigns/france.usc/units.yml（ger_lwf_42）；俄文 Fritz Göring"}
+{"n": 15431, "note": "Fstg. Stettin：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“斯德丁要塞”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_res_dlc10）；俄文 Fstg. Stettin"}
+{"n": 15361, "note": "Führer-BeglD：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“元首护卫师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 Führer-BeglD"}
+{"n": 15362, "note": "Führer-GrD：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“元首掷弹兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 Führer-GrD"}
+{"n": 15605, "note": "Gr-Reg. Sardinien：团级名称与序号及单位资源对应；现采用“撒丁岛掷弹兵团”；dlc6/data/campaigns/desert.usc/units.yml（ger_inf_eu_dlc6）；俄文 Gr-Reg. Sardinien"}
+{"n": 15607, "note": "Gren. Reg. Rhodos：团级名称与序号及单位资源对应；现采用“罗德岛掷弹兵团”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf_dlc9）；俄文 Gren. Reg. Rhodos"}
+{"n": 15615, "note": "Großdeutschland Div.：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“大德意志师”；dlc8/data/campaigns/kursk.usc/units.yml（ger_pz_dlc8）；俄文 Großdeutschland Div."}
+{"n": 15628, "note": "Gruppe 'Medem'：具名部队或集群的专名及编组描述对应；现采用““梅德姆”集群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_inf_39）；俄文 Gruppe Medem"}
+{"n": 15803, "note": "I/42 Inf Bat.：营级名称与序号及单位资源对应；现采用“第42团1营”；dlc3/data/campaigns/moscow.usc/units.yml（ger_winf_dlc3）；俄文 I/42 Inf Bat."}
+{"n": 15804, "note": "I/FJR 2：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第2空降猎兵团1营”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_fsjg_dlc8）；俄文 I/FJR 2"}
+{"n": 15705, "note": "ID 'Ferdinand von Schill'：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““费迪南德·冯·席尔”步兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 ID 'Ferdinand von Schill'"}
+{"n": 15706, "note": "ID 'Scharnhorst'：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““沙恩霍斯特”步兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 ID 'Scharnhorst'"}
+{"n": 15707, "note": "ID 'Ulrich von Hunten'：源 Hunten 与同师15704 Hutten 存拼写差异，现译统一胡腾，保留；现采用““乌尔里希·冯·胡腾”步兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 ID 'Ulrich von Hunten'"}
+{"n": 15700, "note": "ID ‘Berlin’：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““柏林”步兵师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 ID ‘Berlin’"}
+{"n": 15701, "note": "ID ‘Ferdinand von Schill’：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““费迪南德·冯·席尔”步兵师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 ID ‘Ferdinand von Schill’"}
+{"n": 15702, "note": "ID ‘Jahn’：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““雅恩”步兵师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 ID ‘Jahn’"}
+{"n": 15703, "note": "ID ‘Scharnhorst’：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““沙恩霍斯特”步兵师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 ID ‘Scharnhorst’"}
+{"n": 15704, "note": "ID ‘Ulrich von Hutten’：与15707相同师名，德文明确 Hutten；现采用““乌尔里希·冯·胡腾”步兵师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 ID ‘Ulrich von Hutten’"}
+{"n": 15708, "note": "ID. 'FvS'：FvS 对照同名15701/15705 Ferdinand von Schill；现采用““费迪南德·冯·席尔”步兵师”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 ID. «FvS»", "text": "“费迪南德·冯·席尔”步兵师"}
+{"n": 15709, "note": "ID. 'Scharnhorst'：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“沙恩霍斯特步兵师”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 ID. «Scharnhorst»"}
+{"n": 15710, "note": "ID. 'UvH'：UvH 对照15704/15707 Ulrich von Hutten；现采用““乌尔里希·冯·胡腾”步兵师”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 ID. «UvH»", "text": "“乌尔里希·冯·胡腾”步兵师"}
+{"n": 15733, "note": "II/IR 16：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第16步兵团2营”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_inf_dlc8）；俄文 II/IR 16"}
+{"n": 15734, "note": "II/IR 65 \"Luftlande\"：Luftlande 与4109及机降部队术语一致；现采用“第65步兵团第2营（机降）”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_inf_dlc8）；俄文 II/IR 65 «Luftlande»", "text": "第65步兵团第2营（机降）"}
+{"n": 15787, "note": "IV. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第4军”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 IV. AK"}
+{"n": 15817, "note": "Jäger-Reg. \"HG\"：团级名称与序号及单位资源对应；现采用““HG”猎兵团”；dlc6/data/campaigns/desert.usc/units.yml（ger_fsjg_dlc6）；俄文 Jäger-Reg. «HG»"}
+{"n": 15818, "note": "Jäger-Reg. 'HG'：团级名称与序号及单位资源对应；现采用““HG”猎兵团”；dlc7/data/campaigns/fox.usc/units.yml（ger_fsjg_dlc7）；俄文 Jäger-Reg. «HG»"}
+{"n": 15882, "note": "KG \"Schmidhuber\"：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“施米德胡贝尔战斗群”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_pz_dlc8）；俄文 KG «Schmidhuber»"}
+{"n": 15883, "note": "KG 'Adam'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“亚当战斗群”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 KG «Adam»"}
+{"n": 15884, "note": "KG 'Aldrian'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“阿尔德里安战斗群”；dlc5/data/campaigns/don.usc/units.yml（ger_winf_dlc5）；俄文 KG «Aldrian»"}
+{"n": 15885, "note": "KG 'Arbatax'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“阿巴塔克斯战斗群”；dlc6/data/campaigns/desert.usc/units.yml（ger_inf_eu_dlc6）；俄文 KG «Arbatax»"}
+{"n": 15886, "note": "KG 'Bach'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“巴赫战斗群”；dlc6/data/campaigns/desert.usc/units.yml（ger_inf_dlc6）；俄文 KG «Bach»"}
+{"n": 15890, "note": "KG 'Back'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“巴克战斗群”；dlc4/data/scenarios/seydlitz.usc/units.yml（ger_pz_dlc4）；俄文 KG «Back»"}
+{"n": 15892, "note": "KG 'Buddenbrock'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“布登布罗克战斗群”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 KG «Buddenbrock»"}
+{"n": 15893, "note": "KG 'Burkhardt'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“布克哈特战斗群”；dlc7/data/campaigns/fox.usc/units.yml（ger_fsjg_dlc7）；俄文 KG «Burkhardt»"}
+{"n": 15894, "note": "KG 'Cramer'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“克莱默战斗群”；dlc5/data/campaigns/don.usc/units.yml（ger_winf_dlc5）；俄文 KG «Cramer»"}
+{"n": 15896, "note": "KG 'Don'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“顿河战斗群”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 KG «Don»"}
+{"n": 15897, "note": "KG 'Eisen'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“爱森战斗群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_fsjg_40）；俄文 KG «Eisen»"}
+{"n": 15898, "note": "KG 'Granit'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“花岗岩战斗群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_fsjg_40）；俄文 KG «Granit»"}
+{"n": 15901, "note": "KG 'Heilmann'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“海尔曼战斗群”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 KG «Heilmann»"}
+{"n": 15899, "note": "KG 'Hübner'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“许布纳战斗群”；dlc7/data/campaigns/fox.usc/units.yml（ger_fsjg_dlc7）；俄文 KG «Hübner»"}
+{"n": 15902, "note": "KG 'Kroh'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“克罗战斗群”；dlc7/data/campaigns/fox.usc/units.yml（ger_fsjg_dlc7）；俄文 KG «Kroh»"}
+{"n": 15903, "note": "KG 'Lang'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“朗战斗群”；base/data/campaigns/france.usc/units.yml（ger_pzgr_42）；俄文 KG «Lang»"}
+{"n": 15905, "note": "KG 'Nuoro'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“努奥罗战斗群”；dlc6/data/campaigns/desert.usc/units.yml（ger_inf_eu_dlc6）；俄文 KG «Nuoro»"}
+{"n": 15906, "note": "KG 'Olbrich'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“奥尔布里希战斗群”；dlc6/data/campaigns/desert.usc/units.yml（ger_pz_dlc6）；俄文 KG «Olbrich»"}
+{"n": 15908, "note": "KG 'Pannwitz'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“潘维茨战斗群”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 KG «Pannwitz»"}
+{"n": 15881, "note": "KG 'Scherer'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“舍勒战斗群”；dlc3/data/campaigns/moscow.usc/units.yml（ger_winf_dlc3）；俄文 KG ‘Scherer’"}
+{"n": 15914, "note": "KG 'Schwerin'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“什未林战斗群”；dlc6/data/campaigns/desert.usc/units.yml（ger_mot_dlc6）；俄文 KG «Schwerin»"}
+{"n": 15915, "note": "KG 'Spang'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“斯潘战斗群”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_sich_dlc4）；俄文 KG «Spang»"}
+{"n": 15918, "note": "KG 'Stahl'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“斯塔尔战斗群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_fsjg_40）；俄文 KG «Stahl»"}
+{"n": 15919, "note": "KG 'Streich'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“斯特雷希战斗群”；dlc6/data/campaigns/desert.usc/units.yml（ger_mot_dlc6）；俄文 KG «Streich»"}
+{"n": 15920, "note": "KG 'Stumpfeld'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“斯坦普菲尔德战斗群”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_mot_dlc4）；俄文 KG «Stumpfeld»"}
+{"n": 15921, "note": "KG 'Stumpffeld'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“斯坦普菲尔德战斗群”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 KG «Stumpffeld»"}
+{"n": 15924, "note": "KG 'von der Heydte'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“冯·德·海特战斗群”；dlc7/data/campaigns/fox.usc/units.yml（ger_fsjg_dlc7）；俄文 KG «von der Heydte»"}
+{"n": 15825, "note": "KG Abraham：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“亚伯拉罕战斗群”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf2_dlc9）；俄文 KG Abraham"}
+{"n": 15826, "note": "KG Adam：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“亚当战斗群”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 KG Adam"}
+{"n": 15827, "note": "KG Ahlfen：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“阿尔芬战斗群”；dlc3/data/campaigns/moscow.usc/units.yml（ger_winf_dlc3）；俄文 KG Ahlfen"}
+{"n": 15831, "note": "KG Degener：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“德格纳战斗群”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 KG Degener"}
+{"n": 15832, "note": "KG Div. Sardinien：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“撒丁岛师战斗群”；dlc6/data/campaigns/desert.usc/units.yml（ger_mech_dlc6）；俄文 KG Div. Sardinien"}
+{"n": 15833, "note": "KG Eder：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“埃德战斗群”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf_dlc9）；俄文 KG Eder"}
+{"n": 15834, "note": "KG Feldt：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“费尔德战斗群”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 KG Feldt"}
+{"n": 15837, "note": "KG Gabes：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“加贝斯战斗群”；dlc6/data/campaigns/desert.usc/units.yml（ger_inf_dlc6）；俄文 KG Gabes"}
+{"n": 15835, "note": "KG Gümbel：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“君贝尔战斗群”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 KG Gümbel"}
+{"n": 15836, "note": "KG Günther：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“贡瑟战斗群”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 KG Günther"}
+{"n": 15840, "note": "KG Hoffmann：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“霍夫曼战斗群”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 KG Hoffmann"}
+{"n": 15846, "note": "KG Kessel：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“凯瑟尔战斗群”；dlc9/data/campaigns/balaton.usc/units.yml（ger_mot_dlc9）；俄文 KG Kessel"}
+{"n": 15849, "note": "KG Loire I：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“卢瓦尔战斗群I”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_res_dlc10）；俄文 KG Loire I"}
+{"n": 15850, "note": "KG Loire II：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“卢瓦尔战斗群II”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_res_dlc10）；俄文 KG Loire II"}
+{"n": 15856, "note": "KG Peters：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“彼得斯战斗群”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf2_dlc9）；俄文 KG Peters"}
+{"n": 15857, "note": "KG Pfeil：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“普费尔战斗群”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf2_dlc9）；俄文 KG Pfeil"}
+{"n": 15858, "note": "KG Philip：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“菲利普战斗群”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 KG Philip"}
+{"n": 15860, "note": "KG Remer：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“雷默战斗群”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 KG Remer"}
+{"n": 15861, "note": "KG Richter：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“里克特战斗群”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf2_dlc9）；俄文 KG Richter"}
+{"n": 15870, "note": "KG Schmidt：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“施密特战斗群”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 KG Schmidt"}
+{"n": 15871, "note": "KG Schneckenburger：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“施内肯布格战斗群”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf_dlc9）；俄文 KG Schneckenburger"}
+{"n": 15872, "note": "KG Schultz：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“舒尔茨战斗群”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf2_dlc9）；俄文 KG Schultz"}
+{"n": 15873, "note": "KG Schulz：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“舒尔茨战斗群”；base/data/campaigns/france.usc/units.yml（ger_fsjg_42）；俄文 KG Schulz"}
+{"n": 15875, "note": "KG Taganrog：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“塔甘罗格战斗群”；dlc8/data/campaigns/kursk.usc/units.yml（ger_inf_dlc8）；俄文 KG Taganrog"}
+{"n": 15876, "note": "KG Thams：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“塔姆斯战斗群”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf2_dlc9）；俄文 KG Thams"}
+{"n": 15877, "note": "KG Von Der Heydte：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“冯·德·海特战斗群”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wfsjg_dlc10）；俄文 KG Von Der Heydte"}
+{"n": 15879, "note": "KG ‘Hake’：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“哈克战斗群”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 KG ‘Hake’"}
+{"n": 15927, "note": "KG. 'Audorff'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“奥多夫战斗群”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 KG. «Audorff»"}
+{"n": 15928, "note": "KG. 'Eder'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“埃德战斗群”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 KG. «Eder»"}
+{"n": 15930, "note": "KG. 'Koch'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“科赫战斗群”；base/data/campaigns/france.usc/units.yml（ger_fsjg_42）；俄文 KG. «Koch»"}
+{"n": 15932, "note": "KG. 'Schmid'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“施密德战斗群”；base/data/campaigns/france.usc/units.yml（ger_pzgr_42）；俄文 KG. «Schmid»"}
+{"n": 15925, "note": "KG. Baessler：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“贝斯勒战斗群”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 KG. Baessler"}
+{"n": 15952, "note": "Kav. Rgt. Süd：团级名称与序号及单位资源对应；现采用“南方骑兵团”；dlc8/data/campaigns/kursk.usc/units.yml（ger_cav_dlc8）；俄文 Kav. Rgt. Süd"}
+{"n": 15953, "note": "Kav. Schule：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“骑兵学院”；dlc9/data/campaigns/berlin.usc/units.yml（ger_cav_dlc9）；俄文 Kav. Schule"}
+{"n": 15955, "note": "Kdt. Berlin：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“柏林指挥部”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 Kdt. Berlin"}
+{"n": 15956, "note": "Kdt. Friesland：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“弗里斯兰指挥部”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Kdt. Friesland"}
+{"n": 15957, "note": "Kdt. Napoli：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“那不勒斯指挥部”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 Kdt. Napoli"}
+{"n": 15958, "note": "Kdt. Wien：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“维也纳指挥部”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Kdt. Wien"}
+{"n": 15970, "note": "Korps-Abteilung B：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“B军级集群”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_inf_dlc8）；俄文 Korps-Abteilung B"}
+{"n": 15946, "note": "Küstabschn. Enfidaville：沿岸编组与地点/功能名称对应；现采用“恩菲达维尔沿岸地区”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 Küstabschn. Enfidaville"}
+{"n": 15947, "note": "Küsten Abs. Venedig：沿岸编组与地点/功能名称对应；现采用“威尼斯沿岸地区”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Küsten Abs. Venedig"}
+{"n": 15948, "note": "Küstenabschn. Sfax：沿岸编组与地点/功能名称对应；现采用“斯法克斯沿岸地区”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 Küstenabschn. Sfax"}
+{"n": 15949, "note": "Küstenabschn. Sousse：沿岸编组与地点/功能名称对应；现采用“苏塞沿岸地区”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 Küstenabschn. Sousse"}
+{"n": 15978, "note": "LI. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第51军”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 LI. AK"}
+{"n": 15979, "note": "LL Sturm Reg：LL Sturm Reg 对应 Luftlande-Sturm-Regiment，Luftlande 为机降；现采用“机降突击团”；base/data/campaigns/france.usc/units.yml（ger_fsjg_42）；俄文 LL Sturm Reg", "text": "机降突击团"}
+{"n": 15980, "note": "LL-Sturm-Reg.：同15979的缩写及兵种语境；现采用“机降突击团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_fsjg_40）；俄文 LL-Sturm-Reg.", "text": "机降突击团"}
+{"n": 15986, "note": "LVIII. PzK：PzK 为装甲军，罗马数字按番号对应；现采用“第58装甲军”；base/data/campaigns/france.usc/units.yml（ger_mot_42）；俄文 LVIII. PzK"}
+{"n": 15989, "note": "LW Brigade：旅级称号与序号、国别和单位资源一致；现采用“德国空军旅”；dlc6/data/campaigns/desert.usc/units.yml（ger_inf_dlc6）；俄文 LW Brigade"}
+{"n": 15990, "note": "LW-Br 'Oberrhein'：旅级称号与序号、国别和单位资源一致；现采用““上莱茵”德国空军旅”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_lwf_dlc10）；俄文 LW-Br 'Oberrhein'"}
+{"n": 15991, "note": "LXXIV. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第74军”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 LXXIV. AK"}
+{"n": 15993, "note": "LXXXIV. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第84军”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 LXXXIV. AK"}
+{"n": 15994, "note": "LXXXIX. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第89军”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 LXXXIX. AK"}
+{"n": 15995, "note": "LXXXVI. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第86军”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 LXXXVI. AK"}
+{"n": 16073, "note": "Ost Btl：营级名称与序号及单位资源对应；现采用“东部营”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Ost Btl"}
+{"n": 16095, "note": "Panzer-Reg. 'HG'：团级名称与序号及单位资源对应；现采用““HG”装甲团”；dlc6/data/campaigns/desert.usc/units.yml（ger_pz_eu_dlc6）；俄文 Panzer-Reg. «HG»"}
+{"n": 16122, "note": "Polizei：Polizei 对应游戏单位类型 ger_pol，联查3923警察部队；现采用“警察部队”；dlc2/data/campaigns/barbarossa.usc/units.yml（ger_pol_41）；俄文 Polizei", "text": "警察部队"}
+{"n": 16198, "note": "Pz-Ausb-Vbd. 'Böhmen'：与16197同名同语义；现采用“波希米亚装甲训练部队”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pz_dlc10）；俄文 Pz-Ausb-Vbd. 'Böhmen'", "text": "波希米亚装甲训练部队"}
+{"n": 16197, "note": "Pz-Ausb-Vbd. ‘Böhmen’：Pz-Ausb-Vbd 为装甲训练部队，Vbd 指部队/编队；现采用“波希米亚装甲训练部队”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 Pz-Ausb-Vbd. ‘Böhmen’", "text": "波希米亚装甲训练部队"}
+{"n": 16192, "note": "Pz. Gr. Werthern：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““韦特恩”装甲集群”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pz_dlc9）；俄文 Pz. Gr. Werthern"}
+{"n": 16194, "note": "Pz. Vbd. Braun：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““布劳恩”装甲集群”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pz_dlc9）；俄文 Pz. Vbd. Braun"}
+{"n": 16195, "note": "Pz. Vbd. v. Lauchert：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““冯·劳赫特”装甲集群”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pz_dlc9）；俄文 Pz. Vbd. v. Lauchert"}
+{"n": 16185, "note": "Pz.Br. 106：Pz.Br. 为装甲旅，对照编号；现采用“第106装甲旅”；base/data/scenarios/nordwind.usc/units.yml（ger_pz_42）；俄文 Pz.Br. 106"}
+{"n": 16149, "note": "PzD \"Hermann Göring\"：PzD 为装甲师，保持名称和番号；现采用““赫尔曼·戈林”装甲师”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_pz_dlc8）；俄文 PzD «Hermann Göring»"}
+{"n": 16150, "note": "PzD 'Döberitz'：PzD 为装甲师，保持名称和番号；现采用““德伯里茨”装甲师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pz_dlc10）；俄文 PzD 'Döberitz'"}
+{"n": 16153, "note": "PzD 'Holstein'：PzD 为装甲师，保持名称和番号；现采用““荷尔斯泰因”装甲师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pz_dlc10）；俄文 PzD 'Holstein'"}
+{"n": 16154, "text": "肯普夫装甲师", "note": "PzD 'Kempf'：PzD 为装甲师，保持名称和番号；现采用“坎普夫装甲师”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_pz_39）；俄文 PzD «Kempf» 与人物3369 Werner Kempf 肯普夫一致。"}
+{"n": 16155, "note": "PzD 'Lehr'：与16146同名，保留PzD师级编制；现采用“装甲教导师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pz_dlc10）；俄文 PzD «Lehr»", "text": "装甲教导师"}
+{"n": 16156, "note": "PzD 'Müncheberg'：PzD 为装甲师，保持名称和番号；现采用““明谢贝格”装甲师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pz_dlc10）；俄文 PzD 'Müncheberg'"}
+{"n": 16145, "note": "PzD HG：PzD 为装甲师，保持名称和番号；现采用“HG装甲师”；base/data/campaigns/france.usc/units.yml（ger_pz_42）；俄文 PzD HG"}
+{"n": 16146, "note": "PzD Lehr：Lehr 指教导编制，参16006教导旅、16007教导团；现采用“装甲教导师”；base/data/campaigns/france.usc/units.yml（ger_pz_42）；俄文 PzD Lehr", "text": "装甲教导师"}
+{"n": 16147, "note": "PzD ‘Holstein’：PzD 为装甲师，保持名称和番号；现采用““荷尔斯泰因”装甲师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pz_dlc9）；俄文 PzD ‘Holstein’"}
+{"n": 16148, "note": "PzD ‘Müncheberg’：PzD 为装甲师，保持名称和番号；现采用““明谢贝格”装甲师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pz_dlc9）；俄文 PzD ‘Müncheberg’"}
+{"n": 16169, "note": "PzGr-Br. Werthern：旅级称号与序号、国别和单位资源一致；现采用““韦特恩”装甲掷弹兵旅”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 PzGr-Br. Werthern"}
+{"n": 16165, "note": "PzGrD \"Feldherrnhalle\"：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““统帅堂”装甲掷弹兵师”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_pzgr_dlc8）；俄文 PzGrD «Feldherrnhalle»"}
+{"n": 16166, "note": "PzGrD 'Feldherrnhalle' (KG)：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““统帅堂”装甲掷弹兵师（战斗群）”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 PzGrD 'Feldherrnhalle' (KG)"}
+{"n": 16167, "note": "PzGrD 'Kurmark'：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““库尔马克”装甲掷弹兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 PzGrD 'Kurmark'"}
+{"n": 16158, "note": "PzGrD Brandenburg：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““勃兰登堡”装甲掷弹兵师”；dlc9/data/campaigns/balaton.usc/units.yml（ger_pzgr_dlc9）；俄文 PzGrD Brandenburg"}
+{"n": 16159, "note": "PzGrD Feldherrnhalle：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““统帅堂”装甲掷弹兵师”；dlc9/data/campaigns/balaton.usc/units.yml（ger_pzgr_dlc9）；俄文 PzGrD Feldherrnhalle"}
+{"n": 16160, "note": "PzGrD ‘Brandenburg’：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““勃兰登堡”装甲掷弹兵师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 PzGrD ‘Brandenburg’"}
+{"n": 16161, "note": "PzGrD ‘Brandenburg’ (Ma)：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““勃兰登堡”装甲掷弹兵师（主力）”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 PzGrD ‘Brandenburg’ (Ma)"}
+{"n": 16163, "note": "PzGrD ‘Feldherrnhalle’：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““统帅堂”装甲掷弹兵师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 PzGrD ‘Feldherrnhalle’"}
+{"n": 16164, "note": "PzGrD ‘Kurmark’：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用““库尔马克”装甲掷弹兵师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 PzGrD ‘Kurmark’"}
+{"n": 16176, "note": "PzJg-Br. D：PzJg-Br 为坦克歼击旅，保留编组字母；现采用“坦克歼击旅D”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 PzJg-Br. D"}
+{"n": 16177, "note": "PzJg-Br. E：PzJg-Br 为坦克歼击旅，保留编组字母；现采用“坦克歼击旅E”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 PzJg-Br. E"}
+{"n": 16178, "note": "PzJg-Br. F：PzJg-Br 为坦克歼击旅，保留编组字母；现采用“坦克歼击旅F”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 PzJg-Br. F"}
+{"n": 16184, "note": "PzJg-Br. HG：PzJg-Br 为坦克歼击旅，保留编组字母；现采用““赫尔曼·戈林”坦克歼击旅”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 PzJg-Br. ‘Hermann Göring’"}
+{"n": 16179, "note": "PzJg-Br. HG：同名16184德俄文给出 HG 完整称号；现采用““赫尔曼·戈林”坦克歼击旅”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 PzJg-Br. HG", "text": "“赫尔曼·戈林”坦克歼击旅"}
+{"n": 16180, "note": "PzJg-Br. K：PzJg-Br 为坦克歼击旅，保留编组字母；现采用“坦克歼击旅K”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 PzJg-Br. K"}
+{"n": 16181, "note": "PzJg-Br. M：PzJg-Br 为坦克歼击旅，保留编组字母；现采用“坦克歼击旅M”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 PzJg-Br. M"}
+{"n": 16182, "note": "PzJg-Br. R：PzJg-Br 为坦克歼击旅，保留编组字母；现采用“坦克歼击旅R”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 PzJg-Br. R"}
+{"n": 16183, "note": "PzJg-Br. ‘Feldherrnhalle’：PzJg-Br 为坦克歼击旅，保留编组字母；现采用““统帅堂”坦克歼击旅”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 PzJg-Br. ‘Feldherrnhalle’"}
+{"n": 16224, "note": "Pzgr-Reg. 'Afrika'：团级名称与序号及单位资源对应；现采用““非洲”装甲掷弹兵团”；dlc6/data/campaigns/desert.usc/units.yml（ger_mot_dlc6）；俄文 Pzgr-Reg. «Afrika»"}
+{"n": 16300, "note": "Reg. 'Barenthin'：团级名称与序号及单位资源对应；现采用“巴瑞信团”；base/data/campaigns/france.usc/units.yml（ger_fsjg_42）；俄文 Reg. «Barenthin»"}
+{"n": 16298, "note": "Reg. Nord：团级名称与序号及单位资源对应；现采用“北方团”；dlc3/data/campaigns/moscow.usc/units.yml（ger_pol_dlc3）；俄文 Reg. Nord"}
+{"n": 16343, "note": "Rostow Garnison：驻军名称保留对应地点，未增加编制级别；现采用“罗斯托夫驻军”；dlc5/data/campaigns/don.usc/units.yml（ger_winf_dlc5）；俄文 Гарнизон Ростова"}
+{"n": 16517, "note": "Sperrverb. Oberst Haus：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“豪斯上校阻击特遣队”；dlc9/data/campaigns/berlin.usc/units.yml（ger_winf2_dlc9）；俄文 Sperrverb. Oberst Haus"}
+{"n": 16518, "note": "Sperrverb. Oberst Nagl：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“纳格尔上校阻击特遣队”；dlc9/data/campaigns/berlin.usc/units.yml（ger_winf2_dlc9）；俄文 Sperrverb. Oberst Nagl"}
+{"n": 16519, "note": "Sperrverb. Riewald：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“里瓦尔德阻击特遣队”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 Sperrverb. Riewald"}
+{"n": 16520, "note": "Sperrverband：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“阻击特遣队”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_sich_dlc4）；俄文 Sperrverband"}
+{"n": 16602, "note": "VIII. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第8军”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 VIII. AK"}
+{"n": 16621, "note": "Volkssturm Bayreuth：Volkssturm 为国民突击队，城市名按原文识别；现采用“拜罗伊特国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Bayreuth"}
+{"n": 16622, "note": "Volkssturm Bochum：Volkssturm 为国民突击队，城市名按原文识别；现采用“波鸿国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Bochum"}
+{"n": 16624, "note": "Volkssturm Dortmund：Volkssturm 为国民突击队，城市名按原文识别；现采用“多特蒙德国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Dortmund"}
+{"n": 16625, "note": "Volkssturm Duisburg：Volkssturm 为国民突击队，城市名按原文识别；现采用“杜伊斯堡国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Duisburg"}
+{"n": 16623, "note": "Volkssturm Düsseldorf：Volkssturm 为国民突击队，城市名按原文识别；现采用“杜塞尔多夫国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Düsseldorf"}
+{"n": 16626, "note": "Volkssturm Essen：Volkssturm 为国民突击队，城市名按原文识别；现采用“埃森国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Essen"}
+{"n": 16627, "note": "Volkssturm Freiberg：Volkssturm 为国民突击队，城市名按原文识别；现采用“弗赖贝格国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Freiberg"}
+{"n": 16628, "note": "Volkssturm Hamburg：Volkssturm 为国民突击队，城市名按原文识别；现采用“汉堡国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Hamburg"}
+{"n": 16629, "note": "Volkssturm Hannover：Volkssturm 为国民突击队，城市名按原文识别；现采用“汉诺威国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Hannover"}
+{"n": 16630, "note": "Volkssturm Köln：Volkssturm 为国民突击队，城市名按原文识别；现采用“科隆国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Köln"}
+{"n": 16633, "note": "Volkssturm Magdeburg：Volkssturm 为国民突击队，城市名按原文识别；现采用“马格德堡国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Magdeburg"}
+{"n": 16634, "note": "Volkssturm Mainfranken：Volkssturm 为国民突击队，城市名按原文识别；现采用“美因弗兰肯国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Mainfranken"}
+{"n": 16631, "note": "Volkssturm München：Volkssturm 为国民突击队，城市名按原文识别；现采用“慕尼黑国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm München"}
+{"n": 16632, "note": "Volkssturm Münster：Volkssturm 为国民突击队，城市名按原文识别；现采用“明斯特国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Münster"}
+{"n": 16635, "note": "Volkssturm Salzburg：Volkssturm 为国民突击队，城市名按原文识别；现采用“萨尔茨堡国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Salzburg"}
+{"n": 16636, "note": "Volkssturm Wupperthal：Volkssturm 为国民突击队，城市名按原文识别；现采用“乌帕塔尔国民突击队”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Volkssturm Wupperthal"}
+{"n": 16637, "note": "Vtg-Zone D：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“D防守区”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_res_dlc10）；俄文 Vtg-Zone D"}
+{"n": 16638, "note": "Vtg-Zone E：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“E防守区”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_res_dlc10）；俄文 Vtg-Zone E"}
+{"n": 16639, "note": "Vtg-Zone F：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“F防守区”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_res_dlc10）；俄文 Vtg-Zone F"}
+{"n": 16640, "note": "Vtg-Zone Z：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“Z防守区”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 Vtg-Zone Z"}
+{"n": 16647, "note": "Werk-Sich.：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“工厂安保部队”；dlc9/data/campaigns/berlin.usc/units.yml（ger_winf3_dlc9）；俄文 Werk-Sich."}
+{"n": 16655, "note": "Westwall Merzig：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“梅尔齐希西墙”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Westwall Merzig"}
+{"n": 16656, "note": "Westwall Saarbrücken：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“萨尔布吕肯西墙”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Westwall Saarbrücken"}
+{"n": 16657, "note": "Westwall Saarlautern：Saarlautern 已审地图2282、目标6391名称一致；现采用“萨尔路易斯西墙”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Westwall Saarlautern", "text": "萨尔路易斯西墙"}
+{"n": 16687, "note": "XI. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第11军”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 XI. AK"}
+{"n": 16678, "note": "XII. AK (Remnants)：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第12军（残部）”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 XII. AK (остатки)"}
+{"n": 16683, "note": "XIV. PzK：PzK 为装甲军，罗马数字按番号对应；现采用“第14装甲军”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_mot_dlc4）；俄文 XIV. PzK"}
+{"n": 16711, "note": "XX. AK (Remnants)：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第20军（残部）”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 XX. AK (остатки)"}
+{"n": 16707, "note": "XXXXVII. PzK：PzK 为装甲军，罗马数字按番号对应；现采用“第47装甲军”；base/data/campaigns/france.usc/units.yml（ger_mot_42）；俄文 XXXXVII. PzK"}
+{"n": 16776, "note": "z.b.V. \"Aosta\"：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““奥斯塔”特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_res_dlc10）；俄文 z.b.V. \"Aosta\""}
+{"n": 16778, "note": "zbV 'Kaukasien'：Kaukasien 是高加索的德语称呼；z.b.V.为特遣；现采用““高加索”特遣队”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_pzgr_dlc4）；俄文 zbV «Kaukasien»", "text": "“高加索”特遣队"}
+{"n": 16719, "note": "‘Großdeutschland’ Div.：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“大德意志师”；dlc8/data/campaigns/kursk.usc/units.yml（ger_gd_dlc8）；俄文 «Großdeutschland» Div."}
+{"n": 16720, "note": "‘Großdeutschland’ Div. (KG)：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“大德意志师（战斗群）”；dlc9/data/campaigns/berlin.usc/units.yml（ger_gd_dlc9）；俄文 ‘Großdeutschland’ Div. (KG)"}
+{"n": 15081, "note": "Cretan Irregulars：非正规军名称，民族/地点和分组保留；现采用“克里特岛非正规军”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（gr_inf_40）；俄文 Cretan Irregulars"}
+{"n": 15297, "note": "Evros Bde.：旅级称号与序号、国别和单位资源一致；现采用“埃夫罗斯旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（gr_inf_40）；俄文 Evros Bde."}
+{"n": 15796, "note": "I ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第1步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 I ΜΠ"}
+{"n": 15720, "note": "II ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第2步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 II ΜΠ"}
+{"n": 15786, "note": "IV ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第4步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 IV ΜΠ"}
+{"n": 15793, "note": "IX ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第9步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 IX ΜΠ"}
+{"n": 16056, "note": "Nestos Bde：旅级称号与序号、国别和单位资源一致；现采用“奈斯托斯旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（gr_inf_40）；俄文 Nestos Bde"}
+{"n": 16601, "note": "VIII ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第8步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 VIII ΜΠ"}
+{"n": 16715, "note": "X ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第10步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 X ΜΠ"}
+{"n": 16686, "note": "XI ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第11步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 XI ΜΠ"}
+{"n": 16674, "note": "XIII ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第13步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 XIII ΜΠ"}
+{"n": 16700, "note": "XV ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第15步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 XV ΜΠ"}
+{"n": 16696, "note": "XVII ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第17步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 XVII ΜΠ"}
+{"n": 16330, "note": "Reste ung.：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“匈牙利部队残部”；dlc5/data/campaigns/don.usc/units.yml（hun_inf_dlc5）；俄文 Reste ung."}
+{"n": 15032, "note": "Briggs Force：具名部队或集群的专名及编组描述对应；现采用“布里格斯部队”；dlc6/data/campaigns/desert.usc/units.yml（ind_inf_dlc6）；俄文 Briggs Force"}
+{"n": 15068, "note": "Coast Force：具名部队或集群的专名及编组描述对应；现采用“海岸部队”；dlc7/data/campaigns/fox.usc/units.yml（ind_inf_dlc7）；俄文 Coast Force"}
+{"n": 16726, "note": "\"3 Gennaio\" CCNN：CC.NN. 为意大利黑衫部队，日期称号和番号保留；现采用““1月3日”黑衫师”；dlc5/data/campaigns/don.usc/units.yml（ita_inf_dlc5）；俄文 CCNN «3 Gennaio»"}
+{"n": 16725, "note": "\"23 Marzo\" CCNN：CC.NN. 为意大利黑衫部队，日期称号和番号保留；现采用““3月23日”黑衫师”；dlc5/data/campaigns/don.usc/units.yml（ita_inf_dlc5）；俄文 CCNN «23 Marzo»"}
+{"n": 13547, "note": "4ª CC.NN. \"3 Gennaio\"：CC.NN. 为意大利黑衫部队，日期称号和番号保留；现采用“第4“1月3日”黑衫师”；dlc6/data/campaigns/desert.usc/units.yml（ita_ccnn_dlc6）；俄文 4ª CC.NN. «3 Gennaio»"}
+{"n": 11401, "note": "1ª CC.NN. \"23 Marzo\"：CC.NN. 为意大利黑衫部队，日期称号和番号保留；现采用“第1“3月23日”黑衫师”；dlc6/data/campaigns/desert.usc/units.yml（ita_ccnn_dlc6）；俄文 1ª CC.NN. «23 Marzo»"}
+{"n": 12425, "note": "2ª CC.NN. \"28 Ottobre\"：CC.NN. 为意大利黑衫部队，日期称号和番号保留；现采用“第2“10月28日”黑衫师”；dlc6/data/campaigns/desert.usc/units.yml（ita_ccnn_dlc6）；俄文 2ª CC.NN. «28 Ottobre»"}
+{"n": 16734, "note": "'Zara'：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““扎拉””；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ita_inf_39）；俄文 «Zara»"}
+{"n": 14906, "note": "Adi Ugri Garrrison：驻军名称保留对应地点，未增加编制级别；现采用“门德费拉驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Adi Ugri Garrrison"}
+{"n": 14907, "note": "Adua Garrrison：驻军名称保留对应地点，未增加编制级别；现采用“阿杜瓦驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Adua Garrrison"}
+{"n": 14908, "note": "African irregulars：非正规军名称，民族/地点和分组保留；现采用“非洲非正规军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 African irregulars"}
+{"n": 14951, "note": "Barce Garrison：驻军名称保留对应地点，未增加编制级别；现采用“巴卡驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Барки"}
+{"n": 14964, "note": "Benghazi Garrison：驻军名称保留对应地点，未增加编制级别；现采用“班加西驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Гарнизон Бенгази"}
+{"n": 15063, "note": "Centauro (parts)：Centauro 为半人马称号，parts 表明部分兵力，保留；现采用“半人马（部分兵力）”；base/data/campaigns/france.usc/units.yml（ita_arm_42）；俄文 Centauro (част.)"}
+{"n": 15067, "note": "Cirene Garrison：驻军名称保留对应地点，未增加编制级别；现采用“昔兰尼驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Кирены"}
+{"n": 16797, "note": "Corpo Italiano di Liberazione：同一单位长短名15040 CIL已采用意大利解放军团；现采用“意大利解放军团”；base/data/campaigns/france.usc/units.yml（ita_allied_43）；同组CIL=意大利解放军团；俄文 Corpo Italiano di Liberazione", "text": "意大利解放军团"}
+{"n": 15097, "note": "Dessie Garrison：驻军名称保留对应地点，未增加编制级别；现采用“德西驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Дэссе"}
+{"n": 15291, "note": "El Faschia Garrison：驻军名称保留对应地点，未增加编制级别；现采用“法奇亚驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Гарнизон Эль-Фаши"}
+{"n": 15365, "note": "Falaga Pass：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“法拉加山口”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Falaga Pass"}
+{"n": 15434, "note": "Ft. Capuzzo：要塞地点及短标签对应；现采用“卡普佐堡”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Ft. Capuzzo"}
+{"n": 15441, "note": "Ft. Toselli Garrison：驻军名称保留对应地点，未增加编制级别；现采用“托赛里堡驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Гарнизон форта Тозелли"}
+{"n": 15454, "note": "Gazala Garrison：驻军名称保留对应地点，未增加编制级别；现采用“加扎拉驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Гарнизон Газалы"}
+{"n": 15457, "note": "GdC \"Legnano\"：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““莱尼亚诺”战斗群”；dlc8/data/campaigns/zitadelle.usc/units.yml（ita_allied_dlc8）；俄文 GdC «Legnano»"}
+{"n": 15458, "note": "GdC \"Mantona\"：GdC Mantona 为 Mantova 的源拼写误差，意大利陆军官方资料与1838地名、104师名称一致：https://www.esercito.difesa.it/comunicazione/calendesercito/Documents/calen_04.pdf#page=26；现采用““曼托瓦”战斗群”；dlc8/data/campaigns/zitadelle.usc/units.yml（ita_allied_dlc8）；俄文 GdC «Mantona»", "text": "“曼托瓦”战斗群"}
+{"n": 15469, "note": "Gobwen Garrison：驻军名称保留对应地点，未增加编制级别；现采用“戈布文驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Губ Вейна"}
+{"n": 15721, "note": "II. Brig. cav. coloniale：旅级称号与序号、国别和单位资源一致；现采用“第2殖民地骑兵旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_cav_dlc6）；俄文 II. Brig. cav. coloniale"}
+{"n": 15722, "note": "II. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第2殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 II. Brigata coloniale"}
+{"n": 15712, "note": "III. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第3殖民地旅”；dlc7/data/campaigns/fox.usc/units.yml（ita_col_dlc7）；俄文 III. Brigata coloniale"}
+{"n": 15789, "note": "IV. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第4殖民地旅”；dlc7/data/campaigns/fox.usc/units.yml（ita_col_dlc7）；俄文 IV. Brigata coloniale"}
+{"n": 15794, "note": "IX. Brigate coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第9殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 IX. Brigate coloniale"}
+{"n": 15815, "note": "Italian Elements：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“意大利部队的一部”；base/data/campaigns/france.usc/units.yml（ita_inf_42）；俄文 Итальянские соединения"}
+{"n": 15900, "note": "KG 'Hecker'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“赫克尔战斗群”；dlc7/data/campaigns/fox.usc/units.yml（ita_ab_dlc7）；俄文 KG «Hecker»"}
+{"n": 15912, "note": "KG 'Regina'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“里贾纳战斗群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ita_inf_39）；俄文 KG «Regina»"}
+{"n": 15997, "note": "L Brig. Speciale：旅级称号与序号、国别和单位资源一致；现采用“第50特种旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_arm_late_dlc6）；俄文 L Brig. Speciale"}
+{"n": 15996, "note": "LXX. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第70殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 LXX. Brigata coloniale"}
+{"n": 15992, "note": "LXXV. Btl coloniale：Btl 表示营，coloniale 指殖民地部队；现采用“第75殖民地营”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 LXXV. Btl coloniale"}
+{"n": 16026, "note": "Massaua Garrison：驻军名称保留对应地点，未增加编制级别；现采用“马萨瓦驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Массауа"}
+{"n": 16032, "note": "Merille tribes I：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“梅里尔第1部落”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Merille tribes I"}
+{"n": 16033, "note": "Merille tribes II：罗马数字 II 与梅里尔第2部落对应；现采用“梅里尔第2部落”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Merille tribes II"}
+{"n": 16034, "note": "Merille tribes III：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“梅里尔第3部落”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Merille tribes III"}
+{"n": 16044, "note": "Moyale Garrison：驻军名称保留对应地点，未增加编制级别；现采用“摩亚雷驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Мояле"}
+{"n": 16052, "note": "Naval Base Augusta：Naval Base 为海军基地，保留地名；现采用“奥古斯塔海军基地”；base/data/campaigns/france.usc/units.yml（ita_inf_42）；俄文 База ВМФ в Аугусте"}
+{"n": 16053, "note": "Naval Base Messina：Naval Base 为海军基地，保留地名；现采用“墨西拿海军基地”；base/data/campaigns/france.usc/units.yml（ita_inf_42）；俄文 База ВМФ в Мессине"}
+{"n": 16054, "note": "Naval Base Syracuse：同地地图2374 Siracusa与目标6529 Syracuse均采用叙拉古；现采用“叙拉古海军基地”；base/data/campaigns/france.usc/units.yml（ita_inf_42）；俄文 База ВМФ в Сиракузах", "text": "叙拉古海军基地"}
+{"n": 16055, "note": "Naval Base Trapani：Naval Base 为海军基地，保留地名；现采用“特拉帕尼海军基地”；base/data/campaigns/france.usc/units.yml（ita_inf_42）；俄文 База ВМФ в Трапани"}
+{"n": 16113, "note": "Pistoia (remnants)：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“皮斯托亚（残部）”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Pistoia (remnants)"}
+{"n": 16127, "note": "Port Defense E：E 与俄文 В（东）一致；现采用“港口东部防御”；base/data/campaigns/france.usc/units.yml（ita_inf_42）；俄文 Оборона порта (В)", "text": "港口东部防御"}
+{"n": 16128, "note": "Port Defense N：N 与俄文 С（北）一致；现采用“港口北部防御”；base/data/campaigns/france.usc/units.yml（ita_inf_42）；俄文 Оборона порта (С)", "text": "港口北部防御"}
+{"n": 16329, "note": "Reste ital.：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“意大利部队残部”；dlc5/data/campaigns/don.usc/units.yml（ita_inf_dlc5）；俄文 Reste ital."}
+{"n": 16504, "note": "Sollum：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“索鲁姆”；dlc7/data/campaigns/fox.usc/units.yml（ita_inf_dlc7）；俄文 Sollum"}
+{"n": 16505, "note": "Sollum Garrison：驻军名称保留对应地点，未增加编制级别；现采用“索鲁姆驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Сочинский гарнизон"}
+{"n": 16586, "note": "Tobruk East Sector A：Sector 表示分区，保持地点及区段编号；现采用“托布鲁克东分区A”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Tobruk East Sector A"}
+{"n": 16587, "note": "Tobruk East Sector B：Sector 表示分区，保持地点及区段编号；现采用“托布鲁克东分区B”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Tobruk East Sector B"}
+{"n": 16590, "note": "Tobruk West Sector A+B：Sector 表示分区，保持地点及区段编号；现采用“托布鲁克西分区A+B”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Tobruk West Sector A+B"}
+{"n": 16591, "note": "Tobruk West Sector C：Sector 表示分区，保持地点及区段编号；现采用“托布鲁克西分区C”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Tobruk West Sector C"}
+{"n": 16613, "note": "V. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第5殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 V. Brigata coloniale"}
+{"n": 16605, "note": "VI. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第6殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 VI. Brigata coloniale"}
+{"n": 16615, "note": "Valdia Garrison：驻军名称保留对应地点，未增加编制级别；现采用“瓦尔迪亚驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Вальдии"}
+{"n": 16716, "note": "X. Brigate coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第10殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 X. Brigate coloniale"}
+{"n": 16672, "note": "XCI. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第91殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XCI. Brigata coloniale"}
+{"n": 16671, "note": "XCII. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第92殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XCII. Brigata coloniale"}
+{"n": 16688, "note": "XI. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第11殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XI. Brigata coloniale"}
+{"n": 16679, "note": "XII. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第12殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XII. Brigata coloniale"}
+{"n": 16675, "note": "XIII. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第13殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XIII. Brigata coloniale"}
+{"n": 16681, "note": "XIV. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第14殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XIV. Brigata coloniale"}
+{"n": 16684, "note": "XIX. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第19殖民地旅”；dlc7/data/campaigns/fox.usc/units.yml（ita_col_dlc7）；俄文 XIX. Brigata coloniale"}
+{"n": 16693, "note": "XL. Btl coloniale：Btl 表示营，coloniale 指殖民地部队；现采用“第40殖民地营”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XL. Btl coloniale"}
+{"n": 16692, "note": "XLI. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第41殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XLI. Brigata coloniale"}
+{"n": 16690, "note": "XLII. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第42殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XLII. Brigata coloniale"}
+{"n": 16691, "note": "XLIV. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第44殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XLIV. Brigata coloniale"}
+{"n": 16701, "note": "XV. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第15殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XV. Brigata coloniale"}
+{"n": 16697, "note": "XVII. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第17殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XVII. Brigata coloniale"}
+{"n": 16694, "note": "XVIII. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第18殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XVIII. Brigata coloniale"}
+{"n": 16712, "note": "XX. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第20殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XX. Brigata coloniale"}
+{"n": 16705, "note": "XXI. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第21殖民地旅”；dlc7/data/campaigns/fox.usc/units.yml（ita_col_dlc7）；俄文 XXI. Brigata coloniale"}
+{"n": 16704, "note": "XXII. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第22殖民地旅”；dlc7/data/campaigns/fox.usc/units.yml（ita_col_dlc7）；俄文 XXII. Brigata coloniale"}
+{"n": 16703, "note": "XXIII. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第23殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XXIII. Brigata coloniale"}
+{"n": 16706, "note": "XXV. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第25殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 XXV. Brigata coloniale"}
+{"n": 16710, "note": "XXX. Corpo (remnants)：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第30军（残部）”；base/data/campaigns/france.usc/units.yml（ita_inf_42）；俄文 XXX. Corpo (остатки)"}
+{"n": 14996, "note": "Brig. A：旅级称号与序号、国别和单位资源一致；现采用“A旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nl_inf_40）；俄文 Brig. A"}
+{"n": 14997, "note": "Brig. B：旅级称号与序号、国别和单位资源一致；现采用“B旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nl_inf_40）；俄文 Brig. B"}
+{"n": 15000, "note": "Brig. G：旅级称号与序号、国别和单位资源一致；现采用“G旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nl_inf_40）；俄文 Brig. G"}
+{"n": 15470, "note": "Gp IJssel-Noord：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“艾瑟尔河北集群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nl_inf_40）；俄文 Gp IJssel-Noord"}
+{"n": 15471, "note": "Gp IJssel-Zuid：荷兰语 Zuid 为南、Noord 为北，英德文明确 Zuid；俄文误复用北组，现译正确；现采用“艾瑟尔河南集群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nl_inf_40）；俄文 Gp IJssel-Noord"}
+{"n": 16057, "note": "Noordfront：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“北方战线”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nl_inf_40）；俄文 Noordfront"}
+{"n": 16071, "note": "Oostfront：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“东线”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nl_inf_40）；俄文 Oostfront"}
+{"n": 16109, "note": "Peel Div.：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“皮尔师”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nl_inf_40）；俄文 Peel Div."}
+{"n": 16652, "note": "Westfront：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“西线”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nl_inf_40）；俄文 Westfront"}
+{"n": 16718, "note": "Zuidfront：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“南线”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nl_inf_40）；俄文 Zuidfront"}
+{"n": 16051, "note": "NZD：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“新西兰师”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（nz_inf_41）；俄文 NZD"}
+{"n": 15054, "note": "Carpathian Bde.：旅级称号与序号、国别和单位资源一致；现采用“喀尔巴阡旅”；dlc7/data/campaigns/fox.usc/units.yml（pol_inf_dlc7）；俄文 Carpathian Bde."}
+{"n": 15055, "note": "Carpathian Brigade：旅级称号与序号、国别和单位资源一致；现采用“喀尔巴阡旅”；dlc6/data/campaigns/desert.usc/units.yml（pol_inf_dlc6）；俄文 Carpathian Brigade"}
+{"n": 15065, "note": "Chełmska Bde：旅级称号与序号、国别和单位资源一致；现采用“切姆斯卡旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（pol_inf_39）；俄文 Chełmska Bde"}
+{"n": 16124, "note": "Pomorska Bde：旅级称号与序号、国别和单位资源一致；现采用“波莫尔斯卡旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（pol_inf_39）；俄文 Pomorska Bde"}
+{"n": 16651, "note": "Westerplatte Garrison：驻军名称保留对应地点，未增加编制级别；现采用“韦斯特普拉特驻军”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（pol_inf_39）；俄文 Гарнизон Вестерплатте"}
+{"n": 14962, "note": "Bde. Ziegler：旅级称号与序号、国别和单位资源一致；现采用“齐格勒旅”；dlc2/data/campaigns/barbarossa.usc/units.yml（rom_cav_41）；俄文 Bde. Ziegler"}
+{"n": 15077, "note": "Corpul II.：罗马尼亚 Corpul 为军级编制，核对编号；现采用“罗马尼亚第2军”；dlc9/data/campaigns/berlin.usc/units.yml（rom_s_inf_dlc9）；俄文 Corpul II."}
+{"n": 15078, "note": "Corpul IV.：罗马尼亚 Corpul 为军级编制，核对编号；现采用“罗马尼亚第4军”；dlc9/data/campaigns/berlin.usc/units.yml（rom_s_mtn_dlc9）；俄文 Corpul IV."}
+{"n": 15080, "note": "Corpul VI.：罗马尼亚 Corpul 为军级编制，核对编号；现采用“罗马尼亚第6军”；dlc9/data/campaigns/berlin.usc/units.yml（rom_s_inf_dlc9）；俄文 Corpul VI."}
+{"n": 15079, "note": "Corpul VII.：罗马尼亚 Corpul 为军级编制，核对编号；现采用“罗马尼亚第7军”；dlc9/data/campaigns/berlin.usc/units.yml（rom_s_inf_dlc9）；俄文 Corpul VII."}
+{"n": 15092, "note": "D. 'Tudor Vladimirescu'：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“罗马尼亚“图多尔·弗拉迪米雷斯库”师”；dlc9/data/campaigns/berlin.usc/units.yml（rom_s_inf_dlc9）；俄文 D. 'Tudor Vladimirescu'"}
+{"n": 15090, "note": "D. Blindata-Instructie：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“罗马尼亚装甲训练师”；dlc9/data/campaigns/balaton.usc/units.yml（rom_s_arm_dlc9）；俄文 D. Blindata-Instructie"}
+{"n": 15091, "note": "D. Gardă de Instructie：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“罗马尼亚近卫训练师”；dlc9/data/campaigns/balaton.usc/units.yml（rom_s_inf_dlc9）；俄文 D. Gardă de Instructie"}
+{"n": 15098, "note": "Det. 'Korne'：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““科恩”分队”；dlc3/data/campaigns/moscow.usc/units.yml（rom_cav_dlc3）；俄文 Det. 'Korne'"}
+{"n": 15635, "note": "Grupul Blindat \"Niculescu\"：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““尼科莱斯库”装甲集群”；dlc9/data/campaigns/balaton.usc/units.yml（rom_s_arm_dlc9）；俄文 Grupul Blindat \"Niculescu\""}
+{"n": 15788, "note": "IV. AK (Remnants)：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第4军（残部）”；dlc4/data/campaigns/stalingrad.usc/units.yml（rom_inf_dlc4）；俄文 IV. AK (остатки)"}
+{"n": 16612, "note": "V. AK (Remnants)：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第5军（残部）”；dlc4/data/campaigns/stalingrad.usc/units.yml（rom_inf_dlc4）；俄文 V. AK (остатки)"}
+{"n": 15086, "note": "DF di Marina \"X\"：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““X”海军步兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（rsi_inf_dlc10）；俄文 DF di Marina \"X\""}
+{"n": 15155, "note": "Divisione 'Etna'：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““埃特纳”师”；dlc10/data/campaigns/ardennes.usc/units.yml（rsi_inf_dlc10）；俄文 Divisione 'Etna'"}
+{"n": 15618, "note": "Grp Corazzato 'San Giusto'：具名部队或集群的专名及编组描述对应；现采用““圣朱斯托”装甲集群”；dlc10/data/campaigns/ardennes.usc/units.yml（rsi_arm_dlc10）；俄文 Grp Corazzato 'San Giusto'"}
+{"n": 16733, "note": "'Mamachai' reg.：团级名称与序号及单位资源对应；现采用““玛玛查”团”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_inf_41）；俄文 «Mamachai» reg."}
+{"n": 14924, "note": "Astrakhan District：俄文 Астраханский военный округ 明确为军区；现采用“阿斯特拉罕军区”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_inf_dlc4）；俄文 Астраханский военный округ", "text": "阿斯特拉罕军区"}
+{"n": 14930, "note": "Azov Garrison：驻军名称保留对应地点，未增加编制级别；现采用“亚速驻军”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_nvl_dlc4）；俄文 Азовский гарнизон"}
+{"n": 14947, "note": "Baku Garrison：驻军名称保留对应地点，未增加编制级别；现采用“巴库驻军”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_mil_dlc4）；俄文 Бакинский гарнизон"}
+{"n": 14958, "note": "Batumi Garrison：驻军名称保留对应地点，未增加编制级别；现采用“巴统驻军”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_nvl_dlc4）；俄文 Батумский гарнизон"}
+{"n": 14965, "note": "Berdyansk：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“别尔江斯克”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_nvl_41）；俄文 Бердянск"}
+{"n": 15064, "note": "Central Front：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“中央方面军”；dlc8/data/campaigns/zitadelle.usc/units.yml（sov_inf_dlc8）；俄文 Центральный фронт"}
+{"n": 15069, "note": "Coastal Army：俄文 Приморская армия，和已审司令部4317一致；现采用“滨海集团军”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_inf_dlc4）；俄文 Приморская армия", "text": "滨海集团军"}
+{"n": 15070, "note": "Coastal Army I：同一军的游戏分组序号I，保留后缀，避免当作第1集团军；现采用“滨海集团军I”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_inf_dlc4）；俄文 Приморская армия I", "text": "滨海集团军I"}
+{"n": 15071, "note": "Coastal Army II：同15069、保留分组后缀II；现采用“滨海集团军II”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_inf_dlc4）；俄文 Приморская армия II", "text": "滨海集团军II"}
+{"n": 15072, "note": "Coastal Army III：同15069、保留分组后缀III；现采用“滨海集团军III”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_inf_dlc4）；俄文 Приморская армия III", "text": "滨海集团军III"}
+{"n": 15073, "note": "Coastal Army IV：同15069、保留分组后缀IV；现采用“滨海集团军IV”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_inf_dlc4）；俄文 Приморская армия IV", "text": "滨海集团军IV"}
+{"n": 15287, "note": "East Bank Artillery：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“东岸炮兵部队”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_inf_dlc4）；俄文 Левобережная артиллерия"}
+{"n": 15959, "note": "Kerch Garrison：驻军名称保留对应地点，未增加编制级别；现采用“刻赤驻军”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_nvl_dlc4）；俄文 Керченский гарнизон"}
+{"n": 15961, "note": "Kiev Fortress：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“基辅要塞”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_inf_41）；俄文 Киевская крепость"}
+{"n": 15976, "note": "Kremlin Reg.：团级名称与序号及单位资源对应；现采用“克里姆林团”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_inf_41）；俄文 Кремлёвский полк"}
+{"n": 16025, "note": "Mariupol：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“马里乌波尔”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_nvl_41）；俄文 Мариуполь"}
+{"n": 16028, "note": "Maxim Gorky (I)：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“马克西姆·高尔基（I）”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_inf_41）；俄文 Максим Горький (I)"}
+{"n": 16027, "note": "Maxim Gorky (II)：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“马克西姆·高尔基（II）”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_inf_41）；俄文 Максим Горький (II)"}
+{"n": 16043, "note": "Mot. Rifle Bde.：旅级称号与序号、国别和单位资源一致；现采用“摩托化步兵旅”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mrd_41）；俄文 Мотострелк. бргд."}
+{"n": 16045, "note": "NO Dnipro：俄文 НО Днепр 与 sov_mil 类型表明为第聂伯罗地区民兵；现译采用现代 Dnipro 音译，保留现有可识别名称；现采用“迪尼普民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Днепр"}
+{"n": 16046, "note": "NO Kremenchug：俄文 НО 与民兵单位资源匹配，保留地点名；现采用“克勒曼楚民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Кременчуг"}
+{"n": 16047, "note": "NO Nikolaev：俄文 НО 与民兵单位资源匹配，保留地点名；现采用“尼古拉耶夫民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Николаев"}
+{"n": 16048, "note": "NO Rostov：俄文 НО 与民兵单位资源匹配，保留地点名；现采用“罗斯托夫民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Ростов"}
+{"n": 16049, "note": "NO Stalino：俄文 НО 与民兵单位资源匹配，保留地点名；现采用“斯大林诺民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Сталино"}
+{"n": 16050, "note": "NO Zhitomir：俄文 НО 与民兵单位资源匹配，保留地点名；现采用“日托米尔民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Житомир"}
+{"n": 16058, "note": "Novorossiysk Garrison：驻军名称保留对应地点，未增加编制级别；现采用“新罗西斯克驻军”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_nvl_dlc4）；俄文 Новороссийский гарнизон"}
+{"n": 16097, "note": "Partisans I：游击队及罗马数字序号对应；现采用“第1游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans I"}
+{"n": 16098, "note": "Partisans II：游击队及罗马数字序号对应；现采用“第2游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans II"}
+{"n": 16099, "note": "Partisans III：游击队及罗马数字序号对应；现采用“第3游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans III"}
+{"n": 16100, "note": "Partisans IV：游击队及罗马数字序号对应；现采用“第4游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans IV"}
+{"n": 16101, "note": "Partisans IX：游击队及罗马数字序号对应；现采用“第9游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans IX"}
+{"n": 16102, "note": "Partisans V：游击队及罗马数字序号对应；现采用“第5游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans V"}
+{"n": 16103, "note": "Partisans VI：游击队及罗马数字序号对应；现采用“第6游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans VI"}
+{"n": 16104, "note": "Partisans VII：游击队及罗马数字序号对应；现采用“第7游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans VII"}
+{"n": 16105, "note": "Partisans VIII：游击队及罗马数字序号对应；现采用“第8游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans VIII"}
+{"n": 16106, "note": "Partisans X：游击队及罗马数字序号对应；现采用“第10游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans X"}
+{"n": 16107, "note": "Partisans XI：游击队及罗马数字序号对应；现采用“第11游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans XI"}
+{"n": 16108, "note": "Partisans XII：游击队及罗马数字序号对应；现采用“第12游击队”；dlc4/data/scenarios/seydlitz.usc/units.yml（sov_mil_dlc4）；俄文 Partisans XII"}
+{"n": 16123, "note": "Poltava Militia：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“波尔塔瓦民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 Полтавское ополчение"}
+{"n": 16295, "note": "Refinery Security：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“炼油厂警卫”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_mil_dlc4）；俄文 Охрана нефтезавода"}
+{"n": 16342, "note": "Rostov Militia：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“罗斯托夫民兵”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_mil_dlc4）；俄文 Ростовское ополчение"}
+{"n": 16488, "note": "Sevastopol Fortress (I)：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“塞瓦斯托波尔要塞（I）”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_inf_41）；俄文 Севастопольская крепость (I)"}
+{"n": 16487, "note": "Sevastopol Fortress (II)：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“塞瓦斯托波尔要塞（II）”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_inf_41）；俄文 Севастопольская крепость (II)"}
+{"n": 16486, "note": "Sevastopol Fortress (III)：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“塞瓦斯托波尔要塞（III）”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_inf_41）；俄文 Севастопольская крепость (III)"}
+{"n": 16489, "note": "Sevastopol Garrison：驻军名称保留对应地点，未增加编制级别；现采用“塞瓦斯托波尔驻军”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_nvl_dlc4）；俄文 Севастопольский гарнизон"}
+{"n": 16503, "note": "Sochi Garrison：驻军名称保留对应地点，未增加编制级别；现采用“索契驻军”；dlc4/data/campaigns/stalingrad.usc/units.yml（sov_nvl_dlc4）；俄文 Сочинский гарнизон"}
+{"n": 16580, "note": "Taganrog：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“塔甘罗格”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_nvl_41）；俄文 Таганрог"}
+{"n": 15142, "note": "División Azul：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“蓝色师”；dlc10/data/campaigns/ardennes.usc/units.yml（spa_mot_dlc10）；俄文 División Azul"}
+{"n": 15099, "note": "DivGr Hannibal：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““汉尼拔”师级战斗群”；dlc9/data/campaigns/berlin.usc/units.yml（ss_inf_dlc9）；俄文 DivGr Hannibal"}
+{"n": 15378, "note": "Festung Charkow：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“哈尔科夫要塞”；dlc5/data/campaigns/don.usc/units.yml（ss_winf_dlc5）；俄文 Festung Charkow"}
+{"n": 15798, "note": "I. SS-PzK：PzK 为装甲军，罗马数字按番号对应；现采用“党卫军第1装甲军”；base/data/campaigns/france.usc/units.yml（ss_pzgr_42）；俄文 I. SS-PzK"}
+{"n": 15726, "note": "II. SS-PzK：PzK 为装甲军，罗马数字按番号对应；现采用“党卫军第2装甲军”；base/data/campaigns/france.usc/units.yml（ss_pzgr_42）；俄文 II. SS-PzK"}
+{"n": 15792, "note": "IX SS Geb.K：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军第9山地军”；dlc9/data/campaigns/balaton.usc/units.yml（ss_geb_dlc9）；俄文 IX SS Geb.K"}
+{"n": 15863, "note": "KG SS 'Schäfer'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“党卫军“舍费尔”战斗群”；dlc9/data/campaigns/berlin.usc/units.yml（ss_inf_dlc9）；俄文 KG SS 'Schäfer'"}
+{"n": 15874, "note": "KG Spindler：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“施平德勒战斗群”；base/data/campaigns/france.usc/units.yml（ss_pzgr_42）；俄文 KG Spindler"}
+{"n": 16008, "note": "Lett-Bat.：营级名称与序号及单位资源对应；现采用“拉脱维亚营”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 Lett-Bat."}
+{"n": 16416, "note": "SS 'Das Reich' Reg. D.：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“帝国”德意志团”；dlc5/data/campaigns/don.usc/units.yml（ss_wpzgr_dlc5）；俄文 SS «Das Reich» Reg. D."}
+{"n": 16417, "note": "SS 'Das Reich' Reg. F.：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“帝国”元首团”；dlc5/data/campaigns/don.usc/units.yml（ss_wpzgr_dlc5）；俄文 SS «Das Reich» Reg. F."}
+{"n": 16379, "note": "SS Br. ‘Langemarck’ ：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“兰格马克”旅 ”；dlc9/data/campaigns/berlin.usc/units.yml（ss_wleg_dlc9）；俄文 SS Br. ‘Langemarck’ "}
+{"n": 16381, "note": "SS Kav. Div.：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军骑兵师”；dlc8/data/campaigns/kursk.usc/units.yml（ss_cav_dlc8）；俄文 SS Kav. Div."}
+{"n": 16382, "note": "SS Kav. Div. (Ma)：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军骑兵师（主力）”；dlc8/data/campaigns/kursk.usc/units.yml（ss_cav_dlc8）；俄文 SS Kav. Div. (Ma)"}
+{"n": 16442, "note": "SS-Br. ‘Charlemagne’：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“查理曼大帝”旅”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Charlemagne’"}
+{"n": 16443, "note": "SS-Br. ‘Charlemagne’ (Rst)：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“查理曼大帝”旅（残部）”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Charlemagne’ (Rst)"}
+{"n": 16444, "note": "SS-Br. ‘Langemarck’：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“兰格马克”旅”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Langemarck’"}
+{"n": 16445, "note": "SS-Br. ‘Langemarck’ (KG)：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“兰格马克”旅（战斗群）”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Langemarck’ (KG)"}
+{"n": 16446, "note": "SS-Br. ‘Nederland’：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“尼德兰”旅”；dlc9/data/campaigns/berlin.usc/units.yml（ss_mot_dlc9）；俄文 SS-Br. ‘Nederland’"}
+{"n": 16447, "note": "SS-Br. ‘Wallonien’：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“瓦隆人”旅”；dlc8/data/campaigns/kursk.usc/units.yml（ss_leg_dlc8）；俄文 SS-Br. «Wallonien»"}
+{"n": 16448, "note": "SS-Br. ‘Wallonien’ (KG)：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“瓦隆人”旅（战斗群）”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Wallonien’ (KG)"}
+{"n": 16449, "note": "SS-Br. ‘Wallonien’ (Ma)：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“瓦隆人”旅（主力）”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Wallonien’ (Ma)"}
+{"n": 16451, "note": "SS-Brig. ‘Wallonien’：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“瓦隆人”旅”；dlc9/data/campaigns/berlin.usc/units.yml（ss_wleg_dlc9）；俄文 SS-Brig. ‘Wallonien’"}
+{"n": 16453, "note": "SS-IR 'AH'：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用““AH”党卫军步兵团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ss_mot_40）；俄文 SS-IR «AH»"}
+{"n": 16454, "note": "SS-IR 'DF'：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用““DF”党卫军步兵团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ss_mot_40）；俄文 SS-IR «DF»"}
+{"n": 16455, "note": "SS-IR 'Germania'：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用““日耳曼尼亚”党卫军步兵团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ss_mot_40）；俄文 SS-IR «Germania»"}
+{"n": 16458, "note": "SS-Kav.Br.：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军骑兵旅”；dlc2/data/campaigns/barbarossa.usc/units.yml（ss_cav_41）；俄文 SS-Kav.Br."}
+{"n": 16461, "note": "SS-St.Br. 'Dirlewanger'：SS-St.Br. Sturmbrigade 为突击旅，同类词汇保持突击名称；现采用“党卫军“德吕万格”突击旅”；dlc9/data/campaigns/berlin.usc/units.yml（ss_inf_dlc9）；俄文 SS-St.Br. 'Dirlewanger'", "text": "党卫军“德吕万格”突击旅"}
+{"n": 16326, "note": "Remnants：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“残余部队”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（swe_inf_40）；俄文 Остатки"}
+{"n": 15377, "note": "Festung Gotthard：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“戈特哈德要塞”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（sws_inf_40）；俄文 Festung Gotthard"}
+{"n": 15381, "note": "Festung Sargans：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“萨甘斯要塞”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（sws_inf_40）；俄文 Festung Sargans"}
+{"n": 15384, "note": "Festung St. Maurice：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“圣莫里斯要塞”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（sws_inf_40）；俄文 Festung St. Maurice"}
+{"n": 16297, "note": "Reg. Glattal：团级名称与序号及单位资源对应；现采用“格塔尔团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（sws_inf_40）；俄文 Reg. Glattal"}
+{"n": 16299, "note": "Reg. Tosstal：团级名称与序号及单位资源对应；现采用“托斯塔尔团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（sws_inf_40）；俄文 Reg. Tosstal"}
+{"n": 12200, "note": "26. BR Armd Bde.：旅级称号与序号、国别和单位资源一致；现采用“英国第26装甲旅”；base/data/scenarios/kasserine_axis.usc/units.yml（uk_arm_41）；俄文 26. BR Armd Bde."}
+{"n": 14903, "note": "Abyssinian irregulars I：非正规军名称，民族/地点和分组保留；现采用“阿比西尼亚第1非正规军”；dlc6/data/campaigns/desert.usc/units.yml（uk_col_dlc6）；俄文 Abyssinian irregulars I"}
+{"n": 14904, "note": "Abyssinian irregulars II：非正规军名称，民族/地点和分组保留；现采用“阿比西尼亚第2非正规军”；dlc6/data/campaigns/desert.usc/units.yml（uk_col_dlc6）；俄文 Abyssinian irregulars II"}
+{"n": 14936, "note": "BLADE Force：具名部队或集群的专名及编组描述对应；现采用“布雷德特遣队”；base/data/campaigns/france.usc/units.yml（uk_arm_41）；俄文 BLADE Force"}
+{"n": 14970, "note": "Blade Force：具名部队或集群的专名及编组描述对应；现采用“布雷德特遣队”；dlc7/data/campaigns/fox.usc/units.yml（uk_arm_dlc7）；俄文 Blade Force"}
+{"n": 15022, "note": "Brigade Piron：旅级称号与序号、国别和单位资源一致；现采用“皮龙旅”；base/data/campaigns/france.usc/units.yml（uk_inf_42）；俄文 Brigade Piron"}
+{"n": 15023, "note": "Brigade Prinses Irene：旅级称号与序号、国别和单位资源一致；现采用“艾琳公主旅”；base/data/campaigns/france.usc/units.yml（uk_inf_42）；俄文 Brigade Prinses Irene"}
+{"n": 15045, "note": "Cairo Garrison：驻军名称保留对应地点，未增加编制级别；现采用“开罗驻军”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Гарнизон Каира"}
+{"n": 15046, "note": "Cairo Garrison II：驻军名称保留对应地点，未增加编制级别；现采用“开罗驻军II”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Гарнизон Каира II"}
+{"n": 15047, "note": "Cairo Garrison III：驻军名称保留对应地点，未增加编制级别；现采用“开罗驻军III”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Гарнизон Каира III"}
+{"n": 15048, "note": "Cairo Garrison IV：驻军名称保留对应地点，未增加编制级别；现采用“开罗驻军IV”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Гарнизон Каира IV"}
+{"n": 15050, "note": "Canal Troops I：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“运河部队I”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Canal Troops I"}
+{"n": 15051, "note": "Canal Troops II：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“运河部队II”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Canal Troops II"}
+{"n": 15052, "note": "Canal Troops III：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“运河部队III”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Canal Troops III"}
+{"n": 15066, "note": "Churchill Group：具名部队或集群的专名及编组描述对应；现采用“丘吉尔集群”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_ab_dlc10）；俄文 Churchill Group"}
+{"n": 15074, "note": "Coastal Force Dover：沿岸编组与地点/功能名称对应；现采用“多佛尔岸防部队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Береговая охрана Дувра"}
+{"n": 15082, "note": "Cyprus Vol. Force I：具名部队或集群的专名及编组描述对应；现采用“塞浦路斯志愿军I”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Cyprus Vol. Force I"}
+{"n": 15083, "note": "Cyprus Vol. Force II：具名部队或集群的专名及编组描述对应；现采用“塞浦路斯志愿军II”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Cyprus Vol. Force II"}
+{"n": 15084, "note": "Cyprus Vol. Force III：具名部队或集群的专名及编组描述对应；现采用“塞浦路斯志愿军III”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Cyprus Vol. Force III"}
+{"n": 15085, "note": "Cyprus Vol. Force IV：具名部队或集群的专名及编组描述对应；现采用“塞浦路斯志愿军IV”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Cyprus Vol. Force IV"}
+{"n": 15296, "note": "Ethiopian Irregulars：非正规军名称，民族/地点和分组保留；现采用“埃塞俄比亚非正规军”；dlc7/data/campaigns/fox.usc/units.yml（uk_col_dlc7）；俄文 Ethiopian Irregulars"}
+{"n": 15420, "note": "Fletcher Force：具名部队或集群的专名及编组描述对应；现采用“弗莱彻部队”；dlc6/data/campaigns/desert.usc/units.yml（uk_mot_dlc6）；俄文 Fletcher Force"}
+{"n": 15432, "note": "Ft. Benghaisa：要塞地点及短标签对应；现采用“本海萨堡驻军”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Ft. Benghaisa"}
+{"n": 15433, "note": "Ft. Campbell：要塞地点及短标签对应；现采用“坎贝尔堡”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Ft. Campbell"}
+{"n": 15435, "note": "Ft. Delimara：要塞地点及短标签对应；现采用“德利马拉堡驻军”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Ft. Delimara"}
+{"n": 15436, "note": "Ft. Maddalera：要塞地点及短标签对应；现采用“马达莱拉堡驻军”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Ft. Maddalera"}
+{"n": 15437, "note": "Ft. Magdalena：要塞地点及短标签对应；现采用“马格达莱纳堡”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Ft. Magdalena"}
+{"n": 15438, "note": "Ft. Mosta：要塞地点及短标签对应；现采用“莫斯塔堡”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Ft. Mosta"}
+{"n": 15439, "note": "Ft. Ricasoli：要塞地点及短标签对应；现采用“里卡索利堡”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Ft. Ricasoli"}
+{"n": 15440, "note": "Ft. Ta' Silch：要塞地点及短标签对应；现采用“塔西奇堡驻军”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Ft. Ta' Silch"}
+{"n": 15455, "note": "Gazelle Force：具名部队或集群的专名及编组描述对应；现采用“瞪羚部队”；dlc6/data/campaigns/desert.usc/units.yml（uk_mot_dlc6）；俄文 Gazelle Force"}
+{"n": 15661, "note": "HG London I：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“伦敦本土防卫队I”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 HG London I", "text": "伦敦本土防卫队I"}
+{"n": 15662, "note": "HG London II：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“伦敦本土防卫队II”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 HG London II", "text": "伦敦本土防卫队II"}
+{"n": 15663, "note": "HG London III：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“伦敦本土防卫队III”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 HG London III", "text": "伦敦本土防卫队III"}
+{"n": 15664, "note": "HG London IV：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“伦敦本土防卫队IV”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 HG London IV", "text": "伦敦本土防卫队IV"}
+{"n": 15665, "note": "HG London V：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“伦敦本土防卫队V”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 HG London V", "text": "伦敦本土防卫队V"}
+{"n": 15666, "note": "HG London VI：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“伦敦本土防卫队VI”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 HG London VI", "text": "伦敦本土防卫队VI"}
+{"n": 15680, "note": "Hammerforce：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“铁锤部队”；dlc7/data/campaigns/fox.usc/units.yml（uk_mot_dlc7）；俄文 Hammerforce"}
+{"n": 15681, "note": "Harbor defense：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“港口守军”；dlc7/data/campaigns/fox.usc/units.yml（uk_home_40）；俄文 Harbor defense"}
+{"n": 15682, "note": "Hartforce：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“哈特部队”；dlc7/data/campaigns/fox.usc/units.yml（uk_mot_dlc7）；俄文 Hartforce"}
+{"n": 15686, "note": "Home Guard Birmingham：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“伯明翰本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Бирмингема", "text": "伯明翰本土防卫队"}
+{"n": 15687, "note": "Home Guard Bristol：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“布里斯托本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Бристоля", "text": "布里斯托本土防卫队"}
+{"n": 15688, "note": "Home Guard Cambridge：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“剑桥本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Кембриджа", "text": "剑桥本土防卫队"}
+{"n": 15689, "note": "Home Guard Cardiff：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“加的夫本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Кардиффа", "text": "加的夫本土防卫队"}
+{"n": 15690, "note": "Home Guard Exeter：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“埃克塞特本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Эксетера", "text": "埃克塞特本土防卫队"}
+{"n": 15691, "note": "Home Guard Gloucester：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“格洛斯特本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Глочестера", "text": "格洛斯特本土防卫队"}
+{"n": 15692, "note": "Home Guard Ipswich：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“伊普斯威奇本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Ипсвича", "text": "伊普斯威奇本土防卫队"}
+{"n": 15693, "note": "Home Guard Leicester：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“莱斯特本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Лестера", "text": "莱斯特本土防卫队"}
+{"n": 15694, "note": "Home Guard Norwich：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“诺里奇本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Нориджа", "text": "诺里奇本土防卫队"}
+{"n": 15695, "note": "Home Guard Oxford：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“牛津本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Оксфорда", "text": "牛津本土防卫队"}
+{"n": 15696, "note": "Home Guard Plymouth：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“普利茅斯本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Плимута", "text": "普利茅斯本土防卫队"}
+{"n": 15697, "note": "Home Guard Portsmouth：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“朴茨茅斯本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Портсмута", "text": "朴茨茅斯本土防卫队"}
+{"n": 15698, "note": "Home Guard Southampton：Home Guard 和 HG 在英军本土守备单位中为本土防卫队，沿用15655单位及已审4133对应组织称呼；现采用“南安普敦本土防卫队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 Добровольческие силы Саутгемптона", "text": "南安普敦本土防卫队"}
+{"n": 16017, "note": "Maltese Irregulars：非正规军名称，民族/地点和分组保留；现采用“马耳他非正规军”；dlc7/data/campaigns/fox.usc/units.yml（uk_malta_dlc7）；俄文 Maltese Irregulars"}
+{"n": 16018, "note": "Maltese Irregulars I：非正规军名称，民族/地点和分组保留；现采用“马耳他非正规军I”；dlc7/data/campaigns/fox.usc/units.yml（uk_malta_dlc7）；俄文 Maltese Irregulars I"}
+{"n": 16019, "note": "Maltese Irregulars II：非正规军名称，民族/地点和分组保留；现采用“马耳他非正规军II”；dlc7/data/campaigns/fox.usc/units.yml（uk_malta_dlc7）；俄文 Maltese Irregulars II"}
+{"n": 16020, "note": "Maltese Irregulars III：非正规军名称，民族/地点和分组保留；现采用“马耳他非正规军III”；dlc7/data/campaigns/fox.usc/units.yml（uk_malta_dlc7）；俄文 Maltese Irregulars III"}
+{"n": 16021, "note": "Maltese Irregulars IV：非正规军名称，民族/地点和分组保留；现采用“马耳他非正规军IV”；dlc7/data/campaigns/fox.usc/units.yml（uk_malta_dlc7）；俄文 Maltese Irregulars IV"}
+{"n": 16022, "note": "Maltese Irregulars V：非正规军名称，民族/地点和分组保留；现采用“马耳他非正规军V”；dlc7/data/campaigns/fox.usc/units.yml（uk_malta_dlc7）；俄文 Maltese Irregulars V"}
+{"n": 16038, "note": "Minefield TF：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“雷区特遣队”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Minefield TF"}
+{"n": 16226, "note": "RAF Ground Crews I：Ground Crews 明确指空军地勤人员，保留分组编号；现采用“英国皇家空军地勤人员I”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 RAF Ground Crews I", "text": "英国皇家空军地勤人员I"}
+{"n": 16227, "note": "RAF Ground Crews II：Ground Crews 明确指空军地勤人员，保留分组编号；现采用“英国皇家空军地勤人员II”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 RAF Ground Crews II", "text": "英国皇家空军地勤人员II"}
+{"n": 16228, "note": "RAF Ground Crews III：Ground Crews 明确指空军地勤人员，保留分组编号；现采用“英国皇家空军地勤人员III”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 RAF Ground Crews III", "text": "英国皇家空军地勤人员III"}
+{"n": 16229, "note": "RAF Ground Crews IV：Ground Crews 明确指空军地勤人员，保留分组编号；现采用“英国皇家空军地勤人员IV”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 RAF Ground Crews IV", "text": "英国皇家空军地勤人员IV"}
+{"n": 16230, "note": "RAF Groundcrews：Ground Crews 明确指空军地勤人员，保留分组编号；现采用“英国皇家空军地勤人员”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 RAF Groundcrews", "text": "英国皇家空军地勤人员"}
+{"n": 16263, "note": "RN Chatham：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“查塔姆皇家海军基地”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_home_dlc10）；俄文 RN Chatham"}
+{"n": 16485, "note": "Selby Force：具名部队或集群的专名及编组描述对应；现采用“塞尔比部队”；dlc6/data/campaigns/desert.usc/units.yml（uk_inf_dlc6）；俄文 Selby Force"}
+{"n": 16506, "note": "Somali Auxiliary Corps：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“索马里辅助军”；dlc7/data/campaigns/fox.usc/units.yml（uk_col_dlc7）；俄文 Somali Auxiliary Corps"}
+{"n": 16538, "note": "Suda Sector：Sector 表示分区，保持地点及区段编号；现采用“苏达分区”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（uk_inf_39）；俄文 Suda Sector"}
+{"n": 16539, "note": "Suez Garrison：驻军名称保留对应地点，未增加编制级别；现采用“苏伊士驻军”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Гарнизон Суэца"}
+{"n": 16566, "note": "TF Porto：TF 指 Task Force（特遣队），保留人名/地名；现采用“波尔图特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（uk_arm_dlc10）；俄文 TF Porto"}
+{"n": 16588, "note": "Tobruk Garrison：驻军名称保留对应地点，未增加编制级别；现采用“托布鲁克驻军”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Гарнизон Тобрука"}
+{"n": 16596, "note": "Tymbaki Sector：Sector 表示分区，保持地点及区段编号；现采用“廷巴基分区”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（uk_inf_39）；俄文 Tymbaki Sector"}
+{"n": 16616, "note": "Victoria Lines I：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“维多利亚防线I”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Victoria Lines I"}
+{"n": 16617, "note": "Victoria Lines II：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“维多利亚防线II”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Victoria Lines II"}
+{"n": 16618, "note": "Victoria Lines III：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“维多利亚防线III”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Victoria Lines III"}
+{"n": 16619, "note": "Victoria Lines IV：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“维多利亚防线IV”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Victoria Lines IV"}
+{"n": 16620, "note": "Victoria Lines V：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“维多利亚防线V”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 Victoria Lines V"}
+{"n": 16673, "note": "XIII Corps：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“英国第13军”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 XIII Corps"}
+{"n": 16676, "note": "XIII. Corps：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第13军”；dlc7/data/campaigns/fox.usc/units.yml（uk_mot_dlc7）；俄文 XIII. Corps"}
+{"n": 16708, "note": "XXX Corps：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“英国第30军”；dlc7/data/campaigns/fox.usc/units.yml（uk_inf_dlc7）；俄文 XXX Corps"}
+{"n": 13282, "note": "3/39. Regiment：团级名称与序号及单位资源对应；现采用“第39团第3营”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf_42）；俄文 3/39. Regiment"}
+{"n": 13281, "note": "3/395. Regiment：团级名称与序号及单位资源对应；现采用“第395步兵团第3营”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf_42）；俄文 3/395. Regiment"}
+{"n": 15049, "note": "Camp Elsenborn：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“埃尔森博恩营地”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf_42）；俄文 Лагерь Эльзенборн"}
+{"n": 16282, "note": "Rear Area Troops：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“后方部队”；base/data/scenarios/wacht_am_rhein.usc/units.yml（us_inf_42）；俄文 Тыловые части"}
+{"n": 16283, "note": "Red Ball Express I：Red Ball Express 为运输队代号，保留已有中文红球快递及组别I；现采用“红球快递I”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf2_43）；俄文 Red Ball Express I"}
+{"n": 16284, "note": "Red Ball Express II：Red Ball Express 与16283同一代号，保留组别II；现采用“红球快递II”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf2_43）；俄文 Red Ball Express II"}
+{"n": 16285, "note": "Red Ball Express III：Red Ball Express 与16283同一代号，保留组别III；现采用“红球快递III”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf2_43）；俄文 Red Ball Express III"}
+{"n": 16530, "note": "Stark Force：具名部队或集群的专名及编组描述对应；现采用“斯塔克部队”；base/data/scenarios/kasserine_axis.usc/units.yml（us_inf_42）；俄文 Stark Force"}
+{"n": 16575, "note": "TF 'Benson'：TF 指 Task Force（特遣队），保留人名/地名；现采用“班森特遣队”；base/data/campaigns/france.usc/units.yml（us_arm_42）；俄文 TF «Benson»"}
+{"n": 16576, "note": "TF 'Butler'：TF 指 Task Force（特遣队），保留人名/地名；现采用“巴特勒特遣队”；base/data/campaigns/france.usc/units.yml（us_arm_cc_42）；俄文 TF «Butler»"}
+{"n": 16550, "note": "TF Allen：TF 指 Task Force（特遣队），保留人名/地名；现采用“艾伦特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Allen"}
+{"n": 16551, "note": "TF Beja：TF 指 Task Force（特遣队），保留人名/地名；现采用“贝雅特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Beja"}
+{"n": 16552, "note": "TF Bowen：TF 指 Task Force（特遣队），保留人名/地名；现采用“鲍文特遣队”；base/data/scenarios/kasserine_axis.usc/units.yml（us_inf_42）；俄文 TF Bowen"}
+{"n": 16553, "note": "TF Carraway：TF 指 Task Force（特遣队），保留人名/地名；现采用“卡拉威特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf_dlc10）；俄文 TF Carraway"}
+{"n": 16554, "note": "TF Castelo：TF 指 Task Force（特遣队），保留人名/地名；现采用“卡斯特罗特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Castelo"}
+{"n": 16555, "note": "TF Chamberlain：TF 指 Task Force（特遣队），保留人名/地名；现采用“张伯伦特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Chamberlain"}
+{"n": 16556, "note": "TF Estremoz：TF 指 Task Force（特遣队），保留人名/地名；现采用“埃什特雷莫什特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Estremoz"}
+{"n": 16557, "note": "TF Faro：TF 指 Task Force（特遣队），保留人名/地名；现采用“法罗特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Faro"}
+{"n": 16558, "note": "TF Harris：TF 指 Task Force（特遣队），保留人名/地名；现采用“哈里斯特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf_dlc10）；俄文 TF Harris"}
+{"n": 16559, "note": "TF Herren：TF 指 Task Force（特遣队），保留人名/地名；现采用“赫伦特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf_dlc10）；俄文 TF Herren"}
+{"n": 16560, "note": "TF Hodges：TF 指 Task Force（特遣队），保留人名/地名；现采用“霍奇斯特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Hodges"}
+{"n": 16561, "note": "TF Hudelson：TF 指 Task Force（特遣队），保留人名/地名；现采用“哈德尔森特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_dlc10）；俄文 TF Hudelson"}
+{"n": 16562, "note": "TF Jones：TF 指 Task Force（特遣队），保留人名/地名；现采用“琼斯特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Jones"}
+{"n": 16563, "note": "TF Linden：TF 指 Task Force（特遣队），保留人名/地名；现采用“林登特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf_dlc10）；俄文 TF Linden"}
+{"n": 16564, "note": "TF Patch：TF 指 Task Force（特遣队），保留人名/地名；现采用“帕奇特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Patch"}
+{"n": 16565, "note": "TF Patton：TF 指 Task Force（特遣队），保留人名/地名；现采用“巴顿特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Patton"}
+{"n": 16567, "note": "TF Riley：TF 指 Task Force（特遣队），保留人名/地名；现采用“莱利特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Riley"}
+{"n": 16568, "note": "TF Setubal：TF 指 Task Force（特遣队），保留人名/地名；现采用“塞图巴尔特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Setubal"}
+{"n": 16569, "note": "TF Smith：TF 指 Task Force（特遣队），保留人名/地名；现采用“史密斯特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 TF Smith"}
+{"n": 16570, "note": "TF Stark：TF 指 Task Force（特遣队），保留人名/地名；现采用“斯塔克特遣队”；dlc7/data/campaigns/fox.usc/units.yml（us_inf_dlc7）；俄文 TF Stark"}
+{"n": 16582, "note": "Team Cherry：美军官方战史确认 Cherry 为指挥官姓氏，游戏同关卡与 Desobry、O’Hara 并列：https://history.army.mil/portals/143/Images/Publications/catalog/22-2-1.pdf#page=15；现采用“切里特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 Team Cherry", "text": "切里特遣队"}
+{"n": 16583, "note": "Team Desobry：Team 为任务中的具名特遣队，保留指挥官姓名；现采用“德索布里特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 Team Desobry"}
+{"n": 16584, "note": "Team O'Hara：Team 为任务中的具名特遣队，保留指挥官姓名；现采用“奥哈拉特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（us_arm_cc_dlc10）；俄文 Team O'Hara"}
+{"n": 16599, "note": "US Amphibious RCT：RCT 为 Regimental Combat Team，补足团级编制；现采用“美国两栖团战斗队”；base/data/campaigns/france.usc/units.yml（us_abn_land_43）；俄文 Десант. группа США", "text": "美国两栖团战斗队"}
+{"n": 16600, "note": "US V. Corps：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“美国第5军”；dlc10/data/campaigns/ardennes.usc/units.yml（us_inf_42）；俄文 US V. Corps"}
+{"n": 15035, "note": "Busra Garrison：驻军名称保留对应地点，未增加编制级别；现采用“布斯拉驻军”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 Гарнизон Бусры"}
+{"n": 15150, "note": "Division de Casablanca：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“卡萨布兰卡师”；base/data/campaigns/france.usc/units.yml（vf_inf_42）；俄文 Division de Casablanca"}
+{"n": 15151, "note": "Division de Marrakech：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“马拉喀什师”；base/data/campaigns/france.usc/units.yml（vf_inf_42）；俄文 Division de Marrakech"}
+{"n": 15152, "note": "Division de Meknès：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“梅克内斯师”；base/data/campaigns/france.usc/units.yml（vf_inf_42）；俄文 Division de Meknès"}
+{"n": 15452, "note": "Garnison de Obock：驻军名称保留对应地点，未增加编制级别；现采用“奥博克驻军”；dlc7/data/campaigns/fox.usc/units.yml（vf_inf_dlc7）；俄文 Гарнизон Обока"}
+{"n": 15453, "note": "Garnison de Tadjoura：驻军名称保留对应地点，未增加编制级别；现采用“塔朱拉驻军”；dlc7/data/campaigns/fox.usc/units.yml（vf_inf_dlc7）；俄文 Гарнизон Таджуры"}
+{"n": 15699, "note": "Houran Sector：Sector 表示分区，保持地点及区段编号；现采用“霍兰分区”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 Houran Sector"}
+{"n": 15951, "note": "Kairouan Garrison：驻军名称保留对应地点，未增加编制级别；现采用“凯鲁万驻军”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 Гарнизон Кайруана"}
+{"n": 16001, "note": "L'Hermon Sector：Sector 表示分区，保持地点及区段编号；现采用“赫尔蒙分区”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 L'Hermon Sector"}
+{"n": 16010, "note": "Levant Cavalry：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“黎凡特骑兵”；dlc6/data/campaigns/desert.usc/units.yml（vf_cav_dlc6）；俄文 Levant Cavalry"}
+{"n": 16031, "note": "Merdjayoun Sector I：Sector 表示分区，保持地点及区段编号；现采用“迈尔季欧云第1分区”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 Merdjayoun Sector I"}
+{"n": 16126, "note": "Pont-du-Fahs Garrison：驻军名称保留对应地点，未增加编制级别；现采用“蓬迪法赫斯驻军”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 Гарнизон Пон-дю-Фахс"}
+{"n": 16274, "note": "Rabat Garrison：驻军名称保留对应地点，未增加编制级别；现采用“拉巴特驻军”；base/data/campaigns/france.usc/units.yml（vf_inf_42）；俄文 Гарнизон Рабата"}
+{"n": 16466, "note": "Safi Garrison：驻军名称保留对应地点，未增加编制级别；现采用“萨菲驻军”；base/data/campaigns/france.usc/units.yml（vf_inf_42）；俄文 Гарнизон Сафи"}
+{"n": 16467, "note": "Saida Sector I：Sector 表示分区，保持地点及区段编号；现采用“赛达分区I”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 Saida Sector I"}
+{"n": 16468, "note": "Saida Sector II：Sector 表示分区，保持地点及区段编号；现采用“赛达分区II”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 Saida Sector II"}
+{"n": 16469, "note": "Saida Sector III：Sector 表示分区，保持地点及区段编号；现采用“赛达分区III”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 Saida Sector III"}
+{"n": 16481, "note": "Sector Bastia：Sector 表示分区，保持地点及区段编号；现采用“巴斯蒂亚分区”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 Sector Bastia"}
+{"n": 16507, "note": "Sousse Garrison：驻军名称保留对应地点，未增加编制级别；现采用“苏塞驻军”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_42）；俄文 Гарнизон Суса"}
+{"n": 16508, "note": "South Syria Sector：Sector 表示分区，保持地点及区段编号；现采用“南叙利亚分区”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 South Syria Sector"}
+{"n": 16543, "note": "Suweida Garrison：驻军名称保留对应地点，未增加编制级别；现采用“苏威达驻军”；dlc6/data/campaigns/desert.usc/units.yml（vf_inf_dlc6）；俄文 Гарнизон Сувейды"}
+{"n": 14961, "note": "Bde. Ormož：旅级称号与序号、国别和单位资源一致；现采用“奥莫日旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Bde. Ormož"}
+{"n": 14971, "note": "Boka Kotorska：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“科托尔湾”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Boka Kotorska"}
+{"n": 14975, "note": "Braničevski：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“布拉尼切夫斯基”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Braničevski"}
+{"n": 14998, "note": "Brig. Banatski：旅级称号与序号、国别和单位资源一致；现采用“巴纳茨基旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Banatski"}
+{"n": 15001, "note": "Brig. Kalnski：旅级称号与序号、国别和单位资源一致；现采用“卡恩斯基旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Kalnski"}
+{"n": 15002, "note": "Brig. Kicevo：Kicevo 同地图1615 Kičevo 基切沃；现采用“基切沃旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Kicevo", "text": "基切沃旅"}
+{"n": 15003, "note": "Brig. Komski：旅级称号与序号、国别和单位资源一致；现采用“康斯基旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_cav_41）；俄文 Brig. Komski"}
+{"n": 15004, "note": "Brig. Lika：旅级称号与序号、国别和单位资源一致；现采用“利卡旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Lika"}
+{"n": 15005, "note": "Brig. Ormoški：旅级称号与序号、国别和单位资源一致；现采用“奥莫什基旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Ormoški"}
+{"n": 15010, "note": "Brig. Senta：旅级称号与序号、国别和单位资源一致；现采用“森塔旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Senta"}
+{"n": 15009, "note": "Brig. Senćanski：旅级称号与序号、国别和单位资源一致；现采用“森恰斯基旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Senćanski"}
+{"n": 15011, "note": "Brig. Smederevski：旅级称号与序号、国别和单位资源一致；现采用“斯梅捷列夫斯基旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Smederevski"}
+{"n": 15012, "note": "Brig. Sombor：旅级称号与序号、国别和单位资源一致；现采用“松博尔旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Sombor"}
+{"n": 15013, "note": "Brig. Strumički：Strumički 为地名Strumica派生形容词，对照地图2452和目标6513；现采用“斯特鲁米察旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Strumički", "text": "斯特鲁米察旅"}
+{"n": 15014, "note": "Brig. Vlasinski：旅级称号与序号、国别和单位资源一致；现采用“弗拉辛斯基旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Brig. Vlasinski"}
+{"n": 16592, "note": "Trebinjski：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“特雷比涅斯基”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Trebinjski"}
+{"n": 16730, "note": "Šibenik：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“西比尼克”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（yug_inf_41）；俄文 Šibenik"}
+{"n": 16760, "note": "unit_19：通用单位占位名，underscore 与数字完整保留；现采用“单位_19”；base/localization/eng/units.yml；俄文 unit_19"}
+{"n": 16762, "note": "unit_20：通用单位占位名，underscore 与数字完整保留；现采用“单位_20”；base/localization/eng/units.yml；俄文 unit_20"}
+{"n": 16763, "note": "unit_21：通用单位占位名，underscore 与数字完整保留；现采用“单位_21”；base/localization/eng/units.yml；俄文 unit_21"}
+{"n": 16764, "note": "unit_22：通用单位占位名，underscore 与数字完整保留；现采用“单位_22”；base/localization/eng/units.yml；俄文 unit_22"}
+{"n": 16765, "note": "unit_23：通用单位占位名，underscore 与数字完整保留；现采用“单位_23”；base/localization/eng/units.yml；俄文 unit_23"}
+{"n": 16766, "note": "unit_24：通用单位占位名，underscore 与数字完整保留；现采用“单位_24”；base/localization/eng/units.yml；俄文 unit_24"}
+{"n": 16767, "note": "unit_25：通用单位占位名，underscore 与数字完整保留；现采用“单位_25”；base/localization/eng/units.yml；俄文 unit_25"}
+{"n": 11600, "note": "1. PzgrD：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用“第1装甲掷弹兵师”；base/localization/eng/units.yml；俄文 1. PzgrD"}
+{"n": 12539, "note": "2. PzgrD：PzGrD 为装甲掷弹兵师，保留称号与括号编组；现采用“第2装甲掷弹兵师”；base/localization/eng/units.yml；俄文 2. PzgrD"}
+{"n": 10376, "note": "101. Airborne：101. Airborne 的番号101与空降师常用短名匹配，未增加国籍或其他原文没有的限定；现采用“第101空降师”；base/localization/eng/units.yml；俄文 101. Airborne"}
+{"n": 12595, "note": "2nd ID：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“第2步兵师”；base/localization/eng/units.yml；俄文 2nd ID"}
+{"n": 13295, "note": "3rd ID：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“第3步兵师”；base/localization/eng/units.yml；俄文 3rd ID"}
+{"n": 11675, "note": "1st ID：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“第1步兵师”；base/localization/eng/units.yml；俄文 1st ID"}
+{"n": 14522, "note": "7th Armored：无现役引用的源短标签，按原始英文和德俄拼写核对，仅保留字面意义及编号；现采用“第7装甲师”；base/localization/eng/units.yml；俄文 7th Armored"}
+{"n": 10670, "note": "11th ID：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“第11步兵师”；base/localization/eng/units.yml；俄文 11th ID"}
+{"n": 15685, "note": "Hermann Göring：无现役引用的源短标签，按原始英文和德俄拼写核对，仅保留字面意义及编号；现采用“赫尔曼·戈林”；base/localization/eng/units.yml；俄文 Hermann Göring"}
+{"n": 16750, "note": "cro_inf_44：cro_inf_44 是资源内部识别短码，英德俄一致，保留字面值；现采用“cro_inf_44”；base/localization/eng/units.yml；俄文 cro_inf_44"}

@@ -23,7 +23,7 @@
 {"n": 5432, "note": "Artillery Pos. 3：实际目标含义及德俄名称对应现译“3号火炮阵地”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/kalach/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [379, 182]"}
 {"n": 5439, "note": "Authion Masif：实际目标含义及德俄名称对应现译“欧蒂永山地”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/objectives.yml turns: 1     type: take     uv: [163, 224]"}
 {"n": 5442, "note": "Avellino：实际目标含义及德俄名称对应现译“阿韦利诺”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/napoli/objectives.yml turns: 2     type: take     uv: [208, 252]"}
-{"n": 5445, "note": "Awase：实际目标含义及德俄名称对应现译“阿瓦瑟”，保留；dlc7/data/campaigns/fox.usc/scenarios/emergenza_a/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [56, 59]"}
+{"n": 5445, "note": "Awase 与5446 Awash 的真实目标均为[56,59]，同地图903 Auase 铁路站，统一阿瓦士。", "text": "阿瓦士"}
 {"n": 5446, "note": "Awash：实际目标含义及德俄名称对应现译“阿瓦士”，保留；dlc6/data/campaigns/desert.usc/scenarios/ethiopian_blitz/objectives.yml turns: 10     type: take     uv: [56, 59]"}
 {"n": 5450, "note": "Bab el Qattara：实际目标含义及德俄名称对应现译“巴布卡塔拉”，保留；dlc7/data/campaigns/fox.usc/scenarios/el_alamein_1/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [37, 22]"}
 {"n": 5454, "note": "Balaclava：实际目标含义及德俄名称对应现译“巴拉克拉瓦”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/sevastopol_assault/objectives.yml turns: 4     type: take     uv: [67, 53]"}
@@ -484,3 +484,5 @@
 {"n": 6807, "note": "Starokonstantinov：与6503统一旧康斯坦丁诺夫；dlc9/data/campaigns/berlin.usc/scenarios/proskurov_chernovtsi/objectives.yml turns: 1     type: take     uv: [282, 187]"}
 {"n": 6812, "note": "Threaten Kursk：实际目标含义及德俄名称对应现译“威胁库尔斯克”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_north/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [330, 166]"}
 {"n": 6817, "note": "Vitebsk Outskirts：实际目标含义及德俄名称对应现译“维捷布斯克郊区”，保留；dlc8/data/campaigns/kursk.usc/scenarios/smolensk1943/objectives.yml turns: 6     type: take     uv: [295, 146]"}
+{"n": 5732, "text": "法奇亚", "note": "实际目标格[202,326]与地图1321 El-Faschía地名对应，已核对历史地理资料，统一原名。"}
+{"n": 5881, "text": "卡斯泰利", "note": "目标格[264,294]对应克里特Kastelli及地图1583，俄文现代名Кисамос，维持战时名称一致。"}

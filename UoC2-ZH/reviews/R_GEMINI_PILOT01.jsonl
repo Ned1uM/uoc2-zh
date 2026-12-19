@@ -27,3 +27,4 @@
 {"n": 10827, "note": "Infantry Bde. (L) 对照同番号10828的 Lorried Inf. Bde.，车载术语统一。 dlc6/data/campaigns/desert.usc/units.yml", "text": "第133步兵旅（车载）"}
 {"n": 10828, "note": "Lorried Inf. Bde. 即车载步兵旅，133番号及与10827的车载术语对应。 dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 10845, "note": "Giovani Fascisti 称号意为法西斯青年，DC 表示装甲师，删去称号内重复编制词师。 dlc6/data/campaigns/desert.usc/units.yml", "text": "第136“法西斯青年”装甲师"}
+{"n": 10500, "text": "第10自行车猎兵战斗群", "note": "三处源第10番号，Rdf. Jg.明确自行车猎兵；KG明示战斗群，未给师级；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_wjag_dlc9。"}
