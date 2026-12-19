@@ -1,10 +1,10 @@
 {
-  "stable": "v1.1.0",
+  "stable": "v1.5.0",
   "candidate": "v1.5.0-rc.2",
   "build": 25892462,
-  "stage": "awaiting_game_test",
+  "stage": "stable",
   "stable_game_tested": true,
-  "candidate_game_tested": false,
+  "candidate_game_tested": true,
   "scope": "v1.5.0-scope.json",
   "scope_sha256": "4c4674cd2d7e3bd32b2a0041544ab6da19716701396ea65b980f2b04772438bf",
   "completed_groups": [
@@ -16,9 +16,9 @@
   ],
   "paused": [
     "60条证据不足的存疑项",
-    "既有排版反馈按台账暂缓",
-    "实机测试由用户负责"
+    "UI-01 至 UI-06 待处理反馈",
+    "后续版本开发等待用户授权"
   ],
-  "next_action": "v1.5.0-rc.2 离线验收通过。16,747/16,805 条已有复核或确认记录（99.65%），60 条暂定（两条已计入历史记录）。等待用户安装与实机验收，通过后原字节转正式版。",
-  "evidence": "v1.5.0-acceptance.md"
+  "next_action": "用户实机测试与加载日志验收通过，v1.5.0-rc.2 原样转为 v1.5.0 正式版。以后按 FEEDBACK.md 集中处理待办问题，等待用户进一步授权。",
+  "evidence": "v1.5.0-stable-acceptance.md"
 }

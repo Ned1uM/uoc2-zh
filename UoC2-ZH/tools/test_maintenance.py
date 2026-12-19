@@ -121,7 +121,7 @@ class MaintenanceTests(unittest.TestCase):
                 for verify_only in (True, False):
                     with self.assertRaisesRegex(ValueError, "工作稿"):
                         build.run(cfg["candidate"], base, verify_only)
-            with patch.object(build, "load_project", return_value=({**cfg, "stage": "building"}, groups)):
+            with patch.object(build, "load_project", return_value=({**cfg, "stable": base, "stage": "building"}, groups)):
                 with self.assertRaisesRegex(ValueError, "版本"):
                     build.run("invalid", base, True)
                 with patch.object(Path, "exists", return_value=True):

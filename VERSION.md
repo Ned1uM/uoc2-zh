@@ -1,23 +1,23 @@
-# 当前稳定版 v1.1.0
+# 当前稳定版 v1.5.0
 
 | 项目 | 记录 |
 |---|---|
-| 分发 | 私人仓库，Git 标签 `v1.1.0` |
+| 分发 | 指定 GitHub 仓库，Git 标签 `v1.5.0` |
 | 适配 | Windows 本机 Steam Build 25892462，语言 chi |
-| 制品 | [安装包](UoC2-ZH/release/v1.1.0/UoC2_ZH_Proofread-v1.1.0.zip) · [清单](UoC2-ZH/release/v1.1.0/manifest.json) |
-| ZIP SHA-256 | `ee673c537d4ab12df6f80a91d2c798fd5c1225eda22140cfee59b9ffb40dc26f` |
-| strings.yml SHA-256 | `9b9f4d2ba4bfdf7fd3e7a8ff33a1adc3a73c8cb14b2116138bb4a0835ae6f67d` |
-| 来源 | [v1.1.0-rc.1](UoC2-ZH/release/v1.1.0-rc.1/manifest.json)，ZIP 及随包 CSV 逐字节沿用，仅 ZIP 外部文件名变化 |
+| 制品 | [安装包](UoC2-ZH/release/v1.5.0/UoC2_ZH_Proofread-v1.5.0.zip) · [清单](UoC2-ZH/release/v1.5.0/manifest.json) |
+| ZIP SHA-256 | `3bdd59f8535b3180044cfd7077bc9cffeaca6017f13c9f1c8698f5cb300eabce` |
+| strings.yml SHA-256 | `5c7f328517596fbeb1e42c6192814f3fb2c4b54637a6a6fc3dcd14407903e0ea` |
+| 来源 | [v1.5.0-rc.2](UoC2-ZH/release/v1.5.0-rc.2/manifest.json)，ZIP 及随包 CSV 逐字节沿用，仅 ZIP 外部文件名变化 |
 
-相对 v1.0.0 实际修改 73 条，覆盖 16,805 条英文对应译文和 36 条中文独有形式。累计 7,366 条复核或确认记录，6,300 条与原译不同，[474 条暂定](UoC2-ZH/release/v1.1.0/后续版本待校对.csv) 继续随包保存。[正式版验收](UoC2-ZH/reports/v1.1.0-acceptance.md) 记录安装指纹、实机加载、柏林战役试用及未测事项。已安装该版本的本机无需重装。已知排版反馈按台账暂缓处理。
+相对 v1.1.0 实际修改 858 条，覆盖 16,805 条英文对应译文和 36 条中文独有形式。累计 16,747 条复核或确认记录（99.65%），6,974 条与原译不同，[60 条暂定](UoC2-ZH/release/v1.5.0/后续版本待校对.csv)继续随包保存。[正式版验收](UoC2-ZH/reports/v1.5.0-stable-acceptance.md)记录安装指纹、实机加载、战役试用及未测事项。已安装候选的用户无需重装。[UI-01 至 UI-06](FEEDBACK.md)按用户要求留待后续版本修复。
 
-## 当前候选 v1.5.0-rc.2
+## 来源候选 v1.5.0-rc.2
 
-- [安装包](UoC2-ZH/release/v1.5.0-rc.2/UoC2_ZH_Proofread-v1.5.0-rc.2.zip) · [清单](UoC2-ZH/release/v1.5.0-rc.2/manifest.json) · [离线验收](UoC2-ZH/reports/v1.5.0-acceptance.md)。Build 25892462，较 v1.4.0-rc.1 改变775条，相对 v1.1.0 累计858条。16,747条复核或确认记录、60条暂定，等待用户实机测试。
-- ZIP SHA-256 `3bdd59f8535b3180044cfd7077bc9cffeaca6017f13c9f1c8698f5cb300eabce`；strings.yml SHA-256 `5c7f328517596fbeb1e42c6192814f3fb2c4b54637a6a6fc3dcd14407903e0ea`。
+- [安装包](UoC2-ZH/release/v1.5.0-rc.2/UoC2_ZH_Proofread-v1.5.0-rc.2.zip) · [清单](UoC2-ZH/release/v1.5.0-rc.2/manifest.json) · [离线验收](UoC2-ZH/reports/v1.5.0-acceptance.md)。已通过用户实测并以原始字节晋升正式版，源候选清单保留构建时状态。
 
 ## 历史版本
 
+- [v1.1.0](UoC2-ZH/release/v1.1.0/manifest.json) · [正式版验收](UoC2-ZH/reports/v1.1.0-acceptance.md)
 - [v1.4.0-rc.1](UoC2-ZH/release/v1.4.0-rc.1/manifest.json) · [验收记录](UoC2-ZH/reports/v1.4.0-acceptance.md)
 - [v1.3.0-rc.1](UoC2-ZH/release/v1.3.0-rc.1/manifest.json) · [验收记录](UoC2-ZH/reports/v1.3.0-acceptance.md)
 - [v1.2.0-rc.1](UoC2-ZH/release/v1.2.0-rc.1/manifest.json) · [验收记录](UoC2-ZH/reports/v1.2.0-acceptance.md)

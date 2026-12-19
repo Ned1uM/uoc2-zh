@@ -1,8 +1,8 @@
 # 统一指挥 II · 简体中文精校
 
-**当前稳定版 [v1.1.0](VERSION.md)** 适用于 Steam Build 25892462。用户已实机试用，加载日志和文件指纹验收通过。仅在本私人仓库分发。
+**当前稳定版 [v1.5.0](VERSION.md)** 适用于 Steam Build 25892462。用户已实机试用，加载日志和文件指纹验收通过。在本 GitHub 仓库分发。
 
-[下载稳定版 ZIP](UoC2-ZH/release/v1.1.0/UoC2_ZH_Proofread-v1.1.0.zip) · [构建清单](UoC2-ZH/release/v1.1.0/manifest.json) · [验收报告](UoC2-ZH/reports/v1.1.0-acceptance.md) · [修改记录](UoC2-ZH/CHANGELOG.md)
+[下载稳定版 ZIP](UoC2-ZH/release/v1.5.0/UoC2_ZH_Proofread-v1.5.0.zip) · [构建清单](UoC2-ZH/release/v1.5.0/manifest.json) · [验收报告](UoC2-ZH/reports/v1.5.0-stable-acceptance.md) · [修改记录](UoC2-ZH/CHANGELOG.md)
 
 候选包与实测范围见[版本页](VERSION.md)。同一已测 ZIP 转为稳定版后无需重复安装。
 
