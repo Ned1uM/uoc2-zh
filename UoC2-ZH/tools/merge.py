@@ -9,6 +9,12 @@ def csvfile(name,headers,rows):
  with (W/'reports'/name).open('w',encoding='utf-8-sig',newline='') as f:
   wr=csv.writer(f);wr.writerow(headers);wr.writerows(rows)
 def run():
+ from review_cycle import snapshot, gate
+ from project_status import load_project, require
+ from check_queue import check
+ rows, merged, added = snapshot()
+ gate(merged, merged+added, load_project()[0]['stage'])
+ check(complete=True,quiet=True)
  src,modules,approved=base()
  seen={};stats=defaultdict(Counter);issues=[];stage=Counter()
  for file in sorted((W/'batches').glob('*.jsonl')):
@@ -71,6 +77,10 @@ def run():
   if s['en'] is not None:bymodule[s['module']][s['state']]+=1
  def write(f,x):f.write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n','utf8')
  total=sum(x['en']!=None for x in src.values());assert total==16805
+ require(not issues and len(rev)+50==merged+added and len(seen)==total, '格式或进度异常，停止写入')
+ for n,s in src.items():
+  if s['en'] is not None:
+   require(all(s[k]==rows[n][k] for k in ('k','en','zh','text','state','review_note')),f'分片与预览不一致 {n}')
  write(W/'translation_status.json',dict(build='25892462',source_hash=sha(B/'inventory/files.json'),total=total,covered=len(seen),unread=total-len(seen),reviewed=len(rev)+50,states=stage,modules=bymodule,entries=list(src.values())))
  fields=['n','module','k','en','zh','text','state','review','batch','note','review_note','source','line','chi_line']
  heads=['序号','模块','键路径','英文原文','官方中文','精校候选','结论','复核','批次','依据','复核依据','英文来源','英文行','中文行']
@@ -83,9 +93,17 @@ def run():
   cnt=sum(c[t] for t in labels);cum+=cnt;table.append([k,cnt,cum,total-cum,*[c[t] for t in labels],c['已复核']])
  csvfile('batches.csv',['批次','初审量','累计初审','尚未初审',*labels,'有复核或确认记录'],table)
  assert cum==len(seen)
- doc=['# 第二阶段进度','',f'本机 Build 25892462。英语分支共 {total:,} 条，已有初审记录 {cum:,} 条，未审 {total-cum:,} 条。初审中保留 {stage["保留"]:,}，改译 {stage["改译"]:,}，存疑 {stage["存疑"]:,}，暂无法处理 {stage["暂无法处理"]:,}。','','有复核或确认记录 '+str(len(rev)+50)+' 条，其中包括按番号规则核验的 '+str(sum(v=='R_units' for v in rev.values()))+' 条和确认样本 50 条。另有中文独有形式 36 条，不计入分母。格式差异待排查 '+str(len(issues))+' 条。安装及实测范围见[版本记录](../VERSION.md)，工作阶段见[项目状态](../PROJECT_STATUS.json)。','','[逐批统计](reports/batches.csv) · [完整对照](reports/comparison.csv) · [待裁决](reports/questions.csv) · [格式检查](reports/format.csv)','','| 模块 | 总数 | 初审 | 未审 | 保留 | 改译 | 存疑 | 暂无法处理 |','|---|---:|---:|---:|---:|---:|---:|---:|']
+ doc=['# 第二阶段进度','',f'本机 Build 25892462。英语分支共 {total:,} 条，已有初审记录 {cum:,} 条，未审 {total-cum:,} 条。初审中保留 {stage["保留"]:,}，改译 {stage["改译"]:,}，存疑 {stage["存疑"]:,}，暂无法处理 {stage["暂无法处理"]:,}。','','有复核或确认记录 '+str(len(rev)+50)+' 条，其中包括按番号规则核验的 '+str(sum(v=='R_units' for v in rev.values()))+' 条和确认样本 50 条。另有中文独有形式 36 条，不计入分母。格式差异待排查 '+str(len(issues))+' 条。安装及实测范围见[版本记录](../VERSION.md)，工作阶段见[项目状态](../PROJECT_STATUS.json)。','','[逐批统计](reports/batches.csv) · [完整对照](reports/comparison.csv) · [待裁决](reports/questions.csv) · [格式检查](reports/format.csv)','','以上为集中合并快照。实时验收进度见 `python -B -X utf8 tools/project_status.py`。','','| 模块 | 总数 | 初审 | 未审 | 保留 | 改译 | 存疑 | 暂无法处理 |','|---|---:|---:|---:|---:|---:|---:|---:|']
  for m,c in sorted(bymodule.items()):
   doc.append('| '+' | '.join(map(str,[m,sum(c.values()),sum(c.values())-c['未审校'],c['未审校'],*[c[t] for t in labels]]))+' |')
  (W/'PROGRESS.md').write_text('\n'.join(doc)+'\n','utf8')
  print('\n'.join(doc[:5]));print(Counter(x[2] for x in issues))
-if __name__=='__main__':run()
+if __name__=='__main__':
+ import argparse
+ parser=argparse.ArgumentParser()
+ parser.add_argument('--apply',action='store_true',help='达到节点后集中写入工作稿')
+ if parser.parse_args().apply:
+  run()
+ else:
+  from review_cycle import progress
+  progress()

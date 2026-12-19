@@ -10,6 +10,88 @@ from review_risk import risk, sample, sample_plan
 from prepare import W, read
 
 
+class CycleTests(unittest.TestCase):
+    def test_threshold(self):
+        from review_cycle import target, gate
+        self.assertEqual([target(n) for n in (7741,11103,14463)], [11102,14463,16805])
+        for a,b in [(7741,11101),(14463,16804),(16805,16805)]:
+            with self.assertRaises(ValueError):
+                gate(a,b,"planning")
+        gate(7741,11102,"planning")
+        gate(14463,16805,"planning")
+        with self.assertRaises(ValueError):
+            gate(7741,11102,"awaiting_game_test")
+
+    def test_guards(self):
+        import merge
+        import review_cycle
+        with patch.object(review_cycle, "snapshot", return_value=({},7741,1)), patch.object(merge, "base") as base:
+            with self.assertRaisesRegex(ValueError,"节点"):
+                merge.run()
+            base.assert_not_called()
+            with self.assertRaisesRegex(ValueError,"未合并"):
+                build.run(None,None,False)
+
+    def test_merge_in_memory(self):
+        import json
+        import merge
+        from review_cycle import overlay, TOTAL, LEGACY
+        # Synthetic rows only. Replace all file inputs and outputs.
+        src = {n: dict(n=n,k=str(n),en="Go",zh="走",module="test") for n in range(1,TOTAL+1)}
+        ids = sorted(LEGACY) + [n for n in src if n > 50 and n not in LEGACY]
+        task = "R_v120_soviet_units"
+        files = {Path("A00.jsonl"): range(1,51), Path("B01.jsonl"): range(51,TOTAL+1)}
+        data = {p: [dict(n=n,text="走",state="保留",note="test") for n in ns] for p,ns in files.items()}
+        decisions = [dict(n=n,note="ok") for n in ids[:11052]]
+        decisions[-1]["text"] = "前进"
+        data[Path(task+".jsonl")] = decisions
+        old = set(ids[:7691])
+        entries = [dict(row, batch="A00" if n<=50 else "B01",text="走",state="保留",
+                        review="试译已确认" if n<=50 else "独立复核 "+task if n in old else "待独立复核",
+                        review_note="ok" if n in old else "") for n,row in src.items()]
+        rows, added = overlay(entries,7741,[(task,r) for r in decisions],[])
+        def listing(path, pattern):
+            if pattern != "*.jsonl":
+                return []
+            return list(files) if path.name == "batches" else [Path(task+".jsonl")]
+        with (patch("review_cycle.snapshot",return_value=(rows,7741,added)),
+              patch("project_status.load_project",return_value=({"stage":"planning"},{})),
+              patch("check_queue.check"), patch.object(merge,"base",return_value=(src,{},[])),
+              patch.object(Path,"glob",listing), patch.object(merge,"lines",side_effect=data.get),
+              patch.object(merge,"sha"), patch.object(merge,"csvfile"),
+              patch.object(Path,"write_text") as write, patch("builtins.print")):
+            merge.sha.return_value = "test"
+            merge.run()
+        saved = json.loads(write.call_args_list[0].args[0])
+        self.assertEqual(saved["reviewed"],11102)
+        _, added = overlay(saved["entries"],11102,[(task,r) for r in decisions],[])
+        self.assertEqual(added,0)
+
+    def test_overlay(self):
+        from review_cycle import overlay
+        row = dict(n=1, en="Go {0}", text="去 {0}", zh="去 {0}", batch="A01",
+                   review="待独立复核", state="保留", review_note="")
+        item = dict(n=1, note="核对动作")
+        def view(records, held=(), source=row, count=0):
+            return overlay([source],count,[("R_test",r) for r in records],held)
+        self.assertEqual(view([item])[1],1)
+        self.assertEqual(view([], [dict(item,state="存疑")])[1],0)
+        self.assertEqual(view([dict(item,text="前往 {0}")])[0][1]["text"],"前往 {0}")
+        self.assertEqual(row["text"],"去 {0}")
+        self.assertEqual(view([item],source=dict(row,review="独立复核 R_test",review_note=item["note"]),count=1)[1],0)
+        old = dict(row,review="独立复核 R_test",review_note=item["note"])
+        fixed, added = view([dict(item,text="前往 {0}",note="反馈复核")], source=old,count=1)
+        self.assertEqual((fixed[1]["text"],added),("前往 {0}",0))
+        for bad in [[item,item],[dict(item,text="去")],[dict(item,state="存疑")],
+                    [dict(item,n=2)],[dict(item,note=" ")],[dict(item,text="去 {0}\n")]]:
+            with self.assertRaises(ValueError):
+                view(bad)
+        with self.assertRaises(ValueError):
+            view([item],[dict(item,state="存疑")])
+        with self.assertRaises(ValueError):
+            view([item],source=dict(row,review="待裁决",state="存疑"))
+
+
 class MaintenanceTests(unittest.TestCase):
     def test_scope(self):
         check_scope({"a": [1, 2]}, [1, 2, 3], [2])

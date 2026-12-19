@@ -12,7 +12,9 @@ def by_id(path):
         raise ValueError(('duplicate', path))
     return result
 
-def check():
+def check(complete=False, quiet=False):
+    if not __debug__:
+        raise ValueError("校验禁止使用 -O")
     active = {}
     for path in (W / 'reviews').glob('*.jsonl'):
         for n in by_id(path):
@@ -22,7 +24,7 @@ def check():
     status = {r['n']: r for r in read(W / 'translation_status.json')['entries']}
     assigned = set()
     batches = accepted_total = pending_total = remaining_total = 0
-    summary = '--summary' in sys.argv
+    summary = quiet or '--summary' in sys.argv
     for path in sorted(q.glob('*.input.jsonl')):
         task = path.name.removesuffix('.input.jsonl')
         inputs = by_id(path)
@@ -56,7 +58,7 @@ def check():
         if not summary or held or remaining:
             print(task, '清单', len(inputs), '交回', len(raw), '已收录', len(accepted),
                   '转交', sorted(held), '未完成', len(remaining))
-        if '--complete' in sys.argv and remaining:
+        if (complete or '--complete' in sys.argv) and remaining:
             raise ValueError((task,sorted(remaining)))
     if summary:
         print('派工清单', batches, '批', len(assigned), '条，已收录', accepted_total,

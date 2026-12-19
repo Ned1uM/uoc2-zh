@@ -8,11 +8,13 @@
 
 | 阶段 | 操作 |
 |---|---|
-| planning | 累积工作稿，保留最近已构建候选及其原始基线。状态指纹不同可能仅因新增复核记录，不能据此决定发版。历史验收使用对应标签独立检出。 |
+| planning | 到达[合并节点](UoC2-ZH/REVIEW_PLAN.md)后集中更新工作稿，保留最近已构建候选及其原始基线。状态指纹不同可能仅因新增复核记录，不能据此决定发版。历史验收使用对应标签独立检出。 |
 | building | 用户要求交付且与上一交付包有实际文字变化后，使用新候选号，冻结相对稳定版的累计范围，核对上个候选未丢失的改译与有意回退。 |
 | awaiting_game_test | 离线通过后登记实际完成组和证据，candidate_game_tested 为 false。等待实测不妨碍获准后回到 planning。 |
 | game_tested | 实机通过后登记证据并把 candidate_game_tested 设为 true，保留原始制品。 |
 | stable | 获准确立稳定版后，沿用已测 ZIP 字节和随包表。新版本目录清单记录来源候选、原稳定基线和实测证据。保留原候选号及 scope，不移动旧标签。 |
+
+日常验收分片不切换阶段。未合并的复核或旧项修正会阻止新构建。紧急加载故障或关键操作误导若需提前交付，单独报请授权，从干净的已交付标签隔离处理，不夹带积压分片。
 
 新范围按[示例](UoC2-ZH/reports/v1.4.0-scope.json)填写 version、base_tag、build 与互斥分组，覆盖累计差异和关联键。录入经确认的文件名与小写 SHA-256 至 scope、scope_sha256，不得为绕过失败自动扩围。旧制品固定，非 planning 阶段当前候选只读验证用 `python -B -X utf8 tools/build_candidate.py --verify`。仅 building 阶段按[清单](RELEASE_CHECKLIST.md)执行构建。
 

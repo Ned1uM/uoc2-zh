@@ -99,4 +99,6 @@ def summary():
 
 
 if __name__ == "__main__":
+    from review_cycle import progress
     summary()
+    progress()

@@ -4,7 +4,7 @@
 
 ## 工作数据
 
-- `batches`、`reviews` 和 `review_queue` 保留初审、复核及交接证据。merge.py 合并生成 translation_status.json、进度和[对照表](reports/comparison.csv)。不要手改派生结果。report.py 生成[离线页](index.html)，其内容以最后导出时为准。
+- `batches`、`reviews` 和 `review_queue` 保留初审、复核及交接证据。实时进度运行 `python -B -X utf8 tools/project_status.py`。仅在[合并节点](REVIEW_PLAN.md)用 `merge.py --apply` 生成 translation_status.json、进度和[对照表](reports/comparison.csv)。不要手改派生结果。report.py 生成[离线页](index.html)，其内容以最后导出时为准。
 - [术语表](GLOSSARY.md) · [文体](STYLE_GUIDE.md) · [风险线索与专名依据](ISSUES.md) · [待裁决](reports/questions.csv) · [早期记录](REVIEW_HISTORY.md)
 - [第一阶段调查](../UoC2-phase1/README.md)和[源指纹](../UoC2-phase1/inventory/files.json)只读。prepare.py 会重建任务及确认样本，仅用于隔离环境复现初始数据，日常禁止运行。
 

@@ -1,6 +1,6 @@
 # Sol 接手指南
 
-> 接手 Ned1uM/uoc2-zh。按两级 AGENTS.md 核对工作树，读本指南、REVIEW_PLAN.md 和 PROGRESS.md 开头。先看项目状态，只做用户本次要求的事。日常工作积累到工作稿，不自动发版、安装或启动游戏。
+> 接手 Ned1uM/uoc2-zh。按两级 AGENTS.md 核对工作树，读本指南、REVIEW_PLAN.md 和 PROGRESS.md 开头。先看项目状态，只做用户本次要求的事。日常只存分片，每新增 20 个百分点才集中合并，不自动发版、安装或启动游戏。
 
 [仓库约定](../AGENTS.md)规定唯一目录、远端与权限。在仓库根目录运行：
 
@@ -13,14 +13,17 @@ python -B -X utf8 tools/project_status.py
 
 ## 按请求选择一条流程
 
-**日常复核**　收到继续维护请求后，优先看已确认反馈，再运行 `python -B -X utf8 tools/review_risk.py --remaining`。按实时分布选一个有价值的同类组，结合 translation_status.json 和队列排除已派及已审。只读取必要上下文，按[审校与抽检规则](REVIEW_PLAN.md)执行。无需凑批次。未合并前不把回稿计为完成。
+**日常复核**　收到继续维护请求后，优先看已确认反馈，再运行 `python -B -X utf8 tools/review_risk.py --remaining`。按实时分布选一个有价值的同类组，工具已叠加待合并分片并从待审数排除已派项。用 `python -B -X utf8 tools/review_risk.py --lookup 关键词` 查最新译文与依据，选项前再按 n 查队列。只读取必要上下文，按[审校与抽检规则](REVIEW_PLAN.md)执行。无需凑批次。仅验收后的分片计入进度。
 
 **实际问题**　登记[反馈](../FEEDBACK.md)，用 `python -B -X utf8 tools/review_risk.py --ids 5609 9906` 查询实际序号（替换示例）。对照原版、已安装版本和工作稿。只修确认的问题与必要联动。按[排版约定](../ROADMAP.md)暂缓原版遗留、图标重叠等事项。没有需要修改的内容就结束。
 
 **版本交付**　只有存在实际译文差异并需要测试或交付时，按[维护流程](../MAINTENANCE.md)冻结范围并执行[发布检查](../RELEASE_CHECKLIST.md)。旧包用对应标签复验，不用新工作稿重制。实机和发布遵守用户授权。
 
-## 日常收尾
+## 日常收尾与合并
 
-1. 动笔前核实工作稿所依据的候选。首次合并未打包成果前，将状态的 stage 设为 planning，记录下一步。旧候选、完成组、范围、验收证据和指纹保持不变。它们描述已构建版本，不记录日常分片。
-2. 仅分片变化时，在 UoC2-ZH 下用 `python -B -X utf8` 依次运行 `tools/merge.py` 和 `tools/check_queue.py --summary`。检查未完成项、预期改动范围及 reports/format.csv，涉及术语、界面、教程时追加[对应检查](README.md)。需要刷新离线对照页时运行 `tools/report.py`。异常即停，核实后再继续。不要运行 prepare.py、手改派生报表或用旧候选校验工作稿。
-3. 复核结果看[进度](PROGRESS.md)和分片。报告必查、抽检、实际改译、存疑及证据，省略历史输出。验证后仅同步相关文件到私人 main，核对远端提交。日常不创建 ZIP 或标签，工具与文档维护不改阶段。
+以下命令在 UoC2-ZH 下用 `python -B -X utf8` 运行。
+
+1. **每批**　只写本批分片、队列和必要证据。运行 `tools/check_queue.py --summary` 和 `tools/project_status.py`，核对分片差异、未完成项、实际改译和存疑。未达[节点](REVIEW_PLAN.md)即停，不动阶段、主文件、报表、离线页、包或标签。
+2. **达标**　获准推进时停止派工，先查 `tools/check_queue.py --complete --summary`，核对基线、分片与联动范围。保留最近候选、完成组、范围与证据，仅将 PROJECT_STATUS.json 的 stage 设为 planning 并更新下一步。运行 `tools/merge.py --apply` 一次。裸跑只显示进度。异常即停，不运行 prepare.py，不手改派生表。
+3. **合并后**　复查 `tools/project_status.py`，确认新增归零、累计不变。查差异和 reports/format.csv，运行[对应检查](README.md)及 preflight，按需用 `tools/report.py` 刷新离线页。合并不触发发版。
+4. **两种收尾都要做**　验证后仅同步本次相关文件到私人 main，核对远端提交。简报本批必查、抽检、实际改译、未决、已合并数、新增验收数和距节点条数。仅维护工具与文档时不推进进度或阶段。

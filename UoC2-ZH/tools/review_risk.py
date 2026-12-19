@@ -149,16 +149,27 @@ def main():
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument("--sample", type=Path, help="已验证的原样保留项分组 JSON")
     mode.add_argument("--remaining", action="store_true", help="按模块汇总待独立复核及待裁决，不派工")
+    mode.add_argument("--lookup", help="按键、英文、官方中文或最新译文查找")
     mode.add_argument("--ids", nargs="+", type=int, help="只看指定反馈或待分析序号")
     ap.add_argument("--limit", type=int, default=10)
     args = ap.parse_args()
     require(0 <= args.limit <= 50, "输出上限 0–50")
     cfg, groups = load_project()
-    rows = {r["n"]: r for r in read(W / "translation_status.json")["entries"]}
+    from review_cycle import snapshot
+    rows, _, _ = snapshot()
+    assigned = {r["n"] for f in (W/"review_queue").glob("*.input.jsonl") for r in lines(f)}
+    if args.lookup is not None:
+        require(args.lookup.strip(), "查找内容不能为空")
+        hits = [r for r in rows.values() if any(args.lookup.casefold() in (r[k] or "").casefold()
+                for k in ("k","en","zh","text"))]
+        print("匹配", len(hits))
+        for r in hits[:args.limit]:
+            print(r["n"],r["k"],r["review"],r["text"],r["review_note"])
+        return
     if args.remaining:
-        pending = Counter(r["module"] for r in rows.values() if r["review"] == "待独立复核")
+        pending = Counter(r["module"] for r in rows.values() if r["review"] == "待独立复核" and r["n"] not in assigned)
         held = Counter(r["module"] for r in rows.values() if r["review"] == "待裁决")
-        print("待独立复核", pending.total(), "待裁决", held.total(), "（按状态互斥，待裁决中含已有复核记录的条目）")
+        print("待独立复核（排除已派）", pending.total(), "待裁决", held.total(), "（按状态互斥，待裁决中含已有复核记录的条目）")
         for module, _ in (pending + held).most_common(args.limit):
             print(module, pending[module], held[module])
         return
@@ -178,13 +189,13 @@ def main():
     for n in ids:
         row = rows[n]
         level, reason = risk(row)
-        if not args.ids and level != "P0" and (n in done or row["review"] not in ("待独立复核", "待裁决")):
+        if not args.ids and level != "P0" and (n in assigned or n in done or row["review"] not in ("待独立复核", "待裁决")):
             level, reason = "P4", "已有记录，默认跳过"
         result.append((level, n, reason))
     print("风险线索，非错误数或派工清单", dict(sorted(Counter(x[0] for x in result).items())))
     if args.ids:
         for level, n, reason in sorted(result)[:args.limit]:
-            print(n, level, reason, rows[n]["review"], "冻结组已完成" if n in done else "")
+            print(n, level, reason, rows[n]["review"], "冻结组已完成" if n in done else "", rows[n]["text"], rows[n]["review_note"])
     elif any(level == "P0" for level, _, _ in result):
         print("P0 待核", sorted(n for level, n, _ in result if level == "P0")[:args.limit])
 

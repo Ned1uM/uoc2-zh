@@ -111,6 +111,10 @@ def verify_files(folder, version, expected, backlog, changes, info, keys):
 
 
 def run(version, stable_version, verify_only):
+    if not verify_only:
+        from review_cycle import snapshot
+        rows, _, added = snapshot()
+        require(not added and not any(r["review"].startswith("待合并复核 ") for r in rows.values()), "存在未合并复核，禁止构建")
     if not __debug__:
         raise RuntimeError("依赖的源文件检查必须启用断言，禁止 -O")
     cfg, groups = load_project()
