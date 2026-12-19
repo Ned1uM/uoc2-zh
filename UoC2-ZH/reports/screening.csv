@@ -868,6 +868,7 @@ holding its breath.
 778,id_cinematic_dlc10_your_rescues_of_scientists,拉丁字母,"Your rescue of the scientists enabled activation of the Luftwaffe device, codenamed V-Wetter",你救出的科学家让德国空军得以启动代号为“V-Wetter”的装置
 970,id_cities_label_Belaya_Tserkov,行宽增长,Belaya Tserkov,别拉亚采尔科维
 1667,id_cities_label_Krasnogvardeysk,行宽增长,Krasnogvardeysk,克拉斯诺格瓦尔杰伊斯克
+2405,id_cities_label_Souk_el_Arba,行宽增长,Souk el Arba,苏克艾尔阿尔巴
 2771,id_ger_at_dlc10_brief,数字差异,Jagdpanzer 38,追猎者坦克歼击车
 2772,id_ger_at_dlc10_full,数字差异,Jagdpanzer 38,追猎者坦克歼击车
 2778,id_ger_arty_dlc10_full,行宽增长,Wespe,黄蜂自行榴弹炮
@@ -925,9 +926,8 @@ holding its breath.
 3121,id_uk_at_dlc7_full,拉丁字母,"Porteé ""Deacon""",“执事”（Porteé）
 3145,id_uk_col_dlc6_brief,行宽增长,British Colonial,英国殖民地部队
 3147,id_uk_cmot_dlc6_brief,行宽增长,Motorized Colonial,摩托化殖民地部队
-3175,id_uk_towed_at_dlc6_opt_full,行宽增长/拉丁字母,Ordnance QF 6-pounder,Ordnance QF 6-pounder
 3203,id_ff_arty_towed_dlc6_full,数字差异,Matériel de 75mm Mle 1897,法国1897年式75毫米野战炮
-3205,id_ff_at_towed_dlc6_full,数字差异,Canon de 25 mm SA Mle 1934,哈奇开斯1934年式半自动25毫米野战炮
+3205,id_ff_at_towed_dlc6_full,数字差异,Canon de 25 mm SA Mle 1934,哈奇开斯1934年式半自动25毫米反坦克炮
 3242,id_ita_col_dlc6_brief,行宽增长,Italian Colonial,意大利殖民地部队
 3282,id_ger_at_dlc6_brief,拉丁字母,Marder III,黄鼠狼III
 3283,id_ger_at_dlc6_full,拉丁字母,Marder III,黄鼠狼III
@@ -958,7 +958,7 @@ holding its breath.
 3398,id_ger_towed_at_dlc3_brief,拉丁字母/数字差异,50mm Pak 38,Pak38型50毫米反坦克炮
 3399,id_ger_towed_at_dlc3_full,拉丁字母/数字差异,50mm Pak 38 (L/60),Pak38型50毫米反坦克炮（L/60）
 3410,id_ita_towed_at_41_brief,数字差异,47/32 mod. 1935,35式47/32型炮
-3411,id_ita_towed_at_41_full,数字差异,Cannone da 47/32 m1935,1935年式47毫米32倍步兵炮
+3411,id_ita_towed_at_41_full,数字差异,Cannone da 47/32 m1935,1935年式47毫米32倍径反坦克炮
 3412,id_rom_towed_arty_41_brief,数字差异,105mm Schneider m1936,施耐德36式105毫米炮
 3413,id_rom_towed_arty_41_full,数字差异,105mm Schneider m1936,施耐德1936年式105毫米榴弹炮
 3416,id_rom_towed_arty_41_opt_brief,数字差异,150mm Skoda m1934,斯柯达34式150毫米炮
@@ -1274,10 +1274,11 @@ Allied forces hold just north of Rome waiting for better weather.
 5719,id_objective_name_brief_Escaping_Stragglers,行宽增长,Escaping Stragglers,逃离的失散官兵
 5741,id_objective_name_brief_Force_Allied_commitment,行宽增长,Force Allied commitment,迫使盟军投入兵力
 5842,id_objective_name_brief_J_kabpils_Crossing,行宽增长,Jēkabpils Crossing,杰卡布皮尔斯渡口
+5903,id_objective_name_brief_Khersones_Peninsula,行宽增长,Khersones Peninsula,赫尔索涅斯半岛
 5947,id_objective_name_brief_Krasnogvardeysk,行宽增长,Krasnogvardeysk,克拉斯诺格瓦尔杰伊斯克
 6072,id_objective_name_brief_Maul_XXX_Corps,数字差异,Maul XXX Corps,重创第30军
 6138,id_objective_name_brief_NULL,拉丁字母,NULL_STR,NULL_STR
-6243,id_objective_name_brief_Perimeter_III,拉丁字母,Perimeter III,边界III
+6243,id_objective_name_brief_Perimeter_III,拉丁字母,Perimeter III,第III道防线
 6287,id_objective_name_brief_Preserve__S_Cities,行宽增长,Preserve ČS Cities,保护捷克斯洛伐克城市
 6339,id_objective_name_brief_Reichswald,行宽增长,Reichswald,赖希斯瓦尔德森林
 6423,id_objective_name_brief_Secure_the_Don_I,行宽增长,Secure the Don I,确保顿河控制权 I
@@ -3469,7 +3470,9 @@ advance of 5th Panzer Army.
 11512,id_unit_name_brief_1_dot__Gds_Army__lparenthesis_3_rparenthesis_,行宽增长,1. Gds Army (3),近卫第1集团军（3）
 11516,id_unit_name_brief_1_dot__Gebirgs_dot_,拉丁字母,1. Gebirgs.,第1Gebirgs.
 11557,id_unit_name_brief_1_dot__Komp_dot__I_dot__slash_FjR1,数字差异,1. Komp. I./FjR1,德国第1连第1营/第1空降猎兵团
+11579,id_unit_name_brief_1_dot__Marine_Rgt_dot_,行宽增长,1. Marine Rgt.,第1海军步兵团
 11588,id_unit_name_brief_1_dot__PL_Mtn,拉丁字母,1. PL Mtn,1. PL Mtn
+11589,id_unit_name_brief_1_dot__P____Pluk,行宽增长,1. Pěší Pluk,捷克斯洛伐克第1步兵团
 11652,id_unit_name_brief_1_plus_2_dot__Komp_dot__I_dot__slash_FjR1,数字差异,1+2. Komp. I./FjR1,德国1+2连第1营/第1空降猎兵团
 11657,id_unit_name_brief_1_slash_109_dot__Regiment,数字差异,1/109. Regiment,第109步兵团第1营
 11659,id_unit_name_brief_1_slash_110_dot__Regiment,数字差异,1/110. Regiment,第110步兵团第1营
@@ -3498,8 +3501,10 @@ advance of 5th Panzer Army.
 12455,id_unit_name_brief_2_dot__DC__singlequote_EFTdF_singlequote_,拉丁字母,2. DC 'EFTdF',第2“EFTdF”装甲师
 12468,id_unit_name_brief_2_dot__DSP__lparenthesis_pol_rparenthesis_,拉丁字母,2. DSP (pol),2. DSP (pol)
 12484,id_unit_name_brief_2_dot__GA,行宽增长,2. GA,近卫第2集团军
+12522,id_unit_name_brief_2_dot__Marine_Rgt_dot_,行宽增长,2. Marine Rgt.,第2海军步兵团
 12523,id_unit_name_brief_2_dot__Metaxas,行宽增长,2. Metaxas,梅塔克萨斯防线（2）
 12531,id_unit_name_brief_2_dot__PL_Mtn,拉丁字母,2. PL Mtn,2. PL Mtn
+12532,id_unit_name_brief_2_dot__P____Pluk,行宽增长,2. Pěší Pluk,捷克斯洛伐克第2步兵团
 12571,id_unit_name_brief_2_slash_109_dot__Regiment,数字差异,2/109. Regiment,第109步兵团第2营
 12572,id_unit_name_brief_2_slash_110_dot__Regiment,数字差异,2/110. Regiment,第110步兵团第2营
 12573,id_unit_name_brief_2_slash_119_dot__Regiment,数字差异,2/119. Regiment,第119步兵团第2营
@@ -3520,7 +3525,9 @@ advance of 5th Panzer Army.
 13185,id_unit_name_brief_3_dot__FjD,行宽增长,3. FjD,第3空降猎兵师
 13186,id_unit_name_brief_3_dot__GA,行宽增长,3. GA,近卫第3集团军
 13218,id_unit_name_brief_3_dot__Komp_dot__I_dot__slash_FjR1,数字差异,3. Komp. I./FjR1,德国第3连第1营/第1空降猎兵团
+13229,id_unit_name_brief_3_dot__Marine_Rgt_dot_,行宽增长,3. Marine Rgt.,第3海军步兵团
 13230,id_unit_name_brief_3_dot__Metaxas,行宽增长,3. Metaxas,梅塔克萨斯防线（3）
+13236,id_unit_name_brief_3_dot__P____Pluk,行宽增长,3. Pěší Pluk,捷克斯洛伐克第3步兵团
 13251,id_unit_name_brief_3_dot__RdM,拉丁字母,3. RdM,RdM第3军
 13276,id_unit_name_brief_3_slash_109_dot__Regiment,数字差异,3/109. Regiment,第109步兵团第3营
 13277,id_unit_name_brief_3_slash_110_dot__Regiment,数字差异,3/110. Regiment,第110步兵团第3营
@@ -3550,6 +3557,7 @@ advance of 5th Panzer Army.
 13580,id_unit_name_brief_4_dot__GA,行宽增长,4. GA,近卫第4集团军
 13612,id_unit_name_brief_4_dot__Komp_dot__I_dot__slash_FjR1,数字差异,4. Komp. I./FjR1,德国第4连第1营/第1空降猎兵团
 13619,id_unit_name_brief_4_dot__Metaxas,行宽增长,4. Metaxas,梅塔克萨斯防线（4）
+13624,id_unit_name_brief_4_dot__P____Pluk,行宽增长,4. Pěší Pluk,捷克斯洛伐克第4步兵团
 13640,id_unit_name_brief_4_dot__SS_minus_Pzgr__singlequote_POL_singlequote_,拉丁字母,4. SS-Pzgr 'POL',党卫队第4“POL”装甲掷弹兵师
 13706,id_unit_name_brief_51_dot__Army_Reserves,行宽增长,51. Army Reserves,第51集团军预备队
 13707,id_unit_name_brief_51_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,51. Army (1),第51集团军（1）
@@ -3574,6 +3582,7 @@ advance of 5th Panzer Army.
 13875,id_unit_name_brief_58_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,58. Army (4),第58集团军（4）
 13921,id_unit_name_brief_5_dot__FjD,行宽增长,5. FjD,第5空降猎兵师
 13922,id_unit_name_brief_5_dot__GA,行宽增长,5. GA,近卫第5集团军
+13969,id_unit_name_brief_5_dot__P____Pluk,行宽增长,5. Pěší Pluk,捷克斯洛伐克第5步兵团
 14007,id_unit_name_brief_60_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,60. Army (1),第60集团军（1）
 14008,id_unit_name_brief_60_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,60. Army (2),第60集团军（2）
 14009,id_unit_name_brief_60_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,60. Army (3),第60集团军（3）
@@ -3611,6 +3620,7 @@ advance of 5th Panzer Army.
 14192,id_unit_name_brief_6_dot__GA,行宽增长,6. GA,近卫第6集团军
 14205,id_unit_name_brief_6_dot__Gebirgs_dot_,拉丁字母,6. Gebirgs.,第6Gebirgs.
 14230,id_unit_name_brief_6_dot__Metaxas,行宽增长,6. Metaxas,梅塔克萨斯防线（6）
+14234,id_unit_name_brief_6_dot__P____Pluk,行宽增长,6. Pěší Pluk,捷克斯洛伐克第6步兵团
 14449,id_unit_name_brief_7_dot__GA,行宽增长,7. GA,近卫第7集团军
 14457,id_unit_name_brief_7_dot__Gds_Army__lparenthesis_1_rparenthesis_,行宽增长,7. Gds Army (1),近卫第7集团军（1）
 14458,id_unit_name_brief_7_dot__Gds_Army__lparenthesis_2_rparenthesis_,行宽增长,7. Gds Army (2),近卫第7集团军（2）

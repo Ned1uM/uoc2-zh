@@ -1,0 +1,486 @@
+{"n": 5375, "note": "6. RTR：实际目标含义及德俄名称对应现译“第6皇家坦克团”，保留；dlc6/data/campaigns/desert.usc/scenarios/battleaxe/objectives.yml turns: -1     type: unit_survive     unit_id: 243"}
+{"n": 5378, "note": "Abbeville：实际目标含义及德俄名称对应现译“阿布维尔”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/sickle_stroke/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [143, 171]"}
+{"n": 5381, "note": "Addis Ababa：实际目标含义及德俄名称对应现译“亚的斯亚贝巴”，保留；dlc6/data/campaigns/desert.usc/scenarios/ethiopian_blitz/objectives.yml hold: -1     turns: 11     type: take_hold     uv: [48, 59]"}
+{"n": 5382, "note": "Adi Ugri：实际目标含义及德俄名称对应现译“门德费拉”，保留；dlc6/data/campaigns/desert.usc/scenarios/amba_alagi/objectives.yml turns: 1     type: take     uv: [51, 34]"}
+{"n": 5384, "note": "Afmadu：实际目标含义及德俄名称对应现译“阿夫马多”，保留；dlc6/data/campaigns/desert.usc/scenarios/canvas/objectives.yml turns: 4     type: take     uv: [70, 94]"}
+{"n": 5394, "note": "Akhtirka：实际目标含义及德俄名称对应现译“阿赫蒂尔卡”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/4th_kharkov/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [323, 178]"}
+{"n": 5398, "text": "阿拉姆奈尔", "note": "Alam Nayil：地点“Alam Nayil”与俄文“Алам-Наиль”对应，核对地名音译或通行译名；调整为“阿拉姆奈尔”；按实际目标译为“阿拉姆奈尔”；dlc7/data/campaigns/fox.usc/scenarios/el_alamein_1/objectives.yml turns: 6     type: take     uv: [39, 23]"}
+{"n": 5400, "text": "阿拉姆哈迪姆", "note": "Alam el Khadim：地点“Alam el Khadim”与俄文“Алам-эль-Хадим”对应，核对地名音译或通行译名；调整为“阿拉姆哈迪姆”；按实际目标译为“阿拉姆哈迪姆”；dlc7/data/campaigns/fox.usc/scenarios/alam_el_halfa/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [42, 22]"}
+{"n": 5401, "note": "Aldershot：实际目标含义及德俄名称对应现译“奥尔德肖特”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/battle_for_london/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [132, 161]"}
+{"n": 5403, "note": "Alem Hamza：实际目标含义及德俄名称对应现译“阿莱姆哈姆扎”，保留；dlc7/data/campaigns/fox.usc/scenarios/tobruk_disaster/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [262, 320]"}
+{"n": 5405, "note": "Alexeyevka：实际目标含义及德俄名称对应现译“阿列克谢耶夫卡村”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/voronezh/objectives.yml turns: 5     type: take     uv: [344, 173]"}
+{"n": 5408, "note": "Alushta：实际目标含义及德俄名称对应现译“阿卢什塔”，保留；dlc9/data/campaigns/berlin.usc/scenarios/crimea_44/objectives.yml turns: 6     type: take     uv: [33, 48]"}
+{"n": 5412, "note": "Anapa：实际目标含义及德俄名称对应现译“阿纳帕”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/edelweiss/objectives.yml turns: 10     type: take     uv: [347, 216]"}
+{"n": 5415, "note": "Angoulême：实际目标含义及德俄名称对应现译“昂古莱姆”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_rot_west/objectives.yml turns: 0     type: take     uv: [123, 202]"}
+{"n": 5416, "note": "Anklam：实际目标含义及德俄名称对应现译“安克拉姆”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [211, 156]"}
+{"n": 5420, "note": "Apatin：实际目标含义及德俄名称对应现译“阿帕丁”，保留；dlc9/data/campaigns/berlin.usc/scenarios/into_yugoslavia/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [234, 218]"}
+{"n": 5422, "note": "Apostolovo：实际目标含义及德俄名称对应现译“阿波斯托洛韦”，保留；dlc9/data/campaigns/berlin.usc/scenarios/nikopol_krivoy_rog/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [26, 26]"}
+{"n": 5424, "note": "Arcachon：实际目标含义及德俄名称对应现译“阿卡雄”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/bordeaux/objectives.yml turns: 6     type: take     uv: [112, 209]"}
+{"n": 5427, "text": "阿尔米扬斯克", "note": "Armyansk：地点“Armyansk”与俄文“Армянск”对应，核对地名音译或通行译名；调整为“阿尔米扬斯克”；按实际目标译为“阿尔米扬斯克”；dlc8/data/campaigns/kursk.usc/scenarios/melitopol/objectives.yml turns: 0     type: take     uv: [28, 39]"}
+{"n": 5429, "note": "Arras：实际目标含义及德俄名称对应现译“阿拉斯”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/sickle_stroke/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [148, 172]"}
+{"n": 5430, "note": "Artillery Pos. 1：实际目标含义及德俄名称对应现译“1号火炮阵地”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/kalach/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [378, 177]"}
+{"n": 5431, "note": "Artillery Pos. 2：实际目标含义及德俄名称对应现译“2号火炮阵地”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/kalach/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [378, 180]"}
+{"n": 5432, "note": "Artillery Pos. 3：实际目标含义及德俄名称对应现译“3号火炮阵地”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/kalach/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [379, 182]"}
+{"n": 5439, "note": "Authion Masif：实际目标含义及德俄名称对应现译“欧蒂永山地”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/objectives.yml turns: 1     type: take     uv: [163, 224]"}
+{"n": 5442, "note": "Avellino：实际目标含义及德俄名称对应现译“阿韦利诺”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/napoli/objectives.yml turns: 2     type: take     uv: [208, 252]"}
+{"n": 5445, "note": "Awase：实际目标含义及德俄名称对应现译“阿瓦瑟”，保留；dlc7/data/campaigns/fox.usc/scenarios/emergenza_a/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [56, 59]"}
+{"n": 5446, "note": "Awash：实际目标含义及德俄名称对应现译“阿瓦士”，保留；dlc6/data/campaigns/desert.usc/scenarios/ethiopian_blitz/objectives.yml turns: 10     type: take     uv: [56, 59]"}
+{"n": 5450, "note": "Bab el Qattara：实际目标含义及德俄名称对应现译“巴布卡塔拉”，保留；dlc7/data/campaigns/fox.usc/scenarios/el_alamein_1/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [37, 22]"}
+{"n": 5454, "note": "Balaclava：实际目标含义及德俄名称对应现译“巴拉克拉瓦”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/sevastopol_assault/objectives.yml turns: 4     type: take     uv: [67, 53]"}
+{"n": 5459, "note": "Bardia：实际目标含义及德俄名称对应现译“巴迪亚”，保留；dlc6/data/scenarios/compass.usc/scenarios/compass/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [276, 322]"}
+{"n": 5462, "note": "Barvenkovo：实际目标含义及德俄名称对应现译“巴尔文科沃”，保留；dlc3/data/campaigns/moscow.usc/scenarios/barvenkovo_offensive/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [337, 187]"}
+{"n": 5468, "note": "Beda Fomm：实际目标含义及德俄名称对应现译“贝达佛姆”，保留；dlc6/data/campaigns/desert.usc/scenarios/compass_ii/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [241, 325]"}
+{"n": 5470, "note": "Belaya Tserkov：城市970已审译名别拉亚采尔科维，保持同地名称；dlc8/data/campaigns/kursk.usc/scenarios/kiev/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [298, 186]"}
+{"n": 5475, "note": "Belle Croix：实际目标含义及德俄名称对应现译“贝勒克鲁瓦”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/losheim_gap/objectives.yml turns: 2     type: take     uv: [48, 31]"}
+{"n": 5477, "note": "Belvedere：实际目标含义及德俄名称对应现译“贝尔韦代尔”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/apennine_blitz/objectives.yml turns: 5     type: take     uv: [214, 263]"}
+{"n": 5478, "note": "Belyov：实际目标含义及德俄名称对应现译“别廖夫”，保留；dlc3/data/campaigns/moscow.usc/scenarios/kursk_orel_offensive/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [324, 152]"}
+{"n": 5480, "note": "Benevento：实际目标含义及德俄名称对应现译“贝内文托”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/napoli/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [207, 250]"}
+{"n": 5481, "note": "Benghazi：实际目标含义及德俄名称对应现译“班加西”，保留；dlc6/data/campaigns/desert.usc/scenarios/compass_ii/objectives.yml turns: 10     type: take     uv: [240, 319]"}
+{"n": 5482, "text": "贝尼瓦利德", "note": "Beni Ulid：地点“Beni Ulid”与俄文“Бени-Валид”对应，核对地名音译或通行译名；调整为“贝尼瓦利德”；按实际目标译为“贝尼瓦利德”；dlc6/data/campaigns/desert.usc/scenarios/tripoli/objectives.yml turns: 4     type: take     uv: [196, 320]"}
+{"n": 5483, "note": "Beograd：实际目标含义及德俄名称对应现译“贝尔格莱德”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_25/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [244, 225]"}
+{"n": 5484, "note": "Berat：实际目标含义及德俄名称对应现译“培拉特”，保留；dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/objectives.yml hold: -1     turns: 12     type: take_hold     uv: [241, 255]"}
+{"n": 5487, "note": "Berentú：实际目标含义及德俄名称对应现译“巴伦图”，保留；dlc6/data/campaigns/desert.usc/scenarios/roads_to_keren/objectives.yml turns: 5     type: take     uv: [43, 32]"}
+{"n": 5493, "note": "Białystok：实际目标含义及德俄名称对应现译“比亚韦斯托克”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/modlin/objectives.yml turns: 0     type: take     uv: [259, 163]"}
+{"n": 5495, "note": "Bilozerka：实际目标含义及德俄名称对应现译“比洛泽尔卡”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/donbas/objectives.yml hold: 4     turns: 2     type: take_hold     uv: [326, 202]"}
+{"n": 5496, "note": "Bir Enba：实际目标含义及德俄名称对应现译“比尔恩巴”，保留；dlc7/data/campaigns/fox.usc/scenarios/aida/objectives.yml turns: 1     type: take     uv: [283, 325]"}
+{"n": 5497, "note": "Bir Hacheim：实际目标含义及德俄名称对应现译“比尔哈凯姆”，保留；dlc6/data/campaigns/desert.usc/scenarios/crusader/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [264, 323]"}
+{"n": 5498, "note": "Bir Hakuma：实际目标含义及德俄名称对应现译“比尔哈库玛”，保留；dlc7/data/campaigns/fox.usc/scenarios/aida/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [291, 325]"}
+{"n": 5499, "note": "Biržai：实际目标含义及德俄名称对应现译“比尔扎伊”，保留；dlc9/data/campaigns/berlin.usc/scenarios/siauliai_madona/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [267, 140]"}
+{"n": 5500, "note": "Bir el Gubi：实际目标含义及德俄名称对应现译“比尔古比”，保留；dlc7/data/campaigns/fox.usc/scenarios/tobruk_disaster/objectives.yml hold: 3     turns: 3     type: take_hold     uv: [268, 324]"}
+{"n": 5501, "text": "比尔梅尔杜马", "note": "Bir el Merduma：地点“Bir el Merduma”与俄文“Бир-эль-Мердума”对应，核对地名音译或通行译名；调整为“比尔梅尔杜马”；按实际目标译为“比尔梅尔杜马”；dlc6/data/campaigns/desert.usc/scenarios/el_agheila/objectives.yml turns: 5     type: take     uv: [226, 332]"}
+{"n": 5506, "note": "Bobruisk：实际目标含义及德俄名称对应现译“博布鲁伊斯克”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/hgm/objectives.yml turns: 7     type: take     uv: [291, 161]"}
+{"n": 5508, "note": "Bofors：实际目标含义及德俄名称对应现译“波佛斯”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_tiger/objectives.yml turns: 9     type: take     uv: [224, 112]"}
+{"n": 5509, "note": "Bogodukhov：实际目标含义及德俄名称对应现译“博戈杜霍夫”，保留；dlc8/data/campaigns/kursk.usc/scenarios/rumyantsev/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [328, 181]"}
+{"n": 5511, "note": "Bokovskaya：实际目标含义及德俄名称对应现译“博科夫斯卡亚”，保留；dlc5/data/campaigns/don.usc/scenarios/little_saturn/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [364, 180]"}
+{"n": 5512, "note": "Bolkhov：实际目标含义及德俄名称对应现译“博尔霍夫”，保留；dlc3/data/campaigns/moscow.usc/scenarios/kursk_orel_offensive/objectives.yml turns: 3     type: take     uv: [324, 154]"}
+{"n": 5514, "note": "Bolshekrepinskaya：俄语村镇完整专名，现译可识别；dlc3/data/campaigns/moscow.usc/scenarios/rostov_offensive/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [353, 194]"}
+{"n": 5519, "note": "Boryslaw：实际目标含义及德俄名称对应现译“鲍里斯拉夫”，保留；dlc9/data/campaigns/berlin.usc/scenarios/lvov_sandomierz/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [261, 191]"}
+{"n": 5523, "note": "Brad：实际目标含义及德俄名称对应现译“布拉德”，保留；dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/objectives.yml turns: 3     type: take     uv: [257, 214]"}
+{"n": 5538, "note": "Brighton：实际目标含义及德俄名称对应现译“布莱顿”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/seelowe/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [135, 164]"}
+{"n": 5540, "note": "Brno：实际目标含义及德俄名称对应现译“布尔诺”，保留；dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [223, 191]"}
+{"n": 5542, "note": "Brovary：实际目标含义及德俄名称对应现译“布罗瓦里”，保留；dlc8/data/campaigns/kursk.usc/scenarios/dnieper/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [302, 181]"}
+{"n": 5543, "note": "Brusilov：实际目标含义及德俄名称对应现译“布鲁西洛夫”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/kiev_zhitomir/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [295, 182]"}
+{"n": 5545, "note": "Brussels：实际目标含义及德俄名称对应现译“布鲁塞尔”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/flanders_cauldron/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [158, 170]"}
+{"n": 5548, "note": "Bu Ngem：实际目标含义及德俄名称对应现译“布恩盖姆”，保留；dlc6/data/campaigns/desert.usc/scenarios/tripoli/objectives.yml turns: 1     type: take     uv: [205, 328]"}
+{"n": 5550, "note": "Buda：实际目标含义及德俄名称对应现译“布达”，保留；dlc9/data/campaigns/berlin.usc/scenarios/budapest/objectives.yml hold: -1     turns: 10     type: take_hold     uv: [236, 205]"}
+{"n": 5552, "note": "Budanovka：实际目标含义及德俄名称对应现译“布达诺夫卡”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_north/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [330, 166]"}
+{"n": 5554, "text": "布克林河湾", "note": "Bukrin Bend：地点“Bukrin Bend”与俄文“Букринская излучина”对应，核对地名音译或通行译名；调整为“布克林河湾”；按实际目标译为“布克林河湾”；dlc8/data/campaigns/kursk.usc/scenarios/kiev/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [305, 184]"}
+{"n": 5555, "note": "Bulganak Bay：实际目标含义及德俄名称对应现译“布尔加纳克湾”，保留；dlc3/data/campaigns/moscow.usc/scenarios/kerch_landing/objectives.yml turns: 1     type: take     uv: [100, 35]"}
+{"n": 5556, "note": "Bunzlau：实际目标含义及德俄名称对应现译“本茨劳”，保留；dlc9/data/campaigns/berlin.usc/scenarios/sandomierz_silesia/objectives.yml hold: -1     turns: 11     type: take_hold     uv: [218, 174]"}
+{"n": 5557, "note": "Buq Buq：实际目标含义及德俄名称对应现译“布克布克”，保留；dlc6/data/scenarios/compass.usc/scenarios/compass/objectives.yml turns: 0     type: take     uv: [280, 323]"}
+{"n": 5560, "note": "Bytosh：实际目标含义及德俄名称对应现译“贝托希”，保留；dlc8/data/campaigns/kursk.usc/scenarios/bryansk/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [314, 155]"}
+{"n": 5561, "note": "Bzura：实际目标含义及德俄名称对应现译“布楚拉”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/polish_plain/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [243, 171]"}
+{"n": 5562, "note": "Cēsis：实际目标含义及德俄名称对应现译“采西斯”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/pskov/objectives.yml turns: 4     type: take     uv: [269, 132]"}
+{"n": 5565, "note": "Cagliari：实际目标含义及德俄名称对应现译“卡利亚里”，保留；dlc6/data/campaigns/desert.usc/scenarios/firebrand_brimstone/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [168, 261]"}
+{"n": 5566, "note": "Cahors：实际目标含义及德俄名称对应现译“卡奥尔”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/bordeaux/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [128, 213]"}
+{"n": 5575, "note": "Capua：实际目标含义及德俄名称对应现译“卡普阿”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/napoli/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [203, 250]"}
+{"n": 5579, "note": "Caserta：实际目标含义及德俄名称对应现译“卡塞塔”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/napoli/objectives.yml turns: 2     type: take     uv: [203, 251]"}
+{"n": 5584, "note": "Catanzaro：实际目标含义及德俄名称对应现译“卡坦扎罗”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/apennine_blitz/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [217, 268]"}
+{"n": 5586, "note": "Celles：实际目标含义及德俄名称对应现译“塞勒”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/race_to_the_meuse/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [31, 50]"}
+{"n": 5587, "note": "Cernăuti：实际目标含义及德俄名称对应现译“切尔诺夫策”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/munchen/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [276, 199]"}
+{"n": 5589, "note": "Chalons：实际目标含义及德俄名称对应现译“沙隆”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_braun/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [155, 184]"}
+{"n": 5601, "note": "Chisinau：实际目标含义及德俄名称对应现译“基希讷乌”，保留；dlc9/data/campaigns/berlin.usc/scenarios/iasi_kishinev/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [294, 207]"}
+{"n": 5602, "note": "Chojnice：实际目标含义及德俄名称对应现译“乔尼丝”，保留；dlc9/data/campaigns/berlin.usc/scenarios/east_pommern/objectives.yml turns: 1     type: take     uv: [231, 159]"}
+{"n": 5604, "note": "Chuguev：实际目标含义及德俄名称对应现译“丘胡伊夫”，保留；dlc5/data/campaigns/don.usc/scenarios/star/objectives.yml turns: 2     type: take     uv: [334, 181]"}
+{"n": 5612, "text": "第10岸防炮台", "note": "Coastal Battery 10：地点“Coastal Battery 10”与俄文“Береговая батарея 10”对应，核对地名音译或通行译名；调整为“第10岸防炮台”；按实际目标译为“第10岸防炮台”；dlc2/data/campaigns/barbarossa.usc/scenarios/sevastopol_assault/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [66, 46]"}
+{"n": 5613, "note": "Col des Roches：实际目标含义及德俄名称对应现译“罗切斯山口”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_braun/objectives.yml turns: 4     type: take     uv: [164, 201]"}
+{"n": 5615, "note": "Compiègne：实际目标含义及德俄名称对应现译“贡比涅”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/pariscannes/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [146, 179]"}
+{"n": 5616, "note": "Comrat：实际目标含义及德俄名称对应现译“科姆拉特”，保留；dlc9/data/campaigns/berlin.usc/scenarios/iasi_kishinev/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [294, 213]"}
+{"n": 5619, "note": "Containment：Сдерживание 表示牵制，目标要求控制格点，沿用牵制；dlc4/data/campaigns/stalingrad.usc/scenarios/disaster_on_the_volga/objectives.yml hold: 5     turns: 5     type: take_hold     uv: [8, 20]"}
+{"n": 5621, "note": "Cosenza：实际目标含义及德俄名称对应现译“科森扎”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/apennine_blitz/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [215, 264]"}
+{"n": 5630, "text": "达伦-奥莫特", "note": "Dalen-Åmot：地点“Dalen-Åmot”与俄文“Дален-Омут”对应，核对地名音译或通行译名；调整为“达伦-奥莫特”；按实际目标译为“达伦-奥莫特”；dlc1/data/campaigns/blitzkrieg.usc/scenarios/telemark/objectives.yml turns: 8     type: take     uv: [193, 110]"}
+{"n": 5632, "note": "Damour：实际目标含义及德俄名称对应现译“达穆尔”，保留；dlc6/data/campaigns/desert.usc/scenarios/exporter/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [351, 301]"}
+{"n": 5634, "note": "Darudeb：实际目标含义及德俄名称对应现译“达鲁德布”，保留；dlc7/data/campaigns/fox.usc/scenarios/sudan/objectives.yml turns: 2     type: take     uv: [35, 21]"}
+{"n": 5638, "text": "杰巴利采沃", "note": "Debaltsevo：地点“Debaltsevo”与俄文“Дебальцево”对应，核对地名音译或通行译名；调整为“杰巴利采沃”；按实际目标译为“杰巴利采沃”；dlc5/data/campaigns/don.usc/scenarios/gallop/objectives.yml turns: 5     type: take     uv: [349, 190]"}
+{"n": 5639, "text": "德巴尔克", "note": "Debark：地点“Debark”与俄文“Дебарк”对应，核对地名音译或通行译名；调整为“德巴尔克”；按实际目标译为“德巴尔克”；dlc7/data/campaigns/fox.usc/scenarios/gondar/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [43, 40]"}
+{"n": 5645, "note": "Demidov：实际目标含义及德俄名称对应现译“德米多夫”，保留；dlc8/data/campaigns/kursk.usc/scenarios/smolensk1943/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [300, 145]"}
+{"n": 5649, "note": "Dera：实际目标含义及德俄名称对应现译“德拉”，保留；dlc6/data/campaigns/desert.usc/scenarios/exporter/objectives.yml turns: 2     type: take     uv: [356, 309]"}
+{"n": 5660, "note": "Devil's Gardens：实际目标含义及德俄名称对应现译“恶魔花园”，保留；dlc6/data/campaigns/desert.usc/scenarios/el_alamein_2/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [304, 330]"}
+{"n": 5661, "note": "Devil's Gardens I：实际目标含义及德俄名称对应现译“恶魔花园I”，保留；dlc7/data/campaigns/fox.usc/scenarios/disaster_alamein/objectives.yml hold: 2     turns: 1     type: take_hold     uv: [37, 21]"}
+{"n": 5662, "note": "Devil's Gardens II：实际目标含义及德俄名称对应现译“恶魔花园II”，保留；dlc7/data/campaigns/fox.usc/scenarios/disaster_alamein/objectives.yml hold: 3     turns: 1     type: take_hold     uv: [37, 23]"}
+{"n": 5668, "note": "Dingli Radar Stations：实际目标含义及德俄名称对应现译“丁利雷达站”，保留；dlc7/data/campaigns/fox.usc/scenarios/herkules/objectives.yml turns: 6     type: take     uv: [44, 45]"}
+{"n": 5669, "note": "Dire Dawa：实际目标含义及德俄名称对应现译“迪里达瓦”，保留；dlc6/data/campaigns/desert.usc/scenarios/ethiopian_blitz/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [70, 57]"}
+{"n": 5670, "note": "Dmitriyevka：实际目标含义及德俄名称对应现译“德米特里耶夫卡”，保留；dlc3/data/campaigns/moscow.usc/scenarios/rostov_offensive/objectives.yml turns: 6     type: take     uv: [349, 193]"}
+{"n": 5671, "note": "Dmitrov：实际目标含义及德俄名称对应现译“德米特罗夫”，保留；dlc3/data/campaigns/moscow.usc/scenarios/moscow_defensive/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [327, 131]"}
+{"n": 5675, "note": "Don：实际目标含义及德俄名称对应现译“顿河”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/voronezh/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [344, 165]"}
+{"n": 5676, "note": "Don Bend：实际目标含义及德俄名称对应现译“顿河湾”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/road_to_stalingrad/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [29, 25]"}
+{"n": 5680, "note": "Dor Lanuf：实际目标含义及德俄名称对应现译“多尔拉奴夫”，保留；dlc6/data/campaigns/desert.usc/scenarios/el_agheila/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [229, 332]"}
+{"n": 5681, "note": "Dorogobuzh：实际目标含义及德俄名称对应现译“多罗戈布日”，保留；dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [309, 147]"}
+{"n": 5687, "note": "Dubovka：实际目标含义及德俄名称对应现译“杜博夫卡”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/astrakhan/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [382, 176]"}
+{"n": 5689, "note": "Dunaújváros：实际目标含义及德俄名称对应现译“多瑙新城”，保留；dlc9/data/campaigns/balaton.usc/scenarios/unternehmen_konrad/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [235, 208]"}
+{"n": 5694, "text": "东部外围防线", "note": "Eastern Perimeter：任务名称“Eastern Perimeter”含防御圈含义，结合俄文“Восточный периметр”核对；调整为“东部防御圈”；按实际目标译为“东部外围防线”；dlc7/data/campaigns/fox.usc/scenarios/tobruk_assault/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [47, 26]"}
+{"n": 5701, "note": "El Alamein：实际目标含义及德俄名称对应现译“阿拉曼”，保留；dlc6/data/campaigns/desert.usc/scenarios/el_alamein_2/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [305, 327]"}
+{"n": 5703, "note": "El Daba：达巴为合理阿拉伯地名转写，冠词可省；dlc6/data/campaigns/desert.usc/scenarios/el_alamein_2/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [301, 326]"}
+{"n": 5709, "note": "Elsenborn：实际目标含义及德俄名称对应现译“埃尔森博恩”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/bastogne/objectives.yml turns: 0     type: take     uv: [48, 47]"}
+{"n": 5712, "note": "Encircle Odessa：实际目标含义及德俄名称对应现译“包围敖德萨”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/odessa/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [34, 22]"}
+{"n": 5715, "note": "Enter Eritrea：实际目标含义及德俄名称对应现译“进入厄立特里亚”，保留；dlc7/data/campaigns/fox.usc/scenarios/sudan/objectives.yml turns: 5     type: take     uv: [50, 21]"}
+{"n": 5717, "note": "Ercsi：实际目标含义及德俄名称对应现译“埃尔奇”，保留；dlc9/data/campaigns/balaton.usc/scenarios/fruhlingserwachen/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [235, 206]"}
+{"n": 5721, "note": "Esztergom：实际目标含义及德俄名称对应现译“埃斯泰尔戈姆”，保留；dlc9/data/campaigns/balaton.usc/scenarios/unternehmen_konrad/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [234, 203]"}
+{"n": 5724, "text": "工厂区", "note": "Factory District：任务名称“Factory District”含工厂含义，结合俄文“Заводской район”核对；调整为“工厂区”；按实际目标译为“工厂区”；dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_kharkov/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [333, 180]"}
+{"n": 5725, "text": "工厂区", "note": "Factory Districts：任务名称“Factory Districts”含工厂含义，结合俄文“Заводские районы”核对；调整为“工厂区”；按实际目标译为“工厂区”；dlc4/data/campaigns/stalingrad.usc/scenarios/stalingrad/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [41, 29]"}
+{"n": 5728, "note": "Faiyum：实际目标含义及德俄名称对应现译“法尤姆”，保留；dlc7/data/campaigns/fox.usc/scenarios/dash_to_suez/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [317, 337]"}
+{"n": 5733, "note": "Fastov：实际目标含义及德俄名称对应现译“法斯托夫”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/kiev_zhitomir/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [296, 184]"}
+{"n": 5735, "note": "Feriana：实际目标含义及德俄名称对应现译“费里亚纳”，保留；base/data/scenarios/kasserine_axis.usc/scenarios/kasserine_axis/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [157, 293]"}
+{"n": 5744, "note": "Fornebu：实际目标含义及德俄名称对应现译“福内布”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/wesertag/objectives.yml turns: 1     type: take     uv: [205, 109]"}
+{"n": 5751, "note": "Frisches Haff：Frisches Haff 为战时德国历史地名，保留既有译法；dlc9/data/campaigns/berlin.usc/scenarios/vistula_oder/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [243, 154]"}
+{"n": 5753, "text": "边境水井", "note": "Frontier Wells：地点“Frontier Wells”与俄文“Приграничные скважины”对应，核对地名音译或通行译名；调整为“边境水井”；按实际目标译为“边境水井”；dlc6/data/campaigns/desert.usc/scenarios/canvas/objectives.yml turns: 2     type: take     uv: [38, 81]"}
+{"n": 5754, "note": "Ft. Campbell：实际目标含义及德俄名称对应现译“坎贝尔堡”，保留；dlc7/data/campaigns/fox.usc/scenarios/herkules_2/objectives.yml turns: 5     type: take     uv: [43, 33]"}
+{"n": 5755, "note": "Ft. Dologorodoc：实际目标含义及德俄名称对应现译“多洛格罗多克堡”，保留；dlc6/data/campaigns/desert.usc/scenarios/battle_of_keren/objectives.yml turns: 2     type: take     uv: [47, 30]"}
+{"n": 5756, "note": "Ft. Magdalena：实际目标含义及德俄名称对应现译“马格达莱纳堡”，保留；dlc7/data/campaigns/fox.usc/scenarios/herkules_2/objectives.yml turns: 4     type: take     uv: [51, 36]"}
+{"n": 5757, "note": "Ft. Mosta：实际目标含义及德俄名称对应现译“莫斯塔堡”，保留；dlc7/data/campaigns/fox.usc/scenarios/herkules_2/objectives.yml turns: 3     type: take     uv: [47, 38]"}
+{"n": 5758, "note": "Ft. Ricasoli：实际目标含义及德俄名称对应现译“里卡索利堡”，保留；dlc7/data/campaigns/fox.usc/scenarios/herkules/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [58, 42]"}
+{"n": 5759, "note": "Ft. Toselli Garrison：堡名 Toselli 允许不同音译，沿用既有堡名；dlc6/data/campaigns/desert.usc/scenarios/amba_alagi/objectives.yml turns: -1     type: unit_kill     unit_id: 159"}
+{"n": 5760, "note": "Fuka：实际目标含义及德俄名称对应现译“富加”，保留；dlc7/data/campaigns/fox.usc/scenarios/aida/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [297, 326]"}
+{"n": 5762, "note": "Għajn Tuffieħa Camp：实际目标含义及德俄名称对应现译“盖恩图菲哈营地”，保留；dlc7/data/campaigns/fox.usc/scenarios/herkules_2/objectives.yml turns: 6     type: take     uv: [40, 37]"}
+{"n": 5765, "note": "Gafsa：实际目标含义及德俄名称对应现译“加夫萨”，保留；base/data/scenarios/kasserine_axis.usc/scenarios/kasserine_axis/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [159, 297]"}
+{"n": 5771, "note": "Gdov：实际目标含义及德俄名称对应现译“格多夫”，保留；dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [280, 121]"}
+{"n": 5775, "note": "Geneve：实际目标含义及德俄名称对应现译“日内瓦”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/tannenbaum/objectives.yml turns: 2     type: take     uv: [159, 206]"}
+{"n": 5778, "note": "Glukhov：实际目标含义及德俄名称对应现译“格鲁霍夫”，保留；dlc8/data/campaigns/kursk.usc/scenarios/chernigov_pripyat/objectives.yml turns: 1     type: take     uv: [318, 169]"}
+{"n": 5780, "note": "Golubinskaya：实际目标含义及德俄名称对应现译“古鲁宾斯卡亚”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/fischreiher/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [375, 179]"}
+{"n": 5785, "note": "Gorodishche - Orlovka：实际目标含义及德俄名称对应现译“戈罗季谢-奥尔洛夫卡”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/disaster_on_the_volga/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [39, 27]"}
+{"n": 5786, "text": "圣哥达山口", "note": "Gotthard：地点“Gotthard”与俄文“Сен-Готард”对应，核对地名音译或通行译名；调整为“圣哥达山口”；按实际目标译为“圣哥达山口”；dlc1/data/campaigns/blitzkrieg.usc/scenarios/tannenbaum/objectives.yml turns: 8     type: take     uv: [172, 207]"}
+{"n": 5788, "note": "Graivoron：实际目标含义及德俄名称对应现译“格莱沃龙”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/4th_kharkov/objectives.yml turns: 0     type: take     uv: [327, 176]"}
+{"n": 5790, "note": "Graudenz：与5800同目标格 [238,160]，统一格鲁琼兹；dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/objectives.yml hold: 2     turns: 1     type: take_hold     uv: [238, 160]"}
+{"n": 5795, "note": "Grigorovka：实际目标含义及德俄名称对应现译“格里戈罗夫卡”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/kiev_zhitomir/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [305, 184]"}
+{"n": 5800, "note": "Grudziądz：与地图1433及5790同一地名，保留格鲁琼兹；dlc1/data/campaigns/blitzkrieg.usc/scenarios/danzig_corridor/objectives.yml turns: 2     type: take     uv: [238, 160]"}
+{"n": 5802, "note": "Gulf of Finland：实际目标含义及德俄名称对应现译“芬兰湾”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/schlusselburg/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [288, 112]"}
+{"n": 5803, "note": "Gulf of Oristano：实际目标含义及德俄名称对应现译“奥里斯塔诺湾”，保留；dlc6/data/campaigns/desert.usc/scenarios/firebrand_brimstone/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [165, 256]"}
+{"n": 5804, "note": "Gumrak：实际目标含义及德俄名称对应现译“古姆拉克”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/wintergewitter_small/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [380, 179]"}
+{"n": 5805, "note": "Gzhatsk：实际目标含义及德俄名称对应现译“加加林”，保留；dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [318, 141]"}
+{"n": 5808, "note": "Habbaniyah：实际目标含义及德俄名称对应现译“哈巴尼亚”，保留；dlc7/data/campaigns/fox.usc/scenarios/mesopotamian_blitz/objectives.yml turns: 6     type: take     uv: [410, 295]"}
+{"n": 5818, "note": "Harar：实际目标含义及德俄名称对应现译“哈勒尔”，保留；dlc6/data/campaigns/desert.usc/scenarios/ethiopian_blitz/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [72, 59]"}
+{"n": 5820, "note": "Hastings：实际目标含义及德俄名称对应现译“海斯廷斯”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/seelowe/objectives.yml turns: 0     type: take     uv: [138, 165]"}
+{"n": 5823, "note": "Herrlichsheim：实际目标含义及德俄名称对应现译“埃尔利赛姆”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/unternnordwind/objectives.yml turns: 2     type: take     uv: [174, 189]"}
+{"n": 5824, "note": "Himare：实际目标含义及德俄名称对应现译“希马雷”，保留；dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/objectives.yml hold: -1     turns: 10     type: take_hold     uv: [239, 259]"}
+{"n": 5827, "note": "Hospital：实际目标含义及德俄名称对应现译“医院”，保留；dlc8/data/campaigns/kursk.usc/scenarios/novorossiysk/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [36, 49]"}
+{"n": 5829, "note": "Husi：实际目标含义及德俄名称对应现译“胡希”，保留；dlc9/data/campaigns/berlin.usc/scenarios/iasi_kishinev/objectives.yml turns: 3     type: take     uv: [290, 210]"}
+{"n": 5831, "note": "Inner Ring：内圈与6219外圈互为配对目标，保留；dlc5/data/campaigns/don.usc/scenarios/uranus/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [28, 27]"}
+{"n": 5839, "note": "Isolate Bardia：实际目标含义及德俄名称对应现译“孤立巴迪亚”，保留；dlc6/data/scenarios/compass.usc/scenarios/compass/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [274, 321]"}
+{"n": 5840, "note": "Ivanovka：实际目标含义及德俄名称对应现译“伊万诺夫卡”，保留；dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [306, 138]"}
+{"n": 5844, "note": "Jijiga：实际目标含义及德俄名称对应现译“吉吉加”，保留；dlc6/data/campaigns/desert.usc/scenarios/ethiopian_blitz/objectives.yml turns: 5     type: take     uv: [76, 59]"}
+{"n": 5845, "note": "Jugla：实际目标含义及德俄名称对应现译“尤格拉”，保留；dlc9/data/campaigns/berlin.usc/scenarios/riga_memel/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [264, 135]"}
+{"n": 5849, "note": "Köslin：实际目标含义及德俄名称对应现译“科沙林”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [224, 155]"}
+{"n": 5852, "note": "Kadievka：实际目标含义及德俄名称对应现译“卡迪耶夫卡”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/rostov/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [349, 190]"}
+{"n": 5856, "note": "Kalabaka：实际目标含义及德俄名称对应现译“卡拉巴卡”，保留；dlc6/data/campaigns/desert.usc/scenarios/greek_disaster/objectives.yml hold: 2     turns: 1     type: take_hold     uv: [250, 263]"}
+{"n": 5858, "note": "Kalach-na-Donu：实际目标含义及德俄名称对应现译“顿河畔卡拉奇”，保留；dlc5/data/campaigns/don.usc/scenarios/uranus/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [22, 31]"}
+{"n": 5859, "note": "Kalam：实际目标含义及德俄名称对应现译“卡拉姆”，保留；dlc6/data/campaigns/desert.usc/scenarios/canvas/objectives.yml turns: 7     type: take     uv: [30, 78]"}
+{"n": 5863, "note": "Kamenets-Podolskiy：实际目标含义及德俄名称对应现译“卡梅涅茨-波杜尔斯基”，保留；dlc9/data/campaigns/berlin.usc/scenarios/proskurov_chernovtsi/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [279, 195]"}
+{"n": 5864, "note": "Kamenka：实际目标含义及德俄名称对应现译“卡缅卡”，保留；dlc9/data/campaigns/berlin.usc/scenarios/nikopol_krivoy_rog/objectives.yml turns: 1     type: take     uv: [27, 24]"}
+{"n": 5867, "note": "Kapyrevshchina：保留完整俄语专名音译，未确认通行异译；dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/objectives.yml turns: 6     type: take     uv: [308, 143]"}
+{"n": 5868, "note": "Karachev：实际目标含义及德俄名称对应现译“卡拉切夫”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/orel_bryansk/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [320, 158]"}
+{"n": 5869, "note": "Karasubazar：实际目标含义及德俄名称对应现译“卡拉萨巴沙”，保留；dlc3/data/campaigns/moscow.usc/scenarios/kerch_landing/objectives.yml turns: 9     type: take     uv: [77, 42]"}
+{"n": 5871, "note": "Karelian Isthmus：实际目标含义及德俄名称对应现译“卡累利阿地峡”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/jatkosota/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [289, 107]"}
+{"n": 5874, "text": "卡尔彭科沃", "note": "Karpenkovo：地点“Karpenkovo”与俄文“Карпенково”对应，核对地名音译或通行译名；调整为“卡尔彭科沃”；按实际目标译为“卡尔彭科沃”；dlc5/data/campaigns/don.usc/scenarios/ostrogozhsk_rossosh/objectives.yml turns: 2     type: take     uv: [348, 173]"}
+{"n": 5882, "note": "Kastornoe：实际目标含义及德俄名称对应现译“卡斯托尔诺”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/disaster_on_the_don/objectives.yml hold: 3     turns: 1     type: take_hold     uv: [340, 163]"}
+{"n": 5888, "note": "Kazbegi：实际目标含义及德俄名称对应现译“卡兹贝吉”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/baku_coup/objectives.yml turns: 3     type: take     uv: [397, 225]"}
+{"n": 5896, "note": "Keren：实际目标含义及德俄名称对应现译“克伦”，保留；dlc6/data/campaigns/desert.usc/scenarios/battle_of_keren/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [48, 30]"}
+{"n": 5897, "note": "Ketzin：实际目标含义及德俄名称对应现译“凯钦”，保留；dlc9/data/campaigns/berlin.usc/scenarios/berlin/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [206, 165]"}
+{"n": 5898, "note": "Khadyzhensk：实际目标含义及德俄名称对应现译“哈德任斯克”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/edelweiss/objectives.yml turns: 11     type: take     uv: [360, 218]"}
+{"n": 5903, "text": "赫尔索涅斯半岛", "note": "Khersones Peninsula：任务名称“Khersones Peninsula”含半岛含义，结合俄文“Мыс Херсонес”核对；调整为“赫尔松涅斯半岛”；按实际目标译为“赫尔索涅斯半岛”；dlc4/data/campaigns/stalingrad.usc/scenarios/crimea_1942/objectives.yml turns: 12     type: take     uv: [324, 223]"}
+{"n": 5905, "note": "Khotimsk：实际目标含义及德俄名称对应现译“霍季姆斯克”，保留；dlc8/data/campaigns/kursk.usc/scenarios/bryansk/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [309, 158]"}
+{"n": 5906, "note": "Khulkhuta：实际目标含义及德俄名称对应现译“胡尔胡塔”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/into_the_caucasus/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [399, 194]"}
+{"n": 5913, "note": "Kirishi：实际目标含义及德俄名称对应现译“基里希”，保留；dlc3/data/campaigns/moscow.usc/scenarios/lyuban_offensive/objectives.yml turns: 8     type: take     uv: [297, 114]"}
+{"n": 5915, "text": "基尔库克油田", "note": "Kirkuk Oil：任务名称“Kirkuk Oil”含石油含义，结合俄文“Нефть Киркука”核对；调整为“基尔库克油田”；按实际目标译为“基尔库克油田”；dlc7/data/campaigns/fox.usc/scenarios/mesopotamian_blitz/objectives.yml turns: 8     type: take     uv: [411, 278]"}
+{"n": 5917, "note": "Kismayo：实际目标含义及德俄名称对应现译“基斯马尤”，保留；dlc6/data/campaigns/desert.usc/scenarios/canvas/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [73, 98]"}
+{"n": 5920, "note": "Klin：实际目标含义及德俄名称对应现译“克林”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/gates_of_moscow/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [323, 132]"}
+{"n": 5921, "note": "Klintsy：实际目标含义及德俄名称对应现译“克林齐”，保留；dlc8/data/campaigns/kursk.usc/scenarios/bryansk/objectives.yml hold: -1     turns: 10     type: take_hold     uv: [307, 162]"}
+{"n": 5922, "note": "Klisura：实际目标含义及德俄名称对应现译“克利苏拉”，保留；dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/objectives.yml hold: -1     turns: 11     type: take_hold     uv: [242, 258]"}
+{"n": 5924, "note": "Knightsbridge：骑士桥已能对应加扎拉据点短名；dlc7/data/campaigns/fox.usc/scenarios/gazala/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [265, 321]"}
+{"n": 5926, "note": "Kochetovka：实际目标含义及德俄名称对应现译“科切托夫卡”，保留；dlc8/data/campaigns/kursk.usc/scenarios/prokhorovka/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [331, 173]"}
+{"n": 5928, "note": "Kolomna：实际目标含义及德俄名称对应现译“科洛姆纳”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/gates_of_moscow/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [335, 140]"}
+{"n": 5929, "note": "Kolpino：实际目标含义及德俄名称对应现译“科尔皮诺”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/nordlicht/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [291, 112]"}
+{"n": 5930, "note": "Komárno：实际目标含义及德俄名称对应现译“科马尔诺”，保留；dlc9/data/campaigns/balaton.usc/scenarios/unternehmen_konrad/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [231, 202]"}
+{"n": 5931, "note": "Kongsberg：实际目标含义及德俄名称对应现译“孔斯贝格”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/wesertag/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [200, 110]"}
+{"n": 5934, "note": "Konstantinovskaya：实际目标含义及德俄名称对应现译“康斯坦丁诺夫斯卡亚”，保留；dlc5/data/campaigns/don.usc/scenarios/rostov_race/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [364, 192]"}
+{"n": 5935, "note": "Korce：实际目标含义及德俄名称对应现译“科尔察”，保留；dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/objectives.yml turns: 3     type: take     uv: [246, 256]"}
+{"n": 5938, "note": "Korsun-Shevch.：保留合理俄语地名全称；dlc9/data/campaigns/berlin.usc/scenarios/korsun_shevchenkovsk/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [9, 14]"}
+{"n": 5942, "text": "克拉斯内卢奇", "note": "Krasniy Lutch：地点“Krasniy Lutch”与俄文“Красный Луч”对应，核对地名音译或通行译名；调整为“克拉斯内卢奇”；按实际目标译为“克拉斯内卢奇”；dlc2/data/campaigns/barbarossa.usc/scenarios/rostov/objectives.yml turns: 3     type: take     uv: [352, 192]"}
+{"n": 5943, "text": "克拉斯诺阿尔梅伊斯科耶", "note": "Krasnoarmeyskoye：地点“Krasnoarmeyskoye”与俄文“Красноармейское”对应，核对地名音译或通行译名；调整为“克拉斯诺阿尔梅伊斯科耶”；按实际目标译为“克拉斯诺阿尔梅伊斯科耶”；dlc5/data/campaigns/don.usc/scenarios/gallop/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [339, 192]"}
+{"n": 5945, "note": "Krasnogorsk：实际目标含义及德俄名称对应现译“克拉斯诺戈尔斯克”，保留；dlc3/data/campaigns/moscow.usc/scenarios/moscow_defensive/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [326, 136]"}
+{"n": 5946, "note": "Krasnograd：实际目标含义及德俄名称对应现译“克拉斯诺赫拉德”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/2nd_kharkov/objectives.yml hold: 5     turns: 3     type: take_hold     uv: [328, 186]"}
+{"n": 5948, "note": "Krasnoperekopsk：实际目标含义及德俄名称对应现译“克拉斯诺佩列科普斯克”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/crimea/objectives.yml turns: 6     type: take     uv: [66, 31]"}
+{"n": 5953, "note": "Krivoy Rog：实际目标含义及德俄名称对应现译“克里沃罗格”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/ukraine/objectives.yml turns: 9     type: take     uv: [319, 198]"}
+{"n": 5954, "note": "Krymsk：实际目标含义及德俄名称对应现译“克雷姆斯克”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/unternehmen_blucher/objectives.yml turns: 5     type: take     uv: [351, 216]"}
+{"n": 5955, "note": "Kubkub：实际目标含义及德俄名称对应现译“库布库布”，保留；dlc6/data/campaigns/desert.usc/scenarios/roads_to_keren/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [49, 27]"}
+{"n": 5956, "note": "Kupiansk：实际目标含义及德俄名称对应现译“库普扬斯克”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/kharkov/objectives.yml turns: 11     type: take     uv: [338, 181]"}
+{"n": 5959, "note": "Kuteinikovo：实际目标含义及德俄名称对应现译“库捷伊尼科沃”，保留；dlc8/data/campaigns/kursk.usc/scenarios/donbass43/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [51, 20]"}
+{"n": 5961, "note": "Kvitki：实际目标含义及德俄名称对应现译“科维特基”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/korsun/objectives.yml turns: 1     type: take     uv: [8, 16]"}
+{"n": 5966, "note": "La Roche：实际目标含义及德俄名称对应现译“拉罗什”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/st_vith/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [39, 51]"}
+{"n": 5969, "note": "Lake Sarpa：实际目标含义及德俄名称对应现译“萨尔帕湖”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/road_to_stalingrad/objectives.yml turns: 8     type: take     uv: [39, 35]"}
+{"n": 5970, "note": "Lake Seliger：实际目标含义及德俄名称对应现译“塞利格湖”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/dvina_demyansk/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [303, 129]"}
+{"n": 5972, "note": "Langon：实际目标含义及德俄名称对应现译“朗贡”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/bordeaux/objectives.yml turns: 5     type: take     uv: [119, 211]"}
+{"n": 5973, "note": "Langres：实际目标含义及德俄名称对应现译“朗格勒”，保留；base/data/campaigns/west.usc/scenarios/race_across_france/variants/LYON/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [157, 193]"}
+{"n": 5974, "note": "Lanzerath：实际目标含义及德俄名称对应现译“兰泽拉特”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/losheim_gap/objectives.yml turns: 1     type: take     uv: [58, 39]"}
+{"n": 5975, "note": "Laon：实际目标含义及德俄名称对应现译“拉昂”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/sickle_stroke/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [153, 178]"}
+{"n": 5977, "note": "Lauenburg：实际目标含义及德俄名称对应现译“劳恩堡”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/objectives.yml hold: 4     turns: 1     type: take_hold     uv: [232, 154]"}
+{"n": 5985, "note": "Lepel：实际目标含义及德俄名称对应现译“列佩利”，保留；dlc9/data/campaigns/berlin.usc/scenarios/bagration/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [287, 149]"}
+{"n": 5986, "note": "Lepetikha：实际目标含义及德俄名称对应现译“莱佩蒂哈”，保留；dlc9/data/campaigns/berlin.usc/scenarios/nikopol_krivoy_rog/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [28, 30]"}
+{"n": 5989, "note": "Leuven：实际目标含义及德俄名称对应现译“鲁汶”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/feint_to_antwerp/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [160, 170]"}
+{"n": 6004, "note": "Lisichansk：实际目标含义及德俄名称对应现译“利西昌斯克”，保留；dlc8/data/campaigns/kursk.usc/scenarios/izyum_mius/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [347, 186]"}
+{"n": 6007, "note": "Lisyanka：实际目标含义及德俄名称对应现译“利相卡”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/korsun/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [8, 17]"}
+{"n": 6011, "note": "Lodeinoye Pole：实际目标含义及德俄名称对应现译“洛杰伊诺耶波列”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/nordlicht/objectives.yml turns: 2     type: take     uv: [302, 104]"}
+{"n": 6012, "note": "Lodeynoye Pole：实际目标含义及德俄名称对应现译“洛杰伊诺耶波列”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/tikhvin/objectives.yml turns: 11     type: take     uv: [302, 104]"}
+{"n": 6013, "note": "Lodz：实际目标含义及德俄名称对应现译“罗兹”，保留；dlc9/data/campaigns/berlin.usc/scenarios/vistula_oder/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [241, 173]"}
+{"n": 6016, "note": "Lokhvitsa：实际目标含义及德俄名称对应现译“洛赫维察”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/kiev/objectives.yml turns: 3     type: take     uv: [314, 180]"}
+{"n": 6020, "note": "Lozovaya：实际目标含义及德俄名称对应现译“洛佐瓦亚”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/kharkov/objectives.yml turns: 4     type: take     uv: [333, 187]"}
+{"n": 6024, "note": "Luneville：实际目标含义及德俄名称对应现译“吕内维尔”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/massifcentral/objectives.yml hold: 3     turns: 1     type: take_hold     uv: [166, 190]"}
+{"n": 6032, "note": "Lyuban：实际目标含义及德俄名称对应现译“柳班”，保留；dlc3/data/campaigns/moscow.usc/scenarios/lyuban_offensive/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [293, 115]"}
+{"n": 6033, "note": "Lyutezh：实际目标含义及德俄名称对应现译“柳季日”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/kiev_zhitomir/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [298, 177]"}
+{"n": 6034, "note": "Mława：实际目标含义及德俄名称对应现译“姆瓦瓦”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/modlin/objectives.yml turns: 2     type: take     uv: [245, 163]"}
+{"n": 6039, "note": "Madona：实际目标含义及德俄名称对应现译“马多纳”，保留；dlc9/data/campaigns/berlin.usc/scenarios/siauliai_madona/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [274, 134]"}
+{"n": 6048, "note": "Malaya Vishera：实际目标含义及德俄名称对应现译“小维舍拉”，保留；dlc3/data/campaigns/moscow.usc/scenarios/tikhvin_offensive/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [298, 118]"}
+{"n": 6051, "note": "Mamayev Kurgan：实际目标含义及德俄名称对应现译“马马耶夫山岗”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/stalingrad/objectives.yml turns: 1     type: take     uv: [39, 29]"}
+{"n": 6053, "note": "Manhay：实际目标含义及德俄名称对应现译“马奈”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/bastogne/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [40, 49]"}
+{"n": 6055, "note": "Marada：实际目标含义及德俄名称对应现译“马拉达”，保留；dlc6/data/campaigns/desert.usc/scenarios/el_agheila/objectives.yml turns: 3     type: take     uv: [233, 341]"}
+{"n": 6060, "note": "Marienburg：实际目标含义及德俄名称对应现译“马林堡”，保留；dlc9/data/campaigns/berlin.usc/scenarios/vistula_oder/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [238, 157]"}
+{"n": 6063, "note": "Maryanovka：实际目标含义及德俄名称对应现译“马里亚诺夫卡”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/mishurin_rog/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [20, 22]"}
+{"n": 6064, "note": "Marjayoun：实际目标含义及德俄名称对应现译“迈尔季欧云”，保留；dlc7/data/campaigns/fox.usc/scenarios/importer/objectives.yml hold: 3     turns: 1     type: take_hold     uv: [351, 305]"}
+{"n": 6066, "note": "Marsaxlokk：实际目标含义及德俄名称对应现译“马尔萨什洛克”，保留；dlc7/data/campaigns/fox.usc/scenarios/herkules/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [59, 45]"}
+{"n": 6068, "note": "Massawa：实际目标含义及德俄名称对应现译“马萨瓦”，保留；dlc6/data/campaigns/desert.usc/scenarios/battle_of_keren/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [54, 31]"}
+{"n": 6070, "note": "Matmata Hills：实际目标含义及德俄名称对应现译“马特马塔山丘”，保留；dlc6/data/campaigns/desert.usc/scenarios/pugilist/objectives.yml turns: 5     type: take     uv: [167, 303]"}
+{"n": 6074, "note": "Maxim Gorki I：实际目标含义及德俄名称对应现译“马克西姆·高尔基I”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/sevastopol_assault/objectives.yml turns: 7     type: take     uv: [66, 49]"}
+{"n": 6075, "note": "Mayaky：实际目标含义及德俄名称对应现译“马亚基”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/odessa/objectives.yml turns: 10     type: take     uv: [24, 26]"}
+{"n": 6076, "note": "Mechili：实际目标含义及德俄名称对应现译“梅契里”，保留；dlc6/data/campaigns/desert.usc/scenarios/compass_ii/objectives.yml turns: 7     type: take     uv: [255, 318]"}
+{"n": 6078, "note": "Medias：实际目标含义及德俄名称对应现译“梅迪亚什”，保留；dlc9/data/campaigns/balaton.usc/scenarios/torda/objectives.yml turns: 4     type: take     uv: [268, 215]"}
+{"n": 6081, "note": "Mefodievka：实际目标含义及德俄名称对应现译“梅福季耶夫卡”，保留；dlc8/data/campaigns/kursk.usc/scenarios/novorossiysk/objectives.yml turns: 5     type: take     uv: [35, 44]"}
+{"n": 6083, "note": "Mehlsack：实际目标含义及德俄名称对应现译“梅尔萨克”，保留；dlc9/data/campaigns/berlin.usc/scenarios/koenigsberg/objectives.yml turns: 5     type: take     uv: [245, 154]"}
+{"n": 6084, "note": "Meissen：实际目标含义及德俄名称对应现译“迈森”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/objectives.yml hold: 5     turns: 1     type: take_hold     uv: [208, 175]"}
+{"n": 6085, "text": "梅肯齐山站", "note": "Mekenzievy Stn.：任务名称“Mekenzievy Stn.”含车站含义，结合俄文“Станция «Мекензиевы горы»”核对；调整为“梅肯齐山站”；按实际目标译为“梅肯齐山站”；dlc2/data/campaigns/barbarossa.usc/scenarios/sevastopol_assault/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [68, 48]"}
+{"n": 6086, "note": "Melides：实际目标含义及德俄名称对应现译“梅利德斯”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/portugal/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [45, 242]"}
+{"n": 6088, "text": "梅利托波尔外围", "note": "Melitopol Approaches：指通往梅利托波尔的接近地，非单一路线；调整为“梅利托波尔接近地”；按实际目标译为“梅利托波尔外围”；dlc8/data/campaigns/kursk.usc/scenarios/donbass43/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [37, 32]"}
+{"n": 6091, "note": "Merefa：实际目标含义及德俄名称对应现译“梅雷法”，保留；dlc5/data/campaigns/don.usc/scenarios/star/objectives.yml turns: 6     type: take     uv: [332, 182]"}
+{"n": 6092, "note": "Mersa El Brega：布雷加港为历史地名 Marsa el Brega 对应名称；dlc7/data/campaigns/fox.usc/scenarios/sonnenblume/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [236, 332]"}
+{"n": 6104, "note": "Mishurin Rog：实际目标含义及德俄名称对应现译“米苏林罗格”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/mishurin_rog/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [23, 17]"}
+{"n": 6110, "note": "Mogadishu：实际目标含义及德俄名称对应现译“摩加迪沙”，保留；dlc6/data/campaigns/desert.usc/scenarios/canvas/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [91, 87]"}
+{"n": 6112, "note": "Mogilev-Podolskiy：实际目标含义及德俄名称对应现译“莫吉廖夫-波杜尔斯基”，保留；dlc9/data/campaigns/berlin.usc/scenarios/uman_odessa/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [287, 196]"}
+{"n": 6115, "note": "Montalto：实际目标含义及德俄名称对应现译“蒙塔尔托”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/apennine_blitz/objectives.yml hold: -1     turns: 11     type: take_hold     uv: [212, 273]"}
+{"n": 6125, "note": "Mozhaysk：实际目标含义及德俄名称对应现译“莫扎伊斯克”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/vyazma_rzhev/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [322, 140]"}
+{"n": 6127, "note": "Mt Gasfort：实际目标含义及德俄名称对应现译“加斯福特山”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/sevastopol_assault/objectives.yml turns: 3     type: take     uv: [70, 52]"}
+{"n": 6128, "note": "Mt. Amba：实际目标含义及德俄名称对应现译“安巴山”，保留；dlc6/data/campaigns/desert.usc/scenarios/battle_of_keren/objectives.yml turns: 2     type: take     uv: [47, 29]"}
+{"n": 6129, "note": "Mt. Clido：实际目标含义及德俄名称对应现译“克里多山”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/unternehmen_taifun/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [40, 32]"}
+{"n": 6130, "note": "Mt. Elbrus：实际目标含义及德俄名称对应现译“厄尔布鲁士山”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/into_the_caucasus/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [382, 222]"}
+{"n": 6131, "note": "Mt. Falestoh：实际目标含义及德俄名称对应现译“法勒斯托山”，保留；dlc6/data/campaigns/desert.usc/scenarios/battle_of_keren/objectives.yml turns: 2     type: take     uv: [48, 31]"}
+{"n": 6132, "note": "Mt. Maraviglia：实际目标含义及德俄名称对应现译“马拉维利亚山”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/unternehmen_taifun/objectives.yml turns: 2     type: take     uv: [45, 34]"}
+{"n": 6133, "note": "Mt. Olympus：实际目标含义及德俄名称对应现译“奥林帕斯山”，保留；dlc6/data/campaigns/desert.usc/scenarios/greek_disaster/objectives.yml hold: 1     turns: 1     type: take_hold     uv: [257, 261]"}
+{"n": 6134, "note": "Mt. Rachi：实际目标含义及德俄名称对应现译“拉奇山”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/unternehmen_taifun/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [41, 34]"}
+{"n": 6135, "note": "Mt. Samanna：实际目标含义及德俄名称对应现译“萨曼纳山”，保留；dlc6/data/campaigns/desert.usc/scenarios/battle_of_keren/objectives.yml turns: 2     type: take     uv: [46, 29]"}
+{"n": 6136, "note": "Mtsensk：实际目标含义及德俄名称对应现译“姆岑斯克”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_north/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [328, 155]"}
+{"n": 6138, "note": "NULL_STR：实际目标含义及德俄名称对应现译“NULL_STR”，保留；英文、德文及俄文 NULL_STR 原样占位"}
+{"n": 6140, "note": "Nagykanizsa：实际目标含义及德俄名称对应现译“瑙吉考尼饶”，保留；dlc9/data/campaigns/berlin.usc/scenarios/balaton/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [224, 212]"}
+{"n": 6147, "note": "Naro-Fominsk：实际目标含义及德俄名称对应现译“纳罗-福明斯克”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/gates_of_moscow/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [326, 141]"}
+{"n": 6151, "note": "Neftegorsk：实际目标含义及德俄名称对应现译“涅夫捷戈尔斯克”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/novorossiysk/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [361, 218]"}
+{"n": 6152, "text": "内格利", "note": "Neghelli：地点“Neghelli”与俄文“Негелли”对应，核对地名音译或通行译名；调整为“内格利”；按实际目标译为“内格利”；dlc6/data/campaigns/desert.usc/scenarios/ethiopian_blitz/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [55, 75]"}
+{"n": 6155, "note": "Nevers：实际目标含义及德俄名称对应现译“讷韦尔”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_rot_east/objectives.yml turns: 0     type: take     uv: [144, 200]"}
+{"n": 6158, "note": "Nezhin：实际目标含义及德俄名称对应现译“涅任”，保留；dlc8/data/campaigns/kursk.usc/scenarios/chernigov_pripyat/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [306, 177]"}
+{"n": 6163, "note": "Nikitinka：实际目标含义及德俄名称对应现译“尼基丁卡”，保留；dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [308, 141]"}
+{"n": 6168, "note": "Nofilia：实际目标含义及德俄名称对应现译“诺非里亚”，保留；dlc6/data/campaigns/desert.usc/scenarios/el_agheila/objectives.yml turns: 7     type: take     uv: [223, 329]"}
+{"n": 6170, "note": "Noginsk：实际目标含义及德俄名称对应现译“诺金斯克”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/gates_of_moscow/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [332, 135]"}
+{"n": 6174, "note": "Northern Warszawa：实际目标含义及德俄名称对应现译“华沙北部”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/modlin/objectives.yml hold: -1     turns: 0     type: take_hold     uv: [249, 169]"}
+{"n": 6175, "text": "西北外围防线", "note": "Northwest Perimeter：任务名称“Northwest Perimeter”含防御圈含义，结合俄文“Северо-западный периметр”核对；调整为“西北防御圈”；按实际目标译为“西北外围防线”；dlc4/data/campaigns/stalingrad.usc/scenarios/disaster_on_the_volga/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [33, 27]"}
+{"n": 6176, "text": "挪威边境", "note": "Norwegian Border：任务名称“Norwegian Border”含边境含义，结合俄文“Норвежская граница”核对；调整为“挪威边境”；按实际目标译为“挪威边境”；dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_tiger/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [207, 118]"}
+{"n": 6178, "note": "Novaya Ladoga：实际目标含义及德俄名称对应现译“新拉多加”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/nordlicht/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [297, 108]"}
+{"n": 6180, "note": "Novgorod-Severskiy：实际目标含义及德俄名称对应现译“诺夫哥罗德-谢韦尔斯基”，保留；dlc8/data/campaigns/kursk.usc/scenarios/chernigov_pripyat/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [311, 169]"}
+{"n": 6183, "note": "Novocherkassk：实际目标含义及德俄名称对应现译“新切尔卡斯克”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/rostov/objectives.yml turns: 3     type: take     uv: [357, 195]"}
+{"n": 6185, "note": "Novy Bug：实际目标含义及德俄名称对应现译“新布格”，保留；dlc9/data/campaigns/berlin.usc/scenarios/uman_odessa/objectives.yml turns: 3     type: take     uv: [314, 200]"}
+{"n": 6186, "note": "Novy Oskol：实际目标含义及德俄名称对应现译“新奥斯科尔”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/disaster_on_the_don/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [340, 175]"}
+{"n": 6188, "note": "Oboyan：实际目标含义及德俄名称对应现译“奥博扬”，保留；dlc3/data/campaigns/moscow.usc/scenarios/kursk_orel_offensive/objectives.yml turns: 2     type: take     uv: [329, 172]"}
+{"n": 6190, "note": "Odessa centre：实际目标含义及德俄名称对应现译“敖德萨中心”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/odessa/objectives.yml turns: -1     type: take     uv: [28, 26]"}
+{"n": 6191, "note": "Oisul：实际目标含义及德俄名称对应现译“奥伊苏尔”，保留；dlc3/data/campaigns/moscow.usc/scenarios/kerch_landing/objectives.yml turns: 4     type: take     uv: [93, 37]"}
+{"n": 6193, "text": "十月工厂", "note": "Oktyabr Factory：原文仅十月工厂，俄文未出现红色；调整为“十月工厂”；按实际目标译为“十月工厂”；dlc8/data/campaigns/kursk.usc/scenarios/novorossiysk/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [41, 47]"}
+{"n": 6195, "note": "Olkhovatka：实际目标含义及德俄名称对应现译“奥尔霍瓦特卡”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_north/objectives.yml turns: 2     type: take     uv: [328, 164]"}
+{"n": 6197, "note": "Olomouc：实际目标含义及德俄名称对应现译“奥洛穆茨”，保留；dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [227, 189]"}
+{"n": 6199, "note": "Opochka：实际目标含义及德俄名称对应现译“奥波奇卡”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/pskov/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [284, 135]"}
+{"n": 6201, "note": "Oradea：实际目标含义及德俄名称对应现译“奥拉迪亚”，保留；dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [253, 208]"}
+{"n": 6208, "note": "Oscarsborg：实际目标含义及德俄名称对应现译“奥斯卡博格”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/telemark/objectives.yml turns: 7     type: take     uv: [205, 111]"}
+{"n": 6210, "note": "Osinovets：实际目标含义及德俄名称对应现译“奥西诺韦茨”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/nordlicht/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [292, 109]"}
+{"n": 6213, "note": "Ostende：实际目标含义及德俄名称对应现译“奥斯坦德”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/dunkerque/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [152, 166]"}
+{"n": 6214, "note": "Ostrava：实际目标含义及德俄名称对应现译“俄斯特拉发”，保留；dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [234, 188]"}
+{"n": 6217, "note": "Otopeni：实际目标含义及德俄名称对应现译“奥托佩尼”，保留；dlc9/data/campaigns/balaton.usc/scenarios/ploiesti/objectives.yml turns: 5     type: take     uv: [279, 226]"}
+{"n": 6219, "note": "Outer Ring：实际目标含义及德俄名称对应现译“外圈”，保留；dlc5/data/campaigns/don.usc/scenarios/uranus/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [22, 40]"}
+{"n": 6221, "note": "Ovidiopol：实际目标含义及德俄名称对应现译“奥维季奥波利”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/odessa/objectives.yml turns: 14     type: take     uv: [25, 29]"}
+{"n": 6226, "note": "Palanga：实际目标含义及德俄名称对应现译“帕兰加”，保留；dlc9/data/campaigns/berlin.usc/scenarios/riga_memel/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [250, 142]"}
+{"n": 6229, "note": "Papa：实际目标含义及德俄名称对应现译“帕波”，保留；dlc9/data/campaigns/balaton.usc/scenarios/fruhlingserwachen/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [228, 206]"}
+{"n": 6231, "note": "Parczew：实际目标含义及德俄名称对应现译“帕尔切夫”，保留；dlc9/data/campaigns/berlin.usc/scenarios/lublin_brest/objectives.yml turns: 2     type: take     uv: [258, 173]"}
+{"n": 6237, "note": "Pashskiy Perevoz：实际目标含义及德俄名称对应现译“帕什斯基佩雷沃兹”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/nordlicht/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [300, 106]"}
+{"n": 6240, "note": "Peno：实际目标含义及德俄名称对应现译“佩诺”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/dvina_demyansk/objectives.yml turns: 0     type: take     uv: [304, 132]"}
+{"n": 6241, "text": "第I道防线", "note": "Perimeter I：任务名称“Perimeter I”含防御圈含义，结合俄文“Периметр I”核对；调整为“第I防御圈”；按实际目标译为“第I道防线”；dlc6/data/campaigns/desert.usc/scenarios/defence_of_tobruk/objectives.yml hold: 5     turns: 5     type: take_hold     uv: [266, 319]"}
+{"n": 6242, "text": "第II道防线", "note": "Perimeter II：任务名称“Perimeter II”含防御圈含义，结合俄文“Периметр II”核对；调整为“第II防御圈”；按实际目标译为“第II道防线”；dlc6/data/campaigns/desert.usc/scenarios/defence_of_tobruk/objectives.yml hold: 5     turns: 5     type: take_hold     uv: [266, 320]"}
+{"n": 6243, "text": "第III道防线", "note": "Perimeter III：任务名称“Perimeter III”含防御圈含义，结合俄文“Периметр III”核对；调整为“第III防御圈”；按实际目标译为“第III道防线”；dlc6/data/campaigns/desert.usc/scenarios/defence_of_tobruk/objectives.yml hold: 5     turns: 5     type: take_hold     uv: [267, 320]"}
+{"n": 6244, "text": "第IV道防线", "note": "Perimeter IV：任务名称“Perimeter IV”含防御圈含义，结合俄文“Периметр IV”核对；调整为“第IV防御圈”；按实际目标译为“第IV道防线”；dlc6/data/campaigns/desert.usc/scenarios/defence_of_tobruk/objectives.yml hold: 5     turns: 5     type: take_hold     uv: [268, 320]"}
+{"n": 6245, "text": "波斯边境", "note": "Persian Border：任务名称“Persian Border”含边境含义，结合俄文“Персидская граница”核对；按实际目标译为“波斯边境”；dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [435, 249]"}
+{"n": 6246, "text": "佩尔沃迈斯克", "note": "Pervomaysk：地点“Pervomaysk”与俄文“Первомайск”对应，核对地名音译或通行译名；调整为“佩尔沃迈斯克”；按实际目标译为“佩尔沃迈斯克”；dlc9/data/campaigns/berlin.usc/scenarios/uman_odessa/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [305, 198]"}
+{"n": 6248, "note": "Pest：实际目标含义及德俄名称对应现译“佩斯”，保留；dlc9/data/campaigns/berlin.usc/scenarios/budapest/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [237, 204]"}
+{"n": 6252, "note": "Pillau：实际目标含义及德俄名称对应现译“皮劳”，保留；dlc9/data/campaigns/berlin.usc/scenarios/koenigsberg/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [244, 151]"}
+{"n": 6255, "note": "Pitomnik：实际目标含义及德俄名称对应现译“皮托尼克”，保留；dlc5/data/campaigns/don.usc/scenarios/koltso/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [34, 30]"}
+{"n": 6259, "note": "Pochep：实际目标含义及德俄名称对应现译“波切普”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/yelnya/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [314, 160]"}
+{"n": 6260, "note": "Pochinok：实际目标含义及德俄名称对应现译“波奇诺克”，保留；dlc8/data/campaigns/kursk.usc/scenarios/smolensk1943/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [305, 151]"}
+{"n": 6262, "note": "Podolsk：实际目标含义及德俄名称对应现译“波多利斯克”，保留；dlc3/data/campaigns/moscow.usc/scenarios/moscow_defensive/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [329, 139]"}
+{"n": 6264, "note": "Pogostye：俄文旁证 Погост，保留现有历史译法；dlc8/data/campaigns/zitadelle.usc/scenarios/feuerzauber/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [296, 114]"}
+{"n": 6265, "note": "Pogradec：实际目标含义及德俄名称对应现译“波格拉德茨”，保留；dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [244, 254]"}
+{"n": 6266, "note": "Poitiers：实际目标含义及德俄名称对应现译“普瓦捷”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/cherbourg/objectives.yml turns: 1     type: take     uv: [127, 196]"}
+{"n": 6267, "note": "Pokrovskoye：实际目标含义及德俄名称对应现译“波克罗夫斯科耶”，保留；dlc5/data/campaigns/don.usc/scenarios/ostrogozhsk_rossosh/objectives.yml turns: 6     type: take     uv: [341, 181]"}
+{"n": 6268, "note": "Pokrovskiy Rayon：实际目标含义及德俄名称对应现译“波克罗夫斯科耶区”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/mishurin_rog/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [23, 24]"}
+{"n": 6273, "note": "Pont-à-Mousson：实际目标含义及德俄名称对应现译“蓬塔穆松”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_braun/objectives.yml turns: 2     type: take     uv: [164, 187]"}
+{"n": 6274, "note": "Ponyri：实际目标含义及德俄名称对应现译“波内里”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_north/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [329, 163]"}
+{"n": 6277, "note": "Porto-Vecchio：实际目标含义及德俄名称对应现译“韦基奥港”，保留；dlc6/data/campaigns/desert.usc/scenarios/firebrand_brimstone/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [172, 244]"}
+{"n": 6282, "note": "Praha：实际目标含义及德俄名称对应现译“布拉格”，保留；dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [212, 184]"}
+{"n": 6292, "note": "Priekule：实际目标含义及德俄名称对应现译“普列库莱”，保留；dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml turns: 1     type: take     uv: [252, 139]"}
+{"n": 6295, "text": "无产者工厂", "note": "Proletariy Factory：任务名称“Proletariy Factory”含工厂含义，结合俄文“Завод «Пролетарий»”核对；调整为“无产者工厂”；按实际目标译为“无产者工厂”；dlc8/data/campaigns/kursk.usc/scenarios/novorossiysk/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [39, 46]"}
+{"n": 6297, "note": "Proskurow：实际目标含义及德俄名称对应现译“普罗斯库洛夫”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/hgs/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [282, 190]"}
+{"n": 6303, "note": "Pyatikhatki：实际目标含义及德俄名称对应现译“皮亚季哈特基”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/mishurin_rog/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [24, 20]"}
+{"n": 6304, "text": "英国皇家空军阿米里亚机场", "note": "RAF El Amariya：地点“RAF El Amariya”与俄文“ВВС Эль-Амария”对应，核对地名音译或通行译名；调整为“英国皇家空军阿米里亚机场”；按实际目标译为“英国皇家空军阿米里亚机场”；dlc7/data/campaigns/fox.usc/scenarios/cairo/objectives.yml turns: 9     type: take     uv: [312, 326]"}
+{"n": 6310, "note": "Radomysl：实际目标含义及德俄名称对应现译“拉多梅什利”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/kiev_zhitomir/objectives.yml turns: 4     type: take     uv: [293, 180]"}
+{"n": 6323, "note": "Ras el Medauer：实际目标含义及德俄名称对应现译“拉斯梅道尔”，保留；dlc7/data/campaigns/fox.usc/scenarios/tobruk_assault/objectives.yml turns: 5     type: take     uv: [42, 26]"}
+{"n": 6325, "note": "Rawa Ruska：实际目标含义及德俄名称对应现译“拉瓦-鲁斯卡”，保留；dlc9/data/campaigns/berlin.usc/scenarios/lvov_sandomierz/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [262, 185]"}
+{"n": 6334, "note": "Red October：与地图红色十月冶金厂名称一致，保留；dlc5/data/campaigns/don.usc/scenarios/koltso/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [40, 30]"}
+{"n": 6336, "note": "Regain Contact：实际目标含义及德俄名称对应现译“重新取得联络”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/bobruisk_gap/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [293, 165]"}
+{"n": 6338, "note": "Reggio Calabria：实际目标含义及德俄名称对应现译“雷焦卡拉布里亚”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/apennine_blitz/objectives.yml hold: -1     turns: 10     type: take_hold     uv: [211, 273]"}
+{"n": 6343, "note": "Rennes Depot：实际目标含义及德俄名称对应现译“雷恩仓库”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fortress_brittany/objectives.yml turns: 2     type: take     uv: [119, 181]"}
+{"n": 6346, "note": "Rheinau：实际目标含义及德俄名称对应现译“莱茵瑙”，保留；base/data/scenarios/nordwind.usc/scenarios/nordwind/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [172, 192]"}
+{"n": 6348, "note": "Rhzev：实际目标含义及德俄名称对应现译“勒热夫”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/vyazma_rzhev/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [314, 137]"}
+{"n": 6362, "note": "Rocherat-Krinkelt：实际目标含义及德俄名称对应现译“罗谢拉特-克林克尔特”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/losheim_gap/objectives.yml turns: 4     type: take     uv: [57, 35]"}
+{"n": 6367, "note": "Ropsha：实际目标含义及德俄名称对应现译“罗普沙”，保留；dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml turns: 1     type: take     uv: [288, 112]"}
+{"n": 6368, "note": "Roquebrune：实际目标含义及德俄名称对应现译“罗克布吕讷”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/objectives.yml turns: 2     type: take     uv: [164, 225]"}
+{"n": 6371, "note": "Rossosh：实际目标含义及德俄名称对应现译“罗索什”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/disaster_on_the_don/objectives.yml hold: 2     turns: 1     type: take_hold     uv: [350, 175]"}
+{"n": 6385, "note": "Ruse：实际目标含义及德俄名称对应现译“鲁塞”，保留；dlc9/data/campaigns/balaton.usc/scenarios/wacht_am_donau/objectives.yml hold: -1     turns: 13     type: take_hold     uv: [278, 232]"}
+{"n": 6386, "text": "突进普洛耶什蒂", "note": "Rush to Ploesti：地点“Rush to Ploesti”与俄文“Прорваться к Плоешти”对应，核对地名音译或通行译名；调整为“突进普洛耶什蒂”；按实际目标译为“突进普洛耶什蒂”；dlc9/data/campaigns/berlin.usc/scenarios/iasi_kishinev/objectives.yml turns: 7     type: take     uv: [285, 220]"}
+{"n": 6388, "note": "Rzhavets：实际目标含义及德俄名称对应现译“热哈韦茨”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_south/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [335, 174]"}
+{"n": 6395, "note": "Saldus：实际目标含义及德俄名称对应现译“萨尔杜斯”，保留；dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [255, 137]"}
+{"n": 6400, "note": "San Severo：实际目标含义及德俄名称对应现译“圣塞韦罗”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/napoli/objectives.yml turns: 5     type: take     uv: [211, 246]"}
+{"n": 6406, "note": "Sarande：实际目标含义及德俄名称对应现译“萨兰达”，保留；dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/objectives.yml turns: 6     type: take     uv: [241, 261]"}
+{"n": 6407, "note": "Sarrebourg：实际目标含义及德俄名称对应现译“萨尔堡”，保留；base/data/scenarios/nordwind.usc/scenarios/nordwind/objectives.yml hold: -1     turns: 0     type: take_hold     uv: [170, 189]"}
+{"n": 6409, "note": "Saunnu：实际目标含义及德俄名称对应现译“绍努”，保留；dlc7/data/campaigns/fox.usc/scenarios/theseus/objectives.yml turns: 2     type: take     uv: [245, 326]"}
+{"n": 6410, "note": "Saur-Mogila：实际目标含义及德俄名称对应现译“索尔-莫吉拉”，保留；dlc8/data/campaigns/kursk.usc/scenarios/izyum_mius/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [349, 191]"}
+{"n": 6416, "note": "Sbeitla：实际目标含义及德俄名称对应现译“斯贝特拉”，保留；dlc7/data/campaigns/fox.usc/scenarios/kasserine/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [163, 291]"}
+{"n": 6417, "note": "Sbiba：实际目标含义及德俄名称对应现译“斯比巴”，保留；base/data/scenarios/kasserine_axis.usc/scenarios/kasserine_axis/objectives.yml turns: 4     type: take     uv: [163, 289]"}
+{"n": 6419, "note": "Scanzano：实际目标含义及德俄名称对应现译“斯坎扎诺”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/apennine_blitz/objectives.yml turns: 5     type: take     uv: [219, 257]"}
+{"n": 6428, "note": "Segezha：实际目标含义及德俄名称对应现译“谢格扎”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/belomorsk/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [299, 81]"}
+{"n": 6430, "note": "Sens：实际目标含义及德俄名称对应现译“桑斯”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_rot_west/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [146, 189]"}
+{"n": 6435, "note": "Sevsk：实际目标含义及德俄名称对应现译“谢夫斯克”，保留；dlc8/data/campaigns/kursk.usc/scenarios/chernigov_pripyat/objectives.yml turns: 1     type: take     uv: [319, 163]"}
+{"n": 6438, "note": "Sharm El-Sheikh：实际目标含义及德俄名称对应现译“沙姆沙伊赫”，保留；dlc7/data/campaigns/fox.usc/scenarios/suez/objectives.yml turns: 10     type: take     uv: [347, 345]"}
+{"n": 6440, "note": "Shlisselburg：实际目标含义及德俄名称对应现译“什利谢利堡”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/nordlicht/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [293, 111]"}
+{"n": 6441, "note": "Shostka：实际目标含义及德俄名称对应现译“绍斯特卡”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/yelnya/objectives.yml turns: 4     type: take     uv: [316, 169]"}
+{"n": 6442, "note": "Shpola：实际目标含义及德俄名称对应现译“什波拉”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/korsun/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [10, 18]"}
+{"n": 6443, "note": "Shutovo：实际目标含义及德俄名称对应现译“舒托沃”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/wintergewitter_small/objectives.yml turns: 2     type: take     uv: [377, 185]"}
+{"n": 6444, "note": "Sibret：实际目标含义及德俄名称对应现译“锡布雷”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/st_vith/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [39, 55]"}
+{"n": 6445, "note": "Sidi Abd el-Rahman：实际目标含义及德俄名称对应现译“西迪阿卜杜勒拉赫曼”，保留；dlc7/data/campaigns/fox.usc/scenarios/disaster_alamein/objectives.yml hold: 3     turns: 1     type: take_hold     uv: [35, 18]"}
+{"n": 6446, "note": "Sidi Azeiz：实际目标含义及德俄名称对应现译“西迪阿泽兹”，保留；dlc6/data/campaigns/desert.usc/scenarios/crusader/objectives.yml turns: 5     type: take     uv: [274, 322]"}
+{"n": 6449, "note": "Sidi Muftah：实际目标含义及德俄名称对应现译“西迪穆夫塔”，保留；dlc7/data/campaigns/fox.usc/scenarios/gazala/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [264, 321]"}
+{"n": 6451, "note": "Sidi Rezegh：实际目标含义及德俄名称对应现译“西迪雷泽格”，保留；dlc6/data/campaigns/desert.usc/scenarios/crusader/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [269, 321]"}
+{"n": 6457, "note": "Sirotinskaya：实际目标含义及德俄名称对应现译“锡罗京斯卡亚”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/road_to_stalingrad/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [25, 23]"}
+{"n": 6459, "text": "群岛", "note": "Skärgården：瑞典语意为群岛，任务地名按词义处理；调整为“群岛”；按实际目标译为“群岛”；dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_tiger/objectives.yml turns: 8     type: take     uv: [237, 116]"}
+{"n": 6462, "note": "Slaviansk：实际目标含义及德俄名称对应现译“斯拉维扬斯克”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/2nd_kharkov/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [341, 187]"}
+{"n": 6463, "note": "Slavyansk：实际目标含义及德俄名称对应现译“斯拉维扬斯克”，保留；dlc5/data/campaigns/don.usc/scenarios/gallop/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [341, 187]"}
+{"n": 6465, "note": "Smela：实际目标含义及德俄名称对应现译“斯梅拉”，保留；dlc9/data/campaigns/berlin.usc/scenarios/korsun_shevchenkovsk/objectives.yml turns: 1     type: take     uv: [14, 17]"}
+{"n": 6471, "note": "Soltsy：实际目标含义及德俄名称对应现译“索利齐”，保留；dlc3/data/campaigns/moscow.usc/scenarios/demyansk_offensive/objectives.yml turns: 8     type: take     uv: [291, 124]"}
+{"n": 6479, "text": "南部外围", "note": "Southern Approaches：俄文为南部接近地，表达目标位置；调整为“南部接近地”；按实际目标译为“南部外围”；dlc4/data/campaigns/stalingrad.usc/scenarios/road_to_stalingrad/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [38, 32]"}
+{"n": 6480, "text": "南部外围防线", "note": "Southern Perimeter：任务名称“Southern Perimeter”含防御圈含义，结合俄文“Южный периметр”核对；调整为“南部防御圈”；按实际目标译为“南部外围防线”；dlc10/data/campaigns/ardennes.usc/scenarios/race_to_the_meuse/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [41, 57]"}
+{"n": 6482, "text": "苏维茨基", "note": "Sovetsky：地点“Sovetsky”与俄文“Советский”对应，核对地名音译或通行译名；调整为“苏维茨基”；按实际目标译为“苏维茨基”；dlc5/data/campaigns/don.usc/scenarios/uranus/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [28, 32]"}
+{"n": 6485, "note": "Spa Fuel Depots：实际目标含义及德俄名称对应现译“斯帕燃料库”，保留；base/data/scenarios/wacht_am_rhein.usc/scenarios/wacht_am_rhein/objectives.yml turns: 3     type: take     uv: [165, 175]"}
+{"n": 6486, "note": "Spas-Demensk：实际目标含义及德俄名称对应现译“斯帕斯-杰缅斯克”，保留；dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [314, 150]"}
+{"n": 6487, "note": "St. Die：实际目标含义及德俄名称对应现译“孚日圣迪耶”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/unternnordwind/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [168, 192]"}
+{"n": 6490, "note": "St. Nazaire：实际目标含义及德俄名称对应现译“圣纳泽尔”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fortress_brittany/objectives.yml turns: 8     type: take     uv: [113, 187]"}
+{"n": 6491, "note": "St. Paul's Bay：实际目标含义及德俄名称对应现译“圣保罗湾”，保留；dlc7/data/campaigns/fox.usc/scenarios/herkules_2/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [45, 35]"}
+{"n": 6501, "note": "Stargard：实际目标含义及德俄名称对应现译“施塔加德”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/objectives.yml hold: 2     turns: 1     type: take_hold     uv: [218, 161]"}
+{"n": 6502, "note": "Staritsa：实际目标含义及德俄名称对应现译“斯塔里察”，保留；dlc3/data/campaigns/moscow.usc/scenarios/moscow_offensive_right/objectives.yml turns: 6     type: take     uv: [315, 134]"}
+{"n": 6503, "note": "Starokonstantinov：旧康斯坦丁诺夫是对应专名的合理译法，6807同；dlc9/data/campaigns/berlin.usc/scenarios/proskurov_chernovtsi/objectives.yml turns: 1     type: take     uv: [282, 187]"}
+{"n": 6516, "note": "Sudak：实际目标含义及德俄名称对应现译“苏达克”，保留；dlc3/data/campaigns/moscow.usc/scenarios/kerch_landing/objectives.yml turns: 5     type: take     uv: [82, 45]"}
+{"n": 6518, "note": "Sukhinichi：实际目标含义及德俄名称对应现译“苏希尼奇”，保留；dlc3/data/campaigns/moscow.usc/scenarios/moscow_offensive_left/objectives.yml hold: -1     turns: 10     type: take_hold     uv: [321, 150]"}
+{"n": 6525, "note": "Surround Stalingrad：实际目标含义及德俄名称对应现译“包围斯大林格勒”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/astrakhan/objectives.yml turns: 10     type: take     uv: [385, 178]"}
+{"n": 6528, "note": "Sychevka：实际目标含义及德俄名称对应现译“瑟乔夫卡”，保留；dlc3/data/campaigns/moscow.usc/scenarios/rzhev_offensive/objectives.yml turns: 7     type: take     uv: [314, 140]"}
+{"n": 6531, "note": "Székesfehervár：实际目标含义及德俄名称对应现译“塞克什白堡”，保留；dlc9/data/campaigns/balaton.usc/scenarios/unternehmen_konrad/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [233, 206]"}
+{"n": 6543, "note": "Taman Peninsula：实际目标含义及德俄名称对应现译“塔曼半岛”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/novorossiysk/objectives.yml turns: 2     type: take     uv: [343, 215]"}
+{"n": 6546, "note": "Taqa Plateau：实际目标含义及德俄名称对应现译“塔卡高原”，保留；dlc7/data/campaigns/fox.usc/scenarios/disaster_alamein/objectives.yml hold: 3     turns: 1     type: take_hold     uv: [36, 26]"}
+{"n": 6548, "note": "Tarbes：实际目标含义及德俄名称对应现译“塔布”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/bordeaux/objectives.yml turns: 9     type: take     uv: [117, 220]"}
+{"n": 6549, "note": "Tarhuna：实际目标含义及德俄名称对应现译“塔尔胡纳”，保留；dlc6/data/campaigns/desert.usc/scenarios/tripoli/objectives.yml turns: 8     type: take     uv: [193, 315]"}
+{"n": 6551, "text": "鞑靼长垣", "note": "Tartar Ditch：刻赤半岛历史防线，指鞑靼长垣；调整为“鞑靼长垣”；按实际目标译为“鞑靼长垣”；dlc2/data/campaigns/barbarossa.usc/scenarios/donbas/objectives.yml turns: 2     type: take     uv: [323, 211]"}
+{"n": 6553, "note": "Tatsinkaya：实际目标含义及德俄名称对应现译“塔特辛斯卡亚”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/wintergewitter_small/objectives.yml hold: 6     turns: 1     type: take_hold     uv: [363, 188]"}
+{"n": 6560, "note": "Tel el Eisa：实际目标含义及德俄名称对应现译“泰尔艾萨”，保留；dlc7/data/campaigns/fox.usc/scenarios/alam_el_halfa/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [37, 19]"}
+{"n": 6561, "note": "Teltow：实际目标含义及德俄名称对应现译“泰尔托”，保留；dlc9/data/campaigns/berlin.usc/scenarios/berlin/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [208, 167]"}
+{"n": 6562, "note": "Tengeder：实际目标含义及德俄名称对应现译“腾格德”，保留；dlc6/data/campaigns/desert.usc/scenarios/disaster_in_cyrenaica/objectives.yml hold: 6     turns: 1     type: take_hold     uv: [257, 323]"}
+{"n": 6563, "note": "Terek：实际目标含义及德俄名称对应现译“捷列克”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/into_the_caucasus/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [392, 219]"}
+{"n": 6564, "note": "Termoli：实际目标含义及德俄名称对应现译“泰尔莫利”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/napoli/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [208, 244]"}
+{"n": 6565, "note": "Thala：实际目标含义及德俄名称对应现译“塔莱”，保留；base/data/scenarios/kasserine_axis.usc/scenarios/kasserine_axis/objectives.yml turns: 5     type: take     uv: [160, 289]"}
+{"n": 6566, "note": "The Iron Gates：实际目标含义及德俄名称对应现译“铁门”，保留；dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [257, 225]"}
+{"n": 6567, "note": "Thermopylae：实际目标含义及德俄名称对应现译“塞莫皮莱”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/marita/objectives.yml turns: 10     type: take     uv: [258, 270]"}
+{"n": 6568, "note": "Thessaloniki：实际目标含义及德俄名称对应现译“萨罗尼加”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/marita/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [260, 256]"}
+{"n": 6577, "note": "To Kursk：实际目标含义及德俄名称对应现译“前往库尔斯克”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/disaster_on_the_don/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [332, 166]"}
+{"n": 6579, "note": "To Mogilev：实际目标含义及德俄名称对应现译“前往莫吉廖夫”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/munchen/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [287, 197]"}
+{"n": 6580, "text": "前往斯科普里", "note": "To Skopje：地点“To Skopje”与俄文“На Скопье”对应，核对地名音译或通行译名；调整为“前往斯科普里”；按实际目标译为“前往斯科普里”；dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_25/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [248, 244]"}
+{"n": 6582, "note": "Tobruk Aerodrome：实际目标含义及德俄名称对应现译“托布鲁克机场”，保留；dlc7/data/campaigns/fox.usc/scenarios/tobruk_assault/objectives.yml turns: 6     type: take     uv: [45, 25]"}
+{"n": 6583, "note": "Tokmak：实际目标含义及德俄名称对应现译“托克马克”，保留；dlc8/data/campaigns/kursk.usc/scenarios/melitopol/objectives.yml turns: 1     type: take     uv: [37, 28]"}
+{"n": 6584, "note": "Tomarovka：实际目标含义及德俄名称对应现译“托马罗夫卡”，保留；dlc8/data/campaigns/kursk.usc/scenarios/rumyantsev/objectives.yml turns: 1     type: take     uv: [331, 175]"}
+{"n": 6585, "note": "Torgau：实际目标含义及德俄名称对应现译“托尔高”，保留；dlc9/data/campaigns/berlin.usc/scenarios/berlin/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [205, 172]"}
+{"n": 6587, "note": "Tormosin：实际目标含义及德俄名称对应现译“托尔莫辛”，保留；dlc5/data/campaigns/don.usc/scenarios/little_saturn/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [371, 186]"}
+{"n": 6599, "note": "Trubchevsk：实际目标含义及德俄名称对应现译“特鲁布切夫斯克”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/yelnya/objectives.yml turns: 5     type: take     uv: [316, 164]"}
+{"n": 6600, "note": "Tsemes Bay：实际目标含义及德俄名称对应现译“采梅斯湾”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/novorossiysk/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [352, 218]"}
+{"n": 6601, "note": "Tsybenko：实际目标含义及德俄名称对应现译“齐边科”，保留；dlc5/data/campaigns/don.usc/scenarios/koltso/objectives.yml turns: 2     type: take     uv: [34, 34]"}
+{"n": 6604, "note": "Tuchola Forest：实际目标含义及德俄名称对应现译“图霍拉森林”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/danzig_corridor/objectives.yml turns: 3     type: take     uv: [234, 158]"}
+{"n": 6605, "note": "Tukums：实际目标含义及德俄名称对应现译“图库姆斯”，保留；dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [259, 135]"}
+{"n": 6609, "note": "Tunguda：实际目标含义及德俄名称对应现译“通古达”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/belomorsk/objectives.yml turns: 3     type: take     uv: [295, 78]"}
+{"n": 6611, "note": "Turda：实际目标含义及德俄名称对应现译“图尔达”，保留；dlc9/data/campaigns/balaton.usc/scenarios/torda/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [264, 212]"}
+{"n": 6615, "note": "Tuzla Spit：实际目标含义及德俄名称对应现译“图兹拉沙嘴”，保留；dlc8/data/campaigns/kursk.usc/scenarios/taman/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [343, 215]"}
+{"n": 6616, "note": "Tverai：实际目标含义及德俄名称对应现译“特韦拉伊”，保留；dlc9/data/campaigns/berlin.usc/scenarios/riga_memel/objectives.yml turns: 1     type: take     uv: [255, 143]"}
+{"n": 6617, "note": "Tyre：实际目标含义及德俄名称对应现译“推罗”，保留；dlc7/data/campaigns/fox.usc/scenarios/importer/objectives.yml hold: 3     turns: 1     type: take_hold     uv: [349, 304]"}
+{"n": 6622, "note": "Univermag：实际目标含义及德俄名称对应现译“百货商店”，保留；dlc5/data/campaigns/don.usc/scenarios/koltso/objectives.yml turns: 6     type: take     uv: [39, 30]"}
+{"n": 6623, "note": "Upper Dvina：实际目标含义及德俄名称对应现译“道加瓦河上游”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/dvina_demyansk/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [301, 136]"}
+{"n": 6627, "note": "Valka：实际目标含义及德俄名称对应现译“瓦尔卡”，保留；dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [273, 128]"}
+{"n": 6629, "note": "Valuyki：实际目标含义及德俄名称对应现译“瓦卢伊基”，保留；dlc5/data/campaigns/don.usc/scenarios/ostrogozhsk_rossosh/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [339, 178]"}
+{"n": 6633, "note": "Ventspils：实际目标含义及德俄名称对应现译“文茨皮尔斯”，保留；dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [252, 132]"}
+{"n": 6635, "note": "Verhne-Kumsky：实际目标含义及德俄名称对应现译“维尔赫涅库姆斯基”，保留；dlc5/data/campaigns/don.usc/scenarios/kotelnikovo/objectives.yml hold: 2     turns: 1     type: take_hold     uv: [21, 38]"}
+{"n": 6642, "note": "Vinjesvingen：实际目标含义及德俄名称对应现译“维尼耶斯温根”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/wesertag/objectives.yml turns: 5     type: take     uv: [192, 110]"}
+{"n": 6643, "note": "Vinograd：实际目标含义及德俄名称对应现译“维诺格勒”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/korsun/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [6, 17]"}
+{"n": 6645, "note": "Vistula Estuary：实际目标含义及德俄名称对应现译“维斯瓦河河口”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/objectives.yml hold: 5     turns: 1     type: take_hold     uv: [239, 155]"}
+{"n": 6647, "note": "Vitebsk Outskirts：实际目标含义及德俄名称对应现译“维捷布斯克郊区”，保留；dlc8/data/campaigns/kursk.usc/scenarios/smolensk1943/objectives.yml turns: 6     type: take     uv: [295, 146]"}
+{"n": 6649, "note": "Vlore：实际目标含义及德俄名称对应现译“发罗拉”，保留；dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/objectives.yml hold: -1     turns: 13     type: take_hold     uv: [238, 257]"}
+{"n": 6650, "note": "Volga：实际目标含义及德俄名称对应现译“伏尔加河”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/road_to_stalingrad/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [42, 28]"}
+{"n": 6653, "note": "Volga Ferry：实际目标含义及德俄名称对应现译“伏尔加河渡口”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/stalingrad/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [40, 31]"}
+{"n": 6654, "note": "Volga Positions：实际目标含义及德俄名称对应现译“伏尔加河阵地”，保留；dlc4/data/campaigns/stalingrad.usc/scenarios/stalingrad/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [41, 27]"}
+{"n": 6658, "note": "Volokolamsk：实际目标含义及德俄名称对应现译“沃洛科拉姆斯克”，保留；dlc3/data/campaigns/moscow.usc/scenarios/moscow_offensive_right/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [321, 136]"}
+{"n": 6659, "note": "Volosovo：实际目标含义及德俄名称对应现译“沃洛索沃”，保留；dlc3/data/campaigns/moscow.usc/scenarios/lyuban_offensive/objectives.yml hold: -1     turns: 12     type: take_hold     uv: [285, 114]"}
+{"n": 6663, "note": "Vukovar：实际目标含义及德俄名称对应现译“武科瓦尔”，保留；dlc9/data/campaigns/berlin.usc/scenarios/balaton/objectives.yml turns: 7     type: take     uv: [236, 221]"}
+{"n": 6666, "note": "Wadi Sofeggin：实际目标含义及德俄名称对应现译“瓦迪索菲格金”，保留；dlc6/data/campaigns/desert.usc/scenarios/tripoli/objectives.yml turns: 3     type: take     uv: [200, 319]"}
+{"n": 6674, "text": "西部外围防线", "note": "Western Perimeter：任务名称“Western Perimeter”含防御圈含义，结合俄文“Западный периметр”核对；调整为“西部防御圈”；按实际目标译为“西部外围防线”；dlc10/data/campaigns/ardennes.usc/scenarios/race_to_the_meuse/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [39, 55]"}
+{"n": 6676, "text": "怀尔德隘口", "note": "Wilder's Gap：沙漠通道名称，保留人名并译为隘口；调整为“怀尔德隘口”；按实际目标译为“怀尔德隘口”；dlc6/data/campaigns/desert.usc/scenarios/pugilist/objectives.yml turns: 1     type: take     uv: [169, 311]"}
+{"n": 6679, "note": "Wingen-sur-Moder：实际目标含义及德俄名称对应现译“莫代尔河畔温根”，保留；dlc10/data/campaigns/ardennes.usc/scenarios/unternnordwind/objectives.yml turns: 2     type: take     uv: [172, 187]"}
+{"n": 6687, "note": "Yakovlevo：实际目标含义及德俄名称对应现译“雅科夫列沃”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_south/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [332, 174]"}
+{"n": 6689, "note": "Yartsevo：实际目标含义及德俄名称对应现译“亚尔采沃”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/smolensk/objectives.yml turns: 7     type: take     uv: [306, 146]"}
+{"n": 6690, "note": "Yefremov：实际目标含义及德俄名称对应现译“叶夫列莫夫”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/gates_of_moscow/objectives.yml turns: 4     type: take     uv: [337, 154]"}
+{"n": 6695, "note": "Yukhnov：实际目标含义及德俄名称对应现译“尤赫诺夫”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/vyazma_rzhev/objectives.yml turns: 4     type: take     uv: [319, 145]"}
+{"n": 6696, "note": "Zámoly：实际目标含义及德俄名称对应现译“扎莫伊”，保留；dlc9/data/campaigns/balaton.usc/scenarios/unternehmen_konrad/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [233, 205]"}
+{"n": 6700, "note": "Zcrind：实际目标含义及德俄名称对应现译“茨林德”，保留；dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/objectives.yml turns: 2     type: take     uv: [251, 212]"}
+{"n": 6704, "note": "Zhizdra：实际目标含义及德俄名称对应现译“日兹德拉”，保留；dlc8/data/campaigns/kursk.usc/scenarios/kutuzov/objectives.yml turns: 4     type: take     uv: [319, 153]"}
+{"n": 6705, "note": "Zhlobin：实际目标含义及德俄名称对应现译“日洛宾”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/smolensk/objectives.yml hold: -1     turns: 0     type: take_hold     uv: [295, 163]"}
+{"n": 6710, "note": "Zurich：实际目标含义及德俄名称对应现译“苏黎世”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/tannenbaum/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [176, 200]"}
+{"n": 6711, "note": "Zvenigorodka：实际目标含义及德俄名称对应现译“兹韦尼霍罗德卡”，保留；dlc9/data/campaigns/berlin.usc/scenarios/korsun_shevchenkovsk/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [8, 17]"}
+{"n": 6714, "note": "Šid：实际目标含义及德俄名称对应现译“希德”，保留；dlc9/data/campaigns/berlin.usc/scenarios/budapest/objectives.yml hold: -1     turns: 8     type: take_hold     uv: [236, 223]"}
+{"n": 6715, "note": "Žilina：实际目标含义及德俄名称对应现译“日利纳”，保留；dlc9/data/campaigns/berlin.usc/scenarios/balaton/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [235, 192]"}
+{"n": 6716, "note": "Åndalsnes：实际目标含义及德俄名称对应现译“翁达尔斯内斯”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/trondheim/objectives.yml hold: -1     turns: 10     type: take_hold     uv: [198, 88]"}
+{"n": 6718, "note": "Érd：实际目标含义及德俄名称对应现译“埃尔德”，保留；dlc9/data/campaigns/balaton.usc/scenarios/unternehmen_konrad/objectives.yml hold: -1     turns: 7     type: take_hold     uv: [235, 205]"}
+{"n": 6719, "note": "el Himeimat：实际目标含义及德俄名称对应现译“希梅马特”，保留；dlc7/data/campaigns/fox.usc/scenarios/alam_el_halfa/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [38, 26]"}
+{"n": 6721, "note": "Apostolovo：实际目标含义及德俄名称对应现译“阿波斯托洛韦”，保留；dlc9/data/campaigns/berlin.usc/scenarios/nikopol_krivoy_rog/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [26, 26]"}
+{"n": 6725, "note": "Białystok：实际目标含义及德俄名称对应现译“比亚韦斯托克”，保留；dlc9/data/campaigns/berlin.usc/scenarios/vilnius/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [259, 163]"}
+{"n": 6726, "note": "Bobruisk：实际目标含义及德俄名称对应现译“博布鲁伊斯克”，保留；dlc9/data/campaigns/berlin.usc/scenarios/bagration/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [291, 161]"}
+{"n": 6727, "note": "Bolkhov：实际目标含义及德俄名称对应现译“博尔霍夫”，保留；dlc8/data/campaigns/kursk.usc/scenarios/kutuzov/objectives.yml turns: 6     type: take     uv: [324, 155]"}
+{"n": 6734, "note": "Col des Roches：实际目标含义及德俄名称对应现译“罗切斯山口”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_braun/objectives.yml turns: 4     type: take     uv: [164, 201]"}
+{"n": 6739, "note": "Demidov：实际目标含义及德俄名称对应现译“德米多夫”，保留；dlc8/data/campaigns/kursk.usc/scenarios/smolensk1943/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [300, 145]"}
+{"n": 6743, "note": "Geneve：实际目标含义及德俄名称对应现译“日内瓦”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/tannenbaum/objectives.yml turns: 2     type: take     uv: [159, 206]"}
+{"n": 6746, "note": "Jugla：实际目标含义及德俄名称对应现译“尤格拉”，保留；dlc9/data/campaigns/berlin.usc/scenarios/riga_memel/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [264, 135]"}
+{"n": 6747, "note": "Kamenets-Podolskiy：实际目标含义及德俄名称对应现译“卡梅涅茨-波杜尔斯基”，保留；dlc9/data/campaigns/berlin.usc/scenarios/proskurov_chernovtsi/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [279, 195]"}
+{"n": 6748, "note": "Kamenka：实际目标含义及德俄名称对应现译“卡缅卡”，保留；dlc9/data/campaigns/berlin.usc/scenarios/nikopol_krivoy_rog/objectives.yml turns: 1     type: take     uv: [27, 24]"}
+{"n": 6749, "note": "Kuteinikovo：实际目标含义及德俄名称对应现译“库捷伊尼科沃”，保留；dlc8/data/campaigns/kursk.usc/scenarios/donbass43/objectives.yml hold: -1     turns: 1     type: take_hold     uv: [51, 20]"}
+{"n": 6753, "note": "Lepel：实际目标含义及德俄名称对应现译“列佩利”，保留；dlc9/data/campaigns/berlin.usc/scenarios/bagration/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [287, 149]"}
+{"n": 6754, "note": "Lepetikha：实际目标含义及德俄名称对应现译“莱佩蒂哈”，保留；dlc9/data/campaigns/berlin.usc/scenarios/nikopol_krivoy_rog/objectives.yml hold: -1     turns: 4     type: take_hold     uv: [28, 30]"}
+{"n": 6757, "note": "Lisichansk：实际目标含义及德俄名称对应现译“利西昌斯克”，保留；dlc8/data/campaigns/kursk.usc/scenarios/izyum_mius/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [347, 186]"}
+{"n": 6761, "text": "梅利托波尔外围", "note": "Melitopol Approaches：指通往梅利托波尔的接近地，非单一路线；调整为“梅利托波尔接近地”；按实际目标译为“梅利托波尔外围”；dlc8/data/campaigns/kursk.usc/scenarios/donbass43/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [37, 32]"}
+{"n": 6764, "note": "Mogilev-Podolskiy：实际目标含义及德俄名称对应现译“莫吉廖夫-波杜尔斯基”，保留；dlc9/data/campaigns/berlin.usc/scenarios/uman_odessa/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [287, 196]"}
+{"n": 6765, "note": "Mtsensk：实际目标含义及德俄名称对应现译“姆岑斯克”，保留；dlc8/data/campaigns/kursk.usc/scenarios/kutuzov/objectives.yml turns: 4     type: take     uv: [328, 155]"}
+{"n": 6766, "note": "NULL_STR：实际目标含义及德俄名称对应现译“NULL_STR”，保留；英文、德文及俄文 NULL_STR 原样占位"}
+{"n": 6772, "note": "Palanga：实际目标含义及德俄名称对应现译“帕兰加”，保留；dlc9/data/campaigns/berlin.usc/scenarios/riga_memel/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [250, 142]"}
+{"n": 6774, "text": "佩尔沃迈斯克", "note": "Pervomaysk：地点“Pervomaysk”与俄文“Первомайск”对应，核对地名音译或通行译名；调整为“佩尔沃迈斯克”；按实际目标译为“佩尔沃迈斯克”；dlc9/data/campaigns/berlin.usc/scenarios/uman_odessa/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [305, 198]"}
+{"n": 6776, "note": "Pont-à-Mousson：实际目标含义及德俄名称对应现译“蓬塔穆松”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_braun/objectives.yml turns: 2     type: take     uv: [164, 187]"}
+{"n": 6788, "note": "Proskurow：实际目标含义及德俄名称对应现译“普罗斯库洛夫”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/hgs/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [282, 190]"}
+{"n": 6802, "note": "Saur-Mogila：实际目标含义及德俄名称对应现译“索尔-莫吉拉”，保留；dlc8/data/campaigns/kursk.usc/scenarios/izyum_mius/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [349, 191]"}
+{"n": 6807, "note": "Starokonstantinov：与6503统一旧康斯坦丁诺夫；dlc9/data/campaigns/berlin.usc/scenarios/proskurov_chernovtsi/objectives.yml turns: 1     type: take     uv: [282, 187]"}
+{"n": 6812, "note": "Threaten Kursk：实际目标含义及德俄名称对应现译“威胁库尔斯克”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_north/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [330, 166]"}
+{"n": 6817, "note": "Vitebsk Outskirts：实际目标含义及德俄名称对应现译“维捷布斯克郊区”，保留；dlc8/data/campaigns/kursk.usc/scenarios/smolensk1943/objectives.yml turns: 6     type: take     uv: [295, 146]"}

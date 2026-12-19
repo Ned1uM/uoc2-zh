@@ -108,12 +108,17 @@ class MaintenanceTests(unittest.TestCase):
     def test_writes_blocked(self):
         cfg, groups = load_project()
         base = scope_baseline(cfg)
-        with self.assertRaisesRegex(ValueError, "版本"):
-            build.run("invalid", base, True)
         with patch.object(build, "candidate_data") as prepare, patch.object(Path, "mkdir") as mkdir:
-            with patch.object(Path, "exists", return_value=True):
-                with self.assertRaises(FileExistsError):
-                    build.run(cfg["candidate"], base, False)
+            with patch.object(build, "load_project", return_value=({**cfg, "stage": "planning"}, groups)):
+                for verify_only in (True, False):
+                    with self.assertRaisesRegex(ValueError, "工作稿"):
+                        build.run(cfg["candidate"], base, verify_only)
+            with patch.object(build, "load_project", return_value=({**cfg, "stage": "building"}, groups)):
+                with self.assertRaisesRegex(ValueError, "版本"):
+                    build.run("invalid", base, True)
+                with patch.object(Path, "exists", return_value=True):
+                    with self.assertRaises(FileExistsError):
+                        build.run(cfg["candidate"], base, False)
             with patch.object(Path, "exists", return_value=False), patch.object(
                 build, "load_project", return_value=({**cfg, "stable": base, "stage": "awaiting_game_test"}, groups)
             ):
