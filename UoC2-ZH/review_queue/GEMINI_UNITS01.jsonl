@@ -1,0 +1,650 @@
+{"n": 14101, "text": "第65“的里雅斯特”摩托化步兵团", "state": "存疑", "note": "en作Trieste，依试点改“的里雅斯特”；但k与德俄均作Valtellina，请核查师团名差异。"}
+{"n": 14115, "text": "第66“的里雅斯特”摩托化步兵团", "state": "存疑", "note": "en作Trieste，依试点改“的里雅斯特”；但k与德俄均作Valtellina，请核查师团名差异。"}
+{"n": 16261, "text": "第65“的里雅斯特”摩托化步兵团", "note": "RM对应摩托化步兵团，refs为ita_mot_dlc6，德作Triest俄作Trieste，依试点改“亚”为“雅”。"}
+{"n": 16262, "text": "第66“的里雅斯特”摩托化步兵团", "note": "RM对应摩托化步兵团，refs为ita_mot_dlc6，德作Triest俄作Trieste，依试点改“亚”为“雅”。"}
+{"n": 10848, "text": "第136“法西斯青年”装甲师", "note": "DC为装甲师，德俄一致，refs为ita_inf_42；依试点n=10845删去引号内多余“师”字。"}
+{"n": 10846, "text": "第136“法西斯青年”步兵团", "note": "RF为意语步兵团，德俄一致，refs为ita_ccnn_mot_dlc7；依试点删去引号内多余“师”字。"}
+{"n": 12428, "note": "DG为意语掷弹兵师，refs为rsi_inf_dlc10，德俄同作2º DG Littorio，译名与国别准确保留。"}
+{"n": 11733, "note": "CR为骑兵团，德作KR俄作КП，refs为sov_cav_41/wcav_dlc3，与锚点n=11131体例一致保留。"}
+{"n": 14434, "note": "CR为骑兵团，德作KR俄作КП，refs为sov_cav_41/wcav_dlc3，与锚点n=11131体例一致保留。"}
+{"n": 11360, "note": "RF为意语步兵团，德俄一致，refs为ita_semi_dlc7，与锚点n=11728格式译名一致保留。"}
+{"n": 12742, "note": "Reg. carri为意语坦克团，refs为ita_arm_early_dlc7，与锚点n=10808译法一致保留。"}
+{"n": 16236, "note": "RF为意语步兵团，德俄一致，refs为ita_semi_dlc6，与锚点n=16237格式译名一致保留。"}
+{"n": 13885, "note": "refs为sov_gwinf_dlc9，德作Schützenbrigade俄作СБ，候选“步兵旅”与锚点n=10860统一保留。"}
+{"n": 11433, "note": "BR Armd Bde.为英国装甲旅，refs为uk_arm_40，德俄一致，与锚点n=11837格式一致保留。"}
+{"n": 12961, "note": "Bde. Group为旅战斗群，refs为uk_inf_dlc7，未擅补步兵，与锚点n=10616一致保留。"}
+{"n": 16759, "note": "占位/通用编号unit_13，refs为ger_inf_42，德俄保留原文，候选忠实保留编号。"}
+{"n": 16761, "note": "占位/通用编号unit_2，refs为ger_inf_42，德俄保留原文，候选忠实保留编号。"}
+{"n": 16768, "note": "占位/通用编号unit_28，refs为ger_inf_42，德俄保留原文，候选忠实保留编号。"}
+{"n": 16769, "note": "占位/通用编号unit_52，refs为ger_inf_42，德俄保留原文，候选忠实保留编号。"}
+{"n": 16772, "note": "占位/通用编号unit_56，refs为ger_pzgr_42，德俄保留原文，候选忠实保留编号。"}
+{"n": 16773, "note": "占位/通用编号unit_57，refs为ger_inf_42，德俄保留原文，候选忠实保留编号。"}
+{"n": 16774, "note": "占位/通用编号unit_58，refs为ger_inf_42，德俄保留原文，候选忠实保留编号。"}
+{"n": 16775, "note": "占位/通用编号unit_59，refs为ger_inf_42，德俄保留原文，候选忠实保留编号。"}
+{"n": 16742, "note": "通用单位allied unit 1，refs为us_inf_dlc10，德作Alliierte Einheit俄作юнит союзников，保留。"}
+{"n": 16743, "note": "通用单位allied unit 2，refs为us_inf_dlc10，德俄均意为盟军单位2，译名准确保留。"}
+{"n": 16744, "note": "通用单位allied unit 3，refs为us_inf_dlc10，德俄均意为盟军单位3，译名准确保留。"}
+{"n": 16745, "note": "通用单位allied unit 4，refs为us_inf_dlc10，德俄均意为盟军单位4，译名准确保留。"}
+{"n": 16746, "note": "通用单位allied unit 5，refs为us_inf_dlc10，德俄均意为盟军单位5，译名准确保留。"}
+{"n": 16747, "note": "通用单位allied unit 6，refs为us_inf_dlc10，德俄均意为盟军单位6，译名准确保留。"}
+{"n": 16748, "note": "通用单位allied unit 7，refs为us_inf_dlc10，德俄均意为盟军单位7，译名准确保留。"}
+{"n": 16286, "note": "澳军托布鲁克防线红线防区编号R12-R25，refs为aus_inf_dlc7，德俄保留原文，编号准确保留。"}
+{"n": 16287, "note": "澳军托布鲁克防线红线防区编号R1-R11，refs为aus_inf_dlc7，德俄保留原文，编号准确保留。"}
+{"n": 16288, "note": "澳军托布鲁克防线红线防区编号R26-R44，refs为aus_inf_dlc7，德俄保留原文，编号准确保留。"}
+{"n": 16289, "note": "澳军托布鲁克防线红线防区编号R44-R65，refs为aus_inf_dlc7，德俄保留原文，编号准确保留。"}
+{"n": 16290, "note": "澳军托布鲁克防线红线防区编号R66-R77，refs为aus_inf_dlc7，德俄保留原文，编号准确保留。"}
+{"n": 12256, "note": "RF为意语步兵团，refs为ita_semi_dlc7，德俄同作27º RF Pavia，译名格式准确保留。"}
+{"n": 12316, "note": "RF为意语步兵团，refs为ita_semi_dlc7，德俄同作28º RF Pavia，译名格式准确保留。"}
+{"n": 12396, "note": "RF为意语步兵团，refs为ita_inf_dlc7，德俄同作29º RF Pisa，比萨译名准确保留。"}
+{"n": 12625, "note": "RF为意语步兵团，refs为ita_inf_dlc7，德俄同作30º RF Pisa，比萨译名准确保留。"}
+{"n": 12909, "note": "RF为意语步兵团，refs为ita_inf_dlc7，德俄同作35º RF Pistoia，译名格式准确保留。"}
+{"n": 12960, "note": "RF为意语步兵团，refs为ita_inf_dlc7，德俄同作36º RF Pistoia，译名格式准确保留。"}
+{"n": 14591, "note": "RF为意语步兵团，refs为ita_semi_dlc7，德俄一致，塞卜拉泰为规范地名译法保留。"}
+{"n": 14601, "note": "RF为意语步兵团，refs为ita_semi_dlc7，德俄一致，塞卜拉泰为规范地名译法保留。"}
+{"n": 14030, "state": "存疑", "note": "en作Trento与候选一致，但k与德俄均作Sicilia（官方中文亦作西西里），请核查师团名差异。"}
+{"n": 14045, "state": "存疑", "note": "en作Trento与候选一致，但k与德俄均作Sicilia（官方中文亦作西西里），请核查师团名差异。"}
+{"n": 16238, "note": "RF为意语步兵团，refs为ita_semi_dlc6，德俄同作RF 39 Bologna，译名格式准确保留。"}
+{"n": 16239, "note": "RF为意语步兵团，refs为ita_semi_dlc6，德俄同作RF 40 Bologna，译名格式准确保留。"}
+{"n": 16234, "note": "RF为意语步兵团，refs为ita_semi_dlc6，德俄同作RF 19 Brescia，与n=11360统一保留。"}
+{"n": 16235, "note": "RF为意语步兵团，refs为ita_semi_dlc6，德俄同作RF 20 Brescia，与n=11360统一保留。"}
+{"n": 16242, "note": "RF为意语步兵团，refs为ita_inf_dlc6，德俄同作RF 59 Calabria，译名准确保留。"}
+{"n": 16243, "note": "RF为意语步兵团，refs为ita_inf_dlc6，德俄同作RF 60 Calabria，译名准确保留。"}
+{"n": 16244, "note": "RF为意语步兵团，refs为ita_inf_dlc6，德俄同作RF 87 Friuli，译名准确保留。"}
+{"n": 16245, "note": "RF为意语步兵团，refs为ita_inf_dlc6，德俄同作RF 88 Friuli，译名准确保留。"}
+{"n": 16240, "note": "RF为意语步兵团，refs为ita_inf_dlc6，德俄同作RF 45 Reggio，雷焦译名准确保留。"}
+{"n": 16241, "note": "RF为意语步兵团，refs为ita_inf_dlc6，德俄同作RF 46 Reggio，雷焦译名准确保留。"}
+{"n": 16770, "note": "占位/通用编号unit_54，refs为ita_inf_42，德俄保留原文，候选忠实保留编号。"}
+{"n": 16771, "note": "占位/通用编号unit_55，refs为ita_inf_42，德俄保留原文，候选忠实保留编号。"}
+{"n": 12449, "note": "refs为pol_inf_dlc7，Bde.为旅，德俄一致，喀尔巴阡译名准确保留。"}
+{"n": 13161, "note": "refs为pol_inf_dlc7，Bde.为旅，德俄一致，喀尔巴阡译名准确保留。"}
+{"n": 11841, "note": "DPG为波兰语Dywizja Piechoty Górskiej（山地步兵师），refs为pol_mtn_39，德俄一致保留。"}
+{"n": 11916, "note": "DPG为波兰语山地步兵师，refs为pol_mtn_39，德俄一致，候选准确保留。"}
+{"n": 12467, "note": "DPL为波兰语Dywizja Piechoty Legionów（军团步兵师），候选作轻装，refs为pol_inf_39，暂留待统筹。"}
+{"n": 13179, "note": "DPL为波兰语军团步兵师，候选沿用官方“轻装步兵师”，refs为pol_inf_39，与n=12467一致暂留。"}
+{"n": 11587, "note": "PL Armd为波兰装甲师，refs为pol_arm_43/dlc10，德俄一致，国别编号准确保留。"}
+{"n": 12529, "note": "PL Armd为波兰装甲师，refs为pol_arm_43，德俄一致，国别编号准确保留。"}
+{"n": 13238, "note": "Polish ID为波兰步兵师，德作Poln. ID，refs为pol_inf_43，译名准确保留。"}
+{"n": 13971, "note": "Polish ID为波兰步兵师，德作Poln. ID，refs为pol_inf_43，译名准确保留。"}
+{"n": 16301, "note": "葡语Reg. de Cavalaria为骑兵团，refs为por_cav_dlc10，德俄一致，国别准确保留。"}
+{"n": 16302, "note": "葡语Reg. de Cavalaria为骑兵团，refs为por_cav_dlc10，德俄一致，国别准确保留。"}
+{"n": 16303, "note": "葡语Reg. de Engenharia为工兵团，refs为por_inf_dlc10，德俄一致，国别准确保留。"}
+{"n": 16304, "note": "葡语Reg. de Engenharia为工兵团，refs为por_inf_dlc10，德俄一致，国别准确保留。"}
+{"n": 15188, "note": "罗语Divizia Cav Mot.为摩托化骑兵师，refs为rom_mot_dlc9，德俄一致，国别准确保留。"}
+{"n": 15221, "note": "罗语Divizia Cav Mot.为摩托化骑兵师，refs为rom_mot_dlc9，德俄一致，国别准确保留。"}
+{"n": 15196, "note": "罗语Divizia Cavalerie为骑兵师，refs为rom_s_cav_dlc9，德俄一致，国别准确保留。"}
+{"n": 15247, "note": "罗语Divizia Cavalerie为骑兵师，refs为rom_s_cav_dlc9，德俄一致，国别准确保留。"}
+{"n": 15185, "note": "罗语Divizia Infanterie为步兵师，refs为rom_s_inf_dlc9，德俄一致，国别准确保留。"}
+{"n": 15248, "note": "罗语Divizia Infanterie为步兵师，refs为rom_s_inf_dlc9，德俄一致，国别准确保留。"}
+{"n": 16323, "note": "罗语Regimentul 1 & 3即第1和第3团，refs为rom_arm_41/dlc3，未擅补兵种保留。"}
+{"n": 16324, "note": "罗语Regimentul 2 & 4即第2和第4团，refs为rom_arm_41/dlc3，未擅补兵种保留。"}
+{"n": 10853, "note": "Tank Bdes为坦克旅复数，德作Panzerbrigade俄作ТБр，refs为sov_tank_41/wtank_dlc3，保留。"}
+{"n": 12570, "note": "Tank Bdes为坦克旅复数，德作Panzerbrigade俄作ТБр，refs为sov_tank_41/wtank_dlc3，保留。"}
+{"n": 11898, "note": "俄作горнострелковый полк德作Geb.-Reg.，refs为sov_mtn_dlc3，候选修正“山脉”为“山地”准确保留。"}
+{"n": 13798, "note": "俄作горнострелковый полк德作Geb.-Reg.，refs为sov_mtn_dlc3，候选修正“山脉”为“山地”准确保留。"}
+{"n": 12044, "note": "NKVD为内务人民委员部，俄作полк НКВД德作NKWD Reg.，refs为sov_inf_41/winf_dlc3，准确保留。"}
+{"n": 13045, "note": "NKVD为内务人民委员部，俄作полк НКВД德作NKWD Reg.，refs为sov_inf_41/winf_dlc3，准确保留。"}
+{"n": 12958, "note": "Naval Battalion为海军营，德作Marinebataillon，refs为sov_nvl_dlc8，译名准确保留。"}
+{"n": 13049, "note": "Naval Battalion为海军营，德作Marinebataillon，refs为sov_nvl_dlc8，译名准确保留。"}
+{"n": 13522, "note": "俄作морская бригада德作Marinebrigade，refs为sov_nvl2_dlc9，译名“海军旅”准确保留。"}
+{"n": 14314, "note": "俄作морская бригада德作Marinebrigade，refs为sov_nvl2_dlc9，译名“海军旅”准确保留。"}
+{"n": 11584, "note": "Navy Div.为海军师，德作Marinediv.，refs为sov_nvl_41/dlc3，译名准确保留。"}
+{"n": 13623, "note": "Navy Div.为海军师，德作Marinediv.，refs为sov_nvl_41/dlc3，译名准确保留。"}
+{"n": 11283, "note": "18A rem a，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及a队标记。"}
+{"n": 13457, "note": "46A rem a，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及a队标记。"}
+{"n": 11284, "note": "18A rem b，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及b队标记。"}
+{"n": 13458, "note": "46A rem b，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及b队标记。"}
+{"n": 11285, "note": "18A rem c，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及c队标记。"}
+{"n": 13459, "note": "46A rem c，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及c队标记。"}
+{"n": 11286, "note": "18A rem d，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及d队标记。"}
+{"n": 13460, "note": "46A rem d，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及d队标记。"}
+{"n": 13385, "note": "西语División de Montaña为山地师，refs为spa_inf_dlc10，德俄保留原文，译名准确保留。"}
+{"n": 14068, "note": "西语División de Montaña为山地师，refs为spa_inf_dlc10，德俄保留原文，译名准确保留。"}
+{"n": 12926, "note": "SS-Pol-GrD为党卫军警察掷弹兵师，refs为ss_inf_dlc9，德俄一致，术语准确保留。"}
+{"n": 12982, "state": "存疑", "note": "en/德/俄均作36. SS-Pol-GrD（警察掷弹兵师），但史实党卫军第36师为迪勒旺格师，请主代理核查。"}
+{"n": 12927, "note": "SS-Pol-GrD (KG)，KG为战斗群，refs为ss_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 12983, "state": "存疑", "note": "en/德/俄均作36. SS-Pol-GrD (KG)，史实第36师非警察师（迪勒旺格师），请核查原表标记。"}
+{"n": 16385, "note": "SS Pol. Rgt.为党卫军警察团，refs为ss_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 16386, "note": "SS Pol. Rgt.为党卫军警察团，refs为ss_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 16387, "note": "SS Pz-Rgt.为党卫军装甲团，refs为ss_pz_dlc9，德俄一致，译名准确保留。"}
+{"n": 16388, "note": "SS Pz-Rgt.为党卫军装甲团，refs为ss_pz_dlc9，德俄一致，译名准确保留。"}
+{"n": 16456, "note": "SS-Inf.Br.为党卫军步兵旅，refs为ss_winf_dlc3，德俄一致，译名准确保留。"}
+{"n": 16457, "note": "SS-Inf.Br.为党卫军步兵旅，refs为ss_winf_dlc3，德俄一致，译名准确保留。"}
+{"n": 11474, "note": "斯洛伐克语Divízia为师，refs为svk_inf_41/dlc3，德俄一致，未补国别准确保留。"}
+{"n": 12469, "note": "斯洛伐克语Divízia为师，refs为svk_inf_41/dlc3，德俄一致，未补国别准确保留。"}
+{"n": 11555, "text": "瑞典第1骑兵团", "note": "国别误译修正：nations为swe、refs为swe_cav_40，应为瑞典骑兵团K 1，原误标“德国”故改“瑞典”。"}
+{"n": 13216, "text": "瑞典第3骑兵团", "note": "国别误译修正：nations为swe、refs为swe_cav_40，应为瑞典骑兵团K 3，原误标“德国”故改“瑞典”。"}
+{"n": 13180, "note": "Geb为Gebirge（山地），refs为sws_a_mtn_dlc10，德俄保留原文，括号结构准确保留。"}
+{"n": 14657, "note": "Geb为Gebirge（山地），refs为sws_a_mtn_dlc10，德俄保留原文，括号结构准确保留。"}
+{"n": 11429, "note": "BR Abn对应英国空降师，refs为uk_ab_42/dlc10，德俄一致，译名准确保留。"}
+{"n": 14175, "note": "BR Abn对应英国空降师，refs为uk_ab_42/dlc10，德俄一致，译名准确保留。"}
+{"n": 12442, "note": "KO Malta Reg.为国王的马耳他团，refs为uk_inf_dlc7，德俄一致，Btl.译营准确保留。"}
+{"n": 13157, "note": "KO Malta Reg.为国王的马耳他团，refs为uk_inf_dlc7，德俄一致，Btl.译营准确保留。"}
+{"n": 13692, "note": "Indian Para Bde.为印度伞兵旅，refs为uk_ab_dlc10（英属印度伞兵旅），德俄一致保留。"}
+{"n": 14385, "note": "Indian Para Bde.为印度伞兵旅，refs为uk_ab_dlc10，德俄一致，译名准确保留。"}
+{"n": 11575, "note": "MNBDO为机动海军基地防御组织/部队，refs为uk_inf_dlc7，德俄一致，译名准确保留。"}
+{"n": 12520, "note": "MNBDO为机动海军基地防御组织/部队，refs为uk_inf_dlc7，德俄一致，译名准确保留。"}
+{"n": 13162, "note": "Cavalry Bde.为骑兵旅，refs为us_inf_dlc7，德俄保留原文，译名准确保留。"}
+{"n": 13562, "note": "Cavalry Bde.为骑兵旅，refs为us_inf_dlc7，德俄保留原文，译名准确保留。"}
+{"n": 13673, "note": "Parachute Rgt为伞兵团，refs为us_ab_dlc10，德俄保留原文，译名准确保留。"}
+{"n": 13677, "note": "Parachute Rgt为伞兵团，refs为us_ab_dlc10，德俄保留原文，译名准确保留。"}
+{"n": 11624, "note": "T Bde德作PBrig俄作ТБр（坦克旅），refs为us_inf_42（tutorial.usc），旁证清晰保留。"}
+{"n": 12555, "note": "T Bde德作PBrig俄作ТБр（坦克旅），refs为us_inf_42（tutorial.usc），旁证清晰保留。"}
+{"n": 11627, "note": "US AD为美国装甲师，refs为us_arm_dlc8，德俄一致，译名准确保留。"}
+{"n": 12559, "note": "US AD为美国装甲师，refs为us_arm_dlc8，德俄一致，译名准确保留。"}
+{"n": 14804, "note": "AUS ID为澳大利亚步兵师，refs为aus_inf_41/dlc4，德俄一致，译名准确保留。"}
+{"n": 16291, "note": "澳军托布鲁克红线防区编号R76-Z101，refs为aus_inf_dlc7，德俄一致，编号完整保留。"}
+{"n": 16293, "note": "澳军托布鲁克红线防区编号S1-S15，refs为aus_inf_dlc7，德俄一致，编号完整保留。"}
+{"n": 16292, "note": "澳军托布鲁克红线防区编号S16-S29/4，refs为aus_inf_dlc7，德俄一致，编号完整保留。"}
+{"n": 16294, "note": "澳军托布鲁克红线防区编号S34/4-45，refs为aus_inf_dlc7，德俄一致，编号完整保留。"}
+{"n": 11362, "note": "AUS Bde为澳大利亚旅，refs含aus_inf_41与nz_inf_42，候选调整语序“澳大利亚第19旅”准确保留。"}
+{"n": 16549, "note": "TF为Task Force（特遣队），refs为bra_inf_44，德俄一致，译名准确保留。"}
+{"n": 12515, "note": "保加利亚语Konna Divizija为骑兵师，refs为bul_s_cav_dlc9，德俄一致，国别准确保留。"}
+{"n": 11447, "note": "CDN Armd Bde为加拿大装甲旅，refs为can_arm_43/dlc10，德俄一致，译名准确保留。"}
+{"n": 13909, "note": "CN AD为加拿大装甲师，德作CN AD俄作AD，refs为can_arm_dlc8，译名准确保留。"}
+{"n": 11452, "note": "CN ID为加拿大步兵师，refs为can_inf_dlc8，德俄一致，译名准确保留。"}
+{"n": 12534, "note": "Para Brigáda为伞兵旅，nations为cz、refs为cz_s_inf2_dlc9，译为捷克斯洛伐克准确保留。"}
+{"n": 12440, "note": "RTS为塞内加尔散兵团，k与俄均作RTS（德误作RTT），refs为ff_inf_dlc7，译名准确保留。"}
+{"n": 11439, "note": "RTT为突尼斯散兵/步兵团，德俄一致，refs为ff_inf_dlc7，译名与编制准确保留。"}
+{"n": 11460, "note": "DFL为Division française libre，refs为ff_inf_42/dlc8，德俄一致，译名准确保留。"}
+{"n": 13170, "note": "DIA为Division d'infanterie algérienne，refs为ff_inf_42/dlc8，德俄一致，译名准确保留。"}
+{"n": 14816, "note": "DIC为Division d'infanterie coloniale，refs为ff_inf_42，德俄一致，译名准确保留。"}
+{"n": 12461, "note": "DIM为Division d'infanterie marocaine，refs为ff_inf_42/dlc8，德俄一致，译名准确保留。"}
+{"n": 11472, "note": "DMI为Division motorisée d'infanterie，refs为ff_inf_42，德俄一致，译名准确保留。"}
+{"n": 13573, "note": "DMM为Division marocaine de montagne，refs为ff_mtn_43/dlc8，德俄一致，译名准确保留。"}
+{"n": 12264, "note": "DdM为法语Division de marche（行军师），refs为ff_mtn_43，德俄一致，暂留待统筹“步兵”。"}
+{"n": 11480, "note": "FFB为自由法国旅，refs为ff_inf_dlc6，德俄一致，语义清晰保留（可与n=12476语序统筹）。"}
+{"n": 12476, "note": "FFB为自由法国旅，refs为ff_inf_dlc6，德俄一致，未补国别，保留候选。"}
+{"n": 14514, "note": "DBIM为山地步兵半旅，refs为ff_mtn_dlc10，德俄一致，译名准确保留。"}
+{"n": 12583, "note": "DCEO为远东殖民师，refs为ff_inf_dlc10，德俄一致，国别编制准确保留。"}
+{"n": 13287, "note": "DIA为阿尔及利亚步兵师，refs为ff_inf_dlc10，德俄一致，与n=13170语序略异暂留。"}
+{"n": 14886, "note": "DIC为殖民地步兵师，refs为ff_inf_dlc10，德俄一致，国别编制准确保留。"}
+{"n": 12585, "note": "DIM为摩洛哥步兵师，refs为ff_inf_dlc10，德俄一致，与n=12461统一保留。"}
+{"n": 13657, "note": "DMM为摩洛哥山地师，refs为ff_mtn_dlc10，德俄一致，与n=13573统一保留。"}
+{"n": 12587, "note": "法语Division Blindée为装甲师，refs为ff_arm_dlc10，德俄一致，国别准确保留。"}
+{"n": 13659, "note": "en作GMT疑似GTM（摩洛哥塔博尔群）字母倒置，refs为ff_mtn_dlc10，译名准确保留并备查。"}
+{"n": 11069, "note": "RTS为塞内加尔散兵团，refs为ff_inf_dlc7，德俄一致，与n=12440统一保留。"}
+{"n": 13662, "note": "RZ为Régiment de zouaves（朱阿夫团），refs为ff_mtn_dlc10，德俄一致，译名准确保留。"}
+{"n": 11668, "note": "GTM为Groupement de tabors marocains，refs为ff_mtn_dlc10，德俄一致，译名准确保留。"}
+{"n": 11672, "note": "BFL为自由法国旅，refs为ff_inf_dlc10，德俄一致，译名准确保留。"}
+{"n": 11673, "note": "DFL为自由法国师，refs为ff_inf_dlc10，德俄一致，与n=11460统一保留。"}
+{"n": 11654, "note": "DB为法语Division blindée（装甲师），refs为ff_arm_dlc10，德俄一致，国别准确保留。"}
+{"n": 11655, "note": "DCEO为远东殖民师，refs为ff_inf_dlc10，德俄一致，与n=12583统一保留。"}
+{"n": 12511, "note": "芬兰语Jääkäriprikaati为猎兵旅，refs为fin_jag_mot_dlc8，德俄一致，译名准确保留。"}
+{"n": 15816, "note": "芬兰语JR为Jalkaväkirykmentti（步兵团），候选作“猎兵团”与芬兰步兵习惯略异，标存疑待核。","state":"存疑"}
+{"n": 16579, "note": "芬兰语Täyd.P为Täydennyspataljoona（补充营），refs为fin_inf_dlc8，德俄一致，译名准确保留。"}
+{"n": 11945, "note": "DBAF为法语高山要塞半旅，refs为fr_inf_40，德俄一致，译名准确保留。"}
+{"n": 11465, "note": "DIM为摩洛哥步兵师，refs为fr_na_40，德俄一致，译名准确保留。"}
+{"n": 13917, "note": "法语Demi-Brig.为半旅，refs为fr_alp_40，未擅补高山/山地，准确保留。"}
+{"n": 11775, "note": "V.Gr.为德语Volksgrenadier（人民掷弹兵），refs为ger_inf2_dlc9，德俄一致，译名准确保留。"}
+{"n": 13483, "note": "z.b.V.为德语特遣/特别用途，refs为ger_bod_44，德俄一致，译名准确保留。"}
+{"n": 11211, "note": "Rst为德语Reste（残部），Armee为集团军，refs为ger_inf2_dlc9，德俄一致保留。"}
+{"n": 11291, "note": "Art. Div.为炮兵师，refs为ger_winf2_dlc9，德俄一致，译名准确保留。"}
+{"n": 12480, "note": "FPzD为Fallschirm-Panzer-Division，HG为赫尔曼·戈林，refs为ger_pz_dlc10，准确保留。"}
+{"n": 11483, "note": "Festungs-Rgt.为要塞团，refs为ger_inf3_dlc9，德俄一致，译名准确保留。"}
+{"n": 14825, "note": "Fjg为Fallschirmjäger，refs为ger_fsjg_dlc9，指向第9伞兵师，德俄一致保留。"}
+{"n": 12482, "note": "Fjg (KG)为第2伞兵师战斗群，refs为ger_fsjg_dlc9，德俄一致，译名准确保留。"}
+{"n": 11488, "note": "Fjg. Rgt.为空降猎兵团，refs为ger_wfsjg_dlc9；候选修正zh误译“要塞团”，准确保留。"}
+{"n": 11498, "text": "第1山地师", "note": "严重误译修正：refs为ger_geb_dlc8（德军第1山地师），俄误作1-я ГД致使原候选误译“近卫第1师”。"}
+{"n": 14726, "note": "Gr.Reg.为掷弹兵团，refs为ger_bod_44，德俄一致，译名准确保留。"}
+{"n": 12718, "note": "ID为步兵师，Jütland即丹麦日德兰半岛，refs为ger_inf_42，德俄一致保留。"}
+{"n": 12733, "note": "ID为步兵师，Seeland即西兰岛，refs为ger_inf_42，德俄一致保留。"}
+{"n": 14734, "note": "LL为Luftlande（空降），refs为ger_inf_42，德俄一致，译名准确保留。"}
+{"n": 13691, "note": "det.为detachment（分队），refs为ger_inf_41/winf_dlc3，德俄一致保留。"}
+{"n": 14019, "note": "mot为摩托化，俄作мот.，refs为ger_mot_dlc4，括号格式准确保留。"}
+{"n": 14761, "note": "weakened德作geschwächt（已削弱），refs为ger_inf_dlc4，俄简作94-я СД，准确保留。"}
+{"n": 11924, "note": "ID Luftlande为空降步兵师，refs为ger_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 11560, "note": "Kosaken Div.为哥萨克师，refs为ger_cav_dlc9（骑兵），德俄一致，译名准确保留。"}
+{"n": 14717, "note": "L. Afr. Div.为轻型非洲师，refs为ger_pzgr_42，德俄一致，保留候选（可与n=14716统筹）。"}
+{"n": 14716, "note": "LAD为轻型/轻装非洲师，refs为ger_mot_dlc6，德俄一致，保留候选（可与n=14717统筹）。"}
+{"n": 11927, "note": "LLD为Luftlande-Division（空降师），refs为ger_lft_40，德俄一致，国别准确保留。"}
+{"n": 11749, "note": "LwF为Luftwaffen-Feld-Division（空军野战师），refs为ger_lwf_42，德俄一致保留。"}
+{"n": 11380, "note": "LwSD为Luftwaffen-Sturm-Division（空军风暴师），refs为ger_lwf_42，德俄一致保留。"}
+{"n": 16782, "note": "Panzer-Division为装甲师，关联n=10508“第10装甲师”，refs为ger_pz_42，译名统一保留。"}
+{"n": 11229, "note": "PzC (KG)为装甲军团战斗群，refs为ger_pz_dlc8，德俄一致，暂留待核PzC与PzG。"}
+{"n": 13973, "note": "Ma.为Masse/Main（主力），德作Ma，refs为ger_pz_dlc8，译名准确保留。"}
+{"n": 11233, "note": "PzG (KG)为装甲集群战斗群，refs为ger_pz_dlc8，德俄一致，与n=11229对应保留。"}
+{"n": 11050, "note": "PzGr Reg.为装甲掷弹兵团，refs为ger_pzgr_42，德俄一致，译名准确保留。"}
+{"n": 14339, "note": "PzGr-Reg.为装甲掷弹兵团，refs为ger_pzgr_dlc9，德俄一致，译名准确保留。"}
+{"n": 11158, "note": "Ma.为主力，PzGrD为装甲掷弹兵师，refs为ger_pzgr_dlc8，德俄一致保留。"}
+{"n": 11598, "note": "PzVern-Br.为Panzervernichtungs-Brigade（坦克歼击/反坦克旅），refs为ger_pzgr_dlc10，准确保留。"}
+{"n": 11599, "note": "PzVern-Brigade为坦克歼击旅，refs为ger_inf3_dlc9，与n=11598完全一致保留。"}
+{"n": 11953, "note": "Res. PzD为预备役装甲师，refs为ger_pz_42，德俄一致，译名准确保留。"}
+{"n": 11008, "note": "Res.Geb为后备山地师，refs为ger_geb_42，德俄一致，译名准确保留。"}
+{"n": 13254, "note": "Rgt. Brandenburg为勃兰登堡团，refs为ger_inf_42，德俄一致，译名准确保留。"}
+{"n": 11261, "note": "Sich. Reg为Sicherungs-Regiment（警备团），refs为ger_sich_dlc9，德俄一致保留。"}
+{"n": 13641, "note": "Sich. Rgt.为警备团，refs为ger_sich_dlc8，德俄一致，译名准确保留。"}
+{"n": 14404, "note": "德军第78风暴师，refs为ger_inf_dlc8/dlc9，德俄一致，译名准确保留。"}
+{"n": 14405, "note": "Rst为残部，第78风暴师残部，refs为ger_inf2_dlc9，德俄一致保留。"}
+{"n": 11635, "state": "存疑", "note": "en/德/俄均作1. US CD（美国骑兵师），但nations为ger、refs为ger_cav_39教学关，请核查归属错配。"}
+{"n": 13849, "state": "存疑", "note": "en/德/俄均作56. US Cav Bde（美国骑兵旅），但nations为ger、refs为ger_cav_39教学关，请核查归属。"}
+{"n": 12649, "note": "WGD der SS为武装党卫军掷弹兵师，refs为ger_inf_42，德俄一致，译名准确保留。"}
+{"n": 14978, "note": "Brig.为旅，编号1005，refs为ger_inf_42，德俄一致，译名准确保留。"}
+{"n": 15153, "note": "z.b.V.为特遣，第606特遣师，refs为ger_wvg_dlc10，德俄一致，译名准确保留。"}
+{"n": 15388, "note": "Festungs-Brig.为要塞旅，refs为ger_bod_44，德俄一致，译名准确保留。"}
+{"n": 15400, "note": "Fj-Reg.为Fallschirmjäger-Regiment（空降猎兵团），refs为ger_fsjg_42，德俄一致保留。"}
+{"n": 15398, "note": "FjR-Reg. 1+3，refs为ger_fsjg_41/wfsjg_dlc3；候选已修正zh误写“第11”，准确保留。"}
+{"n": 15419, "note": "Flak-Reg.为高射炮团，refs为ger_lwf_42，德俄一致，译名准确保留。"}
+{"n": 15363, "note": "Füs. Rgt.为德语Füsilier-Regiment，沿用游戏常见译法“燧发枪团”，refs为ger_inf2_dlc9，保留。"}
+{"n": 15364, "note": "Füsilier-Reg.为德语燧发枪团，refs为ger_wvg_dlc10，与n=15363术语一致保留。"}
+{"n": 15466, "note": "Georg. Inf-Btl.为格鲁吉亚步兵营，refs为ger_bod_44，德俄一致，语义准确保留。"}
+{"n": 15494, "note": "Gr. Brig. (mot.)为摩托化掷弹兵旅，refs为ger_mot_dlc9，德俄一致，译名准确保留。"}
+{"n": 15606, "note": "Gren. Brig. (mot.)为摩托化掷弹兵旅，refs为ger_mot_dlc9，与n=15494统一保留。"}
+{"n": 15735, "note": "IR为Infantry/Infanterie-Regiment，refs为ger_mot_dlc6，德俄一致，译名准确保留。"}
+{"n": 15773, "note": "IR. (KG)为步兵团战斗群，refs为ger_inf_dlc4，德俄一致，译名准确保留。"}
+{"n": 15822, "state": "存疑", "note": "同试点n=10500，原文Jg. 10 (KG)无师级标记且建制存疑，候选补成“猎兵师”缺乏依据，请核原始档案。"}
+{"n": 15847, "note": "KG为Kampfgruppe（战斗群），refs为ger_pz_dlc9，德俄一致，人名与师号准确保留。"}
+{"n": 16006, "note": "Lehr Br.为教导旅，refs为ger_lehr_41/pzgr_dlc3，德俄一致，译名准确保留。"}
+{"n": 16007, "note": "Lehr-Regiment (mot.)为摩托化教导团，refs为ger_wmot_dlc5，德俄一致，译名准确保留。"}
+{"n": 16080, "note": "Ost reg.为东方/东部团，德作Ost-Reg.，refs为ger_bod_44，语义准确保留。"}
+{"n": 16087, "note": "Abt.为Abteilung（营），refs为ger_pz_dlc7；候选修正zh“坦克部”为“坦克营”，准确保留。"}
+{"n": 16196, "note": "Pz-Aufklärungs-Abt.为装甲侦察营，refs为ger_mot_dlc6，德俄一致，译名准确保留。"}
+{"n": 16199, "note": "Pz-Br.为装甲旅，refs为ger_pz_dlc9，德俄一致，译名准确保留。"}
+{"n": 16193, "note": "Pz. Jgd. Br.为Panzerjagd-Brigade（坦克歼击旅），refs为ger_pzgr_dlc9，德俄一致保留。"}
+{"n": 16187, "note": "Pz.R.为装甲团，refs为ger_pz_dlc8，德俄一致，译名准确保留。"}
+{"n": 16188, "note": "Pz.Rgt.为装甲团，refs为ger_pz_dlc9，德俄一致，译名准确保留。"}
+{"n": 16135, "note": "PzAbt为坦克营，refs为ger_pz_42；候选已修正zh误译“突进师”，准确保留。"}
+{"n": 16136, "note": "FH为Feldherrnhalle（统帅堂），PzBr为装甲旅，refs为ger_pz_dlc10，德俄一致保留。"}
+{"n": 16168, "note": "PzGr.-Br.为装甲掷弹兵旅，refs为ger_pzgr_dlc9，德俄一致，译名准确保留。"}
+{"n": 16200, "note": "Pzgr Reg为装甲掷弹兵团，refs为ger_mot_dlc6，德俄一致，译名准确保留。"}
+{"n": 16201, "note": "Pzgr-Brig.为装甲掷弹兵旅，refs为ger_mot_dlc6；候选已补正zh漏“掷弹兵”，保留。"}
+{"n": 16276, "note": "Radf.Sich.Rgt.为Radfahr-Sicherungs-Regiment（自行车警备团），refs为ger_sich_dlc9，保留。"}
+{"n": 16321, "note": "德语Regimentsgruppe为团级集群，refs为ger_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 16337, "note": "Rgt.为团，Brandenburg为勃兰登堡，refs为ger_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 16336, "note": "Rgt. (mot.)为摩托化团，refs为ger_wmot_dlc9，德俄一致，译名准确保留。"}
+{"n": 16452, "note": "SS-FsJg Bat.为党卫军空降猎兵营，refs为ger_fsjg_dlc9，德俄一致，译名准确保留。"}
+{"n": 16490, "note": "Sich.Abt.为Sicherungs-Abteilung（警备营），refs为ger_inf_42；候选修正zh误译“突进师”保留。"}
+{"n": 16535, "note": "Sturm-Rgt. Pz. AOK 1为第1装甲集团军风暴团，refs为ger_mot_dlc9，德俄一致保留。"}
+{"n": 16581, "note": "Tartaren btl.为塔塔尔/鞑靼营，refs为ger_bod_44，德俄一致，译名清晰保留。"}
+{"n": 16777, "note": "zbV德作z.b.V.（特遣队），refs为ger_grz_39，语义准确保留。"}
+{"n": 11489, "note": "Free Greek Bde.为自由希腊旅，refs为gr_inf_free_dlc7，德俄一致，译名准确保留。"}
+{"n": 12490, "note": "GRE Rgt.为希腊团，refs为gr_inf_40，德俄一致，译名准确保留。"}
+{"n": 11517, "note": "Greek Bde.德作Griechische Brigade，refs为gr_inf_free_dlc6，译名准确保留。"}
+{"n": 12253, "note": "匈牙利语Könnyűhadosztály为轻装师（沿用轻装步兵师），refs为hun_inf_dlc9，与n=12270一致保留。"}
+{"n": 11453, "note": "德作Kavallerie俄作Кав.，refs为hun_cav_41/dlc3；候选修正zh误译“装甲”为“骑兵”保留。"}
+{"n": 11543, "note": "匈牙利语Hadtest为军，refs为hun_inf2_dlc9/balaton，德俄一致，国别准确保留。"}
+{"n": 14135, "note": "匈牙利语Határvadász为边防/国境猎兵，refs为hun_mtn_dlc9，德俄一致，暂留待统筹。"}
+{"n": 12270, "note": "匈牙利语Könnyűhadosztály为轻装师，refs为hun_inf_dlc9，与n=12253统一保留。"}
+{"n": 11566, "note": "匈牙利语Lovassági H为骑兵师，refs为hun_mot_dlc9，德俄一致，国别准确保留。"}
+{"n": 11567, "note": "Ma为主力，匈牙利第1骑兵师主力，refs为hun_mot_dlc9，德俄一致保留。"}
+{"n": 11568, "note": "Rst为残部，匈牙利第1骑兵师残部，refs为hun_mot_dlc9，德俄一致保留。"}
+{"n": 11319, "note": "Res ID为预备役步兵师，refs为hun_inf_44，德俄一致，译名准确保留。"}
+{"n": 12012, "note": "匈牙利语Tartalék H (Rst)为后备师残部，refs为hun_inf2_dlc9，德俄一致保留。"}
+{"n": 13427, "note": "Indian Abn为印度空降师，refs为ind_inf_42，德俄一致，国别准确保留。"}
+{"n": 13950, "note": "Indian Brigade为印度旅，refs为ind_inf_dlc6，未擅补步兵，准确保留。"}
+{"n": 13607, "note": "Indian Div.为印度师，refs为ind_inf_div_dlc6，德俄一致，译名准确保留。"}
+{"n": 13213, "note": "Indian Mot. Bde.为印度摩托化旅，refs为ind_mot_dlc6/dlc7，德俄一致保留。"}
+{"n": 11078, "note": "Indian Mot. Bde.为印度摩托化旅，refs为ind_mot_dlc7，德俄一致保留。"}
+{"n": 13214, "note": "Indian Motor Bde.为印度摩托化旅，refs为ind_mot_dlc7，与n=13213语序略异暂留。"}
+{"n": 13111, "note": "意语Btg cos.（costiero）为海岸营，refs为ita_inf_dlc6，德俄一致，复数番号准确保留。"}
+{"n": 13156, "note": "Batt. San Marco为圣马可营，refs为ita_ab_dlc7，德俄一致，译名准确保留。"}
+{"n": 14728, "note": "意语Btg cos.为海岸营，refs为ita_inf_dlc6，德俄一致，译名准确保留。"}
+{"n": 13906, "note": "CC.NN. Legion为黑衫军团，refs为ita_ccnn_dlc6，德俄一致，人名音译准确保留。"}
+{"n": 13563, "note": "DA为意语阿尔卑斯/山地师，refs为ita_alp_39/dlc4/dlc5，库内斯沿用常见译法保留。"}
+{"n": 13163, "note": "DA为意语山地师，refs为ita_alp_39/dlc4/dlc5/dlc6，德俄一致，“朱莉亚”准确保留。"}
+{"n": 13910, "note": "DA为意语山地师，refs为ita_alp_39，德俄一致，普斯泰里亚译名准确保留。"}
+{"n": 12451, "note": "DA为意语山地师，refs为ita_alp_39/dlc4/dlc5，特伦特（亦作特伦蒂纳）沿用保留。"}
+{"n": 13164, "text": "第3“奥斯塔公爵”快速师", "note": "严重误译修正：refs为ita_cav_41/dlc3/4/5，DC实为Divisione celere（快速师），非装甲师。"}
+{"n": 11457, "note": "EdS为Eugenio di Savoia，refs为ita_cav_39，DC为快速师（骑兵师），译名准确暂留。"}
+{"n": 11458, "note": "refs为ita_col_dlc6，DC在此为Divisione coloniale（殖民地师），厄立特里亚译名准确保留。"}
+{"n": 13165, "text": "第3“PADA”快速师", "note": "误译修正：refs为ita_cav_39，DC实为Divisione celere（快速师）非装甲师；保留PADA缩写不擅补。"}
+{"n": 14092, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，卡坦扎罗译名准确保留。"}
+{"n": 14107, "note": "DF为意语步兵师，Gr. di Savoia为萨伏伊掷弹兵，refs为ita_inf_dlc6，德俄一致保留。"}
+{"n": 14053, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，马尔马里卡译名准确保留。"}
+{"n": 14035, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，苏尔特译名准确保留。"}
+{"n": 12814, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，阿奎译名准确保留。"}
+{"n": 12322, "note": "DF为意语步兵师，refs为ita_inf_42，德俄一致，奥斯塔译名准确保留。"}
+{"n": 13743, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，阿雷佐译名准确保留。"}
+{"n": 13491, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，巴里译名准确保留。"}
+{"n": 11023, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，贝加莫译名准确保留。"}
+{"n": 11914, "note": "DF为意语步兵师，C.d. Alpi为阿尔卑斯猎兵，refs为ita_inf_39，沿用缩写暂留待统筹。"}
+{"n": 13891, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，卡利亚里译名准确保留。"}
+{"n": 13840, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，卡萨莱译名准确保留。"}
+{"n": 14076, "note": "DF为意语步兵师，Cirene即昔兰尼，refs为ita_semi_dlc6，德俄一致保留。"}
+{"n": 13912, "note": "DF为意语步兵师，refs为ita_inf_dlc4/dlc5，德俄一致，科塞里亚译名准确保留。"}
+{"n": 14182, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，库内奥译名准确保留。"}
+{"n": 11979, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，费拉拉译名准确保留。"}
+{"n": 13348, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，佛罗伦斯（常用佛罗伦萨）暂留。"}
+{"n": 12962, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，弗利译名准确保留。"}
+{"n": 11734, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，弗留利译名准确保留。"}
+{"n": 13566, "note": "DF为意语步兵师，refs为ita_inf_42，德俄一致，里窝那译名准确保留。"}
+{"n": 13857, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，伦巴蒂（亦作伦巴第）暂留。"}
+{"n": 14435, "note": "DF为意语步兵师，Lupi di Toscana即托斯卡纳狼群，refs为ita_inf_39，准确保留。"}
+{"n": 12746, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，马尔什（亦作马尔凯）暂留。"}
+{"n": 13023, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，莫德纳译名准确保留。"}
+{"n": 13781, "note": "DF为意语步兵师，refs为ita_inf_42，德俄一致，那不勒斯译名准确保留。"}
+{"n": 13534, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，帕尔马译名准确保留。"}
+{"n": 14815, "note": "DF为意语步兵师，refs为ita_inf_41/dlc3，德俄一致，帕苏比奥译名准确保留。"}
+{"n": 12401, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，皮埃蒙特译名准确保留。"}
+{"n": 12055, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，皮内罗洛译名准确保留。"}
+{"n": 11132, "note": "DF为意语步兵师，refs为ita_inf_42，德俄一致，皮斯托亚译名准确保留。"}
+{"n": 13074, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，普列（亦作普利亚）暂留。"}
+{"n": 13167, "note": "DF为意语步兵师，refs为ita_inf_39/dlc4/dlc5，德俄一致，拉文纳译名准确保留。"}
+{"n": 10870, "note": "DF为意语步兵师，Re意为“国王”，保留原文缩写“RE”，refs为ita_inf_39，暂留待统筹。"}
+{"n": 14012, "text": "第60“塞卜拉泰”步兵师", "note": "术语统一：Sabratha（德俄误拼Sabrathe）规范译作“塞卜拉泰”，与n=14591/14601统一。"}
+{"n": 12457, "note": "DF为意语步兵师，refs为ita_inf_39/dlc4/dlc5，德俄一致，斯福热斯卡暂留。"}
+{"n": 13712, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，锡耶纳译名准确保留。"}
+{"n": 11462, "text": "第1“苏佩尔加”步兵师", "note": "格式统一：关联全称n=16784“第1“苏佩尔加”步兵师”，修正倒装并补齐引号。"}
+{"n": 13516, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，塔罗译名准确保留。"}
+{"n": 13725, "note": "DF为意语步兵师，refs为ita_inf_41/dlc3，德俄一致，都灵译名准确保留。"}
+{"n": 11365, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，威尼斯译名准确保留。"}
+{"n": 10997, "note": "DF为意语步兵师，refs为ita_inf_dlc4/dlc5，德俄一致，维琴察译名准确保留。"}
+{"n": 14818, "note": "DM为意语摩托化师，沿用试点“摩托化步兵师”，refs为ita_mot_dlc4/dlc5，德俄一致保留。"}
+{"n": 11134, "note": "DM为意语摩托化师，refs为ita_inf_42，德俄一致，“摩托化师”语义准确保留。"}
+{"n": 13727, "note": "DM为意语摩托化师，沿用试点“摩托化步兵师”，refs为ita_mot_dlc4/dlc5，德俄一致保留。"}
+{"n": 16784, "note": "全称Divisione fanteria 'Superga'，refs为ita_inf_42，德俄一致，作为短名锚点保留。"}
+{"n": 11552, "text": "意大利第1“苏佩尔加”步兵师", "note": "格式统一：关联全称n=16784，修正倒装语序并补齐引号，保留ITL国别标识。"}
+{"n": 14737, "note": "Rgt.为团，refs为ita_inf_42，德俄一致，未擅补兵种准确保留。"}
+{"n": 10906, "note": "德俄作Legione CC.NN.即黑衫军团，refs为ita_ccnn_dlc7，卡普阿纳译名准确保留。"}
+{"n": 13548, "note": "DA为意语山地师，refs为ita_alp_dlc6，德俄一致，与n=13563统一保留。"}
+{"n": 13898, "note": "DA为意语山地师，refs为ita_alp_dlc6，德俄一致，与n=13910统一保留。"}
+{"n": 12426, "note": "DA为意语山地师，refs为ita_alp_dlc6，德俄一致，与n=12451统一保留。"}
+{"n": 12427, "note": "DC eritrea德作DC Eritrea，refs为ita_col_dlc6，殖民地师准确保留。"}
+{"n": 12315, "note": "DF为意语步兵师，refs为ita_allied_dlc8，德俄一致，引号后置体例暂留。"}
+{"n": 12254, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，布雷西亚译名准确保留。"}
+{"n": 12671, "note": "DF为意语步兵师，refs为ita_allied_dlc8，德俄一致，引号后置体例暂留。"}
+{"n": 13402, "note": "DF为意语步兵师，refs为ita_allied_dlc8，德俄一致，克雷莫纳译名准确保留。"}
+{"n": 13778, "note": "DF为意语步兵师，refs为ita_allied_dlc8，德俄一致，那不勒斯译名准确保留。"}
+{"n": 10975, "note": "DF为意语步兵师，refs为ita_allied_dlc8，德俄一致，皮切诺译名准确保留。"}
+{"n": 12623, "note": "DF为意语步兵师，refs为ita_allied_dlc8；候选已修复zh错乱引号，塞巴达暂留。"}
+{"n": 12811, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=12814统一保留。"}
+{"n": 12134, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，博洛尼亚译名准确保留。"}
+{"n": 12255, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，与n=12254统一保留。"}
+{"n": 12672, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=12671译名一致保留。"}
+{"n": 13834, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=13840统一保留。"}
+{"n": 13403, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=13402译名一致保留。"}
+{"n": 13531, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=13534统一保留。"}
+{"n": 11209, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，帕维亚译名准确保留。"}
+{"n": 12624, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=12623译名一致保留。"}
+{"n": 13807, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，萨沃纳译名准确保留。"}
+{"n": 11404, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=16784/11462统一保留。"}
+{"n": 13513, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=13516统一保留。"}
+{"n": 11127, "note": "DM为意语摩托化师，refs为ita_mot_dlc6，德俄一致，与n=11134统一保留。"}
+{"n": 11265, "note": "DP为意语伞兵师，refs为ita_ab_dlc6，德俄一致，“弗格尔”（亦作福尔戈雷）暂留。"}
+{"n": 14636, "text": "第8“朱莉亚”山地团", "note": "译名统一：RA为意语山地团，refs为ita_alp_dlc7，统一“朱丽娅”→“朱莉亚”以对齐n=13163。"}
+{"n": 12184, "note": "RF为意语步兵团，refs为ita_inf_dlc7，德俄一致，莱切译名准确保留。"}
+{"n": 12674, "note": "Reg. carristi为意语坦克团，refs为ita_arm_dlc7，德俄一致，译名准确保留。"}
+{"n": 12525, "note": "NZD为新西兰师，refs跨nz_arm/inf多剧本，德俄一致，未擅补兵种保留。"}
+{"n": 11400, "note": "波兰语Korpus Pancerny为装甲军，refs为pol_s_tank_dlc9；依试点保留英中德俄共有尾空格备查。"}
+{"n": 11438, "note": "波兰语Brygada Spadochronowa为伞兵旅，refs为pol_inf_dlc10，德俄一致，译名准确保留。"}
+{"n": 11559, "note": "波兰语Korpus Pancerny为装甲军，refs为pol_s_tank_dlc10，德俄一致，与n=11400一致保留。"}
+{"n": 12528, "note": "PL ABr为波兰装甲旅，refs为pol_arm_dlc8，德俄一致，译名准确保留。"}
+{"n": 12530, "note": "PL Armd Bde为波兰装甲旅，refs为pol_arm_43，德俄一致，与n=12528一致保留。"}
+{"n": 13234, "note": "PL ID为波兰步兵师，refs为pol_inf_dlc8，德俄一致，喀尔巴阡译名准确保留。"}
+{"n": 13967, "note": "PL ID为波兰步兵师，refs为pol_inf_dlc8，德俄一致，克雷索瓦译名准确保留。"}
+{"n": 13235, "note": "PL ID为波兰步兵师，refs为pol_inf_43，德俄一致，与n=13234译名一致保留。"}
+{"n": 13968, "note": "refs为pol_inf_43，德俄作Kresowa；候选已修正zh误译“格但斯克”为“克雷索瓦”保留。"}
+{"n": 12536, "note": "Polish Bde德作Poln. Brigade，refs为pol_arm_43，未擅补装甲准确保留。"}
+{"n": 11676, "note": "Polish Para Bde.为波兰伞兵旅，refs为pol_inf_43，德俄一致，与n=11438一致保留。"}
+{"n": 15421, "note": "Fmr.德作Ehem.（原），俄作1-я польская армия，refs为pol_inf_43；候选修正“军团”为“集团军”保留。"}
+{"n": 14988, "note": "Brig. Cav.为骑兵旅，德作Kav.-Brig.，refs为rom_cav_41/dlc3，复数番号准确保留。"}
+{"n": 15021, "note": "罗语Brigadă Infanterie为步兵旅，refs为rom_inf_dlc9，德俄一致，国别准确保留。"}
+{"n": 15186, "note": "罗语Divizia Blindata为装甲师，refs跨rom_arm多剧本，德俄一致，国别准确保留。"}
+{"n": 15187, "note": "罗语Ca. Instructie为骑兵训练师，refs为rom_s_cav_dlc9，德俄一致，国别准确保留。"}
+{"n": 15238, "note": "罗语Cavalerie Mot.为摩托化骑兵师，refs为rom_s_mot_dlc9，德俄一致，国别准确保留。"}
+{"n": 15191, "note": "罗语Divizia Garda为护卫/近卫师，refs为rom_inf_41/dlc3/dlc9，德俄一致保留。"}
+{"n": 15190, "note": "罗语Divizia Gardă（带音符变体），refs为rom_s_inf_dlc9，与n=15191一致保留。"}
+{"n": 15192, "note": "罗语Divizia Graniceri为边境护卫师，refs为rom_inf_41/dlc3，德俄一致，国别准确保留。"}
+{"n": 15246, "note": "en/俄作Kavalerie疑似Cavalerie拼写笔误，德已修正，refs为rom_cav_dlc4，译名准确保留。"}
+{"n": 15219, "note": "VM为Vânători de Munte（山地猎兵/山地师），refs为rom_mtn_dlc8，德俄一致保留。"}
+{"n": 15195, "note": "罗语Ca. Instructie为骑兵训练师，refs为rom_s_cav_dlc9，与n=15187统一保留。"}
+{"n": 15242, "note": "罗语Cavalerie Mot.为摩托化骑兵师，refs为rom_s_mot_dlc9，与n=15238统一保留。"}
+{"n": 15286, "note": "Dt. Maritim为Detașamentul Maritim（海军分队），refs为rom_inf_41/dlc3，德俄一致保留。"}
+{"n": 16296, "note": "Reg.为团，refs为rom_inf_41/dlc3，德俄一致，未擅补兵种准确保留。"}
+{"n": 16325, "note": "罗语Care为坦克/装甲，refs为rom_s_arm_dlc9，德俄一致，译名准确保留。"}
+{"n": 13564, "text": "第4“蒙特罗萨”山地师", "note": "格式统一：refs为rsi_inf_43，关联n=16793且与n=13549一致，补齐引号对齐意大利师体例。"}
+{"n": 13168, "note": "DF为意语步兵师，refs为rsi_inf_43，德俄一致，圣马可译名准确保留。"}
+{"n": 16793, "note": "全称Divisione alpina \"Monterosa\"，refs为rsi_inf_43，德俄一致，作为长名锚点保留。"}
+{"n": 13549, "note": "DA为意语山地师，refs为rsi_alp_dlc10，德俄一致，与n=13564统一保留。"}
+{"n": 13145, "state": "存疑", "note": "en/德/俄均标DG，但史实RSI圣马可师为海军步兵师（refs为rsi_inf_dlc10），候选忠实史实，请核原表缩写。"}
+{"n": 14245, "note": "SA AD为南非装甲师，refs为sa_arm_dlc8，德俄一致，译名准确保留。"}
+{"n": 14246, "note": "SA Armd为南非装甲师，refs为sa_arm_43/dlc10，与n=14245一致保留。"}
+{"n": 12547, "note": "remnants德作Reste（残部），refs为sa_inf_dlc7，括号结构准确保留。"}
+{"n": 13148, "note": "Tank Bdes俄作ТБр德作Panzerbrigade，refs为sov_tank_41/dlc3，复数准确保留。"}
+{"n": 13529, "note": "Naval Bde德作Marinebrigade俄作морск. бргд.，refs为sov_nvl_dlc9，译名准确保留。"}
+{"n": 14322, "note": "Navy Bde.德作Marinebrig.俄作морск. бргд.，refs为sov_nvl_dlc3，译名准确保留。"}
+{"n": 14193, "note": "GAD俄作ГВДД（近卫空降师），refs为sov_ab_dlc8，德俄旁证清晰保留。"}
+{"n": 11518, "note": "俄作гренадерская бргд.德作Grenadierbrigade，refs为sov_winf_dlc3，译名准确保留。"}
+{"n": 13595, "note": "俄作ГКК德作Garde-Kavalleriekorps，refs为sov_gwcav_dlc9，军级语序准确保留。"}
+{"n": 11530, "note": "俄作укрепрайон（筑垒地域），德作Befestigter Raum，refs为sov_inf2_dlc9，准确保留。"}
+{"n": 14670, "note": "俄作стрелковая бргд.德作Schützenbrigade，refs为sov_ginf_dlc8，沿用“步兵旅”保留。"}
+{"n": 13944, "note": "俄作ГТБр德作Garde-Panzerbrigade，refs为sov_gtank_dlc8，近卫坦克旅准确保留。"}
+{"n": 14777, "note": "ITB为独立坦克营，refs为sov_tank_dlc9，德俄保留原文，编制准确保留。"}
+{"n": 11565, "note": "俄作стрелковая дивизия НО（人民民兵步兵师），refs为sov_mil_41/dlc3，译名准确保留。"}
+{"n": 14571, "note": "俄作бргд. МП（海军陆战旅），refs为sov_nvl_dlc4，译名准确保留。"}
+{"n": 13228, "note": "refs为sov_nvl_41/dlc3，德作Marine Reg.俄作полк МП；候选修正zh“海洋”为“海军”，暂留。"}
+{"n": 13231, "note": "德作Gebirgs-SK，refs为sov_mtn_dlc8；候选修正zh“装甲团”为“山地步兵军”准确保留。"}
+{"n": 13232, "note": "俄作СК (горн.)德作Gebirgsschützenkorps，refs为sov_mtn_dlc9，与n=13231统一保留。"}
+{"n": 14312, "note": "俄作бргд. НКВД德作NKWD-Brig.，refs为sov_winf_dlc3，译名准确保留。"}
+{"n": 14574, "note": "Naval Br德作Marine-Br，refs为sov_nvl_dlc8，译名准确保留。"}
+{"n": 10910, "note": "Naval Inf. Bat.德作Marineinfanteriebataillon，refs为sov_nvl_dlc8，译名准确保留。"}
+{"n": 13105, "note": "Naval Inf. Bat.德作Marineinfanteriebataillon，refs为sov_nvl_dlc8，译名准确保留。"}
+{"n": 14575, "note": "Naval Infantry Bde德作Marineinfanteriebrigade，refs为sov_nvl_dlc8，译名准确保留。"}
+{"n": 15288, "note": "East Bank Artillery 2，德作Ostufer俄作Левобережная（左岸/东岸），refs为sov_inf_dlc4，准确保留。"}
+{"n": 11525, "note": "俄作гвардейская бргд.德作Gardebrigade，refs跨sov与uk，译名准确保留。"}
+{"n": 15141, "note": "西语División Acorazada为装甲师，refs为spa_arm_dlc10，德俄一致，国别准确保留。"}
+{"n": 11737, "note": "Estn. SS为党卫军爱沙尼亚师，refs为ss_leg_dlc9，德俄一致，译名准确保留。"}
+{"n": 11554, "note": "KKD为Kosaken-Kavallerie-Division（哥萨克骑兵师），refs为ss_wcav_dlc8，准确保留。"}
+{"n": 11042, "note": "Lett. SS (Rst)为拉脱维亚师残部，refs为ss_leg_dlc9，德俄一致，译名准确保留。"}
+{"n": 12518, "note": "Lettische SS-Fw-Br.为拉脱维亚志愿旅，refs为ss_leg_dlc9，德俄一致保留。"}
+{"n": 12548, "note": "SS \"Das Reich\"为党卫军帝国师，refs为ss_pz_dlc8，未擅补装甲师准确保留。"}
+{"n": 14698, "note": "Florian Geyer为佛洛里安·盖耶，refs为ss_cav_dlc8，德俄一致，未擅补骑兵师保留。"}
+{"n": 11609, "note": "LSSAH为阿道夫·希特勒警卫旗队，refs为ss_pz_dlc8，德俄一致，未擅补装甲师保留。"}
+{"n": 13637, "note": "Polizei为警察师，refs为ss_pzgr_dlc8，德俄一致，未擅补兵种准确保留。"}
+{"n": 14500, "note": "Prinz Eugen为欧根亲王，refs为ss_geb_dlc8，德俄一致，未擅补山地师准确保留。"}
+{"n": 13256, "note": "Totenkopf为骷髅，refs为ss_pz_dlc8；候选修正zh重复“第3”，准确保留。"}
+{"n": 13979, "note": "Wiking为维京，refs为ss_pzgr_dlc8，德俄一致，未擅补兵种准确保留。"}
+{"n": 11608, "note": "SS Br为党卫军旅，refs为ss_inf_dlc8/mot_dlc8，德俄一致，译名准确保留。"}
+{"n": 12928, "note": "SS und Pol. GrD为党卫军警察掷弹兵师，refs为ss_pzgr_42，德俄一致保留。"}
+{"n": 12549, "note": "SS-Das Reich，refs为ss_pz_dlc9，与n=12550一致译为装甲师，保留。"}
+{"n": 12874, "text": "党卫军第34“LN”师", "note": "术语统一：依试点将“党卫队”改为“党卫军”；LN保留原文缩写不擅补，refs为ss_pzgr_42。"}
+{"n": 14699, "text": "党卫军第8“佛洛里安·盖耶”骑兵师", "note": "人名统一：refs为ss_cav_dlc9，将“弗洛里安·盖依”统一为与n=14698一致的“佛洛里安·盖耶”。"}
+{"n": 12691, "note": "SS-FrGren.为党卫军志愿掷弹兵师，refs为ss_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 12761, "note": "SS-Fwg-GrD为志愿掷弹兵师，refs为ss_winf_dlc10，德俄一致，译名准确保留。"}
+{"n": 12277, "note": "Fwg-PzGrD为志愿装甲掷弹兵师，L指兰格马克，refs为ss_wpzgr_dlc10，准确保留。"}
+{"n": 12006, "note": "Fwg-PzGrD为志愿装甲掷弹兵师，N指尼德兰，refs为ss_wmot_dlc10，准确保留。"}
+{"n": 12344, "note": "Fwg-PzGrD为志愿装甲掷弹兵师，W指瓦隆人，refs为ss_wpzgr_dlc10，准确保留。"}
+{"n": 10897, "text": "党卫军第13“弯刀”山地师", "note": "严重误译修正：13. SS-Geb 'H'的H指Handschar（弯刀），非霍亨斯陶芬（第9师），与n=10898统一。"}
+{"n": 14248, "text": "党卫军第6“北方”山地师", "note": "术语统一：依试点将“党卫队”统一改为“党卫军”，refs为ss_geb_42/dlc10，Nord准确。"}
+{"n": 14501, "text": "党卫军第7“欧根亲王”志愿山地师", "note": "术语统一：依试点将“党卫队”统一改为“党卫军”，PE为欧根亲王，refs为ss_geb_42。"}
+{"n": 12762, "note": "SS-GrD为党卫军掷弹兵师，refs为ss_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 11610, "note": "SS-Gren. Rgt.为党卫军掷弹兵团，refs为ss_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 10898, "note": "Handschar意为弯刀，refs为ss_geb_dlc9，德俄一致，译名准确保留。"}
+{"n": 14866, "note": "Hohenstaufen为霍亨斯陶芬，refs为ss_pz_dlc9，德俄一致，译名准确保留。"}
+{"n": 11323, "note": "Horst Wessel为霍斯特·维瑟尔，refs为ss_pzgr_dlc9，德俄一致，译名准确保留。"}
+{"n": 11611, "note": "SS-Inf-Brig. (mot.)为摩托化党卫军步兵旅，refs为ss_mot_41/wmot_dlc3，德俄一致保留。"}
+{"n": 11612, "note": "LSSAH为阿道夫·希特勒警卫旗队，refs为ss_pz_dlc9，与n=11614统一保留。"}
+{"n": 11935, "note": "M. Theresia指玛丽亚·特雷西亚，refs为ss_cav_dlc9，德俄一致，译名准确保留。"}
+{"n": 12925, "note": "SS-Pol为党卫军警察掷弹兵师，refs为ss_pzgr_dlc10，与n=12926统一保留。"}
+{"n": 13638, "note": "SS-Polizei为警察装甲掷弹兵师，refs为ss_inf/pzgr_dlc9，与n=13639统一保留。"}
+{"n": 13639, "note": "SS-Polizei PzGrD为警察装甲掷弹兵师，refs为ss_wpzgr_dlc10，德俄一致保留。"}
+{"n": 14502, "note": "Prinz Eugen为欧根亲王，refs为ss_geb_dlc9，与n=14501统一保留。"}
+{"n": 12550, "note": "DR为Das Reich（帝国），PzD为装甲师，refs为ss_pz_43/wpz_dlc10，德俄一致保留。"}
+{"n": 14868, "text": "党卫军第9“霍亨斯陶芬”装甲师", "note": "术语统一：依试点将“党卫队”统一改为“党卫军”，H为霍亨斯陶芬，refs为ss_pz_43/dlc10。"}
+{"n": 11614, "note": "PzD 'LSSAH'为警卫旗队装甲师，refs为ss_wpz_dlc10，与n=11612统一保留。"}
+{"n": 11236, "note": "GvB为Götz von Berlichingen，refs为ss_pzgr_42，译名“古兹·冯·伯利辛根”准确保留。"}
+{"n": 11235, "note": "SS-PzGrD为党卫军装甲掷弹兵师，refs为ss_wpzgr_dlc10，未擅补荣誉名准确保留。"}
+{"n": 13640, "text": "党卫军第4“警察”装甲掷弹兵师", "note": "术语统一：依试点改“党卫队”为“党卫军”，POL展开为“警察”以对齐n=13638/13639。"}
+{"n": 11171, "note": "RFSS为Reichsführer-SS（党卫军全国领袖），refs为ss_pzgr_dlc9，德俄一致保留。"}
+{"n": 13258, "note": "Totenkopf为骷髅，refs为ss_pz_dlc9，德俄一致，译名准确保留。"}
+{"n": 13981, "note": "Wiking为维京，refs为ss_pz_dlc9，德俄一致，译名准确保留。"}
+{"n": 11619, "text": "第1“党卫军全国领袖”突击旅", "note": "术语统一：依试点将“党卫队”改为“党卫军”，对齐n=11171，refs为ss_mot_dlc6。"}
+{"n": 12987, "note": "WGD-SS为武装掷弹兵师，refs为ss_leg_dlc10，德俄一致，译名准确保留。"}
+{"n": 12422, "note": "Ita. Nr.1为意大利第1，WGD-SS为武装掷弹兵师，refs为ss_wleg_dlc10，德俄一致保留。"}
+{"n": 12988, "note": "WGrD-SS为武装掷弹兵师，refs为ss_wleg_dlc10，与n=12987一致保留。"}
+{"n": 15135, "note": "z.b.V.为特遣，第610特遣师，refs为ss_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 15140, "note": "zbV.为特遣，第300特遣师，refs为ss_leg_dlc9，德俄一致，译名准确保留。"}
+{"n": 16412, "note": "Fr.-Gr.为志愿掷弹兵，refs为ss_inf_dlc9，与n=12691一致保留。"}
+{"n": 16378, "note": "SS Br.为党卫军旅，refs为ss_inf_dlc4，德俄一致，译名准确保留。"}
+{"n": 11592, "note": "斯洛伐克语Pešia divízia为步兵师，refs为svk_inf_dlc9，德俄一致，国别准确保留。"}
+{"n": 11621, "note": "Swiss ID德作Schweizer ID，refs为sws_inf_40，译名准确保留。"}
+{"n": 11406, "note": "BR Abn Bdes为英国空降旅复数，refs为uk_ab_42，德俄一致，编号准确保留。"}
+{"n": 11645, "note": "(Guards) Bde.德作Gardebrigade，refs为uk_inf_dlc6/dlc7，括号结构准确保留。"}
+{"n": 13091, "note": "(Irish) Infantry Bde.为（爱尔兰）步兵旅，refs为uk_mot_dlc6/dlc7，德俄一致保留。"}
+{"n": 11123, "note": "(London) Inf. Bde.为（伦敦）步兵旅，refs为uk_inf_dlc6，德俄一致保留。"}
+{"n": 14423, "note": "AD为装甲师，refs为uk_arm_div_late_dlc6，德俄一致，未补国别准确保留。"}
+{"n": 11417, "note": "Airlanding Bde.德作Luftlandebrigade，refs为uk_ab_dlc6，“机降旅”术语准确保留。"}
+{"n": 10934, "text": "第14机降旅", "note": "术语统一：Airlanding指滑翔机机降，refs为uk_ab_dlc10，统一“空降旅”→“机降旅”以对齐n=11417。"}
+{"n": 14425, "note": "Arm Bde为装甲旅，refs为uk_arm_42，德俄一致，译名准确保留。"}
+{"n": 16783, "note": "英军第1装甲师全称，关联n=11432，refs为uk_arm_42，德俄一致，准确保留。"}
+{"n": 16795, "note": "Desert Rats意为沙漠之鼠，关联n=14429，refs为uk_arm_42，德俄一致，准确保留。"}
+{"n": 11428, "note": "BR AB为英国空降师，Red Devils为红魔鬼，refs为uk_ab_dlc8，德俄一致保留。"}
+{"n": 14174, "note": "BR AD为英国装甲师，refs为uk_arm_dlc8，德俄一致，与n=16794一致保留。"}
+{"n": 14428, "note": "BR AD为英国装甲师，Desert Rats为沙漠之鼠，refs为uk_arm_dlc8，德俄一致保留。"}
+{"n": 14642, "note": "BR Arm Bde为英国装甲旅，refs为uk_arm_42，德俄一致，译名准确保留。"}
+{"n": 12053, "note": "Gds Bde为近卫旅，refs为uk_inf_42；候选已修正zh误译“步兵旅”，准确保留。"}
+{"n": 11434, "note": "BR Gds. Bde.为英国近卫旅，refs为uk_inf_42，德俄一致，与n=12053一致保留。"}
+{"n": 14033, "note": "BR Inf Bde为英国步兵旅，refs为uk_inf_dlc10，德俄一致，译名准确保留。"}
+{"n": 12439, "note": "BR Parachute Bde为英国伞兵旅，refs为uk_ab_dlc10，德俄一致，译名准确保留。"}
+{"n": 11130, "note": "Brigade Group为旅战斗群，refs为uk_inf_dlc7，与n=12961一致保留。"}
+{"n": 13556, "note": "REK Reg.为皇家东方肯特团（昵称Buffs），refs为uk_inf_dlc7，德俄一致，暂留。"}
+{"n": 11441, "note": "Btl. Cheshire Reg.为柴郡团第1营，refs为uk_inf_dlc7，德俄一致，体例暂留。"}
+{"n": 12441, "note": "refs为uk_inf_dlc7；候选已修正zh误译“旅”为“德文郡团第2营”，准确保留。"}
+{"n": 11442, "note": "Btl. Dorsetshire Reg.为多塞特郡团第1营，refs为uk_inf_dlc7，德俄一致保留。"}
+{"n": 11444, "note": "Btl. Hampshire Reg.为汉普郡团第1营，refs为uk_inf_dlc7，德俄一致保留。"}
+{"n": 14648, "note": "KO (Lancaster)指国王兰开斯特团，refs为uk_inf_dlc7，与n=14647区分保留。"}
+{"n": 14647, "note": "KORR为King's Own Royal Regiment（Lancaster），refs为uk_inf_dlc7，准确保留。"}
+{"n": 12443, "note": "Lancashire Fus.为兰开夏燧发枪团，refs为uk_inf_dlc7，德俄一致保留。"}
+{"n": 14649, "note": "refs为uk_inf_dlc7；候选已修正zh误译“旅”为“曼彻斯特团第8营”，准确保留。"}
+{"n": 14166, "note": "Queen's RWK为王后私人皇家西肯特团，refs为uk_inf_dlc7，德俄一致保留。"}
+{"n": 12444, "note": "Queens RWK为王后私人皇家西肯特团，refs为uk_inf_dlc7，与n=14166一致保留。"}
+{"n": 12445, "note": "Royal Irish Fus.为皇家爱尔兰燧发枪团，refs为uk_inf_dlc7，德俄一致保留。"}
+{"n": 11513, "text": "第1近卫旅", "note": "术语统一：Gds. Bde.为英军近卫旅，refs为uk_inf_39，将“禁卫”统一为“近卫”对齐n=11434/11645。"}
+{"n": 11684, "note": "Gds. Mot. Bde.为近卫摩托化旅，refs为uk_inf_42，德俄一致，译名准确保留。"}
+{"n": 12058, "note": "Gold Coast Bde.为黄金海岸旅，refs为uk_col_dlc6/dlc7，德俄一致保留。"}
+{"n": 11988, "note": "Hussars为轻骑兵/骠骑兵团，refs为uk_arm_dlc10，德俄一致，译名准确保留。"}
+{"n": 13716, "note": "ID 'Highland'为“高地”步兵师，refs为uk_inf_div_dlc6，德俄一致保留。"}
+{"n": 13615, "note": "Light Armd. Bde.为轻装甲旅，refs为uk_arm_dlc6，德俄一致，译名准确保留。"}
+{"n": 13616, "note": "Light Armoured Bde.为轻型装甲旅，refs为uk_arm_dlc7，与n=13615语义一致暂留。"}
+{"n": 14483, "note": "Mot. Bde.为摩托化旅，refs为uk_mot_dlc6，德俄一致，译名准确保留。"}
+{"n": 14484, "note": "Motor Bde.为摩托化旅，refs为uk_mot_dlc7，与n=14483一致保留。"}
+{"n": 11995, "note": "Nigerian Bde.为尼日利亚旅，refs为uk_cmot_dlc6/dlc7，德俄一致保留。"}
+{"n": 11591, "note": "Parachute Bde.德作Fallschirmbrigade，refs为uk_ab_dlc6/dlc7，译名准确保留。"}
+{"n": 14503, "note": "Support Bde.德作Unterstützungsbrigade（原串转义），refs为uk_mot_dlc6，译名准确保留。"}
+{"n": 11949, "note": "UK Bde为英国旅，refs为uk_inf_42，德俄一致，未擅补步兵准确保留。"}
+{"n": 12596, "note": "Independent Para Bde.为独立伞兵旅，refs为uk_ab_42，德俄一致保留。"}
+{"n": 12598, "note": "RTR为Royal Tank Regiment（皇家坦克团），refs为uk_arm_early_dlc7，准确保留。"}
+{"n": 16786, "note": "英军第1空降旅全称，关联n=11430，refs为uk_ab_42，德俄一致，准确保留。"}
+{"n": 11674, "note": "Commando Bde.为突击旅，refs为uk_ab_42，德俄一致，译名准确保留。"}
+{"n": 16794, "note": "英军第6装甲师全称，关联n=14176，refs为uk_arm_41，德俄一致，准确保留。"}
+{"n": 14714, "note": "指达勒姆轻步兵团第8营，en略去Infantry，refs为uk_inf_dlc7，达拉谟暂留备查。"}
+{"n": 11413, "text": "第1空降特遣队", "note": "严重误译修正：refs为us_abn_land_43（龙骑兵行动），ATF为Airborne Task Force，非澳大利亚。"}
+{"n": 14006, "note": "Armd Infantry Bn.为装甲步兵营，refs为us_inf_dlc10，德俄一致，译名准确保留。"}
+{"n": 12717, "note": "Glider Rgt为滑翔步兵团，refs为us_ab_dlc10，德俄一致，译名准确保留。"}
+{"n": 11548, "note": "ID 168. RCT即第1步兵师第168团战斗队，refs为us_inf_42，德俄一致保留。"}
+{"n": 14474, "note": "Infantry-Reg.德作Infanterieregiment，refs为us_inf_dlc6，译名准确保留。"}
+{"n": 13676, "note": "PRCT为伞兵团战斗队，refs为us_abn_land_43，德俄一致，译名准确保留。"}
+{"n": 12218, "note": "RCT为团战斗队，1. US ID为美国第1步兵师，refs为us_inf_42，逗号结构保留。"}
+{"n": 14559, "note": "US AB为美国空降师，refs为us_ab_dlc8，德俄一致，译名准确保留。"}
+{"n": 13674, "note": "US Abn Reg为美国空降团，refs为us_abn_land_43，德俄一致，译名准确保留。"}
+{"n": 16785, "note": "美军第1装甲师全称，关联n=11630，refs为us_arm_42，德俄一致，准确保留。"}
+{"n": 11637, "note": "Big Red One即“大红一师”，refs为us_inf_dlc8，德俄一致，译名准确保留。"}
+{"n": 12348, "note": "elms为elements（部分），refs为us_inf_dlc10，德俄一致，括号结构准确保留。"}
+{"n": 16792, "note": "美军第45步兵师全称，关联n=13448，refs为us_inf_42，德俄一致，准确保留。"}
+{"n": 11122, "note": "US RCT为美国团级作战队，refs为us_inf_42，德俄一致，与n=11548语义一致暂留。"}
+{"n": 12564, "note": "US Ranger Btl.为美国游骑兵营，refs为us_inf_42，德俄一致，译名准确保留。"}
+{"n": 16789, "note": "Hell on Wheels即“轮胎上的地狱”，关联n=12561，refs为us_arm_cc_42，准确保留。"}
+{"n": 16791, "note": "美军第3步兵师“马恩”全称，关联n=13270，refs为us_inf_42，德俄一致，准确保留。"}
+{"n": 13705, "note": "PRCT为伞兵团战斗队，refs为us_abn_land_43，与n=13676一致保留。"}
+{"n": 16005, "note": "Lead elms. 101 Abn即第101空降师先头部队，refs为us_ab_dlc10，德俄一致保留。"}
+{"n": 13630, "note": "RCA为Régiment de chasseurs d'Afrique（非洲猎骑兵/骑兵团），refs为vf_cav_dlc6，暂留。"}
+{"n": 13392, "note": "RIC为Régiment d'infanterie coloniale（殖民地步兵团），refs为vf_inf_dlc6，准确保留。"}
+{"n": 13632, "text": "第4朱阿夫兵和步兵混合团", "note": "术语统一：RMZT为Zouaves et Tirailleurs混合团，refs为vf_inf_dlc6，“佐阿夫”统一为“朱阿夫”对齐n=13662。"}
+{"n": 13634, "note": "RTT为突尼斯散兵/步兵团，refs为vf_inf_dlc6，与n=11439统一保留。"}
+{"n": 13642, "note": "Spahi Tun.为突尼斯斯帕希团，refs为vf_cav_dlc7，德俄一致，译名准确保留。"}
+{"n": 14700, "note": "SpahiAlg.为阿尔及利亚斯帕希团，refs为vf_cav_dlc7，德俄一致，译名准确保留。"}
+{"n": 14266, "note": "REI为Régiment étranger d'infanterie（外籍步兵团），refs为vf_inf_dlc6，准确保留。"}
+{"n": 12088, "note": "RIC为殖民地步兵团，refs为vf_inf_dlc6，与n=13392一致保留。"}
+{"n": 11731, "note": "南斯拉夫Bregalnička师，refs为yug_inf_41，德作Div. Bregalnička，音译暂留。"}
+{"n": 11454, "note": "南斯拉夫Cerska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13493, "note": "南斯拉夫Dinarska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13076, "note": "南斯拉夫Dravska（德拉瓦）师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13685, "note": "南斯拉夫Drinska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13183, "note": "南斯拉夫Dunavska（多瑙河）师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 10882, "note": "南斯拉夫Hercegovačka（黑塞哥维那）师，refs为yug_inf_41，德俄一致，准确保留。"}
+{"n": 11926, "note": "南斯拉夫Ibarska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13219, "text": "第3骑兵师", "note": "严重误译修正：refs为yug_cav_41，塞语Konica实为konjička（骑兵师），并非地名“柯尼卡”。"}
+{"n": 12686, "note": "南斯拉夫Kosovska（科索沃）师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 14681, "note": "南斯拉夫Krajinska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 12820, "note": "南斯拉夫Lička师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13472, "note": "南斯拉夫Moravska（摩拉维亚）师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13377, "note": "南斯拉夫Murska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 12637, "note": "南斯拉夫Osječka（奥西耶克）师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 14487, "note": "南斯拉夫Potiska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 12278, "note": "南斯拉夫Savska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13330, "note": "南斯拉夫Slavonska（斯拉沃尼亚）师，refs为yug_inf_41，德俄一致，准确保留。"}
+{"n": 13544, "note": "南斯拉夫Sremska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 14875, "note": "南斯拉夫Timočka师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 12877, "note": "南斯拉夫Toplička师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 12765, "note": "南斯拉夫Triglavski师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13425, "note": "南斯拉夫Unska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 12167, "note": "南斯拉夫Vardarska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 11243, "note": "南斯拉夫Vrbaska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 11066, "note": "南斯拉夫Zetska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13991, "note": "南斯拉夫Šumadijska师，refs为yug_inf_41，德俄一致，译名准确保留。"}
+{"n": 13218, "note": "Komp. I./FjR1为第1空降猎兵团1营3连，refs为ger_fsjg_40，德俄一致保留。"}
+{"n": 13612, "note": "Komp. I./FjR1为第1空降猎兵团1营4连，refs为ger_fsjg_40，德俄一致保留。"}
+{"n": 15385, "note": "Festung St-Nazaire为圣纳泽尔要塞，关联n=16801同名，refs为ger_wvg_dlc10，准确保留。"}
+{"n": 16801, "note": "圣纳泽尔要塞，关联n=15385同名，refs为ger_wvg_dlc10，德俄一致，准确保留。"}
+{"n": 15731, "note": "II/42 Inf Bat.为第42步兵团2营，refs为ger_winf_dlc3，德俄一致，准确保留。"}
+{"n": 15732, "note": "II/72 Inf Bat.为第72步兵团2营，refs为ger_winf_dlc3，德俄一致，准确保留。"}
+{"n": 15718, "note": "III/IR 440为第440步兵团3营，refs为ger_inf_dlc8，德俄一致，准确保留。"}
+{"n": 15719, "note": "III/IR 85为第85步兵团3营，refs为ger_inf_dlc8，德俄一致，准确保留。"}
+{"n": 16540, "note": "Superga简称，关联n=16805同名，refs为ita_inf_42，德俄一致，准确保留。"}
+{"n": 16805, "note": "Superga简称，关联n=16540同名，refs为ita_inf_42，德俄一致，准确保留。"}
+{"n": 16029, "note": "Mazagan Garrison德俄均作马扎甘/马萨干驻军，关联n=16802，refs为vf_inf_42，准确保留。"}
+{"n": 16802, "note": "Mazagan Garrison，关联n=16029同名，refs为vf_inf_42，德俄一致，准确保留。"}
+{"n": 15427, "note": "托布鲁克阿伦特堡要塞驻军，refs为aus_inf_dlc7，德俄保留原文，译名准确保留。"}
+{"n": 15428, "note": "托布鲁克皮拉斯特里诺堡驻军，refs为aus_inf_dlc7，德俄保留原文，译名准确保留。"}
+{"n": 15429, "note": "托布鲁克索拉罗堡驻军，refs为aus_inf_dlc7，德俄保留原文，译名准确保留。"}
+{"n": 15301, "note": "FEB为Força Expedicionária Brasileira（巴西远征军），refs为bra_inf_44，准确保留。"}
+{"n": 16803, "note": "引擎空串占位符NULL_STR，跨多国基础剧本引用，按控制符原样保留。"}
+{"n": 15033, "note": "保加利亚语Bronirana Brigada为装甲旅，refs为bul_s_arm_dlc9，德俄一致，准确保留。"}
+{"n": 16804, "note": "引擎空串占位符NULL_STR，跨多国基础剧本引用，按控制符原样保留。"}
+{"n": 14976, "note": "捷克/斯洛伐克游击队恰帕耶夫旅，refs为cz_s_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 14977, "note": "捷克/斯洛伐克游击队舒卡耶夫旅，refs为cz_s_inf_dlc9，德俄一致，译名准确保留。"}
+{"n": 16130, "note": "Posádka Trnava为特尔纳瓦驻军，refs为cz_s_inf_dlc9，德俄一致，准确保留。"}
+{"n": 16131, "note": "Posádka Žilina为日利纳驻军，refs为cz_s_inf_dlc9，德俄一致，准确保留。"}
+{"n": 16132, "note": "Prague Uprising德作Prager Aufstand，refs为cz_s_inf_dlc9，译名准确保留。"}
+{"n": 16035, "note": "爱沙尼亚语Metsavennad俄作Лесные братья（森林兄弟），refs为est_mil_41/dlc3，准确保留。"}
+{"n": 16070, "note": "爱沙尼亚语Omakaitse为自卫队组织，refs为est_mil_41/dlc3，德俄一致，准确保留。"}
+{"n": 16729, "note": "西语La Nueve即自由法国第2装甲师“第九连”，refs为ff_arm_dlc10，准确保留。"}
+{"n": 14935, "note": "BIMP为太平洋海军陆战步兵营，refs为ff_inf_dlc10，德俄一致，准确保留。"}
+{"n": 14999, "note": "Brig. F.L. d'Orient为自由法国东方旅，refs为ff_inf_dlc6，德俄一致，准确保留。"}
+{"n": 15024, "note": "法语Brigade De Dax为“达克斯”旅，refs为ff_inf_dlc10，德俄一致，准确保留。"}
+{"n": 15025, "note": "法语Brigade Pyrénées为“比利牛斯”旅，refs为ff_mtn_dlc10，德俄一致，准确保留。"}
+{"n": 15026, "note": "法语Brigade d'Oléron为“奥莱龙”旅，refs为ff_inf_dlc10，德俄一致，准确保留。"}
+{"n": 15093, "note": "DdM为行军师，Constantine为君士坦丁，refs为ff_inf_42，德俄一致保留。"}
+{"n": 15094, "note": "DdM为行军师，Alger为阿尔及尔，refs为ff_inf_42，德俄一致保留。"}
+{"n": 15095, "note": "DdM为行军师，Oran译瓦赫兰（亦作奥兰），refs为ff_inf_42，德俄一致保留。"}
+{"n": 15096, "note": "DdM为行军师，Maroc为摩洛哥，refs为ff_inf_42，德俄一致保留。"}
+{"n": 15313, "note": "FF Mot. Marine Btl.为自由法国摩托化海军陆战营，refs为ff_inf_dlc7，德俄一致保留。"}
+{"n": 15302, "note": "FFI为法国内地军，Amiens为亚眠，refs为ff_inf_dlc10，德俄一致保留。"}
+{"n": 15303, "note": "FFI为法国内地军，Châlons-sur-Marne译香槟沙隆，refs为ff_inf_dlc10，准确保留。"}
+{"n": 15304, "note": "FFI为法国内地军，Le Mans为勒芒，refs为ff_inf_dlc10，德俄一致保留。"}
+{"n": 15305, "note": "FFI为法国内地军，Lille为里尔，refs为ff_inf_dlc10，德俄一致保留。"}
+{"n": 15306, "note": "FFI为法国内地军，Paris为巴黎，refs为ff_inf_dlc10，德俄一致保留。"}
+{"n": 15307, "note": "FFI为法国内地军，Pau为波城，refs为ff_inf_dlc10，德俄一致保留。"}
+{"n": 15308, "note": "FFI为法国内地军，Rouen为鲁昂，refs为ff_inf_dlc10，德俄一致保留。"}
+{"n": 15309, "note": "FFI为法国内地军，Sud为南部，refs为ff_inf_dlc10，德俄一致保留。"}
+{"n": 15310, "note": "FFI为法国内地军，Tarbes为塔布，refs为ff_inf_dlc10，德俄一致保留。"}
+{"n": 15311, "note": "FFI为法国内地军，Toulouse为图卢兹，refs为ff_inf_dlc10，德俄一致保留。"}
+{"n": 15312, "note": "FFI为法国内地军，Troyes为特鲁瓦，refs为ff_inf_dlc10，德俄一致保留。"}
+{"n": 16086, "note": "芬兰语Panssaridivisioona为装甲师，refs为fin_arm_dlc8，德俄一致，译名准确保留。"}
+{"n": 16758, "note": "芬兰语ratsuväki prk.为骑兵旅，refs为fin_cav_41/dlc3，德俄一致，国别准确保留。"}
+{"n": 16741, "state": "存疑", "note": "en/德/俄均作无意义字符aaa，refs为fr_inf_40，疑似测试占位符，请核查是否废弃词条。"}
+{"n": 16728, "note": "Großdeutschland即“大德意志”，refs为ger_gd_dlc8，德俄一致，译名准确保留。"}
+{"n": 16731, "note": "Großdeutschland即“大德意志”，refs为ger_wmot_dlc5，未擅补师级准确保留。"}
+{"n": 16732, "note": "Großdeutschland Div.即“大德意志”师，refs为ger_gd_dlc10，与n=16728一致保留。"}
+{"n": 14919, "note": "Alarmeinh.为Alarm-Einheit（警报部队），Rostow为罗斯托夫，refs为ger_winf_dlc5，准确保留。"}
+{"n": 14963, "note": "Befh.d.Waff.SS为Befehlshaber der Waffen-SS（武装党卫军司令部），refs为ger_bod_44，保留。"}
+{"n": 15015, "note": "Brig. 'Baur'即鲍尔旅，refs为ger_inf_42，德俄一致，人名准确保留。"}
+{"n": 15016, "note": "Brig. 'Ramcke'即拉姆克旅，refs为ger_fsjg_dlc6，德俄一致，与n=15029一致保留。"}
+{"n": 15027, "note": "Brigade 'Eberhard'即埃伯哈德旅，refs为ger_inf_39，德俄一致，人名准确保留。"}
+{"n": 15028, "note": "Brigade 'Netze'即耐兹旅，refs为ger_inf_39，德俄一致，译名准确保留。"}
+{"n": 15029, "note": "Brigade 'Ramcke'即拉姆克旅，refs为ger_fsjg_dlc4，与n=15016一致保留。"}
+{"n": 15119, "note": "Div. 'Rässler'即拉斯勒师，refs为ger_bod_44，德俄一致，人名准确保留。"}
+{"n": 15120, "note": "Div. 'Walther'即瓦尔特师，refs为ger_inf_42，德俄一致，人名准确保留。"}
+{"n": 15115, "note": "Div. Lanz即兰茨师，refs为ger_geb_dlc4，德俄一致，人名准确保留。"}
+{"n": 15118, "note": "Div. Winkler即温克勒师，refs为ger_inf_dlc9，德俄一致，人名准确保留。"}
+{"n": 15121, "note": "Div. v.Broich即布罗伊希师，关联n=16799同名，refs为ger_inf_42，准确保留。"}
+{"n": 15122, "note": "Div. v.Manteuffel即冯·曼陀菲尔师，refs为ger_inf_42，德俄一致，准确保留。"}
