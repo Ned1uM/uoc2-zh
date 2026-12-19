@@ -2,7 +2,7 @@
   "stable": "v1.1.0",
   "candidate": "v1.4.0-rc.1",
   "build": 25892462,
-  "stage": "awaiting_game_test",
+  "stage": "planning",
   "stable_game_tested": true,
   "candidate_game_tested": false,
   "scope": "v1.4.0-scope.json",
@@ -19,6 +19,6 @@
     "既有排版反馈按台账暂缓",
     "安装和实机测试（用户暂缓）"
   ],
-  "next_action": "获准继续维护时先修复确认的问题，再按组复核剩余词条。日常只存分片，每新增 20 个百分点集中合并，按需交付。实机继续暂缓。",
+  "next_action": "首次集中合并完成，11,102/16,805 条复核或确认记录（66.06%），下一节点 14,463。后续按风险继续复核并累计分片；按需交付，实机暂缓。",
   "evidence": "v1.4.0-acceptance.md"
 }

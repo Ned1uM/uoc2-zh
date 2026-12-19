@@ -1,0 +1,113 @@
+{"n": 2781, "note": "实体类型 German Reserve Infantry（id_ger_res_dlc10_brief）对应“德国预备役步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ger_res_dlc10.yml 联查。 保留原语义和具体标识。"}
+{"n": 2806, "note": "实体类型 Spanish Motorized（id_spa_mot_dlc10_brief）对应“西班牙摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/spa_mot_dlc10.yml 联查。 保留原语义和具体标识。"}
+{"n": 2807, "note": "实体类型 Spanish Armored（id_spa_arm_dlc10_brief）对应“西班牙装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/spa_arm_dlc10.yml 联查。 保留原语义和具体标识。"}
+{"n": 2828, "note": "实体类型 Portuguese Infantry（id_por_inf_dlc10_brief）对应“葡萄牙步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/por_inf_dlc10.yml 联查。 保留原语义和具体标识。"}
+{"n": 2829, "note": "实体类型 Portuguese Cavalry（id_por_cav_dlc10_brief）对应“葡萄牙骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/por_cav_dlc10.yml 联查。 保留原语义和具体标识。"}
+{"n": 2874, "note": "实体类型 Romanian Motorized（id_rom_mot_dlc9_brief）对应“罗马尼亚摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/rom_mot_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 2919, "note": "实体类型 Bulgarian Tank（id_bul_s_arm_dlc9_brief）对应“保加利亚坦克”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/bul_s_arm_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 2920, "note": "实体类型 Bulgarian Tank（id_bul_s_arm_dlc9_full）对应“保加利亚坦克”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/bul_s_arm_dlc9.yml 联查。 与2919实际引用的同类型短名一致。"}
+{"n": 2936, "note": "实体类型 Czechoslovak Infantry（id_cz_s_inf_dlc9_brief）对应“捷克斯洛伐克步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/cz_s_inf2_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 2937, "note": "实体类型 Czechoslovak Motorized（id_cz_s_mot_dlc9_brief）对应“捷克斯洛伐克摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/cz_s_mot_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 2938, "note": "实体类型 Czechoslovak Tank（id_cz_s_arm_dlc9_brief）对应“捷克斯洛伐克坦克部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/cz_s_arm_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 2976, "note": "实体类型 Polish Tank（id_pol_s_tank_dlc9_brief）对应“波兰坦克”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/pol_s_tank_dlc10.yml 联查。 保留原语义和具体标识。"}
+{"n": 3062, "note": "实体类型 Naval Infantry（id_sov_spec_dlc8_brief）对应“海军步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/specialists/sov_spec_dlc8.yml 联查。 保留原语义和具体标识。"}
+{"n": 3063, "note": "实体类型 Naval Infantry（id_sov_spec_dlc8_full）对应“海军步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/specialists/sov_spec_dlc8.yml 联查。 保留原语义和具体标识。"}
+{"n": 3107, "note": "实体类型 Italian Motorised CCNN（id_ita_ccnn_mot_dlc7_brief）对应“意大利摩托化黑衫军”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ita_ccnn_mot_dlc7.yml 联查。 保留原语义和具体标识。"}
+{"n": 3146, "note": "实体类型 British Motorized（id_uk_mot_dlc6_brief）对应“英军摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/uk_mot_dlc6.yml 联查。 保留原语义和具体标识。"}
+{"n": 3147, "note": "实体类型 Motorized Colonial（id_uk_cmot_dlc6_brief）对应“摩托化殖民地部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/uk_cmot_dlc6.yml 联查。 保留原语义和具体标识。"}
+{"n": 3186, "note": "实体类型 Indian Motorized（id_ind_mot_dlc6_brief）对应“印度摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ind_mot_dlc6.yml 联查。 保留原语义和具体标识。"}
+{"n": 3193, "note": "实体类型 Corps Recon Group（id_gr_recon_dlc6_brief）对应“军属侦察队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/specialists/gr_recon_dlc6.yml 联查。 保留原语义和具体标识。"}
+{"n": 3194, "note": "实体类型 Corps Recon Group（id_gr_recon_dlc6_full）对应“军属侦察队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/specialists/gr_recon_dlc6.yml 联查。 保留原语义和具体标识。"}
+{"n": 3197, "note": "实体类型 South African Infantry（id_sa_inf_dlc6_brief）对应“南非步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sa_inf_div_dlc6.yml 联查。 保留原语义和具体标识。"}
+{"n": 3243, "note": "实体类型 Italian Colonial Cavalry（id_ita_col_cav_dlc6_brief）对应“意大利殖民地骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ita_col_cav_dlc6.yml 联查。 保留原语义和具体标识。"}
+{"n": 3245, "note": "实体类型 Italian Motorised（id_ita_mot_dlc6_brief）对应“意大利摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ita_mot_dlc6.yml 联查。 保留原语义和具体标识。"}
+{"n": 3252, "note": "实体类型 Italian Airborne（id_ita_ab_dlc6_brief）对应“意大利空降兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ita_ab_dlc6.yml 联查。 保留原语义和具体标识。"}
+{"n": 3288, "note": "实体类型 Vichy French Cavalry（id_vf_cav_dlc6_brief）对应“维希法国骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/vf_cav_dlc6.yml 联查。 保留原语义和具体标识。"}
+{"n": 3303, "note": "实体类型 Indian Armoured（id_ind_arm_dlc4_brief）对应“印度装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ind_arm_dlc4.yml 联查。 保留原语义和具体标识。"}
+{"n": 3383, "note": "实体类型 76mm divisional gun M1936（id_sov_towed_gun_dlc3_full）对应“M1936年式76毫米师属火炮”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/specialists/sov_towed_gun_dlc3.yml 联查。 保留原语义和具体标识。"}
+{"n": 3598, "note": "实体类型 Brazilian Infantry（id_bra_inf_44_brief）对应“巴西步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/bra_inf_44.yml 联查。 保留原语义和具体标识。"}
+{"n": 3600, "note": "实体类型 Canadian Armoured（id_can_arm_43_brief）对应“加拿大装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/can_arm_43.yml 联查。 保留原语义和具体标识。"}
+{"n": 3603, "note": "实体类型 Canadian Infantry（id_can_inf_40_brief）对应“加拿大步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/can_inf_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 3604, "note": "实体类型 Canadian Infantry（id_can_inf_43_brief）对应“加拿大步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/can_inf_43.yml 联查。 保留原语义和具体标识。"}
+{"n": 3610, "note": "实体类型 Croatian Infantry（id_cro_inf_44_brief）对应“克罗地亚步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/cro_inf_44.yml 联查。 保留原语义和具体标识。"}
+{"n": 3620, "note": "实体类型 Free French Armored（id_ff_arm_42_brief）对应“自由法国装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ff_arm_42.yml 联查。 保留原语义和具体标识。"}
+{"n": 3625, "note": "实体类型 Free French Infantry（id_ff_inf_42_brief）对应“自由法国步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ff_inf_42.yml 联查。 保留原语义和具体标识。"}
+{"n": 3741, "note": "实体类型 German Infantry（id_ger_inf_42_brief）对应“德国步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ger_inf_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 3744, "note": "实体类型 German Reserve Infantry（id_ger_inf2_dlc9_brief）对应“德国预备役步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ger_inf2_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 3746, "note": "实体类型 Estonian Militia（id_est_mil_41_brief）对应“爱沙尼亚民兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/est_mil_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 3755, "note": "实体类型 German Motorized（id_ger_mot_42_brief）对应“德国摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ger_mot_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 3843, "note": "实体类型 Hungarian Cavalry（id_hun_cav_39_brief）对应“匈牙利骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/hun_cav_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 3844, "note": "实体类型 Hungarian Motorized（id_hun_mot_39_brief）对应“匈牙利摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/hun_mot_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 3846, "note": "实体类型 Hungarian Infantry（id_hun_inf_44_brief）对应“匈牙利步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/hun_inf_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 3847, "note": "实体类型 Hungarian Reserve Infantry（id_hun_inf2_dlc9_brief）对应“匈牙利预备役步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/hun_inf2_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 3849, "note": "实体类型 Indian Infantry（id_ind_inf_42_brief）对应“印度步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ind_inf_42.yml 联查。 保留原语义和具体标识。"}
+{"n": 3851, "note": "实体类型 Italian Infantry（id_ita_allied_43_brief）对应“意大利步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ita_allied_43.yml 联查。 保留原语义和具体标识。"}
+{"n": 3852, "note": "实体类型 Italian Armored（id_ita_arm_42_brief）对应“意大利装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ita_arm_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 3857, "note": "实体类型 Italian Infantry（id_ita_inf_42_brief）对应“意大利步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ita_inf_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 3869, "note": "实体类型 New Zealand Armored（id_nz_arm_43_brief）对应“新西兰装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/nz_arm_43.yml 联查。 保留原语义和具体标识。"}
+{"n": 3870, "note": "实体类型 New Zealand Infantry（id_nz_inf_42_brief）对应“新西兰步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/nz_inf_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 3873, "note": "实体类型 Polish Armoured（id_pol_arm_43_brief）对应“波兰装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/pol_arm_43.yml 联查。 保留原语义和具体标识。"}
+{"n": 3874, "note": "实体类型 Polish Infantry（id_pol_inf_43_brief）对应“波兰步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/pol_inf_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 3892, "note": "实体类型 Romanian Infantry（id_rom_inf_41_brief）对应“罗马尼亚步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/rom_inf_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 3893, "note": "实体类型 Romanian Cavalry（id_rom_cav_41_brief）对应“罗马尼亚骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/rom_cav_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 3898, "note": "实体类型 Italian Infantry（id_rsi_inf_43_brief）对应“意大利步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/rsi_inf_43.yml 联查。 保留原语义和具体标识。"}
+{"n": 3899, "note": "实体类型 South African Armoured（id_sa_arm_43_brief）对应“南非装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sa_arm_43.yml 联查。 保留原语义和具体标识。"}
+{"n": 3909, "note": "实体类型 Soviet Cavalry（id_sov_cav_44_brief）对应“苏联骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sov_a_cav_dlc4.yml 联查。 保留原语义和具体标识。"}
+{"n": 3914, "note": "实体类型 Soviet Infantry（id_sov_inf_42_brief）对应“苏联步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sov_a_inf_dlc4.yml 联查。 保留原语义和具体标识。"}
+{"n": 3915, "note": "实体类型 Soviet Airborne（id_sov_ab_41_brief）对应“苏联空降兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sov_ab_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 3917, "note": "实体类型 Soviet Militia（id_sov_mil_41_brief）对应“苏联民兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sov_mil_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 3918, "note": "实体类型 Soviet Motorized（id_sov_mot_41_brief）对应“苏联摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sov_gwmot_dlc3.yml 联查。 保留原语义和具体标识。"}
+{"n": 3921, "note": "实体类型 Soviet Naval Infantry（id_sov_nvl_41_brief）对应“苏联海军步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sov_nvl2_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 3922, "note": "实体类型 Soviet Divisional Infantry（id_sov_inf2_dlc9_brief）对应“苏联师级步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sov_inf2_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 3925, "note": "实体类型 German Security Unit（id_sich_41_brief）对应“德国警卫队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ger_sich_41.yml 联查。 Security Unit 的 sich_41 类型为警备单位，与同一国别 Sicherungs-Division 的警备类一致，避免将之解释成警卫队。", "text": "德国警备部队"}
+{"n": 3926, "note": "实体类型 SS Cavalry（id_ss_cav_41_brief）对应“党卫军骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ss_cav_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 3927, "note": "实体类型 SS Infantry（id_ss_inf_41_brief）对应“党卫军步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ss_inf_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 3932, "note": "实体类型 Soviet Mechanized（id_sov_mech_44_brief）对应“苏联机械化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sov_a_mech_dlc7.yml 联查。 保留原语义和具体标识。"}
+{"n": 3935, "note": "实体类型 Soviet Tank（id_sov_tank_44_brief）对应“苏联坦克”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sov_a_tank_dlc7.yml 联查。 保留原语义和具体标识。"}
+{"n": 3940, "note": "实体类型 76mm gun M1942（id_sov_towed_at_42_brief）对应“M1942式76毫米野炮”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/specialists/sov_towed_at_42.yml 联查。 保留原语义和具体标识。"}
+{"n": 3941, "note": "实体类型 76mm gun M1942 (ZiS-3)（id_sov_towed_at_42_full）对应“M1942式“ZIS-3”76毫米野炮”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/specialists/sov_towed_at_42.yml 联查。 保留原语义和具体标识。"}
+{"n": 3976, "note": "实体类型 British Airborne（id_uk_ab_42_brief）对应“英国空降兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/uk_ab_42.yml 联查。 保留原语义和具体标识。"}
+{"n": 3979, "note": "实体类型 British Armoured（id_uk_arm_41_brief）对应“英国装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/uk_arm_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 3980, "note": "实体类型 British Armoured（id_uk_arm_42_brief）对应“英国装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/uk_arm_42.yml 联查。 保留原语义和具体标识。"}
+{"n": 4004, "note": "实体类型 Churchill Heavy Tank（id_uk_heavy_43_full）对应“丘吉尔重型坦克”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/specialists/uk_heavy_43.yml 联查。 保留原语义和具体标识。"}
+{"n": 4007, "note": "实体类型 British Infantry（id_uk_inf_42_brief）对应“英国步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/uk_inf_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 4018, "note": "实体类型 Daimler Armoured Car（id_uk_recon_42_full）对应“戴姆勒装甲车”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/specialists/uk_recon_42.yml 联查。 保留原语义和具体标识。"}
+{"n": 4027, "note": "实体类型 US Airborne（id_us_abn_land_43_brief）对应“美国空降兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/us_abn_land_43.yml 联查。 保留原语义和具体标识。"}
+{"n": 4028, "note": "实体类型 US Armored（id_us_arm_42_brief）对应“美国装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/us_arm_42.yml 联查。 保留原语义和具体标识。"}
+{"n": 4050, "note": "实体类型 US Infantry（id_us_inf_42_brief）对应“美国步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/us_inf2_43.yml 联查。 保留原语义和具体标识。"}
+{"n": 4073, "note": "实体类型 Vichy French Infantry（id_vf_inf_42_brief）对应“维希法国步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/vf_inf_42.yml 联查。 保留原语义和具体标识。"}
+{"n": 4090, "note": "实体类型 Australian Infantry（id_aus_inf_41_brief）对应“澳大利亚步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/aus_inf_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 4093, "note": "实体类型 Belgian Infantry（id_bel_inf_40_brief）对应“比利时步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/bel_inf_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4094, "note": "实体类型 Bulgarian Cavalry（id_bul_cav_41_brief）对应“保加利亚骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/bul_s_cav_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 4095, "note": "实体类型 Bulgarian Infantry（id_bul_inf_41_brief）对应“保加利亚步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/bul_s_inf_dlc9.yml 联查。 保留原语义和具体标识。"}
+{"n": 4096, "note": "实体类型 Finnish Infantry（id_fin_inf_41_brief）对应“芬兰步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/fin_inf_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 4097, "note": "实体类型 Finnish Cavalry（id_fin_cav_41_brief）对应“芬兰骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/fin_cav_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 4100, "note": "实体类型 French Armored（id_fr_arm_40_brief）对应“法国装甲部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/fr_arm_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4101, "note": "实体类型 French Cavalry（id_fr_cav_39_brief）对应“法国骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/fr_cav_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 4103, "note": "实体类型 French Armored (DLM)（id_fr_dlm_40_brief）对应“法国装甲部队（轻机械化师）”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/fr_dlm_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4105, "note": "实体类型 French Infantry（id_fr_inf_42_brief）对应“法国步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/fr_inf_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4106, "note": "实体类型 French Motorized（id_fr_mot_40_brief）对应“法国摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/fr_mot_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4107, "note": "实体类型 French North African Infantry（id_fr_na_40_brief）对应“法国北非步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/fr_na_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4108, "note": "实体类型 German Cavalry（id_ger_cav_39_brief）对应“德国骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ger_cav_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 4110, "note": "实体类型 Greek Cavalry（id_gr_cav_40_brief）对应“希腊骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/gr_cav_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4111, "note": "实体类型 Greek Infantry（id_gr_inf_40_brief）对应“希腊步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/gr_inf_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4112, "note": "实体类型 Greek Motorized（id_gr_mot_40_brief）对应“希腊摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/gr_mot_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4114, "note": "实体类型 Italian Cavalry（id_ita_cav_39_brief）对应“意大利骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ita_cav_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 4117, "note": "实体类型 Dutch Infantry（id_nl_inf_40_brief）对应“荷兰步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/nl_inf_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4118, "note": "实体类型 Dutch Motorized（id_nl_mot_40_brief）对应“荷兰摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/nl_mot_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4119, "note": "实体类型 Norwegian Infantry（id_nor_inf_40_brief）对应“挪威步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/nor_inf_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4120, "note": "实体类型 Norwegian Cavalry（id_nor_cav_40_brief）对应“挪威骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/nor_cav_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4121, "note": "实体类型 Polish Cavalry（id_pol_cav_39_brief）对应“波兰骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/pol_cav_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 4122, "note": "实体类型 Polish Mountain Division（id_pol_mtn_39_brief）对应“波兰山地师”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/pol_mtn_39.yml 联查。 保留原语义和具体标识。"}
+{"n": 4124, "note": "实体类型 Spanish Infantry（id_spa_inf_40_brief）对应“西班牙步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/spa_inf_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 4125, "note": "实体类型 SS Motorized（id_ss_mot_40_brief）对应“党卫军摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/ss_mot_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4126, "note": "实体类型 Slovak Infantry（id_svk_inf_39_brief）对应“斯洛伐克步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/svk_inf_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 4127, "note": "实体类型 Slovak Motorized（id_svk_mot_41_brief）对应“斯洛伐克摩托化部队”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/svk_mot_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 4128, "note": "实体类型 Swedish Cavalry（id_swe_cav_40_brief）对应“瑞典骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/swe_cav_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4129, "note": "实体类型 Swedish Infantry（id_swe_inf_40_brief）对应“瑞典步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/swe_inf_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4130, "note": "实体类型 Swiss Cavalry（id_sws_cav_40_brief）对应“瑞士骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sws_a_cav_dlc10.yml 联查。 保留原语义和具体标识。"}
+{"n": 4131, "note": "实体类型 Swiss Infantry（id_sws_inf_40_brief）对应“瑞士步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/sws_a_inf_dlc10.yml 联查。 保留原语义和具体标识。"}
+{"n": 4133, "note": "实体类型 British Home Guard（id_uk_home_42_brief）对应“英国本土防卫军”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/uk_home_40.yml 联查。 保留原语义和具体标识。"}
+{"n": 4134, "note": "实体类型 Yugoslav Cavalry（id_yug_cav_41_brief）对应“南斯拉夫骑兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/yug_cav_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 4135, "note": "实体类型 Yugoslav Infantry（id_yug_inf_41_brief）对应“南斯拉夫步兵”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/yug_inf_41.yml 联查。 保留原语义和具体标识。"}
+{"n": 4136, "note": "实体类型 Yugoslav Mountain Division（id_yug_mtn_41_brief）对应“南斯拉夫山地师”，按英文国别、兵种/装备类别与游戏实体定义 base/data/entity_types/unit_types/yug_mtn_41.yml 联查。 保留原语义和具体标识。"}

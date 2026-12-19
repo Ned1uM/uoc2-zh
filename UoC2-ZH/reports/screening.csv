@@ -902,6 +902,8 @@ holding its breath.
 2965,id_pol_s_towed_arty_dlc9_full,数字差异,152 mm wz. 1937 MŁ-20,M1937（ML-20）152毫米榴弹炮
 2966,id_pol_s_towed_at_dlc9_brief,拉丁字母/数字差异,57 mm wz. 1943 ZiS-2,M1943（ZiS-2）57毫米反坦克炮
 2967,id_pol_s_towed_at_dlc9_full,拉丁字母/数字差异,57 mm wz. 1943 ZiS-2,M1943（ZiS-2）57毫米反坦克炮
+2977,id_ger_asg_dlc8_brief,行宽增长,StuG IIIG,三号突击炮（G型）
+2978,id_ger_asg_dlc8_full,行宽增长,StuG IIIG,三号突击炮（G型）
 2985,id_ger_towed_at_dlc8_brief,拉丁字母/数字差异,75mm Pak 40,Pak40型75毫米反坦克炮
 2986,id_ger_towed_at_dlc8_full,拉丁字母/数字差异,75mm Pak 40,Pak40型75毫米反坦克炮
 2997,id_ger_towed_at_dlc8_opt_brief,拉丁字母/数字差异,88mm Pak 43,Pak43型88毫米反坦克炮
@@ -963,6 +965,8 @@ holding its breath.
 3417,id_rom_towed_arty_41_opt_full,数字差异,150mm Skoda m1934,斯柯达1934年式150毫米榴弹炮
 3422,id_hun_towed_arty_41_brief,数字差异,149mm 14/31M,14/31式149毫米炮
 3423,id_hun_towed_arty_41_full,数字差异,149mm 14/31M,14/31式149毫米榴弹炮
+3428,id_fin_towed_arty_41_opt_brief,行宽增长,203 H/17,203 H/17重型榴弹炮
+3429,id_fin_towed_arty_41_opt_full,行宽增长,203 H/17,203 H/17重型榴弹炮
 3450,id_sov_towed_at_41_brief,数字差异,45mm M1937,37式45毫米炮
 3451,id_sov_towed_at_41_full,数字差异,45mm M1937,1937年式45mm反坦克炮
 3458,id_sov_stz_41_brief,拉丁字母,STZ-5 'Ni',STZ-5“恐怖”坦克
@@ -989,6 +993,8 @@ holding its breath.
 3761,id_ger_recon_42_full,拉丁字母,Sd.Kfz. 250,Sd.Kfz.250半履带车
 3762,id_fr_arty_towed_40_brief,数字差异,105 mle 1913,1913年式105毫米野战炮
 3763,id_fr_arty_towed_40_full,数字差异,Canon de 105 mle 1913 Schneider,施耐德1913年式105毫米野战炮
+3770,id_ger_pzx_40_opt_brief,行宽增长,Tauchpanzer III,三号潜水型坦克
+3771,id_ger_pzx_40_opt_full,行宽增长,Tauchpanzer III,三号潜水型坦克
 3772,id_ger_towed_arty_42_brief,拉丁字母,leFH 18,leFH 18
 3773,id_ger_towed_arty_42_full,拉丁字母/数字差异,10.5cm leFH 18,105毫米LeFH18榴弹炮
 3774,id_ger_towed_arty_42_opt_brief,拉丁字母,15cm NbW 41,15cm NbW 41
@@ -1019,8 +1025,8 @@ holding its breath.
 4020,id_uk_spec_42_full,行宽增长,Royal Marines,皇家海军陆战队
 4065,id_swiss_towed_arty_40_brief,拉丁字母,105mm Mod 36,105毫米Mod 36型榴弹炮
 4066,id_swiss_towed_arty_40_full,拉丁字母,105mm Mod 36,105毫米Mod 36型榴弹炮
-4067,id_sws_towed_at_40_brief,拉丁字母,47mm Mod 31,47毫米Mod 31型榴弹炮
-4068,id_sws_towed_at_40_full,拉丁字母,47mm Mod 31,47毫米Mod 31型榴弹炮
+4067,id_sws_towed_at_40_brief,拉丁字母,47mm Mod 31,47毫米Mod 31型反坦克炮
+4068,id_sws_towed_at_40_full,拉丁字母,47mm Mod 31,47毫米Mod 31型反坦克炮
 4102,id_fr_col_40_brief,行宽增长,French Colonial,法国殖民地部队
 4133,id_uk_home_42_brief,行宽增长,British Home Guard,英国本土防卫军
 4174,id_hq_name_brief_1_dot__Tank_Army,行宽增长,1. Tank Army,第1坦克集团军
@@ -1086,7 +1092,7 @@ holding its breath.
 4490,id_hq_name_brief_US_XII_Corps,数字差异,US XII Corps,美军第12军
 4491,id_hq_name_brief_US_XVIII_Abn,数字差异,US XVIII Abn,美军第18空降军
 4492,id_hq_name_brief_VII_dot__Corpo,数字差异,VII. Corpo,意大利第7军
-4493,id_hq_name_brief_VI_Corps,数字差异,VI Corps,英国第6军
+4493,id_hq_name_brief_VI_Corps,数字差异,VI Corps,美军第6军
 4495,id_hq_name_brief_V_Corps,数字差异,V Corps,英国第5军
 4510,id_hq_name_brief_Wmbh_dot__D_nemark_,行宽增长,Wmbh. Dänemark ,驻丹麦德军司令部
 4511,id_hq_name_brief_XC_dot__Armeekorps,数字差异,XC. Armeekorps,第90军
@@ -1273,6 +1279,7 @@ Allied forces hold just north of Rome waiting for better weather.
 6138,id_objective_name_brief_NULL,拉丁字母,NULL_STR,NULL_STR
 6243,id_objective_name_brief_Perimeter_III,拉丁字母,Perimeter III,边界III
 6287,id_objective_name_brief_Preserve__S_Cities,行宽增长,Preserve ČS Cities,保护捷克斯洛伐克城市
+6339,id_objective_name_brief_Reichswald,行宽增长,Reichswald,赖希斯瓦尔德森林
 6423,id_objective_name_brief_Secure_the_Don_I,行宽增长,Secure the Don I,确保顿河控制权 I
 6424,id_objective_name_brief_Secure_the_Don_II,行宽增长,Secure the Don II,确保顿河控制权 II
 6425,id_objective_name_brief_Secure_the_Don_III,行宽增长/拉丁字母,Secure the Don III,确保顿河控制权 III
@@ -1558,8 +1565,10 @@ Allied forces hold just north of Rome waiting for better weather.
 7120,id_date_s_yerevan_c_stalingrad_p_base,数字差异,"February 1st, 1943",1943年2月1日
 7121,id_date_s_zitadelle_north_c_zitadelle_p_base,数字差异,"July 5th, 1943",1943年7月5日
 7122,id_date_s_zitadelle_south_c_zitadelle_p_base,数字差异,"July 5th, 1943",1943年7月5日
+7167,id_scenario_name_s_christmas_chir_c_stalingrad_p_base,行宽增长,Christmas Chir,奇尔河圣诞攻势
 7193,id_scenario_name_s_early_smolensk_c_kursk_p_base,行宽增长,Road to Smolensk,通往斯摩棱斯克之路
 7241,id_scenario_name_s_kharkov_c_barbarossa_p_base,数字差异,1st Kharkov,第一次哈尔科夫战役
+7326,id_scenario_name_s_scandes_c_blitzkrieg_p_base,行宽增长,Across the Scandes,穿越斯堪的纳维亚山脉
 7399,id_designer_notes_s_wadi_akarit_c_west_p_base,数字差异,"Historically, the US II. Corps and
 British 1st Army did not succeed in cutting off the Axis forces from retreating
 into the Tunisian bridgehead. But the retreat still proved costly for the Germans
