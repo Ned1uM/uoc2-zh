@@ -1,0 +1,29 @@
+{"n": 10375, "note": "DM 为 Divisione motorizzata，101 师称号 Trieste 与已复核地图2556、目标6595统一为的里雅斯特。 dlc6/data/campaigns/desert.usc/units.yml", "text": "第101“的里雅斯特”摩托化步兵师"}
+{"n": 10379, "note": "同101ª DM Trieste（10375），与地图2556、目标6595采用同一称号及摩托化步兵师编制。 base/data/campaigns/france.usc/units.yml、base/data/campaigns/west.usc/units.yml", "text": "第101“的里雅斯特”摩托化步兵师"}
+{"n": 10391, "note": "102ª DM Trento，DM 为摩托化师，特伦托称号及番号与源文相符。 dlc6/data/campaigns/desert.usc/units.yml"}
+{"n": 10414, "note": "DF 为 Divisione fanteria，德文 Mantua 与意大利原名 Mantova 为同城，统一已复核地图1838的曼托瓦。 base/data/campaigns/france.usc/units.yml、base/data/campaigns/west.usc/units.yml", "text": "第104“曼托瓦”步兵师"}
+{"n": 10495, "note": "印度单位 ind_inf_42，Bde 为旅，原短名未标步兵，现译完整保留国别和10番号。 dlc4/data/campaigns/stalingrad.usc/units.yml"}
+{"n": 10521, "note": "10. SS-PzD 的 F 对应 Frundsberg，既有16392复核为弗伦茨贝格；弗伦斯堡1330是 Flensburg，纠正称号混淆。 base/data/campaigns/france.usc/units.yml、base/data/campaigns/west.usc/units.yml、dlc10/data/campaigns/ardennes.usc/units.yml", "text": "党卫军第10“弗伦茨贝格”装甲师"}
+{"n": 10528, "note": "us_mtn_45 与英文 US Mtn 对应美军山地师，番号10正确。 base/data/campaigns/france.usc/units.yml、base/data/campaigns/west.usc/units.yml、dlc10/data/campaigns/ardennes.usc/units.yml"}
+{"n": 10532, "note": "10e Division d’Infanterie 对应法国第10步兵师，ff_inf_dlc10确认国别与兵种。 dlc10/data/campaigns/ardennes.usc/units.yml"}
+{"n": 10543, "note": "Feld-Ausb. Rgt. 为 Feld-Ausbildungs-Regiment，野战训练团层级及111番号正确。 dlc8/data/campaigns/kursk.usc/units.yml"}
+{"n": 10616, "note": "Bde. Group 为旅战斗群，原短名没有步兵字样，11番号与层级准确。 dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 10638, "note": "KDP 为 Karpacka Dywizja Piechoty，pol_inf_39及11番号对应喀尔巴阡步兵师。 dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 10642, "note": "Lw Feld. D 为 Luftwaffen-Feld-Division，空军野战师与 ger_lwf_dlc9、11番号对应。 dlc9/data/campaigns/balaton.usc/units.yml"}
+{"n": 10658, "note": "Nordland 已审16398及目标5608统一北欧；英文为省略兵种的党卫军11师短名，现译适用。 dlc8/data/campaigns/zitadelle.usc/units.yml"}
+{"n": 10659, "note": "Fwg-PzGrD 对应志愿装甲掷弹兵师，N 对照同批10658 Nordland 与已审5608采用北欧。 dlc10/data/campaigns/ardennes.usc/units.yml"}
+{"n": 10660, "note": "Norland 是 Nordland 的源拼写变体，与10658、10659及已审5608的北欧统一。 dlc10/data/campaigns/ardennes.usc/units.yml"}
+{"n": 10715, "note": "俄文126-й ЛГСК 为 лёгкий горнострелковый корпус，结合 sov_mtn_dlc9 确认轻型山地步兵军。 dlc9/data/campaigns/berlin.usc/units.yml", "text": "第126轻型山地步兵军"}
+{"n": 10721, "note": "俄文127-й ЛГСК 与10715同编制，统一轻型山地步兵军并保留127番号。 dlc9/data/campaigns/berlin.usc/units.yml", "text": "第127轻型山地步兵军"}
+{"n": 10780, "note": "HJ 为 Hitlerjugend，ss_pz_dlc9 与同批10781明确为第12希特勒青年团装甲师。 dlc9/data/campaigns/balaton.usc/units.yml"}
+{"n": 10781, "note": "SS-PzD 为党卫军装甲师，HJ 与10780同一部队称号，12番号正确。 base/data/campaigns/france.usc/units.yml、base/data/campaigns/west.usc/units.yml、dlc10/data/campaigns/ardennes.usc/units.yml"}
+{"n": 10791, "note": "俄文130-я и 131-я ТБр、德文Panzerbrigade 均支持两支坦克旅，保留130、131番号。 dlc2/data/campaigns/barbarossa.usc/units.yml、dlc3/data/campaigns/moscow.usc/units.yml"}
+{"n": 10799, "note": "DC 为 Divisione corazzata，Centauro 称号现译半人马座可识别，131番号和装甲师层级正确。 base/data/campaigns/france.usc/units.yml、base/data/campaigns/west.usc/units.yml、dlc1/data/campaigns/blitzkrieg.usc/units.yml、dlc6/data/campaigns/desert.usc/units.yml"}
+{"n": 10807, "note": "132ª DC Ariete，DC 为装甲师，原称号采用音译阿里亚特，与现有命名体例一致。 dlc6/data/campaigns/desert.usc/units.yml"}
+{"n": 10808, "note": "Reg. carri 为 Reggimento carri，坦克团层级及132番号准确。 dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 10822, "note": "DC Littorio 对应装甲师及利托里奥称号，133番号正确。 dlc6/data/campaigns/desert.usc/units.yml"}
+{"n": 10823, "note": "Reg. carri 为坦克团，133番号吻合，原文与现译均带尾空格，现译保留。 dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 10824, "note": "与10822同133ª DC Littorio，采用第133“利托里奥”装甲师的统一语序。 dlc1/data/campaigns/blitzkrieg.usc/units.yml", "text": "第133“利托里奥”装甲师"}
+{"n": 10827, "note": "Infantry Bde. (L) 对照同番号10828的 Lorried Inf. Bde.，车载术语统一。 dlc6/data/campaigns/desert.usc/units.yml", "text": "第133步兵旅（车载）"}
+{"n": 10828, "note": "Lorried Inf. Bde. 即车载步兵旅，133番号及与10827的车载术语对应。 dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 10845, "note": "Giovani Fascisti 称号意为法西斯青年，DC 表示装甲师，删去称号内重复编制词师。 dlc6/data/campaigns/desert.usc/units.yml", "text": "第136“法西斯青年”装甲师"}
