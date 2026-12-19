@@ -1,0 +1,4 @@
+interface:
+  display_name: "统一指挥 II 简中复核"
+  short_description: "查询分片进度、分级复核译文并核验每新增二十个百分点的合并条件"
+  default_prompt: "使用 $uoc2-zh-review 只读检查当前复核进度、暂停项和下一合并节点。"

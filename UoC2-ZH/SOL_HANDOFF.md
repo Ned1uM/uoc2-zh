@@ -11,6 +11,23 @@ python -B -X utf8 tools/project_status.py
 
 [状态文件](../PROJECT_STATUS.json)给出稳定版、候选、阶段、暂停项、证据与下一步。只问状态时到此为止。候选累计范围不等于本轮新增复核数。历史报告与旧标签只按需查阅，不能触发任务。
 
+## 技能调用
+
+复核入口为 [`$uoc2-zh-review`](../.agents/skills/uoc2-zh-review/SKILL.md)。若会话没有列出该技能，直接读取链接文件，沿用已完成的检查。可直接使用以下提示：
+
+- `$uoc2-zh-review 只查当前进度和距下一节点的条数。`
+- `$uoc2-zh-review 继续复核一组，保存分片，达标时先报告，不合并。`
+
+Superpowers 按任务选用，普通复核无需整套加载。
+
+| 场景 | 技能 |
+|---|---|
+| 加载异常、工具报错或复现显示问题 | `superpowers:systematic-debugging` |
+| 新增或修复工具逻辑 | `superpowers:test-driven-development` |
+| 工具交付、集中合并或版本验收前 | `superpowers:verification-before-completion` |
+
+沿用本轮有效验证结果。插件不可用时遵循仓库检查清单，不自动安装、并行派工或扩大发布范围。
+
 ## 按请求选择一条流程
 
 **日常复核**　收到继续维护请求后，优先看已确认反馈，再运行 `python -B -X utf8 tools/review_risk.py --remaining`。按实时分布选一个有价值的同类组，工具已叠加待合并分片并从待审数排除已派项。用 `python -B -X utf8 tools/review_risk.py --lookup 关键词` 查最新译文与依据，选项前再按 n 查队列。只读取必要上下文，按[审校与抽检规则](REVIEW_PLAN.md)执行。无需凑批次。仅验收后的分片计入进度。

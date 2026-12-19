@@ -6,6 +6,8 @@
 
 接手时读 [项目规则](UoC2-ZH/AGENTS.md)、[Sol 指南](UoC2-ZH/SOL_HANDOFF.md)、[复核规则](UoC2-ZH/REVIEW_PLAN.md) 和[进度](UoC2-ZH/PROGRESS.md)开头。以[项目状态](PROJECT_STATUS.json)和本次用户指令确定工作边界，历史计划不触发执行。
 
+查询复核进度、核查译文或继续审校时使用 `$uoc2-zh-review`。从父工作区启动或技能列表未显示时，直接读取[仓库技能](.agents/skills/uoc2-zh-review/SKILL.md)。按需调用的 Superpowers 技能见 [Sol 指南](UoC2-ZH/SOL_HANDOFF.md#技能调用)。
+
 ## 后续维护的主要目标
 
 收到继续维护请求时，先处理确认的问题，再按风险和语境选未审词条。复用已有工具与证据，最多一名子代理。日常只存验收分片，每新增 20 个百分点按复核规则集中合并到工作稿，有实际译文变化且需要交付时才构建。安装、启动游戏、公开发布和其他外部上传须另获明确授权。
