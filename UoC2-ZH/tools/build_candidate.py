@@ -114,6 +114,7 @@ def run(version, stable_version, verify_only):
     if not __debug__:
         raise RuntimeError("依赖的源文件检查必须启用断言，禁止 -O")
     cfg, groups = load_project()
+    require(cfg["stage"] != "planning", "当前为工作稿。请在对应标签下验证旧候选；工作稿不构建。")
     version = version or cfg["candidate"]
     base_version = scope_baseline(cfg)
     stable_version = stable_version or base_version

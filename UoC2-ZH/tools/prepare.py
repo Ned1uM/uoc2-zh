@@ -12,7 +12,8 @@ def base():
  assert {f.relative_to(P).as_posix() for f in P.glob('*/localization/*/*') if f.is_file() and f.parent.name in ['chi','eng']}=={m['path'] for m in manifest}
  assert all(sha(P/m['path'])==m['sha256'] for m in manifest),'游戏源已变化，请先做增量扫描'
  rows=lines(B/'inventory/inventory.jsonl')
- samples={r[0]:r for r in list(csv.reader((B/'samples.csv').open(encoding='utf-8-sig',newline='')))[1:]}
+ with (B/'samples.csv').open(encoding='utf-8-sig',newline='') as f:
+  samples={r[0]:r for r in list(csv.reader(f))[1:]}
  modules=collections.defaultdict(list);approved=[];allrows={}
  for i,x in enumerate(rows,1):
   key='/'.join(x['key_path']);z,=x['zh_candidates']

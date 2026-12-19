@@ -9,7 +9,8 @@ def require(ok, message):
 
 
 def scope_baseline(cfg):
-    if cfg["stage"] == "stable":
+    promoted = cfg["candidate"].rsplit("-rc.", 1)[0] == cfg["stable"]
+    if cfg["stage"] == "stable" or (cfg["stage"] == "planning" and promoted):
         stable = read(W / "release" / cfg["stable"] / "manifest.json")
         require(cfg["candidate"].rsplit("-rc.", 1)[0] == cfg["stable"]
                 and stable["source_candidate"] == cfg["candidate"], "正式版与来源候选不符")
@@ -53,7 +54,25 @@ def summary():
     require(stable["build"] == cfg["build"] and stable["version"] == cfg["stable"]
             and stable["game_tested"] == cfg["stable_game_tested"], "稳定版状态不符")
     print("稳定", cfg["stable"], "候选", cfg["candidate"], "Build", cfg["build"], cfg["stage"])
-    if cfg["stage"] == "stable":
+    if cfg["stage"] == "planning":
+        # The previous release is immutable. A draft has its own changing fingerprint.
+        rc = read(W / "release" / cfg["candidate"] / "manifest.json")
+        require(rc["version"] == cfg["candidate"] and rc["channel"] == "candidate"
+                and rc["source_version"] == scope_baseline(cfg) and rc["build"] == cfg["build"]
+                and (W / "reports" / cfg["evidence"]).is_file(), "工作稿的历史候选引用不符")
+        if rc["source_version"] == cfg["stable"]:
+            require(rc["source_zip_sha256"] == stable["zip_sha256"], "工作稿基线错误")
+        else:
+            require(rc["zip_sha256"] == stable["zip_sha256"], "来源候选与稳定版不一致")
+        path = W / "translation_status.json"
+        draft = read(path)
+        require(str(draft["build"]) == str(cfg["build"]) and len(draft["entries"]) == rc["entries"],
+                "工作稿 Build 或分支数异常")
+        pending = sum(r["review"] == "待独立复核" for r in draft["entries"])
+        held = sum(r["review"] == "待裁决" for r in draft["entries"])
+        print("工作稿", "状态有变化" if sha(path) != rc["status_sha256"] else "尚无变化",
+              "待独立复核", pending, "待裁决", held, "（两项独立统计）")
+    elif cfg["stage"] == "stable":
         rc = read(W / "release" / cfg["candidate"] / "manifest.json")
         require(stable["channel"] == "stable" and cfg["stable_game_tested"] and cfg["candidate_game_tested"]
                 and rc["version"] == cfg["candidate"] and rc["channel"] == "candidate"

@@ -1,23 +1,20 @@
-# 稳定版维护
+# 技术维护
 
-先看 [当前版本](VERSION.md)、[实机证据](UoC2-ZH/reports/v1.1.0-acceptance.md)和 [Sol 指南](UoC2-ZH/SOL_HANDOFF.md)。只在私人仓库工作树维护。以下 Python 命令从 UoC2-ZH 执行。用户设置、游戏本体、存档和旧归档不作为写入目标。
+日常复核或反馈走 [Sol 指南](UoC2-ZH/SOL_HANDOFF.md)。以下命令从 UoC2-ZH 执行，使用 Python 3.14 和同仓库 UoC2-phase1/vendor。
 
 ## 状态维护与复用
 
-[PROJECT_STATUS.json](PROJECT_STATUS.json) 是工作进度入口。稳定版与候选指向各自的 release 清单，scope 和 evidence 均相对于 UoC2-ZH/reports。统计从清单读取。只在阶段、完成组、范围或下一步变化时更新状态。日常反馈只更新对应记录，不在所有指南复制计数。路线图只在目标变化时改，发布时更新版本页、修改记录和下载入口。
+[PROJECT_STATUS.json](PROJECT_STATUS.json) 记录当前阶段。scope、evidence 相对 UoC2-ZH/reports。安装依据为实测报告与安装指纹，不能仅凭目录或主菜单判断版本。
 
-- `stable` 表示已获准确立正式版，项目状态中的 candidate 保留来源候选，scope 保留其原始基线；`awaiting_game_test` 表示已完成离线交付，等待实机授权。工具维护不得擅自改变阶段。project_status.py 快速比对版本、工作数据指纹、范围及验收记录，完整候选验证另用 --verify 并采用冻结范围的原始基线。
-- 日常审校先复用当前分片、合并和检查工具，保留既有稳定包、候选包和标签。开始累积未打包的审校结果时，采用现有 `planning` 阶段并记录工作稿待打包；当前候选及其 scope、evidence、指纹均继续指向最后已构建版本，新增复核范围由本次分片与复核记录说明。勿将工作稿状态冒充旧候选的状态；检查历史候选时使用对应 Git 标签。日常复核完成但暂不需要交付时，提交并同步工作稿和必要统计即可，不新建版本号或安装包。
-- 需要测试、交付或集中发布且具有实际译文差异时，才制作同一 Build 的新候选。先保留稳定包和历史候选。新建范围 JSON，字段沿用 [示例](UoC2-ZH/reports/v1.1.0-scope.json)，按实际候选号填写 version、base_tag、build 及互不重叠的序号分组。相对稳定版累计改动全部要在范围中，包括已保留的上个候选改动和必要联动项。不可为了通过检查自动扩围。
-- 在仓库根目录用 `Get-FileHash -Algorithm SHA256 -LiteralPath 'UoC2-ZH/reports/实际范围文件.json'` 核对范围，记录小写指纹 scope_sha256。更新 candidate、scope、completed_groups、下一步与候选验收信息，明确获准且准备构建时才使用 building 阶段。工具只允许构建与状态一致、尚不存在的目录。若无翻译差异，不生成候选。
-- 构建已在暂存目录完成完整检查再改名。输入未变时直接采用构建结果，复验用于独立检出、安装前或疑似损坏。验收报告完成后再登记等待实测。通过实机验收后将阶段记为 game_tested，candidate_game_tested 设为 true，并把 evidence 指向实机报告，不改历史制品。获准转稳定时校验 ZIP/YAML 同一性并沿用已测字节，按清单交付。
-- 官方源变化必须先迁移冻结数据、映射和回归样例。当前工具只接受同 Build、同键集、同键型基线。若新版本有意更改定向样例，先审查语义和场景并在同次提交更新测试依据，不能直接删除失败检查。
+| 阶段 | 操作 |
+|---|---|
+| planning | 累积工作稿，保留最近已构建候选及其原始基线。状态指纹不同可能仅因新增复核记录，不能据此决定发版。历史验收使用对应标签独立检出。 |
+| building | 用户要求交付且与上一交付包有实际文字变化后，使用新候选号，冻结相对稳定版的累计范围，核对上个候选未丢失的改译与有意回退。 |
+| awaiting_game_test | 离线通过后登记实际完成组和证据，candidate_game_tested 为 false。等待实测不妨碍获准后回到 planning。 |
+| game_tested | 实机通过后登记证据并把 candidate_game_tested 设为 true，保留原始制品。 |
+| stable | 获准确立稳定版后，沿用已测 ZIP 字节和随包表。新版本目录清单记录来源候选、原稳定基线和实测证据。保留原候选号及 scope，不移动旧标签。 |
 
-## 使用问题
-
-1. 记录 [反馈](FEEDBACK.md)。先核对目标版本清单、已安装文件 SHA-256 和来源候选。当前工作树可用 `python -B -X utf8 tools/build_candidate.py v1.4.0-rc.1 --base v1.1.0 --verify` 复验候选；核验 v1.1.0 的完整来源候选应回到对应标签独立检出。`verify_v1.py --stable` 仅用于匹配首版的工作树。勿用新状态重建旧包。
-2. 检查最新启动段的包顺序、语言、错误和同路径补丁。工具提示可能冲突时先查是否有实际定义。旧日志所列的用户包 1 有空白中文文件，不应直接删除用户剧本。
-3. 若源版本一致且故障可复现，按键定位生效分片。修复需明确授权，走合并、离线检查和实机验收流程。未获授权时仅记录诊断。不要直接修改派生文件、安装包或历史标签。
+新范围按[示例](UoC2-ZH/reports/v1.4.0-scope.json)填写 version、base_tag、build 与互斥分组，覆盖累计差异和关联键。录入经确认的文件名与小写 SHA-256 至 scope、scope_sha256，不得为绕过失败自动扩围。旧制品固定，非 planning 阶段当前候选只读验证用 `python -B -X utf8 tools/build_candidate.py --verify`。仅 building 阶段按[清单](RELEASE_CHECKLIST.md)执行构建。
 
 ## 官方更新
 
@@ -29,8 +26,16 @@
 | 新增或原文变化 | 补译或复核变化部分，连同变量、复数和相关目标检查 |
 | 移除、改名、类型或来源变化 | 人工确认映射，排除废弃键与重复注册，禁止按旧序号直接覆盖 |
 
-核实新冻结资料、数量、Build 和路径，另建版本并适配工具。build_v1.py 仅产出首版格式候选，不得用它覆盖历史包。同一 Build 的后续候选使用 `python -B -X utf8 tools/build_candidate.py <候选版本> --base <稳定版>`，加 `--verify` 只读复验，已有版本拒绝重建。按[清单](RELEASE_CHECKLIST.md)验证新版本，未通过前保留旧版适配说明。
+同一 Build、键集与键型方可沿用现有验证。官方变化时先迁移冻结资料、数量、映射和定向样例，不能关断言或强套旧序号。历史 build_v1.py、verify_v1.py 仅在匹配首版的标签中使用。
 
 ## 升级与回退
 
-获准后先退出游戏，核实路径及现有文件。把自己维护的旧包完整保存在加载目录之外，避免与新版同时生效。仅安装验过指纹的新包。遇故障退出游戏，移出本次新增包，确认 Build 兼容后再恢复原备份。若不兼容，保留游戏自带中文并报告。获准启动后重新核验日志与界面，记录最终状态。不要移动其他 Mod，也不要把备份留在 _packages 内。
+仅获准后操作。退出游戏，按[安装说明](README.md)核对目录，检查所有 Steam 库工坊、本地其他中文包及同路径补丁。工坊可能优先。不可删除用户剧本、擅自退订或覆盖未知内容。相同指纹无需重装。升级先将本项目旧包完整备份到加载目录外。
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath "$env:LOCALAPPDATA\.uoc2\_packages\UoC2_ZH_Proofread\localization\chi\strings.yml"
+```
+
+比对目标 manifest.json 的 yaml_sha256。获准启动后，查 %LOCALAPPDATA%\.uoc2\log.txt 本次启动段的包顺序和 YAML、缺键、重复 ID 等异常。结合改动表检查新旧版本差异、条件、动态数字、教程与排版。只见目录或共用菜单不能证明胜出。原版已知缺键按验收报告区分。
+
+需撤回时退出游戏，移出本次新增包，确认 Build 兼容后恢复原备份，否则保留游戏自带中文。经授权复测，记录最终安装状态、证据和未测范围。
