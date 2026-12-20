@@ -16,9 +16,9 @@
   ],
   "paused": [
     "60条证据不足的存疑项",
-    "UI-01 至 UI-07 待处理反馈",
+    "UI-03、UI-06 留作适配研究，UI-04、UI-07 暂缓",
     "后续版本开发等待用户授权"
   ],
-  "next_action": "保持 v1.5.0 稳定版。已选定 ROADMAP.md 中的精品汉化方向，新版本尚未启动。获准维护后先按 FEEDBACK.md 核查实机反馈。",
+  "next_action": "保持 v1.5.0 稳定版。已选定 ROADMAP.md 中的精品汉化方向，新版本尚未启动。获准维护后按 FEEDBACK.md 优先修复 UI-05，重点核查 UI-01。UI-02 沿用原版，已关闭。",
   "evidence": "v1.5.0-stable-acceptance.md"
 }
