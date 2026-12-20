@@ -307,3 +307,4 @@
 {"n": 3597, "text": "T-13", "note": "比利时反坦克资源内短名T-13 B3、长名T-13各自保留原标识；源资源 base/localization/eng/entities.yml。"}
 {"n": 3606, "text": "Fw 190A", "note": "英文原型号完整；其相邻长名异常后缀不影响短名；源资源 base/localization/eng/entities.yml。"}
 {"n": 3607, "text": "Fw 190A aaa", "note": "三个本机语言资源均含原后缀aaa，未查到有效引用，因此按源保留全部字符，登记源资源异常（不擅删）。"}
+{"n": 2830, "text": "西班牙民族联盟", "note": "HISTORY-A 2830。波尔多 879、880 的配属键为 ff_spec_dlc10。文献明确 UNE 为 Unión Nacional Española，保留组织名，不替换成武装分支 AGE。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。"}

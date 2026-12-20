@@ -2,6 +2,8 @@
 
 适配 Build 25892462，依据 [v1.5.1-rc.1 暂定译文](../../release/v1.5.1-rc.1/后续版本待校对.csv)和 [ff1fb73](https://github.com/Ned1uM/uoc2-zh/tree/ff1fb73) 的[游戏语境记录](../FINAL_PENDING-context.jsonl)。共 3 个实体、5 个司令部、52 个部队名称。编号对应游戏文本分支，重复显示的名称也要按键分别核查。
 
+[A 批裁决与逐条出处](HISTORY-A-review.md)已记录。A 批 18 条通过、12 条待证。下方保留原始任务清单，下一批仅需交回 [B 批](HISTORY-B.txt)。
+
 ## 交接步骤
 
 1. 分别下载 [A 批考证任务](HISTORY-A.txt) 和 [B 批考证任务](HISTORY-B.txt)。每批 30 条，说明、资料入口、原文、现译、游戏键及关卡语境已放在同一文件中。无需上传游戏目录、完整仓库、日志或个人资料。
