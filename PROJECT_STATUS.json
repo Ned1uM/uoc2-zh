@@ -2,7 +2,7 @@
   "stable": "v1.5.0",
   "candidate": "v1.5.1-rc.1",
   "build": 25892462,
-  "stage": "awaiting_game_test",
+  "stage": "planning",
   "stable_game_tested": true,
   "candidate_game_tested": false,
   "scope": "v1.5.1-scope.json",
@@ -12,9 +12,9 @@
     "zhukov_full_name"
   ],
   "paused": [
-    "60条证据不足的存疑项",
+    "工作稿22条暂译待补证，详见 UoC2-ZH/reports/GEMINI-HISTORY-60/README.md",
     "UI-03、UI-06 留作适配研究，UI-04、UI-07 暂缓"
   ],
-  "next_action": "v1.5.1-rc.1 已确认加载、朱可夫全名及缺编代表名称14796正常；UI-01 已完成原版对照，原版有遮挡且 Mod 加重。“赤卫队城”为待验证历史短名，待用户确定后处理。其他长名称尚未实测。",
+  "next_action": "60条历史专名已并入工作稿，未重新打包。v1.5.1-rc.1 已确认加载、朱可夫全名及缺编代表名称14796正常；UI-01 已完成原版对照，原版有遮挡且 Mod 加重。“赤卫队城”为待验证历史短名，待用户确定后处理。其他长名称尚未实测。",
   "evidence": "v1.5.1-game-test.md"
 }

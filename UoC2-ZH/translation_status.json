@@ -4,11 +4,11 @@
  "total": 16805,
  "covered": 16805,
  "unread": 0,
- "reviewed": 16747,
+ "reviewed": 16805,
  "states": {
-  "保留": 9773,
-  "改译": 6972,
-  "存疑": 60
+  "保留": 9782,
+  "改译": 7023,
+  "存疑": 0
  },
  "modules": {
   "achievements": {
@@ -74,14 +74,12 @@
    "改译": 97
   },
   "entities": {
-   "保留": 1119,
-   "改译": 276,
-   "存疑": 3
+   "保留": 1122,
+   "改译": 276
   },
   "hqs": {
-   "改译": 283,
-   "保留": 536,
-   "存疑": 5
+   "改译": 288,
+   "保留": 536
   },
   "in_world": {
    "改译": 19,
@@ -150,9 +148,8 @@
    "改译": 341
   },
   "units": {
-   "保留": 3276,
-   "改译": 3114,
-   "存疑": 52
+   "保留": 3282,
+   "改译": 3160
   }
  },
  "entries": [
@@ -45565,12 +45562,12 @@
    "source": "base/localization/eng/entities.yml",
    "line": 81,
    "chi_line": 3337,
-   "review_note": "UNE 缩写全称仍需确认；base/data/entity_types/specialists/ff_spec_dlc10.yml",
-   "state": "存疑",
+   "review_note": "HISTORY-A 2830。波尔多 879、880 的配属键为 ff_spec_dlc10。文献明确 UNE 为 Unión Nacional Española，保留组织名，不替换成武装分支 AGE。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "保留",
    "batch": "E06",
    "text": "西班牙民族联盟",
-   "note": "UNE 缩写全称仍需确认；base/data/entity_types/specialists/ff_spec_dlc10.yml",
-   "review": "待裁决"
+   "note": "HISTORY-A 2830。波尔多 879、880 的配属键为 ff_spec_dlc10。文献明确 UNE 为 Unión Nacional Española，保留组织名，不替换成武装分支 AGE。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_ENT_MISC01"
   },
   {
    "n": 2831,
@@ -46861,12 +46858,12 @@
    "source": "base/localization/eng/entities.yml",
    "line": 170,
    "chi_line": 7143,
-   "review_note": "罗马尼亚特殊分队 Moti 具体身份缺充分证据，保留暂定音译。 本机定义 base/data/entity_types/specialists/rom_s_spec_dlc9.yml。",
-   "state": "存疑",
+   "review_note": "暂译，待考。罗军配属短名，多师共用，保留音译，待证是否对应特定山地营。",
+   "state": "保留",
    "batch": "E06",
    "text": "莫蒂",
-   "note": "罗马尼亚特殊分队 Moti 具体身份缺充分证据，保留暂定音译。 本机定义 base/data/entity_types/specialists/rom_s_spec_dlc9.yml。",
-   "review": "待裁决"
+   "note": "暂译，待考。罗军配属短名，多师共用，保留音译，待证是否对应特定山地营。",
+   "review": "独立复核 R_EQUIP01"
   },
   {
    "n": 2912,
@@ -46877,12 +46874,12 @@
    "source": "base/localization/eng/entities.yml",
    "line": 171,
    "chi_line": 7144,
-   "review_note": "罗马尼亚特殊分队 Moti 具体身份缺充分证据，保留暂定音译。 本机定义 base/data/entity_types/specialists/rom_s_spec_dlc9.yml。",
-   "state": "存疑",
+   "review_note": "暂译，待考。同配属键的完整名也仅作Moti，与2911一致，不补营号。",
+   "state": "保留",
    "batch": "E06",
    "text": "莫蒂",
-   "note": "罗马尼亚特殊分队 Moti 具体身份缺充分证据，保留暂定音译。 本机定义 base/data/entity_types/specialists/rom_s_spec_dlc9.yml。",
-   "review": "待裁决"
+   "note": "暂译，待考。同配属键的完整名也仅作Moti，与2911一致，不补营号。",
+   "review": "独立复核 R_EQUIP01"
   },
   {
    "n": 2913,
@@ -69501,12 +69498,12 @@
    "source": "base/localization/eng/hqs.yml",
    "line": 169,
    "chi_line": 4327,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。芬军司令部12，短码SV不足以还原指挥层级。",
+   "state": "改译",
    "batch": "E4158",
-   "text": "DFSH",
-   "note": "逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。",
-   "review": "待裁决"
+   "text": "芬军司令部（DFSH）",
+   "note": "暂译，待考。芬军司令部12，短码SV不足以还原指挥层级。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 4327,
@@ -69629,12 +69626,12 @@
    "source": "base/localization/eng/hqs.yml",
    "line": 177,
    "chi_line": 4335,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 4334。bordeaux 司令部 27 由拉尔米纳指挥。法国国防历史局将 FFO 与该将领及 Forces françaises de l’Ouest 对应。采用简短集体称谓，不强加集团军层级。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "E4158",
-   "text": "FFO",
-   "note": "逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。",
-   "review": "待裁决"
+   "text": "法国西部部队",
+   "note": "HISTORY-A 4334。bordeaux 司令部 27 由拉尔米纳指挥。法国国防历史局将 FFO 与该将领及 Forces françaises de l’Ouest 对应。采用简短集体称谓，不强加集团军层级。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 4335,
@@ -70605,12 +70602,12 @@
    "source": "base/localization/eng/hqs.yml",
    "line": 238,
    "chi_line": 4396,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 4395。belomorsk 司令部 11 的 Laatikainen 与芬兰史料中的 Maaselän Ryhmä 相符。保留项目已有地名音译和集群层级，不主张音译唯一。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "E4377",
    "text": "马塞尔凯集群",
-   "note": "逐项校核集团军、军、方面军、军群及总部缩写，地图极短代号保留识别字符。",
-   "review": "待裁决"
+   "note": "HISTORY-A 4395。belomorsk 司令部 11 的 Laatikainen 与芬兰史料中的 Maaselän Ryhmä 相符。保留项目已有地名音译和集群层级，不主张音译唯一。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 4396,
@@ -72909,12 +72906,12 @@
    "source": "base/localization/eng/hqs.yml",
    "line": 382,
    "chi_line": 4540,
-   "review_note": "实际多处 ΤΣΑΜ 与 Western Macedonia Army Section 关联；希腊历史资料 ΤΣΑΜ 为东马其顿，西马其顿为 ΤΣΔΜ。源资源方向冲突，保留原缩写待裁决。",
-   "state": "存疑",
+   "review_note": "暂译，待考。两个希腊司令部共用短键，东西方向冲突，保留代号及共同地域。",
+   "state": "改译",
    "batch": "E4377",
-   "text": "ΤΣΑΜ",
-   "note": "实际多处 ΤΣΑΜ 与 Western Macedonia Army Section 关联；希腊历史资料 ΤΣΑΜ 为东马其顿，西马其顿为 ΤΣΔΜ。源资源方向冲突，保留原缩写待裁决。",
-   "review": "待裁决"
+   "text": "马其顿部队（ΤΣΑΜ）",
+   "note": "暂译，待考。两个希腊司令部共用短键，东西方向冲突，保留代号及共同地域。",
+   "review": "独立复核 R_HQ_RES01"
   },
   {
    "n": 4540,
@@ -75341,12 +75338,12 @@
    "source": "base/localization/eng/hqs.yml",
    "line": 534,
    "chi_line": 4692,
-   "review_note": "Western Macedonia Army Section 原文为西马其顿，但实际短码 ΤΣΑΜ 历史上为东马其顿。源资源方向冲突，当前译文暂保留，待后续实机识别。",
-   "state": "存疑",
+   "review_note": "暂译，待考。全名和WM确认西部，采用与集团军同级的功能译名，具体编制译法待证。",
+   "state": "改译",
    "batch": "E4542",
-   "text": "西马其顿野战集团军",
-   "note": "Western Macedonia Army Section 原文为西马其顿，但实际短码 ΤΣΑΜ 历史上为东马其顿。源资源方向冲突，当前译文暂保留，待后续实机识别。",
-   "review": "待裁决"
+   "text": "西马其顿集团军",
+   "note": "暂译，待考。全名和WM确认西部，采用与集团军同级的功能译名，具体编制译法待证。",
+   "review": "独立复核 R_HQ_RES01"
   },
   {
    "n": 4692,
@@ -166662,12 +166659,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 16,
    "chi_line": 10231,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。法军步兵模型，另有独立的101. DIF键。保留DIT，不认定为同一要塞师。",
+   "state": "改译",
    "batch": "B008",
-   "text": "101. DIT",
-   "note": "需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。",
-   "review": "待裁决"
+   "text": "第101师（DIT）",
+   "note": "暂译，待考。法军步兵模型，另有独立的101. DIF键。保留DIT，不认定为同一要塞师。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 10379,
@@ -174166,12 +174163,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 495,
    "chi_line": 10700,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 10847。husky 单位 161 隶属古佐尼第6集团军。西西里部署表列 136° Reggimento Costiero，另见独立海岸团记录，纠正“骑兵团”。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B008",
-   "text": "第136骑兵团",
-   "note": "需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。",
-   "review": "待裁决"
+   "text": "第136海岸团",
+   "note": "HISTORY-A 10847。husky 单位 161 隶属古佐尼第6集团军。西西里部署表列 136° Reggimento Costiero，另见独立海岸团记录，纠正“骑兵团”。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 10848,
@@ -176342,12 +176339,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 637,
    "chi_line": 10836,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "匈牙利战场编制资料与153. F.A.吻合，沿用现译。",
+   "state": "保留",
    "batch": "B008",
    "text": "第153野战训练师",
-   "note": "需核对缩写、编制、附加标记或专名与官方译文的对应关系；暂保留原译。",
-   "review": "待裁决"
+   "note": "匈牙利战场编制资料与153. F.A.吻合，沿用现译。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 10984,
@@ -178998,12 +178995,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 808,
    "chi_line": 11002,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "格鲁琼兹驻军史料与但泽走廊单位28对应，沿用波美拉尼亚译名。",
+   "state": "改译",
    "batch": "B009",
-   "text": "16. PDP",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "第16波美拉尼亚步兵师",
+   "note": "格鲁琼兹驻军史料与但泽走廊单位28对应，沿用波美拉尼亚译名。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 11150,
@@ -183046,12 +183043,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 1069,
    "chi_line": 11255,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 11402。bordeaux 单位 536 与 BETASOM 的 Divisione Atlantica Fucilieri di Marina 相符。1º 取游戏番号，Rst. 按同表 117. Jg (Rst) 的残部惯例，保留国别。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "保留",
    "batch": "B009",
    "text": "意大利第1大西洋海军步兵师（残部）",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "note": "HISTORY-A 11402。bordeaux 单位 536 与 BETASOM 的 Divisione Atlantica Fucilieri di Marina 相符。1º 取游戏番号，Rst. 按同表 117. Jg (Rst) 的残部惯例，保留国别。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 11403,
@@ -184118,12 +184115,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 1137,
    "chi_line": 11322,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 11469。blitzkrieg 单位 717。1940 年 6 月战史直接对应 1re DLINA，区别于 11466 的 DINA，保留“轻”。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B009",
-   "text": "1. DLINA",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "第1北非轻步兵师",
+   "note": "HISTORY-A 11469。blitzkrieg 单位 717。1940 年 6 月战史直接对应 1re DLINA，区别于 11466 的 DINA，保留“轻”。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 11470,
@@ -184646,12 +184643,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 1170,
    "chi_line": 11355,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "库尔斯克州档案文集记近卫第1特种工兵旅，O按独立处理，近卫前置与样本一致。",
+   "state": "改译",
    "batch": "B009",
-   "text": "1. GOIBr",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "近卫第1独立特种工兵旅",
+   "note": "库尔斯克州档案文集记近卫第1特种工兵旅，O按独立处理，近卫前置与样本一致。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 11503,
@@ -184758,12 +184755,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 1177,
    "chi_line": 11362,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 11509。ljubljana_gap 单位 681，司令部 49。1. gorski zdrug 与编制表第1山地旅相符，纠正守卫军。加国别区别 11582。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B009",
-   "text": "第1守卫军",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "克罗地亚第1山地旅",
+   "note": "HISTORY-A 11509。ljubljana_gap 单位 681，司令部 49。1. gorski zdrug 与编制表第1山地旅相符，纠正守卫军。加国别区别 11582。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 11510,
@@ -185350,12 +185347,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 1218,
    "chi_line": 11399,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "匈军史料列1. tábori huszár pótezred，沿用骑兵译法并补足野战补充性质。",
+   "state": "改译",
    "batch": "B009",
-   "text": "匈牙利第1替补骑兵团",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "匈牙利第1野战补充骑兵团",
+   "note": "匈军史料列1. tábori huszár pótezred，沿用骑兵译法并补足野战补充性质。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 11547,
@@ -185606,12 +185603,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 1234,
    "chi_line": 11415,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 11562。ljubljana_gap 单位 666。1944 年战报列第1 lovački zdrug，下辖猎兵团。与编制表交叉确认旅级，区别 11649 的芬军同号旅。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B010",
-   "text": "第1空降兵",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "克罗地亚第1猎兵旅",
+   "note": "HISTORY-A 11562。ljubljana_gap 单位 666。1944 年战报列第1 lovački zdrug，下辖猎兵团。与编制表交叉确认旅级，区别 11649 的芬军同号旅。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 11563,
@@ -193590,12 +193587,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 1753,
    "chi_line": 11915,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "匈牙利第24 határvadász zászlóalj有驻防记录，山地模型与边防任务相容。",
+   "state": "保留",
    "batch": "B011",
    "text": "第24边防营",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "note": "匈牙利第24 határvadász zászlóalj有驻防记录，山地模型与边防任务相容。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 12062,
@@ -200102,12 +200099,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 2172,
    "chi_line": 12322,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 12468。法军编制下的单位 322，波兰档案将 2 DSP 与在法国组建的 2 Dywizja Strzelców Pieszych 对应。保留波兰标识并区别 12424、12475 的普通步兵师。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B011",
-   "text": "2. DSP (pol)",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "波兰第2步枪师",
+   "note": "HISTORY-A 12468。法军编制下的单位 322，波兰档案将 2 DSP 与在法国组建的 2 Dywizja Strzelców Pieszych 对应。保留波兰标识并区别 12424、12475 的普通步兵师。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 12469,
@@ -209510,12 +209507,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 2770,
    "chi_line": 12910,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "北方集团军群有同号野战训练师，保安模型不代表军警营。",
+   "state": "改译",
    "batch": "B012",
-   "text": "第388军警营",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "第388野战训练师",
+   "note": "北方集团军群有同号野战训练师，保安模型不代表军警营。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 13057,
@@ -210086,12 +210083,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 2807,
    "chi_line": 12946,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "泰辛卷10记1942年组建，符合斯摩棱斯克1943单位192所处时期。",
+   "state": "改译",
    "batch": "B012",
-   "text": "第390军警营",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "第390野战训练师",
+   "note": "泰辛卷10记1942年组建，符合斯摩棱斯克1943单位192所处时期。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 13093,
@@ -210198,12 +210195,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 2814,
    "chi_line": 12953,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "斯摩棱斯克1943单位191，1942年组建，不能倒用后期保安番号。",
+   "state": "改译",
    "batch": "B012",
-   "text": "第391军警营",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "第391野战训练师",
+   "note": "斯摩棱斯克1943单位191，1942年组建，不能倒用后期保安番号。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 13100,
@@ -212150,12 +212147,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 2938,
    "chi_line": 13075,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 13221。ljubljana_gap 单位 679。奥西耶克研究列 3. lovački zdrug，温科夫齐记录另称第3猎兵旅，排除空降兵。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B012",
-   "text": "第3空降兵",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "克罗地亚第3猎兵旅",
+   "note": "HISTORY-A 13221。ljubljana_gap 单位 679。奥西耶克研究列 3. lovački zdrug，温科夫齐记录另称第3猎兵旅，排除空降兵。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 13222,
@@ -212630,12 +212627,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 2970,
    "chi_line": 13105,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。波河谷多延麾下山地单位，缺编制表，撤去无依据的军级。",
+   "state": "改译",
    "batch": "B012",
-   "text": "RdM第3军",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "第3部队（RdM）",
+   "note": "暂译，待考。波河谷多延麾下山地单位，缺编制表，撤去无依据的军级。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 13252,
@@ -212790,12 +212787,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 2980,
    "chi_line": 13115,
-   "review_note": "斯大林格勒单位442为 Soviet 坦克部队，disaster_on_the_don 隶属司令部26（3. Tank Army）；德文 PA 可印证坦克集团军，R 的具体含义各语种均未展开。保留 R 待裁决。",
-   "state": "存疑",
+   "review_note": "暂译，待考。顿河关卡隶属及苏军档案确认集团军主体，各语种均未展开R。",
+   "state": "改译",
    "batch": "B012",
    "text": "第3坦克集团军（R）",
-   "note": "斯大林格勒单位442为 Soviet 坦克部队，disaster_on_the_don 隶属司令部26（3. Tank Army）；德文 PA 可印证坦克集团军，R 的具体含义各语种均未展开。保留 R 待裁决。",
-   "review": "待裁决"
+   "note": "暂译，待考。顿河关卡隶属及苏军档案确认集团军主体，各语种均未展开R。",
+   "review": "独立复核 R_v120_soviet_units"
   },
   {
    "n": 13262,
@@ -218006,12 +218003,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 3309,
    "chi_line": 13441,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 13587。ljubljana_gap 单位 680，与 681 同属 49。4. gorski zdrug 有独立记录，译名按同组山地旅统一。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B013",
-   "text": "第4守卫军",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "克罗地亚第4山地旅",
+   "note": "HISTORY-A 13587。ljubljana_gap 单位 680，与 681 同属 49。4. gorski zdrug 有独立记录，译名按同组山地旅统一。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 13588,
@@ -218438,12 +218435,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 3336,
    "chi_line": 13468,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 13614。ljubljana_gap 单位 667。1944 年10月第4 lovački zdrug 作战报告可核实编号，兵种与 11562、13221 一致。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B013",
-   "text": "第4空降兵",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "克罗地亚第4猎兵旅",
+   "note": "HISTORY-A 13614。ljubljana_gap 单位 667。1944 年10月第4 lovački zdrug 作战报告可核实编号，兵种与 11562、13221 一致。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 13615,
@@ -218966,12 +218963,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 3370,
    "chi_line": 13501,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "巴纳特相关单位，匈军战序列第4野战补充师，步兵模型支持，纠正骑兵团。",
+   "state": "改译",
    "batch": "B013",
-   "text": "匈牙利第4骑兵团",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "匈牙利第4野战补充步兵师",
+   "note": "巴纳特相关单位，匈军战序列第4野战补充师，步兵模型支持，纠正骑兵团。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 13648,
@@ -221558,12 +221555,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 3535,
    "chi_line": 13663,
-   "review_note": "堡垒行动单位271为苏军突击部队；德俄资源均保留 bad，尚无关卡用途和后缀释义直接证据。只明确 A 的集团军层级，保留 bad 待裁决。",
-   "state": "存疑",
+   "review_note": "暂译，待考。与13808区分，保留原始变体标记bad，未证实是减员或低战力。",
+   "state": "改译",
    "batch": "B013",
    "text": "第55集团军 bad",
-   "note": "堡垒行动单位271为苏军突击部队；德俄资源均保留 bad，尚无关卡用途和后缀释义直接证据。只明确 A 的集团军层级，保留 bad 待裁决。",
-   "review": "待裁决"
+   "note": "暂译，待考。与13808区分，保留原始变体标记bad，未证实是减员或低战力。",
+   "review": "独立复核 R_v120_soviet_units"
   },
   {
    "n": 13810,
@@ -228630,12 +228627,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 3983,
    "chi_line": 14105,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "1944年匈罗边界战序有第6野战补充师，与第4、8师同型，未据总表推断具体战斗。",
+   "state": "改译",
    "batch": "B014",
-   "text": "匈牙利第6骑兵团",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "匈牙利第6野战补充步兵师",
+   "note": "1944年匈罗边界战序有第6野战补充师，与第4、8师同型，未据总表推断具体战斗。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 14252,
@@ -235894,12 +235891,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 4445,
    "chi_line": 14559,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "1944年匈军第8野战补充师的部署与巴纳特关卡步兵模型吻合。",
+   "state": "改译",
    "batch": "B015",
-   "text": "匈牙利第8骑兵团",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "匈牙利第8野战补充步兵师",
+   "note": "1944年匈军第8野战补充师的部署与巴纳特关卡步兵模型吻合。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 14706,
@@ -238886,12 +238883,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 4638,
    "chi_line": 14746,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 14892。belomorsk 芬军单位 169。芬兰军史资料明列 Aunuksen Heimosoturipataljoona（AHSP）。Aunus 沿用地图 2037 和集群 4291 的奥洛涅茨，保留营级。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B015",
-   "text": "AHSP",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "奥洛涅茨同族战士营",
+   "note": "HISTORY-A 14892。belomorsk 芬军单位 169。芬兰军史资料明列 Aunuksen Heimosoturipataljoona（AHSP）。Aunus 沿用地图 2037 和集群 4291 的奥洛涅茨，保留营级。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 14893,
@@ -239510,12 +239507,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 4682,
    "chi_line": 14785,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。意军单位529，保留地名和BA，炮台身份待证。",
+   "state": "改译",
    "batch": "B015",
-   "text": "帕赛尼炮兵部队",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "帕赛尼部队（BA）",
+   "note": "暂译，待考。意军单位529，保留地名和BA，炮台身份待证。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 14932,
@@ -241206,12 +241203,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 4795,
    "chi_line": 14891,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。意军单位799，保留原拼，不能凭相似装备名倒推部队名称。",
+   "state": "保留",
    "batch": "B016",
    "text": "CAMIIONETA",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "note": "暂译，待考。意军单位799，保留原拼，不能凭相似装备名倒推部队名称。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15038,
@@ -241238,12 +241235,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 4797,
    "chi_line": 14893,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 15039。tunis 单位 51 为法方步兵，隶属布拉德利美军第 II 军。比塞大战史明确 CFA 是美军指挥下的 Corps franc d’Afrique，排除同缩写的南非炮兵。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B016",
-   "text": "海角野战炮兵",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "非洲自由军团",
+   "note": "HISTORY-A 15039。tunis 单位 51 为法方步兵，隶属布拉德利美军第 II 军。比塞大战史明确 CFA 是美军指挥下的 Corps franc d’Afrique，排除同缩写的南非炮兵。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 15040,
@@ -241286,12 +241283,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 4800,
    "chi_line": 14896,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。荷军单位429仅见总表，不能确认海尔德防区，保留代号。",
+   "state": "改译",
    "batch": "B016",
-   "text": "CSH",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "CSH部队",
+   "note": "暂译，待考。荷军单位429仅见总表，不能确认海尔德防区，保留代号。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15043,
@@ -241302,12 +241299,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 4801,
    "chi_line": 14897,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "荷军编制表CZ指泽兰司令官，关卡以所辖步兵作战单位呈现。",
+   "state": "改译",
    "batch": "B016",
-   "text": "CZ",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "泽兰防区部队",
+   "note": "荷军编制表CZ指泽兰司令官，关卡以所辖步兵作战单位呈现。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15044,
@@ -243974,12 +243971,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 4973,
    "chi_line": 15064,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 15210。munchen 与 tiraspol 单位 177。罗军文献明确 Divizia 35 Infanterie Rezervă，R 表预备，纠正“步枪”，保留现译国别。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B016",
-   "text": "罗马尼亚第35师（步枪）",
-   "note": "缩写、后缀或部队名称的对应关系待结合上下文核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "罗马尼亚第35预备步兵师",
+   "note": "HISTORY-A 15210。munchen 与 tiraspol 单位 177。罗军文献明确 Divizia 35 Infanterie Rezervă，R 表预备，纠正“步枪”，保留现译国别。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 15211,
@@ -245910,12 +245907,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5100,
    "chi_line": 15185,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。两个战役总表的单位68共用英军模型，国籍与编制尚不能据此确定。",
+   "state": "改译",
    "batch": "B017",
-   "text": "FPB",
-   "note": "缩写或专名及其编制关系待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "FPB部队",
+   "note": "暂译，待考。两个战役总表的单位68共用英军模型，国籍与编制尚不能据此确定。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15332,
@@ -246374,12 +246371,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5129,
    "chi_line": 15214,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。斯海尔德单位487采用静态守备模型，按用途暂译，FWS全称待查。",
+   "state": "改译",
    "batch": "B017",
-   "text": "FWS",
-   "note": "缩写或专名及其编制关系待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "FWS守备部队",
+   "note": "暂译，待考。斯海尔德单位487采用静态守备模型，按用途暂译，FWS全称待查。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15361,
@@ -247750,12 +247747,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5220,
    "chi_line": 15300,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。但泽走廊单位37，边防模型与G.2配对，不断定团或指挥部。",
+   "state": "改译",
    "batch": "B017",
-   "text": "G.1",
-   "note": "缩写或专名及其编制关系待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "第1边防部队",
+   "note": "暂译，待考。但泽走廊单位37，边防模型与G.2配对，不断定团或指挥部。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15447,
@@ -247766,12 +247763,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5221,
    "chi_line": 15301,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。但泽走廊单位40，与G.1同型，具体层级待查。",
+   "state": "改译",
    "batch": "B017",
-   "text": "G.2",
-   "note": "缩写或专名及其编制关系待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "第2边防部队",
+   "note": "暂译，待考。但泽走廊单位40，与G.1同型，具体层级待查。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15448,
@@ -248182,12 +248179,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5248,
    "chi_line": 15327,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "哥特防线单位586，1944年10月改团前为Grenadier-Lehr-Brigade。",
+   "state": "改译",
    "batch": "B017",
-   "text": "L掷弹兵团旅",
-   "note": "缩写或专名及其编制关系待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "掷弹兵教导旅",
+   "note": "哥特防线单位586，1944年10月改团前为Grenadier-Lehr-Brigade。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15474,
@@ -253494,12 +253491,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5586,
    "chi_line": 15659,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。泰辛卷14区分海岸与空降猎兵。I/的下属层级未证，保留原序号。",
+   "state": "改译",
    "batch": "B019",
-   "text": "空降猎兵团“勃兰登堡”1营",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "“勃兰登堡”海岸猎兵营（I）",
+   "note": "暂译，待考。泰辛卷14区分海岸与空降猎兵。I/的下属层级未证，保留原序号。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15806,
@@ -253798,12 +253795,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5607,
    "chi_line": 15678,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。南斯拉夫骑兵模型支持功能短名，保留KB，不能确认旅级。",
+   "state": "改译",
    "batch": "B019",
-   "text": "KB科莫维",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "科莫维骑兵（KB）",
+   "note": "暂译，待考。南斯拉夫骑兵模型支持功能短名，保留KB，不能确认旅级。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15825,
@@ -255574,12 +255571,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5727,
    "chi_line": 15789,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "北非战史有KODAT对应德阿部队指挥机构，单位表邻项支持该地区。",
+   "state": "改译",
    "batch": "B019",
-   "text": "科达特",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "德阿部队指挥部",
+   "note": "北非战史有KODAT对应德阿部队指挥机构，单位表邻项支持该地区。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15936,
@@ -256006,12 +256003,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5754,
    "chi_line": 15816,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。喀尔巴阡单位1024，保留Kom.，兵力值不能证明连级。",
+   "state": "改译",
    "batch": "B020",
-   "text": "第1连级战斗群",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "第1战斗群（Kom.）",
+   "note": "暂译，待考。喀尔巴阡单位1024，保留Kom.，兵力值不能证明连级。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15963,
@@ -256310,12 +256307,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5775,
    "chi_line": 15835,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "波兰资料直接对应LOW与Lądowa Obrona Wybrzeża，但泽走廊单位38。",
+   "state": "改译",
    "batch": "B020",
-   "text": "LOW",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "海岸陆上防御部队",
+   "note": "波兰资料直接对应LOW与Lądowa Obrona Wybrzeża，但泽走廊单位38。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 15982,
@@ -256598,12 +256595,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5793,
    "chi_line": 15853,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。卢布尔雅那方向单位682，无番号，尚不能确认具体团名。",
+   "state": "改译",
    "batch": "B020",
-   "text": "L.P.",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "L.P.部队",
+   "note": "暂译，待考。卢布尔雅那方向单位682，无番号，尚不能确认具体团名。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 16000,
@@ -256870,12 +256867,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 5812,
    "chi_line": 15870,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 16016。desert 与 compass 单位 170 的 MI 及希腊骑兵模型，对应 Μεραρχία Ιππικού。希腊军史明确区分骑兵师和骑兵旅。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "保留",
    "batch": "B020",
    "text": "希腊骑兵师",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "note": "HISTORY-A 16016。desert 与 compass 单位 170 的 MI 及希腊骑兵模型，对应 Μεραρχία Ιππικού。希腊军史明确区分骑兵师和骑兵旅。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 16017,
@@ -262134,12 +262131,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 6163,
    "chi_line": 16199,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 16345。芬兰缩写表中 Rv.Pr. 对应 ratsuväkiprikaati。三关的芬军骑兵单位 179 与此相符，沿用 16758 现有译名。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B021",
-   "text": "Rv.Pr.",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "芬兰骑兵旅",
+   "note": "HISTORY-A 16345。芬兰缩写表中 Rv.Pr. 对应 ratsuväkiprikaati。三关的芬军骑兵单位 179 与此相符，沿用 16758 现有译名。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 16346,
@@ -262694,12 +262691,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 6198,
    "chi_line": 16234,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "山地模型与1943年10月授予的番号相符，无关卡部署佐证，不附加荣誉名。",
+   "state": "改译",
    "batch": "B021",
-   "text": "SS GR. 12",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "党卫军第12山地猎兵团",
+   "note": "山地模型与1943年10月授予的番号相符，无关卡部署佐证，不附加荣誉名。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 16381,
@@ -265334,12 +265331,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 6399,
    "chi_line": 16399,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。单位798使用装甲模型，专名来源未明，保留原拼，排除战后事件。",
+   "state": "保留",
    "batch": "B022",
    "text": "TANCAZO",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "note": "暂译，待考。单位798使用装甲模型，专名来源未明，保留原拼，排除战后事件。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 16546,
@@ -265350,12 +265347,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 6400,
    "chi_line": 16400,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "TBF指弗里斯兰地区司令官，低地国家关卡单位407为防区作战部队。",
+   "state": "改译",
    "batch": "B022",
-   "text": "TBF",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "弗里斯兰防区部队",
+   "note": "TBF指弗里斯兰地区司令官，低地国家关卡单位407为防区作战部队。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 16547,
@@ -265366,12 +265363,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 6401,
    "chi_line": 16401,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "TBO指上艾瑟尔地区司令官，单位431，保留原有尾空格。",
+   "state": "改译",
    "batch": "B022",
-   "text": "TBO ",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "上艾瑟尔防区部队 ",
+   "note": "TBO指上艾瑟尔地区司令官，单位431，保留原有尾空格。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 16548,
@@ -265382,12 +265379,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 6402,
    "chi_line": 16402,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "TBZL指南林堡地区司令官，低地国家单位427为步兵。",
+   "state": "改译",
    "batch": "B022",
-   "text": "TBZL",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "南林堡防区部队",
+   "note": "TBZL指南林堡地区司令官，低地国家单位427为步兵。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 16549,
@@ -265862,12 +265859,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 6432,
    "chi_line": 16432,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "暂译，待考。希腊单位537，骑兵模型不能证明旅级，保留代号。",
+   "state": "改译",
    "batch": "B022",
-   "text": "TM",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "TM部队",
+   "note": "暂译，待考。希腊单位537，骑兵模型不能证明旅级，保留代号。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 16579,
@@ -266870,12 +266867,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 6500,
    "chi_line": 16495,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "华沙国民防卫旅在泽格热一带有防御记录，与莫德林单位783相符。",
+   "state": "改译",
    "batch": "B023",
-   "text": "WBON",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "华沙国民防卫旅",
+   "note": "华沙国民防卫旅在泽格热一带有防御记录，与莫德林单位783相符。",
+   "review": "独立复核 R_HISTORY_FINAL"
   },
   {
    "n": 16642,
@@ -267574,12 +267571,12 @@
    "source": "base/localization/eng/units.yml",
    "line": 6555,
    "chi_line": 16539,
-   "review_note": "",
-   "state": "存疑",
+   "review_note": "HISTORY-A 16685。marita 单位 531，desert 与 compass 单位 110。希腊资料明确写 ΧΙΧ Μηχανοκίνητη Μεραρχία。按部队称号译，模型 mot 仅反映游戏机动类别。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "state": "改译",
    "batch": "B023",
-   "text": "XIX.MM",
-   "note": "缩写、编号关系或专名译法待核实，暂保留原译。",
-   "review": "待裁决"
+   "text": "第19机械化师",
+   "note": "HISTORY-A 16685。marita 单位 531，desert 与 compass 单位 110。希腊资料明确写 ΧΙΧ Μηχανοκίνητη Μεραρχία。按部队称号译，模型 mot 仅反映游戏机动类别。 见 reports/GEMINI-HISTORY-60/HISTORY-A-review.md。",
+   "review": "独立复核 R_HISTORY_A"
   },
   {
    "n": 16686,

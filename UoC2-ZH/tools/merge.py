@@ -86,6 +86,7 @@ def run(final_with_deferred=False):
  for n,s in src.items():
   if s['en'] is not None:
    require(all(s[k]==rows[n][k] for k in ('k','en','zh','text','state','review_note')),f'分片与预览不一致 {n}')
+ stage.setdefault('存疑',0)  # 离线对照页也要能读取零待决的快照。
  write(W/'translation_status.json',dict(build='25892462',source_hash=sha(B/'inventory/files.json'),total=total,covered=len(seen),unread=total-len(seen),reviewed=len(rev)+50,states=stage,modules=bymodule,entries=list(src.values())))
  fields=['n','module','k','en','zh','text','state','review','batch','note','review_note','source','line','chi_line']
  heads=['序号','模块','键路径','英文原文','官方中文','精校候选','结论','复核','批次','依据','复核依据','英文来源','英文行','中文行']

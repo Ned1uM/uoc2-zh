@@ -1,8 +1,10 @@
 # HISTORY-A 史料复核与裁决
 
-[任务原文](HISTORY-A.txt) · [Gemini 原始回稿](HISTORY-A.raw.jsonl) · [原始清单及流程](README.md)
+[任务原文](https://github.com/Ned1uM/uoc2-zh/blob/ad17295/UoC2-ZH/reports/GEMINI-HISTORY-60/HISTORY-A.txt) · [Gemini 原始回稿](HISTORY-A.raw.jsonl) · [最终合并与待考清单](README.md)
 
 Build 25892462，工作稿基线 ff1fb73，候选 v1.5.1-rc.1。回稿 SHA-256 `e27a925f00275ca731c2d6531cfcc3329ec8209c3647dc7b38c0aac88eb72b10`。
+
+> 本页记录 A 批初次裁决。以下待证项已在最终合并时确定暂译。
 
 ## 本批结论
 
