@@ -1,0 +1,106 @@
+《统一指挥 II》简体中文译名考证  ·  HISTORY-B2
+苏联、匈牙利、英国与南斯拉夫部队  |  10 条  |  Build 25892462  |  v1.5.1-rc.1
+
+给 Gemini 的研究提示
+
+请联网考证以下 10 个二战军事史词条，逐项判断当前暂译是否准确。优先查当事国原语档案、同期战斗序列、官方战史和学术专著。结合年代、战区、番号和上下级关系，说明资料怎样对应游戏中的具体单位。异常拼写、后缀或疑似内部代号若无法证实，请保留疑点。
+
+每条标题引号内是英文语言表原文，可能含其他语言。游戏键和路径仅供定位，文件夹名可用作检索线索。模型可能复用，战役单位表也可能包含未出场单位。请区分历史称号、游戏设定和译名建议，避免只凭缩写相同或模型相近认定兵种。
+
+请交回 HISTORY-B2.jsonl（UTF-8），也可直接给出一个 JSONL 代码块。按清单顺序每条一行，共 10 行，n 使用原序号。note 用中文写明判断、依据和可核查出处，网页列题名、直达链接及相关段落，书籍或档案列卷页或档号。资料不足时说明已查范围和证据缺口。以下三种格式任选其一，示例中的 0 只表示序号位置。
+
+确认现译  {"n":0,"note":"证据与出处"}
+建议改译  {"n":0,"text":"完整中文译名","note":"改译依据与出处"}
+仍有疑问  {"n":0,"state":"存疑","note":"已知事实、查阅资料与未解问题"}
+
+本批序号  11502, 13261, 13809, 11546, 12061, 13647, 14251, 14705, 15331, 15824
+
+【11502】 苏联  ·  "1. GOIBr"
+官方中文  "1. GOIBr"
+当前暂译  "1. GOIBr"
+德语版  "1. GOIBr"    俄语版  "1. GOIBr"
+考证问题  查俄语原称与 GOIBr 的拉丁转写，核实近卫属性、兵种和层级。
+游戏模型  sov_ginf_dlc8
+游戏键  id_unit_name_brief_1_dot__GOIBr
+关卡与战役记录  dlc8/data/campaigns/kursk.usc/units.yml
+
+【13261】 苏联  ·  "3. TA (R)"
+官方中文  "第3坦克部队（后备军）"
+当前暂译  "第3坦克集团军（R）"
+德语版  "3. PA (R)"    俄语版  "3. TA (R)"
+考证问题  集团军层级已有依据。重点查单位 442 在 disaster_on_the_don 对应司令部 26 的 (R)，勿套用罗马尼亚 R。
+游戏模型  sov_gtank_dlc4
+游戏键  id_unit_name_brief_3_dot__TA__lparenthesis_R_rparenthesis_
+关卡与战役记录  dlc4/data/campaigns/stalingrad.usc/scenarios/disaster_on_the_don/units.yml  /  dlc4/data/campaigns/stalingrad.usc/units.yml  /  dlc4/data/scenarios/seydlitz.usc/units.yml
+
+【13809】 苏联  ·  "55. A bad"
+官方中文  "第55 A bad"
+当前暂译  "第55集团军 bad"
+德语版  "55. A bad"    俄语版  "55. A bad"
+考证问题  堡垒行动单位 271 的集团军层级已有依据。核查小写 bad 是否为内部标记、变体或史称，不能证实时保留。
+游戏模型  sov_ass_dlc8
+游戏键  id_unit_name_brief_55_dot__A_bad
+关卡与战役记录  dlc8/data/campaigns/zitadelle.usc/units.yml
+
+【11546】 匈牙利  ·  "1. Huszár tábori P"
+官方中文  "匈牙利第1替补骑兵团"
+当前暂译  "匈牙利第1替补骑兵团"
+德语版  "1. Huszár tábori P"    俄语版  "1. Huszár tábori P"
+考证问题  查 Huszár tábori P 中 P 的完整写法，分别核验“替补”和“团”。
+游戏模型  hun_inf_dlc9
+游戏键  id_unit_name_brief_1_dot__Husz_r_t_bori_P
+关卡与战役记录  dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/units.yml  /  dlc9/data/campaigns/balaton.usc/scenarios/battle_for_hungary/units.yml  /  dlc9/data/campaigns/balaton.usc/units.yml
+
+【12061】 匈牙利  ·  "24. HZ"
+官方中文  "第24边防营"
+当前暂译  "第24边防营"
+德语版  "24. HZ"    俄语版  "24. HZ"
+考证问题  核对匈牙利 HZ 在雅西至基什尼奥夫方向的第24单位，查“边防营”有无依据。
+游戏模型  hun_mtn_dlc9
+游戏键  id_unit_name_brief_24_dot__HZ
+关卡与战役记录  dlc9/data/campaigns/berlin.usc/scenarios/iasi_kishinev/units.yml  /  dlc9/data/campaigns/berlin.usc/units.yml
+
+【13647】 匈牙利  ·  "4. Tábori H"
+官方中文  "匈牙利第4骑兵团"
+当前暂译  "匈牙利第4骑兵团"
+德语版  "4. Tábori H"    俄语版  "4. Tábori H"
+考证问题  核查 Tábori H 原语全称和第4单位层级，与 14251、14705 对照。
+游戏模型  hun_inf2_dlc9
+游戏键  id_unit_name_brief_4_dot__T_bori_H
+关卡与战役记录  dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/units.yml  /  dlc9/data/campaigns/balaton.usc/scenarios/battle_for_hungary/units.yml  /  dlc9/data/campaigns/balaton.usc/units.yml  /  dlc9/data/campaigns/berlin.usc/scenarios/carpathian_campaign/units.yml  /  dlc9/data/campaigns/berlin.usc/units.yml
+
+【14251】 匈牙利  ·  "6. Tábori H"
+官方中文  "匈牙利第6骑兵团"
+当前暂译  "匈牙利第6骑兵团"
+德语版  "6. Tábori H"    俄语版  "6. Tábori H"
+考证问题  核查第6单位的实际番号及“骑兵团”证据，未见部署时说明。
+游戏模型  hun_inf2_dlc9
+游戏键  id_unit_name_brief_6_dot__T_bori_H
+关卡与战役记录  dlc9/data/campaigns/balaton.usc/units.yml  /  dlc9/data/campaigns/berlin.usc/units.yml
+
+【14705】 匈牙利  ·  "8. Tábori H"
+官方中文  "匈牙利第8骑兵团"
+当前暂译  "匈牙利第8骑兵团"
+德语版  "8. Tábori H"    俄语版  "8. Tábori H"
+考证问题  核查第8单位跨战役使用时期及编制有无变更。
+游戏模型  hun_inf2_dlc9
+游戏键  id_unit_name_brief_8_dot__T_bori_H
+关卡与战役记录  dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/units.yml  /  dlc9/data/campaigns/balaton.usc/scenarios/battle_for_hungary/units.yml  /  dlc9/data/campaigns/balaton.usc/units.yml  /  dlc9/data/campaigns/berlin.usc/scenarios/budapest/units.yml  /  dlc9/data/campaigns/berlin.usc/scenarios/carpathian_campaign/units.yml  /  dlc9/data/campaigns/berlin.usc/units.yml
+
+【15331】 英国与南斯拉夫  ·  "FPB"
+官方中文  "FPB"
+当前暂译  "FPB"
+德语版  "FPB"    俄语版  "FPB"
+考证问题  查 FPB 在英军相关作战序列中的含义，不能仅凭英国步兵模型判定国别。
+游戏模型  uk_inf_42
+游戏键  id_unit_name_brief_FPB
+关卡与战役记录  base/data/campaigns/france.usc/units.yml  /  base/data/campaigns/west.usc/units.yml
+
+【15824】 英国与南斯拉夫  ·  "KB Komovi"
+官方中文  "KB科莫维"
+当前暂译  "KB科莫维"
+德语版  "KB Komovi"    俄语版  "KB Komovi"
+考证问题  查 KB、Komovi 的原语称谓，分别说明建制和专名依据。
+游戏模型  yug_cav_41
+游戏键  id_unit_name_brief_KB_Komovi
+关卡与战役记录  dlc1/data/campaigns/blitzkrieg.usc/units.yml
