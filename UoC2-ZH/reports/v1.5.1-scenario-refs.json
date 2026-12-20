@@ -1,0 +1,154 @@
+{
+  "version": "v1.5.1-rc.1",
+  "packages": {
+    "base": {
+      "files": 102,
+      "objectives": 572,
+      "references": 666,
+      "source_missing": 0
+    },
+    "dlc1": {
+      "files": 25,
+      "objectives": 180,
+      "references": 191,
+      "source_missing": 0
+    },
+    "dlc10": {
+      "files": 16,
+      "objectives": 113,
+      "references": 113,
+      "source_missing": 0
+    },
+    "dlc2": {
+      "files": 25,
+      "objectives": 159,
+      "references": 164,
+      "source_missing": 0
+    },
+    "dlc3": {
+      "files": 15,
+      "objectives": 71,
+      "references": 71,
+      "source_missing": 0
+    },
+    "dlc4": {
+      "files": 28,
+      "objectives": 176,
+      "references": 176,
+      "source_missing": 0
+    },
+    "dlc5": {
+      "files": 11,
+      "objectives": 67,
+      "references": 67,
+      "source_missing": 0
+    },
+    "dlc6": {
+      "files": 23,
+      "objectives": 152,
+      "references": 152,
+      "source_missing": 0
+    },
+    "dlc7": {
+      "files": 26,
+      "objectives": 181,
+      "references": 181,
+      "source_missing": 0
+    },
+    "dlc8": {
+      "files": 32,
+      "objectives": 191,
+      "references": 218,
+      "source_missing": 5
+    },
+    "dlc9": {
+      "files": 34,
+      "objectives": 231,
+      "references": 256,
+      "source_missing": 0
+    }
+  },
+  "source_missing": [
+    {
+      "file": "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml",
+      "objective": 1,
+      "field": "name_full",
+      "key": "id_objective_name_full_Spas_minus_Demensk",
+      "brief": "id_objective_name_brief_Spas_minus_Demensk",
+      "brief_present": true
+    },
+    {
+      "file": "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml",
+      "objective": 2,
+      "field": "name_full",
+      "key": "id_objective_name_full_Yelnya",
+      "brief": "id_objective_name_brief_Yelnya",
+      "brief_present": true
+    },
+    {
+      "file": "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml",
+      "objective": 3,
+      "field": "name_full",
+      "key": "id_objective_name_full_Yartsevo",
+      "brief": "id_objective_name_brief_Yartsevo",
+      "brief_present": true
+    },
+    {
+      "file": "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml",
+      "objective": 5,
+      "field": "name_full",
+      "key": "id_objective_name_full_Dorogobuzh",
+      "brief": "id_objective_name_brief_Dorogobuzh",
+      "brief_present": true
+    },
+    {
+      "file": "dlc8/data/campaigns/kursk.usc/scenarios/smolensk1943/objectives.yml",
+      "objective": 2,
+      "field": "name_full",
+      "key": "id_objective_name_full_Roslavl",
+      "brief": "id_objective_name_brief_Roslavl",
+      "brief_present": true
+    }
+  ],
+  "actual_brief_full_pairs": 128,
+  "actual_same_english_pairs": 70,
+  "cross_module_groups": 681,
+  "allowed_title_variants": [
+    {
+      "english": "Krivoy Rog",
+      "translations": [
+        "克里沃罗格",
+        "克里沃罗格之战"
+      ],
+      "ids": [
+        1676,
+        5953,
+        7251
+      ]
+    },
+    {
+      "english": "Kasserine Pass",
+      "translations": [
+        "卡塞林隘口",
+        "卡塞林隘口战役"
+      ],
+      "ids": [
+        5880,
+        7239
+      ]
+    },
+    {
+      "english": "Monte Cassino",
+      "translations": [
+        "卡西诺山",
+        "卡西诺山战役"
+      ],
+      "ids": [
+        6116,
+        7279
+      ]
+    }
+  ],
+  "candidate_missing": 0,
+  "game_tested": false
+}

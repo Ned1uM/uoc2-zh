@@ -6,8 +6,8 @@
  "unread": 0,
  "reviewed": 16747,
  "states": {
-  "保留": 9776,
-  "改译": 6969,
+  "保留": 9773,
+  "改译": 6972,
   "存疑": 60
  },
  "modules": {
@@ -74,8 +74,8 @@
    "改译": 97
   },
   "entities": {
-   "保留": 1120,
-   "改译": 275,
+   "保留": 1119,
+   "改译": 276,
    "存疑": 3
   },
   "hqs": {
@@ -150,8 +150,8 @@
    "改译": 341
   },
   "units": {
-   "保留": 3278,
-   "改译": 3112,
+   "保留": 3276,
+   "改译": 3114,
    "存疑": 52
   }
  },
@@ -63405,11 +63405,11 @@
    "source": "base/localization/eng/entities.yml",
    "line": 1261,
    "chi_line": 8144,
-   "review_note": "Georgy Konstantinovich Zhukov / ZHUKOV：将领资源短全名及俄德拼写均可对应现译“格奥尔吉·康斯坦丁诺维奇·朱可夫”，保留；base/data/entity_types/generals/sov_zhukov.yml",
-   "state": "保留",
+   "review_note": "用户指定 Georgy Konstantinovich Zhukov 全名采用“格奥尔基·康斯坦丁诺维奇·朱可夫”。仅修正 3945 的名字音译，3944 短名保留“朱可夫”。对应 base/data/entity_types/generals/sov_zhukov.yml",
+   "state": "改译",
    "batch": "E09",
-   "text": "格奥尔吉·康斯坦丁诺维奇·朱可夫",
-   "note": "校核姓名、国家与部队类别，避免将骑兵、装甲兵或空降兵混为一类。",
+   "text": "格奥尔基·康斯坦丁诺维奇·朱可夫",
+   "note": "用户指定 Georgy Konstantinovich Zhukov 全名采用“格奥尔基·康斯坦丁诺维奇·朱可夫”。仅修正 3945 的名字音译，3944 短名保留“朱可夫”。对应 base/data/entity_types/generals/sov_zhukov.yml",
    "review": "独立复核 R_ENT_GEN01"
   },
   {
@@ -166470,11 +166470,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 3,
    "chi_line": 10219,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_dlc4, ger_jag_dlc4",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_dlc4, ger_jag_dlc4；v1.5.1 UI-05：英文部队名 100. Jäger (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2722。",
    "state": "改译",
    "batch": "B008",
-   "text": "第100猎兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_dlc4, ger_jag_dlc4",
+   "text": "第100猎兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_dlc4, ger_jag_dlc4；v1.5.1 UI-05：英文部队名 100. Jäger (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2722。",
    "review": "规则复核 R_units"
   },
   {
@@ -168566,11 +168566,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 137,
    "chi_line": 10350,
-   "review_note": "10. Indian Div. (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ind_gur_42, ind_inf_dlc7",
+   "review_note": "10. Indian Div. (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ind_gur_42, ind_inf_dlc7；v1.5.1 UI-05：英文部队名 10. Indian Div. (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:1494。",
    "state": "改译",
    "batch": "B008",
-   "text": "印度第10师（−）",
-   "note": "10. Indian Div. (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ind_gur_42, ind_inf_dlc7",
+   "text": "印度第10师（缺编）",
+   "note": "10. Indian Div. (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ind_gur_42, ind_inf_dlc7；v1.5.1 UI-05：英文部队名 10. Indian Div. (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:1494。",
    "review": "独立复核 R_adjudicate"
   },
   {
@@ -169590,11 +169590,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 202,
    "chi_line": 10414,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 113. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2686。",
    "state": "改译",
    "batch": "B003",
-   "text": "第113步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "text": "第113步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 113. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2686。",
    "review": "规则复核 R_units"
   },
   {
@@ -173382,11 +173382,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 441,
    "chi_line": 10651,
-   "review_note": "131ª DC \"Centauro\" (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ita_arm_42, ita_spec_42_opt",
+   "review_note": "131ª DC \"Centauro\" (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ita_arm_42, ita_spec_42_opt；v1.5.1 UI-05：英文部队名 131ª DC \"Centauro\" (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/scenarios/kasserine_axis.usc/units.yml:14。",
    "state": "改译",
    "batch": "B008",
-   "text": "第131“半人马”装甲师（−）",
-   "note": "131ª DC \"Centauro\" (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ita_arm_42, ita_spec_42_opt",
+   "text": "第131“半人马”装甲师（缺编）",
+   "note": "131ª DC \"Centauro\" (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ita_arm_42, ita_spec_42_opt；v1.5.1 UI-05：英文部队名 131ª DC \"Centauro\" (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/scenarios/kasserine_axis.usc/units.yml:14。",
    "review": "独立复核 R_adjudicate"
   },
   {
@@ -176086,11 +176086,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 619,
    "chi_line": 10820,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_eng_42, uk_inf_dlc7",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_eng_42, uk_inf_dlc7；v1.5.1 UI-05：英文部队名 150. Infantry Bde. (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:594。",
    "state": "改译",
    "batch": "B008",
-   "text": "第150步兵旅（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_eng_42, uk_inf_dlc7",
+   "text": "第150步兵旅（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_eng_42, uk_inf_dlc7；v1.5.1 UI-05：英文部队名 150. Infantry Bde. (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:594。",
    "review": "规则复核 R_units"
   },
   {
@@ -176166,11 +176166,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 625,
    "chi_line": 10825,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_inf_dlc7, uk_recon_dlc6",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_inf_dlc7, uk_recon_dlc6；v1.5.1 UI-05：英文部队名 151. Infantry Bde. (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:602。",
    "state": "改译",
    "batch": "B008",
-   "text": "第151步兵旅（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_inf_dlc7, uk_recon_dlc6",
+   "text": "第151步兵旅（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 uk_inf_dlc7, uk_recon_dlc6；v1.5.1 UI-05：英文部队名 151. Infantry Bde. (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:602。",
    "review": "规则复核 R_units"
   },
   {
@@ -179110,11 +179110,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 815,
    "chi_line": 11009,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4, ger_towed_at_dlc4_opt",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4, ger_towed_at_dlc4_opt；v1.5.1 UI-05：英文部队名 16. PzD (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2745。",
    "state": "改译",
    "batch": "B009",
-   "text": "第16装甲师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4, ger_towed_at_dlc4_opt",
+   "text": "第16装甲师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4, ger_towed_at_dlc4_opt；v1.5.1 UI-05：英文部队名 16. PzD (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2745。",
    "review": "规则复核 R_units"
   },
   {
@@ -182806,11 +182806,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 1053,
    "chi_line": 11240,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4；v1.5.1 UI-05：英文部队名 19. PzD (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2769。",
    "state": "改译",
    "batch": "B009",
-   "text": "第19装甲师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4",
+   "text": "第19装甲师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4；v1.5.1 UI-05：英文部队名 19. PzD (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2769。",
    "review": "规则复核 R_units"
   },
   {
@@ -189814,11 +189814,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 1510,
    "chi_line": 11678,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 218. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:3289。",
    "state": "改译",
    "batch": "B003",
-   "text": "第218步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "text": "第218步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 218. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:3289。",
    "review": "规则复核 R_units"
   },
   {
@@ -193846,11 +193846,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 1770,
    "chi_line": 11931,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4, ger_recon_41",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4, ger_recon_41；v1.5.1 UI-05：英文部队名 24. PzD (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2749。",
    "state": "改译",
    "batch": "B011",
-   "text": "第24装甲师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4, ger_recon_41",
+   "text": "第24装甲师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc4, ger_recon_41；v1.5.1 UI-05：英文部队名 24. PzD (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2749。",
    "review": "规则复核 R_units"
   },
   {
@@ -197526,11 +197526,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 2004,
    "chi_line": 12161,
-   "review_note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 ger_sich_dlc4。",
-   "state": "保留",
+   "review_note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 ger_sich_dlc4。；v1.5.1 UI-05：英文部队名 286. SD (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:3269。",
+   "state": "改译",
    "batch": "B011",
-   "text": "第286警备师（-）",
-   "note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 ger_sich_dlc4。",
+   "text": "第286警备师（缺编）",
+   "note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 ger_sich_dlc4。；v1.5.1 UI-05：英文部队名 286. SD (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:3269。",
    "review": "独立复核 R_FINAL_ADJ01"
   },
   {
@@ -198678,11 +198678,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 2080,
    "chi_line": 12233,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_41_opt",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_41_opt；v1.5.1 UI-05：英文部队名 295. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2726。",
    "state": "改译",
    "batch": "B003",
-   "text": "第295步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_41_opt",
+   "text": "第295步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_41_opt；v1.5.1 UI-05：英文部队名 295. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2726。",
    "review": "规则复核 R_units"
   },
   {
@@ -198790,11 +198790,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 2087,
    "chi_line": 12240,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc3",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc3；v1.5.1 UI-05：英文部队名 297. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2702。",
    "state": "改译",
    "batch": "B003",
-   "text": "第297步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc3",
+   "text": "第297步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc3；v1.5.1 UI-05：英文部队名 297. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2702。",
    "review": "规则复核 R_units"
   },
   {
@@ -199158,11 +199158,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 2110,
    "chi_line": 12263,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ；v1.5.1 UI-05：英文部队名 29. ID (mot.) (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2736。",
    "state": "改译",
    "batch": "B011",
-   "text": "第29步兵师（摩托化）（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ",
+   "text": "第29步兵师（摩托化）（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ；v1.5.1 UI-05：英文部队名 29. ID (mot.) (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2736。",
    "review": "规则复核 R_units"
   },
   {
@@ -202406,11 +202406,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 2321,
    "chi_line": 12466,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_42",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_42；v1.5.1 UI-05：英文部队名 305. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2714。",
    "state": "改译",
    "batch": "B003",
-   "text": "第305步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_42",
+   "text": "第305步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_42；v1.5.1 UI-05：英文部队名 305. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2714。",
    "review": "规则复核 R_units"
   },
   {
@@ -208582,11 +208582,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 2712,
    "chi_line": 12852,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_42",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_42；v1.5.1 UI-05：英文部队名 371. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2753。",
    "state": "改译",
    "batch": "B003",
-   "text": "第371步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_42",
+   "text": "第371步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_arty_42；v1.5.1 UI-05：英文部队名 371. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2753。",
    "review": "规则复核 R_units"
   },
   {
@@ -208774,11 +208774,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 2724,
    "chi_line": 12864,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 376. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2698。",
    "state": "改译",
    "batch": "B003",
-   "text": "第376步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "text": "第376步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 376. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2698。",
    "review": "规则复核 R_units"
   },
   {
@@ -209382,11 +209382,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 2762,
    "chi_line": 12902,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc3",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc3；v1.5.1 UI-05：英文部队名 384. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2690。",
    "state": "改译",
    "batch": "B003",
-   "text": "第384步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc3",
+   "text": "第384步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc3；v1.5.1 UI-05：英文部队名 384. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2690。",
    "review": "规则复核 R_units"
   },
   {
@@ -209606,11 +209606,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 2776,
    "chi_line": 12916,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 389. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2710。",
    "state": "改译",
    "batch": "B003",
-   "text": "第389步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "text": "第389步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 389. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2710。",
    "review": "规则复核 R_units"
   },
   {
@@ -211990,11 +211990,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 2927,
    "chi_line": 13065,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ；v1.5.1 UI-05：英文部队名 3. ID (mot.) (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2731。",
    "state": "改译",
    "batch": "B012",
-   "text": "第3步兵师（摩托化）（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ",
+   "text": "第3步兵师（摩托化）（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ；v1.5.1 UI-05：英文部队名 3. ID (mot.) (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2731。",
    "review": "规则复核 R_units"
   },
   {
@@ -215270,11 +215270,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 3136,
    "chi_line": 13270,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc4_opt",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc4_opt；v1.5.1 UI-05：英文部队名 44. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2678。",
    "state": "改译",
    "batch": "B003",
-   "text": "第44步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc4_opt",
+   "text": "第44步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4, ger_towed_at_dlc4_opt；v1.5.1 UI-05：英文部队名 44. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2678。",
    "review": "规则复核 R_units"
   },
   {
@@ -224902,11 +224902,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 3745,
    "chi_line": 13872,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ；v1.5.1 UI-05：英文部队名 60. ID (mot.) (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2741。",
    "state": "改译",
    "batch": "B014",
-   "text": "第60步兵师（摩托化）（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ",
+   "text": "第60步兵师（摩托化）（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ；v1.5.1 UI-05：英文部队名 60. ID (mot.) (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2741。",
    "review": "规则复核 R_units"
   },
   {
@@ -229590,11 +229590,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 4043,
    "chi_line": 14165,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 71. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2706。",
    "state": "改译",
    "batch": "B003",
-   "text": "第71步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "text": "第71步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 71. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2706。",
    "review": "规则复核 R_units"
   },
   {
@@ -230566,11 +230566,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 4104,
    "chi_line": 14226,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 76. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2682。",
    "state": "改译",
    "batch": "B003",
-   "text": "第76步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "text": "第76步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 76. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2682。",
    "review": "规则复核 R_units"
   },
   {
@@ -231222,11 +231222,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 4145,
    "chi_line": 14267,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 79. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2718。",
    "state": "改译",
    "batch": "B003",
-   "text": "第79步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4",
+   "text": "第79步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc4；v1.5.1 UI-05：英文部队名 79. ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2718。",
    "review": "规则复核 R_units"
   },
   {
@@ -237350,11 +237350,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 4539,
    "chi_line": 14650,
-   "review_note": "Div师及减号原样保留；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_mot_42。",
-   "state": "保留",
+   "review_note": "Div师及减号原样保留；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_mot_42。；v1.5.1 UI-05：英文部队名 999. Afrika Div. (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/campaigns/west.usc/scenarios/wadi_akarit/units.yml:167。",
+   "state": "改译",
    "batch": "B015",
-   "text": "第999非洲师（-）",
-   "note": "Div师及减号原样保留；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_mot_42。",
+   "text": "第999非洲师（缺编）",
+   "note": "Div师及减号原样保留；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_mot_42。；v1.5.1 UI-05：英文部队名 999. Afrika Div. (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/campaigns/west.usc/scenarios/wadi_akarit/units.yml:167。",
    "review": "独立复核 R_FINAL_ADJ01"
   },
   {
@@ -238710,11 +238710,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 4627,
    "chi_line": 14735,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_inf_42",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_inf_42；v1.5.1 UI-05：英文部队名 9. US ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/scenarios/kasserine_axis.usc/units.yml:102。",
    "state": "改译",
    "batch": "B015",
-   "text": "美军第9步兵师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_inf_42",
+   "text": "美军第9步兵师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 us_inf_42；v1.5.1 UI-05：英文部队名 9. US ID (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/scenarios/kasserine_axis.usc/units.yml:102。",
    "review": "规则复核 R_units"
   },
   {
@@ -243830,11 +243830,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 4964,
    "chi_line": 15055,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 rom_inf_dlc4, rom_towed_arty_41",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 rom_inf_dlc4, rom_towed_arty_41；v1.5.1 UI-05：英文部队名 Divizia 20 (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2757。",
    "state": "改译",
    "batch": "B016",
-   "text": "罗马尼亚第20师（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 rom_inf_dlc4, rom_towed_arty_41",
+   "text": "罗马尼亚第20师（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 rom_inf_dlc4, rom_towed_arty_41；v1.5.1 UI-05：英文部队名 Divizia 20 (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2757。",
    "review": "规则复核 R_units"
   },
   {
@@ -259894,11 +259894,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 6015,
    "chi_line": 16059,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc7, ger_towed_arty_42",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc7, ger_towed_arty_42；v1.5.1 UI-05：英文部队名 Pzgr-Reg. 125 (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:1226。",
    "state": "改译",
    "batch": "B021",
-   "text": "第125装甲掷弹兵团（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc7, ger_towed_arty_42",
+   "text": "第125装甲掷弹兵团（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc7, ger_towed_arty_42；v1.5.1 UI-05：英文部队名 Pzgr-Reg. 125 (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:1226。",
    "review": "规则复核 R_units"
   },
   {
@@ -260086,11 +260086,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 6030,
    "chi_line": 16071,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_42, ger_inf_dlc7",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_42, ger_inf_dlc7；v1.5.1 UI-05：英文部队名 Pzgr-Reg. 382 (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:1222。",
    "state": "改译",
    "batch": "B021",
-   "text": "第382装甲掷弹兵团（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_42, ger_inf_dlc7",
+   "text": "第382装甲掷弹兵团（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_eng_42, ger_inf_dlc7；v1.5.1 UI-05：英文部队名 Pzgr-Reg. 382 (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:1222。",
    "review": "规则复核 R_units"
   },
   {
@@ -260118,11 +260118,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 6033,
    "chi_line": 16073,
-   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc7, ger_towed_at_dlc7_opt",
+   "review_note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc7, ger_towed_at_dlc7_opt；v1.5.1 UI-05：英文部队名 Pzgr-Reg. 433 (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:1218。",
    "state": "改译",
    "batch": "B021",
-   "text": "第433装甲掷弹兵团（−）",
-   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc7, ger_towed_at_dlc7_opt",
+   "text": "第433装甲掷弹兵团（缺编）",
+   "note": "按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc7, ger_towed_at_dlc7_opt；v1.5.1 UI-05：英文部队名 Pzgr-Reg. 433 (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:1218。",
    "review": "规则复核 R_units"
   },
   {
@@ -265270,11 +265270,11 @@
    "source": "base/localization/eng/units.yml",
    "line": 6395,
    "chi_line": 16395,
-   "review_note": "Superga (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_heavy_pzx_42, ita_inf_42",
+   "review_note": "Superga (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_heavy_pzx_42, ita_inf_42；v1.5.1 UI-05：英文部队名 Superga (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/scenarios/kasserine_axis.usc/units.yml:74。",
    "state": "改译",
    "batch": "B022",
-   "text": "苏佩尔加（−）",
-   "note": "Superga (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_heavy_pzx_42, ita_inf_42",
+   "text": "苏佩尔加（缺编）",
+   "note": "Superga (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_heavy_pzx_42, ita_inf_42；v1.5.1 UI-05：英文部队名 Superga (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/scenarios/kasserine_axis.usc/units.yml:74。",
    "review": "独立复核 R_adjudicate"
   },
   {

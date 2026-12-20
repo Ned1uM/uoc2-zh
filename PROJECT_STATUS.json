@@ -1,24 +1,20 @@
 {
   "stable": "v1.5.0",
-  "candidate": "v1.5.0-rc.2",
+  "candidate": "v1.5.1-rc.1",
   "build": 25892462,
-  "stage": "stable",
+  "stage": "awaiting_game_test",
   "stable_game_tested": true,
-  "candidate_game_tested": true,
-  "scope": "v1.5.0-scope.json",
-  "scope_sha256": "4c4674cd2d7e3bd32b2a0041544ab6da19716701396ea65b980f2b04772438bf",
+  "candidate_game_tested": false,
+  "scope": "v1.5.1-scope.json",
+  "scope_sha256": "4c41d2a4a08f4cc69fe070582ac8bf9dd21bb92b6e25385bd418533b8c9156b1",
   "completed_groups": [
-    "other_localization",
-    "locations_and_objectives",
-    "equipment_and_people",
-    "units_and_hqs",
-    "scenario_text"
+    "unit_understrength",
+    "zhukov_full_name"
   ],
   "paused": [
     "60条证据不足的存疑项",
-    "UI-03、UI-06 留作适配研究，UI-04、UI-07 暂缓",
-    "后续版本开发等待用户授权"
+    "UI-03、UI-06 留作适配研究，UI-04、UI-07 暂缓"
   ],
-  "next_action": "保持 v1.5.0 稳定版。已选定 ROADMAP.md 中的精品汉化方向，新版本尚未启动。获准维护后按 FEEDBACK.md 优先修复 UI-05，重点核查 UI-01。UI-02 沿用原版，已关闭。",
-  "evidence": "v1.5.0-stable-acceptance.md"
+  "next_action": "v1.5.1-rc.1 已完成离线验收，等待用户实机测试。优先复测 UI-05 的缺编标签及长名称，核查朱可夫全名；UI-01 对照柳班进攻战与列宁格勒-诺夫哥罗德战役的50声望目标行。实测通过并获准后确立 v1.5.1 稳定版。",
+  "evidence": "v1.5.1-acceptance.md"
 }

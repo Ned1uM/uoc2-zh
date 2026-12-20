@@ -3451,8 +3451,10 @@ advance of 5th Panzer Army.
 10343,id_env_ssao_intensity,拉丁字母,SSAO intensity,SSAO强度
 10349,id_playable_area_side_line,拉丁字母,"Line on a side has to have abs(dv)==abs(du)/2 ({}, {})!",侧边线必须满足 abs(dv)==abs(du)/2（{}，{}）！
 10350,id_playable_area_corner_line,拉丁字母,"Line on a side has to have abs(dv)==abs(du)/2 ({}, {})!",侧边线必须满足 abs(dv)==abs(du)/2（{}，{}）！
+10366,id_unit_name_brief_100_dot__J_ger__lparenthesis__minus__rparenthesis_,行宽增长,100. Jäger (-),第100猎兵师（缺编）
 10378,id_unit_name_brief_101_dot__DIT,拉丁字母,101. DIT,101. DIT
 10476,id_unit_name_brief_10_dot__GA,行宽增长,10. GA,近卫第10集团军
+10497,id_unit_name_brief_10_dot__Indian_Div_dot___lparenthesis__minus__rparenthesis_,行宽增长,10. Indian Div. (-),印度第10师（缺编）
 10632,id_unit_name_brief_11_dot__Gyalogdand_r,行宽增长,11. Gyalogdandár,匈牙利第11步兵旅
 10644,id_unit_name_brief_11_dot__NKVD,行宽增长,11. NKVD,内务人民委员部第11步兵师
 10715,id_unit_name_brief_126_dot__L_Mountain_Corps,行宽增长,126. L Mountain Corps,第126轻型山地步兵军
@@ -3462,10 +3464,13 @@ advance of 5th Panzer Army.
 10744,id_unit_name_brief_12_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,12. Army (3),第12集团军（3）
 10745,id_unit_name_brief_12_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,12. Army (4),第12集团军（4）
 10746,id_unit_name_brief_12_dot__Army__lparenthesis_5_rparenthesis_,行宽增长,12. Army (5),第12集团军（5）
+10798,id_unit_name_brief_131__DC__doublequote_Centauro_doublequote___lparenthesis__minus__rparenthesis_,行宽增长,"131ª DC ""Centauro"" (-)",第131“半人马”装甲师（缺编）
 10852,id_unit_name_brief_136_dot__z_dot_b_dot_V_dot_,行宽增长,136. z.b.V.,第136特遣部队
 10866,id_unit_name_brief_13_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,13. Army (1),第13集团军（1）
 10867,id_unit_name_brief_13_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,13. Army (2),第13集团军（2）
 10868,id_unit_name_brief_13_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,13. Army (3),第13集团军（3）
+10967,id_unit_name_brief_150_dot__Infantry_Bde_dot___lparenthesis__minus__rparenthesis_,行宽增长,150. Infantry Bde. (-),第150步兵旅（缺编）
+10972,id_unit_name_brief_151_dot__Infantry_Bde_dot___lparenthesis__minus__rparenthesis_,行宽增长,151. Infantry Bde. (-),第151步兵旅（缺编）
 11041,id_unit_name_brief_15_dot__Lett_dot__SS,行宽增长,15. Lett. SS,党卫军第15拉脱维亚武装掷弹兵师
 11042,id_unit_name_brief_15_dot__Lett_dot__SS__lparenthesis_Rst_rparenthesis_,行宽增长,15. Lett. SS (Rst),党卫军第15拉脱维亚武装掷弹兵师（残部）
 11149,id_unit_name_brief_16_dot__PDP,拉丁字母,16. PDP,16. PDP

@@ -99,14 +99,14 @@
 {"n": 10468, "text": "第10轻步兵团", "note": "10. Bersaglieri Reg. ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ita_inf_42"}
 {"n": 10469, "text": "波斯尼亚第10师", "note": "10. Bosanska Div. ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 yug_inf_41"}
 {"n": 10472, "text": "波军第10步兵师", "note": "10. DP ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 pol_arty_39, pol_inf_39"}
-{"n": 10497, "text": "印度第10师（−）", "note": "10. Indian Div. (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ind_gur_42, ind_inf_dlc7"}
+{"n": 10497, "text": "印度第10师（缺编）", "note": "10. Indian Div. (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ind_gur_42, ind_inf_dlc7；v1.5.1 UI-05：英文部队名 10. Indian Div. (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc7/data/campaigns/fox.usc/units.yml:1494。"}
 {"n": 10617, "text": "兰开夏燧发枪团第11营", "note": "11. Btl. Lancashire Fus. ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 uk_inf_dlc7"}
 {"n": 10652, "text": "第11步兵军残部", "note": "11. RC Remnants ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 sov_inf_41, sov_winf_dlc3"}
 {"n": 10661, "text": "第11步兵旅", "note": "11. Schützen-Brig. ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_mot_40"}
 {"n": 10707, "text": "第126步兵师", "note": "126 RD ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 sov_inf_dlc8"}
 {"n": 10719, "text": "第127步兵师", "note": "127 RD ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 sov_inf_dlc8, sov_towed_at_dlc8"}
 {"n": 10751, "text": "波军第12步兵师", "note": "12. DP ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 pol_inf_39"}
-{"n": 10798, "text": "第131“半人马”装甲师（−）", "note": "131ª DC \"Centauro\" (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ita_arm_42, ita_spec_42_opt"}
+{"n": 10798, "text": "第131“半人马”装甲师（缺编）", "note": "131ª DC \"Centauro\" (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ita_arm_42, ita_spec_42_opt；v1.5.1 UI-05：英文部队名 131ª DC \"Centauro\" (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/scenarios/kasserine_axis.usc/units.yml:14。"}
 {"n": 10851, "text": "第136预备步兵团", "note": "136. Res. RR ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 sov_inf_41, sov_winf_dlc3"}
 {"n": 10860, "text": "第137步兵旅", "note": "137. Rifle Brigade ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 sov_winf2_dlc9"}
 {"n": 10863, "text": "第138预备师（部分兵力）", "note": "138. RD (Tle.) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_res_dlc10"}
@@ -195,7 +195,7 @@
 {"n": 16529, "text": "苏黎世城防司令部", "note": "Stadtkommando Zurich ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 sws_inf_40"}
 {"n": 16534, "text": "第395突击营", "note": "Sturm Btl. 395 ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_asg_dlc4, ger_winf_dlc5"}
 {"n": 16537, "text": "“大理石”突击群", "note": "Sturmgruppe \"Marmor\" ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_wfsjg_dlc10"}
-{"n": 16541, "text": "苏佩尔加（−）", "note": "Superga (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_heavy_pzx_42, ita_inf_42"}
+{"n": 16541, "text": "苏佩尔加（缺编）", "note": "Superga (-) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_heavy_pzx_42, ita_inf_42；v1.5.1 UI-05：英文部队名 Superga (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/scenarios/kasserine_axis.usc/units.yml:74。"}
 {"n": 16542, "text": "苏瓦乌基骑兵旅", "note": "Suwalska BK ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 pol_cav_39"}
 {"n": 16571, "text": "韦尔韦尔特特遣队", "note": "TF Welvert ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ff_inf_42, us_spec_42"}
 {"n": 16572, "text": "韦尔韦尔特特遣队（1）", "note": "TF Welvert (1) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ff_inf_dlc7"}

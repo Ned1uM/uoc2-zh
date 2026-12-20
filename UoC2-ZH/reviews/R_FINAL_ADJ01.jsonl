@@ -139,7 +139,7 @@
 {"n": 13088, "text": "党卫军第38掷弹兵师（N）", "note": "保留源引号称号缩写，统一党卫军名称；实际资源 base/data/campaigns/france.usc/units.yml，模型 ss_pzgr_42；俄文 38. SS-GrD «N»。"}
 {"n": 12287, "text": "第281警备师（2）", "note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc3/data/campaigns/moscow.usc/units.yml，模型 ger_sich_dlc3。"}
 {"n": 12288, "text": "第281警备师（3）", "note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc3/data/campaigns/moscow.usc/units.yml，模型 ger_sich_dlc3。"}
-{"n": 12307, "text": "第286警备师（-）", "note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 ger_sich_dlc4。"}
+{"n": 12307, "text": "第286警备师（缺编）", "note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 ger_sich_dlc4。；v1.5.1 UI-05：英文部队名 286. SD (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:3269。"}
 {"n": 12455, "text": "第2“EFTdF”快速师", "note": "意大利骑兵模型与DC快速师（Divisione Celere）吻合，称号原样保留；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 ita_cav_39；俄文 2. DC «EFTdF»。"}
 {"n": 12458, "text": "第2“利托里奥”掷弹兵师", "note": "16788配对全名Divisione Granatieri明确掷弹兵师；实际资源 base/data/campaigns/france.usc/units.yml，模型 rsi_inf_43；俄文 2. DG «Littorio»。"}
 {"n": 16788, "text": "第2“利托里奥”掷弹兵师", "note": "原文全称Granatieri明确掷弹兵，与12458同一部队；实际资源 base/data/campaigns/france.usc/units.yml，模型 rsi_inf_43；俄文 2. Divisione Granatieri «Littorio»。"}
@@ -179,7 +179,7 @@
 {"n": 14447, "text": "第7航空师", "note": "Flieger与德伞兵模型对应第7航空师历史字面称号，KG作战群，避免军团误译；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 ger_fsjg_40。"}
 {"n": 14448, "text": "第7航空师（战斗群）", "note": "Flieger与德伞兵模型对应第7航空师历史字面称号，KG作战群，避免军团误译；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 ger_fsjg_40。"}
 {"n": 14646, "text": "第8边防部队", "note": "匈牙利步兵模型，Border不明示师级；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 hun_inf_41。"}
-{"n": 14796, "text": "第999非洲师（-）", "note": "Div师及减号原样保留；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_mot_42。"}
+{"n": 14796, "text": "第999非洲师（缺编）", "note": "Div师及减号原样保留；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_mot_42。；v1.5.1 UI-05：英文部队名 999. Afrika Div. (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 base/data/campaigns/west.usc/scenarios/wadi_akarit/units.yml:167。"}
 {"n": 14893, "text": "第961非洲步枪团", "note": "A.-Schützen-Reg.配合非洲战区摩托化模型，步枪团及连续番号保留；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ger_mot_dlc7。"}
 {"n": 14894, "text": "第962非洲步枪团", "note": "A.-Schützen-Reg.配合非洲战区摩托化模型，步枪团及连续番号保留；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ger_mot_dlc7。"}
 {"n": 14895, "text": "第963非洲步枪团", "note": "A.-Schützen-Reg.配合非洲战区摩托化模型，步枪团及连续番号保留；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ger_mot_dlc7。"}
