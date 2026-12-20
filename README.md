@@ -13,9 +13,13 @@
 3. 从 Steam 启动，使用简体中文，检查“剧本编辑器”“独立剧本”等菜单。异常时参阅[维护流程](MAINTENANCE.md)。
 4. 卸载时退出游戏，只将本包目录移出 `_packages`，保留其他用户剧本及工坊内容。重启检查中文恢复。
 
+## 发展方向
+
+项目采用[精品汉化路线](ROADMAP.md)，优先处理实机反馈和界面可读性，随后开展军事专名考证、机制与文体精修，并持续跟进官方更新。常规复核已收尾，新版本尚未启动。反馈与复测进展见[问题台账](FEEDBACK.md)。
+
 ## 项目导航
 
 [项目状态与下一步](PROJECT_STATUS.json) · [复核及额度控制](UoC2-ZH/REVIEW_PLAN.md)
 
-- [路线图](ROADMAP.md) · [反馈台账](FEEDBACK.md) · [发布验收](RELEASE_CHECKLIST.md)
+- [技术维护](MAINTENANCE.md) · [发布验收](RELEASE_CHECKLIST.md)
 - [Sol 接手指南](UoC2-ZH/SOL_HANDOFF.md) · [工作区](UoC2-ZH/README.md) · [第一阶段资料](UoC2-phase1/README.md)

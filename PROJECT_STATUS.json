@@ -16,9 +16,9 @@
   ],
   "paused": [
     "60条证据不足的存疑项",
-    "UI-01 至 UI-06 待处理反馈",
+    "UI-01 至 UI-07 待处理反馈",
     "后续版本开发等待用户授权"
   ],
-  "next_action": "用户实机测试与加载日志验收通过，v1.5.0-rc.2 原样转为 v1.5.0 正式版。以后按 FEEDBACK.md 集中处理待办问题，等待用户进一步授权。",
+  "next_action": "保持 v1.5.0 稳定版。已选定 ROADMAP.md 中的精品汉化方向，新版本尚未启动。获准维护后先按 FEEDBACK.md 核查实机反馈。",
   "evidence": "v1.5.0-stable-acceptance.md"
 }

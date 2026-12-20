@@ -1,6 +1,6 @@
-# Gemini 复核交接
+# Gemini 复核交接（历史流程）
 
-Gemini 网页版承担子代理复核，Codex 继续担任主代理。本地 Git 仓库是唯一维护工作树。
+早期由 Gemini 网页版承担子代理复核，Codex 担任主代理。本地 Git 仓库是唯一维护工作树。
 
 本流程保留为历史协作方法。最后的复核由用户指定 Codex 直接完成，第三批 602 条冻结清单已由 Codex 直审，未取得 Gemini 回稿。见 [最终验收](reports/v1.5.0-acceptance.md)。
 

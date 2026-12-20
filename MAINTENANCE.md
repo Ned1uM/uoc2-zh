@@ -4,6 +4,8 @@
 
 ## 状态维护与复用
 
+[发展路线图](ROADMAP.md)用于安排优先顺序。选定方向或登记反馈不改变阶段。稳定版状态下，candidate 字段指向原样晋升的来源候选，不能据此推断下一版已开工。
+
 [PROJECT_STATUS.json](PROJECT_STATUS.json) 记录当前阶段。scope、evidence 相对 UoC2-ZH/reports。安装依据为实测报告与安装指纹，不能仅凭目录或主菜单判断版本。
 
 | 阶段 | 操作 |
