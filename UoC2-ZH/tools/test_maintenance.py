@@ -101,6 +101,31 @@ class CycleTests(unittest.TestCase):
 
 
 class MaintenanceTests(unittest.TestCase):
+    def test_backlog_keeps_reviewed_temporary_names(self):
+        states = [
+            ("存疑", "旧待裁决"),
+            ("改译", "暂译，待考。新证据不足。"),
+            ("保留", "暂译，待考。沿用旧名称。"),
+            ("改译", "已确认的军制"),
+        ]
+        rows = [dict(n=n, k=f"key{n}", en=f"Unit {n}", zh=f"原译{n}",
+                     text=f"译文{n}" if state != "保留" else f"原译{n}",
+                     state=state, module="units", note="初审", review_note=note, batch="B01")
+                for n, (state, note) in enumerate(states, 1)]
+        frozen = {row["n"]: row for row in rows}
+        tag = "tag:yaml.org,2002:str"
+        old = {(row["k"],): (row["zh"], 1, tag) for row in rows}
+        expected = {(row["k"],): (row["text"], tag) for row in rows}
+        old_info = dict(english=4, entries=4, zip_sha256="zip", yaml_sha256="yaml")
+        with patch.object(build, "base", return_value=(frozen, {}, [])), \
+                patch.object(build, "baseline", return_value=(old_info, old)), \
+                patch.object(build, "render", return_value=(rows, b"candidate", expected, [])):
+            _, _, backlog, _, info, _ = build.candidate_data(
+                "v1.5.0", 25892462, {"names": [1, 2, 4]})
+        self.assertEqual([row[0] for row in backlog], [1, 2, 3])
+        self.assertEqual(info["deferred"], 3)
+        self.assertEqual(backlog[2][8], "暂译，待考。沿用旧名称。")
+
     def test_scope(self):
         check_scope({"a": [1, 2]}, [1, 2, 3], [2])
         with self.assertRaisesRegex(ValueError, "越界"):

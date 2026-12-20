@@ -1,20 +1,21 @@
 {
   "stable": "v1.5.0",
-  "candidate": "v1.5.1-rc.1",
+  "candidate": "v1.5.1-rc.2",
   "build": 25892462,
-  "stage": "planning",
+  "stage": "awaiting_game_test",
   "stable_game_tested": true,
   "candidate_game_tested": false,
-  "scope": "v1.5.1-scope.json",
-  "scope_sha256": "4c41d2a4a08f4cc69fe070582ac8bf9dd21bb92b6e25385bd418533b8c9156b1",
+  "scope": "v1.5.1-rc.2-scope.json",
+  "scope_sha256": "5a6d0e5afbbb8ebaa138d99ebb631e9acbd34ba763fe6c18d570a55a165126c0",
   "completed_groups": [
     "unit_understrength",
-    "zhukov_full_name"
+    "zhukov_full_name",
+    "historical_names"
   ],
   "paused": [
-    "工作稿22条暂译待补证，详见 UoC2-ZH/reports/GEMINI-HISTORY-60/README.md",
+    "22条暂译待补证，详见 UoC2-ZH/release/v1.5.1-rc.2/后续版本待校对.csv",
     "UI-03、UI-06 留作适配研究，UI-04、UI-07 暂缓"
   ],
-  "next_action": "60条历史专名已并入工作稿，未重新打包。v1.5.1-rc.1 已确认加载、朱可夫全名及缺编代表名称14796正常；UI-01 已完成原版对照，原版有遮挡且 Mod 加重。“赤卫队城”为待验证历史短名，待用户确定后处理。其他长名称尚未实测。",
-  "evidence": "v1.5.1-game-test.md"
+  "next_action": "v1.5.1-rc.2 完成81条累计改译、22条暂译清单和全量离线验收，等待用户实际游戏测试。优先检查新增48个历史专名及长度风险；UI-01 历史短名待用户决定。",
+  "evidence": "v1.5.1-rc.2-acceptance.md"
 }

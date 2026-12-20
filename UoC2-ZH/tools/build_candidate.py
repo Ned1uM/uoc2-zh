@@ -62,7 +62,8 @@ def candidate_data(stable_version, build, groups):
     require(all(r["text"].strip() or r["text"] == r["zh"] == r["en"] for r in rows), "出现空白译文")
     require(set(old) == set(expected), "稳定版与候选键不一致")
     require(all(old[k][2] == expected[k][1] for k in old), "候选键型变化")
-    pending = [r for r in english if r["state"] == "存疑"]
+    pending = [r for r in english if r["state"] == "存疑"
+               or r.get("review_note", "").startswith("暂译，待考。")]
     backlog = [(r["n"], r["module"], r["k"], r["en"], r["zh"], r["text"],
                 "沿用原译" if r["text"] == r["zh"] else "采用修订", r["note"], r.get("review_note", ""), r["batch"])
                for r in pending]
