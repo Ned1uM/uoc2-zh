@@ -530,7 +530,7 @@
 {"n": 3942, "note": "YEREMENKO / Andrei Ivanovich Yeremenko：将领资源短全名及俄德拼写均可对应现译“叶廖缅科”，保留；base/data/entity_types/generals/sov_yeremenko.yml"}
 {"n": 3943, "note": "Andrei Ivanovich Yeremenko / YEREMENKO：将领资源短全名及俄德拼写均可对应现译“安德烈·伊万诺维奇·叶廖缅科”，保留；base/data/entity_types/generals/sov_yeremenko.yml"}
 {"n": 3944, "note": "ZHUKOV / Georgy Konstantinovich Zhukov：将领资源短全名及俄德拼写均可对应现译“朱可夫”，保留；base/data/entity_types/generals/sov_zhukov.yml"}
-{"n": 3945, "note": "Georgy Konstantinovich Zhukov / ZHUKOV：将领资源短全名及俄德拼写均可对应现译“格奥尔吉·康斯坦丁诺维奇·朱可夫”，保留；base/data/entity_types/generals/sov_zhukov.yml"}
+{"n": 3945, "note": "用户指定 Georgy Konstantinovich Zhukov 全名采用“格奥尔基·康斯坦丁诺维奇·朱可夫”。仅修正 3945 的名字音译，3944 短名保留“朱可夫”。对应 base/data/entity_types/generals/sov_zhukov.yml", "text": "格奥尔基·康斯坦丁诺维奇·朱可夫"}
 {"n": 3946, "note": "RADZIEVSKY / Alexei Ivanovich Radzievsky：将领资源短全名及俄德拼写均可对应现译“拉德济耶夫斯基”，保留；base/data/entity_types/generals/sov_radzievsky.yml"}
 {"n": 3947, "note": "Alexei Ivanovich Radzievsky / RADZIEVSKY：将领资源短全名及俄德拼写均可对应现译“阿列克谢·伊万诺维奇·拉德济耶夫斯基”，保留；base/data/entity_types/generals/sov_radzievsky.yml"}
 {"n": 3948, "text": "克拉夫琴科", "note": "KRAVCHENKO 与 Andrey Grigoryevich Kravchenko 同一将领，俄文 КРАВЧЕНКО，短全名统一为“克拉夫琴科”；base/data/entity_types/generals/sov_kravchenko.yml"}

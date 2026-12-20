@@ -33,6 +33,7 @@
 
 ## 战史与专名
 
+- Georgy Konstantinovich Zhukov 的全名（3945）按用户指定译为“格奥尔基·康斯坦丁诺维奇·朱可夫”，短名 ZHUKOV（3944）保留“朱可夫”。
 - 苏军 Front 用“方面军”，普通战线用“战线、前线”，西欧地理方向的 Western Front 可用“西线”。第 39–40 条的苏军 Western Front 采用“西方方面军”，与现有“西方面军”有差异，需联查长短名称、人物说明和任务目标。SW Front 是西南方面军，NW Front 是西北方面军。Steppe Front 用草原方面军。可核对[徐平对苏军方面军沿革的说明](https://www.mod.gov.cn/gfbw/gfjy_index/js_214151/4845240.html)和[人民网莫斯科会战史料](https://dangshi.people.com.cn/n/2015/0508/c85037-26969103.html)。
 - Army Group / Army / Corps / Division / Brigade / Regiment 通常为集团军群、集团军、军、师、旅、团。普通 army 可指陆军或军队。结合国别与年代判断，缩写先找同单位全称，不能只看字母。苏军 Guards Rifle Corps 采用“近卫第×步兵军”。
 - v1.2.0 的苏军集团军系列经单位表确认后，A、TA、GTA 分别对应集团军、坦克集团军、近卫坦克集团军。具体名称如“近卫第6坦克集团军（1）”，保留原括号分组；R、bad 等无直接证据的后缀保留原样并标记存疑，避免推断编制。美军装甲师作战单位的 CCA/CCB/CCR 对应 A/B/R 战斗群，R 为预备战斗群，短名保留 R。配属火炮名称按装备类别处理，Long Tom 为155毫米加农炮，ISU-152 为自行火炮。证据与分组例外见[本轮验收](reports/v1.2.0-acceptance.md)。
