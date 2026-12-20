@@ -20,6 +20,12 @@
 
 新范围按[示例](UoC2-ZH/reports/v1.4.0-scope.json)填写 version、base_tag、build 与互斥分组，覆盖累计差异和关联键。录入经确认的文件名与小写 SHA-256 至 scope、scope_sha256，不得为绕过失败自动扩围。旧制品固定，非 planning 阶段当前候选只读验证用 `python -B -X utf8 tools/build_candidate.py --verify`。仅 building 阶段按[清单](RELEASE_CHECKLIST.md)执行构建。
 
+## 改译时的长度检查
+
+每次获准改译时，比较新旧译文和官方中文的最长行、断行以及动态参数展开后的长度。优先查看窄栏和共享同一行的图标、奖励、时限或计数。若可能新增或加重遮挡，在本次复核记录中注明键、显示位置和待验证条件。缺少实际布局数据时保留疑点，不凭字数判定溢出。
+
+[全量文本长度排查](ROADMAP.md#全量文本长度排查计划)安排在 v1.6.0。日常检查不触发全库扫描、工具开发或游戏启动。
+
 ## 官方更新
 
 完整 strings.yml 可能遮盖新增的官方中文。Build 变化或源哈希不符时暂停沿用兼容性结论。保留旧快照和标签，获准后运行 `python -B -X utf8 tools/delta.py`，核对 reports/delta.jsonl、requeue.jsonl 和扫描错误。
