@@ -1,8 +1,8 @@
 # 统一指挥 II · 简体中文精校
 
-**当前稳定版 [v1.5.0](VERSION.md)** 适用于 Steam Build 25892462。用户已实机试用，加载日志和文件指纹验收通过。在本 GitHub 仓库分发。
+**当前稳定版 [v1.5.1](VERSION.md)** 适用于 Steam Build 25892462。用户已实机试用，加载日志和文件指纹验收通过。在本 GitHub 仓库分发。
 
-[下载稳定版 ZIP](UoC2-ZH/release/v1.5.0/UoC2_ZH_Proofread-v1.5.0.zip) · [构建清单](UoC2-ZH/release/v1.5.0/manifest.json) · [验收报告](UoC2-ZH/reports/v1.5.0-stable-acceptance.md) · [修改记录](UoC2-ZH/CHANGELOG.md)
+[下载稳定版 ZIP](UoC2-ZH/release/v1.5.1/UoC2_ZH_Proofread-v1.5.1.zip) · [构建清单](UoC2-ZH/release/v1.5.1/manifest.json) · [验收报告](UoC2-ZH/reports/v1.5.1-stable-acceptance.md) · [修改记录](UoC2-ZH/CHANGELOG.md)
 
 候选包与实测范围见[版本页](VERSION.md)。同一已测 ZIP 转为稳定版后无需重复安装。
 
@@ -15,7 +15,7 @@
 
 ## 发展方向
 
-项目采用[精品汉化路线](ROADMAP.md)，优先处理实机反馈和界面可读性，随后开展军事专名考证、机制与文体精修，并持续跟进官方更新。工作稿已复核全部 16,805 条英文分支，[60 条历史专名](UoC2-ZH/reports/GEMINI-HISTORY-60/)中有 22 条保留暂译。[v1.5.1-rc.2](VERSION.md#当前候选-v151-rc2) 已完成离线验收，等待实机测试，相对稳定版累计修订81条。反馈与复测进展见[问题台账](FEEDBACK.md)。
+项目采用[精品汉化路线](ROADMAP.md)，优先处理实机反馈和界面可读性，随后开展军事专名考证、机制与文体精修，并持续跟进官方更新。工作稿已复核全部 16,805 条英文分支，[60 条历史专名](UoC2-ZH/reports/GEMINI-HISTORY-60/)中有 22 条保留暂译。v1.5.1 已完成离线及用户实机验收，相对上一稳定版累计修订81条。排版问题留到 v1.6.0 统一优化。反馈与复测进展见[问题台账](FEEDBACK.md)。
 
 ## 项目导航
 

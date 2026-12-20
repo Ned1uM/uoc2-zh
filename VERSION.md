@@ -1,20 +1,20 @@
-# 当前稳定版 v1.5.0
+# 当前稳定版 v1.5.1
 
 | 项目 | 记录 |
 |---|---|
-| 分发 | 指定 GitHub 仓库，Git 标签 `v1.5.0` |
+| 分发 | 指定 GitHub 仓库，Git 标签 `v1.5.1` |
 | 适配 | Windows 本机 Steam Build 25892462，语言 chi |
-| 制品 | [安装包](UoC2-ZH/release/v1.5.0/UoC2_ZH_Proofread-v1.5.0.zip) · [清单](UoC2-ZH/release/v1.5.0/manifest.json) |
-| ZIP SHA-256 | `3bdd59f8535b3180044cfd7077bc9cffeaca6017f13c9f1c8698f5cb300eabce` |
-| strings.yml SHA-256 | `5c7f328517596fbeb1e42c6192814f3fb2c4b54637a6a6fc3dcd14407903e0ea` |
-| 来源 | [v1.5.0-rc.2](UoC2-ZH/release/v1.5.0-rc.2/manifest.json)，ZIP 及随包 CSV 逐字节沿用，仅 ZIP 外部文件名变化 |
+| 制品 | [安装包](UoC2-ZH/release/v1.5.1/UoC2_ZH_Proofread-v1.5.1.zip) · [清单](UoC2-ZH/release/v1.5.1/manifest.json) |
+| ZIP SHA-256 | `6c43c358ae52573bd2002ac7cf1bb03489ac33c60726bd2953a8ba8c6c892a43` |
+| strings.yml SHA-256 | `9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883` |
+| 来源 | [v1.5.1-rc.2](UoC2-ZH/release/v1.5.1-rc.2/manifest.json)，ZIP 及随包 CSV 逐字节沿用，仅 ZIP 外部文件名变化 |
 
-相对 v1.1.0 实际修改 858 条，覆盖 16,805 条英文对应译文和 36 条中文独有形式。累计 16,747 条复核或确认记录（99.65%），6,974 条与原译不同，[60 条暂定](UoC2-ZH/release/v1.5.0/后续版本待校对.csv)继续随包保存。[正式版验收](UoC2-ZH/reports/v1.5.0-stable-acceptance.md)记录安装指纹、实机加载、战役试用及未测事项。已安装候选的用户无需重装。发布时保留 UI-01 至 UI-06，后续新增 UI-07，最新进展见[反馈台账](FEEDBACK.md)。
+相比上一稳定版 v1.5.0 累计修订81条，覆盖16,805条英文对应译文和36条中文独有形式。全部16,805条英文分支均有复核或确认记录（100%），7,023条与官方译文不同，[22条暂译](UoC2-ZH/release/v1.5.1/后续版本待校对.csv)继续随包保存。[正式版验收](UoC2-ZH/reports/v1.5.1-stable-acceptance.md)记录安装、加载日志、用户实机测试范围及未测项目。已安装同一候选的用户无需重装。排版问题留到v1.6.0统一处理，详见[反馈台账](FEEDBACK.md)和[发展路线图](ROADMAP.md)。
 
-## 当前候选 v1.5.1-rc.2
+## 来源候选 v1.5.1-rc.2
 
-- [安装包](UoC2-ZH/release/v1.5.1-rc.2/UoC2_ZH_Proofread-v1.5.1-rc.2.zip) · [清单](UoC2-ZH/release/v1.5.1-rc.2/manifest.json) · [离线验收](UoC2-ZH/reports/v1.5.1-rc.2-acceptance.md) · [累计改动表](UoC2-ZH/release/v1.5.1-rc.2/相比稳定版的改动.csv) · [22条待校对](UoC2-ZH/release/v1.5.1-rc.2/后续版本待校对.csv)。
-- 第二轮复核全部合并，16,805条英文分支均有复核记录（100%），其中22条暂译待考。相比 rc.1 新增48条实际改译，相对 v1.5.0 累计81条，离线验收通过，当前候选待实机测试。
+- [安装包](UoC2-ZH/release/v1.5.1-rc.2/UoC2_ZH_Proofread-v1.5.1-rc.2.zip) · [清单](UoC2-ZH/release/v1.5.1-rc.2/manifest.json) · [离线验收](UoC2-ZH/reports/v1.5.1-rc.2-acceptance.md) · [累计改动表](UoC2-ZH/release/v1.5.1-rc.2/相比稳定版的改动.csv)。
+- 第二轮复核60条历史专名，较 rc.1 新增48条实际改译，相对 v1.5.0 累计81条，已通过用户实机及日志验收并原样晋升 v1.5.1。候选清单保留构建时状态。
 
 ## 上一候选 v1.5.1-rc.1
 
@@ -27,6 +27,7 @@
 
 ## 历史版本
 
+- [v1.5.0](UoC2-ZH/release/v1.5.0/manifest.json) · [正式版验收](UoC2-ZH/reports/v1.5.0-stable-acceptance.md)
 - [v1.1.0](UoC2-ZH/release/v1.1.0/manifest.json) · [正式版验收](UoC2-ZH/reports/v1.1.0-acceptance.md)
 - [v1.4.0-rc.1](UoC2-ZH/release/v1.4.0-rc.1/manifest.json) · [验收记录](UoC2-ZH/reports/v1.4.0-acceptance.md)
 - [v1.3.0-rc.1](UoC2-ZH/release/v1.3.0-rc.1/manifest.json) · [验收记录](UoC2-ZH/reports/v1.3.0-acceptance.md)
