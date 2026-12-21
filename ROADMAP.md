@@ -6,7 +6,7 @@
 
 ## 阶段与交付条件
 
-[语言隔离](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-language-scope-report.md)仅在启动前选择增强包时有条件通过。[独立标题复测](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-real-report.md)发现，按字数切换会让部分标题过窄，极长标题仍可能超宽。继续研究在固定字号下按实际字宽选档。下表为研究分支的建议顺序，尚未排期。基础语言包遵循[版本规则](VERSION.md#版本规则)，官方更新引起的加载故障、缺文或关键误导优先处理。
+[预启动语言选择](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-language-scope-report.md)仅在隔离环境中有条件通过。[人物占位复测](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-clearance-report.md)证实整行宽度不足以判断标题是否重叠。[共用窗口加宽](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-shared-report.md)会在战斗栏引入新的数字重叠，后续优先在原有窗口内调整部队标题。下表为研究分支的建议顺序，尚未排期。基础语言包遵循[版本规则](VERSION.md#版本规则)，官方更新引起的加载故障、缺文或关键误导优先处理。
 
 | 建议阶段 | 玩家能感受到的变化 | 验收依据 |
 |---|---|---|

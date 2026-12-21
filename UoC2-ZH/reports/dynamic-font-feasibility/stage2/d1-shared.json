@@ -1,0 +1,1327 @@
+{
+  "build": 25892462,
+  "layout_sha256": "4481aa28bc42a184021993f6f07b6a1f75fa2995c1f2de805841184cbc2b71b5",
+  "live_game": false,
+  "geometry_source_sha256": {
+    "_packages/base/config/ui/sheets/common.yml": "7394818b3052ac99c774a215a57fe9dbd58c0cf00d75ff8527518fd5ad9bb1ae",
+    "_packages/base/config/ui/sheets/unit.yml": "9b07019261be7ec216a84fd4beb5c88ed3655412e72c7d645312144d17456287",
+    "_packages/base/config/ui/sheets/combat.yml": "c419b6290cb28190b82b841070f4401d3647ede8158d3cb8406d496b761b5b84",
+    "_packages/base/config/ui/sheets/objective.yml": "185d4a85d166d6b0044492d02629f7f35bc361a48a0828d842ce5eb6ba18d6cb",
+    "_packages/base/config/ui/sheets/score.yml": "203a8bdc31e1b9d1606fdd37e2eb35bff0d747fb620c1180190491062f9ac455",
+    "_packages/base/config/constants.yml": "26a7dc7057d6cf4da97a542bed56c1252e56ce074a94214407f1fee90dbee74a",
+    "_packages/base/config/ui/custom/windowlike_bg/sheet.yml": "383021d7dba694b38ed14f693629c405f999a5a5a9cf0450e74ee2d762e78ee9"
+  },
+  "assets": {
+    "unit_left": {
+      "relative_asset": "unit/ger_inf_42/sheet_L.png",
+      "source_pixels": [
+        267,
+        198
+      ]
+    },
+    "combat_right": {
+      "relative_asset": "unit/ger_inf_42/sheet_R.png",
+      "source_pixels": [
+        255,
+        198
+      ]
+    },
+    "suppression_badge": {
+      "relative_asset": "sheet/titlebar_sup_circle.png",
+      "source_pixels": [
+        50,
+        54
+      ]
+    },
+    "objective_primary": {
+      "relative_asset": "sheet/obj_primary_campaign.png",
+      "source_pixels": [
+        106,
+        68
+      ]
+    },
+    "future_campaign_marker": {
+      "relative_asset": "sheet/future_cmp_games_1.png",
+      "source_pixels": [
+        182,
+        190
+      ]
+    },
+    "window_metal": {
+      "relative_asset": "ui/window_metal.png",
+      "source_pixels": [
+        1920,
+        1200
+      ]
+    },
+    "window_metal_line": {
+      "relative_asset": "ui/window_metal_line.png",
+      "source_pixels": [
+        1920,
+        5
+      ]
+    }
+  },
+  "cases": [
+    {
+      "scale_percent": 100,
+      "extra_css_width": 0,
+      "window": [
+        320,
+        490
+      ],
+      "content_origin": 36,
+      "inner_width": 248,
+      "unit": {
+        "title_right": 271,
+        "portrait_left": [
+          0,
+          0
+        ],
+        "portrait_draw_width": 133.5,
+        "steps_divider_x1_y": [
+          47,
+          157
+        ],
+        "steps_divider_x2": 273,
+        "steps_row_x2": 271,
+        "row_end_minus_divider_end": -2,
+        "first_values_draw_and_hit_rect": [
+          47,
+          112,
+          46,
+          37
+        ],
+        "first_single_specialist_draw_and_hit_rect": [
+          47,
+          328,
+          227,
+          105
+        ]
+      },
+      "combat": {
+        "portrait_left_x": 0,
+        "portrait_right_origin": 192.5,
+        "fixed_explosion_center": [
+          161,
+          101
+        ],
+        "ratio_anchor": [
+          160,
+          67
+        ],
+        "suppressed_anchor": [
+          195,
+          82
+        ],
+        "ratio_to_suppressed_dx": 35,
+        "attack_loss_hit": [
+          119,
+          36,
+          41,
+          63
+        ],
+        "defence_loss_hit": [
+          160,
+          36,
+          41,
+          63
+        ],
+        "suppression_hit": [
+          183,
+          70,
+          23,
+          23
+        ],
+        "suppression_asset_bounds": [
+          182.5,
+          68.5,
+          25.0,
+          27.0
+        ],
+        "suppression_center_in_attack_hit": false,
+        "suppression_hit_overlaps_attack_area": 0,
+        "suppression_hit_overlaps_defence_area": 414,
+        "opaque_number_overlap": {
+          "0:1 + 1": {
+            "ratio_rect": [
+              126,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              9,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 43,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "1:1 + 1": {
+            "ratio_rect": [
+              126,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              9,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 43,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "2:2 + 3": {
+            "ratio_rect": [
+              126,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              10,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 51,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "2:3 + 4": {
+            "ratio_rect": [
+              126,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              10,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 96,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "2:10 + 2": {
+            "ratio_rect": [
+              112,
+              31,
+              95,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              10,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 159,
+            "shared_ink_pixels_alpha_ge_128": 2
+          }
+        }
+      },
+      "objective": {
+        "row_left": 47,
+        "row_width": 224,
+        "primary_campaign_icon_draw_width": 53,
+        "primary_highlight_and_hit_rect": [
+          36,
+          116,
+          248,
+          34
+        ]
+      },
+      "score": {
+        "row_left": 47,
+        "row_width": 224,
+        "row_right": 271,
+        "dummy_rect": [
+          10,
+          10,
+          1,
+          1
+        ]
+      },
+      "legend": {
+        "row_width": 224,
+        "terrain_half_width": 110,
+        "terrain_draw_x": [
+          47,
+          157
+        ],
+        "terrain_first_highlight_and_hit_rect": [
+          48,
+          110,
+          110,
+          20
+        ],
+        "terrain_second_highlight_and_hit_rect": [
+          158,
+          110,
+          110,
+          20
+        ]
+      },
+      "window_background": {
+        "metal_clip_width": 250,
+        "metal_source_paint_width": 1920.0,
+        "stripe_source_paint_width": 1920.0
+      }
+    },
+    {
+      "scale_percent": 150,
+      "extra_css_width": 0,
+      "window": [
+        479,
+        734
+      ],
+      "content_origin": 53,
+      "inner_width": 373,
+      "unit": {
+        "title_right": 407,
+        "portrait_left": [
+          0,
+          0
+        ],
+        "portrait_draw_width": 200.25,
+        "steps_divider_x1_y": [
+          70,
+          235
+        ],
+        "steps_divider_x2": 409,
+        "steps_row_x2": 407,
+        "row_end_minus_divider_end": -2,
+        "first_values_draw_and_hit_rect": [
+          70,
+          168,
+          69,
+          55
+        ],
+        "first_single_specialist_draw_and_hit_rect": [
+          70,
+          491,
+          340,
+          157
+        ]
+      },
+      "combat": {
+        "portrait_left_x": 0,
+        "portrait_right_origin": 287.75,
+        "fixed_explosion_center": [
+          240,
+          150
+        ],
+        "ratio_anchor": [
+          239,
+          100
+        ],
+        "suppressed_anchor": [
+          291,
+          122
+        ],
+        "ratio_to_suppressed_dx": 52,
+        "attack_loss_hit": [
+          177,
+          53,
+          62,
+          95
+        ],
+        "defence_loss_hit": [
+          239,
+          53,
+          62,
+          95
+        ],
+        "suppression_hit": [
+          274,
+          105,
+          34,
+          34
+        ],
+        "suppression_asset_bounds": [
+          272.25,
+          101.75,
+          37.5,
+          40.5
+        ],
+        "suppression_center_in_attack_hit": false,
+        "suppression_hit_overlaps_attack_area": 0,
+        "suppression_hit_overlaps_defence_area": 918,
+        "opaque_number_overlap": {
+          "0:1 + 1": {
+            "ratio_rect": [
+              188,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 100,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "1:1 + 1": {
+            "ratio_rect": [
+              188,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 100,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "2:2 + 3": {
+            "ratio_rect": [
+              188,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 119,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "2:3 + 4": {
+            "ratio_rect": [
+              188,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 219,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "2:10 + 2": {
+            "ratio_rect": [
+              167,
+              46,
+              144,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 377,
+            "shared_ink_pixels_alpha_ge_128": 5
+          }
+        }
+      },
+      "objective": {
+        "row_left": 70,
+        "row_width": 337,
+        "primary_campaign_icon_draw_width": 80,
+        "primary_highlight_and_hit_rect": [
+          53,
+          173,
+          373,
+          51
+        ]
+      },
+      "score": {
+        "row_left": 70,
+        "row_width": 337,
+        "row_right": 407,
+        "dummy_rect": [
+          10,
+          10,
+          1,
+          1
+        ]
+      },
+      "legend": {
+        "row_width": 337,
+        "terrain_half_width": 165,
+        "terrain_draw_x": [
+          70,
+          235
+        ],
+        "terrain_first_highlight_and_hit_rect": [
+          71,
+          165,
+          165,
+          30
+        ],
+        "terrain_second_highlight_and_hit_rect": [
+          236,
+          165,
+          165,
+          30
+        ]
+      },
+      "window_background": {
+        "metal_clip_width": 375,
+        "metal_source_paint_width": 2880.0,
+        "stripe_source_paint_width": 2880.0
+      }
+    },
+    {
+      "scale_percent": 100,
+      "extra_css_width": 48,
+      "window": [
+        368,
+        490
+      ],
+      "content_origin": 36,
+      "inner_width": 296,
+      "unit": {
+        "title_right": 319,
+        "portrait_left": [
+          0,
+          0
+        ],
+        "portrait_draw_width": 133.5,
+        "steps_divider_x1_y": [
+          47,
+          157
+        ],
+        "steps_divider_x2": 273,
+        "steps_row_x2": 319,
+        "row_end_minus_divider_end": 46,
+        "first_values_draw_and_hit_rect": [
+          47,
+          112,
+          46,
+          37
+        ],
+        "first_single_specialist_draw_and_hit_rect": [
+          47,
+          328,
+          227,
+          105
+        ]
+      },
+      "combat": {
+        "portrait_left_x": 0,
+        "portrait_right_origin": 240.5,
+        "fixed_explosion_center": [
+          161,
+          101
+        ],
+        "ratio_anchor": [
+          184,
+          67
+        ],
+        "suppressed_anchor": [
+          195,
+          82
+        ],
+        "ratio_to_suppressed_dx": 11,
+        "attack_loss_hit": [
+          135,
+          36,
+          49,
+          63
+        ],
+        "defence_loss_hit": [
+          184,
+          36,
+          49,
+          63
+        ],
+        "suppression_hit": [
+          183,
+          70,
+          23,
+          23
+        ],
+        "suppression_asset_bounds": [
+          182.5,
+          68.5,
+          25.0,
+          27.0
+        ],
+        "suppression_center_in_attack_hit": false,
+        "suppression_hit_overlaps_attack_area": 23,
+        "suppression_hit_overlaps_defence_area": 506,
+        "opaque_number_overlap": {
+          "0:1 + 1": {
+            "ratio_rect": [
+              150,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              9,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 114,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "1:1 + 1": {
+            "ratio_rect": [
+              150,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              9,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 114,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "2:2 + 3": {
+            "ratio_rect": [
+              150,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              10,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 124,
+            "shared_ink_pixels_alpha_ge_128": 15
+          },
+          "2:3 + 4": {
+            "ratio_rect": [
+              150,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              10,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 80,
+            "shared_ink_pixels_alpha_ge_128": 20
+          },
+          "2:10 + 2": {
+            "ratio_rect": [
+              136,
+              31,
+              95,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              10,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 118,
+            "shared_ink_pixels_alpha_ge_128": 7
+          }
+        }
+      },
+      "objective": {
+        "row_left": 47,
+        "row_width": 272,
+        "primary_campaign_icon_draw_width": 53,
+        "primary_highlight_and_hit_rect": [
+          36,
+          116,
+          296,
+          34
+        ]
+      },
+      "score": {
+        "row_left": 47,
+        "row_width": 272,
+        "row_right": 319,
+        "dummy_rect": [
+          10,
+          10,
+          1,
+          1
+        ]
+      },
+      "legend": {
+        "row_width": 272,
+        "terrain_half_width": 134,
+        "terrain_draw_x": [
+          47,
+          181
+        ],
+        "terrain_first_highlight_and_hit_rect": [
+          48,
+          110,
+          134,
+          20
+        ],
+        "terrain_second_highlight_and_hit_rect": [
+          182,
+          110,
+          134,
+          20
+        ]
+      },
+      "window_background": {
+        "metal_clip_width": 298,
+        "metal_source_paint_width": 1920.0,
+        "stripe_source_paint_width": 1920.0
+      }
+    },
+    {
+      "scale_percent": 150,
+      "extra_css_width": 48,
+      "window": [
+        551,
+        734
+      ],
+      "content_origin": 53,
+      "inner_width": 445,
+      "unit": {
+        "title_right": 479,
+        "portrait_left": [
+          0,
+          0
+        ],
+        "portrait_draw_width": 200.25,
+        "steps_divider_x1_y": [
+          70,
+          235
+        ],
+        "steps_divider_x2": 409,
+        "steps_row_x2": 479,
+        "row_end_minus_divider_end": 70,
+        "first_values_draw_and_hit_rect": [
+          70,
+          168,
+          69,
+          55
+        ],
+        "first_single_specialist_draw_and_hit_rect": [
+          70,
+          491,
+          340,
+          157
+        ]
+      },
+      "combat": {
+        "portrait_left_x": 0,
+        "portrait_right_origin": 359.75,
+        "fixed_explosion_center": [
+          240,
+          150
+        ],
+        "ratio_anchor": [
+          275,
+          100
+        ],
+        "suppressed_anchor": [
+          291,
+          122
+        ],
+        "ratio_to_suppressed_dx": 16,
+        "attack_loss_hit": [
+          201,
+          53,
+          74,
+          95
+        ],
+        "defence_loss_hit": [
+          275,
+          53,
+          74,
+          95
+        ],
+        "suppression_hit": [
+          274,
+          105,
+          34,
+          34
+        ],
+        "suppression_asset_bounds": [
+          272.25,
+          101.75,
+          37.5,
+          40.5
+        ],
+        "suppression_center_in_attack_hit": false,
+        "suppression_hit_overlaps_attack_area": 34,
+        "suppression_hit_overlaps_defence_area": 1122,
+        "opaque_number_overlap": {
+          "0:1 + 1": {
+            "ratio_rect": [
+              224,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 273,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "1:1 + 1": {
+            "ratio_rect": [
+              224,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 273,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "2:2 + 3": {
+            "ratio_rect": [
+              224,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 290,
+            "shared_ink_pixels_alpha_ge_128": 31
+          },
+          "2:3 + 4": {
+            "ratio_rect": [
+              224,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 192,
+            "shared_ink_pixels_alpha_ge_128": 34
+          },
+          "2:10 + 2": {
+            "ratio_rect": [
+              203,
+              46,
+              144,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 274,
+            "shared_ink_pixels_alpha_ge_128": 18
+          }
+        }
+      },
+      "objective": {
+        "row_left": 70,
+        "row_width": 409,
+        "primary_campaign_icon_draw_width": 80,
+        "primary_highlight_and_hit_rect": [
+          53,
+          173,
+          445,
+          51
+        ]
+      },
+      "score": {
+        "row_left": 70,
+        "row_width": 409,
+        "row_right": 479,
+        "dummy_rect": [
+          10,
+          10,
+          1,
+          1
+        ]
+      },
+      "legend": {
+        "row_width": 409,
+        "terrain_half_width": 201,
+        "terrain_draw_x": [
+          70,
+          271
+        ],
+        "terrain_first_highlight_and_hit_rect": [
+          71,
+          165,
+          201,
+          30
+        ],
+        "terrain_second_highlight_and_hit_rect": [
+          272,
+          165,
+          201,
+          30
+        ]
+      },
+      "window_background": {
+        "metal_clip_width": 447,
+        "metal_source_paint_width": 2880.0,
+        "stripe_source_paint_width": 2880.0
+      }
+    },
+    {
+      "scale_percent": 100,
+      "extra_css_width": 80,
+      "window": [
+        400,
+        490
+      ],
+      "content_origin": 36,
+      "inner_width": 328,
+      "unit": {
+        "title_right": 351,
+        "portrait_left": [
+          0,
+          0
+        ],
+        "portrait_draw_width": 133.5,
+        "steps_divider_x1_y": [
+          47,
+          157
+        ],
+        "steps_divider_x2": 273,
+        "steps_row_x2": 351,
+        "row_end_minus_divider_end": 78,
+        "first_values_draw_and_hit_rect": [
+          47,
+          112,
+          46,
+          37
+        ],
+        "first_single_specialist_draw_and_hit_rect": [
+          47,
+          328,
+          227,
+          105
+        ]
+      },
+      "combat": {
+        "portrait_left_x": 0,
+        "portrait_right_origin": 272.5,
+        "fixed_explosion_center": [
+          161,
+          101
+        ],
+        "ratio_anchor": [
+          200,
+          67
+        ],
+        "suppressed_anchor": [
+          195,
+          82
+        ],
+        "ratio_to_suppressed_dx": -5,
+        "attack_loss_hit": [
+          146,
+          36,
+          54,
+          63
+        ],
+        "defence_loss_hit": [
+          200,
+          36,
+          54,
+          63
+        ],
+        "suppression_hit": [
+          183,
+          70,
+          23,
+          23
+        ],
+        "suppression_asset_bounds": [
+          182.5,
+          68.5,
+          25.0,
+          27.0
+        ],
+        "suppression_center_in_attack_hit": true,
+        "suppression_hit_overlaps_attack_area": 391,
+        "suppression_hit_overlaps_defence_area": 138,
+        "opaque_number_overlap": {
+          "0:1 + 1": {
+            "ratio_rect": [
+              166,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              9,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 114,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "1:1 + 1": {
+            "ratio_rect": [
+              166,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              9,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 56,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "2:2 + 3": {
+            "ratio_rect": [
+              166,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              10,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 83,
+            "shared_ink_pixels_alpha_ge_128": 11
+          },
+          "2:3 + 4": {
+            "ratio_rect": [
+              166,
+              31,
+              69,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              10,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 83,
+            "shared_ink_pixels_alpha_ge_128": 12
+          },
+          "2:10 + 2": {
+            "ratio_rect": [
+              152,
+              31,
+              95,
+              67
+            ],
+            "suppressed_rect": [
+              190,
+              68,
+              10,
+              25
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 97,
+            "shared_ink_pixels_alpha_ge_128": 0
+          }
+        }
+      },
+      "objective": {
+        "row_left": 47,
+        "row_width": 304,
+        "primary_campaign_icon_draw_width": 53,
+        "primary_highlight_and_hit_rect": [
+          36,
+          116,
+          328,
+          34
+        ]
+      },
+      "score": {
+        "row_left": 47,
+        "row_width": 304,
+        "row_right": 351,
+        "dummy_rect": [
+          10,
+          10,
+          1,
+          1
+        ]
+      },
+      "legend": {
+        "row_width": 304,
+        "terrain_half_width": 150,
+        "terrain_draw_x": [
+          47,
+          197
+        ],
+        "terrain_first_highlight_and_hit_rect": [
+          48,
+          110,
+          150,
+          20
+        ],
+        "terrain_second_highlight_and_hit_rect": [
+          198,
+          110,
+          150,
+          20
+        ]
+      },
+      "window_background": {
+        "metal_clip_width": 330,
+        "metal_source_paint_width": 1920.0,
+        "stripe_source_paint_width": 1920.0
+      }
+    },
+    {
+      "scale_percent": 150,
+      "extra_css_width": 80,
+      "window": [
+        599,
+        734
+      ],
+      "content_origin": 53,
+      "inner_width": 493,
+      "unit": {
+        "title_right": 527,
+        "portrait_left": [
+          0,
+          0
+        ],
+        "portrait_draw_width": 200.25,
+        "steps_divider_x1_y": [
+          70,
+          235
+        ],
+        "steps_divider_x2": 409,
+        "steps_row_x2": 527,
+        "row_end_minus_divider_end": 118,
+        "first_values_draw_and_hit_rect": [
+          70,
+          168,
+          69,
+          55
+        ],
+        "first_single_specialist_draw_and_hit_rect": [
+          70,
+          491,
+          340,
+          157
+        ]
+      },
+      "combat": {
+        "portrait_left_x": 0,
+        "portrait_right_origin": 407.75,
+        "fixed_explosion_center": [
+          240,
+          150
+        ],
+        "ratio_anchor": [
+          299,
+          100
+        ],
+        "suppressed_anchor": [
+          291,
+          122
+        ],
+        "ratio_to_suppressed_dx": -8,
+        "attack_loss_hit": [
+          217,
+          53,
+          82,
+          95
+        ],
+        "defence_loss_hit": [
+          299,
+          53,
+          82,
+          95
+        ],
+        "suppression_hit": [
+          274,
+          105,
+          34,
+          34
+        ],
+        "suppression_asset_bounds": [
+          272.25,
+          101.75,
+          37.5,
+          40.5
+        ],
+        "suppression_center_in_attack_hit": true,
+        "suppression_hit_overlaps_attack_area": 850,
+        "suppression_hit_overlaps_defence_area": 306,
+        "opaque_number_overlap": {
+          "0:1 + 1": {
+            "ratio_rect": [
+              248,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 273,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "1:1 + 1": {
+            "ratio_rect": [
+              248,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 128,
+            "shared_ink_pixels_alpha_ge_128": 0
+          },
+          "2:2 + 3": {
+            "ratio_rect": [
+              248,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 187,
+            "shared_ink_pixels_alpha_ge_128": 13
+          },
+          "2:3 + 4": {
+            "ratio_rect": [
+              248,
+              46,
+              103,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 187,
+            "shared_ink_pixels_alpha_ge_128": 10
+          },
+          "2:10 + 2": {
+            "ratio_rect": [
+              227,
+              46,
+              144,
+              100
+            ],
+            "suppressed_rect": [
+              284,
+              102,
+              14,
+              36
+            ],
+            "ratio_ink_pixels_in_badge_asset_bounds": 223,
+            "shared_ink_pixels_alpha_ge_128": 0
+          }
+        }
+      },
+      "objective": {
+        "row_left": 70,
+        "row_width": 457,
+        "primary_campaign_icon_draw_width": 80,
+        "primary_highlight_and_hit_rect": [
+          53,
+          173,
+          493,
+          51
+        ]
+      },
+      "score": {
+        "row_left": 70,
+        "row_width": 457,
+        "row_right": 527,
+        "dummy_rect": [
+          10,
+          10,
+          1,
+          1
+        ]
+      },
+      "legend": {
+        "row_width": 457,
+        "terrain_half_width": 225,
+        "terrain_draw_x": [
+          70,
+          295
+        ],
+        "terrain_first_highlight_and_hit_rect": [
+          71,
+          165,
+          225,
+          30
+        ],
+        "terrain_second_highlight_and_hit_rect": [
+          296,
+          165,
+          225,
+          30
+        ]
+      },
+      "window_background": {
+        "metal_clip_width": 495,
+        "metal_source_paint_width": 2880.0,
+        "stripe_source_paint_width": 2880.0
+      }
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # 增强型汉化研究 · 名称显示
 
+**[固定窗口内的标题避让实验](stage2/d1-position-report.md)**　纳入人物、上边和副标题的像素间距，得意黑原型在七个静态配对中有六个满足两档缩放。10798 仍会碰到人物。直立原型通过一例。此结果只说明离线几何关系，可读性、同名异兵种和其他缩放仍需核查。
+
+[人物相交数据](stage2/d1-clearance-report.md) · [等比缩小与原像素对比](stage2/d1-optical-report.md) · [补空格引起的选档变化](stage2/d1-bearing-report.md) · [窗口尺寸](stage2/d1-layout-report.md) · [共用窗口加宽的副作用](stage2/d1-shared-report.md)
+
 **[按整串标题精确选档](stage2/d1-exact-report.md)**　已验证 5,392 个匹配的不同标题，两档字号均进入面板模拟宽度的有得意黑 5,386 个、直立原型 5,363 个。选档在制作字体时计算，无法感知实际窗口宽度。数字未扣除人物占用，不能用于判定 UI-06 已解决。
 
 [宽度基准](stage2/d1-population-report.md) · [未匹配字段](stage2/d1-fallback-report.md) · [独立包绘制及撤回](stage2/d1-paint-report.md) · [补丁抢占与共存](stage2/d1-conflict-report.md)

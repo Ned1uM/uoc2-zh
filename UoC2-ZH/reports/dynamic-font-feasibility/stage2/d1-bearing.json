@@ -1,0 +1,7023 @@
+{
+  "build": 25892462,
+  "live": false,
+  "population": 5392,
+  "literal_initial_space_count": 0,
+  "source_widths_sha256": "8cd437227e13acb07f04bc1cdec9a13ccb4cd449b311311979795321d36119f8",
+  "source_fonts_sha256": {
+    "condensed": "bf629288eac53fc31ff0be445e8dab7844a2a6982dcdeecd3db1cfa358b532d7",
+    "compressed": "8e9c8145a17723954741e4b6a3b4c5a1d70a1c66ac4169719c723d5bb20ad2a0",
+    "smiley": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4"
+  },
+  "cairo_extension_sha256": "3674d242044891315d6c52d00e77cebf993bb5929793c301adbbe43508039c57",
+  "dll_sha256": {
+    "SDL2.dll": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4",
+    "SDL2_ttf.dll": "86febaf2ca137e417808a646b5920cdd10d7093b30a2071abde40b012c923c3d"
+  },
+  "families": {
+    "upright": {
+      "real": {
+        "titles": {
+          "13280": "U+0033",
+          "14996": "U+0041",
+          "15937": "U+0041",
+          "15938": "U+0041",
+          "15939": "U+0041"
+        },
+        "negative_at_size": {
+          "22": [
+            13280,
+            14996,
+            15937,
+            15938,
+            15939
+          ],
+          "33": [
+            13280,
+            14996,
+            15937,
+            15938,
+            15939
+          ]
+        },
+        "measured": {
+          "22": {
+            "13280": {
+              "size_before_draw": 157,
+              "rect": [
+                79,
+                10,
+                157,
+                32
+              ],
+              "paint_rect": [
+                79,
+                10,
+                157,
+                32
+              ],
+              "raw_size": [
+                161,
+                32
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                79,
+                16,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "6d0dce183e8edeff7430f17bfc67803cd42782d47a79384b24010ab58c12ec1a",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14996": {
+              "size_before_draw": 33,
+              "rect": [
+                203,
+                10,
+                33,
+                32
+              ],
+              "paint_rect": [
+                203,
+                10,
+                33,
+                32
+              ],
+              "raw_size": [
+                37,
+                32
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                203,
+                17,
+                235,
+                38
+              ],
+              "ink_shape_sha256": "e7727464974d0889b3dc8750c845ff810d8a92de1bfed61195b8d21453ba8cce",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15937": {
+              "size_before_draw": 93,
+              "rect": [
+                143,
+                10,
+                93,
+                32
+              ],
+              "paint_rect": [
+                143,
+                10,
+                93,
+                32
+              ],
+              "raw_size": [
+                97,
+                32
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                143,
+                17,
+                236,
+                38
+              ],
+              "ink_shape_sha256": "b7480cfcde882484d6545a1b1fadd2d0d05f66d7e6cd3c08fe1b6ea61ea94857",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15938": {
+              "size_before_draw": 172,
+              "rect": [
+                64,
+                10,
+                172,
+                32
+              ],
+              "paint_rect": [
+                64,
+                10,
+                172,
+                32
+              ],
+              "raw_size": [
+                176,
+                32
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                64,
+                17,
+                224,
+                39
+              ],
+              "ink_shape_sha256": "ba851e4871fe3b1d5dd0807154d016f6164033a8071296963026ea168aff915d",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15939": {
+              "size_before_draw": 211,
+              "rect": [
+                25,
+                10,
+                211,
+                32
+              ],
+              "paint_rect": [
+                25,
+                10,
+                211,
+                32
+              ],
+              "raw_size": [
+                215,
+                32
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                25,
+                17,
+                225,
+                39
+              ],
+              "ink_shape_sha256": "9bfd941c2f44558542758b8df88eda5d0507b4c01a37c05d1fa1e42df97a41e8",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            }
+          },
+          "33": {
+            "13280": {
+              "size_before_draw": 234,
+              "rect": [
+                121,
+                16,
+                234,
+                48
+              ],
+              "paint_rect": [
+                121,
+                16,
+                234,
+                48
+              ],
+              "raw_size": [
+                241,
+                48
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                121,
+                26,
+                354,
+                59
+              ],
+              "ink_shape_sha256": "9c63d36fcd18a8b7ff0cfac50461e1666a0de58bf27a6e931319fba0a7adac2c",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14996": {
+              "size_before_draw": 49,
+              "rect": [
+                306,
+                16,
+                49,
+                48
+              ],
+              "paint_rect": [
+                306,
+                16,
+                49,
+                48
+              ],
+              "raw_size": [
+                56,
+                48
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                306,
+                26,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "e11f4a2fc7bf151d8cc20bc56d2c9e6c27a79db6a21dec7612e3285e000894a6",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15937": {
+              "size_before_draw": 139,
+              "rect": [
+                216,
+                16,
+                139,
+                48
+              ],
+              "paint_rect": [
+                217,
+                16,
+                138,
+                48
+              ],
+              "raw_size": [
+                145,
+                48
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                217,
+                26,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "bafecd68dd09aaae687c9a7506f654ff6fe4cbafb28db730f0b5302c5be282fc",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15938": {
+              "size_before_draw": 257,
+              "rect": [
+                98,
+                16,
+                257,
+                48
+              ],
+              "paint_rect": [
+                98,
+                16,
+                257,
+                48
+              ],
+              "raw_size": [
+                264,
+                48
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                98,
+                26,
+                337,
+                59
+              ],
+              "ink_shape_sha256": "6b6000745db0eb03d547102c29bb420aed1f71c4a91e11f935c9492f74bae890",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15939": {
+              "size_before_draw": 317,
+              "rect": [
+                38,
+                16,
+                317,
+                48
+              ],
+              "paint_rect": [
+                39,
+                16,
+                316,
+                48
+              ],
+              "raw_size": [
+                323,
+                48
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                39,
+                26,
+                338,
+                59
+              ],
+              "ink_shape_sha256": "ad179a0da2dc8cd95e232e68a149d93b925121df076bbd5ecd6af643c99fc8f9",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            }
+          }
+        },
+        "counts": {
+          "22_prefixed": 5,
+          "22_left_overhang": 0,
+          "22_right_overhang": 0,
+          "33_prefixed": 5,
+          "33_left_overhang": 0,
+          "33_right_overhang": 0
+        },
+        "exact": {
+          "base": {
+            "selected_with_negative_bearing": [],
+            "selected_unavailable_with_negative_bearing": [],
+            "whole_paint_differences": {
+              "22": [],
+              "33": []
+            }
+          },
+          "tight": {
+            "selected_with_negative_bearing": [],
+            "selected_unavailable_with_negative_bearing": [],
+            "whole_paint_differences": {
+              "22": [],
+              "33": []
+            }
+          }
+        }
+      },
+      "synthetic": {
+        "texts": {
+          "short_negative": "A装甲师",
+          "long_negative": "A第136“法西斯青年”装甲师",
+          "long_nonnegative": "第第136“法西斯青年”装甲师",
+          "near_edge_negative": "A136“法西斯青年”装甲师",
+          "literal_space": " A第136“法西斯青年”装甲师",
+          "literal_two_spaces": "  A第136“法西斯青年”装甲师"
+        },
+        "validations": {
+          "22": {
+            "short_negative_keeps_original": true,
+            "negative_is_padded": true,
+            "strict_negative_measurement_selects_narrow": true,
+            "strict_negative_draw_uses_original": true,
+            "nonnegative_matches_narrow": true,
+            "alias_recovers_negative": true,
+            "literal_space_not_padded": true,
+            "literal_space_strict_keeps_original": true,
+            "alias_also_switches_literal_space": true,
+            "alias_keeps_two_literal_spaces": true,
+            "near_edge_recovers_narrow": true,
+            "near_edge_overflow_recovered": true
+          },
+          "33": {
+            "short_negative_keeps_original": true,
+            "negative_is_padded": true,
+            "strict_negative_measurement_selects_narrow": true,
+            "strict_negative_draw_uses_original": true,
+            "nonnegative_matches_narrow": true,
+            "alias_recovers_negative": true,
+            "literal_space_not_padded": true,
+            "literal_space_strict_keeps_original": true,
+            "alias_also_switches_literal_space": true,
+            "alias_keeps_two_literal_spaces": true,
+            "near_edge_recovers_narrow": true,
+            "near_edge_overflow_recovered": true
+          }
+        },
+        "measures": {
+          "control": {
+            "22": {
+              "short_negative": {
+                "size_before_draw": 73,
+                "rect": [
+                  163,
+                  10,
+                  73,
+                  32
+                ],
+                "paint_rect": [
+                  163,
+                  10,
+                  73,
+                  32
+                ],
+                "raw_size": [
+                  77,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  163,
+                  17,
+                  235,
+                  38
+                ],
+                "ink_shape_sha256": "22a80c9d77e1bf07941e53959c733725191753217f47ad4dbe9a709736c73d48",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 264,
+                "rect": [
+                  -28,
+                  10,
+                  264,
+                  32
+                ],
+                "paint_rect": [
+                  -28,
+                  10,
+                  264,
+                  32
+                ],
+                "raw_size": [
+                  268,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  -28,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "c3f145958fe8da2d417060013a85e6983ad6ee8d8c1f1ed85be6509ce07b1ea7",
+                "ink_past_left": 32,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 270,
+                "rect": [
+                  -34,
+                  10,
+                  270,
+                  32
+                ],
+                "paint_rect": [
+                  -34,
+                  10,
+                  270,
+                  32
+                ],
+                "raw_size": [
+                  270,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -33,
+                  17,
+                  235,
+                  39
+                ],
+                "ink_shape_sha256": "06b7aa67f3f2bdb6b34ae49c7e2fbf51df6ad302c1e1d3b81ac2502ebbf12e57",
+                "ink_past_left": 37,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 244,
+                "rect": [
+                  -8,
+                  10,
+                  244,
+                  32
+                ],
+                "paint_rect": [
+                  -9,
+                  10,
+                  245,
+                  32
+                ],
+                "raw_size": [
+                  249,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  -9,
+                  17,
+                  235,
+                  39
+                ],
+                "ink_shape_sha256": "96d85e1ed687cb1f4e5e137562695cde2ab4166e76c3fd490d90ccfab46de8fc",
+                "ink_past_left": 13,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 268,
+                "rect": [
+                  -32,
+                  10,
+                  268,
+                  32
+                ],
+                "paint_rect": [
+                  -32,
+                  10,
+                  268,
+                  32
+                ],
+                "raw_size": [
+                  268,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -28,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "c3f145958fe8da2d417060013a85e6983ad6ee8d8c1f1ed85be6509ce07b1ea7",
+                "ink_past_left": 32,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 273,
+                "rect": [
+                  -37,
+                  10,
+                  273,
+                  32
+                ],
+                "paint_rect": [
+                  -37,
+                  10,
+                  273,
+                  32
+                ],
+                "raw_size": [
+                  273,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -28,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "94df0eed035c9e80eb4042cf2e21957f8f1c87e70eecc320a295b246441de578",
+                "ink_past_left": 32,
+                "ink_past_right": 0
+              }
+            },
+            "33": {
+              "short_negative": {
+                "size_before_draw": 109,
+                "rect": [
+                  246,
+                  16,
+                  109,
+                  48
+                ],
+                "paint_rect": [
+                  247,
+                  16,
+                  108,
+                  48
+                ],
+                "raw_size": [
+                  115,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  247,
+                  26,
+                  355,
+                  58
+                ],
+                "ink_shape_sha256": "1b30c9e8ae647219f1bbb10331a5e7433ac13be8d46a860400f6db31c80c5d01",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 396,
+                "rect": [
+                  -41,
+                  16,
+                  396,
+                  48
+                ],
+                "paint_rect": [
+                  -41,
+                  16,
+                  396,
+                  48
+                ],
+                "raw_size": [
+                  403,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  -41,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "0d724f45e622489d43da49770d53bb0c8e2525581412b56218f1b74fd123b587",
+                "ink_past_left": 47,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 406,
+                "rect": [
+                  -51,
+                  16,
+                  406,
+                  48
+                ],
+                "paint_rect": [
+                  -51,
+                  16,
+                  406,
+                  48
+                ],
+                "raw_size": [
+                  406,
+                  48
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -50,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "bd890930025c065187105dbe75f575c1e8ff128bdba9feb63c05fac7da98b8bc",
+                "ink_past_left": 56,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 367,
+                "rect": [
+                  -12,
+                  16,
+                  367,
+                  48
+                ],
+                "paint_rect": [
+                  -11,
+                  16,
+                  366,
+                  48
+                ],
+                "raw_size": [
+                  373,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  -11,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "55decd76634cd8d37644474c9bf28b4ca7feae48a34c0f7c860fa68a93646c35",
+                "ink_past_left": 17,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 403,
+                "rect": [
+                  -48,
+                  16,
+                  403,
+                  48
+                ],
+                "paint_rect": [
+                  -48,
+                  16,
+                  403,
+                  48
+                ],
+                "raw_size": [
+                  403,
+                  48
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -42,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "c9b41fbe6c4fd5d882a25970ec55e093f96ad2f7ad3aa03ee29156255f640a45",
+                "ink_past_left": 48,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 411,
+                "rect": [
+                  -56,
+                  16,
+                  411,
+                  48
+                ],
+                "paint_rect": [
+                  -56,
+                  16,
+                  411,
+                  48
+                ],
+                "raw_size": [
+                  411,
+                  48
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -42,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "5d4aef74bb4def47585a3477558374003a34e24dc1d922c96d079cb362ca0069",
+                "ink_past_left": 48,
+                "ink_past_right": 0
+              }
+            }
+          },
+          "narrow": {
+            "22": {
+              "short_negative": {
+                "size_before_draw": 65,
+                "rect": [
+                  171,
+                  10,
+                  65,
+                  32
+                ],
+                "paint_rect": [
+                  171,
+                  10,
+                  65,
+                  32
+                ],
+                "raw_size": [
+                  69,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  171,
+                  17,
+                  236,
+                  38
+                ],
+                "ink_shape_sha256": "d4e0d57dfc3f48ed64f45d876e2e8f787ab2ac4f972f814e0e2091fea7df0930",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 236,
+                "rect": [
+                  0,
+                  10,
+                  236,
+                  32
+                ],
+                "paint_rect": [
+                  0,
+                  10,
+                  236,
+                  32
+                ],
+                "raw_size": [
+                  240,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  0,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "fa69a0397b45a44a037c66cee13e2365d9420a99454dae66a407de107b6aaf07",
+                "ink_past_left": 4,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 241,
+                "rect": [
+                  -5,
+                  10,
+                  241,
+                  32
+                ],
+                "paint_rect": [
+                  -5,
+                  10,
+                  241,
+                  32
+                ],
+                "raw_size": [
+                  241,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -5,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "c2e572b43fdfef59e78fcb3f7967a9247103a0625b8db271cb11ab177fa11257",
+                "ink_past_left": 9,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 219,
+                "rect": [
+                  17,
+                  10,
+                  219,
+                  32
+                ],
+                "paint_rect": [
+                  17,
+                  10,
+                  219,
+                  32
+                ],
+                "raw_size": [
+                  223,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  17,
+                  17,
+                  235,
+                  39
+                ],
+                "ink_shape_sha256": "7ee48a2c5a7a795616fd8345791a9a3726962d263c3a42d36679743e0e63e0ab",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 240,
+                "rect": [
+                  -4,
+                  10,
+                  240,
+                  32
+                ],
+                "paint_rect": [
+                  -4,
+                  10,
+                  240,
+                  32
+                ],
+                "raw_size": [
+                  240,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  0,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "fa69a0397b45a44a037c66cee13e2365d9420a99454dae66a407de107b6aaf07",
+                "ink_past_left": 4,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 246,
+                "rect": [
+                  -10,
+                  10,
+                  246,
+                  32
+                ],
+                "paint_rect": [
+                  -10,
+                  10,
+                  246,
+                  32
+                ],
+                "raw_size": [
+                  246,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -1,
+                  17,
+                  235,
+                  39
+                ],
+                "ink_shape_sha256": "6455d033881f491dc4648116d3f762c57b35ac2c90d7ec83f2655e9d960ef181",
+                "ink_past_left": 5,
+                "ink_past_right": 0
+              }
+            },
+            "33": {
+              "short_negative": {
+                "size_before_draw": 97,
+                "rect": [
+                  258,
+                  16,
+                  97,
+                  48
+                ],
+                "paint_rect": [
+                  258,
+                  16,
+                  97,
+                  48
+                ],
+                "raw_size": [
+                  104,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  258,
+                  26,
+                  355,
+                  58
+                ],
+                "ink_shape_sha256": "55d7259d61be48597dc32b126b2dd746340ab6e21a7b9c632975dc7ff9763e29",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 354,
+                "rect": [
+                  1,
+                  16,
+                  354,
+                  48
+                ],
+                "paint_rect": [
+                  1,
+                  16,
+                  354,
+                  48
+                ],
+                "raw_size": [
+                  361,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  1,
+                  26,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "52a06f1f73a4ed535e5f07d5e5cafaccb51e8e5b520a2856affa9b648ca694d0",
+                "ink_past_left": 5,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 362,
+                "rect": [
+                  -7,
+                  16,
+                  362,
+                  48
+                ],
+                "paint_rect": [
+                  -7,
+                  16,
+                  362,
+                  48
+                ],
+                "raw_size": [
+                  362,
+                  48
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -6,
+                  26,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "d2e73203dfc60a3fa26b23035db184930d3f02df1d77590d503fe462e2bb61c9",
+                "ink_past_left": 12,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 328,
+                "rect": [
+                  27,
+                  16,
+                  328,
+                  48
+                ],
+                "paint_rect": [
+                  27,
+                  16,
+                  328,
+                  48
+                ],
+                "raw_size": [
+                  335,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  27,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "027690682d1470f4a6103d30d88ebb6d2f429315f4f128f171bd485615e6d88b",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 361,
+                "rect": [
+                  -6,
+                  16,
+                  361,
+                  48
+                ],
+                "paint_rect": [
+                  -6,
+                  16,
+                  361,
+                  48
+                ],
+                "raw_size": [
+                  361,
+                  48
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  0,
+                  26,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "3120c416268a483df675ca008e790b83ab5b91fe319e3592ac6cde1723eaee3e",
+                "ink_past_left": 6,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 369,
+                "rect": [
+                  -14,
+                  16,
+                  369,
+                  48
+                ],
+                "paint_rect": [
+                  -14,
+                  16,
+                  369,
+                  48
+                ],
+                "raw_size": [
+                  369,
+                  48
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  0,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "8c4cd5dd21873bdce51b425a8befd92271c2b1bf583a85669195de7b7bab8f0b",
+                "ink_past_left": 6,
+                "ink_past_right": 0
+              }
+            }
+          },
+          "strict": {
+            "22": {
+              "short_negative": {
+                "size_before_draw": 73,
+                "rect": [
+                  163,
+                  10,
+                  73,
+                  32
+                ],
+                "paint_rect": [
+                  163,
+                  10,
+                  73,
+                  32
+                ],
+                "raw_size": [
+                  77,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  163,
+                  17,
+                  235,
+                  38
+                ],
+                "ink_shape_sha256": "22a80c9d77e1bf07941e53959c733725191753217f47ad4dbe9a709736c73d48",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 236,
+                "rect": [
+                  0,
+                  10,
+                  236,
+                  32
+                ],
+                "paint_rect": [
+                  -28,
+                  10,
+                  264,
+                  32
+                ],
+                "raw_size": [
+                  268,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  -28,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "c3f145958fe8da2d417060013a85e6983ad6ee8d8c1f1ed85be6509ce07b1ea7",
+                "ink_past_left": 32,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 241,
+                "rect": [
+                  -5,
+                  10,
+                  241,
+                  32
+                ],
+                "paint_rect": [
+                  -5,
+                  10,
+                  241,
+                  32
+                ],
+                "raw_size": [
+                  241,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -5,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "c2e572b43fdfef59e78fcb3f7967a9247103a0625b8db271cb11ab177fa11257",
+                "ink_past_left": 9,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 219,
+                "rect": [
+                  17,
+                  10,
+                  219,
+                  32
+                ],
+                "paint_rect": [
+                  -9,
+                  10,
+                  245,
+                  32
+                ],
+                "raw_size": [
+                  249,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  -9,
+                  17,
+                  235,
+                  39
+                ],
+                "ink_shape_sha256": "96d85e1ed687cb1f4e5e137562695cde2ab4166e76c3fd490d90ccfab46de8fc",
+                "ink_past_left": 13,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 268,
+                "rect": [
+                  -32,
+                  10,
+                  268,
+                  32
+                ],
+                "paint_rect": [
+                  -32,
+                  10,
+                  268,
+                  32
+                ],
+                "raw_size": [
+                  268,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -28,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "c3f145958fe8da2d417060013a85e6983ad6ee8d8c1f1ed85be6509ce07b1ea7",
+                "ink_past_left": 32,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 273,
+                "rect": [
+                  -37,
+                  10,
+                  273,
+                  32
+                ],
+                "paint_rect": [
+                  -37,
+                  10,
+                  273,
+                  32
+                ],
+                "raw_size": [
+                  273,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -28,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "94df0eed035c9e80eb4042cf2e21957f8f1c87e70eecc320a295b246441de578",
+                "ink_past_left": 32,
+                "ink_past_right": 0
+              }
+            },
+            "33": {
+              "short_negative": {
+                "size_before_draw": 109,
+                "rect": [
+                  246,
+                  16,
+                  109,
+                  48
+                ],
+                "paint_rect": [
+                  247,
+                  16,
+                  108,
+                  48
+                ],
+                "raw_size": [
+                  115,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  247,
+                  26,
+                  355,
+                  58
+                ],
+                "ink_shape_sha256": "1b30c9e8ae647219f1bbb10331a5e7433ac13be8d46a860400f6db31c80c5d01",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 354,
+                "rect": [
+                  1,
+                  16,
+                  354,
+                  48
+                ],
+                "paint_rect": [
+                  -41,
+                  16,
+                  396,
+                  48
+                ],
+                "raw_size": [
+                  403,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  -41,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "0d724f45e622489d43da49770d53bb0c8e2525581412b56218f1b74fd123b587",
+                "ink_past_left": 47,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 362,
+                "rect": [
+                  -7,
+                  16,
+                  362,
+                  48
+                ],
+                "paint_rect": [
+                  -7,
+                  16,
+                  362,
+                  48
+                ],
+                "raw_size": [
+                  362,
+                  48
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -6,
+                  26,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "d2e73203dfc60a3fa26b23035db184930d3f02df1d77590d503fe462e2bb61c9",
+                "ink_past_left": 12,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 328,
+                "rect": [
+                  27,
+                  16,
+                  328,
+                  48
+                ],
+                "paint_rect": [
+                  -11,
+                  16,
+                  366,
+                  48
+                ],
+                "raw_size": [
+                  373,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  -11,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "55decd76634cd8d37644474c9bf28b4ca7feae48a34c0f7c860fa68a93646c35",
+                "ink_past_left": 17,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 403,
+                "rect": [
+                  -48,
+                  16,
+                  403,
+                  48
+                ],
+                "paint_rect": [
+                  -48,
+                  16,
+                  403,
+                  48
+                ],
+                "raw_size": [
+                  403,
+                  48
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -42,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "c9b41fbe6c4fd5d882a25970ec55e093f96ad2f7ad3aa03ee29156255f640a45",
+                "ink_past_left": 48,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 411,
+                "rect": [
+                  -56,
+                  16,
+                  411,
+                  48
+                ],
+                "paint_rect": [
+                  -56,
+                  16,
+                  411,
+                  48
+                ],
+                "raw_size": [
+                  411,
+                  48
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -42,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "5d4aef74bb4def47585a3477558374003a34e24dc1d922c96d079cb362ca0069",
+                "ink_past_left": 48,
+                "ink_past_right": 0
+              }
+            }
+          },
+          "alias": {
+            "22": {
+              "short_negative": {
+                "size_before_draw": 73,
+                "rect": [
+                  163,
+                  10,
+                  73,
+                  32
+                ],
+                "paint_rect": [
+                  163,
+                  10,
+                  73,
+                  32
+                ],
+                "raw_size": [
+                  77,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  163,
+                  17,
+                  235,
+                  38
+                ],
+                "ink_shape_sha256": "22a80c9d77e1bf07941e53959c733725191753217f47ad4dbe9a709736c73d48",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 236,
+                "rect": [
+                  0,
+                  10,
+                  236,
+                  32
+                ],
+                "paint_rect": [
+                  0,
+                  10,
+                  236,
+                  32
+                ],
+                "raw_size": [
+                  240,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  0,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "fa69a0397b45a44a037c66cee13e2365d9420a99454dae66a407de107b6aaf07",
+                "ink_past_left": 4,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 241,
+                "rect": [
+                  -5,
+                  10,
+                  241,
+                  32
+                ],
+                "paint_rect": [
+                  -5,
+                  10,
+                  241,
+                  32
+                ],
+                "raw_size": [
+                  241,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -5,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "c2e572b43fdfef59e78fcb3f7967a9247103a0625b8db271cb11ab177fa11257",
+                "ink_past_left": 9,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 219,
+                "rect": [
+                  17,
+                  10,
+                  219,
+                  32
+                ],
+                "paint_rect": [
+                  17,
+                  10,
+                  219,
+                  32
+                ],
+                "raw_size": [
+                  223,
+                  32
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  17,
+                  17,
+                  235,
+                  39
+                ],
+                "ink_shape_sha256": "7ee48a2c5a7a795616fd8345791a9a3726962d263c3a42d36679743e0e63e0ab",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 240,
+                "rect": [
+                  -4,
+                  10,
+                  240,
+                  32
+                ],
+                "paint_rect": [
+                  -4,
+                  10,
+                  240,
+                  32
+                ],
+                "raw_size": [
+                  240,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  0,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "fa69a0397b45a44a037c66cee13e2365d9420a99454dae66a407de107b6aaf07",
+                "ink_past_left": 4,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 273,
+                "rect": [
+                  -37,
+                  10,
+                  273,
+                  32
+                ],
+                "paint_rect": [
+                  -37,
+                  10,
+                  273,
+                  32
+                ],
+                "raw_size": [
+                  273,
+                  32
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -28,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "94df0eed035c9e80eb4042cf2e21957f8f1c87e70eecc320a295b246441de578",
+                "ink_past_left": 32,
+                "ink_past_right": 0
+              }
+            },
+            "33": {
+              "short_negative": {
+                "size_before_draw": 109,
+                "rect": [
+                  246,
+                  16,
+                  109,
+                  48
+                ],
+                "paint_rect": [
+                  247,
+                  16,
+                  108,
+                  48
+                ],
+                "raw_size": [
+                  115,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  247,
+                  26,
+                  355,
+                  58
+                ],
+                "ink_shape_sha256": "1b30c9e8ae647219f1bbb10331a5e7433ac13be8d46a860400f6db31c80c5d01",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 354,
+                "rect": [
+                  1,
+                  16,
+                  354,
+                  48
+                ],
+                "paint_rect": [
+                  1,
+                  16,
+                  354,
+                  48
+                ],
+                "raw_size": [
+                  361,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  1,
+                  26,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "52a06f1f73a4ed535e5f07d5e5cafaccb51e8e5b520a2856affa9b648ca694d0",
+                "ink_past_left": 5,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 362,
+                "rect": [
+                  -7,
+                  16,
+                  362,
+                  48
+                ],
+                "paint_rect": [
+                  -7,
+                  16,
+                  362,
+                  48
+                ],
+                "raw_size": [
+                  362,
+                  48
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -6,
+                  26,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "d2e73203dfc60a3fa26b23035db184930d3f02df1d77590d503fe462e2bb61c9",
+                "ink_past_left": 12,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 328,
+                "rect": [
+                  27,
+                  16,
+                  328,
+                  48
+                ],
+                "paint_rect": [
+                  27,
+                  16,
+                  328,
+                  48
+                ],
+                "raw_size": [
+                  335,
+                  48
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  27,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "027690682d1470f4a6103d30d88ebb6d2f429315f4f128f171bd485615e6d88b",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 361,
+                "rect": [
+                  -6,
+                  16,
+                  361,
+                  48
+                ],
+                "paint_rect": [
+                  -6,
+                  16,
+                  361,
+                  48
+                ],
+                "raw_size": [
+                  361,
+                  48
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  0,
+                  26,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "3120c416268a483df675ca008e790b83ab5b91fe319e3592ac6cde1723eaee3e",
+                "ink_past_left": 6,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 411,
+                "rect": [
+                  -56,
+                  16,
+                  411,
+                  48
+                ],
+                "paint_rect": [
+                  -56,
+                  16,
+                  411,
+                  48
+                ],
+                "raw_size": [
+                  411,
+                  48
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  -42,
+                  26,
+                  354,
+                  59
+                ],
+                "ink_shape_sha256": "5d4aef74bb4def47585a3477558374003a34e24dc1d922c96d079cb362ca0069",
+                "ink_past_left": 48,
+                "ink_past_right": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "smiley": {
+      "real": {
+        "titles": {
+          "10448": "U+6CD5",
+          "10532": "U+6CD5",
+          "10607": "U+6CD5",
+          "10718": "U+6CD5",
+          "10980": "U+6CD5",
+          "11018": "U+6CD5",
+          "11455": "U+6CD5",
+          "11456": "U+6CD5",
+          "11459": "U+6CD5",
+          "11877": "U+6CD5",
+          "12282": "U+6CD5",
+          "12452": "U+6CD5",
+          "12453": "U+6CD5",
+          "12454": "U+6CD5",
+          "12456": "U+6CD5",
+          "12575": "U+0032",
+          "12767": "U+6CD5",
+          "12932": "U+6CD5",
+          "13166": "U+6CD5",
+          "13285": "U+6CD5",
+          "13363": "U+6CD5",
+          "13565": "U+6CD5",
+          "13653": "U+0034",
+          "13911": "U+6CD5",
+          "14227": "U+6CD5",
+          "14324": "U+6CD5",
+          "14800": "U+6CD5",
+          "14886": "U+6CD5",
+          "14996": "U+0041",
+          "15291": "U+6CD5",
+          "15302": "U+6CD5",
+          "15303": "U+6CD5",
+          "15304": "U+6CD5",
+          "15305": "U+6CD5",
+          "15306": "U+6CD5",
+          "15307": "U+6CD5",
+          "15308": "U+6CD5",
+          "15309": "U+6CD5",
+          "15310": "U+6CD5",
+          "15311": "U+6CD5",
+          "15312": "U+6CD5",
+          "15356": "U+6CD5",
+          "15365": "U+6CD5",
+          "15372": "U+6CD5",
+          "15442": "U+6CD5",
+          "15533": "U+9ED8",
+          "15937": "U+0041",
+          "15938": "U+0041",
+          "15939": "U+0041",
+          "16133": "U+0032",
+          "16134": "U+0032",
+          "16225": "U+6CD5",
+          "16295": "U+70BC",
+          "16521": "U+0032",
+          "16522": "U+0032",
+          "16557": "U+6CD5",
+          "16640": "U+005A"
+        },
+        "negative_at_size": {
+          "22": [
+            10448,
+            10532,
+            10607,
+            10718,
+            10980,
+            11018,
+            11455,
+            11456,
+            11459,
+            11877,
+            12282,
+            12452,
+            12453,
+            12454,
+            12456,
+            12575,
+            12767,
+            12932,
+            13166,
+            13285,
+            13363,
+            13565,
+            13653,
+            13911,
+            14227,
+            14324,
+            14800,
+            14886,
+            14996,
+            15291,
+            15302,
+            15303,
+            15304,
+            15305,
+            15306,
+            15307,
+            15308,
+            15309,
+            15310,
+            15311,
+            15312,
+            15356,
+            15365,
+            15372,
+            15442,
+            15533,
+            15937,
+            15938,
+            15939,
+            16133,
+            16134,
+            16225,
+            16295,
+            16521,
+            16522,
+            16557,
+            16640
+          ],
+          "33": [
+            10448,
+            10532,
+            10607,
+            10718,
+            10980,
+            11018,
+            11455,
+            11456,
+            11459,
+            11877,
+            12282,
+            12452,
+            12453,
+            12454,
+            12456,
+            12575,
+            12767,
+            12932,
+            13166,
+            13285,
+            13363,
+            13565,
+            13653,
+            13911,
+            14227,
+            14324,
+            14800,
+            14886,
+            14996,
+            15291,
+            15302,
+            15303,
+            15304,
+            15305,
+            15306,
+            15307,
+            15308,
+            15309,
+            15310,
+            15311,
+            15312,
+            15356,
+            15365,
+            15372,
+            15442,
+            15533,
+            15937,
+            15938,
+            15939,
+            16133,
+            16134,
+            16225,
+            16295,
+            16521,
+            16522,
+            16557,
+            16640
+          ]
+        },
+        "measured": {
+          "22": {
+            "10448": {
+              "size_before_draw": 131,
+              "rect": [
+                105,
+                15,
+                131,
+                27
+              ],
+              "paint_rect": [
+                104,
+                15,
+                132,
+                27
+              ],
+              "raw_size": [
+                135,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                104,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "3141269d766ffd5f9909cf217435846aeb85acc717611b591b5bcc467584a756",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "10532": {
+              "size_before_draw": 124,
+              "rect": [
+                112,
+                15,
+                124,
+                27
+              ],
+              "paint_rect": [
+                112,
+                15,
+                124,
+                27
+              ],
+              "raw_size": [
+                127,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                112,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "fe0de8e95c9d514bf801d1346153cb03ece463197932c88aa8e03498cfa1befa",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "10607": {
+              "size_before_draw": 129,
+              "rect": [
+                107,
+                15,
+                129,
+                27
+              ],
+              "paint_rect": [
+                106,
+                15,
+                130,
+                27
+              ],
+              "raw_size": [
+                133,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                106,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "e3d3d4629a0a7dd69c578c2bba89635c69ac1b2c09fbb85dc1361799aa323ceb",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "10718": {
+              "size_before_draw": 132,
+              "rect": [
+                104,
+                15,
+                132,
+                27
+              ],
+              "paint_rect": [
+                103,
+                15,
+                133,
+                27
+              ],
+              "raw_size": [
+                136,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                103,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "e23ef847e7a249ab2d83f96a9426c1ec9232079a4c2ac41b92add7febc0082fd",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "10980": {
+              "size_before_draw": 131,
+              "rect": [
+                105,
+                15,
+                131,
+                27
+              ],
+              "paint_rect": [
+                104,
+                15,
+                132,
+                27
+              ],
+              "raw_size": [
+                135,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                104,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "57a5da8265c381d5736b15a2436552e65dcad69856c06808081fd5ba7cb8b1d2",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "11018": {
+              "size_before_draw": 167,
+              "rect": [
+                69,
+                15,
+                167,
+                27
+              ],
+              "paint_rect": [
+                69,
+                15,
+                167,
+                27
+              ],
+              "raw_size": [
+                170,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                69,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "86bca6ba55ad509c6a80c74978763acf02af7de0e6adb4ccf93fa05390f13a9b",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "11455": {
+              "size_before_draw": 113,
+              "rect": [
+                123,
+                15,
+                113,
+                27
+              ],
+              "paint_rect": [
+                123,
+                15,
+                113,
+                27
+              ],
+              "raw_size": [
+                116,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                123,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "87de284468b725fb374f890a974b4e6efcab31aa1d2c3ff2c852a2fff4d409ff",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "11456": {
+              "size_before_draw": 148,
+              "rect": [
+                88,
+                15,
+                148,
+                27
+              ],
+              "paint_rect": [
+                88,
+                15,
+                148,
+                27
+              ],
+              "raw_size": [
+                151,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                88,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "b19482256e93f1d4bd633ebb20e3e059b33a6109fa51fef405d0e4ac9016e9b7",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "11459": {
+              "size_before_draw": 148,
+              "rect": [
+                88,
+                15,
+                148,
+                27
+              ],
+              "paint_rect": [
+                88,
+                15,
+                148,
+                27
+              ],
+              "raw_size": [
+                151,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                88,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "0be89e08d8c085343cbd8f82f98eb4e406cf1ab9ef95d218b321457719e2d677",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "11877": {
+              "size_before_draw": 122,
+              "rect": [
+                114,
+                15,
+                122,
+                27
+              ],
+              "paint_rect": [
+                114,
+                15,
+                122,
+                27
+              ],
+              "raw_size": [
+                125,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                114,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "4ee67193b0e4af17d67fc7f52004aa90e7a25cb0a2d5328bf3bc35ac6603f523",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12282": {
+              "size_before_draw": 124,
+              "rect": [
+                112,
+                15,
+                124,
+                27
+              ],
+              "paint_rect": [
+                112,
+                15,
+                124,
+                27
+              ],
+              "raw_size": [
+                127,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                112,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "673ed834eca6caa27e9dc6294dfa96d9ef8b4679a7f568078ed0a8a0ed66128f",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12452": {
+              "size_before_draw": 116,
+              "rect": [
+                120,
+                15,
+                116,
+                27
+              ],
+              "paint_rect": [
+                120,
+                15,
+                116,
+                27
+              ],
+              "raw_size": [
+                119,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                120,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "4ef160dea717e5de414df1c318d3f1b08320a2bee2802be6ab7e7d405d3f245b",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12453": {
+              "size_before_draw": 116,
+              "rect": [
+                120,
+                15,
+                116,
+                27
+              ],
+              "paint_rect": [
+                120,
+                15,
+                116,
+                27
+              ],
+              "raw_size": [
+                119,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                120,
+                16,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "cfec2d75e9300ba6f14a963171200c39292672598e101627a2517a66508b2b81",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12454": {
+              "size_before_draw": 151,
+              "rect": [
+                85,
+                15,
+                151,
+                27
+              ],
+              "paint_rect": [
+                85,
+                15,
+                151,
+                27
+              ],
+              "raw_size": [
+                154,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                85,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "e6782cb1020053fa2867b51053ff154b5d81a082615bf7632926ba8bb0fe0df7",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12456": {
+              "size_before_draw": 151,
+              "rect": [
+                85,
+                15,
+                151,
+                27
+              ],
+              "paint_rect": [
+                85,
+                15,
+                151,
+                27
+              ],
+              "raw_size": [
+                154,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                85,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "d83fa9a83ad01de087f32b8b3471b857509eaa08e3ab118dd79568ba5645bcb8",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12575": {
+              "size_before_draw": 134,
+              "rect": [
+                102,
+                15,
+                134,
+                27
+              ],
+              "paint_rect": [
+                101,
+                15,
+                135,
+                27
+              ],
+              "raw_size": [
+                138,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                101,
+                16,
+                235,
+                40
+              ],
+              "ink_shape_sha256": "ac5d5f8a1bd03635bec2390b20ae6ae2047832ed29b4fa89949b60b26ee11616",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12767": {
+              "size_before_draw": 125,
+              "rect": [
+                111,
+                15,
+                125,
+                27
+              ],
+              "paint_rect": [
+                111,
+                15,
+                125,
+                27
+              ],
+              "raw_size": [
+                128,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                111,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "c729c742ee608cdefb5b4250a85c040bf7f43f86eadce34e9ebc8f89b5becd51",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12932": {
+              "size_before_draw": 125,
+              "rect": [
+                111,
+                15,
+                125,
+                27
+              ],
+              "paint_rect": [
+                110,
+                15,
+                126,
+                27
+              ],
+              "raw_size": [
+                129,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                110,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "0d90f40955d93f94f9e51d452959ba53f6a215735fbdc9d6c8528b8d5283e312",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13166": {
+              "size_before_draw": 151,
+              "rect": [
+                85,
+                15,
+                151,
+                27
+              ],
+              "paint_rect": [
+                85,
+                15,
+                151,
+                27
+              ],
+              "raw_size": [
+                154,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                85,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "dbf6a377b89c372fc297c263bc27d65256a38b32c7e624d2e2de9b24683539ec",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13285": {
+              "size_before_draw": 116,
+              "rect": [
+                120,
+                15,
+                116,
+                27
+              ],
+              "paint_rect": [
+                120,
+                15,
+                116,
+                27
+              ],
+              "raw_size": [
+                119,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                120,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "e5aa9f5be59c6999673530d3ee7b73740d816be7e847c4f1c5c76fc05aa0ca5b",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13363": {
+              "size_before_draw": 123,
+              "rect": [
+                113,
+                15,
+                123,
+                27
+              ],
+              "paint_rect": [
+                113,
+                15,
+                123,
+                27
+              ],
+              "raw_size": [
+                126,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                113,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "8a0f09f2f0053daf077970b072479666f72df014baf77c70f458d6a39f985f77",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13565": {
+              "size_before_draw": 151,
+              "rect": [
+                85,
+                15,
+                151,
+                27
+              ],
+              "paint_rect": [
+                84,
+                15,
+                152,
+                27
+              ],
+              "raw_size": [
+                155,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                84,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "d33678e1cb1bd57c62ad7425b447e52ffd538fe7201257f09114e65c17330911",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13653": {
+              "size_before_draw": 142,
+              "rect": [
+                94,
+                15,
+                142,
+                27
+              ],
+              "paint_rect": [
+                94,
+                15,
+                142,
+                27
+              ],
+              "raw_size": [
+                145,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                94,
+                16,
+                236,
+                40
+              ],
+              "ink_shape_sha256": "dc46fbd6eee0ef8d8cd3ee4487a1031dd1dc413ab832755e72396c9d83482b7d",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13911": {
+              "size_before_draw": 116,
+              "rect": [
+                120,
+                15,
+                116,
+                27
+              ],
+              "paint_rect": [
+                120,
+                15,
+                116,
+                27
+              ],
+              "raw_size": [
+                119,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                120,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "a6425a19f16c378cb8b3584689b1b66b556185dd9a05e984d5e946d3e1c4fbca",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14227": {
+              "size_before_draw": 169,
+              "rect": [
+                67,
+                15,
+                169,
+                27
+              ],
+              "paint_rect": [
+                67,
+                15,
+                169,
+                27
+              ],
+              "raw_size": [
+                172,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                67,
+                17,
+                236,
+                40
+              ],
+              "ink_shape_sha256": "657360e342897118bd748604ce5fddd305a76d52597f3e56989ed3f6fd5e2f96",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14324": {
+              "size_before_draw": 121,
+              "rect": [
+                115,
+                15,
+                121,
+                27
+              ],
+              "paint_rect": [
+                114,
+                15,
+                122,
+                27
+              ],
+              "raw_size": [
+                125,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                114,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "b6407c97cf9aedc9b1c2ec03adf12c8178d0710b8547b24e0a8a3cae266cf96b",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14800": {
+              "size_before_draw": 162,
+              "rect": [
+                74,
+                15,
+                162,
+                27
+              ],
+              "paint_rect": [
+                73,
+                15,
+                163,
+                27
+              ],
+              "raw_size": [
+                166,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                73,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "82365512a81d9b190da28e06d44c57f1ef7c75c83f31dd81034c48555e4e3812",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14886": {
+              "size_before_draw": 170,
+              "rect": [
+                66,
+                15,
+                170,
+                27
+              ],
+              "paint_rect": [
+                66,
+                15,
+                170,
+                27
+              ],
+              "raw_size": [
+                173,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                66,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "a963af639e113eab41e1df7523d91c2fb04320ca57b440e1b6d5dcbdcf71e2ff",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14996": {
+              "size_before_draw": 29,
+              "rect": [
+                207,
+                15,
+                29,
+                27
+              ],
+              "paint_rect": [
+                206,
+                15,
+                30,
+                27
+              ],
+              "raw_size": [
+                33,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                206,
+                16,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "5f07c9a817c9db6e01a5d0d2de5db43b6e81d920c6bd49287feb343abde29127",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15291": {
+              "size_before_draw": 89,
+              "rect": [
+                147,
+                15,
+                89,
+                27
+              ],
+              "paint_rect": [
+                147,
+                15,
+                89,
+                27
+              ],
+              "raw_size": [
+                92,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                147,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "9692ae0b558bbc49ee5598d62e4eb7ecff2c58f19fdbe1ee74af8da5f53ee52d",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15302": {
+              "size_before_draw": 159,
+              "rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "paint_rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "raw_size": [
+                162,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                77,
+                17,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "97ed0d5b20ae6354dea3dfee58b4e393ff6c9eef55047f83094dcacab739e3fa",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15303": {
+              "size_before_draw": 194,
+              "rect": [
+                42,
+                15,
+                194,
+                27
+              ],
+              "paint_rect": [
+                42,
+                15,
+                194,
+                27
+              ],
+              "raw_size": [
+                197,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                42,
+                17,
+                227,
+                40
+              ],
+              "ink_shape_sha256": "f631c336dda976089aecbd62505da9a39876229a9982692112e7ca6bbfa2e719",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15304": {
+              "size_before_draw": 159,
+              "rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "paint_rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "raw_size": [
+                162,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                77,
+                17,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "ac9aca64b349fc55b262082d0a1f110e2619fa72ed32dd487d2854e116130d3c",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15305": {
+              "size_before_draw": 159,
+              "rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "paint_rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "raw_size": [
+                162,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                77,
+                17,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "9349063f23a186204ef9b9360bc4b8bf3521c82082b4bbc8c5b142273b911339",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15306": {
+              "size_before_draw": 159,
+              "rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "paint_rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "raw_size": [
+                162,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                77,
+                17,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "dd04fa745ead7cc9ceee33a0dfdca4b54db41fe80f1f82f61e97b0f960a9dbbc",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15307": {
+              "size_before_draw": 159,
+              "rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "paint_rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "raw_size": [
+                162,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                77,
+                17,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "344f3b74ec71b303c31985221e17aacdcaeea70558acbbdeae938de4b672b3be",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15308": {
+              "size_before_draw": 159,
+              "rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "paint_rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "raw_size": [
+                162,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                77,
+                17,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "7e32d3ca2b91e71fc3815ecf53dc1655618b34821476501dfe2308e73881302b",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15309": {
+              "size_before_draw": 159,
+              "rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "paint_rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "raw_size": [
+                162,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                77,
+                17,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "63273bd8bbc6bbf2a1e3364b6fc2c5b1148e74ee397f536db3c1f45b6f9ceb2c",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15310": {
+              "size_before_draw": 159,
+              "rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "paint_rect": [
+                77,
+                15,
+                159,
+                27
+              ],
+              "raw_size": [
+                162,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                77,
+                16,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "5a96c2fbb5c05fd17efdbdb4af757e2e9af0b667bdd39aa285683cc3445996b0",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15311": {
+              "size_before_draw": 176,
+              "rect": [
+                60,
+                15,
+                176,
+                27
+              ],
+              "paint_rect": [
+                59,
+                15,
+                177,
+                27
+              ],
+              "raw_size": [
+                180,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                59,
+                17,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "0b06dff6d3d5c18ccca068c49b01d938da807cb2f28e5535417958a30d558722",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15312": {
+              "size_before_draw": 176,
+              "rect": [
+                60,
+                15,
+                176,
+                27
+              ],
+              "paint_rect": [
+                59,
+                15,
+                177,
+                27
+              ],
+              "raw_size": [
+                180,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                59,
+                17,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "273c01a6a0e4b2e15c09848b17ca91b784ffb4fc43b237cb01546bdca1a117eb",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15356": {
+              "size_before_draw": 87,
+              "rect": [
+                149,
+                15,
+                87,
+                27
+              ],
+              "paint_rect": [
+                148,
+                15,
+                88,
+                27
+              ],
+              "raw_size": [
+                91,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                148,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "8f2891efcf8e634540618edc683ce0918661951e840568a2487f588d765a746e",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15365": {
+              "size_before_draw": 88,
+              "rect": [
+                148,
+                15,
+                88,
+                27
+              ],
+              "paint_rect": [
+                147,
+                15,
+                89,
+                27
+              ],
+              "raw_size": [
+                92,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                147,
+                17,
+                235,
+                39
+              ],
+              "ink_shape_sha256": "1875c8ecfd2d0686931f2bbfb062484c83c6d7b0f69c38878b1d15f5ba85eb59",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15372": {
+              "size_before_draw": 106,
+              "rect": [
+                130,
+                15,
+                106,
+                27
+              ],
+              "paint_rect": [
+                129,
+                15,
+                107,
+                27
+              ],
+              "raw_size": [
+                110,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                129,
+                17,
+                235,
+                39
+              ],
+              "ink_shape_sha256": "96bd7f0541ba7ffbfddd08b95ec3de80f1c4bfdff9e2da80a70dfb17a9c26380",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15442": {
+              "size_before_draw": 124,
+              "rect": [
+                112,
+                15,
+                124,
+                27
+              ],
+              "paint_rect": [
+                112,
+                15,
+                124,
+                27
+              ],
+              "raw_size": [
+                127,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                112,
+                17,
+                235,
+                40
+              ],
+              "ink_shape_sha256": "473bd7c77c37d47ee0ee21925f4dc4aea2dd58f7c9bbdaf65ef54280255fec8b",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15533": {
+              "size_before_draw": 89,
+              "rect": [
+                147,
+                15,
+                89,
+                27
+              ],
+              "paint_rect": [
+                147,
+                15,
+                89,
+                27
+              ],
+              "raw_size": [
+                92,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                147,
+                17,
+                236,
+                40
+              ],
+              "ink_shape_sha256": "f04bd9400dccc3bbe8a4ae63607ff879a06f39a29ee4f51bdde00ba40218c361",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15937": {
+              "size_before_draw": 82,
+              "rect": [
+                154,
+                15,
+                82,
+                27
+              ],
+              "paint_rect": [
+                154,
+                15,
+                82,
+                27
+              ],
+              "raw_size": [
+                85,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                154,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "c7ac3a48524ba205d96a226c3c3c162a79d7785b98a3ee849100907f9e2b7a53",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15938": {
+              "size_before_draw": 152,
+              "rect": [
+                84,
+                15,
+                152,
+                27
+              ],
+              "paint_rect": [
+                84,
+                15,
+                152,
+                27
+              ],
+              "raw_size": [
+                155,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                84,
+                17,
+                227,
+                40
+              ],
+              "ink_shape_sha256": "4aa11f2c57eb555b0319c645c6f6e0218f2bf457534bdf506f04204c0b08bd08",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15939": {
+              "size_before_draw": 187,
+              "rect": [
+                49,
+                15,
+                187,
+                27
+              ],
+              "paint_rect": [
+                48,
+                15,
+                188,
+                27
+              ],
+              "raw_size": [
+                191,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                48,
+                17,
+                226,
+                40
+              ],
+              "ink_shape_sha256": "581ed1c10f01861d34ef26d677ff415c661a7a241a4c34dc71bde71637edc5e7",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16133": {
+              "size_before_draw": 66,
+              "rect": [
+                170,
+                15,
+                66,
+                27
+              ],
+              "paint_rect": [
+                170,
+                15,
+                66,
+                27
+              ],
+              "raw_size": [
+                69,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                170,
+                17,
+                235,
+                39
+              ],
+              "ink_shape_sha256": "3c2828c21fa151dcd0a97c01b169dae3d0ff41f39a09b2a322ff020bfbf0a718",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16134": {
+              "size_before_draw": 66,
+              "rect": [
+                170,
+                15,
+                66,
+                27
+              ],
+              "paint_rect": [
+                170,
+                15,
+                66,
+                27
+              ],
+              "raw_size": [
+                69,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                170,
+                17,
+                235,
+                39
+              ],
+              "ink_shape_sha256": "91837388e37b84f98921a817674cddac18a89dfb19203a9b1db6599ad727b663",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16225": {
+              "size_before_draw": 201,
+              "rect": [
+                35,
+                15,
+                201,
+                27
+              ],
+              "paint_rect": [
+                35,
+                15,
+                201,
+                27
+              ],
+              "raw_size": [
+                204,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                35,
+                17,
+                235,
+                40
+              ],
+              "ink_shape_sha256": "afcec68c25019fefe81f5946e698585f91cdd25f9af7bafce601bcf5b7232979",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16295": {
+              "size_before_draw": 88,
+              "rect": [
+                148,
+                15,
+                88,
+                27
+              ],
+              "paint_rect": [
+                147,
+                15,
+                89,
+                27
+              ],
+              "raw_size": [
+                92,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                147,
+                16,
+                235,
+                40
+              ],
+              "ink_shape_sha256": "d52d7465b3c2980b7b7ac3de970c3a7269b3501a3e21243b0290f51f960ffd42",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16521": {
+              "size_before_draw": 83,
+              "rect": [
+                153,
+                15,
+                83,
+                27
+              ],
+              "paint_rect": [
+                152,
+                15,
+                84,
+                27
+              ],
+              "raw_size": [
+                87,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                152,
+                17,
+                235,
+                40
+              ],
+              "ink_shape_sha256": "9c41f96b7264defaf013460f2f13acfd6ffafaafb22393469a54932ced7ee736",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16522": {
+              "size_before_draw": 83,
+              "rect": [
+                153,
+                15,
+                83,
+                27
+              ],
+              "paint_rect": [
+                153,
+                15,
+                83,
+                27
+              ],
+              "raw_size": [
+                86,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                153,
+                17,
+                236,
+                40
+              ],
+              "ink_shape_sha256": "47e91405f5faeff1ab8156e64730a5710c4c812103fe88ed110ddb204a1c6be2",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16557": {
+              "size_before_draw": 88,
+              "rect": [
+                148,
+                15,
+                88,
+                27
+              ],
+              "paint_rect": [
+                147,
+                15,
+                89,
+                27
+              ],
+              "raw_size": [
+                92,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                147,
+                17,
+                235,
+                40
+              ],
+              "ink_shape_sha256": "8de77e1ea3d25b8327d088f8fa5ed7ed9cac687c93513165e0db0bcbe27119b8",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16640": {
+              "size_before_draw": 62,
+              "rect": [
+                174,
+                15,
+                62,
+                27
+              ],
+              "paint_rect": [
+                174,
+                15,
+                62,
+                27
+              ],
+              "raw_size": [
+                65,
+                27
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                174,
+                17,
+                236,
+                39
+              ],
+              "ink_shape_sha256": "8577fdf1c620a4d28b675b1bcc2e7e878cbf3779f0c78a97304b16318f8b46f1",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            }
+          },
+          "33": {
+            "10448": {
+              "size_before_draw": 196,
+              "rect": [
+                159,
+                22,
+                196,
+                40
+              ],
+              "paint_rect": [
+                158,
+                22,
+                197,
+                40
+              ],
+              "raw_size": [
+                202,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                158,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "66322b58b2a29d40e8f9572f51a7cb526f0fbceeb47772da6baf1b61196660d2",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "10532": {
+              "size_before_draw": 185,
+              "rect": [
+                170,
+                22,
+                185,
+                40
+              ],
+              "paint_rect": [
+                170,
+                22,
+                185,
+                40
+              ],
+              "raw_size": [
+                190,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                170,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "7abda7ad809d9456b93c3005b4dd4c646694a70954605e2e85c79335f906a093",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "10607": {
+              "size_before_draw": 193,
+              "rect": [
+                162,
+                22,
+                193,
+                40
+              ],
+              "paint_rect": [
+                161,
+                22,
+                194,
+                40
+              ],
+              "raw_size": [
+                199,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                161,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "e4f2a6f7499e0454b9f463f6cbf58b20f078661b22961e365f8c2d3916056ba0",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "10718": {
+              "size_before_draw": 198,
+              "rect": [
+                157,
+                22,
+                198,
+                40
+              ],
+              "paint_rect": [
+                157,
+                22,
+                198,
+                40
+              ],
+              "raw_size": [
+                203,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                157,
+                25,
+                355,
+                58
+              ],
+              "ink_shape_sha256": "751f503e585a5c5bb363c0b329160996565dd7708f639e663b99f46da8cfbe69",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "10980": {
+              "size_before_draw": 196,
+              "rect": [
+                159,
+                22,
+                196,
+                40
+              ],
+              "paint_rect": [
+                158,
+                22,
+                197,
+                40
+              ],
+              "raw_size": [
+                202,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                158,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "ec155ac00afab4c8299370659514e0f98d2272945d87cb6f398ca4c7618f9c0e",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "11018": {
+              "size_before_draw": 250,
+              "rect": [
+                105,
+                22,
+                250,
+                40
+              ],
+              "paint_rect": [
+                105,
+                22,
+                250,
+                40
+              ],
+              "raw_size": [
+                255,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                105,
+                25,
+                355,
+                58
+              ],
+              "ink_shape_sha256": "b9337e590ae655706a79b5eb521699b8e02af40cdf25cd1150bc002b5200f20a",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "11455": {
+              "size_before_draw": 169,
+              "rect": [
+                186,
+                22,
+                169,
+                40
+              ],
+              "paint_rect": [
+                186,
+                22,
+                169,
+                40
+              ],
+              "raw_size": [
+                174,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                186,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "7355e61c721ff50df107b789ea34f6bc889ffa0003da3de26e1a75848ad9dbb2",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "11456": {
+              "size_before_draw": 222,
+              "rect": [
+                133,
+                22,
+                222,
+                40
+              ],
+              "paint_rect": [
+                133,
+                22,
+                222,
+                40
+              ],
+              "raw_size": [
+                227,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                133,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "c60b43c624f0f193e126dbe5200dce1cae77cf6d2d90c93321ca80b915561096",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "11459": {
+              "size_before_draw": 222,
+              "rect": [
+                133,
+                22,
+                222,
+                40
+              ],
+              "paint_rect": [
+                133,
+                22,
+                222,
+                40
+              ],
+              "raw_size": [
+                227,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                133,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "a09fa15e4cf31fd39fa6e52a73524d068d7558f7aa5a6006d8690d083fe38ef4",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "11877": {
+              "size_before_draw": 182,
+              "rect": [
+                173,
+                22,
+                182,
+                40
+              ],
+              "paint_rect": [
+                173,
+                22,
+                182,
+                40
+              ],
+              "raw_size": [
+                187,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                173,
+                25,
+                355,
+                58
+              ],
+              "ink_shape_sha256": "cdf0a97433defd73d9fe7c2e2c509f3d0605acceca7003e45da8d9524da6b235",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12282": {
+              "size_before_draw": 185,
+              "rect": [
+                170,
+                22,
+                185,
+                40
+              ],
+              "paint_rect": [
+                170,
+                22,
+                185,
+                40
+              ],
+              "raw_size": [
+                190,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                170,
+                25,
+                355,
+                58
+              ],
+              "ink_shape_sha256": "547e0e939bc95197ba0540e0353b96b8e1b19fd1237ca44fcdd067c36e126ae3",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12452": {
+              "size_before_draw": 173,
+              "rect": [
+                182,
+                22,
+                173,
+                40
+              ],
+              "paint_rect": [
+                181,
+                22,
+                174,
+                40
+              ],
+              "raw_size": [
+                179,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                181,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "57bee23221f33a1489f00b1cf42e0a8eb0f11d246a23b7e62e55e84c5aa0b1cf",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12453": {
+              "size_before_draw": 173,
+              "rect": [
+                182,
+                22,
+                173,
+                40
+              ],
+              "paint_rect": [
+                181,
+                22,
+                174,
+                40
+              ],
+              "raw_size": [
+                179,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                181,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "3a44a02c4cd6af729f662e9035ce53f4748a274aac7adb0df9dc3d70298083b2",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12454": {
+              "size_before_draw": 226,
+              "rect": [
+                129,
+                22,
+                226,
+                40
+              ],
+              "paint_rect": [
+                129,
+                22,
+                226,
+                40
+              ],
+              "raw_size": [
+                231,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                129,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "7d585b5f72419b84493569c6942ea5f6fd9decfdacfc9ea96c907acb43000ade",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12456": {
+              "size_before_draw": 226,
+              "rect": [
+                129,
+                22,
+                226,
+                40
+              ],
+              "paint_rect": [
+                129,
+                22,
+                226,
+                40
+              ],
+              "raw_size": [
+                231,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                129,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "209d322e0085ea9d4fc28faa793b15b2ba85380cc96eaaa5919b061c8295ad9b",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12575": {
+              "size_before_draw": 201,
+              "rect": [
+                154,
+                22,
+                201,
+                40
+              ],
+              "paint_rect": [
+                153,
+                22,
+                202,
+                40
+              ],
+              "raw_size": [
+                207,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                153,
+                25,
+                353,
+                59
+              ],
+              "ink_shape_sha256": "c786f7e3e823af62a809522116aca9d6468c34497c65b84c330fb70ae0cbd551",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12767": {
+              "size_before_draw": 186,
+              "rect": [
+                169,
+                22,
+                186,
+                40
+              ],
+              "paint_rect": [
+                168,
+                22,
+                187,
+                40
+              ],
+              "raw_size": [
+                192,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                168,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "5840caff230d720c548c38bab67bb9a503c1f6faae4e1a1a5559b74a488c09a9",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "12932": {
+              "size_before_draw": 187,
+              "rect": [
+                168,
+                22,
+                187,
+                40
+              ],
+              "paint_rect": [
+                167,
+                22,
+                188,
+                40
+              ],
+              "raw_size": [
+                193,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                167,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "0ddb3608d451ecc09db425b0d47812e048f76ed23570566af4b40f388c1f4496",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13166": {
+              "size_before_draw": 227,
+              "rect": [
+                128,
+                22,
+                227,
+                40
+              ],
+              "paint_rect": [
+                128,
+                22,
+                227,
+                40
+              ],
+              "raw_size": [
+                232,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                128,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "d9b31d103c19b5e0532a61c0da270d6faf346517a9e865c2adf9e8fe6c9d2744",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13285": {
+              "size_before_draw": 174,
+              "rect": [
+                181,
+                22,
+                174,
+                40
+              ],
+              "paint_rect": [
+                181,
+                22,
+                174,
+                40
+              ],
+              "raw_size": [
+                179,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                181,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "19a57934d6cdc2ffe864682eab22b46b299dc96f1dfdf33dbdb0dd37ada25685",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13363": {
+              "size_before_draw": 183,
+              "rect": [
+                172,
+                22,
+                183,
+                40
+              ],
+              "paint_rect": [
+                172,
+                22,
+                183,
+                40
+              ],
+              "raw_size": [
+                188,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                172,
+                25,
+                355,
+                58
+              ],
+              "ink_shape_sha256": "48262f3994d6b251e006674c3ed06f4acf2ee7c9993c4a0fa17ca9f31491391e",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13565": {
+              "size_before_draw": 227,
+              "rect": [
+                128,
+                22,
+                227,
+                40
+              ],
+              "paint_rect": [
+                128,
+                22,
+                227,
+                40
+              ],
+              "raw_size": [
+                232,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                128,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "8c18016c5d4c7e042ef6ee0ac908a25782655bebf46720cc1c7d31d2b4a43938",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13653": {
+              "size_before_draw": 213,
+              "rect": [
+                142,
+                22,
+                213,
+                40
+              ],
+              "paint_rect": [
+                142,
+                22,
+                213,
+                40
+              ],
+              "raw_size": [
+                218,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                142,
+                25,
+                354,
+                59
+              ],
+              "ink_shape_sha256": "356782e0129bb2477164d7c830966224be66e547713eadd123b5afc5ea15e3b2",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "13911": {
+              "size_before_draw": 174,
+              "rect": [
+                181,
+                22,
+                174,
+                40
+              ],
+              "paint_rect": [
+                181,
+                22,
+                174,
+                40
+              ],
+              "raw_size": [
+                179,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                181,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "d2dd9708e1cc17e57cc23fdf695e144b0f068231e589b0b8cd6e6409d5a5c1be",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14227": {
+              "size_before_draw": 254,
+              "rect": [
+                101,
+                22,
+                254,
+                40
+              ],
+              "paint_rect": [
+                101,
+                22,
+                254,
+                40
+              ],
+              "raw_size": [
+                259,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                101,
+                25,
+                354,
+                59
+              ],
+              "ink_shape_sha256": "c0aa11ec25047b8dd2f318b5580569832e651dbe7198f077000daeab651ef4aa",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14324": {
+              "size_before_draw": 181,
+              "rect": [
+                174,
+                22,
+                181,
+                40
+              ],
+              "paint_rect": [
+                174,
+                22,
+                181,
+                40
+              ],
+              "raw_size": [
+                186,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                174,
+                25,
+                355,
+                58
+              ],
+              "ink_shape_sha256": "2dbfd2e4e965c91bcd021713e00600dc7e750777b0aad04e377caff4c08bd092",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14800": {
+              "size_before_draw": 243,
+              "rect": [
+                112,
+                22,
+                243,
+                40
+              ],
+              "paint_rect": [
+                112,
+                22,
+                243,
+                40
+              ],
+              "raw_size": [
+                248,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                112,
+                25,
+                355,
+                58
+              ],
+              "ink_shape_sha256": "10ce70af581535dd9e9fc0ef793d0047ce27c863b43aa3f5acebde1cb3ebc660",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14886": {
+              "size_before_draw": 254,
+              "rect": [
+                101,
+                22,
+                254,
+                40
+              ],
+              "paint_rect": [
+                100,
+                22,
+                255,
+                40
+              ],
+              "raw_size": [
+                260,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                100,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "2c3e2eb8371970dfadd744a25b7161d229acbf493994c6f8d4976fd058dd4652",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "14996": {
+              "size_before_draw": 45,
+              "rect": [
+                310,
+                22,
+                45,
+                40
+              ],
+              "paint_rect": [
+                310,
+                22,
+                45,
+                40
+              ],
+              "raw_size": [
+                49,
+                40
+              ],
+              "bearing": -2,
+              "prefixed_space": true,
+              "ink_bounds": [
+                310,
+                25,
+                355,
+                58
+              ],
+              "ink_shape_sha256": "fb311d799fcbed1c45de0bed78d085bd5fc425eef5441453c4a8ee01694c91d5",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15291": {
+              "size_before_draw": 133,
+              "rect": [
+                222,
+                22,
+                133,
+                40
+              ],
+              "paint_rect": [
+                222,
+                22,
+                133,
+                40
+              ],
+              "raw_size": [
+                138,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                222,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "56eeb1b3225504145b5a7838958771d6040de19cf7798162b22b9109dfe0efca",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15302": {
+              "size_before_draw": 238,
+              "rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "paint_rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "raw_size": [
+                243,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                117,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "5f72cbde9c26f553777936be40cad1ab5848a0d2f80715c6c77b3ccaf798048d",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15303": {
+              "size_before_draw": 291,
+              "rect": [
+                64,
+                22,
+                291,
+                40
+              ],
+              "paint_rect": [
+                64,
+                22,
+                291,
+                40
+              ],
+              "raw_size": [
+                296,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                64,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "3c93f1d370a0497cadbf02dc6031a69e253441761bbfa0110bf79065105bba41",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15304": {
+              "size_before_draw": 238,
+              "rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "paint_rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "raw_size": [
+                243,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                117,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "82fbcceb9ccad1a2044c9ce125bb7c7cb8de6b912f4e12387f350f44c90979f6",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15305": {
+              "size_before_draw": 238,
+              "rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "paint_rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "raw_size": [
+                243,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                117,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "49cbba52cfb8ea0245e096ad420d71d5bfb8c3ad30236a2c40afa44203e343e7",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15306": {
+              "size_before_draw": 238,
+              "rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "paint_rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "raw_size": [
+                243,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                117,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "acf4b269ceff3f1f907818f49cc9a10764caf50154205d7bc493474fd22f3a89",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15307": {
+              "size_before_draw": 238,
+              "rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "paint_rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "raw_size": [
+                243,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                117,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "065478b1524af6072c980924eba607b9d0238da2edfcabf6b91fd6189e045406",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15308": {
+              "size_before_draw": 238,
+              "rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "paint_rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "raw_size": [
+                243,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                117,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "b48c4b326c91f4fdb23492f907f0f5245dc46df3b69099acecef8f219f2bdfd1",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15309": {
+              "size_before_draw": 238,
+              "rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "paint_rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "raw_size": [
+                243,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                117,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "b5e85920938a706bbaa5d0773bee76ae7fc5b058c27f29076795d2b43866fa0f",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15310": {
+              "size_before_draw": 238,
+              "rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "paint_rect": [
+                117,
+                22,
+                238,
+                40
+              ],
+              "raw_size": [
+                243,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                117,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "cec331665adfa82eaf4a34d1355c26bdb03acaea748cbfc524ae54e2c25442cf",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15311": {
+              "size_before_draw": 265,
+              "rect": [
+                90,
+                22,
+                265,
+                40
+              ],
+              "paint_rect": [
+                90,
+                22,
+                265,
+                40
+              ],
+              "raw_size": [
+                270,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                90,
+                25,
+                340,
+                59
+              ],
+              "ink_shape_sha256": "0797848dde85aebbfebd398680137d5af4ebb174b0da9d6b3f8b09af8bb040ed",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15312": {
+              "size_before_draw": 265,
+              "rect": [
+                90,
+                22,
+                265,
+                40
+              ],
+              "paint_rect": [
+                90,
+                22,
+                265,
+                40
+              ],
+              "raw_size": [
+                270,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                90,
+                25,
+                340,
+                59
+              ],
+              "ink_shape_sha256": "8f09000c9c07bbbe5610621f6ba9584faf1a00544b72899b672c6b23a3f7312a",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15356": {
+              "size_before_draw": 130,
+              "rect": [
+                225,
+                22,
+                130,
+                40
+              ],
+              "paint_rect": [
+                224,
+                22,
+                131,
+                40
+              ],
+              "raw_size": [
+                136,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                224,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "2f7ffdb96bdd0639dc2e192e4be70d53a6bdde2354b3dfacc53ef776ac3bf38f",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15365": {
+              "size_before_draw": 133,
+              "rect": [
+                222,
+                22,
+                133,
+                40
+              ],
+              "paint_rect": [
+                222,
+                22,
+                133,
+                40
+              ],
+              "raw_size": [
+                138,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                222,
+                25,
+                353,
+                58
+              ],
+              "ink_shape_sha256": "bf20e86af8df91caf6c0260f6a0e0e401486877dbe214a0e88f26f7d434ce499",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15372": {
+              "size_before_draw": 159,
+              "rect": [
+                196,
+                22,
+                159,
+                40
+              ],
+              "paint_rect": [
+                196,
+                22,
+                159,
+                40
+              ],
+              "raw_size": [
+                164,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                196,
+                25,
+                355,
+                59
+              ],
+              "ink_shape_sha256": "a4a01b7b357d76bdc3cf2508d4945c91ca58a76c52ca1dcc29d97d8724477e7a",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15442": {
+              "size_before_draw": 185,
+              "rect": [
+                170,
+                22,
+                185,
+                40
+              ],
+              "paint_rect": [
+                169,
+                22,
+                186,
+                40
+              ],
+              "raw_size": [
+                191,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                169,
+                25,
+                353,
+                59
+              ],
+              "ink_shape_sha256": "7743094a5d2dab51d65ca907acb793f49ee59698cf41bccccd5aea25cb6c8afd",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15533": {
+              "size_before_draw": 133,
+              "rect": [
+                222,
+                22,
+                133,
+                40
+              ],
+              "paint_rect": [
+                222,
+                22,
+                133,
+                40
+              ],
+              "raw_size": [
+                138,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                222,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "0725fa6ac80df91c54b742c8f5dd048a3a1d47c9976e729d47e857732e725c2f",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15937": {
+              "size_before_draw": 124,
+              "rect": [
+                231,
+                22,
+                124,
+                40
+              ],
+              "paint_rect": [
+                231,
+                22,
+                124,
+                40
+              ],
+              "raw_size": [
+                128,
+                40
+              ],
+              "bearing": -2,
+              "prefixed_space": true,
+              "ink_bounds": [
+                231,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "d8cc453d3391e38ae8b8900ebf330b3da7f66436aebb27654f7bc69b1e1b001b",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15938": {
+              "size_before_draw": 229,
+              "rect": [
+                126,
+                22,
+                229,
+                40
+              ],
+              "paint_rect": [
+                126,
+                22,
+                229,
+                40
+              ],
+              "raw_size": [
+                233,
+                40
+              ],
+              "bearing": -2,
+              "prefixed_space": true,
+              "ink_bounds": [
+                126,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "bd13cd0742a881d98fb6c5c7c2c121f155fea79292683bba302abf8767f2a4f4",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "15939": {
+              "size_before_draw": 282,
+              "rect": [
+                73,
+                22,
+                282,
+                40
+              ],
+              "paint_rect": [
+                73,
+                22,
+                282,
+                40
+              ],
+              "raw_size": [
+                286,
+                40
+              ],
+              "bearing": -2,
+              "prefixed_space": true,
+              "ink_bounds": [
+                73,
+                25,
+                341,
+                59
+              ],
+              "ink_shape_sha256": "90401eec7826f7b89256da864d3327a81326b20a6e23aa425a02a75bb8e43451",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16133": {
+              "size_before_draw": 99,
+              "rect": [
+                256,
+                22,
+                99,
+                40
+              ],
+              "paint_rect": [
+                256,
+                22,
+                99,
+                40
+              ],
+              "raw_size": [
+                104,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                256,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "202b54dec7e681fa80306fa94b72f2e5d451327c8eaecdf3713b36a7fda334dc",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16134": {
+              "size_before_draw": 98,
+              "rect": [
+                257,
+                22,
+                98,
+                40
+              ],
+              "paint_rect": [
+                257,
+                22,
+                98,
+                40
+              ],
+              "raw_size": [
+                103,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                257,
+                25,
+                355,
+                58
+              ],
+              "ink_shape_sha256": "1fc3d810af376869ac2971ad0b5c3559c8d920d5b0b6b85aaaf2f5ad779c8153",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16225": {
+              "size_before_draw": 301,
+              "rect": [
+                54,
+                22,
+                301,
+                40
+              ],
+              "paint_rect": [
+                54,
+                22,
+                301,
+                40
+              ],
+              "raw_size": [
+                306,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                54,
+                25,
+                354,
+                59
+              ],
+              "ink_shape_sha256": "9e010ebce8f16d31c23734b4bbf6f4d675793257ff8b51b429ecde9f58e01dd5",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16295": {
+              "size_before_draw": 133,
+              "rect": [
+                222,
+                22,
+                133,
+                40
+              ],
+              "paint_rect": [
+                222,
+                22,
+                133,
+                40
+              ],
+              "raw_size": [
+                138,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                222,
+                25,
+                353,
+                59
+              ],
+              "ink_shape_sha256": "49b59c7b0479b82b12f1d0ed1fd0e100b4970ad8a205e7e5587040bbe5bf8e97",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16521": {
+              "size_before_draw": 125,
+              "rect": [
+                230,
+                22,
+                125,
+                40
+              ],
+              "paint_rect": [
+                230,
+                22,
+                125,
+                40
+              ],
+              "raw_size": [
+                130,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                230,
+                25,
+                354,
+                59
+              ],
+              "ink_shape_sha256": "4ba2a1f814ef3fdad76a3a3cbb000d2022c0445a0b86dec673ea40effdb876de",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16522": {
+              "size_before_draw": 124,
+              "rect": [
+                231,
+                22,
+                124,
+                40
+              ],
+              "paint_rect": [
+                230,
+                22,
+                125,
+                40
+              ],
+              "raw_size": [
+                130,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                230,
+                25,
+                353,
+                59
+              ],
+              "ink_shape_sha256": "8a042a84e1a926adc78c055012e1ddb571c19fc75696136ccf2979d49c1055bd",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16557": {
+              "size_before_draw": 133,
+              "rect": [
+                222,
+                22,
+                133,
+                40
+              ],
+              "paint_rect": [
+                222,
+                22,
+                133,
+                40
+              ],
+              "raw_size": [
+                138,
+                40
+              ],
+              "bearing": -1,
+              "prefixed_space": true,
+              "ink_bounds": [
+                222,
+                25,
+                353,
+                59
+              ],
+              "ink_shape_sha256": "a610ebaf7a17ecc59c1ed31e7f6b405d2b7084d3760d2310571370daaf1955c1",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            },
+            "16640": {
+              "size_before_draw": 93,
+              "rect": [
+                262,
+                22,
+                93,
+                40
+              ],
+              "paint_rect": [
+                261,
+                22,
+                94,
+                40
+              ],
+              "raw_size": [
+                98,
+                40
+              ],
+              "bearing": -2,
+              "prefixed_space": true,
+              "ink_bounds": [
+                261,
+                25,
+                354,
+                58
+              ],
+              "ink_shape_sha256": "bce896725eb6773830f134b2ce27a8c1b036c03d4e704f6db685c5e46659a29c",
+              "ink_past_left": 0,
+              "ink_past_right": 0
+            }
+          }
+        },
+        "counts": {
+          "22_prefixed": 57,
+          "22_left_overhang": 0,
+          "22_right_overhang": 0,
+          "33_prefixed": 57,
+          "33_left_overhang": 0,
+          "33_right_overhang": 0
+        },
+        "exact": {
+          "base": {
+            "selected_with_negative_bearing": [],
+            "selected_unavailable_with_negative_bearing": [],
+            "whole_paint_differences": {
+              "22": [],
+              "33": []
+            }
+          },
+          "tight": {
+            "selected_with_negative_bearing": [],
+            "selected_unavailable_with_negative_bearing": [],
+            "whole_paint_differences": {
+              "22": [],
+              "33": []
+            }
+          }
+        }
+      },
+      "synthetic": {
+        "texts": {
+          "short_negative": "A装甲师",
+          "long_negative": "A第136“法西斯青年”装甲师",
+          "long_nonnegative": "第第136“法西斯青年”装甲师",
+          "near_edge_negative": "A136“法西斯青年”装甲师",
+          "literal_space": " A第136“法西斯青年”装甲师",
+          "literal_two_spaces": "  A第136“法西斯青年”装甲师"
+        },
+        "validations": {
+          "22": {
+            "short_negative_keeps_original": true,
+            "negative_is_padded": true,
+            "strict_negative_measurement_selects_narrow": true,
+            "strict_negative_draw_uses_original": true,
+            "nonnegative_matches_narrow": true,
+            "alias_recovers_negative": true,
+            "literal_space_not_padded": true,
+            "literal_space_strict_keeps_original": true,
+            "alias_also_switches_literal_space": true,
+            "alias_keeps_two_literal_spaces": true,
+            "near_edge_recovers_narrow": true
+          },
+          "33": {
+            "short_negative_keeps_original": true,
+            "negative_is_padded": true,
+            "strict_negative_measurement_selects_narrow": true,
+            "strict_negative_draw_uses_original": true,
+            "nonnegative_matches_narrow": true,
+            "alias_recovers_negative": true,
+            "literal_space_not_padded": true,
+            "literal_space_strict_keeps_original": true,
+            "alias_also_switches_literal_space": true,
+            "alias_keeps_two_literal_spaces": true,
+            "near_edge_recovers_narrow": true
+          }
+        },
+        "measures": {
+          "control": {
+            "22": {
+              "short_negative": {
+                "size_before_draw": 65,
+                "rect": [
+                  171,
+                  15,
+                  65,
+                  27
+                ],
+                "paint_rect": [
+                  171,
+                  15,
+                  65,
+                  27
+                ],
+                "raw_size": [
+                  68,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  171,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "0e79de172df05eb3b155326fb436e010fd78da1a2449de2c3b8cb1344ecd24ee",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 212,
+                "rect": [
+                  24,
+                  15,
+                  212,
+                  27
+                ],
+                "paint_rect": [
+                  23,
+                  15,
+                  213,
+                  27
+                ],
+                "raw_size": [
+                  216,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  23,
+                  17,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "4e33feea5cd9c2ae8a3e52f8f26083f3f2e42109f56c8b5d4d1e7612b06e9f3a",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 218,
+                "rect": [
+                  18,
+                  15,
+                  218,
+                  27
+                ],
+                "paint_rect": [
+                  18,
+                  15,
+                  218,
+                  27
+                ],
+                "raw_size": [
+                  218,
+                  27
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  19,
+                  17,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "1413cc414c487ba38d7d30f530d833442e5d7d3bf156c217aed8916b3fa0efa2",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 195,
+                "rect": [
+                  41,
+                  15,
+                  195,
+                  27
+                ],
+                "paint_rect": [
+                  41,
+                  15,
+                  195,
+                  27
+                ],
+                "raw_size": [
+                  198,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  41,
+                  17,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "7efe5d7893fc906850277fa3d47357417a927ee9278df4766fc9a7034e6b2bd9",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 216,
+                "rect": [
+                  20,
+                  15,
+                  216,
+                  27
+                ],
+                "paint_rect": [
+                  20,
+                  15,
+                  216,
+                  27
+                ],
+                "raw_size": [
+                  216,
+                  27
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  23,
+                  17,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "4e33feea5cd9c2ae8a3e52f8f26083f3f2e42109f56c8b5d4d1e7612b06e9f3a",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 220,
+                "rect": [
+                  16,
+                  15,
+                  220,
+                  27
+                ],
+                "paint_rect": [
+                  16,
+                  15,
+                  220,
+                  27
+                ],
+                "raw_size": [
+                  220,
+                  27
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  23,
+                  17,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "71e81337446b3f90234bd0c6ae2fe4a7fce98ebc4f15fae223a1e56427744e73",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              }
+            },
+            "33": {
+              "short_negative": {
+                "size_before_draw": 98,
+                "rect": [
+                  257,
+                  22,
+                  98,
+                  40
+                ],
+                "paint_rect": [
+                  257,
+                  22,
+                  98,
+                  40
+                ],
+                "raw_size": [
+                  102,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  257,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "a0f9f3a24f5ca25e4ce21ae8937fe3ce30863773197903d100fc7f30720574ab",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 319,
+                "rect": [
+                  36,
+                  22,
+                  319,
+                  40
+                ],
+                "paint_rect": [
+                  35,
+                  22,
+                  320,
+                  40
+                ],
+                "raw_size": [
+                  324,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  35,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "851016aa25a2b009455aa3f984cc81a16276b2afdcbea15d140d638262470d6c",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 327,
+                "rect": [
+                  28,
+                  22,
+                  327,
+                  40
+                ],
+                "paint_rect": [
+                  28,
+                  22,
+                  327,
+                  40
+                ],
+                "raw_size": [
+                  327,
+                  40
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  29,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "fd6d497904094a58eb7c30f11ae7fb64985f5ab4578d3d3f9ce8b1afb0f6968b",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 293,
+                "rect": [
+                  62,
+                  22,
+                  293,
+                  40
+                ],
+                "paint_rect": [
+                  62,
+                  22,
+                  293,
+                  40
+                ],
+                "raw_size": [
+                  297,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  62,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "d5c059f675be1f9c4b5980c0bd6e01602061bf85e55804e40ef7b82ea972a7c9",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 324,
+                "rect": [
+                  31,
+                  22,
+                  324,
+                  40
+                ],
+                "paint_rect": [
+                  31,
+                  22,
+                  324,
+                  40
+                ],
+                "raw_size": [
+                  324,
+                  40
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  35,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "851016aa25a2b009455aa3f984cc81a16276b2afdcbea15d140d638262470d6c",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 330,
+                "rect": [
+                  25,
+                  22,
+                  330,
+                  40
+                ],
+                "paint_rect": [
+                  25,
+                  22,
+                  330,
+                  40
+                ],
+                "raw_size": [
+                  330,
+                  40
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  35,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "e4e8f2091ecb5bb2f5a6ca73f48827da0f857ee3afea5887a0c52a373143f5f5",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              }
+            }
+          },
+          "narrow": {
+            "22": {
+              "short_negative": {
+                "size_before_draw": 55,
+                "rect": [
+                  181,
+                  15,
+                  55,
+                  27
+                ],
+                "paint_rect": [
+                  182,
+                  15,
+                  54,
+                  27
+                ],
+                "raw_size": [
+                  57,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  182,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "f19308876ac4e8bc8f29c96a79af2c058ea6788c1692028ffd5a92ea96ba02fa",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 180,
+                "rect": [
+                  56,
+                  15,
+                  180,
+                  27
+                ],
+                "paint_rect": [
+                  56,
+                  15,
+                  180,
+                  27
+                ],
+                "raw_size": [
+                  183,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  56,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "07b646c377d30424604647f22d90a5346fa4781a054083da7258be78086ebcc8",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 185,
+                "rect": [
+                  51,
+                  15,
+                  185,
+                  27
+                ],
+                "paint_rect": [
+                  51,
+                  15,
+                  185,
+                  27
+                ],
+                "raw_size": [
+                  185,
+                  27
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  52,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "3fd116d1e52c6a959dd34858daed15544259ebf369d5c44e605fa84c7a1d7db4",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 165,
+                "rect": [
+                  71,
+                  15,
+                  165,
+                  27
+                ],
+                "paint_rect": [
+                  71,
+                  15,
+                  165,
+                  27
+                ],
+                "raw_size": [
+                  168,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  71,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "bc7f7d02c8233ab2a4701de7e869357cd53e4dd0448c84a5977da74e41199ac3",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 183,
+                "rect": [
+                  53,
+                  15,
+                  183,
+                  27
+                ],
+                "paint_rect": [
+                  53,
+                  15,
+                  183,
+                  27
+                ],
+                "raw_size": [
+                  183,
+                  27
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  55,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "994ce9095211ba06ea9ce69d4764343054548b7ba0bf9c3ce4448ee5147f93b3",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 186,
+                "rect": [
+                  50,
+                  15,
+                  186,
+                  27
+                ],
+                "paint_rect": [
+                  50,
+                  15,
+                  186,
+                  27
+                ],
+                "raw_size": [
+                  186,
+                  27
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  56,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "16a8952875e87075c6a673b10d8f38cc80b873eb57c7e0cc7740b9e274f4069a",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              }
+            },
+            "33": {
+              "short_negative": {
+                "size_before_draw": 83,
+                "rect": [
+                  272,
+                  22,
+                  83,
+                  40
+                ],
+                "paint_rect": [
+                  272,
+                  22,
+                  83,
+                  40
+                ],
+                "raw_size": [
+                  87,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  272,
+                  25,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "4f322048b09f792c3bdc76d0feb1785d543c23630bc2ce7a257cde22e62f123c",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 272,
+                "rect": [
+                  83,
+                  22,
+                  272,
+                  40
+                ],
+                "paint_rect": [
+                  84,
+                  22,
+                  271,
+                  40
+                ],
+                "raw_size": [
+                  275,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  84,
+                  24,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "db0a3dbd831f49895f91a0cefa572e002ae18091c67523e028780fb2176f0d66",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 278,
+                "rect": [
+                  77,
+                  22,
+                  278,
+                  40
+                ],
+                "paint_rect": [
+                  77,
+                  22,
+                  278,
+                  40
+                ],
+                "raw_size": [
+                  278,
+                  40
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  78,
+                  24,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "e1d55b4697cd8ecf7630c50ce220d24d21c0c0f8a68d1f8455b08292846f3963",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 249,
+                "rect": [
+                  106,
+                  22,
+                  249,
+                  40
+                ],
+                "paint_rect": [
+                  106,
+                  22,
+                  249,
+                  40
+                ],
+                "raw_size": [
+                  253,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  106,
+                  24,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "3cd9f631c4db964d06705a6b72195806a341fe3f680124746a56e7be29897d11",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 275,
+                "rect": [
+                  80,
+                  22,
+                  275,
+                  40
+                ],
+                "paint_rect": [
+                  80,
+                  22,
+                  275,
+                  40
+                ],
+                "raw_size": [
+                  275,
+                  40
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  83,
+                  24,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "5126cee5a5c33e57b6eff4aa437666b4625d8b7bc2a8a3b4505ad68401d9d0ba",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 280,
+                "rect": [
+                  75,
+                  22,
+                  280,
+                  40
+                ],
+                "paint_rect": [
+                  75,
+                  22,
+                  280,
+                  40
+                ],
+                "raw_size": [
+                  280,
+                  40
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  83,
+                  24,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "ee5c893f21b927c8fe15da77b8843160701e1fb83dc08dc88ce2f5ce696f9bd5",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              }
+            }
+          },
+          "strict": {
+            "22": {
+              "short_negative": {
+                "size_before_draw": 65,
+                "rect": [
+                  171,
+                  15,
+                  65,
+                  27
+                ],
+                "paint_rect": [
+                  171,
+                  15,
+                  65,
+                  27
+                ],
+                "raw_size": [
+                  68,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  171,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "0e79de172df05eb3b155326fb436e010fd78da1a2449de2c3b8cb1344ecd24ee",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 180,
+                "rect": [
+                  56,
+                  15,
+                  180,
+                  27
+                ],
+                "paint_rect": [
+                  23,
+                  15,
+                  213,
+                  27
+                ],
+                "raw_size": [
+                  216,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  23,
+                  17,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "4e33feea5cd9c2ae8a3e52f8f26083f3f2e42109f56c8b5d4d1e7612b06e9f3a",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 185,
+                "rect": [
+                  51,
+                  15,
+                  185,
+                  27
+                ],
+                "paint_rect": [
+                  51,
+                  15,
+                  185,
+                  27
+                ],
+                "raw_size": [
+                  185,
+                  27
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  52,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "3fd116d1e52c6a959dd34858daed15544259ebf369d5c44e605fa84c7a1d7db4",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 165,
+                "rect": [
+                  71,
+                  15,
+                  165,
+                  27
+                ],
+                "paint_rect": [
+                  41,
+                  15,
+                  195,
+                  27
+                ],
+                "raw_size": [
+                  198,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  41,
+                  17,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "7efe5d7893fc906850277fa3d47357417a927ee9278df4766fc9a7034e6b2bd9",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 216,
+                "rect": [
+                  20,
+                  15,
+                  216,
+                  27
+                ],
+                "paint_rect": [
+                  20,
+                  15,
+                  216,
+                  27
+                ],
+                "raw_size": [
+                  216,
+                  27
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  23,
+                  17,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "4e33feea5cd9c2ae8a3e52f8f26083f3f2e42109f56c8b5d4d1e7612b06e9f3a",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 220,
+                "rect": [
+                  16,
+                  15,
+                  220,
+                  27
+                ],
+                "paint_rect": [
+                  16,
+                  15,
+                  220,
+                  27
+                ],
+                "raw_size": [
+                  220,
+                  27
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  23,
+                  17,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "71e81337446b3f90234bd0c6ae2fe4a7fce98ebc4f15fae223a1e56427744e73",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              }
+            },
+            "33": {
+              "short_negative": {
+                "size_before_draw": 98,
+                "rect": [
+                  257,
+                  22,
+                  98,
+                  40
+                ],
+                "paint_rect": [
+                  257,
+                  22,
+                  98,
+                  40
+                ],
+                "raw_size": [
+                  102,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  257,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "a0f9f3a24f5ca25e4ce21ae8937fe3ce30863773197903d100fc7f30720574ab",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 272,
+                "rect": [
+                  83,
+                  22,
+                  272,
+                  40
+                ],
+                "paint_rect": [
+                  35,
+                  22,
+                  320,
+                  40
+                ],
+                "raw_size": [
+                  324,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  35,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "851016aa25a2b009455aa3f984cc81a16276b2afdcbea15d140d638262470d6c",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 278,
+                "rect": [
+                  77,
+                  22,
+                  278,
+                  40
+                ],
+                "paint_rect": [
+                  77,
+                  22,
+                  278,
+                  40
+                ],
+                "raw_size": [
+                  278,
+                  40
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  78,
+                  24,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "e1d55b4697cd8ecf7630c50ce220d24d21c0c0f8a68d1f8455b08292846f3963",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 249,
+                "rect": [
+                  106,
+                  22,
+                  249,
+                  40
+                ],
+                "paint_rect": [
+                  62,
+                  22,
+                  293,
+                  40
+                ],
+                "raw_size": [
+                  297,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  62,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "d5c059f675be1f9c4b5980c0bd6e01602061bf85e55804e40ef7b82ea972a7c9",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 324,
+                "rect": [
+                  31,
+                  22,
+                  324,
+                  40
+                ],
+                "paint_rect": [
+                  31,
+                  22,
+                  324,
+                  40
+                ],
+                "raw_size": [
+                  324,
+                  40
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  35,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "851016aa25a2b009455aa3f984cc81a16276b2afdcbea15d140d638262470d6c",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 330,
+                "rect": [
+                  25,
+                  22,
+                  330,
+                  40
+                ],
+                "paint_rect": [
+                  25,
+                  22,
+                  330,
+                  40
+                ],
+                "raw_size": [
+                  330,
+                  40
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  35,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "e4e8f2091ecb5bb2f5a6ca73f48827da0f857ee3afea5887a0c52a373143f5f5",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              }
+            }
+          },
+          "alias": {
+            "22": {
+              "short_negative": {
+                "size_before_draw": 65,
+                "rect": [
+                  171,
+                  15,
+                  65,
+                  27
+                ],
+                "paint_rect": [
+                  171,
+                  15,
+                  65,
+                  27
+                ],
+                "raw_size": [
+                  68,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  171,
+                  17,
+                  236,
+                  39
+                ],
+                "ink_shape_sha256": "0e79de172df05eb3b155326fb436e010fd78da1a2449de2c3b8cb1344ecd24ee",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 180,
+                "rect": [
+                  56,
+                  15,
+                  180,
+                  27
+                ],
+                "paint_rect": [
+                  56,
+                  15,
+                  180,
+                  27
+                ],
+                "raw_size": [
+                  183,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  56,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "07b646c377d30424604647f22d90a5346fa4781a054083da7258be78086ebcc8",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 185,
+                "rect": [
+                  51,
+                  15,
+                  185,
+                  27
+                ],
+                "paint_rect": [
+                  51,
+                  15,
+                  185,
+                  27
+                ],
+                "raw_size": [
+                  185,
+                  27
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  52,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "3fd116d1e52c6a959dd34858daed15544259ebf369d5c44e605fa84c7a1d7db4",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 165,
+                "rect": [
+                  71,
+                  15,
+                  165,
+                  27
+                ],
+                "paint_rect": [
+                  71,
+                  15,
+                  165,
+                  27
+                ],
+                "raw_size": [
+                  168,
+                  27
+                ],
+                "bearing": -1,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  71,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "bc7f7d02c8233ab2a4701de7e869357cd53e4dd0448c84a5977da74e41199ac3",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 183,
+                "rect": [
+                  53,
+                  15,
+                  183,
+                  27
+                ],
+                "paint_rect": [
+                  53,
+                  15,
+                  183,
+                  27
+                ],
+                "raw_size": [
+                  183,
+                  27
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  55,
+                  16,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "994ce9095211ba06ea9ce69d4764343054548b7ba0bf9c3ce4448ee5147f93b3",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 220,
+                "rect": [
+                  16,
+                  15,
+                  220,
+                  27
+                ],
+                "paint_rect": [
+                  16,
+                  15,
+                  220,
+                  27
+                ],
+                "raw_size": [
+                  220,
+                  27
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  23,
+                  17,
+                  236,
+                  40
+                ],
+                "ink_shape_sha256": "71e81337446b3f90234bd0c6ae2fe4a7fce98ebc4f15fae223a1e56427744e73",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              }
+            },
+            "33": {
+              "short_negative": {
+                "size_before_draw": 98,
+                "rect": [
+                  257,
+                  22,
+                  98,
+                  40
+                ],
+                "paint_rect": [
+                  257,
+                  22,
+                  98,
+                  40
+                ],
+                "raw_size": [
+                  102,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  257,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "a0f9f3a24f5ca25e4ce21ae8937fe3ce30863773197903d100fc7f30720574ab",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_negative": {
+                "size_before_draw": 272,
+                "rect": [
+                  83,
+                  22,
+                  272,
+                  40
+                ],
+                "paint_rect": [
+                  84,
+                  22,
+                  271,
+                  40
+                ],
+                "raw_size": [
+                  275,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  84,
+                  24,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "db0a3dbd831f49895f91a0cefa572e002ae18091c67523e028780fb2176f0d66",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "long_nonnegative": {
+                "size_before_draw": 278,
+                "rect": [
+                  77,
+                  22,
+                  278,
+                  40
+                ],
+                "paint_rect": [
+                  77,
+                  22,
+                  278,
+                  40
+                ],
+                "raw_size": [
+                  278,
+                  40
+                ],
+                "bearing": 1,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  78,
+                  24,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "e1d55b4697cd8ecf7630c50ce220d24d21c0c0f8a68d1f8455b08292846f3963",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "near_edge_negative": {
+                "size_before_draw": 249,
+                "rect": [
+                  106,
+                  22,
+                  249,
+                  40
+                ],
+                "paint_rect": [
+                  106,
+                  22,
+                  249,
+                  40
+                ],
+                "raw_size": [
+                  253,
+                  40
+                ],
+                "bearing": -2,
+                "prefixed_space": true,
+                "ink_bounds": [
+                  106,
+                  24,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "3cd9f631c4db964d06705a6b72195806a341fe3f680124746a56e7be29897d11",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_space": {
+                "size_before_draw": 275,
+                "rect": [
+                  80,
+                  22,
+                  275,
+                  40
+                ],
+                "paint_rect": [
+                  80,
+                  22,
+                  275,
+                  40
+                ],
+                "raw_size": [
+                  275,
+                  40
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  83,
+                  24,
+                  355,
+                  60
+                ],
+                "ink_shape_sha256": "5126cee5a5c33e57b6eff4aa437666b4625d8b7bc2a8a3b4505ad68401d9d0ba",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              },
+              "literal_two_spaces": {
+                "size_before_draw": 330,
+                "rect": [
+                  25,
+                  22,
+                  330,
+                  40
+                ],
+                "paint_rect": [
+                  25,
+                  22,
+                  330,
+                  40
+                ],
+                "raw_size": [
+                  330,
+                  40
+                ],
+                "bearing": 0,
+                "prefixed_space": false,
+                "ink_bounds": [
+                  35,
+                  25,
+                  355,
+                  59
+                ],
+                "ink_shape_sha256": "e4e8f2091ecb5bb2f5a6ca73f48827da0f857ee3afea5887a0c52a373143f5f5",
+                "ink_past_left": 0,
+                "ink_past_right": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

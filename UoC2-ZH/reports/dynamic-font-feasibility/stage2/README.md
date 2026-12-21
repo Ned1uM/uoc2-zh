@@ -4,6 +4,10 @@
 
 ## 标题字体实验
 
+[固定窗口标题位置](d1-position-report.md) · [等比缩小](d1-optical-report.md) · [逐像素避让](d1-clearance-report.md) · [负左边距](d1-bearing-report.md)
+
+[窗口布局](d1-layout-report.md) · [共用窗口加宽的副作用](d1-shared-report.md)
+
 [5,392 个标题联合选档](d1-population-report.md) · [整串精确匹配](d1-exact-report.md) · [48 个排除字段](d1-fallback-report.md)
 
 [含阴影绘制与缺字](d1-paint-report.md) · [同路径字体和补丁竞争](d1-conflict-report.md)
