@@ -6,7 +6,7 @@
 
 ## 阶段与交付条件
 
-[D1 离线实验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-isolation-report.md)已验证独立包能提供标题字体，跨语言影响尚未解决。下表为研究分支的建议顺序，尚未排期。基础语言包遵循[版本规则](VERSION.md#版本规则)，官方更新引起的加载故障、缺文或关键误导优先处理。
+[语言隔离实验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-language-scope-report.md)仅在启动前选择增强包时有条件通过。两款[候选字体](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-candidates-report.md)均未解决全部长名。下表为研究分支的建议顺序，尚未排期。基础语言包遵循[版本规则](VERSION.md#版本规则)，官方更新引起的加载故障、缺文或关键误导优先处理。
 
 | 建议阶段 | 玩家能感受到的变化 | 验收依据 |
 |---|---|---|

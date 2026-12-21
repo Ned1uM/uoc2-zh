@@ -2,6 +2,10 @@
 
 [研究入口](../README.md) · [D1 验收标准](TESTS.md) · [执行提示词](PROMPTS.md)
 
+## 标题字体实验
+
+[语言隔离](d1-language-scope-report.md) · [OTF、未来荧黑与得意黑对照](d1-candidates-report.md) · [先前的资源加载和缓存验证](d1-isolation-report.md)
+
 ## Gemini 交接
 
 两份回稿均已复核。原稿按收到的字节归档，研究结论以复核记录为准。

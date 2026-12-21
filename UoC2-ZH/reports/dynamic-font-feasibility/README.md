@@ -1,8 +1,10 @@
 # 增强型汉化研究 · 名称显示
 
-**[D1-A 至 D1-C 离线结果](stage2/d1-isolation-report.md)**　独立包中的测试字体可由原生解析函数选中，并由 SDL_ttf 打开。每种语言对照 31 个样式，仅部队标题改变，但英、日、韩、俄文标题也被替换。撤回须恢复配置，单清表面缓存不足。游戏内加载、卸载与可读性未测。v1.5.1 基础包保持独立。
+**[语言隔离](stage2/d1-language-scope-report.md)**　常驻补丁会改变六种语言的部队标题。在隔离目录中，启动前仅向已确认的简中会话提供增强包，其余语言保留原字体。游戏内自动隔离和切换仍未解决。
 
-下一步优先研究如何避免影响其他语言。[G5 字体筛选](stage2/G5-review.md)和 [G7 测试矩阵](stage2/G7-review.md)已复核。暂不制作完整字库。
+**[OTF 与候选字体](stage2/d1-candidates-report.md)**　匹配自定义族请求的文件名后，SDL_ttf 可打开原始 OTF 字节。两档模拟预算下原字体和未来荧黑 Condensed 各容纳 1/7，得意黑 TTF 容纳 3/7。参见 [100%](stage2/d1-candidates-100.png) 与 [150%](stage2/d1-candidates-150.png) 实际离线渲染图。
+
+仅有离线证据。v1.5.1 基础包保持独立。尚无增强包发行或实机验证。此前的[加载与缓存实验](stage2/d1-isolation-report.md)、[G5](stage2/G5-review.md) 和 [G7](stage2/G7-review.md) 保留供复查。
 
 [给执行端的提示词](stage2/PROMPTS.md) · [实验与验收](stage2/TESTS.md) · [G1–G4 复核和路线比较](stage2/README.md)
 

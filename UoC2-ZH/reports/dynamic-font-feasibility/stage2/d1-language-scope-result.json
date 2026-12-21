@@ -1,0 +1,717 @@
+{
+  "build": 25892462,
+  "localization": "v1.5.1",
+  "baseline_fingerprints_unchanged": 24,
+  "additional_fingerprints_unchanged": {
+    "lib/uoc2/settings.pyc": "0cd93d8538d2d71e3bf025bf949529868395c00c437261e4055f36a2d4b6c0ce",
+    "lib/tools/localization.pyc": "765d3d78bd05daaeaa5f9010dbf616543d30990a93b03e1c58e6c304dd1a4894",
+    "lib/uoc2/main_screen/debug_ctrl.pyc": "554862ad94b0f48f13521405cee3123b2e95f0e3aea9f9367d31c183c81b5b5a",
+    "lib/uoc2/common/compatibility.pyc": "1ab4a58b336662cc085d7f8cd42acad9922ab536c8929723e96c4b630c2b1a90"
+  },
+  "static": {
+    "paths_functions_without_language_names_or_arguments": {
+      "_Paths.init_packages": 296,
+      "_Paths._build_package_list": 270,
+      "_Paths.get_yml": 496,
+      "_Paths.join_abs": 561,
+      "_Paths._path_decorator_abs.<locals>._f": 358,
+      "_Paths._path_decorator_yml.<locals>._f": 374
+    },
+    "startup_module_calls": {
+      "init_packages": [
+        58,
+        60
+      ],
+      "--no-steam-mods": [
+        55,
+        56
+      ]
+    },
+    "main_calls": {
+      "init_settings": [
+        168,
+        172
+      ],
+      "init_constants": [
+        169,
+        173
+      ],
+      "LocalizationManager": [
+        298,
+        299
+      ]
+    },
+    "constants_sheet_load": {
+      "unit.yml": [
+        952
+      ],
+      "unit_sheet_schema": [
+        953
+      ]
+    },
+    "settings_reads": {
+      "settings.yml": [
+        228,
+        230,
+        232,
+        262,
+        265
+      ],
+      "get_steam_ui_language": [
+        245
+      ],
+      "chi": [
+        247,
+        248
+      ],
+      "eng": [
+        252
+      ]
+    },
+    "locale_lookup": {
+      "get_yml": [
+        102
+      ],
+      "locale_dir_rel": [
+        98,
+        100,
+        102
+      ],
+      "set_language": [
+        110
+      ]
+    },
+    "debug_reload": {
+      "set_language": [
+        83
+      ],
+      "clear_surface_cache": [
+        68
+      ],
+      "init_packages": [],
+      "init_constants": []
+    },
+    "build_scoped_result": "No language conditional entry found in the checked package/style paths"
+  },
+  "styles_checked_per_session": 31,
+  "generated_font_sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+  "baseline": [
+    {
+      "case": "baseline",
+      "effective_language": "chi",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "opened": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883"
+    },
+    {
+      "case": "baseline",
+      "effective_language": "eng",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "opened": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883"
+    },
+    {
+      "case": "baseline",
+      "effective_language": "jpn",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "opened": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883"
+    },
+    {
+      "case": "baseline",
+      "effective_language": "kor",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "opened": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883"
+    },
+    {
+      "case": "baseline",
+      "effective_language": "rus",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "opened": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883"
+    },
+    {
+      "case": "baseline",
+      "effective_language": "ger",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "opened": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883"
+    }
+  ],
+  "auto_isolation_pass": false,
+  "always_visible_control": [
+    {
+      "case": "always_visible",
+      "effective_language": "chi",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/user/UoC2_D1_IsolationProbe/config/ui/sheets/unit.patch.yml"
+      ],
+      "title_family": "UoC2D1Isolation",
+      "title": {
+        "path": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "opened": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "9cb1433f0fe34ef2907e1e33235186baa9d1adeec2e9180df6f5d7648e9f17b7",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": [
+        "unit.unit_font"
+      ]
+    },
+    {
+      "case": "always_visible",
+      "effective_language": "eng",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/user/UoC2_D1_IsolationProbe/config/ui/sheets/unit.patch.yml"
+      ],
+      "title_family": "UoC2D1Isolation",
+      "title": {
+        "path": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "opened": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "9cb1433f0fe34ef2907e1e33235186baa9d1adeec2e9180df6f5d7648e9f17b7",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": [
+        "unit.unit_font"
+      ]
+    },
+    {
+      "case": "always_visible",
+      "effective_language": "jpn",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/user/UoC2_D1_IsolationProbe/config/ui/sheets/unit.patch.yml"
+      ],
+      "title_family": "UoC2D1Isolation",
+      "title": {
+        "path": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "opened": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "9cb1433f0fe34ef2907e1e33235186baa9d1adeec2e9180df6f5d7648e9f17b7",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": [
+        "unit.unit_font"
+      ]
+    },
+    {
+      "case": "always_visible",
+      "effective_language": "kor",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/user/UoC2_D1_IsolationProbe/config/ui/sheets/unit.patch.yml"
+      ],
+      "title_family": "UoC2D1Isolation",
+      "title": {
+        "path": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "opened": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "9cb1433f0fe34ef2907e1e33235186baa9d1adeec2e9180df6f5d7648e9f17b7",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": [
+        "unit.unit_font"
+      ]
+    },
+    {
+      "case": "always_visible",
+      "effective_language": "rus",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/user/UoC2_D1_IsolationProbe/config/ui/sheets/unit.patch.yml"
+      ],
+      "title_family": "UoC2D1Isolation",
+      "title": {
+        "path": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "opened": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "9cb1433f0fe34ef2907e1e33235186baa9d1adeec2e9180df6f5d7648e9f17b7",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": [
+        "unit.unit_font"
+      ]
+    },
+    {
+      "case": "always_visible",
+      "effective_language": "ger",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/user/UoC2_D1_IsolationProbe/config/ui/sheets/unit.patch.yml"
+      ],
+      "title_family": "UoC2D1Isolation",
+      "title": {
+        "path": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "opened": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "9cb1433f0fe34ef2907e1e33235186baa9d1adeec2e9180df6f5d7648e9f17b7",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": [
+        "unit.unit_font"
+      ]
+    }
+  ],
+  "localization_directory_control": [
+    {
+      "case": "patch_under_localization_chi",
+      "effective_language": "chi",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "opened": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    },
+    {
+      "case": "patch_under_localization_chi",
+      "effective_language": "eng",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "opened": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    }
+  ],
+  "external_prestart_isolation_pass_offline": true,
+  "external_prestart_sequence": [
+    {
+      "requested_language": "eng",
+      "confirmed_language": "eng",
+      "case": "chosen_before_start",
+      "effective_language": "eng",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "opened": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    },
+    {
+      "requested_language": "chi",
+      "confirmed_language": "chi",
+      "case": "chosen_before_start",
+      "effective_language": "chi",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/user/UoC2_D1_IsolationProbe/config/ui/sheets/unit.patch.yml"
+      ],
+      "title_family": "UoC2D1Isolation",
+      "title": {
+        "path": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "opened": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "9cb1433f0fe34ef2907e1e33235186baa9d1adeec2e9180df6f5d7648e9f17b7",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": [
+        "unit.unit_font"
+      ]
+    },
+    {
+      "requested_language": "eng",
+      "confirmed_language": "eng",
+      "case": "chosen_before_start",
+      "effective_language": "eng",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "opened": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    },
+    {
+      "requested_language": "jpn",
+      "confirmed_language": "jpn",
+      "case": "chosen_before_start",
+      "effective_language": "jpn",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "opened": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    },
+    {
+      "requested_language": "kor",
+      "confirmed_language": "kor",
+      "case": "chosen_before_start",
+      "effective_language": "kor",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "opened": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    },
+    {
+      "requested_language": "rus",
+      "confirmed_language": "rus",
+      "case": "chosen_before_start",
+      "effective_language": "rus",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "opened": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    },
+    {
+      "requested_language": "ger",
+      "confirmed_language": "ger",
+      "case": "chosen_before_start",
+      "effective_language": "ger",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "opened": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    },
+    {
+      "requested_language": "chi",
+      "confirmed_language": "chi",
+      "case": "chosen_before_start",
+      "effective_language": "chi",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/user/UoC2_D1_IsolationProbe/config/ui/sheets/unit.patch.yml"
+      ],
+      "title_family": "UoC2D1Isolation",
+      "title": {
+        "path": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "opened": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "9cb1433f0fe34ef2907e1e33235186baa9d1adeec2e9180df6f5d7648e9f17b7",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": [
+        "unit.unit_font"
+      ]
+    }
+  ],
+  "withdrawn": {
+    "case": "withdrawn_even_in_chinese",
+    "effective_language": "chi",
+    "enhancement_in_package_list": false,
+    "unit_config_inputs": [
+      "$GAME/_packages/base/config/ui/sheets/unit.yml"
+    ],
+    "title_family": "LiberationSerif",
+    "title": {
+      "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+      "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+      "opened": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+      "size": 22
+    },
+    "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+    "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+    "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+    "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+    "changed_styles_vs_same_language_baseline": []
+  },
+  "uncertain_language_controls": [
+    {
+      "requested_language": null,
+      "confirmed_language": "chi",
+      "case": "unknown_intent_defaults_off",
+      "effective_language": "chi",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "opened": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    },
+    {
+      "requested_language": "chi",
+      "confirmed_language": null,
+      "case": "unconfirmed_defaults_off",
+      "effective_language": "chi",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "opened": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    },
+    {
+      "requested_language": "chi",
+      "confirmed_language": "eng",
+      "case": "mismatch_defaults_off",
+      "effective_language": "eng",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "opened": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    }
+  ],
+  "switch_without_rebuild": {
+    "chi_to_eng": {
+      "case": "language_change_without_package_reload",
+      "effective_language": "eng",
+      "enhancement_in_package_list": true,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/user/UoC2_D1_IsolationProbe/config/ui/sheets/unit.patch.yml"
+      ],
+      "title_family": "UoC2D1Isolation",
+      "title": {
+        "path": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "opened": "$ISOLATED/user/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "83f71376c96686e8f612099124741c1fc8f58b30acdb68472f9ac639f8a40656",
+      "configs_sha256": "9cb1433f0fe34ef2907e1e33235186baa9d1adeec2e9180df6f5d7648e9f17b7",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": [
+        "unit.unit_font"
+      ]
+    },
+    "eng_to_chi": {
+      "case": "language_change_without_package_reload",
+      "effective_language": "chi",
+      "enhancement_in_package_list": false,
+      "unit_config_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "title_family": "LiberationSerif",
+      "title": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "opened": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "size": 22
+      },
+      "control_resolutions_sha256": "70cdc9a6c282639b87848fb3a95bf4749ca368c4e76cc52428f52964d5cddd7e",
+      "configs_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "base_language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "changed_styles_vs_same_language_baseline": []
+    }
+  },
+  "comparison_basis": "resolved path, SHA256 and actual SDL_ttf open of title plus two controls",
+  "game_launch_or_live_ui_tested": false
+}
