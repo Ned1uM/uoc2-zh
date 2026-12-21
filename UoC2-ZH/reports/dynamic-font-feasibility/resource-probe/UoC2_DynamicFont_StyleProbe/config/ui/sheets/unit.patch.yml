@@ -1,0 +1,3 @@
+# Offline style probe only. Change unit-title color, not font size.
+unit_font:
+  color: [1.0, 0.2, 0.2]

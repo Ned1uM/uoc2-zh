@@ -1,0 +1,1976 @@
+{
+  "build": 25892462,
+  "repository_head": "cbbd20983503e1df8a51e83db943b45396f361c2",
+  "language": "chi",
+  "before_hashes": {
+    "uoc2.exe": "d93ed5dbde6f29e91fefee2f32365516cba522c11ce5be9e60bf4b4b06cdff93",
+    "packages.yml": "16a453e5f0903a36bdcc41aa5ff33242ff085c7d260cf906c9863cece0d4377c",
+    "lib/uoc2/paths.pyc": "97c5e67a935881d217b3cb2b947bb8aab7192f75512fac6e0535bb75ea7e00d4",
+    "lib/uoc2/main.pyc": "1f27ce8f1d98652e5219ab7c85d5eeafeddc5d2b7173bfd3f2d44bdc33511a4f",
+    "lib/uoc2/constants.pyc": "bfdd3abc62b82658992081ab21aecfaa0ca9fcb81dad5077827929174b2271ad",
+    "lib/uoc2/common/sheet.pyc": "82278bc645304f120a4abe80d91dee55283df633837a655b7d94c35e0796547f",
+    "lib/uoc2/common/sheets/unit_sheet.pyc": "af87b3afad34a94f80ebafeb43761aaef3ee08ed6efaa00dc9a17ab907feadb6",
+    "lib/uoc2/common/sheets/objective_sheet.pyc": "0677bbbb8750bdbc1b6a7dd1b4c531011d27f72ed11cecbd27e766623b5efe89",
+    "lib/uoc2/game_world/hq_ctrl.pyc": "d78e6320b34fcdf22e12ad3c3da18f4f25a285cf3aafa38ee657ee236b763a00",
+    "lib/tools/draw.pyc": "1bd5d4587f4a778d77d8f359ffa2c38ba1db4a4b9c5d5b69e0a38a66e4f8ecfe",
+    "lib/tools/yaml_.pyc": "5e0fdd4bf329a47c8b7c83956c29a94cdaa0ba8e1a70516dd2862a8298439533",
+    "lib/engine/gl/scratch.pyc": "21c83639619e7391b02bc7c779bc8be89cd0ce2f3ab988caea8dd1682df4db04",
+    "lib/engine/ui/widgets/label.pyc": "afea5f3640cd22a8720599d712e6bd099586a5e7abe13646990ec460d1a31cb5",
+    "lib/tools/css/css_parse_properties.pyc": "a7b2a41295963218a2370557ab7f155d5e263faae7aa5033a833a094ad106bbf",
+    "_packages/base/config/ui/sheets/common.yml": "7394818b3052ac99c774a215a57fe9dbd58c0cf00d75ff8527518fd5ad9bb1ae",
+    "_packages/base/config/ui/sheets/unit.yml": "9b07019261be7ec216a84fd4beb5c88ed3655412e72c7d645312144d17456287",
+    "_packages/base/config/ui/sheets/objective.yml": "185d4a85d166d6b0044492d02629f7f35bc361a48a0828d842ce5eb6ba18d6cb",
+    "_packages/base/config/ui/yml/hq_sheet.yml": "5438d335e25409041041ce2b2c55d873343d5c72b39b6805250bb780dc9a5e62",
+    "_packages/base/config/ui/css/hq_sheet.css": "7dee29b45a56109b2d4c63ffb344cfc2f24bce78565b2272cdd41ea1f2bb836f",
+    "_packages/base/config/ui/css/shared.css": "f0704575f458ec4264f59cca48618cac1432fee5bd70b2a01372fd58a1b82dbb",
+    "_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+    "bin/win64/SDL2.dll": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4",
+    "bin/win64/SDL2_ttf.dll": "86febaf2ca137e417808a646b5920cdd10d7093b30a2071abde40b012c923c3d",
+    "installed_localization_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883"
+  },
+  "static_analysis": {
+    "module_count": 489,
+    "code_object_count": 13149,
+    "font_adaptation": [
+      {
+        "file": "tools/draw.pyc",
+        "function": "Row.add_text",
+        "line": 290,
+        "symbols": [
+          "font_scaled"
+        ]
+      },
+      {
+        "file": "uoc2/common/scalables.pyc",
+        "function": "_render_supply_value",
+        "line": 1251,
+        "symbols": [
+          "small_font_scale"
+        ]
+      },
+      {
+        "file": "uoc2/common/sheets/legend_sheet.pyc",
+        "function": "_render_legend_sheet",
+        "line": 38,
+        "symbols": [
+          "small_title_size",
+          "small_title_y_offset"
+        ]
+      },
+      {
+        "file": "uoc2/common/sheets/objective_sheet.pyc",
+        "function": "_render_objective_sheet",
+        "line": 37,
+        "symbols": [
+          "small_title_size",
+          "small_title_y_offset"
+        ]
+      },
+      {
+        "file": "uoc2/common/sheets/score_sheet.pyc",
+        "function": "_render_score_sheet",
+        "line": 38,
+        "symbols": [
+          "small_title_size",
+          "small_title_y_offset"
+        ]
+      },
+      {
+        "file": "uoc2/constants.pyc",
+        "function": "<module>",
+        "line": 1,
+        "symbols": [
+          "small_font_scale",
+          "small_title_size",
+          "small_title_y_offset"
+        ]
+      }
+    ],
+    "dynamic_execution": [
+      {
+        "file": "uoc2/common/world_view.pyc",
+        "function": "WorldView",
+        "line": 80,
+        "symbols": [
+          "load_dynamic"
+        ]
+      },
+      {
+        "file": "uoc2/game_world/ctrl.pyc",
+        "function": "GameWorldCtrl.slot_update_render",
+        "line": 2895,
+        "symbols": [
+          "load_dynamic"
+        ]
+      },
+      {
+        "file": "uoc2/map_editor/ctrl.pyc",
+        "function": "MapEditorCtrl.slot_update_render",
+        "line": 861,
+        "symbols": [
+          "load_dynamic"
+        ]
+      },
+      {
+        "file": "uoc2/scenario_editor/ctrl.pyc",
+        "function": "ScenarioEditorCtrl.slot_update_render",
+        "line": 706,
+        "symbols": [
+          "load_dynamic"
+        ]
+      }
+    ]
+  },
+  "resource_probe": {
+    "scope": "actual extracted get_yml/check_path/_patch_obj, controlled package list",
+    "native_policy_allows_config_path": true,
+    "base_then_patch_order": [
+      "base/config/ui/sheets/unit.yml",
+      "probe/config/ui/sheets/unit.patch.yml"
+    ],
+    "baseline_color": [
+      0.91,
+      0.89,
+      0.86
+    ],
+    "probe_color": [
+      1.0,
+      0.2,
+      0.2
+    ],
+    "reverted_color": [
+      0.91,
+      0.89,
+      0.86
+    ],
+    "font_size_sequence": [
+      22,
+      22,
+      22
+    ],
+    "all_other_style_values_equal": true,
+    "live_game_loaded": false
+  },
+  "text_probe": {
+    "sdl_ttf": "2.24.0",
+    "font_resolution": "NotoSerifCJKsc-Bold.otf",
+    "unit_100": {
+      "nominal_panel_px": 250,
+      "optimistic_anchor_px": 236,
+      "synthetic_safe_width": 232,
+      "synthetic_vertical_bounds": [
+        10,
+        42
+      ],
+      "native_sequence": [
+        {
+          "n": 14796,
+          "text": "第999非洲师（缺编）",
+          "logical_size": 22,
+          "physical_size": 22,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 22,
+            "y": 10,
+            "w": 214,
+            "h": 32
+          }
+        },
+        {
+          "n": 12409,
+          "text": "第29步兵师（摩托化）（缺编）",
+          "logical_size": 22,
+          "physical_size": 22,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": -75,
+            "y": 10,
+            "w": 311,
+            "h": 32
+          }
+        },
+        {
+          "n": 14796,
+          "text": "第999非洲师（缺编）",
+          "logical_size": 22,
+          "physical_size": 22,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 22,
+            "y": 10,
+            "w": 214,
+            "h": 32
+          }
+        }
+      ],
+      "prototype_sequence": [
+        {
+          "n": 14796,
+          "text": "第999非洲师（缺编）",
+          "logical_size": 22,
+          "physical_size": 22,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 22,
+            "y": 10,
+            "w": 214,
+            "h": 32
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 22,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 22,
+                "y": 10,
+                "w": 214,
+                "h": 32
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 12409,
+          "text": "第29步兵师（摩托化）（缺编）",
+          "logical_size": 16,
+          "physical_size": 16,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 10,
+            "y": 15,
+            "w": 226,
+            "h": 23
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 22,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -75,
+                "y": 10,
+                "w": 311,
+                "h": 32
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 21,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -61,
+                "y": 11,
+                "w": 297,
+                "h": 31
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 20,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -47,
+                "y": 12,
+                "w": 283,
+                "h": 29
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 19,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -33,
+                "y": 13,
+                "w": 269,
+                "h": 28
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 18,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -19,
+                "y": 14,
+                "w": 255,
+                "h": 26
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 17,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -4,
+                "y": 14,
+                "w": 240,
+                "h": 25
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 16,
+              "physical_size": 16,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 10,
+                "y": 15,
+                "w": 226,
+                "h": 23
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 14796,
+          "text": "第999非洲师（缺编）",
+          "logical_size": 22,
+          "physical_size": 22,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 22,
+            "y": 10,
+            "w": 214,
+            "h": 32
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 22,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 22,
+                "y": 10,
+                "w": 214,
+                "h": 32
+              },
+              "fits": true
+            }
+          ]
+        }
+      ],
+      "extra_samples": [
+        {
+          "n": 13211,
+          "text": "第3步兵师（摩托化）（缺编）",
+          "logical_size": 17,
+          "physical_size": 17,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 6,
+            "y": 14,
+            "w": 230,
+            "h": 25
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 22,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -62,
+                "y": 10,
+                "w": 298,
+                "h": 32
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 21,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -49,
+                "y": 11,
+                "w": 285,
+                "h": 31
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 20,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -35,
+                "y": 12,
+                "w": 271,
+                "h": 29
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 19,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -22,
+                "y": 13,
+                "w": 258,
+                "h": 28
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 18,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -8,
+                "y": 14,
+                "w": 244,
+                "h": 26
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 17,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 6,
+                "y": 14,
+                "w": 230,
+                "h": 25
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 12409,
+          "text": "第29步兵师（摩托化）（缺编）",
+          "logical_size": 16,
+          "physical_size": 16,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 10,
+            "y": 15,
+            "w": 226,
+            "h": 23
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 22,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -75,
+                "y": 10,
+                "w": 311,
+                "h": 32
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 21,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -61,
+                "y": 11,
+                "w": 297,
+                "h": 31
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 20,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -47,
+                "y": 12,
+                "w": 283,
+                "h": 29
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 19,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -33,
+                "y": 13,
+                "w": 269,
+                "h": 28
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 18,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -19,
+                "y": 14,
+                "w": 255,
+                "h": 26
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 17,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -4,
+                "y": 14,
+                "w": 240,
+                "h": 25
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 16,
+              "physical_size": 16,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 10,
+                "y": 15,
+                "w": 226,
+                "h": 23
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 14018,
+          "text": "第60步兵师（摩托化）（缺编）",
+          "logical_size": 16,
+          "physical_size": 16,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 10,
+            "y": 15,
+            "w": 226,
+            "h": 23
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 22,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -75,
+                "y": 10,
+                "w": 311,
+                "h": 32
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 21,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -61,
+                "y": 11,
+                "w": 297,
+                "h": 31
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 20,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -47,
+                "y": 12,
+                "w": 283,
+                "h": 29
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 19,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -33,
+                "y": 13,
+                "w": 269,
+                "h": 28
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 18,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -19,
+                "y": 14,
+                "w": 255,
+                "h": 26
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 17,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -4,
+                "y": 14,
+                "w": 240,
+                "h": 25
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 16,
+              "physical_size": 16,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 10,
+                "y": 15,
+                "w": 226,
+                "h": 23
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 10798,
+          "text": "第131“半人马”装甲师（缺编）",
+          "status": "overflow",
+          "selected_size": null,
+          "default": {
+            "logical_size": 22,
+            "physical_size": 22,
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "rect": {
+              "x": -88,
+              "y": 10,
+              "w": 324,
+              "h": 32
+            },
+            "fits": false
+          },
+          "minimum": {
+            "logical_size": 16,
+            "physical_size": 16,
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "rect": {
+              "x": 0,
+              "y": 15,
+              "w": 236,
+              "h": 23
+            },
+            "fits": false
+          },
+          "excess_at_minimum": 4,
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 22,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -88,
+                "y": 10,
+                "w": 324,
+                "h": 32
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 21,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -73,
+                "y": 11,
+                "w": 309,
+                "h": 31
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 20,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -59,
+                "y": 12,
+                "w": 295,
+                "h": 29
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 19,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -44,
+                "y": 13,
+                "w": 280,
+                "h": 28
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 18,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -29,
+                "y": 14,
+                "w": 265,
+                "h": 26
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 17,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -14,
+                "y": 14,
+                "w": 250,
+                "h": 25
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 16,
+              "physical_size": 16,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 0,
+                "y": 15,
+                "w": 236,
+                "h": 23
+              },
+              "fits": false
+            }
+          ]
+        },
+        {
+          "n": 10379,
+          "text": "第101“的里雅斯特”摩托化步兵师",
+          "status": "overflow",
+          "selected_size": null,
+          "default": {
+            "logical_size": 22,
+            "physical_size": 22,
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "rect": {
+              "x": -110,
+              "y": 10,
+              "w": 346,
+              "h": 32
+            },
+            "fits": false
+          },
+          "minimum": {
+            "logical_size": 16,
+            "physical_size": 16,
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "rect": {
+              "x": -16,
+              "y": 15,
+              "w": 252,
+              "h": 23
+            },
+            "fits": false
+          },
+          "excess_at_minimum": 20,
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 22,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -110,
+                "y": 10,
+                "w": 346,
+                "h": 32
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 21,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -94,
+                "y": 11,
+                "w": 330,
+                "h": 31
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 20,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -79,
+                "y": 12,
+                "w": 315,
+                "h": 29
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 19,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -63,
+                "y": 13,
+                "w": 299,
+                "h": 28
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 18,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -47,
+                "y": 14,
+                "w": 283,
+                "h": 26
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 17,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -31,
+                "y": 14,
+                "w": 267,
+                "h": 25
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 16,
+              "physical_size": 16,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -16,
+                "y": 15,
+                "w": 252,
+                "h": 23
+              },
+              "fits": false
+            }
+          ]
+        },
+        {
+          "n": 10848,
+          "text": "第136“法西斯青年”装甲师",
+          "logical_size": 18,
+          "physical_size": 18,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 7,
+            "y": 14,
+            "w": 229,
+            "h": 26
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 22,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -44,
+                "y": 10,
+                "w": 280,
+                "h": 32
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 21,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -31,
+                "y": 11,
+                "w": 267,
+                "h": 31
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 20,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -19,
+                "y": 12,
+                "w": 255,
+                "h": 29
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 19,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -6,
+                "y": 13,
+                "w": 242,
+                "h": 28
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 18,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 7,
+                "y": 14,
+                "w": 229,
+                "h": 26
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 14796,
+          "text": "第999非洲师（缺编）",
+          "logical_size": 22,
+          "physical_size": 22,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 22,
+            "y": 10,
+            "w": 214,
+            "h": 32
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 22,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 22,
+                "y": 10,
+                "w": 214,
+                "h": 32
+              },
+              "fits": true
+            }
+          ]
+        }
+      ],
+      "boundary_fit": 22,
+      "one_pixel_over": 21
+    },
+    "unit_150": {
+      "nominal_panel_px": 375,
+      "optimistic_anchor_px": 355,
+      "synthetic_safe_width": 349,
+      "synthetic_vertical_bounds": [
+        16,
+        64
+      ],
+      "native_sequence": [
+        {
+          "n": 14796,
+          "text": "第999非洲师（缺编）",
+          "logical_size": 22,
+          "physical_size": 33,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 34,
+            "y": 16,
+            "w": 321,
+            "h": 48
+          }
+        },
+        {
+          "n": 12409,
+          "text": "第29步兵师（摩托化）（缺编）",
+          "logical_size": 22,
+          "physical_size": 33,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": -112,
+            "y": 16,
+            "w": 467,
+            "h": 48
+          }
+        },
+        {
+          "n": 14796,
+          "text": "第999非洲师（缺编）",
+          "logical_size": 22,
+          "physical_size": 33,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 34,
+            "y": 16,
+            "w": 321,
+            "h": 48
+          }
+        }
+      ],
+      "prototype_sequence": [
+        {
+          "n": 14796,
+          "text": "第999非洲师（缺编）",
+          "logical_size": 22,
+          "physical_size": 33,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 34,
+            "y": 16,
+            "w": 321,
+            "h": 48
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 33,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 34,
+                "y": 16,
+                "w": 321,
+                "h": 48
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 12409,
+          "text": "第29步兵师（摩托化）（缺编）",
+          "logical_size": 16,
+          "physical_size": 24,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 15,
+            "y": 23,
+            "w": 340,
+            "h": 35
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 33,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -112,
+                "y": 16,
+                "w": 467,
+                "h": 48
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 31,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -84,
+                "y": 18,
+                "w": 439,
+                "h": 45
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 30,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -70,
+                "y": 18,
+                "w": 425,
+                "h": 44
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 28,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -41,
+                "y": 20,
+                "w": 396,
+                "h": 41
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 27,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -27,
+                "y": 20,
+                "w": 382,
+                "h": 39
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 25,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 1,
+                "y": 22,
+                "w": 354,
+                "h": 36
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 16,
+              "physical_size": 24,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 15,
+                "y": 23,
+                "w": 340,
+                "h": 35
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 14796,
+          "text": "第999非洲师（缺编）",
+          "logical_size": 22,
+          "physical_size": 33,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 34,
+            "y": 16,
+            "w": 321,
+            "h": 48
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 33,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 34,
+                "y": 16,
+                "w": 321,
+                "h": 48
+              },
+              "fits": true
+            }
+          ]
+        }
+      ],
+      "extra_samples": [
+        {
+          "n": 13211,
+          "text": "第3步兵师（摩托化）（缺编）",
+          "logical_size": 17,
+          "physical_size": 25,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 16,
+            "y": 22,
+            "w": 339,
+            "h": 36
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 33,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -93,
+                "y": 16,
+                "w": 448,
+                "h": 48
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 31,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -66,
+                "y": 18,
+                "w": 421,
+                "h": 45
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 30,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -52,
+                "y": 18,
+                "w": 407,
+                "h": 44
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 28,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -25,
+                "y": 20,
+                "w": 380,
+                "h": 41
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 27,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -11,
+                "y": 20,
+                "w": 366,
+                "h": 39
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 25,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 16,
+                "y": 22,
+                "w": 339,
+                "h": 36
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 12409,
+          "text": "第29步兵师（摩托化）（缺编）",
+          "logical_size": 16,
+          "physical_size": 24,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 15,
+            "y": 23,
+            "w": 340,
+            "h": 35
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 33,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -112,
+                "y": 16,
+                "w": 467,
+                "h": 48
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 31,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -84,
+                "y": 18,
+                "w": 439,
+                "h": 45
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 30,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -70,
+                "y": 18,
+                "w": 425,
+                "h": 44
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 28,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -41,
+                "y": 20,
+                "w": 396,
+                "h": 41
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 27,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -27,
+                "y": 20,
+                "w": 382,
+                "h": 39
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 25,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 1,
+                "y": 22,
+                "w": 354,
+                "h": 36
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 16,
+              "physical_size": 24,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 15,
+                "y": 23,
+                "w": 340,
+                "h": 35
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 14018,
+          "text": "第60步兵师（摩托化）（缺编）",
+          "logical_size": 16,
+          "physical_size": 24,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 15,
+            "y": 23,
+            "w": 340,
+            "h": 35
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 33,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -112,
+                "y": 16,
+                "w": 467,
+                "h": 48
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 31,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -84,
+                "y": 18,
+                "w": 439,
+                "h": 45
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 30,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -70,
+                "y": 18,
+                "w": 425,
+                "h": 44
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 28,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -41,
+                "y": 20,
+                "w": 396,
+                "h": 41
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 27,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -27,
+                "y": 20,
+                "w": 382,
+                "h": 39
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 25,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 1,
+                "y": 22,
+                "w": 354,
+                "h": 36
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 16,
+              "physical_size": 24,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 15,
+                "y": 23,
+                "w": 340,
+                "h": 35
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 10798,
+          "text": "第131“半人马”装甲师（缺编）",
+          "status": "overflow",
+          "selected_size": null,
+          "default": {
+            "logical_size": 22,
+            "physical_size": 33,
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "rect": {
+              "x": -131,
+              "y": 16,
+              "w": 486,
+              "h": 48
+            },
+            "fits": false
+          },
+          "minimum": {
+            "logical_size": 16,
+            "physical_size": 24,
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "rect": {
+              "x": 1,
+              "y": 23,
+              "w": 354,
+              "h": 35
+            },
+            "fits": false
+          },
+          "excess_at_minimum": 5,
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 33,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -131,
+                "y": 16,
+                "w": 486,
+                "h": 48
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 31,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -102,
+                "y": 18,
+                "w": 457,
+                "h": 45
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 30,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -87,
+                "y": 18,
+                "w": 442,
+                "h": 44
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 28,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -58,
+                "y": 20,
+                "w": 413,
+                "h": 41
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 27,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -43,
+                "y": 20,
+                "w": 398,
+                "h": 39
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 25,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -13,
+                "y": 22,
+                "w": 368,
+                "h": 36
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 16,
+              "physical_size": 24,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 1,
+                "y": 23,
+                "w": 354,
+                "h": 35
+              },
+              "fits": false
+            }
+          ]
+        },
+        {
+          "n": 10379,
+          "text": "第101“的里雅斯特”摩托化步兵师",
+          "status": "overflow",
+          "selected_size": null,
+          "default": {
+            "logical_size": 22,
+            "physical_size": 33,
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "rect": {
+              "x": -164,
+              "y": 16,
+              "w": 519,
+              "h": 48
+            },
+            "fits": false
+          },
+          "minimum": {
+            "logical_size": 16,
+            "physical_size": 24,
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "rect": {
+              "x": -23,
+              "y": 23,
+              "w": 378,
+              "h": 35
+            },
+            "fits": false
+          },
+          "excess_at_minimum": 29,
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 33,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -164,
+                "y": 16,
+                "w": 519,
+                "h": 48
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 31,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -133,
+                "y": 18,
+                "w": 488,
+                "h": 45
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 30,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -117,
+                "y": 18,
+                "w": 472,
+                "h": 44
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 28,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -86,
+                "y": 20,
+                "w": 441,
+                "h": 41
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 27,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -70,
+                "y": 20,
+                "w": 425,
+                "h": 39
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 17,
+              "physical_size": 25,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -38,
+                "y": 22,
+                "w": 393,
+                "h": 36
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 16,
+              "physical_size": 24,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -23,
+                "y": 23,
+                "w": 378,
+                "h": 35
+              },
+              "fits": false
+            }
+          ]
+        },
+        {
+          "n": 10848,
+          "text": "第136“法西斯青年”装甲师",
+          "logical_size": 18,
+          "physical_size": 27,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 11,
+            "y": 20,
+            "w": 344,
+            "h": 39
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 33,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -65,
+                "y": 16,
+                "w": 420,
+                "h": 48
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 21,
+              "physical_size": 31,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -40,
+                "y": 18,
+                "w": 395,
+                "h": 45
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 20,
+              "physical_size": 30,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -27,
+                "y": 18,
+                "w": 382,
+                "h": 44
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 19,
+              "physical_size": 28,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": -2,
+                "y": 20,
+                "w": 357,
+                "h": 41
+              },
+              "fits": false
+            },
+            {
+              "logical_size": 18,
+              "physical_size": 27,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 11,
+                "y": 20,
+                "w": 344,
+                "h": 39
+              },
+              "fits": true
+            }
+          ]
+        },
+        {
+          "n": 14796,
+          "text": "第999非洲师（缺编）",
+          "logical_size": 22,
+          "physical_size": 33,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 34,
+            "y": 16,
+            "w": 321,
+            "h": 48
+          },
+          "status": "fits",
+          "attempts": [
+            {
+              "logical_size": 22,
+              "physical_size": 33,
+              "font": "NotoSerifCJKsc-Bold.otf",
+              "rect": {
+                "x": 34,
+                "y": 16,
+                "w": 321,
+                "h": 48
+              },
+              "fits": true
+            }
+          ]
+        }
+      ],
+      "boundary_fit": 22,
+      "one_pixel_over": 21
+    },
+    "hq_estimate": {
+      "n": 4197,
+      "text": "波罗的海沿岸第2方面军",
+      "illustrative_budget": 240,
+      "sizes": [
+        {
+          "logical_size": 20,
+          "physical_size": 30,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": -77,
+            "y": 16,
+            "w": 317,
+            "h": 44
+          }
+        },
+        {
+          "logical_size": 19,
+          "physical_size": 28,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": -56,
+            "y": 18,
+            "w": 296,
+            "h": 41
+          }
+        },
+        {
+          "logical_size": 18,
+          "physical_size": 27,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": -45,
+            "y": 18,
+            "w": 285,
+            "h": 39
+          }
+        },
+        {
+          "logical_size": 17,
+          "physical_size": 25,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": -24,
+            "y": 20,
+            "w": 264,
+            "h": 36
+          }
+        },
+        {
+          "logical_size": 16,
+          "physical_size": 24,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": -14,
+            "y": 21,
+            "w": 254,
+            "h": 35
+          }
+        },
+        {
+          "logical_size": 15,
+          "physical_size": 22,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 8,
+            "y": 22,
+            "w": 232,
+            "h": 32
+          }
+        },
+        {
+          "logical_size": 14,
+          "physical_size": 21,
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "rect": {
+            "x": 18,
+            "y": 23,
+            "w": 222,
+            "h": 31
+          }
+        }
+      ]
+    },
+    "objective_estimate": {
+      "n": 5947,
+      "text": "克拉斯诺格瓦尔杰伊斯克",
+      "illustrative_name_and_deadline_budget": 257,
+      "cases": [
+        {
+          "turn_example": 3,
+          "deadline": " （第 3 回合）",
+          "deadline_width": 114,
+          "name_allowance": 137,
+          "minimum_size_width": 198,
+          "overflow": true
+        },
+        {
+          "turn_example": 4,
+          "deadline": " （第 4 回合）",
+          "deadline_width": 114,
+          "name_allowance": 137,
+          "minimum_size_width": 198,
+          "overflow": true
+        },
+        {
+          "turn_example": 10,
+          "deadline": " （第 10 回合）",
+          "deadline_width": 124,
+          "name_allowance": 127,
+          "minimum_size_width": 198,
+          "overflow": true
+        }
+      ]
+    }
+  },
+  "after_hashes": {
+    "uoc2.exe": "d93ed5dbde6f29e91fefee2f32365516cba522c11ce5be9e60bf4b4b06cdff93",
+    "packages.yml": "16a453e5f0903a36bdcc41aa5ff33242ff085c7d260cf906c9863cece0d4377c",
+    "lib/uoc2/paths.pyc": "97c5e67a935881d217b3cb2b947bb8aab7192f75512fac6e0535bb75ea7e00d4",
+    "lib/uoc2/main.pyc": "1f27ce8f1d98652e5219ab7c85d5eeafeddc5d2b7173bfd3f2d44bdc33511a4f",
+    "lib/uoc2/constants.pyc": "bfdd3abc62b82658992081ab21aecfaa0ca9fcb81dad5077827929174b2271ad",
+    "lib/uoc2/common/sheet.pyc": "82278bc645304f120a4abe80d91dee55283df633837a655b7d94c35e0796547f",
+    "lib/uoc2/common/sheets/unit_sheet.pyc": "af87b3afad34a94f80ebafeb43761aaef3ee08ed6efaa00dc9a17ab907feadb6",
+    "lib/uoc2/common/sheets/objective_sheet.pyc": "0677bbbb8750bdbc1b6a7dd1b4c531011d27f72ed11cecbd27e766623b5efe89",
+    "lib/uoc2/game_world/hq_ctrl.pyc": "d78e6320b34fcdf22e12ad3c3da18f4f25a285cf3aafa38ee657ee236b763a00",
+    "lib/tools/draw.pyc": "1bd5d4587f4a778d77d8f359ffa2c38ba1db4a4b9c5d5b69e0a38a66e4f8ecfe",
+    "lib/tools/yaml_.pyc": "5e0fdd4bf329a47c8b7c83956c29a94cdaa0ba8e1a70516dd2862a8298439533",
+    "lib/engine/gl/scratch.pyc": "21c83639619e7391b02bc7c779bc8be89cd0ce2f3ab988caea8dd1682df4db04",
+    "lib/engine/ui/widgets/label.pyc": "afea5f3640cd22a8720599d712e6bd099586a5e7abe13646990ec460d1a31cb5",
+    "lib/tools/css/css_parse_properties.pyc": "a7b2a41295963218a2370557ab7f155d5e263faae7aa5033a833a094ad106bbf",
+    "_packages/base/config/ui/sheets/common.yml": "7394818b3052ac99c774a215a57fe9dbd58c0cf00d75ff8527518fd5ad9bb1ae",
+    "_packages/base/config/ui/sheets/unit.yml": "9b07019261be7ec216a84fd4beb5c88ed3655412e72c7d645312144d17456287",
+    "_packages/base/config/ui/sheets/objective.yml": "185d4a85d166d6b0044492d02629f7f35bc361a48a0828d842ce5eb6ba18d6cb",
+    "_packages/base/config/ui/yml/hq_sheet.yml": "5438d335e25409041041ce2b2c55d873343d5c72b39b6805250bb780dc9a5e62",
+    "_packages/base/config/ui/css/hq_sheet.css": "7dee29b45a56109b2d4c63ffb344cfc2f24bce78565b2272cdd41ea1f2bb836f",
+    "_packages/base/config/ui/css/shared.css": "f0704575f458ec4264f59cca48618cac1432fee5bd70b2a01372fd58a1b82dbb",
+    "_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+    "bin/win64/SDL2.dll": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4",
+    "bin/win64/SDL2_ttf.dll": "86febaf2ca137e417808a646b5920cdd10d7093b30a2071abde40b012c923c3d",
+    "installed_localization_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883"
+  },
+  "baseline_unchanged": true
+}
