@@ -1,0 +1,332 @@
+{
+  "build": 25892462,
+  "localization": "v1.5.1",
+  "live": false,
+  "population": {
+    "units_files": 428,
+    "units_files_by_package": {
+      "base": 136,
+      "dlc1": 26,
+      "dlc10": 18,
+      "dlc2": 34,
+      "dlc3": 22,
+      "dlc4": 33,
+      "dlc5": 14,
+      "dlc6": 29,
+      "dlc7": 29,
+      "dlc8": 39,
+      "dlc9": 48
+    },
+    "input_manifest_digest_sha256": "97fc3a0b327388364aaa111429eb287f2e3c81c2e4a03b8078bdc0e9682d30bc",
+    "explicit_name_brief_occurrences": 30738,
+    "distinct_field_values": 6447,
+    "matched_distinct_field_values": 6399,
+    "excluded_field_values": {
+      "missing_installed_translation_or_units_snapshot": 26,
+      "non_unit_localization_reference": 22
+    },
+    "deduplicated_titles": 5392,
+    "deduplicated_titles_with_type_definition": 5392,
+    "length_distribution": {
+      "2": 8,
+      "3": 48,
+      "4": 144,
+      "5": 549,
+      "6": 853,
+      "7": 1177,
+      "8": 729,
+      "9": 525,
+      "10": 446,
+      "11": 324,
+      "12": 256,
+      "13": 164,
+      "14": 61,
+      "15": 49,
+      "16": 28,
+      "17": 13,
+      "18": 5,
+      "19": 5,
+      "20": 3,
+      "21": 2,
+      "22": 1,
+      "23": 2
+    },
+    "alphabet_size": 662
+  },
+  "fonttools": "4.69.1",
+  "harfbuzz": [
+    8,
+    1,
+    1
+  ],
+  "dll_sha256": {
+    "SDL2.dll": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4",
+    "SDL2_ttf.dll": "86febaf2ca137e417808a646b5920cdd10d7093b30a2071abde40b012c923c3d"
+  },
+  "source_sha256": {
+    "condensed": "bf629288eac53fc31ff0be445e8dab7844a2a6982dcdeecd3db1cfa358b532d7",
+    "compressed": "8e9c8145a17723954741e4b6a3b4c5a1d70a1c66ac4169719c723d5bb20ad2a0",
+    "smiley": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4"
+  },
+  "cmap": " +,-./0123456789ABCDEFGHIKLMNOPRSTVWXZ_abcdilmopuv·“”、一丁万上下不世丘东丝两中临丹主丽义之乌乔九也云亚亨京亲人什他代令伊伍伏伐伞伦伯位佐余佛作佩侦俄保信修元兄充先克党全公兰兵典兹内军冯凡凯击刀分切列利别刻削剑力加务动助努劳勃勒勤匈化北区半华卑单南博卜占卡卢卫印厂厄原厥及发叙口古可史号司各合吉同后吕君员和品哈哥喀因团围固国图土圣地坎坚坦垂型垒埃城域培基堂堡塔塞境墙墨士备夏外多大太夫央头奇奈奎契奥女姆委威孔孚季学宁守安定宛宪家容密富察导射尔尤尼属山岑岗岛岩岸峰崖工已巴布帅师希帕帝带席干平年库应府度座康廷建开弗弟张弯弱弹强当彭役彻彼征得御德志快急总恩恰意愿慕戈成战扎托抗护报抵拉拔拜拿指挥据捷掷提援摩撒支放敖教散敦文斗斯新方施旁旅族旗日时旺昂明易昔普晶暴曼月朔朗木未本朱朴机杜松林枪柏查柱柳柴栖校根格桑桥梅械森楚槟欧歇正步武歼残殖比民永汉汝江沃沙河油沿法波泰泽洋洛津洲派济浦海涅混温港游湾滑滕滨漠潘澳灌灵炮点炼热焦燧爱爵牙牛物特独狼猎王玛班球理琳琴琼瑙瑞瑟瓦甘由甲电留登的皇皮盖盟直眠督瞪石福私种科程穆空突窝立第筑籍米索红级纳纽线练组织绍统维绿编缺罕罗美羚群翔翰考耐耳耶肖肯胡脱腊腾自舍舒航色艾芒芬花苏英茂茅茨茵荷莉莫莱菲萄营萨落葡蒂蒙蓝蓬蕾行补衫袖装西要规解警训讷许设诺谟谢象豪贝贡费贾赖赛赤赫起路车轻载辅辆辛边达迈运近远连迪递速道遣遮那郡部都采里重野金铁铎锡锤门闪队阡防阻阿陀陆降陡院陶隆雅集雨雪雷霍青非面韦顿预领风首香马驻骑骷髅高鬼魏魔鲁鲍鸿麓黄黎黑默鼠齐龙（），",
+  "sizes": [
+    22,
+    33
+  ],
+  "budgets": {
+    "base": [
+      232,
+      349
+    ],
+    "tight": [
+      222,
+      339
+    ]
+  },
+  "policy": [
+    "control",
+    "narrow",
+    "extra"
+  ],
+  "rules": {
+    "narrow": 14,
+    "extra": 17,
+    "upright_space_breaks_context": true,
+    "smiley_space_breaks_context": false
+  },
+  "families": {
+    "upright": {
+      "fits_by_face": {
+        "base": {
+          "upstream": 5146,
+          "control": 5143,
+          "narrow": 5264,
+          "extra": 5363,
+          "contextual": 5186
+        },
+        "tight": {
+          "upstream": 5022,
+          "control": 5020,
+          "narrow": 5222,
+          "extra": 5341,
+          "contextual": 5030
+        }
+      },
+      "widest_reference": {
+        "base": {
+          "control": 5143,
+          "narrow": 121,
+          "none": 29,
+          "extra": 99
+        },
+        "tight": {
+          "control": 5020,
+          "narrow": 202,
+          "none": 51,
+          "extra": 119
+        }
+      },
+      "contextual_vs_reference": {
+        "base": {
+          "fits": 5185,
+          "needed_more_compression": 177,
+          "all_tiers_overflow": 29,
+          "overcompressed": 1
+        },
+        "tight": {
+          "fits": 5030,
+          "needed_more_compression": 311,
+          "all_tiers_overflow": 51
+        }
+      },
+      "whitespace": {
+        "titles": 46,
+        "length_reaches_14_but_every_run_shorter": 3,
+        "length_reaches_17_but_every_run_shorter": 0,
+        "same_width_as_control": 46,
+        "different_width_from_control": 0,
+        "difference_on_14_length_boundary": 0
+      },
+      "whitespace_contextual_vs_reference": {
+        "base": {
+          "fits": 45,
+          "needed_more_compression": 1
+        },
+        "tight": {
+          "fits": 43,
+          "needed_more_compression": 3
+        }
+      },
+      "negative_initial_cmap_lsb": {
+        "upstream_22": {
+          "titles": 5,
+          "by_codepoint": {
+            "U+0033": 1,
+            "U+0041": 4
+          }
+        },
+        "upstream_33": {
+          "titles": 5,
+          "by_codepoint": {
+            "U+0033": 1,
+            "U+0041": 4
+          }
+        },
+        "control_22": {
+          "titles": 5,
+          "by_codepoint": {
+            "U+0033": 1,
+            "U+0041": 4
+          }
+        },
+        "control_33": {
+          "titles": 5,
+          "by_codepoint": {
+            "U+0033": 1,
+            "U+0041": 4
+          }
+        }
+      },
+      "upstream_control_width_pair_differs": 1160,
+      "shortest_no_reference_by_first_scenario": {
+        "base": {
+          "length": 16,
+          "n": 14858
+        },
+        "tight": {
+          "length": 15,
+          "n": 16396
+        }
+      }
+    },
+    "smiley": {
+      "fits_by_face": {
+        "base": {
+          "upstream": 5281,
+          "control": 5281,
+          "narrow": 5369,
+          "extra": 5386,
+          "contextual": 5385
+        },
+        "tight": {
+          "upstream": 5261,
+          "control": 5261,
+          "narrow": 5362,
+          "extra": 5384,
+          "contextual": 5377
+        }
+      },
+      "widest_reference": {
+        "base": {
+          "control": 5281,
+          "narrow": 88,
+          "extra": 17,
+          "none": 6
+        },
+        "tight": {
+          "control": 5261,
+          "narrow": 101,
+          "extra": 22,
+          "none": 8
+        }
+      },
+      "contextual_vs_reference": {
+        "base": {
+          "fits": 5318,
+          "overcompressed": 67,
+          "all_tiers_overflow": 6,
+          "needed_more_compression": 1
+        },
+        "tight": {
+          "fits": 5331,
+          "overcompressed": 46,
+          "all_tiers_overflow": 8,
+          "needed_more_compression": 7
+        }
+      },
+      "whitespace": {
+        "titles": 46,
+        "length_reaches_14_but_every_run_shorter": 3,
+        "length_reaches_17_but_every_run_shorter": 0,
+        "same_width_as_control": 43,
+        "different_width_from_control": 3,
+        "difference_on_14_length_boundary": 3
+      },
+      "whitespace_contextual_vs_reference": {
+        "base": {
+          "fits": 43,
+          "overcompressed": 3
+        },
+        "tight": {
+          "fits": 43,
+          "overcompressed": 3
+        }
+      },
+      "negative_initial_cmap_lsb": {
+        "upstream_22": {
+          "titles": 57,
+          "by_codepoint": {
+            "U+0032": 5,
+            "U+0034": 1,
+            "U+0041": 4,
+            "U+005A": 1,
+            "U+6CD5": 44,
+            "U+70BC": 1,
+            "U+9ED8": 1
+          }
+        },
+        "upstream_33": {
+          "titles": 57,
+          "by_codepoint": {
+            "U+0032": 5,
+            "U+0034": 1,
+            "U+0041": 4,
+            "U+005A": 1,
+            "U+6CD5": 44,
+            "U+70BC": 1,
+            "U+9ED8": 1
+          }
+        },
+        "control_22": {
+          "titles": 57,
+          "by_codepoint": {
+            "U+0032": 5,
+            "U+0034": 1,
+            "U+0041": 4,
+            "U+005A": 1,
+            "U+6CD5": 44,
+            "U+70BC": 1,
+            "U+9ED8": 1
+          }
+        },
+        "control_33": {
+          "titles": 57,
+          "by_codepoint": {
+            "U+0032": 5,
+            "U+0034": 1,
+            "U+0041": 4,
+            "U+005A": 1,
+            "U+6CD5": 44,
+            "U+70BC": 1,
+            "U+9ED8": 1
+          }
+        }
+      },
+      "upstream_control_width_pair_differs": 0,
+      "shortest_no_reference_by_first_scenario": {
+        "base": {
+          "length": 20,
+          "n": 11042
+        },
+        "tight": {
+          "length": 20,
+          "n": 12277
+        }
+      }
+    }
+  },
+  "csv_sha256": {
+    "choices": "8cd437227e13acb07f04bc1cdec9a13ccb4cd449b311311979795321d36119f8",
+    "overflow": "2fb8c148dbaa43137d476ab3562e23e2063274c081a6a44f7990bef9eb227c2f"
+  }
+}

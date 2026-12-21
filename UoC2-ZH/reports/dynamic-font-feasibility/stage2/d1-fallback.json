@@ -1,0 +1,1423 @@
+{
+  "build": 25892462,
+  "language": "chi",
+  "live_game": false,
+  "raw_excluded_keys": 48,
+  "units_files": 428,
+  "localization_files_scanned": {
+    "chi": 1,
+    "directory_locale": 437,
+    "eng": 39
+  },
+  "excluded_key_matches_global_eng_chi_or_directory_locale": 0,
+  "scanned_source_digest_sha256": "7dd5a5c2f9f63b1c6cccf7fe81a225faa1c88133cc7bdee109154e2c00ec3da8",
+  "classification": {
+    "occurrences_by_class": {
+      "inherited_literal": 1,
+      "inherited_translated": 31,
+      "literal_definition": 24,
+      "unresolved_id_definition": 6
+    },
+    "typed_definitions_with_static_reference": {
+      "literal_definition": 1
+    },
+    "distinct_output_texts_by_class": {
+      "inherited_literal": 1,
+      "inherited_translated": 21,
+      "literal_definition": 22,
+      "unresolved_id_definition": 5
+    },
+    "inherited_title_already_in_real_corpus": 21,
+    "inherited_title_already_selected": 1,
+    "new_literal_or_diagnostic_missing_in_old_subset": 27
+  },
+  "english_fallback_synthetic_control": {
+    "production_default": "ERR: id_d1_fallback_witness",
+    "production_default_to_eng": "D1 English witness",
+    "nonproduction": "D1 English witness"
+  },
+  "fields": {
+    "id_unit_name_brief_100_dot__J_ger__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_100_dot__J_ger__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 681,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_100_dot__J_ger__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第100猎兵师（缺编）",
+          "project_ids": [
+            10366
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_106_dot__PzBde": {
+      "direct_lookup": "ERR: id_unit_name_brief_106_dot__PzBde",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "base/data/campaigns/france.usc/scenarios/belfort_gap/units.yml",
+          "unit_id": 369,
+          "has_type": false,
+          "definition": "base/data/campaigns/france.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_PzBr_dot__106",
+          "production_lookup_result": "第106装甲旅",
+          "project_ids": [
+            16138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        },
+        {
+          "source": "base/data/campaigns/france.usc/scenarios/colmar_pocket/units.yml",
+          "unit_id": 369,
+          "has_type": false,
+          "definition": "base/data/campaigns/france.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_PzBr_dot__106",
+          "production_lookup_result": "第106装甲旅",
+          "project_ids": [
+            16138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        },
+        {
+          "source": "base/data/campaigns/france.usc/scenarios/lorraine/units.yml",
+          "unit_id": 369,
+          "has_type": false,
+          "definition": "base/data/campaigns/france.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_PzBr_dot__106",
+          "production_lookup_result": "第106装甲旅",
+          "project_ids": [
+            16138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        },
+        {
+          "source": "base/data/campaigns/france.usc/scenarios/lumberjack_and_undertone/units.yml",
+          "unit_id": 369,
+          "has_type": false,
+          "definition": "base/data/campaigns/france.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_PzBr_dot__106",
+          "production_lookup_result": "第106装甲旅",
+          "project_ids": [
+            16138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        },
+        {
+          "source": "base/data/campaigns/france.usc/scenarios/rhine_crossing_north/units.yml",
+          "unit_id": 369,
+          "has_type": false,
+          "definition": "base/data/campaigns/france.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_PzBr_dot__106",
+          "production_lookup_result": "第106装甲旅",
+          "project_ids": [
+            16138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        },
+        {
+          "source": "base/data/campaigns/west.usc/scenarios/belfort_gap/units.yml",
+          "unit_id": 369,
+          "has_type": false,
+          "definition": "base/data/campaigns/west.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_PzBr_dot__106",
+          "production_lookup_result": "第106装甲旅",
+          "project_ids": [
+            16138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        },
+        {
+          "source": "base/data/campaigns/west.usc/scenarios/colmar_pocket/units.yml",
+          "unit_id": 369,
+          "has_type": false,
+          "definition": "base/data/campaigns/west.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_PzBr_dot__106",
+          "production_lookup_result": "第106装甲旅",
+          "project_ids": [
+            16138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        },
+        {
+          "source": "base/data/campaigns/west.usc/scenarios/lorraine/units.yml",
+          "unit_id": 369,
+          "has_type": false,
+          "definition": "base/data/campaigns/west.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_PzBr_dot__106",
+          "production_lookup_result": "第106装甲旅",
+          "project_ids": [
+            16138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        },
+        {
+          "source": "base/data/campaigns/west.usc/scenarios/lumberjack_and_undertone/units.yml",
+          "unit_id": 369,
+          "has_type": false,
+          "definition": "base/data/campaigns/west.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_PzBr_dot__106",
+          "production_lookup_result": "第106装甲旅",
+          "project_ids": [
+            16138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        },
+        {
+          "source": "base/data/campaigns/west.usc/scenarios/rhine_crossing_north/units.yml",
+          "unit_id": 369,
+          "has_type": false,
+          "definition": "base/data/campaigns/west.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_PzBr_dot__106",
+          "production_lookup_result": "第106装甲旅",
+          "project_ids": [
+            16138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_113_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_113_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 672,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_113_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第113步兵师（缺编）",
+          "project_ids": [
+            10561
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_158_dot__ID": {
+      "direct_lookup": "ERR: id_unit_name_brief_158_dot__ID",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc8/data/campaigns/kursk.usc/units.yml",
+          "unit_id": 17,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "unresolved_id_definition",
+          "effective_lookup_key": "id_unit_name_brief_158_dot__ID",
+          "production_lookup_result": "ERR: id_unit_name_brief_158_dot__ID",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+003A",
+            "U+0045",
+            "U+005F",
+            "U+0062",
+            "U+0064",
+            "U+0065",
+            "U+0066",
+            "U+0069",
+            "U+006E",
+            "U+0072",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "id_unit_name_brief_16_dot__PzD__lparenthesis_weak_rparenthesis__": {
+      "direct_lookup": "ERR: id_unit_name_brief_16_dot__PzD__lparenthesis_weak_rparenthesis__",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 686,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_16_dot__PzD__lparenthesis__minus__rparenthesis__",
+          "production_lookup_result": "第16装甲师（缺编）",
+          "project_ids": [
+            11156
+          ],
+          "in_frozen_titles": true,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_24_dot__PzD__lparenthesis_weak_rparenthesis__": {
+      "direct_lookup": "ERR: id_unit_name_brief_24_dot__PzD__lparenthesis_weak_rparenthesis__",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 687,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_24_dot__PzD__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第24装甲师（缺编）",
+          "project_ids": [
+            12077
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_295_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_295_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 682,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_295_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第295步兵师（缺编）",
+          "project_ids": [
+            12379
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_297_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_297_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 676,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_297_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第297步兵师（缺编）",
+          "project_ids": [
+            12386
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_29_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis_weak_rparenthesis__": {
+      "direct_lookup": "ERR: id_unit_name_brief_29_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis_weak_rparenthesis__",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 684,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_29_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第29步兵师（摩托化）（缺编）",
+          "project_ids": [
+            12409
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_305_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_305_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 679,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_305_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第305步兵师（缺编）",
+          "project_ids": [
+            12612
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_371_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_371_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 688,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_371_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第371步兵师（缺编）",
+          "project_ids": [
+            12998
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_376_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_376_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 675,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_376_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第376步兵师（缺编）",
+          "project_ids": [
+            13010
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_384_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_384_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 673,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_384_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第384步兵师（缺编）",
+          "project_ids": [
+            13048
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_389_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_389_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 678,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_389_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第389步兵师（缺编）",
+          "project_ids": [
+            13062
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_3_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis_weak_rparenthesis__": {
+      "direct_lookup": "ERR: id_unit_name_brief_3_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis_weak_rparenthesis__",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 683,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_3_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第3步兵师（摩托化）（缺编）",
+          "project_ids": [
+            13211
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_44_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_44_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 670,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_44_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第44步兵师（缺编）",
+          "project_ids": [
+            13416
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_60_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis_weak_rparenthesis__": {
+      "direct_lookup": "ERR: id_unit_name_brief_60_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis_weak_rparenthesis__",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 685,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_60_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第60步兵师（摩托化）（缺编）",
+          "project_ids": [
+            14018
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_71_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_71_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 677,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_71_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第71步兵师（缺编）",
+          "project_ids": [
+            14311
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_76_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_76_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 671,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_76_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第76步兵师（缺编）",
+          "project_ids": [
+            14372
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_79_dot__ID__lparenthesis_weak_rparenthesis_": {
+      "direct_lookup": "ERR: id_unit_name_brief_79_dot__ID__lparenthesis_weak_rparenthesis_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml",
+          "unit_id": 680,
+          "has_type": false,
+          "definition": "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_79_dot__ID__lparenthesis__minus__rparenthesis_",
+          "production_lookup_result": "第79步兵师（缺编）",
+          "project_ids": [
+            14413
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_805_z_dot_b_dot_V_dot_": {
+      "direct_lookup": "ERR: id_unit_name_brief_805_z_dot_b_dot_V_dot_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "base/data/campaigns/france.usc/scenarios/colmar_pocket/units.yml",
+          "unit_id": 663,
+          "has_type": false,
+          "definition": "base/data/campaigns/france.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_Div_dot__z_dot_b_dot_V_dot__805",
+          "production_lookup_result": "第805特遣师",
+          "project_ids": [
+            15138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        },
+        {
+          "source": "base/data/campaigns/west.usc/scenarios/colmar_pocket/units.yml",
+          "unit_id": 663,
+          "has_type": false,
+          "definition": "base/data/campaigns/west.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_Div_dot__z_dot_b_dot_V_dot__805",
+          "production_lookup_result": "第805特遣师",
+          "project_ids": [
+            15138
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": []
+        }
+      ]
+    },
+    "id_unit_name_brief_Cat_Eaters": {
+      "direct_lookup": "ERR: id_unit_name_brief_Cat_Eaters",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc8/data/campaigns/kursk.usc/units.yml",
+          "unit_id": 1,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "unresolved_id_definition",
+          "effective_lookup_key": "id_unit_name_brief_Cat_Eaters",
+          "production_lookup_result": "ERR: id_unit_name_brief_Cat_Eaters",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+003A",
+            "U+0043",
+            "U+0045",
+            "U+005F",
+            "U+0062",
+            "U+0064",
+            "U+0065",
+            "U+0066",
+            "U+0069",
+            "U+006E",
+            "U+0072",
+            "U+0073",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "id_unit_name_brief_Cats": {
+      "direct_lookup": "ERR: id_unit_name_brief_Cats",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc8/data/campaigns/kursk.usc/units.yml",
+          "unit_id": 2,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "unresolved_id_definition",
+          "effective_lookup_key": "id_unit_name_brief_Cats",
+          "production_lookup_result": "ERR: id_unit_name_brief_Cats",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+003A",
+            "U+0043",
+            "U+0045",
+            "U+005F",
+            "U+0062",
+            "U+0064",
+            "U+0065",
+            "U+0066",
+            "U+0069",
+            "U+006E",
+            "U+0072",
+            "U+0073",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "id_unit_name_brief_Mobile_Groups_West": {
+      "direct_lookup": "ERR: id_unit_name_brief_Mobile_Groups_West",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "base/data/campaigns/france.usc/units.yml",
+          "unit_id": 514,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "unresolved_id_definition",
+          "effective_lookup_key": "id_unit_name_brief_Mobile_Groups_West",
+          "production_lookup_result": "ERR: id_unit_name_brief_Mobile_Groups_West",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+003A",
+            "U+0045",
+            "U+004D",
+            "U+0057",
+            "U+005F",
+            "U+0062",
+            "U+0064",
+            "U+0065",
+            "U+0066",
+            "U+0069",
+            "U+006C",
+            "U+006E",
+            "U+0070",
+            "U+0072",
+            "U+0073",
+            "U+0074",
+            "U+0075"
+          ]
+        },
+        {
+          "source": "base/data/campaigns/west.usc/units.yml",
+          "unit_id": 514,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "unresolved_id_definition",
+          "effective_lookup_key": "id_unit_name_brief_Mobile_Groups_West",
+          "production_lookup_result": "ERR: id_unit_name_brief_Mobile_Groups_West",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+003A",
+            "U+0045",
+            "U+004D",
+            "U+0057",
+            "U+005F",
+            "U+0062",
+            "U+0064",
+            "U+0065",
+            "U+0066",
+            "U+0069",
+            "U+006C",
+            "U+006E",
+            "U+0070",
+            "U+0072",
+            "U+0073",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "id_unit_name_brief_Res_dot__Btl_dot_": {
+      "direct_lookup": "ERR: id_unit_name_brief_Res_dot__Btl_dot_",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/trondheim/units.yml",
+          "unit_id": 699,
+          "has_type": false,
+          "definition": "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          "raw_field_differs_from_definition": true,
+          "static_lookup_class": "inherited_translated",
+          "effective_lookup_key": "id_unit_name_brief_Res_dot__Btls_dot_",
+          "production_lookup_result": "预备营",
+          "project_ids": [
+            16327
+          ],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+9884"
+          ]
+        }
+      ]
+    },
+    "id_unit_name_brief_Testung_minus_Festung": {
+      "direct_lookup": "ERR: id_unit_name_brief_Testung_minus_Festung",
+      "production_status_if_input_is_raw": "missing_id",
+      "occurrences": [
+        {
+          "source": "dlc9/data/campaigns/berlin.usc/units.yml",
+          "unit_id": 480,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "unresolved_id_definition",
+          "effective_lookup_key": "id_unit_name_brief_Testung_minus_Festung",
+          "production_lookup_result": "ERR: id_unit_name_brief_Testung_minus_Festung",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+003A",
+            "U+0045",
+            "U+0046",
+            "U+0054",
+            "U+005F",
+            "U+0062",
+            "U+0064",
+            "U+0065",
+            "U+0066",
+            "U+0067",
+            "U+0069",
+            "U+006E",
+            "U+0072",
+            "U+0073",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_193": {
+      "direct_lookup": "unit_193",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 193,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_193",
+          "production_lookup_result": "unit_193",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_194": {
+      "direct_lookup": "unit_194",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 194,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_194",
+          "production_lookup_result": "unit_194",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_195": {
+      "direct_lookup": "unit_195",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 195,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_195",
+          "production_lookup_result": "unit_195",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_196": {
+      "direct_lookup": "unit_196",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 196,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_196",
+          "production_lookup_result": "unit_196",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_199": {
+      "direct_lookup": "unit_199",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 199,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_199",
+          "production_lookup_result": "unit_199",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_200": {
+      "direct_lookup": "unit_200",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 200,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_200",
+          "production_lookup_result": "unit_200",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_201": {
+      "direct_lookup": "unit_201",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 201,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_201",
+          "production_lookup_result": "unit_201",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_203": {
+      "direct_lookup": "unit_203",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 203,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_203",
+          "production_lookup_result": "unit_203",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_204": {
+      "direct_lookup": "unit_204",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 204,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_204",
+          "production_lookup_result": "unit_204",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_209": {
+      "direct_lookup": "unit_209",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 209,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_209",
+          "production_lookup_result": "unit_209",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_212": {
+      "direct_lookup": "unit_212",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 212,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_212",
+          "production_lookup_result": "unit_212",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_213": {
+      "direct_lookup": "unit_213",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 213,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_213",
+          "production_lookup_result": "unit_213",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_214": {
+      "direct_lookup": "unit_214",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 214,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_214",
+          "production_lookup_result": "unit_214",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_222": {
+      "direct_lookup": "unit_222",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 222,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_222",
+          "production_lookup_result": "unit_222",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_225": {
+      "direct_lookup": "unit_225",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 225,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_225",
+          "production_lookup_result": "unit_225",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_28": {
+      "direct_lookup": "unit_28",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "base/data/scenarios/wacht_am_rhein.usc/units.yml",
+          "unit_id": 28,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_28",
+          "production_lookup_result": "unit_28",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_318": {
+      "direct_lookup": "unit_318",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc2/data/campaigns/barbarossa.usc/units.yml",
+          "unit_id": 318,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_318",
+          "production_lookup_result": "unit_318",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        },
+        {
+          "source": "dlc3/data/campaigns/moscow.usc/units.yml",
+          "unit_id": 318,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_318",
+          "production_lookup_result": "unit_318",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_36": {
+      "direct_lookup": "unit_36",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "base/data/scenarios/wacht_am_rhein.usc/units.yml",
+          "unit_id": 36,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_36",
+          "production_lookup_result": "unit_36",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_468": {
+      "direct_lookup": "unit_468",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/units.yml",
+          "unit_id": 468,
+          "has_type": false,
+          "definition": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "raw_field_differs_from_definition": false,
+          "static_lookup_class": "inherited_literal",
+          "effective_lookup_key": "unit_468",
+          "production_lookup_result": "unit_468",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        },
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 468,
+          "has_type": true,
+          "static_scenario_or_card_references": [
+            "dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/units.yml"
+          ],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_468",
+          "production_lookup_result": "unit_468",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_483": {
+      "direct_lookup": "unit_483",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 483,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_483",
+          "production_lookup_result": "unit_483",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_484": {
+      "direct_lookup": "unit_484",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+          "unit_id": 484,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_484",
+          "production_lookup_result": "unit_484",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    },
+    "unit_53": {
+      "direct_lookup": "unit_53",
+      "production_status_if_input_is_raw": "literal",
+      "occurrences": [
+        {
+          "source": "base/data/campaigns/france.usc/units.yml",
+          "unit_id": 453,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_53",
+          "production_lookup_result": "unit_53",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        },
+        {
+          "source": "base/data/campaigns/west.usc/units.yml",
+          "unit_id": 453,
+          "has_type": true,
+          "static_scenario_or_card_references": [],
+          "static_lookup_class": "literal_definition",
+          "effective_lookup_key": "unit_53",
+          "production_lookup_result": "unit_53",
+          "project_ids": [],
+          "in_frozen_titles": false,
+          "missing_in_frozen_subset": [
+            "U+005F",
+            "U+0069",
+            "U+006E",
+            "U+0074",
+            "U+0075"
+          ]
+        }
+      ]
+    }
+  },
+  "native_sha256": {
+    "lib/tools/localization.pyc": "765d3d78bd05daaeaa5f9010dbf616543d30990a93b03e1c58e6c304dd1a4894",
+    "lib/uoc2/state/campaign/campaign_doc.pyc": "d2fc1b494bb1c7f1a6a32cde44702d3bd61965fe9b01898ef9962816376d826c",
+    "lib/uoc2/state/entities/unit.pyc": "b821468cfa15fe666a2179ac9d834d28b0f2e139ef7172b3cfdaf687bc8eb8fa",
+    "lib/uoc2/state/scenario/variant_serialization.pyc": "2959464a8ff5cc7aee0bc7986e616f5bac4d4f7f212506735d6b296ea1dc6846"
+  }
+}

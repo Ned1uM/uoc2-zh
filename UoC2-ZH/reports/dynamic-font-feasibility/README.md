@@ -1,5 +1,9 @@
 # 增强型汉化研究 · 名称显示
 
+**[按整串标题精确选档](stage2/d1-exact-report.md)**　已验证 5,392 个匹配的不同标题，两档字号均进入面板模拟宽度的有得意黑 5,386 个、直立原型 5,363 个。选档在制作字体时计算，无法感知实际窗口宽度。数字未扣除人物占用，不能用于判定 UI-06 已解决。
+
+[宽度基准](stage2/d1-population-report.md) · [未匹配字段](stage2/d1-fallback-report.md) · [独立包绘制及撤回](stage2/d1-paint-report.md) · [补丁抢占与共存](stage2/d1-conflict-report.md)
+
 **[真实部队名称](stage2/d1-real-report.md)**　从 5,392 个可匹配的不同中文标题中分层留出 73 个。按 14／17 字形切换，得意黑在 22／33 px 的模拟预算下均容纳 68 个，9 个有余量用更宽的字形，5 个仍超宽。[未来荧黑直立原型](stage2/d1-upright-report.md)在两档均容纳 45 个。样本特别多取了长标题，不能推断全体比例。
 
 [22 px 对照](stage2/d1-upright-22.png) · [33 px 对照](stage2/d1-upright-33.png) · [最初七例](stage2/d1-context-report.md) · [阈值复核](stage2/d1-holdout-report.md) · [静态窄体](stage2/d1-compressed-report.md)

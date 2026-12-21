@@ -1,0 +1,1038 @@
+{
+  "build": 25892462,
+  "base_language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+  "live": false,
+  "controlled_root_order": "one package per explicit native search root",
+  "clean": {
+    "source_roots_high_to_low": [],
+    "language": "chi",
+    "unit_sources_merge_order": [
+      "$GAME/_packages/base/config/ui/sheets/unit.yml"
+    ],
+    "family": "LiberationSerif",
+    "selected": {
+      "filename": "NotoSerifCJKsc-Bold.otf",
+      "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+      "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+    },
+    "opened": {
+      "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+      "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+      "width": 277,
+      "height": 32,
+      "size": 22
+    }
+  },
+  "n1_missing_file": {
+    "before": {
+      "source_roots_high_to_low": [
+        "target"
+      ],
+      "language": "chi",
+      "unit_sources_merge_order": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/target/D1_target/config/ui/sheets/unit.patch.yml"
+      ],
+      "family": "UoC2D1Isolation",
+      "selected": {
+        "filename": "UoC2D1Isolation-Bold.ttf",
+        "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98"
+      },
+      "opened": {
+        "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "width": 154,
+        "height": 22,
+        "size": 22
+      }
+    },
+    "after_lookup": {
+      "filename": "UoC2D1Isolation-Bold.ttf",
+      "path": null,
+      "sha256": null
+    },
+    "missing_unit_sources": [
+      "$GAME/_packages/base/config/ui/sheets/unit.yml",
+      "$ISOLATED/missing/D1_missing/config/ui/sheets/unit.patch.yml"
+    ],
+    "old_handle_still_used": true,
+    "old_handle_open_fingerprint": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+    "old_handle_after_missing": {
+      "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+      "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+      "width": 154,
+      "height": 22,
+      "size": 22
+    },
+    "fresh_error": "AttributeError: 'NoneType' object has no attribute 'encode'",
+    "preflight_reject": [
+      "missing_resolved_path"
+    ],
+    "removed_package_new_instance": {
+      "source_roots_high_to_low": [],
+      "language": "chi",
+      "unit_sources_merge_order": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "family": "LiberationSerif",
+      "selected": {
+        "filename": "NotoSerifCJKsc-Bold.otf",
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+      },
+      "opened": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "width": 277,
+        "height": 32,
+        "size": 22
+      }
+    }
+  },
+  "n2_same_relative_path": [
+    {
+      "source_roots_high_to_low": [
+        "target",
+        "same_name"
+      ],
+      "language": "chi",
+      "unit_sources_merge_order": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/target/D1_target/config/ui/sheets/unit.patch.yml"
+      ],
+      "family": "UoC2D1Isolation",
+      "selected": {
+        "filename": "UoC2D1Isolation-Bold.ttf",
+        "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98"
+      },
+      "opened": {
+        "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+        "width": 154,
+        "height": 22,
+        "size": 22
+      },
+      "preflight_reject": []
+    },
+    {
+      "source_roots_high_to_low": [
+        "same_name",
+        "target"
+      ],
+      "language": "chi",
+      "unit_sources_merge_order": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/target/D1_target/config/ui/sheets/unit.patch.yml"
+      ],
+      "family": "UoC2D1Isolation",
+      "selected": {
+        "filename": "UoC2D1Isolation-Bold.ttf",
+        "path": "$ISOLATED/same_name/D1_same_name/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "36896846c88d2f6f8bf5ffc5081f9f6378787ad4a0437bf59667a9cb0f13ed1b"
+      },
+      "opened": {
+        "path": "$ISOLATED/same_name/D1_same_name/assets/fonts/UoC2D1Isolation-Bold.ttf",
+        "sha256": "36896846c88d2f6f8bf5ffc5081f9f6378787ad4a0437bf59667a9cb0f13ed1b",
+        "width": 209,
+        "height": 22,
+        "size": 22
+      },
+      "preflight_reject": [
+        "unexpected_path",
+        "unexpected_sha256"
+      ]
+    }
+  ],
+  "n3_configuration_priority": {
+    "two_patches": [
+      {
+        "source_roots_high_to_low": [
+          "target",
+          "rival_patch"
+        ],
+        "language": "chi",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/rival_patch/D1_rival_patch/config/ui/sheets/unit.patch.yml",
+          "$ISOLATED/target/D1_target/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "UoC2D1Isolation",
+        "selected": {
+          "filename": "UoC2D1Isolation-Bold.ttf",
+          "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+          "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98"
+        },
+        "opened": {
+          "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+          "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+          "width": 154,
+          "height": 22,
+          "size": 22
+        },
+        "preflight_reject": []
+      },
+      {
+        "source_roots_high_to_low": [
+          "rival_patch",
+          "target"
+        ],
+        "language": "chi",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/target/D1_target/config/ui/sheets/unit.patch.yml",
+          "$ISOLATED/rival_patch/D1_rival_patch/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "UoC2D1Rival",
+        "selected": {
+          "filename": "UoC2D1Rival-Bold.ttf",
+          "path": "$ISOLATED/rival_patch/D1_rival_patch/assets/fonts/UoC2D1Rival-Bold.ttf",
+          "sha256": "945145700f5f4c308e3097ac0e212acd393caa10fa4b88cea7d1e851d4c9a429"
+        },
+        "opened": {
+          "path": "$ISOLATED/rival_patch/D1_rival_patch/assets/fonts/UoC2D1Rival-Bold.ttf",
+          "sha256": "945145700f5f4c308e3097ac0e212acd393caa10fa4b88cea7d1e851d4c9a429",
+          "width": 243,
+          "height": 22,
+          "size": 22
+        },
+        "preflight_reject": [
+          "unexpected_path",
+          "unexpected_sha256"
+        ]
+      }
+    ],
+    "full_yaml": [
+      {
+        "source_roots_high_to_low": [
+          "target",
+          "full_sheet"
+        ],
+        "language": "chi",
+        "unit_sources_merge_order": [
+          "$ISOLATED/full_sheet/D1_full_sheet/config/ui/sheets/unit.yml",
+          "$ISOLATED/target/D1_target/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "UoC2D1Isolation",
+        "selected": {
+          "filename": "UoC2D1Isolation-Bold.ttf",
+          "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+          "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98"
+        },
+        "opened": {
+          "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+          "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+          "width": 154,
+          "height": 22,
+          "size": 22
+        },
+        "preflight_reject": []
+      },
+      {
+        "source_roots_high_to_low": [
+          "full_sheet",
+          "target"
+        ],
+        "language": "chi",
+        "unit_sources_merge_order": [
+          "$ISOLATED/full_sheet/D1_full_sheet/config/ui/sheets/unit.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "NotoSerifCJKsc-Bold.otf",
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "width": 277,
+          "height": 32,
+          "size": 22
+        },
+        "preflight_reject": [
+          "unexpected_path",
+          "unexpected_sha256"
+        ]
+      }
+    ],
+    "all_removed": {
+      "source_roots_high_to_low": [],
+      "language": "chi",
+      "unit_sources_merge_order": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "family": "LiberationSerif",
+      "selected": {
+        "filename": "NotoSerifCJKsc-Bold.otf",
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+      },
+      "opened": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "width": 277,
+        "height": 32,
+        "size": 22
+      }
+    }
+  },
+  "t08_companion_controls": {
+    "chi": {
+      "styles_checked": 31,
+      "enhancement_visible": true,
+      "baseline": {
+        "source_roots_high_to_low": [],
+        "language": "chi",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "NotoSerifCJKsc-Bold.otf",
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "width": 277,
+          "height": 32,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml"
+        ],
+        "unit_type_color": null,
+        "objective_subtitle_color": [
+          0.55,
+          0.53,
+          0.46
+        ],
+        "controls_sha256": "632565a39849ed9e959c9a949e67e8cafc4236133bbe9701682256e009223102"
+      },
+      "companion_only": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "chi",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "NotoSerifCJKsc-Bold.otf",
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "width": 277,
+          "height": 32,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "632565a39849ed9e959c9a949e67e8cafc4236133bbe9701682256e009223102"
+      },
+      "gated": {
+        "source_roots_high_to_low": [
+          "target",
+          "companion"
+        ],
+        "language": "chi",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml",
+          "$ISOLATED/target/D1_target/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "UoC2D1Isolation",
+        "selected": {
+          "filename": "UoC2D1Isolation-Bold.ttf",
+          "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+          "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98"
+        },
+        "opened": {
+          "path": "$ISOLATED/target/D1_target/assets/fonts/UoC2D1Isolation-Bold.ttf",
+          "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+          "width": 154,
+          "height": 22,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "632565a39849ed9e959c9a949e67e8cafc4236133bbe9701682256e009223102"
+      },
+      "changed_fonts_vs_companion": [
+        "unit.unit_font"
+      ],
+      "enhancement_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "width": 277,
+        "height": 32,
+        "size": 22
+      },
+      "both_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "width": 277,
+        "height": 32,
+        "size": 22
+      }
+    },
+    "eng": {
+      "styles_checked": 31,
+      "enhancement_visible": false,
+      "baseline": {
+        "source_roots_high_to_low": [],
+        "language": "eng",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "LiberationSerif-Bold.ttf",
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "width": 132,
+          "height": 25,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml"
+        ],
+        "unit_type_color": null,
+        "objective_subtitle_color": [
+          0.55,
+          0.53,
+          0.46
+        ],
+        "controls_sha256": "a6232d5b8f5bc5debb62d103bb62429328becea1f93ab4091213de228ee8ec3d"
+      },
+      "companion_only": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "eng",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "LiberationSerif-Bold.ttf",
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "width": 132,
+          "height": 25,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "a6232d5b8f5bc5debb62d103bb62429328becea1f93ab4091213de228ee8ec3d"
+      },
+      "gated": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "eng",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "LiberationSerif-Bold.ttf",
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "width": 132,
+          "height": 25,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "a6232d5b8f5bc5debb62d103bb62429328becea1f93ab4091213de228ee8ec3d"
+      },
+      "changed_fonts_vs_companion": [],
+      "enhancement_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "width": 132,
+        "height": 25,
+        "size": 22
+      },
+      "both_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "width": 132,
+        "height": 25,
+        "size": 22
+      }
+    },
+    "jpn": {
+      "styles_checked": 31,
+      "enhancement_visible": false,
+      "baseline": {
+        "source_roots_high_to_low": [],
+        "language": "jpn",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "NotoSerifCJKsc-Bold.otf",
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "width": 277,
+          "height": 32,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml"
+        ],
+        "unit_type_color": null,
+        "objective_subtitle_color": [
+          0.55,
+          0.53,
+          0.46
+        ],
+        "controls_sha256": "632565a39849ed9e959c9a949e67e8cafc4236133bbe9701682256e009223102"
+      },
+      "companion_only": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "jpn",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "NotoSerifCJKsc-Bold.otf",
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "width": 277,
+          "height": 32,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "632565a39849ed9e959c9a949e67e8cafc4236133bbe9701682256e009223102"
+      },
+      "gated": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "jpn",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "NotoSerifCJKsc-Bold.otf",
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "width": 277,
+          "height": 32,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "632565a39849ed9e959c9a949e67e8cafc4236133bbe9701682256e009223102"
+      },
+      "changed_fonts_vs_companion": [],
+      "enhancement_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "width": 277,
+        "height": 32,
+        "size": 22
+      },
+      "both_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "width": 277,
+        "height": 32,
+        "size": 22
+      }
+    },
+    "kor": {
+      "styles_checked": 31,
+      "enhancement_visible": false,
+      "baseline": {
+        "source_roots_high_to_low": [],
+        "language": "kor",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "NotoSerifCJKsc-Bold.otf",
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "width": 277,
+          "height": 32,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml"
+        ],
+        "unit_type_color": null,
+        "objective_subtitle_color": [
+          0.55,
+          0.53,
+          0.46
+        ],
+        "controls_sha256": "632565a39849ed9e959c9a949e67e8cafc4236133bbe9701682256e009223102"
+      },
+      "companion_only": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "kor",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "NotoSerifCJKsc-Bold.otf",
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "width": 277,
+          "height": 32,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "632565a39849ed9e959c9a949e67e8cafc4236133bbe9701682256e009223102"
+      },
+      "gated": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "kor",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "NotoSerifCJKsc-Bold.otf",
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "width": 277,
+          "height": 32,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "632565a39849ed9e959c9a949e67e8cafc4236133bbe9701682256e009223102"
+      },
+      "changed_fonts_vs_companion": [],
+      "enhancement_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "width": 277,
+        "height": 32,
+        "size": 22
+      },
+      "both_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "width": 277,
+        "height": 32,
+        "size": 22
+      }
+    },
+    "rus": {
+      "styles_checked": 31,
+      "enhancement_visible": false,
+      "baseline": {
+        "source_roots_high_to_low": [],
+        "language": "rus",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "LiberationSerif-Bold.ttf",
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "width": 132,
+          "height": 25,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml"
+        ],
+        "unit_type_color": null,
+        "objective_subtitle_color": [
+          0.55,
+          0.53,
+          0.46
+        ],
+        "controls_sha256": "a6232d5b8f5bc5debb62d103bb62429328becea1f93ab4091213de228ee8ec3d"
+      },
+      "companion_only": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "rus",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "LiberationSerif-Bold.ttf",
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "width": 132,
+          "height": 25,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "a6232d5b8f5bc5debb62d103bb62429328becea1f93ab4091213de228ee8ec3d"
+      },
+      "gated": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "rus",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "LiberationSerif-Bold.ttf",
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "width": 132,
+          "height": 25,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "a6232d5b8f5bc5debb62d103bb62429328becea1f93ab4091213de228ee8ec3d"
+      },
+      "changed_fonts_vs_companion": [],
+      "enhancement_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "width": 132,
+        "height": 25,
+        "size": 22
+      },
+      "both_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "width": 132,
+        "height": 25,
+        "size": 22
+      }
+    },
+    "ger": {
+      "styles_checked": 31,
+      "enhancement_visible": false,
+      "baseline": {
+        "source_roots_high_to_low": [],
+        "language": "ger",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "LiberationSerif-Bold.ttf",
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "width": 132,
+          "height": 25,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml"
+        ],
+        "unit_type_color": null,
+        "objective_subtitle_color": [
+          0.55,
+          0.53,
+          0.46
+        ],
+        "controls_sha256": "a6232d5b8f5bc5debb62d103bb62429328becea1f93ab4091213de228ee8ec3d"
+      },
+      "companion_only": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "ger",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "LiberationSerif-Bold.ttf",
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "width": 132,
+          "height": 25,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "a6232d5b8f5bc5debb62d103bb62429328becea1f93ab4091213de228ee8ec3d"
+      },
+      "gated": {
+        "source_roots_high_to_low": [
+          "companion"
+        ],
+        "language": "ger",
+        "unit_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/unit.patch.yml"
+        ],
+        "family": "LiberationSerif",
+        "selected": {
+          "filename": "LiberationSerif-Bold.ttf",
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+        },
+        "opened": {
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "width": 132,
+          "height": 25,
+          "size": 22
+        },
+        "objective_sources_merge_order": [
+          "$GAME/_packages/base/config/ui/sheets/objective.yml",
+          "$ISOLATED/companion/D1_companion/config/ui/sheets/objective.patch.yml"
+        ],
+        "unit_type_color": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "objective_subtitle_color": [
+          0.35,
+          0.55,
+          0.65
+        ],
+        "controls_sha256": "a6232d5b8f5bc5debb62d103bb62429328becea1f93ab4091213de228ee8ec3d"
+      },
+      "changed_fonts_vs_companion": [],
+      "enhancement_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "width": 132,
+        "height": 25,
+        "size": 22
+      },
+      "both_removed": {
+        "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+        "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+        "width": 132,
+        "height": 25,
+        "size": 22
+      }
+    }
+  },
+  "baseline_verified_hashes": 24
+}

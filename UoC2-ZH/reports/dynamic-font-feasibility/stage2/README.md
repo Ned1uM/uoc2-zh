@@ -4,6 +4,10 @@
 
 ## 标题字体实验
 
+[5,392 个标题联合选档](d1-population-report.md) · [整串精确匹配](d1-exact-report.md) · [48 个排除字段](d1-fallback-report.md)
+
+[含阴影绘制与缺字](d1-paint-report.md) · [同路径字体和补丁竞争](d1-conflict-report.md)
+
 [真实标题的 73 例复测](d1-real-report.md) · [直立三档与斜体对照](d1-upright-report.md) · [双份记录交叉校验](test_d1_real.py)
 
 [未来荧黑 Compressed](d1-compressed-report.md) · [中文 calt 原型](d1-context-report.md) · [长度阈值与独立样本](d1-holdout-report.md)

@@ -1,0 +1,2902 @@
+{
+  "build": 25892462,
+  "live": false,
+  "language": "chi",
+  "population": 5392,
+  "codepoints": 662,
+  "cairo_extension_sha256": "3674d242044891315d6c52d00e77cebf993bb5929793c301adbbe43508039c57",
+  "cairo_version": "1.18.4",
+  "font_hashes": {
+    "base": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+    "upright": "048babf7864d114b8c2201786e24461b1a347b5bf072f047fcc03fae5e55eb39",
+    "smiley": "8928feafa77885ed2dac338aeab0ab39e7652228d0a20fd2463052516fbfb749",
+    "tiny": "ce0fe2fd40cdd339ee4fd706a0e208bb5f23d0cd41ed81477991348dec0f51e4",
+    "missing10798": "76e4613c84a1220df47bff795e027d8649dfc41bd3e9644cb780133562b04072",
+    "missing10379": "2a39ab12e5a1e4e403b7fdb1b36f0628c7d58481df430a8e625d14dbe2b65f12",
+    "restored": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+  },
+  "sizes": {
+    "22": {
+      "titles": {
+        "base": {
+          "13211": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 22,
+            "rect": {
+              "x": -62,
+              "y": 10,
+              "w": 298,
+              "h": 32
+            },
+            "painted_rect": [
+              -62,
+              10,
+              298,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              298,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -62,
+                17,
+                222,
+                42
+              ],
+              "pixels": 4136,
+              "alpha": 674812,
+              "sha256": "d8e644d3d625eafabad7530c1cf877bd8cec75fb703e6a0ad526a7c2b9ac3b9e"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -62,
+                17,
+                222,
+                39
+              ],
+              "pixels": 2778,
+              "alpha": 443240,
+              "sha256": "35ad52f5fb3994b5325b705098ac8b165308e5638aa34e615f2a77c70f909696"
+            },
+            "ink_margins": [
+              -66,
+              7,
+              14,
+              0
+            ]
+          },
+          "12409": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 22,
+            "rect": {
+              "x": -75,
+              "y": 10,
+              "w": 311,
+              "h": 32
+            },
+            "painted_rect": [
+              -75,
+              10,
+              311,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              311,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -75,
+                17,
+                222,
+                42
+              ],
+              "pixels": 4309,
+              "alpha": 705189,
+              "sha256": "34306612254086fb8863d8baf9bda335bd27b7c21bfbe33251f6e30fe04d9757"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -75,
+                17,
+                222,
+                39
+              ],
+              "pixels": 2887,
+              "alpha": 462346,
+              "sha256": "df4b01515e17c5028959c173403c0a6c35e66f041b66080405bbcb7de5054f32"
+            },
+            "ink_margins": [
+              -79,
+              7,
+              14,
+              0
+            ]
+          },
+          "14018": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 22,
+            "rect": {
+              "x": -75,
+              "y": 10,
+              "w": 311,
+              "h": 32
+            },
+            "painted_rect": [
+              -75,
+              10,
+              311,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              311,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -75,
+                17,
+                222,
+                42
+              ],
+              "pixels": 4312,
+              "alpha": 704802,
+              "sha256": "b4c2bbc935188e0c29cf9ef9ff3e6f49719d0948182734ce9dda44ccc9478ad0"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -75,
+                17,
+                222,
+                39
+              ],
+              "pixels": 2907,
+              "alpha": 466162,
+              "sha256": "b3878746bdfaa6d7cfad2cf41676411af5b2e1f778faa40106bc56f9107bd9f6"
+            },
+            "ink_margins": [
+              -79,
+              7,
+              14,
+              0
+            ]
+          },
+          "10798": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 22,
+            "rect": {
+              "x": -88,
+              "y": 10,
+              "w": 324,
+              "h": 32
+            },
+            "painted_rect": [
+              -88,
+              10,
+              324,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              324,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -88,
+                17,
+                222,
+                42
+              ],
+              "pixels": 4122,
+              "alpha": 654994,
+              "sha256": "990d5ce73e3b7fe84b17e99dac8040eab8c695d0bf1a7a92fe269b01bc590275"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -88,
+                17,
+                222,
+                39
+              ],
+              "pixels": 2714,
+              "alpha": 431630,
+              "sha256": "e6caf5f08e6b4d760717655de7871002fc97ca38503de9d3b9aa99b0e1d26fe5"
+            },
+            "ink_margins": [
+              -92,
+              7,
+              14,
+              0
+            ]
+          },
+          "10379": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 22,
+            "rect": {
+              "x": -110,
+              "y": 10,
+              "w": 346,
+              "h": 32
+            },
+            "painted_rect": [
+              -110,
+              10,
+              346,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              346,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -110,
+                17,
+                236,
+                42
+              ],
+              "pixels": 5320,
+              "alpha": 870125,
+              "sha256": "33bf00c41531bdfe399823db1f6de6ec7bc782ff500055f06d0c594d1494fb33"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -110,
+                17,
+                236,
+                39
+              ],
+              "pixels": 3552,
+              "alpha": 585008,
+              "sha256": "9facf64449e5c619361fd89c95dc276211896034bbcca787c1f4314980d4cd3b"
+            },
+            "ink_margins": [
+              -114,
+              7,
+              0,
+              0
+            ]
+          },
+          "10848": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 22,
+            "rect": {
+              "x": -44,
+              "y": 10,
+              "w": 280,
+              "h": 32
+            },
+            "painted_rect": [
+              -44,
+              10,
+              280,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              280,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -44,
+                16,
+                236,
+                42
+              ],
+              "pixels": 4151,
+              "alpha": 662866,
+              "sha256": "43d3792fe53b6d45ea3d72a4b1eca077d8e898640a07de0b03ad8bcb42d3b7e6"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -44,
+                16,
+                236,
+                39
+              ],
+              "pixels": 2639,
+              "alpha": 436214,
+              "sha256": "17464fd06620573d1fe56726d674f50bc92aaefc0f41d48749bc91bb9ffc05e0"
+            },
+            "ink_margins": [
+              -48,
+              6,
+              0,
+              0
+            ]
+          },
+          "14796": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 22,
+            "rect": {
+              "x": 22,
+              "y": 10,
+              "w": 214,
+              "h": 32
+            },
+            "painted_rect": [
+              22,
+              10,
+              214,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              214,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                22,
+                17,
+                222,
+                42
+              ],
+              "pixels": 3178,
+              "alpha": 529716,
+              "sha256": "43d0d3bf4e1056d76881165e555730b3ff3941165ce63802b07e6eafb673d50e"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                22,
+                17,
+                222,
+                39
+              ],
+              "pixels": 2202,
+              "alpha": 357665,
+              "sha256": "fc4e5143a8085c04700d3f6f445484eaf0fee785aae55ea99a18bc9d45b60422"
+            },
+            "ink_margins": [
+              18,
+              7,
+              14,
+              0
+            ]
+          }
+        },
+        "upright": {
+          "13211": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": -2,
+              "y": 10,
+              "w": 238,
+              "h": 32
+            },
+            "painted_rect": [
+              -2,
+              10,
+              238,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              238,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -2,
+                17,
+                227,
+                42
+              ],
+              "pixels": 3642,
+              "alpha": 682665,
+              "sha256": "2251f5f58e497b6eb31170bd6ef1a8d25a642b15972b269460bcda9e4148df30"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -2,
+                17,
+                227,
+                39
+              ],
+              "pixels": 2774,
+              "alpha": 480307,
+              "sha256": "72edf90cc496561104c77a7e5c7ade7a23013f92d39f89a8d98ee91613202521"
+            },
+            "ink_margins": [
+              -6,
+              7,
+              9,
+              0
+            ]
+          },
+          "12409": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": -13,
+              "y": 10,
+              "w": 249,
+              "h": 32
+            },
+            "painted_rect": [
+              -13,
+              10,
+              249,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              249,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -13,
+                17,
+                227,
+                42
+              ],
+              "pixels": 3818,
+              "alpha": 716481,
+              "sha256": "0907c245f895c91b4c1d4c243edebc2182b06aa636084fae588f508b63bafa21"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -13,
+                17,
+                227,
+                39
+              ],
+              "pixels": 2905,
+              "alpha": 504541,
+              "sha256": "7310300bde7ca65ac2a386450087a28078fe726f5182baf3e3e434c0c5f49aa6"
+            },
+            "ink_margins": [
+              -17,
+              7,
+              9,
+              0
+            ]
+          },
+          "14018": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": -16,
+              "y": 10,
+              "w": 252,
+              "h": 32
+            },
+            "painted_rect": [
+              -16,
+              10,
+              252,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              252,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -16,
+                17,
+                226,
+                42
+              ],
+              "pixels": 3820,
+              "alpha": 721655,
+              "sha256": "c9559f8e308455d496aeb5919a1e4f7f3b9220e397b845c3d73574e09b4d8396"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -16,
+                17,
+                226,
+                39
+              ],
+              "pixels": 2929,
+              "alpha": 511227,
+              "sha256": "f890e28b06ef361efe70a00143ed541fc7d2fbfdcfcb20555b14f837eaa22d71"
+            },
+            "ink_margins": [
+              -20,
+              7,
+              10,
+              0
+            ]
+          },
+          "10798": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": -20,
+              "y": 10,
+              "w": 256,
+              "h": 32
+            },
+            "painted_rect": [
+              -20,
+              10,
+              256,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              256,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -20,
+                17,
+                227,
+                42
+              ],
+              "pixels": 3555,
+              "alpha": 676707,
+              "sha256": "1b51b7e04cc9176f156eeaae4462fdd92b00605802368b20650ef06659aa6618"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -20,
+                17,
+                227,
+                39
+              ],
+              "pixels": 2688,
+              "alpha": 476203,
+              "sha256": "9973ed9391dce787dea81f6a0bcd01e10af6526711f386f26691a9bad96e99f7"
+            },
+            "ink_margins": [
+              -24,
+              7,
+              9,
+              0
+            ]
+          },
+          "10379": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": 2,
+              "y": 10,
+              "w": 234,
+              "h": 32
+            },
+            "painted_rect": [
+              2,
+              10,
+              234,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              234,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                2,
+                17,
+                236,
+                42
+              ],
+              "pixels": 3982,
+              "alpha": 746463,
+              "sha256": "420eab8a9a17e845158aa39a80df051686f97beefae8734ae4795aa1ffd19a25"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                2,
+                17,
+                236,
+                39
+              ],
+              "pixels": 3062,
+              "alpha": 525753,
+              "sha256": "3d56b791fc6bb708955eae4bb7a5c6c81c43c8473d4020ab8061b6f7b497a509"
+            },
+            "ink_margins": [
+              -2,
+              7,
+              0,
+              0
+            ]
+          },
+          "10848": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": 12,
+              "y": 10,
+              "w": 224,
+              "h": 32
+            },
+            "painted_rect": [
+              12,
+              10,
+              224,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              224,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                12,
+                17,
+                235,
+                42
+              ],
+              "pixels": 3571,
+              "alpha": 688582,
+              "sha256": "f8c156a9c487b4a31539a1dee8bfa8ab225e0e88f5cc105ad97d24dc8c848039"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                12,
+                17,
+                235,
+                39
+              ],
+              "pixels": 2687,
+              "alpha": 478526,
+              "sha256": "3b11bc300b26edeab54ee6ff3f9faa00351c3540749d6bc0796f313ae142e5a0"
+            },
+            "ink_margins": [
+              8,
+              7,
+              1,
+              0
+            ]
+          },
+          "14796": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": 42,
+              "y": 10,
+              "w": 194,
+              "h": 32
+            },
+            "painted_rect": [
+              42,
+              10,
+              194,
+              32
+            ],
+            "baseline": 36,
+            "height_a": 17,
+            "bearing": 0,
+            "raw_size": [
+              194,
+              32
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                43,
+                17,
+                224,
+                42
+              ],
+              "pixels": 3100,
+              "alpha": 572992,
+              "sha256": "b47909ddba57081f6e7d417134f9c20180082829ae5fb62de1413a64433d13ff"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                43,
+                17,
+                224,
+                39
+              ],
+              "pixels": 2402,
+              "alpha": 413797,
+              "sha256": "60c2eb285890a04caf54cc4e3471c74a30582a98c913c3cbdeb18b7d9e9e9f95"
+            },
+            "ink_margins": [
+              39,
+              7,
+              12,
+              0
+            ]
+          }
+        },
+        "smiley": {
+          "13211": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": 34,
+              "y": 15,
+              "w": 202,
+              "h": 27
+            },
+            "painted_rect": [
+              34,
+              15,
+              202,
+              27
+            ],
+            "baseline": 37,
+            "height_a": 18,
+            "bearing": 1,
+            "raw_size": [
+              202,
+              27
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                35,
+                16,
+                228,
+                42
+              ],
+              "pixels": 2908,
+              "alpha": 517060,
+              "sha256": "dcdbf4fd21bcce8e95461b5b5e264c7fb705693376e5d5e755bd0094534c7a1f"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                35,
+                16,
+                228,
+                40
+              ],
+              "pixels": 2105,
+              "alpha": 343434,
+              "sha256": "56a732a0e4ef085b9e9f4c6f4488020352a4a8b86657b4eb4e07ef945b1374d4"
+            },
+            "ink_margins": [
+              31,
+              6,
+              8,
+              0
+            ]
+          },
+          "12409": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": 25,
+              "y": 15,
+              "w": 211,
+              "h": 27
+            },
+            "painted_rect": [
+              25,
+              15,
+              211,
+              27
+            ],
+            "baseline": 37,
+            "height_a": 18,
+            "bearing": 1,
+            "raw_size": [
+              211,
+              27
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                26,
+                16,
+                228,
+                42
+              ],
+              "pixels": 3059,
+              "alpha": 543063,
+              "sha256": "fc4ced576fd184eebd69ab9bff537c3010b107913e65cb6dd682c1e5670a141b"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                26,
+                16,
+                228,
+                40
+              ],
+              "pixels": 2208,
+              "alpha": 359897,
+              "sha256": "e3f5a61270e8aeee49ab5cf0f381dfb1062b8b880373fa39eea2921c71eeecdb"
+            },
+            "ink_margins": [
+              22,
+              6,
+              8,
+              0
+            ]
+          },
+          "14018": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": 24,
+              "y": 15,
+              "w": 212,
+              "h": 27
+            },
+            "painted_rect": [
+              24,
+              15,
+              212,
+              27
+            ],
+            "baseline": 37,
+            "height_a": 18,
+            "bearing": 1,
+            "raw_size": [
+              212,
+              27
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                25,
+                16,
+                228,
+                42
+              ],
+              "pixels": 3066,
+              "alpha": 545507,
+              "sha256": "2b94130805ede9044bee07d8ba585070c9dab3879139beafa9d230c6b30b1317"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                25,
+                16,
+                228,
+                40
+              ],
+              "pixels": 2226,
+              "alpha": 363941,
+              "sha256": "e9f775e07770456c158501629aea756aeef8d1637f50ae4144bfae38ebaa603c"
+            },
+            "ink_margins": [
+              21,
+              6,
+              8,
+              0
+            ]
+          },
+          "10798": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": 40,
+              "y": 15,
+              "w": 196,
+              "h": 27
+            },
+            "painted_rect": [
+              40,
+              15,
+              196,
+              27
+            ],
+            "baseline": 37,
+            "height_a": 18,
+            "bearing": 1,
+            "raw_size": [
+              196,
+              27
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                41,
+                16,
+                228,
+                42
+              ],
+              "pixels": 2831,
+              "alpha": 505608,
+              "sha256": "d6d5953fc68f4f7da820264ce0bd841baeacc4cee37cd0606c6ec241549b0889"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                41,
+                16,
+                228,
+                40
+              ],
+              "pixels": 2032,
+              "alpha": 333541,
+              "sha256": "5df0474b0f3997f53c7fba69dbbcbbf514b0785172c84276e59e3ff83dc976d8"
+            },
+            "ink_margins": [
+              37,
+              6,
+              8,
+              0
+            ]
+          },
+          "10379": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": 56,
+              "y": 15,
+              "w": 180,
+              "h": 27
+            },
+            "painted_rect": [
+              56,
+              15,
+              180,
+              27
+            ],
+            "baseline": 37,
+            "height_a": 18,
+            "bearing": 1,
+            "raw_size": [
+              180,
+              27
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                56,
+                16,
+                236,
+                42
+              ],
+              "pixels": 3220,
+              "alpha": 561113,
+              "sha256": "e67b804e438c81ae5f113dc9ccd3468ad49ba4b4f61f13a2010b9c0396a9a263"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                56,
+                16,
+                236,
+                40
+              ],
+              "pixels": 2327,
+              "alpha": 368514,
+              "sha256": "9dee2c28da89bcdd0f105b59a7bbb3360fe7fb59d6aa72faa5d014e183b2802b"
+            },
+            "ink_margins": [
+              52,
+              6,
+              0,
+              0
+            ]
+          },
+          "10848": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": 66,
+              "y": 15,
+              "w": 170,
+              "h": 27
+            },
+            "painted_rect": [
+              66,
+              15,
+              170,
+              27
+            ],
+            "baseline": 37,
+            "height_a": 18,
+            "bearing": 1,
+            "raw_size": [
+              170,
+              27
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                67,
+                16,
+                236,
+                42
+              ],
+              "pixels": 2894,
+              "alpha": 519538,
+              "sha256": "1126f3f1f627f0252b27c04d3cade00e81b780cf80222fc22b2b8801e95109f8"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                67,
+                16,
+                236,
+                40
+              ],
+              "pixels": 2043,
+              "alpha": 340101,
+              "sha256": "48e6548305c0ae6ede95729c716b2086f0c0f805e9431bfaca109d49dc47ee92"
+            },
+            "ink_margins": [
+              63,
+              6,
+              0,
+              0
+            ]
+          },
+          "14796": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 22,
+            "rect": {
+              "x": 65,
+              "y": 15,
+              "w": 171,
+              "h": 27
+            },
+            "painted_rect": [
+              65,
+              15,
+              171,
+              27
+            ],
+            "baseline": 37,
+            "height_a": 18,
+            "bearing": 1,
+            "raw_size": [
+              171,
+              27
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                66,
+                16,
+                227,
+                42
+              ],
+              "pixels": 2737,
+              "alpha": 484340,
+              "sha256": "d92fedbd42d7d1877bb1abce5a7f22e2b9ebf042236734be5c85f821d6b32d36"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                66,
+                16,
+                227,
+                40
+              ],
+              "pixels": 2031,
+              "alpha": 330070,
+              "sha256": "a7d5ff81d1d21442144549dd3f95f8d732ff04b933f84f71c198fc87fbc37060"
+            },
+            "ink_margins": [
+              62,
+              6,
+              9,
+              0
+            ]
+          }
+        }
+      },
+      "negative": {
+        "10798": {
+          "font": "D1Paintmissing10798-Bold.ttf",
+          "px": 22,
+          "rect": {
+            "x": 5,
+            "y": 15,
+            "w": 231,
+            "h": 27
+          },
+          "painted_rect": [
+            5,
+            15,
+            231,
+            27
+          ],
+          "baseline": 37,
+          "height_a": 18,
+          "bearing": 1,
+          "raw_size": [
+            231,
+            27
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              6,
+              16,
+              226,
+              42
+            ],
+            "pixels": 2993,
+            "alpha": 530173,
+            "sha256": "c36502f6c1b1976b50e8c1815c89649b561ac75b91d5d368ffdea4779f52ef16"
+          },
+          "missing": "装",
+          "same_as_unmapped": true
+        },
+        "10379": {
+          "font": "D1Paintmissing10379-Bold.ttf",
+          "px": 22,
+          "rect": {
+            "x": -14,
+            "y": 15,
+            "w": 250,
+            "h": 27
+          },
+          "painted_rect": [
+            -14,
+            15,
+            250,
+            27
+          ],
+          "baseline": 37,
+          "height_a": 18,
+          "bearing": 1,
+          "raw_size": [
+            250,
+            27
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              -13,
+              17,
+              236,
+              42
+            ],
+            "pixels": 3962,
+            "alpha": 708519,
+            "sha256": "e9bea023ccdd44a5ce3465c73fd5c214a4223dc744f9c35b214b9e83314f96c3"
+          },
+          "missing": "雅",
+          "same_as_unmapped": true
+        }
+      },
+      "anchor": [
+        236,
+        28
+      ],
+      "controls": {
+        "意大利步兵": {
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "px": 16,
+          "rect": {
+            "x": 155,
+            "y": 35,
+            "w": 81,
+            "h": 23
+          },
+          "painted_rect": [
+            155,
+            35,
+            81,
+            23
+          ],
+          "baseline": 54,
+          "height_a": 12,
+          "bearing": 0,
+          "raw_size": [
+            81,
+            23
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              155,
+              39,
+              235,
+              58
+            ],
+            "pixels": 1084,
+            "alpha": 156787,
+            "sha256": "4afa6d21a20af63fbaa065a1e47ce74ab5a2594c67e15ce496ed42ba16947370"
+          },
+          "missing": ""
+        },
+        "意大利装甲部队": {
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "px": 16,
+          "rect": {
+            "x": 124,
+            "y": 35,
+            "w": 112,
+            "h": 23
+          },
+          "painted_rect": [
+            124,
+            35,
+            112,
+            23
+          ],
+          "baseline": 54,
+          "height_a": 12,
+          "bearing": 0,
+          "raw_size": [
+            112,
+            23
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              124,
+              39,
+              236,
+              58
+            ],
+            "pixels": 1572,
+            "alpha": 236012,
+            "sha256": "38dcdfc368318d36e88faba4a08aba50491b84df5ca65f99bd70bb1daee166ac"
+          },
+          "missing": ""
+        },
+        "德国摩托化部队": {
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "px": 16,
+          "rect": {
+            "x": 124,
+            "y": 35,
+            "w": 112,
+            "h": 23
+          },
+          "painted_rect": [
+            124,
+            35,
+            112,
+            23
+          ],
+          "baseline": 54,
+          "height_a": 12,
+          "bearing": 0,
+          "raw_size": [
+            112,
+            23
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              124,
+              39,
+              236,
+              58
+            ],
+            "pixels": 1653,
+            "alpha": 262498,
+            "sha256": "80d302f9ac1932109081ff11dde690767646cedc5dc0c51a09ce411b334aa422"
+          },
+          "missing": ""
+        },
+        "999": {
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "px": 22,
+          "rect": {
+            "x": 198,
+            "y": 10,
+            "w": 38,
+            "h": 32
+          },
+          "painted_rect": [
+            198,
+            10,
+            38,
+            32
+          ],
+          "baseline": 36,
+          "height_a": 17,
+          "bearing": 0,
+          "raw_size": [
+            38,
+            32
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              198,
+              19,
+              235,
+              36
+            ],
+            "pixels": 342,
+            "alpha": 56460,
+            "sha256": "751e1c36db8d465ff9fe950acd5985159130a03ba7f400775d6e526e05e51253"
+          },
+          "missing": ""
+        },
+        "第101“的里雅斯特”摩托化步兵师": {
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "px": 22,
+          "rect": {
+            "x": -110,
+            "y": 10,
+            "w": 346,
+            "h": 32
+          },
+          "painted_rect": [
+            -110,
+            10,
+            346,
+            32
+          ],
+          "baseline": 36,
+          "height_a": 17,
+          "bearing": 0,
+          "raw_size": [
+            346,
+            32
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              -110,
+              17,
+              236,
+              39
+            ],
+            "pixels": 3552,
+            "alpha": 585008,
+            "sha256": "8e3cfe0d0df2f09d40fd3645adbd0cfdb0e9ba49dbd5774a5a0b174495faaba1"
+          },
+          "missing": ""
+        }
+      },
+      "baseline_sha256": "7661e29b733921b70e65098c55e21c34fe86a182945563b5174cec199ea496e7",
+      "small_inventory": {
+        "font": "D1Painttiny-Bold.ttf",
+        "px": 22,
+        "rect": {
+          "x": 56,
+          "y": 16,
+          "w": 180,
+          "h": 27
+        },
+        "painted_rect": [
+          56,
+          16,
+          180,
+          27
+        ],
+        "baseline": 38,
+        "height_a": 19,
+        "bearing": 1,
+        "raw_size": [
+          180,
+          27
+        ],
+        "prefixed_space": false,
+        "ink": {
+          "bounds": [
+            56,
+            18,
+            236,
+            43
+          ],
+          "pixels": 3295,
+          "alpha": 559429,
+          "sha256": "0c89f130f70d7642fe555169c7194e30fbbc295547a355589823de2cb4575159"
+        },
+        "missing": "",
+        "without_shadow": {
+          "bounds": [
+            56,
+            18,
+            236,
+            41
+          ],
+          "pixels": 2451,
+          "alpha": 367944,
+          "sha256": "1a13a2212c0436327495806bc5a138b3eb24467eacf1da19c2a6f61d704d9720"
+        },
+        "ink_margins": [
+          52,
+          8,
+          0,
+          -1
+        ]
+      },
+      "restored_sha256": "7661e29b733921b70e65098c55e21c34fe86a182945563b5174cec199ea496e7"
+    },
+    "33": {
+      "titles": {
+        "base": {
+          "13211": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 33,
+            "rect": {
+              "x": -93,
+              "y": 16,
+              "w": 448,
+              "h": 48
+            },
+            "painted_rect": [
+              -93,
+              16,
+              448,
+              48
+            ],
+            "baseline": 54,
+            "height_a": 25,
+            "bearing": 0,
+            "raw_size": [
+              448,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -93,
+                25,
+                334,
+                61
+              ],
+              "pixels": 7716,
+              "alpha": 1397624,
+              "sha256": "a8f45170d006f0d65bdc42c3d4c9d983c7e496cf63443161771116accf3a3018"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -93,
+                25,
+                334,
+                58
+              ],
+              "pixels": 5422,
+              "alpha": 984355,
+              "sha256": "4f5578c5db1382684fbac4bfa61987beea1ab2edf0cb747a849da453fc4c27b6"
+            },
+            "ink_margins": [
+              -99,
+              9,
+              21,
+              3
+            ]
+          },
+          "12409": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 33,
+            "rect": {
+              "x": -112,
+              "y": 16,
+              "w": 467,
+              "h": 48
+            },
+            "painted_rect": [
+              -112,
+              16,
+              467,
+              48
+            ],
+            "baseline": 54,
+            "height_a": 25,
+            "bearing": 0,
+            "raw_size": [
+              467,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -112,
+                25,
+                334,
+                61
+              ],
+              "pixels": 8038,
+              "alpha": 1459123,
+              "sha256": "4d48cac03de811c22ea6690e779f557cc55df548631d9c303aa0e6e20aa0afc2"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -112,
+                25,
+                334,
+                58
+              ],
+              "pixels": 5643,
+              "alpha": 1027123,
+              "sha256": "64ba5fe0ff0f790610d1f28268d471146dad3e01b8d3a1a45348fc5e05063d37"
+            },
+            "ink_margins": [
+              -118,
+              9,
+              21,
+              3
+            ]
+          },
+          "14018": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 33,
+            "rect": {
+              "x": -112,
+              "y": 16,
+              "w": 467,
+              "h": 48
+            },
+            "painted_rect": [
+              -112,
+              16,
+              467,
+              48
+            ],
+            "baseline": 54,
+            "height_a": 25,
+            "bearing": 0,
+            "raw_size": [
+              467,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -112,
+                25,
+                334,
+                61
+              ],
+              "pixels": 8041,
+              "alpha": 1461322,
+              "sha256": "1f0ee6d801c6c426f3fa3b0d38c511ccf2d52f9576a340181c5de47a2ae62984"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -112,
+                25,
+                334,
+                58
+              ],
+              "pixels": 5684,
+              "alpha": 1034889,
+              "sha256": "04138dc090db6bd35ec04533fc3a6ddffd89d53e4250d7108c67a0ab2af96670"
+            },
+            "ink_margins": [
+              -118,
+              9,
+              21,
+              3
+            ]
+          },
+          "10798": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 33,
+            "rect": {
+              "x": -131,
+              "y": 16,
+              "w": 486,
+              "h": 48
+            },
+            "painted_rect": [
+              -131,
+              16,
+              486,
+              48
+            ],
+            "baseline": 54,
+            "height_a": 25,
+            "bearing": 0,
+            "raw_size": [
+              486,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -131,
+                25,
+                334,
+                61
+              ],
+              "pixels": 7558,
+              "alpha": 1364600,
+              "sha256": "2fe175a4e6ead2f199be4f8844f2096353faddc465dac92397e5e656df651898"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -131,
+                25,
+                334,
+                58
+              ],
+              "pixels": 5239,
+              "alpha": 960237,
+              "sha256": "a7d11e271276fe02ee60e5b90e60f465ac6a9711917f27d850909f934ad182a1"
+            },
+            "ink_margins": [
+              -137,
+              9,
+              21,
+              3
+            ]
+          },
+          "10379": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 33,
+            "rect": {
+              "x": -164,
+              "y": 16,
+              "w": 519,
+              "h": 48
+            },
+            "painted_rect": [
+              -164,
+              16,
+              519,
+              48
+            ],
+            "baseline": 54,
+            "height_a": 25,
+            "bearing": 0,
+            "raw_size": [
+              519,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -164,
+                25,
+                355,
+                61
+              ],
+              "pixels": 9909,
+              "alpha": 1821159,
+              "sha256": "f8d17364fbb5df926436ed51b2de4107ba0b398d3d42d6a0a4acd88d6c8ae50b"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -164,
+                25,
+                355,
+                58
+              ],
+              "pixels": 7002,
+              "alpha": 1300007,
+              "sha256": "3eab0a81d42d91650c30775b2af79765edf1633fb1383ebc3ea26967a3cf9005"
+            },
+            "ink_margins": [
+              -170,
+              9,
+              0,
+              3
+            ]
+          },
+          "10848": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 33,
+            "rect": {
+              "x": -65,
+              "y": 16,
+              "w": 420,
+              "h": 48
+            },
+            "painted_rect": [
+              -65,
+              16,
+              420,
+              48
+            ],
+            "baseline": 54,
+            "height_a": 25,
+            "bearing": 0,
+            "raw_size": [
+              420,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -65,
+                25,
+                355,
+                61
+              ],
+              "pixels": 7686,
+              "alpha": 1400981,
+              "sha256": "e68fb54371f66284c5923b4bc0c3ca982cdda20efbeba1b4d9c35d60070b9846"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -65,
+                25,
+                355,
+                58
+              ],
+              "pixels": 5195,
+              "alpha": 973927,
+              "sha256": "198d4aa0bdcbd854494ef9a071850ca4ac4f4d7896b91f1f5076e441957e2fb6"
+            },
+            "ink_margins": [
+              -71,
+              9,
+              0,
+              3
+            ]
+          },
+          "14796": {
+            "font": "NotoSerifCJKsc-Bold.otf",
+            "px": 33,
+            "rect": {
+              "x": 34,
+              "y": 16,
+              "w": 321,
+              "h": 48
+            },
+            "painted_rect": [
+              34,
+              16,
+              321,
+              48
+            ],
+            "baseline": 54,
+            "height_a": 25,
+            "bearing": 0,
+            "raw_size": [
+              321,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                34,
+                25,
+                334,
+                61
+              ],
+              "pixels": 5946,
+              "alpha": 1096530,
+              "sha256": "da7e4eb81ef2e255cf741e54b8d932de8e9f5f4bb03430ca3a8c5d3a7a6a4cf5"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                34,
+                25,
+                334,
+                58
+              ],
+              "pixels": 4318,
+              "alpha": 794718,
+              "sha256": "3fd98cf51d90cc4a77eac9e281ffaaee6c442fd43de3e6845c75fcfa4ca281bd"
+            },
+            "ink_margins": [
+              28,
+              9,
+              21,
+              3
+            ]
+          }
+        },
+        "upright": {
+          "13211": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": -3,
+              "y": 16,
+              "w": 358,
+              "h": 48
+            },
+            "painted_rect": [
+              -3,
+              16,
+              358,
+              48
+            ],
+            "baseline": 55,
+            "height_a": 25,
+            "bearing": 1,
+            "raw_size": [
+              358,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -2,
+                26,
+                341,
+                62
+              ],
+              "pixels": 7082,
+              "alpha": 1423007,
+              "sha256": "a0f95d5f9808cbe90a26142285c9963e376dbcdea480d02b17e539356da2dec7"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -2,
+                26,
+                341,
+                59
+              ],
+              "pixels": 5576,
+              "alpha": 1081710,
+              "sha256": "6fbcc10d2ee7ddab1219029e6c8582838a2393895c2f1e41b21f1af4f0ec6bec"
+            },
+            "ink_margins": [
+              -8,
+              10,
+              14,
+              2
+            ]
+          },
+          "12409": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": -19,
+              "y": 16,
+              "w": 374,
+              "h": 48
+            },
+            "painted_rect": [
+              -19,
+              16,
+              374,
+              48
+            ],
+            "baseline": 55,
+            "height_a": 25,
+            "bearing": 1,
+            "raw_size": [
+              374,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -18,
+                26,
+                341,
+                62
+              ],
+              "pixels": 7418,
+              "alpha": 1492949,
+              "sha256": "fc377df46b2f172ff1881eea4802e614a983b27628d947cb739433b18600d4d2"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -18,
+                26,
+                341,
+                59
+              ],
+              "pixels": 5841,
+              "alpha": 1136510,
+              "sha256": "751870dbdaaa6781919617e5cff1d314e153f1e33cef638a8c65f91e2790729f"
+            },
+            "ink_margins": [
+              -24,
+              10,
+              14,
+              2
+            ]
+          },
+          "14018": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": -23,
+              "y": 16,
+              "w": 378,
+              "h": 48
+            },
+            "painted_rect": [
+              -23,
+              16,
+              378,
+              48
+            ],
+            "baseline": 55,
+            "height_a": 25,
+            "bearing": 1,
+            "raw_size": [
+              378,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -22,
+                26,
+                340,
+                62
+              ],
+              "pixels": 7467,
+              "alpha": 1505748,
+              "sha256": "b47c57354fea57fbcd14d03fedff87c0f22889e4987d1e248276be2aa1a92831"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -22,
+                26,
+                340,
+                59
+              ],
+              "pixels": 5910,
+              "alpha": 1151897,
+              "sha256": "6b08d5d1ae55ae125d196df0b5c448d8ecbd1af527f303d511738f913a04c775"
+            },
+            "ink_margins": [
+              -28,
+              10,
+              15,
+              2
+            ]
+          },
+          "10798": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": -30,
+              "y": 16,
+              "w": 385,
+              "h": 48
+            },
+            "painted_rect": [
+              -30,
+              16,
+              385,
+              48
+            ],
+            "baseline": 55,
+            "height_a": 25,
+            "bearing": 1,
+            "raw_size": [
+              385,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                -29,
+                26,
+                341,
+                62
+              ],
+              "pixels": 7036,
+              "alpha": 1409474,
+              "sha256": "35ae47092acdacdf4a5cfb0cbb7356d59ec6304b7314f783c304d65fbd2c54b1"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                -29,
+                26,
+                341,
+                59
+              ],
+              "pixels": 5530,
+              "alpha": 1071567,
+              "sha256": "517508b258a74d894a927ff32f8f6200194ea632fd16b5b626ba8eec64838287"
+            },
+            "ink_margins": [
+              -35,
+              10,
+              14,
+              2
+            ]
+          },
+          "10379": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": 3,
+              "y": 16,
+              "w": 352,
+              "h": 48
+            },
+            "painted_rect": [
+              3,
+              16,
+              352,
+              48
+            ],
+            "baseline": 55,
+            "height_a": 25,
+            "bearing": 1,
+            "raw_size": [
+              352,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                4,
+                26,
+                354,
+                62
+              ],
+              "pixels": 7775,
+              "alpha": 1565557,
+              "sha256": "f09886fbd368062e55ae0979a09220d3d0b6d77b6ef2063208678461adca0619"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                4,
+                26,
+                354,
+                59
+              ],
+              "pixels": 6203,
+              "alpha": 1183885,
+              "sha256": "1186b103bc258962979d230083968483e1736d907a23bbdc799620e65bf0f5fc"
+            },
+            "ink_margins": [
+              -2,
+              10,
+              1,
+              2
+            ]
+          },
+          "10848": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": 19,
+              "y": 16,
+              "w": 336,
+              "h": 48
+            },
+            "painted_rect": [
+              19,
+              16,
+              336,
+              48
+            ],
+            "baseline": 55,
+            "height_a": 25,
+            "bearing": 1,
+            "raw_size": [
+              336,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                20,
+                26,
+                354,
+                62
+              ],
+              "pixels": 7125,
+              "alpha": 1434798,
+              "sha256": "36f02b149f2750fb5e2468a8158bef768852d92c47c28ef753cacfd660f9793d"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                20,
+                26,
+                354,
+                59
+              ],
+              "pixels": 5576,
+              "alpha": 1076936,
+              "sha256": "fab6608865a1559c53286d27a962951ae8ab86f16e1da731b3a342f02c9d86a5"
+            },
+            "ink_margins": [
+              14,
+              10,
+              1,
+              2
+            ]
+          },
+          "14796": {
+            "font": "D1Paintupright-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": 64,
+              "y": 16,
+              "w": 291,
+              "h": 48
+            },
+            "painted_rect": [
+              64,
+              16,
+              291,
+              48
+            ],
+            "baseline": 55,
+            "height_a": 25,
+            "bearing": 1,
+            "raw_size": [
+              291,
+              48
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                65,
+                26,
+                338,
+                62
+              ],
+              "pixels": 6000,
+              "alpha": 1207224,
+              "sha256": "653f3d8cfa4f49ff4680c5183be946f3442d53424eca84c9b727a72c386e97ce"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                65,
+                26,
+                338,
+                59
+              ],
+              "pixels": 4802,
+              "alpha": 933127,
+              "sha256": "f92638f4ea9c18fc3a40376a97ae5de9b836b75bc0522035556a684755262693"
+            },
+            "ink_margins": [
+              59,
+              10,
+              17,
+              2
+            ]
+          }
+        },
+        "smiley": {
+          "13211": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": 52,
+              "y": 22,
+              "w": 303,
+              "h": 40
+            },
+            "painted_rect": [
+              52,
+              22,
+              303,
+              40
+            ],
+            "baseline": 55,
+            "height_a": 27,
+            "bearing": 1,
+            "raw_size": [
+              303,
+              40
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                53,
+                24,
+                343,
+                62
+              ],
+              "pixels": 5736,
+              "alpha": 1090307,
+              "sha256": "a757cec63df9c90e02b5e47ddee74fdb85c34aa58c1f1b3037d476103f55ebdb"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                53,
+                24,
+                343,
+                60
+              ],
+              "pixels": 4344,
+              "alpha": 789709,
+              "sha256": "fba2b1e5869acde7acd9b8bb26d73cd234f8e846b2c5e66c6c2f34faa21f318e"
+            },
+            "ink_margins": [
+              47,
+              8,
+              12,
+              2
+            ]
+          },
+          "12409": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": 39,
+              "y": 22,
+              "w": 316,
+              "h": 40
+            },
+            "painted_rect": [
+              39,
+              22,
+              316,
+              40
+            ],
+            "baseline": 55,
+            "height_a": 27,
+            "bearing": 1,
+            "raw_size": [
+              316,
+              40
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                40,
+                24,
+                343,
+                62
+              ],
+              "pixels": 6009,
+              "alpha": 1142063,
+              "sha256": "6dfcdc82d1f5f65a3288eac331d012825c65d45fad51825bf4d144985254cb42"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                40,
+                24,
+                343,
+                60
+              ],
+              "pixels": 4546,
+              "alpha": 827188,
+              "sha256": "f2d024a0e764fed5ee229e9d11d3370d3894cafb314549a3e7f5b7e7619aae0a"
+            },
+            "ink_margins": [
+              34,
+              8,
+              12,
+              2
+            ]
+          },
+          "14018": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": 37,
+              "y": 22,
+              "w": 318,
+              "h": 40
+            },
+            "painted_rect": [
+              37,
+              22,
+              318,
+              40
+            ],
+            "baseline": 55,
+            "height_a": 27,
+            "bearing": 1,
+            "raw_size": [
+              318,
+              40
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                38,
+                24,
+                343,
+                62
+              ],
+              "pixels": 6045,
+              "alpha": 1148853,
+              "sha256": "2e5338ba524244e017bd14fb1a53ce471fd4dc6c1de6d14f59da498b50cb52ec"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                38,
+                24,
+                343,
+                60
+              ],
+              "pixels": 4594,
+              "alpha": 836330,
+              "sha256": "885c106bcdf18394d48d547587dfb0371aaf317d799de9e8bb1192e25ffe0285"
+            },
+            "ink_margins": [
+              32,
+              8,
+              12,
+              2
+            ]
+          },
+          "10798": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": 60,
+              "y": 22,
+              "w": 295,
+              "h": 40
+            },
+            "painted_rect": [
+              60,
+              22,
+              295,
+              40
+            ],
+            "baseline": 55,
+            "height_a": 27,
+            "bearing": 1,
+            "raw_size": [
+              295,
+              40
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                61,
+                24,
+                342,
+                62
+              ],
+              "pixels": 5585,
+              "alpha": 1062925,
+              "sha256": "db052b71daeb7a79e33a8737ec318cdc726949e7e5739ca74a712b59090ac2ae"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                61,
+                24,
+                342,
+                60
+              ],
+              "pixels": 4171,
+              "alpha": 767024,
+              "sha256": "1b8e83bbcd187df9398f35e66c681ce605cb16937300d017d81553a157c1f047"
+            },
+            "ink_margins": [
+              55,
+              8,
+              13,
+              2
+            ]
+          },
+          "10379": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": 84,
+              "y": 22,
+              "w": 271,
+              "h": 40
+            },
+            "painted_rect": [
+              84,
+              22,
+              271,
+              40
+            ],
+            "baseline": 55,
+            "height_a": 27,
+            "bearing": 1,
+            "raw_size": [
+              271,
+              40
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                85,
+                24,
+                355,
+                62
+              ],
+              "pixels": 6298,
+              "alpha": 1182081,
+              "sha256": "f7fb4d0337b0e35f6dbd9557ab70f7f20611e02c3185e38b507160c9260cfbc9"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                85,
+                24,
+                355,
+                60
+              ],
+              "pixels": 4784,
+              "alpha": 848092,
+              "sha256": "9fee217d83e0f0040706a772a154b93193e87c6794b50704741af17973d6dcc5"
+            },
+            "ink_margins": [
+              79,
+              8,
+              0,
+              2
+            ]
+          },
+          "10848": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": 99,
+              "y": 22,
+              "w": 256,
+              "h": 40
+            },
+            "painted_rect": [
+              99,
+              22,
+              256,
+              40
+            ],
+            "baseline": 55,
+            "height_a": 27,
+            "bearing": 1,
+            "raw_size": [
+              256,
+              40
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                100,
+                24,
+                355,
+                62
+              ],
+              "pixels": 5691,
+              "alpha": 1097162,
+              "sha256": "b8658fdf8cf89f8905e44663dab53bbf7437186b8f430647620ffdfcc47dd528"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                100,
+                24,
+                355,
+                60
+              ],
+              "pixels": 4190,
+              "alpha": 783035,
+              "sha256": "84ed3f8429157c9ed0cc5df4d0177a92029c020649cc8d985ef99b843fb55abd"
+            },
+            "ink_margins": [
+              94,
+              8,
+              0,
+              2
+            ]
+          },
+          "14796": {
+            "font": "D1Paintsmiley-Bold.ttf",
+            "px": 33,
+            "rect": {
+              "x": 98,
+              "y": 22,
+              "w": 257,
+              "h": 40
+            },
+            "painted_rect": [
+              98,
+              22,
+              257,
+              40
+            ],
+            "baseline": 55,
+            "height_a": 27,
+            "bearing": 1,
+            "raw_size": [
+              257,
+              40
+            ],
+            "prefixed_space": false,
+            "ink": {
+              "bounds": [
+                99,
+                25,
+                341,
+                62
+              ],
+              "pixels": 5286,
+              "alpha": 997134,
+              "sha256": "20dea433b588390f105f540089ae17d7216d45fbf240a75a57ef9478ea7bf5af"
+            },
+            "missing": "",
+            "without_shadow": {
+              "bounds": [
+                99,
+                25,
+                341,
+                59
+              ],
+              "pixels": 4089,
+              "alpha": 738152,
+              "sha256": "a318b056839908af9e0c8d894c90c47e4ef4a89d37b4c83f58a5cde4417172fd"
+            },
+            "ink_margins": [
+              93,
+              9,
+              14,
+              2
+            ]
+          }
+        }
+      },
+      "negative": {
+        "10798": {
+          "font": "D1Paintmissing10798-Bold.ttf",
+          "px": 33,
+          "rect": {
+            "x": 8,
+            "y": 22,
+            "w": 347,
+            "h": 40
+          },
+          "painted_rect": [
+            8,
+            22,
+            347,
+            40
+          ],
+          "baseline": 55,
+          "height_a": 27,
+          "bearing": 1,
+          "raw_size": [
+            347,
+            40
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              9,
+              25,
+              341,
+              62
+            ],
+            "pixels": 5789,
+            "alpha": 1090416,
+            "sha256": "211343e8b8d3bafe9a0d0952fed30a1b4582d37964d6f9c27be1f80ba980c968"
+          },
+          "missing": "装",
+          "same_as_unmapped": true
+        },
+        "10379": {
+          "font": "D1Paintmissing10379-Bold.ttf",
+          "px": 33,
+          "rect": {
+            "x": -21,
+            "y": 22,
+            "w": 376,
+            "h": 40
+          },
+          "painted_rect": [
+            -21,
+            22,
+            376,
+            40
+          ],
+          "baseline": 55,
+          "height_a": 27,
+          "bearing": 1,
+          "raw_size": [
+            376,
+            40
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              -20,
+              25,
+              355,
+              62
+            ],
+            "pixels": 7696,
+            "alpha": 1458164,
+            "sha256": "d464013ef3f1975cf9e5ace12aacd52fe7be7f217283f5f037791ce8f1b6adc9"
+          },
+          "missing": "雅",
+          "same_as_unmapped": true
+        }
+      },
+      "anchor": [
+        355,
+        42
+      ],
+      "controls": {
+        "意大利步兵": {
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "px": 24,
+          "rect": {
+            "x": 234,
+            "y": 53,
+            "w": 121,
+            "h": 35
+          },
+          "painted_rect": [
+            234,
+            53,
+            121,
+            35
+          ],
+          "baseline": 81,
+          "height_a": 18,
+          "bearing": 0,
+          "raw_size": [
+            121,
+            35
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              235,
+              60,
+              354,
+              87
+            ],
+            "pixels": 2054,
+            "alpha": 330501,
+            "sha256": "f4c4d780cae55d687388930445649f5a807691037dfa8f6cbc5d3ef07735e32e"
+          },
+          "missing": ""
+        },
+        "意大利装甲部队": {
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "px": 24,
+          "rect": {
+            "x": 187,
+            "y": 53,
+            "w": 168,
+            "h": 35
+          },
+          "painted_rect": [
+            187,
+            53,
+            168,
+            35
+          ],
+          "baseline": 81,
+          "height_a": 18,
+          "bearing": 0,
+          "raw_size": [
+            168,
+            35
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              188,
+              60,
+              355,
+              87
+            ],
+            "pixels": 2980,
+            "alpha": 495538,
+            "sha256": "2815a182f52fe58c5184ad012f55391591df451632c7feec743dbe2ee819613b"
+          },
+          "missing": ""
+        },
+        "德国摩托化部队": {
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "px": 24,
+          "rect": {
+            "x": 187,
+            "y": 53,
+            "w": 168,
+            "h": 35
+          },
+          "painted_rect": [
+            187,
+            53,
+            168,
+            35
+          ],
+          "baseline": 81,
+          "height_a": 18,
+          "bearing": 0,
+          "raw_size": [
+            168,
+            35
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              187,
+              60,
+              355,
+              87
+            ],
+            "pixels": 3201,
+            "alpha": 542147,
+            "sha256": "0dd6f26c98629a3361bd1bb6265745bae6f2aeb5e586eaa6fb0ca7c98fc039a9"
+          },
+          "missing": ""
+        },
+        "999": {
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "px": 33,
+          "rect": {
+            "x": 298,
+            "y": 16,
+            "w": 57,
+            "h": 48
+          },
+          "painted_rect": [
+            298,
+            16,
+            57,
+            48
+          ],
+          "baseline": 54,
+          "height_a": 25,
+          "bearing": 1,
+          "raw_size": [
+            57,
+            48
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              299,
+              29,
+              354,
+              54
+            ],
+            "pixels": 669,
+            "alpha": 126216,
+            "sha256": "75c606f4421a10d001e601ee85a5e20fe293f440406631a43929891d5e352761"
+          },
+          "missing": ""
+        },
+        "第101“的里雅斯特”摩托化步兵师": {
+          "font": "NotoSerifCJKsc-Bold.otf",
+          "px": 33,
+          "rect": {
+            "x": -164,
+            "y": 16,
+            "w": 519,
+            "h": 48
+          },
+          "painted_rect": [
+            -164,
+            16,
+            519,
+            48
+          ],
+          "baseline": 54,
+          "height_a": 25,
+          "bearing": 0,
+          "raw_size": [
+            519,
+            48
+          ],
+          "prefixed_space": false,
+          "ink": {
+            "bounds": [
+              -164,
+              25,
+              355,
+              58
+            ],
+            "pixels": 7002,
+            "alpha": 1300007,
+            "sha256": "a1373eb39c50b103cc585d1e86d067e9f6f5392494fe41cb0d8cb3eacd58e13b"
+          },
+          "missing": ""
+        }
+      },
+      "baseline_sha256": "efa1c96d76f29f2dbcd6280523ad6dd548c7467f7bc1fd7f5cb6c3cf2cb4061a",
+      "small_inventory": {
+        "font": "D1Painttiny-Bold.ttf",
+        "px": 33,
+        "rect": {
+          "x": 84,
+          "y": 22,
+          "w": 271,
+          "h": 40
+        },
+        "painted_rect": [
+          84,
+          22,
+          271,
+          40
+        ],
+        "baseline": 55,
+        "height_a": 27,
+        "bearing": 1,
+        "raw_size": [
+          271,
+          40
+        ],
+        "prefixed_space": false,
+        "ink": {
+          "bounds": [
+            85,
+            25,
+            355,
+            62
+          ],
+          "pixels": 6283,
+          "alpha": 1156866,
+          "sha256": "225eb4da0da9995a91ba020969be303900189477195006181d6827a604c9a23a"
+        },
+        "missing": "",
+        "without_shadow": {
+          "bounds": [
+            85,
+            25,
+            355,
+            59
+          ],
+          "pixels": 4836,
+          "alpha": 827316,
+          "sha256": "c12e522e48719b8e4a9c60bf710e75baf094b862fa2a445c256bff4d1a3a98ac"
+        },
+        "ink_margins": [
+          79,
+          9,
+          0,
+          2
+        ]
+      },
+      "restored_sha256": "efa1c96d76f29f2dbcd6280523ad6dd548c7467f7bc1fd7f5cb6c3cf2cb4061a"
+    }
+  },
+  "label_sha256": "8722e92675bdd29df4acff46376f426783d02a65f4e787ea2740d628d800eea8",
+  "png_sha256": "5c614159a1096cd9ec4ccc6a4cb7aec49c8a65852f2747afdfb98fa3bdfa014c"
+}

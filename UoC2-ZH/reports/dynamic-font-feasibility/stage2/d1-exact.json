@@ -1,0 +1,905 @@
+{
+  "build": 25892462,
+  "live": false,
+  "source_widths_sha256": "8cd437227e13acb07f04bc1cdec9a13ccb4cd449b311311979795321d36119f8",
+  "population": {
+    "units_files": 428,
+    "units_files_by_package": {
+      "base": 136,
+      "dlc1": 26,
+      "dlc10": 18,
+      "dlc2": 34,
+      "dlc3": 22,
+      "dlc4": 33,
+      "dlc5": 14,
+      "dlc6": 29,
+      "dlc7": 29,
+      "dlc8": 39,
+      "dlc9": 48
+    },
+    "input_manifest_digest_sha256": "97fc3a0b327388364aaa111429eb287f2e3c81c2e4a03b8078bdc0e9682d30bc",
+    "explicit_name_brief_occurrences": 30738,
+    "distinct_field_values": 6447,
+    "matched_distinct_field_values": 6399,
+    "excluded_field_values": {
+      "missing_installed_translation_or_units_snapshot": 26,
+      "non_unit_localization_reference": 22
+    },
+    "deduplicated_titles": 5392,
+    "deduplicated_titles_with_type_definition": 5392,
+    "length_distribution": {
+      "2": 8,
+      "3": 48,
+      "4": 144,
+      "5": 549,
+      "6": 853,
+      "7": 1177,
+      "8": 729,
+      "9": 525,
+      "10": 446,
+      "11": 324,
+      "12": 256,
+      "13": 164,
+      "14": 61,
+      "15": 49,
+      "16": 28,
+      "17": 13,
+      "18": 5,
+      "19": 5,
+      "20": 3,
+      "21": 2,
+      "22": 1,
+      "23": 2
+    },
+    "alphabet_size": 662
+  },
+  "fonttools": "4.69.1",
+  "harfbuzz": [
+    8,
+    1,
+    1
+  ],
+  "dll_sha256": {
+    "SDL2.dll": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4",
+    "SDL2_ttf.dll": "86febaf2ca137e417808a646b5920cdd10d7093b30a2071abde40b012c923c3d"
+  },
+  "reference_unavailable_display": "extra",
+  "families": {
+    "upright": {
+      "boundary_probes": {
+        "22": {
+          "exact": {
+            "expected": "extra",
+            "equal": true,
+            "actual_w": 234,
+            "reference_w": 234
+          },
+          "known_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 329,
+            "reference_w": 329
+          },
+          "known_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 329,
+            "reference_w": 329
+          },
+          "ascii_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 323,
+            "reference_w": 323
+          },
+          "ascii_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 322,
+            "reference_w": 322
+          },
+          "space_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 314,
+            "reference_w": 314
+          },
+          "space_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 314,
+            "reference_w": 314
+          },
+          "new_codepoint_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 324,
+            "reference_w": 324
+          },
+          "new_codepoint_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 324,
+            "reference_w": 324
+          },
+          "repeat": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 619,
+            "reference_w": 619
+          },
+          "mixed": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 336,
+            "reference_w": 336
+          },
+          "rtl_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 324,
+            "reference_w": 324
+          },
+          "rtl_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 324,
+            "reference_w": 324
+          },
+          "other_run_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 324,
+            "reference_w": 324
+          },
+          "truncated": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 289,
+            "reference_w": 289
+          },
+          "first_piece": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 131,
+            "reference_w": 131
+          },
+          "second_piece": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 178,
+            "reference_w": 178
+          },
+          "embedded_space": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 314,
+            "reference_w": 314
+          },
+          "variation_selector_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 309,
+            "reference_w": 309
+          },
+          "joiner_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 309,
+            "reference_w": 309
+          },
+          "zero_width_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 309,
+            "reference_w": 309
+          },
+          "nonjoining_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 309,
+            "reference_w": 309
+          },
+          "nested_positive_1": {
+            "text": "第101“的里雅斯特”摩托化步兵师",
+            "expected": "extra",
+            "equal": true,
+            "actual_w": 234,
+            "reference_w": 234
+          },
+          "nested_positive_2": {
+            "text": "A第101“的里雅斯特”摩托化步兵师",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 289,
+            "reference_w": 289
+          },
+          "nested_positive_3": {
+            "text": "第101“的里雅斯特”摩托化步兵师A",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 288,
+            "reference_w": 288
+          },
+          "nested_positive_4": {
+            "text": "  第101“的里雅  斯特”摩托化步兵师 ",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 301,
+            "reference_w": 301
+          },
+          "embedded_nul_truncates": {
+            "matches_prefix_at_api": true,
+            "width": 234
+          }
+        },
+        "33": {
+          "exact": {
+            "expected": "extra",
+            "equal": true,
+            "actual_w": 352,
+            "reference_w": 352
+          },
+          "known_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 494,
+            "reference_w": 494
+          },
+          "known_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 494,
+            "reference_w": 494
+          },
+          "ascii_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 484,
+            "reference_w": 484
+          },
+          "ascii_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 484,
+            "reference_w": 484
+          },
+          "space_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 472,
+            "reference_w": 472
+          },
+          "space_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 472,
+            "reference_w": 472
+          },
+          "new_codepoint_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 486,
+            "reference_w": 486
+          },
+          "new_codepoint_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 486,
+            "reference_w": 486
+          },
+          "repeat": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 929,
+            "reference_w": 929
+          },
+          "mixed": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 504,
+            "reference_w": 504
+          },
+          "rtl_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 486,
+            "reference_w": 486
+          },
+          "rtl_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 486,
+            "reference_w": 486
+          },
+          "other_run_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 486,
+            "reference_w": 486
+          },
+          "truncated": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 434,
+            "reference_w": 434
+          },
+          "first_piece": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 197,
+            "reference_w": 197
+          },
+          "second_piece": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 267,
+            "reference_w": 267
+          },
+          "embedded_space": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 472,
+            "reference_w": 472
+          },
+          "variation_selector_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 464,
+            "reference_w": 464
+          },
+          "joiner_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 464,
+            "reference_w": 464
+          },
+          "zero_width_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 464,
+            "reference_w": 464
+          },
+          "nonjoining_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 464,
+            "reference_w": 464
+          },
+          "nested_positive_1": {
+            "text": "第101“的里雅斯特”摩托化步兵师",
+            "expected": "extra",
+            "equal": true,
+            "actual_w": 352,
+            "reference_w": 352
+          },
+          "nested_positive_2": {
+            "text": "A第101“的里雅斯特”摩托化步兵师",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 433,
+            "reference_w": 433
+          },
+          "nested_positive_3": {
+            "text": "第101“的里雅斯特”摩托化步兵师A",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 432,
+            "reference_w": 432
+          },
+          "nested_positive_4": {
+            "text": "  第101“的里雅  斯特”摩托化步兵师 ",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 452,
+            "reference_w": 452
+          },
+          "embedded_nul_truncates": {
+            "matches_prefix_at_api": true,
+            "width": 352
+          }
+        }
+      },
+      "scenarios": {
+        "base": {
+          "budgets": [
+            232,
+            349
+          ],
+          "rule_targets": {
+            "narrow": 121,
+            "extra": 128
+          },
+          "unavailable": 29,
+          "size": {
+            "control_bytes": 411388,
+            "prototype_bytes": 446524,
+            "gsub_bytes": 35118
+          },
+          "at_each_size": {
+            "22": {
+              "counts": {
+                "fits": 5363,
+                "exact_pixel_matches": 5392,
+                "unavailable_fits_at_this_size": 0
+              },
+              "failures": [],
+              "mutation_count": 1743,
+              "mutation_failures": []
+            },
+            "33": {
+              "counts": {
+                "fits": 5363,
+                "exact_pixel_matches": 5392,
+                "unavailable_fits_at_this_size": 0
+              },
+              "failures": [],
+              "mutation_count": 1743,
+              "mutation_failures": []
+            }
+          },
+          "joint_fit": 5363,
+          "unavailable_that_fit_both": []
+        },
+        "tight": {
+          "budgets": [
+            222,
+            339
+          ],
+          "rule_targets": {
+            "narrow": 202,
+            "extra": 170
+          },
+          "unavailable": 51,
+          "size": {
+            "control_bytes": 411388,
+            "prototype_bytes": 461552,
+            "gsub_bytes": 50148
+          },
+          "at_each_size": {
+            "22": {
+              "counts": {
+                "fits": 5341,
+                "exact_pixel_matches": 5392,
+                "unavailable_fits_at_this_size": 0
+              },
+              "failures": [],
+              "mutation_count": 2604,
+              "mutation_failures": []
+            },
+            "33": {
+              "counts": {
+                "fits": 5350,
+                "exact_pixel_matches": 5392,
+                "unavailable_fits_at_this_size": 9
+              },
+              "failures": [],
+              "mutation_count": 2604,
+              "mutation_failures": []
+            }
+          },
+          "joint_fit": 5341,
+          "unavailable_that_fit_both": []
+        }
+      }
+    },
+    "smiley": {
+      "boundary_probes": {
+        "22": {
+          "exact": {
+            "expected": "extra",
+            "equal": true,
+            "actual_w": 180,
+            "reference_w": 180
+          },
+          "known_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 268,
+            "reference_w": 268
+          },
+          "known_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 268,
+            "reference_w": 268
+          },
+          "ascii_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 262,
+            "reference_w": 262
+          },
+          "ascii_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 261,
+            "reference_w": 261
+          },
+          "space_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 254,
+            "reference_w": 254
+          },
+          "space_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 254,
+            "reference_w": 254
+          },
+          "new_codepoint_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 268,
+            "reference_w": 268
+          },
+          "new_codepoint_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 267,
+            "reference_w": 267
+          },
+          "repeat": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 501,
+            "reference_w": 501
+          },
+          "mixed": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 273,
+            "reference_w": 273
+          },
+          "rtl_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 268,
+            "reference_w": 268
+          },
+          "rtl_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 267,
+            "reference_w": 267
+          },
+          "other_run_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 268,
+            "reference_w": 268
+          },
+          "truncated": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 232,
+            "reference_w": 232
+          },
+          "first_piece": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 101,
+            "reference_w": 101
+          },
+          "second_piece": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 148,
+            "reference_w": 148
+          },
+          "embedded_space": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 254,
+            "reference_w": 254
+          },
+          "variation_selector_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 250,
+            "reference_w": 250
+          },
+          "joiner_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 250,
+            "reference_w": 250
+          },
+          "zero_width_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 250,
+            "reference_w": 250
+          },
+          "nonjoining_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 250,
+            "reference_w": 250
+          },
+          "nested_positive_1": {
+            "text": "第101“的里雅斯特”摩托化步兵师",
+            "expected": "extra",
+            "equal": true,
+            "actual_w": 180,
+            "reference_w": 180
+          },
+          "nested_positive_2": {
+            "text": "A第101“的里雅斯特”摩托化步兵师",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 223,
+            "reference_w": 223
+          },
+          "nested_positive_3": {
+            "text": "第101“的里雅斯特”摩托化步兵师A",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 222,
+            "reference_w": 222
+          },
+          "nested_positive_4": {
+            "text": "  第101“的里雅  斯特”摩托化步兵师 ",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 230,
+            "reference_w": 230
+          },
+          "embedded_nul_truncates": {
+            "matches_prefix_at_api": true,
+            "width": 180
+          }
+        },
+        "33": {
+          "exact": {
+            "expected": "extra",
+            "equal": true,
+            "actual_w": 271,
+            "reference_w": 271
+          },
+          "known_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 402,
+            "reference_w": 402
+          },
+          "known_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 402,
+            "reference_w": 402
+          },
+          "ascii_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 394,
+            "reference_w": 394
+          },
+          "ascii_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 392,
+            "reference_w": 392
+          },
+          "space_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 382,
+            "reference_w": 382
+          },
+          "space_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 382,
+            "reference_w": 382
+          },
+          "new_codepoint_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 402,
+            "reference_w": 402
+          },
+          "new_codepoint_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 402,
+            "reference_w": 402
+          },
+          "repeat": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 752,
+            "reference_w": 752
+          },
+          "mixed": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 410,
+            "reference_w": 410
+          },
+          "rtl_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 402,
+            "reference_w": 402
+          },
+          "rtl_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 402,
+            "reference_w": 402
+          },
+          "other_run_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 402,
+            "reference_w": 402
+          },
+          "truncated": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 349,
+            "reference_w": 349
+          },
+          "first_piece": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 152,
+            "reference_w": 152
+          },
+          "second_piece": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 223,
+            "reference_w": 223
+          },
+          "embedded_space": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 382,
+            "reference_w": 382
+          },
+          "variation_selector_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 376,
+            "reference_w": 376
+          },
+          "joiner_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 376,
+            "reference_w": 376
+          },
+          "zero_width_suffix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 376,
+            "reference_w": 376
+          },
+          "nonjoining_prefix": {
+            "expected": "control",
+            "equal": true,
+            "actual_w": 376,
+            "reference_w": 376
+          },
+          "nested_positive_1": {
+            "text": "第101“的里雅斯特”摩托化步兵师",
+            "expected": "extra",
+            "equal": true,
+            "actual_w": 271,
+            "reference_w": 271
+          },
+          "nested_positive_2": {
+            "text": "A第101“的里雅斯特”摩托化步兵师",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 335,
+            "reference_w": 335
+          },
+          "nested_positive_3": {
+            "text": "第101“的里雅斯特”摩托化步兵师A",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 333,
+            "reference_w": 333
+          },
+          "nested_positive_4": {
+            "text": "  第101“的里雅  斯特”摩托化步兵师 ",
+            "expected": "narrow",
+            "equal": true,
+            "actual_w": 346,
+            "reference_w": 346
+          },
+          "embedded_nul_truncates": {
+            "matches_prefix_at_api": true,
+            "width": 271
+          }
+        }
+      },
+      "scenarios": {
+        "base": {
+          "budgets": [
+            232,
+            349
+          ],
+          "rule_targets": {
+            "narrow": 88,
+            "extra": 23
+          },
+          "unavailable": 6,
+          "size": {
+            "control_bytes": 454056,
+            "prototype_bytes": 471644,
+            "gsub_bytes": 17572
+          },
+          "at_each_size": {
+            "22": {
+              "counts": {
+                "fits": 5386,
+                "exact_pixel_matches": 5392,
+                "unavailable_fits_at_this_size": 0
+              },
+              "failures": [],
+              "mutation_count": 777,
+              "mutation_failures": []
+            },
+            "33": {
+              "counts": {
+                "fits": 5386,
+                "exact_pixel_matches": 5392,
+                "unavailable_fits_at_this_size": 0
+              },
+              "failures": [],
+              "mutation_count": 777,
+              "mutation_failures": []
+            }
+          },
+          "joint_fit": 5386,
+          "unavailable_that_fit_both": []
+        },
+        "tight": {
+          "budgets": [
+            222,
+            339
+          ],
+          "rule_targets": {
+            "narrow": 101,
+            "extra": 30
+          },
+          "unavailable": 8,
+          "size": {
+            "control_bytes": 454056,
+            "prototype_bytes": 474352,
+            "gsub_bytes": 20280
+          },
+          "at_each_size": {
+            "22": {
+              "counts": {
+                "fits": 5384,
+                "exact_pixel_matches": 5392,
+                "unavailable_fits_at_this_size": 0
+              },
+              "failures": [],
+              "mutation_count": 917,
+              "mutation_failures": []
+            },
+            "33": {
+              "counts": {
+                "fits": 5384,
+                "exact_pixel_matches": 5392,
+                "unavailable_fits_at_this_size": 0
+              },
+              "failures": [],
+              "mutation_count": 917,
+              "mutation_failures": []
+            }
+          },
+          "joint_fit": 5384,
+          "unavailable_that_fit_both": []
+        }
+      }
+    }
+  }
+}
