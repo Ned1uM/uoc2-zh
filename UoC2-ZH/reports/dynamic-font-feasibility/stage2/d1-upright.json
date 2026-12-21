@@ -1,0 +1,4627 @@
+{
+  "build": 25892462,
+  "live": false,
+  "family": "D1 Upright Trial",
+  "fonttools": "4.69.1",
+  "harfbuzz": [
+    8,
+    1,
+    1
+  ],
+  "dll_sha256": {
+    "SDL2.dll": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4",
+    "SDL2_ttf.dll": "86febaf2ca137e417808a646b5920cdd10d7093b30a2071abde40b012c923c3d"
+  },
+  "source_sha256": {
+    "condensed": "bf629288eac53fc31ff0be445e8dab7844a2a6982dcdeecd3db1cfa358b532d7",
+    "compressed": "8e9c8145a17723954741e4b6a3b4c5a1d70a1c66ac4169719c723d5bb20ad2a0",
+    "smiley": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4"
+  },
+  "label_sha256": "8722e92675bdd29df4acff46376f426783d02a65f4e787ea2740d628d800eea8",
+  "cmap": "0123456789“”人兵化半师年托摩斯步法洲特甲的第编缺装西里雅青非马（）",
+  "thresholds": {
+    "narrow": 14,
+    "extra": 17
+  },
+  "extra_scale_from_compressed": 0.85,
+  "sizes": {
+    "22": {
+      "budget": 232,
+      "titles": {
+        "13211": {
+          "text": "第3步兵师（摩托化）（缺编）",
+          "tier": "narrow",
+          "rasters": {
+            "control": {
+              "width": 268,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                256,
+                29
+              ],
+              "pixels_sha256": "fdbbb5ad03cb76bec19eefa06dee809b3163eebba4d5b798050fb8df17827980",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -36,
+              "ink_past_budget_at_right_anchor": 35
+            },
+            "narrow": {
+              "width": 238,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                229,
+                29
+              ],
+              "pixels_sha256": "6e3a2c6f8c80147a4c647f8a0221dbec3362e466c66428cba41ffdb24cc2790f",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                9,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -6,
+              "ink_past_budget_at_right_anchor": 6
+            },
+            "extra": {
+              "width": 203,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                195,
+                29
+              ],
+              "pixels_sha256": "3fda8a61f1993a36b2f855368dfaab7c7279124a556c1dadff49b54b5f1fb22f",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                8,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 29,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 238,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                229,
+                29
+              ],
+              "pixels_sha256": "6e3a2c6f8c80147a4c647f8a0221dbec3362e466c66428cba41ffdb24cc2790f",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                9,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -6,
+              "ink_past_budget_at_right_anchor": 6
+            },
+            "smiley_context": {
+              "width": 202,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                194,
+                25
+              ],
+              "pixels_sha256": "c017fddcd3af79fa598af91cd33d09b7c860cedb0057793203de1353de327410",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                8,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 30,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 202,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                194,
+                25
+              ],
+              "pixels_sha256": "c017fddcd3af79fa598af91cd33d09b7c860cedb0057793203de1353de327410",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                8,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 30,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 171,
+              "height": 27,
+              "ink_bounds": [
+                0,
+                2,
+                164,
+                25
+              ],
+              "pixels_sha256": "8c3e1d807c008f1ce208bcdb7a39ac09f563141606e470e1400423e5f471acc4",
+              "surface_ink_margins_ltrb": [
+                0,
+                2,
+                7,
+                2
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 61,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 268,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                256,
+                29
+              ],
+              "pixels_sha256": "fdbbb5ad03cb76bec19eefa06dee809b3163eebba4d5b798050fb8df17827980",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -36,
+              "ink_past_budget_at_right_anchor": 35
+            },
+            "upstream_compressed": {
+              "width": 238,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                229,
+                29
+              ],
+              "pixels_sha256": "6e3a2c6f8c80147a4c647f8a0221dbec3362e466c66428cba41ffdb24cc2790f",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                9,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -6,
+              "ink_past_budget_at_right_anchor": 6
+            }
+          },
+          "widest_fits": "extra"
+        },
+        "12409": {
+          "text": "第29步兵师（摩托化）（缺编）",
+          "tier": "narrow",
+          "rasters": {
+            "control": {
+              "width": 280,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                268,
+                29
+              ],
+              "pixels_sha256": "c37365a5b434880b0ccc407f5f2d3414a88cf58830853b718df7c342e5e14372",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -48,
+              "ink_past_budget_at_right_anchor": 47
+            },
+            "narrow": {
+              "width": 249,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                240,
+                29
+              ],
+              "pixels_sha256": "333d312e6678e76791e70308c45730dd5b1a64a6030e11511b114e93bc21e65c",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                9,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -17,
+              "ink_past_budget_at_right_anchor": 17
+            },
+            "extra": {
+              "width": 212,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                204,
+                29
+              ],
+              "pixels_sha256": "2a3021913050cf6400386a8ae8dbaa062c87c7a8ef3057206f34b5ec63d66fda",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                8,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 20,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 249,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                240,
+                29
+              ],
+              "pixels_sha256": "333d312e6678e76791e70308c45730dd5b1a64a6030e11511b114e93bc21e65c",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                9,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -17,
+              "ink_past_budget_at_right_anchor": 17
+            },
+            "smiley_context": {
+              "width": 211,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                203,
+                25
+              ],
+              "pixels_sha256": "6632fe1fed8860dbd90fe03882e580ecc715778b3552f30fdcdda12bc081fb25",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                8,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 21,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 211,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                203,
+                25
+              ],
+              "pixels_sha256": "6632fe1fed8860dbd90fe03882e580ecc715778b3552f30fdcdda12bc081fb25",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                8,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 21,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 178,
+              "height": 27,
+              "ink_bounds": [
+                0,
+                2,
+                172,
+                25
+              ],
+              "pixels_sha256": "9ed145a612f90b04f813121b112cd58936fab699467300b5a680ccbc9345d842",
+              "surface_ink_margins_ltrb": [
+                0,
+                2,
+                6,
+                2
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 54,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 280,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                268,
+                29
+              ],
+              "pixels_sha256": "c37365a5b434880b0ccc407f5f2d3414a88cf58830853b718df7c342e5e14372",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -48,
+              "ink_past_budget_at_right_anchor": 47
+            },
+            "upstream_compressed": {
+              "width": 249,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                240,
+                29
+              ],
+              "pixels_sha256": "333d312e6678e76791e70308c45730dd5b1a64a6030e11511b114e93bc21e65c",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                9,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -17,
+              "ink_past_budget_at_right_anchor": 17
+            }
+          },
+          "widest_fits": "extra"
+        },
+        "14018": {
+          "text": "第60步兵师（摩托化）（缺编）",
+          "tier": "narrow",
+          "rasters": {
+            "control": {
+              "width": 282,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                270,
+                29
+              ],
+              "pixels_sha256": "4ee6dd783429decd1ac5c41e22eb9ae6238d523c49e1fdfb6fb7d9a9ea0f7888",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -50,
+              "ink_past_budget_at_right_anchor": 49
+            },
+            "narrow": {
+              "width": 252,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                242,
+                29
+              ],
+              "pixels_sha256": "85ac40421af13e33e6cc97e6e5ce6b388770c19d14ed83941b88941b40050115",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -20,
+              "ink_past_budget_at_right_anchor": 20
+            },
+            "extra": {
+              "width": 214,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                206,
+                29
+              ],
+              "pixels_sha256": "02506828f1d503f7fdb440ff3bb73775380aa76b16e2462c03705dcb0baebe6e",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                8,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 18,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 252,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                242,
+                29
+              ],
+              "pixels_sha256": "85ac40421af13e33e6cc97e6e5ce6b388770c19d14ed83941b88941b40050115",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -20,
+              "ink_past_budget_at_right_anchor": 20
+            },
+            "smiley_context": {
+              "width": 212,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                204,
+                25
+              ],
+              "pixels_sha256": "30b2dd4eafaaecace8dcbf0617190f359f27c8985677ee27cdcf611231d72429",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                8,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 20,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 212,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                204,
+                25
+              ],
+              "pixels_sha256": "30b2dd4eafaaecace8dcbf0617190f359f27c8985677ee27cdcf611231d72429",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                8,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 20,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 180,
+              "height": 27,
+              "ink_bounds": [
+                0,
+                2,
+                173,
+                25
+              ],
+              "pixels_sha256": "fc96dd154edb1db6acefe8ef1f08a551a8ba425a6a87a279fd6737ace3453fdb",
+              "surface_ink_margins_ltrb": [
+                0,
+                2,
+                7,
+                2
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 52,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 282,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                270,
+                29
+              ],
+              "pixels_sha256": "4ee6dd783429decd1ac5c41e22eb9ae6238d523c49e1fdfb6fb7d9a9ea0f7888",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -50,
+              "ink_past_budget_at_right_anchor": 49
+            },
+            "upstream_compressed": {
+              "width": 252,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                242,
+                29
+              ],
+              "pixels_sha256": "85ac40421af13e33e6cc97e6e5ce6b388770c19d14ed83941b88941b40050115",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -20,
+              "ink_past_budget_at_right_anchor": 20
+            }
+          },
+          "widest_fits": "extra"
+        },
+        "10798": {
+          "text": "第131“半人马”装甲师（缺编）",
+          "tier": "narrow",
+          "rasters": {
+            "control": {
+              "width": 288,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                276,
+                29
+              ],
+              "pixels_sha256": "53eb4fa088a8aa35c44dc5cbd829f35d99bb9ff3a8acca829d358beba60032f4",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -56,
+              "ink_past_budget_at_right_anchor": 55
+            },
+            "narrow": {
+              "width": 256,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                247,
+                29
+              ],
+              "pixels_sha256": "3d00e5120986b0accda12f08360087aafd18e7abb892096f21b40f9176caafa0",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                9,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -24,
+              "ink_past_budget_at_right_anchor": 24
+            },
+            "extra": {
+              "width": 218,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                210,
+                29
+              ],
+              "pixels_sha256": "efcc8a0672058c223fee7479fadd8c966f938c591340435001e6a892bbd61fa2",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                8,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 14,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 256,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                247,
+                29
+              ],
+              "pixels_sha256": "3d00e5120986b0accda12f08360087aafd18e7abb892096f21b40f9176caafa0",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                9,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -24,
+              "ink_past_budget_at_right_anchor": 24
+            },
+            "smiley_context": {
+              "width": 196,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                188,
+                25
+              ],
+              "pixels_sha256": "5e86be39bc943a22d03ab77a21e3bd031585868f04b2524416ee67ac0bcd1944",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                8,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 36,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 196,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                188,
+                25
+              ],
+              "pixels_sha256": "5e86be39bc943a22d03ab77a21e3bd031585868f04b2524416ee67ac0bcd1944",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                8,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 36,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 166,
+              "height": 27,
+              "ink_bounds": [
+                0,
+                2,
+                160,
+                25
+              ],
+              "pixels_sha256": "2a7866e528cf25620154fdfd4224a3cb34461dd96cd4e44ebc623814142bba48",
+              "surface_ink_margins_ltrb": [
+                0,
+                2,
+                6,
+                2
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 66,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 287,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                275,
+                29
+              ],
+              "pixels_sha256": "9deec19013516833ca7f57e0d9f9c44dc131fa98144aef917fd93ac32aec768c",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -55,
+              "ink_past_budget_at_right_anchor": 54
+            },
+            "upstream_compressed": {
+              "width": 256,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                246,
+                29
+              ],
+              "pixels_sha256": "39614d1970532c07331d0e677309f56542b8db176c2f189a767492bd96cb1a43",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -24,
+              "ink_past_budget_at_right_anchor": 24
+            }
+          },
+          "widest_fits": "extra"
+        },
+        "10379": {
+          "text": "第101“的里雅斯特”摩托化步兵师",
+          "tier": "extra",
+          "rasters": {
+            "control": {
+              "width": 309,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                308,
+                29
+              ],
+              "pixels_sha256": "b0d07f4bf5a8c469ca5bba462a6bc9ab5bcacaf06386ce2f08d4f2e31f723600",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                1,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -77,
+              "ink_past_budget_at_right_anchor": 76
+            },
+            "narrow": {
+              "width": 276,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                275,
+                29
+              ],
+              "pixels_sha256": "2f0e5b6cfd4aee219719be74b2c0a03d5d7623becb68ed9186da3d01cdcd88e0",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                1,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": -44,
+              "ink_past_budget_at_right_anchor": 44
+            },
+            "extra": {
+              "width": 234,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                234,
+                29
+              ],
+              "pixels_sha256": "3d6872939fd3f045f7ca97e98e0f5e59b1573fef0886ab7da898e6b7a6150e5d",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                13
+              ],
+              "horizontal_margin": -2,
+              "ink_past_budget_at_right_anchor": 2
+            },
+            "contextual": {
+              "width": 234,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                234,
+                29
+              ],
+              "pixels_sha256": "3d6872939fd3f045f7ca97e98e0f5e59b1573fef0886ab7da898e6b7a6150e5d",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                13
+              ],
+              "horizontal_margin": -2,
+              "ink_past_budget_at_right_anchor": 2
+            },
+            "smiley_context": {
+              "width": 180,
+              "height": 27,
+              "ink_bounds": [
+                0,
+                2,
+                180,
+                25
+              ],
+              "pixels_sha256": "f7c836567915dcc38af86324912bb2e37358e6845820b90b12dbf1af2974ac92",
+              "surface_ink_margins_ltrb": [
+                0,
+                2,
+                0,
+                2
+              ],
+              "side_ink_pixels": [
+                2,
+                6
+              ],
+              "horizontal_margin": 52,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 212,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                212,
+                25
+              ],
+              "pixels_sha256": "934a95e162207ccfd1c1a087278f2b49759a5139268a58660e915a3d220b9759",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                0,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                9
+              ],
+              "horizontal_margin": 20,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 180,
+              "height": 27,
+              "ink_bounds": [
+                0,
+                2,
+                180,
+                25
+              ],
+              "pixels_sha256": "f7c836567915dcc38af86324912bb2e37358e6845820b90b12dbf1af2974ac92",
+              "surface_ink_margins_ltrb": [
+                0,
+                2,
+                0,
+                2
+              ],
+              "side_ink_pixels": [
+                2,
+                6
+              ],
+              "horizontal_margin": 52,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 309,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                308,
+                29
+              ],
+              "pixels_sha256": "6a3dfe515a97c0b6c0807a6ac8e17e413039b73767f74a149d230c59c5ab51e4",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                1,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -77,
+              "ink_past_budget_at_right_anchor": 76
+            },
+            "upstream_compressed": {
+              "width": 275,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                275,
+                29
+              ],
+              "pixels_sha256": "3d128bc60c981f34ccad4577f6bfedcf680d427eb3d0def60b8a80be8418a7dc",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                15
+              ],
+              "horizontal_margin": -43,
+              "ink_past_budget_at_right_anchor": 43
+            }
+          },
+          "widest_fits": null
+        },
+        "10848": {
+          "text": "第136“法西斯青年”装甲师",
+          "tier": "narrow",
+          "rasters": {
+            "control": {
+              "width": 250,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                250,
+                29
+              ],
+              "pixels_sha256": "d390aed0ceaf57c1b3f5db80d2a4eca4bcc6dc85846ed3d6c4ec5c2afc8de1e5",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                15
+              ],
+              "horizontal_margin": -18,
+              "ink_past_budget_at_right_anchor": 17
+            },
+            "narrow": {
+              "width": 224,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                223,
+                29
+              ],
+              "pixels_sha256": "fdaaf5e75f86ae20c24648f985bf422de6acfa48ab4e7209a76120da916dec92",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                1,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 8,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "extra": {
+              "width": 190,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                190,
+                29
+              ],
+              "pixels_sha256": "9206766015d733d8ad4dc0292f600f0cd26adb954622e35432995eeb0876ff1d",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                13
+              ],
+              "horizontal_margin": 42,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 224,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                223,
+                29
+              ],
+              "pixels_sha256": "fdaaf5e75f86ae20c24648f985bf422de6acfa48ab4e7209a76120da916dec92",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                1,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 8,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_context": {
+              "width": 170,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                170,
+                25
+              ],
+              "pixels_sha256": "dec6568deaf364031e2046c9bf43636104b300102badb733381ec6eb054ac428",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                0,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                9
+              ],
+              "horizontal_margin": 62,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 170,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                170,
+                25
+              ],
+              "pixels_sha256": "dec6568deaf364031e2046c9bf43636104b300102badb733381ec6eb054ac428",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                0,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                9
+              ],
+              "horizontal_margin": 62,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 144,
+              "height": 27,
+              "ink_bounds": [
+                0,
+                2,
+                144,
+                25
+              ],
+              "pixels_sha256": "27337d867c8b18a2211f1baf6508f10d074b6f3f8801babbbb73c6293bb7792d",
+              "surface_ink_margins_ltrb": [
+                0,
+                2,
+                0,
+                2
+              ],
+              "side_ink_pixels": [
+                2,
+                6
+              ],
+              "horizontal_margin": 88,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 250,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                249,
+                29
+              ],
+              "pixels_sha256": "485afef7c6b872d76840482e5b2523275b296d521d1043bd9cee807b758e706f",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                1,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -18,
+              "ink_past_budget_at_right_anchor": 17
+            },
+            "upstream_compressed": {
+              "width": 223,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                223,
+                29
+              ],
+              "pixels_sha256": "00d795f4dfe7f06e3331cd9db845972fe225bdbbc76222e573fc59811c524396",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                15
+              ],
+              "horizontal_margin": 9,
+              "ink_past_budget_at_right_anchor": 0
+            }
+          },
+          "widest_fits": "narrow"
+        },
+        "14796": {
+          "text": "第999非洲师（缺编）",
+          "tier": "control",
+          "rasters": {
+            "control": {
+              "width": 194,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                182,
+                29
+              ],
+              "pixels_sha256": "3ea9c53cfe0ff8b0f89334344b4adae93150a89aaf701f7b18eedefca25a92a8",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 38,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "narrow": {
+              "width": 174,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                164,
+                29
+              ],
+              "pixels_sha256": "7c31b2c6e946a984a6fe1b3a7dc3a882459c098ae4ca0895185147e28dbf9366",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 58,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "extra": {
+              "width": 147,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                140,
+                29
+              ],
+              "pixels_sha256": "a8c7f4c8f5d907bce38c514308e7cfcdefbf8e334b90e574bbb0e7778c2297d2",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                7,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 85,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 194,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                182,
+                29
+              ],
+              "pixels_sha256": "3ea9c53cfe0ff8b0f89334344b4adae93150a89aaf701f7b18eedefca25a92a8",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 38,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_context": {
+              "width": 171,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                162,
+                25
+              ],
+              "pixels_sha256": "9c8509cf2c6ede66c1d1cc1b7579107f319dd873262ed6d2cbce87eebc2df8ba",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                9,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 61,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 146,
+              "height": 27,
+              "ink_bounds": [
+                1,
+                2,
+                138,
+                25
+              ],
+              "pixels_sha256": "897d60b97d05caf03398cfa13b5a5fa1353b4aed90ea12282d3dba133ec68925",
+              "surface_ink_margins_ltrb": [
+                1,
+                2,
+                8,
+                2
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 86,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 123,
+              "height": 27,
+              "ink_bounds": [
+                0,
+                2,
+                117,
+                25
+              ],
+              "pixels_sha256": "c197e51b1d9841ebc80ee09f97aa8af0ca0c48aca7413765801afa2746989de0",
+              "surface_ink_margins_ltrb": [
+                0,
+                2,
+                6,
+                2
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 109,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 194,
+              "height": 32,
+              "ink_bounds": [
+                1,
+                7,
+                182,
+                29
+              ],
+              "pixels_sha256": "3ea9c53cfe0ff8b0f89334344b4adae93150a89aaf701f7b18eedefca25a92a8",
+              "surface_ink_margins_ltrb": [
+                1,
+                7,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 38,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_compressed": {
+              "width": 174,
+              "height": 32,
+              "ink_bounds": [
+                0,
+                7,
+                164,
+                29
+              ],
+              "pixels_sha256": "7c31b2c6e946a984a6fe1b3a7dc3a882459c098ae4ca0895185147e28dbf9366",
+              "surface_ink_margins_ltrb": [
+                0,
+                7,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                2,
+                0
+              ],
+              "horizontal_margin": 58,
+              "ink_past_budget_at_right_anchor": 0
+            }
+          },
+          "widest_fits": "control"
+        }
+      },
+      "boundaries": {
+        "13": {
+          "text": "第101“的里雅斯特”摩托",
+          "tier": "control",
+          "result": {
+            "width": 230,
+            "height": 32,
+            "ink_bounds": [
+              1,
+              7,
+              230,
+              29
+            ],
+            "pixels_sha256": "1110b0ca98e2b6dde423a54771692a7485ab52faaa95ecbb3172e6867556d49e",
+            "surface_ink_margins_ltrb": [
+              1,
+              7,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              0,
+              1
+            ],
+            "horizontal_margin": 2,
+            "ink_past_budget_at_right_anchor": 0
+          }
+        },
+        "14": {
+          "text": "第101“的里雅斯特”摩托化",
+          "tier": "narrow",
+          "result": {
+            "width": 223,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              223,
+              29
+            ],
+            "pixels_sha256": "e8f1f661631e2127b11b26479b4c6a7ce530407b615a4db31dc6b567c146fb7b",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              2,
+              3
+            ],
+            "horizontal_margin": 9,
+            "ink_past_budget_at_right_anchor": 0
+          }
+        },
+        "16": {
+          "text": "第101“的里雅斯特”摩托化步兵",
+          "tier": "narrow",
+          "result": {
+            "width": 258,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              258,
+              29
+            ],
+            "pixels_sha256": "3c3dc9ec32ac067b7d0e751763281c60f5c61847fc674f9b224a032aa8bfd02f",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              2,
+              8
+            ],
+            "horizontal_margin": -26,
+            "ink_past_budget_at_right_anchor": 26
+          }
+        },
+        "17": {
+          "text": "第101“的里雅斯特”摩托化步兵师",
+          "tier": "extra",
+          "result": {
+            "width": 234,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              234,
+              29
+            ],
+            "pixels_sha256": "3d6872939fd3f045f7ca97e98e0f5e59b1573fef0886ab7da898e6b7a6150e5d",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              2,
+              13
+            ],
+            "horizontal_margin": -2,
+            "ink_past_budget_at_right_anchor": 2
+          }
+        }
+      },
+      "dense": {
+        "control": {
+          "雅": {
+            "width": 19,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              19,
+              28
+            ],
+            "pixels_sha256": "f21cd9cf273c320c43cfacfed5bf18adf9c8bc615188c12570db40bb44c823cf",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              2,
+              13
+            ]
+          },
+          "斯": {
+            "width": 20,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              20,
+              29
+            ],
+            "pixels_sha256": "3e073099fd12078e17cd0497e2ffb902f69feaef754200e07ca90009d1a88ca0",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              4,
+              3
+            ]
+          },
+          "摩": {
+            "width": 19,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              19,
+              28
+            ],
+            "pixels_sha256": "c98c37dbe19ef79b33e01d34ead42595606b8bc9d615c01585922605640fd225",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              2,
+              10
+            ]
+          },
+          "编": {
+            "width": 19,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              19,
+              28
+            ],
+            "pixels_sha256": "1734af45ce6aaa0f8672561871ad57437185f2ebd0676a669550c9dcff8cda60",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              3,
+              19
+            ]
+          },
+          "装": {
+            "width": 19,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              19,
+              28
+            ],
+            "pixels_sha256": "dc2d0d51beb4638116cdd2729983320988af9730729cb30e2be45672094e47c2",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              1,
+              12
+            ]
+          },
+          "缺": {
+            "width": 20,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              20,
+              28
+            ],
+            "pixels_sha256": "0135272731732dbb3fb085662c6c1591d9149f9ab598c1cdffafb4be2ddda1aa",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              6,
+              1
+            ]
+          }
+        },
+        "narrow": {
+          "雅": {
+            "width": 18,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              18,
+              28
+            ],
+            "pixels_sha256": "8c9928c04d2e152833da6bba9e859e2a414711dd8bc52fb514547eb6c363cb09",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              2,
+              3
+            ]
+          },
+          "斯": {
+            "width": 18,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              18,
+              29
+            ],
+            "pixels_sha256": "613c58d039256246ada5e9976187ad47ec88b1fb05624c98c4b10c4a15dccf89",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              9,
+              4
+            ]
+          },
+          "摩": {
+            "width": 17,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              17,
+              28
+            ],
+            "pixels_sha256": "7ece0623be3dddde74e2e5dd631af883566a50fa9e20550d8a0951b00ece63bc",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              3,
+              13
+            ]
+          },
+          "编": {
+            "width": 17,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              17,
+              28
+            ],
+            "pixels_sha256": "df1d3751d8ec8ee66f98422240ef4df4f1301e88408e857103f9754820c4b133",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              7,
+              19
+            ]
+          },
+          "装": {
+            "width": 17,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              17,
+              28
+            ],
+            "pixels_sha256": "202f1d4d09b5a3e43f04e3a2e1629f489bbb347f4c7bd53196f590ccdbceb315",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              7,
+              13
+            ]
+          },
+          "缺": {
+            "width": 18,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              18,
+              28
+            ],
+            "pixels_sha256": "f59982c5ca1be211bcaf9bb29986ee6d6db0650f557fd224a5d3c74e0076d992",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              6,
+              1
+            ]
+          }
+        },
+        "extra": {
+          "雅": {
+            "width": 15,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              15,
+              28
+            ],
+            "pixels_sha256": "baf1d69d3daea1fb17e0e35fcc98d030a5741b1bf1031684d9ae3f48fd703478",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              2,
+              12
+            ]
+          },
+          "斯": {
+            "width": 15,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              15,
+              29
+            ],
+            "pixels_sha256": "28ec2d449ce0c22e360b5f3a64c2498e02f484c6bf26aea4a4bc7cf196e5624c",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              9,
+              5
+            ]
+          },
+          "摩": {
+            "width": 15,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              15,
+              28
+            ],
+            "pixels_sha256": "b56272c87ab793b146dcb0b471f531449bb0ede87a8db90ddb417a7a08742abb",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              3,
+              10
+            ]
+          },
+          "编": {
+            "width": 15,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              15,
+              28
+            ],
+            "pixels_sha256": "be6749eb3cd57b7dfcc6652ffaa1484cad0ca5fcab2ec267c39e307299e0c6b9",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              8,
+              11
+            ]
+          },
+          "装": {
+            "width": 15,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              15,
+              28
+            ],
+            "pixels_sha256": "f9394115dba4154ed7c3ba84f3bb7f10a500b947e4d8796dda54002dbb5757c6",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              8,
+              8
+            ]
+          },
+          "缺": {
+            "width": 15,
+            "height": 32,
+            "ink_bounds": [
+              0,
+              7,
+              15,
+              28
+            ],
+            "pixels_sha256": "5c0c822f0778f85eb8cc471e81d7cba39449508fdb36fe7d5afe3823d5ca4287",
+            "surface_ink_margins_ltrb": [
+              0,
+              7,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              7,
+              7
+            ]
+          }
+        },
+        "smiley_narrow": {
+          "雅": {
+            "width": 15,
+            "height": 27,
+            "ink_bounds": [
+              0,
+              2,
+              15,
+              24
+            ],
+            "pixels_sha256": "a26f08d998652507f1db53976fe16b318820c87fdee2578f405176e77e1f3ea3",
+            "surface_ink_margins_ltrb": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              2,
+              2
+            ]
+          },
+          "斯": {
+            "width": 15,
+            "height": 27,
+            "ink_bounds": [
+              0,
+              2,
+              15,
+              24
+            ],
+            "pixels_sha256": "5813d8a8b78b16f412479acb9cde9c127466685a3922540f81ecbe0135194995",
+            "surface_ink_margins_ltrb": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              3,
+              6
+            ]
+          },
+          "摩": {
+            "width": 15,
+            "height": 27,
+            "ink_bounds": [
+              0,
+              2,
+              15,
+              24
+            ],
+            "pixels_sha256": "92afe17c08368bf14ff0bef9f01898c225e355934c1e6d8dc3f9812ea2703210",
+            "surface_ink_margins_ltrb": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              4,
+              7
+            ]
+          },
+          "编": {
+            "width": 15,
+            "height": 27,
+            "ink_bounds": [
+              0,
+              2,
+              15,
+              24
+            ],
+            "pixels_sha256": "460aca880fb7b9339da792d7bb338567389bdcdc2d1ddc7865d76f3056354038",
+            "surface_ink_margins_ltrb": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              1,
+              11
+            ]
+          },
+          "装": {
+            "width": 15,
+            "height": 27,
+            "ink_bounds": [
+              1,
+              2,
+              15,
+              24
+            ],
+            "pixels_sha256": "9a7ef9db0a47f3bca1406c623198ce835596212f7ee3364f760891e5a125e0ff",
+            "surface_ink_margins_ltrb": [
+              1,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              0,
+              3
+            ]
+          },
+          "缺": {
+            "width": 15,
+            "height": 27,
+            "ink_bounds": [
+              0,
+              2,
+              15,
+              24
+            ],
+            "pixels_sha256": "66b6da077892e283d3502e0015a000dd15ce49b0d3a07c13329bbe5b598d6054",
+            "surface_ink_margins_ltrb": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              2,
+              2
+            ]
+          }
+        },
+        "smiley_extra": {
+          "雅": {
+            "width": 12,
+            "height": 27,
+            "ink_bounds": [
+              0,
+              2,
+              12,
+              24
+            ],
+            "pixels_sha256": "b5c055b9d6ef3e8fffdd70d2efb4fec70117be25f675776878ef2c7eaad73d99",
+            "surface_ink_margins_ltrb": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              3,
+              10
+            ]
+          },
+          "斯": {
+            "width": 13,
+            "height": 27,
+            "ink_bounds": [
+              0,
+              2,
+              13,
+              24
+            ],
+            "pixels_sha256": "d8fd6ec2404c32adf31acc1b478f9bfd287c116122f0b87e68d2b6d79d0c629a",
+            "surface_ink_margins_ltrb": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              3,
+              6
+            ]
+          },
+          "摩": {
+            "width": 13,
+            "height": 27,
+            "ink_bounds": [
+              0,
+              2,
+              13,
+              24
+            ],
+            "pixels_sha256": "fea4d7cbad1f8c4d188da7ffcd698ae56578fe55719f4d237d40a0bf43cab4c7",
+            "surface_ink_margins_ltrb": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              5,
+              7
+            ]
+          },
+          "编": {
+            "width": 13,
+            "height": 27,
+            "ink_bounds": [
+              0,
+              2,
+              13,
+              24
+            ],
+            "pixels_sha256": "9af05ca90a8037ba42a4fa1bbe3b4a36ed1457ae8703985e97a407a9f0b16215",
+            "surface_ink_margins_ltrb": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              3,
+              8
+            ]
+          },
+          "装": {
+            "width": 13,
+            "height": 27,
+            "ink_bounds": [
+              1,
+              2,
+              13,
+              24
+            ],
+            "pixels_sha256": "bcd492b6db4ea2b38e40c21e9683ca08ee082dd85d096f052e7207e3497370a3",
+            "surface_ink_margins_ltrb": [
+              1,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              0,
+              3
+            ]
+          },
+          "缺": {
+            "width": 12,
+            "height": 27,
+            "ink_bounds": [
+              0,
+              2,
+              12,
+              24
+            ],
+            "pixels_sha256": "e234802ea26aff26516f06b9ae963cbbeda097abebf314ad04d9fddb6920ad33",
+            "surface_ink_margins_ltrb": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "side_ink_pixels": [
+              3,
+              13
+            ]
+          }
+        }
+      },
+      "align": {
+        "control": {
+          "ascent": 26,
+          "descent": -6
+        },
+        "narrow": {
+          "ascent": 26,
+          "descent": -6
+        },
+        "extra": {
+          "ascent": 26,
+          "descent": -6
+        },
+        "contextual": {
+          "ascent": 26,
+          "descent": -6
+        },
+        "smiley_context": {
+          "ascent": 22,
+          "descent": -5
+        },
+        "smiley_narrow": {
+          "ascent": 22,
+          "descent": -5
+        },
+        "smiley_extra": {
+          "ascent": 22,
+          "descent": -5
+        },
+        "upstream_condensed": {
+          "ascent": 26,
+          "descent": -6
+        },
+        "upstream_compressed": {
+          "ascent": 26,
+          "descent": -6
+        }
+      },
+      "short_sequence_pixels": [
+        "3ea9c53cfe0ff8b0f89334344b4adae93150a89aaf701f7b18eedefca25a92a8",
+        "3d6872939fd3f045f7ca97e98e0f5e59b1573fef0886ab7da898e6b7a6150e5d",
+        "3ea9c53cfe0ff8b0f89334344b4adae93150a89aaf701f7b18eedefca25a92a8"
+      ],
+      "png_sha256": "24a0a9cf324c881a96e156b18f343b7e0b5737c63531334f63321f05eab1bea3"
+    },
+    "33": {
+      "budget": 349,
+      "titles": {
+        "13211": {
+          "text": "第3步兵师（摩托化）（缺编）",
+          "tier": "narrow",
+          "rasters": {
+            "control": {
+              "width": 402,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                385,
+                43
+              ],
+              "pixels_sha256": "a9490f51e60ab543fed032b366bf88136a9bf5bb0d18c6efcce085a111a47330",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                17,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -53,
+              "ink_past_budget_at_right_anchor": 52
+            },
+            "narrow": {
+              "width": 358,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                344,
+                43
+              ],
+              "pixels_sha256": "c9d772ba40329621e418c311e44ac51ad18c22c7302a622d962d0d54834879ab",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                14,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -9,
+              "ink_past_budget_at_right_anchor": 8
+            },
+            "extra": {
+              "width": 304,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                292,
+                43
+              ],
+              "pixels_sha256": "538dd7732d935461d95e92f6dbe08941abfc6b364d8f05965b628e29b79a2f1f",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                12,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 45,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 358,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                344,
+                43
+              ],
+              "pixels_sha256": "c9d772ba40329621e418c311e44ac51ad18c22c7302a622d962d0d54834879ab",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                14,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -9,
+              "ink_past_budget_at_right_anchor": 8
+            },
+            "smiley_context": {
+              "width": 303,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                291,
+                37
+              ],
+              "pixels_sha256": "5037753c2b906c3a3a5d2ac976ae38c3d561b0d1f5fd9649ba3bc8ebcb1ac8d1",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 46,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 303,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                291,
+                37
+              ],
+              "pixels_sha256": "5037753c2b906c3a3a5d2ac976ae38c3d561b0d1f5fd9649ba3bc8ebcb1ac8d1",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 46,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 257,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                247,
+                37
+              ],
+              "pixels_sha256": "b24042bebc44530848f94126cfd968e5811f7823d917aa2e6e52ccad46870072",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 92,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 402,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                385,
+                43
+              ],
+              "pixels_sha256": "a9490f51e60ab543fed032b366bf88136a9bf5bb0d18c6efcce085a111a47330",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                17,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -53,
+              "ink_past_budget_at_right_anchor": 52
+            },
+            "upstream_compressed": {
+              "width": 358,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                344,
+                43
+              ],
+              "pixels_sha256": "c9d772ba40329621e418c311e44ac51ad18c22c7302a622d962d0d54834879ab",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                14,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -9,
+              "ink_past_budget_at_right_anchor": 8
+            }
+          },
+          "widest_fits": "extra"
+        },
+        "12409": {
+          "text": "第29步兵师（摩托化）（缺编）",
+          "tier": "narrow",
+          "rasters": {
+            "control": {
+              "width": 420,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                402,
+                43
+              ],
+              "pixels_sha256": "9ebe9bf08c9e845e40281a8a76819b6182ad3c8d943bf89b2db3699086a5abd7",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                18,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -71,
+              "ink_past_budget_at_right_anchor": 70
+            },
+            "narrow": {
+              "width": 374,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                360,
+                43
+              ],
+              "pixels_sha256": "0ce6ee4688e9e471e88e7becc3ab7fc6ecb9a1a94f7e432a2fc06ba48890b8f0",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                14,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -25,
+              "ink_past_budget_at_right_anchor": 24
+            },
+            "extra": {
+              "width": 318,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                305,
+                43
+              ],
+              "pixels_sha256": "e384af17f16e5512d6fca47db624d355c8209ca2a87d43c293e9c13b0f39df1a",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                13,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 31,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 374,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                360,
+                43
+              ],
+              "pixels_sha256": "0ce6ee4688e9e471e88e7becc3ab7fc6ecb9a1a94f7e432a2fc06ba48890b8f0",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                14,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -25,
+              "ink_past_budget_at_right_anchor": 24
+            },
+            "smiley_context": {
+              "width": 316,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                304,
+                37
+              ],
+              "pixels_sha256": "a1c43b3c18fe7bf917194d2bb3d0c78dd1a3a53e89fca5c5284a91b2a31b6e03",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 33,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 316,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                304,
+                37
+              ],
+              "pixels_sha256": "a1c43b3c18fe7bf917194d2bb3d0c78dd1a3a53e89fca5c5284a91b2a31b6e03",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 33,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 268,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                258,
+                37
+              ],
+              "pixels_sha256": "2cdd5ed3f8e2512d09cd41ef737522257e3f19ee43712a786c8edf65048dddc6",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 81,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 420,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                402,
+                43
+              ],
+              "pixels_sha256": "6050ce2e0e8227edf9d6352839e67342a50473171ecbb7a6abb2e33918ea9fd0",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                18,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -71,
+              "ink_past_budget_at_right_anchor": 70
+            },
+            "upstream_compressed": {
+              "width": 374,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                360,
+                43
+              ],
+              "pixels_sha256": "3bfc476e3a66006ae357dec167c7ec612ea4978c38ef91859c8e3f649b3f5514",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                14,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -25,
+              "ink_past_budget_at_right_anchor": 24
+            }
+          },
+          "widest_fits": "extra"
+        },
+        "14018": {
+          "text": "第60步兵师（摩托化）（缺编）",
+          "tier": "narrow",
+          "rasters": {
+            "control": {
+              "width": 423,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                406,
+                43
+              ],
+              "pixels_sha256": "bab0edfbb91626ea4306406be01a69b3dd31a18b805d55233392351bfd57aba6",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                17,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -74,
+              "ink_past_budget_at_right_anchor": 73
+            },
+            "narrow": {
+              "width": 378,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                363,
+                43
+              ],
+              "pixels_sha256": "64b2e985e8ffe093b73fc517f6e262f62bb3b5c912564e8be06b6d6adb8c642c",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                15,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -29,
+              "ink_past_budget_at_right_anchor": 28
+            },
+            "extra": {
+              "width": 321,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                309,
+                43
+              ],
+              "pixels_sha256": "84e663ac8d8790bc2a7130f33eda3d0803e6fcb6cb0eaad91d02532a2e286e6e",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                12,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 28,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 378,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                363,
+                43
+              ],
+              "pixels_sha256": "64b2e985e8ffe093b73fc517f6e262f62bb3b5c912564e8be06b6d6adb8c642c",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                15,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -29,
+              "ink_past_budget_at_right_anchor": 28
+            },
+            "smiley_context": {
+              "width": 318,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                306,
+                37
+              ],
+              "pixels_sha256": "cb4791465e78e3b54ece11f7f8c3884ec3aeb78be76a506c0f9f745c03d90a89",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 31,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 318,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                306,
+                37
+              ],
+              "pixels_sha256": "cb4791465e78e3b54ece11f7f8c3884ec3aeb78be76a506c0f9f745c03d90a89",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 31,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 270,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                260,
+                37
+              ],
+              "pixels_sha256": "59644e649fb79630ee1a24c2d6fa8ffd8eba5726297170f3cf6d0bca4a6d1f4a",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 79,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 423,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                406,
+                43
+              ],
+              "pixels_sha256": "bab0edfbb91626ea4306406be01a69b3dd31a18b805d55233392351bfd57aba6",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                17,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -74,
+              "ink_past_budget_at_right_anchor": 73
+            },
+            "upstream_compressed": {
+              "width": 378,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                363,
+                43
+              ],
+              "pixels_sha256": "64b2e985e8ffe093b73fc517f6e262f62bb3b5c912564e8be06b6d6adb8c642c",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                15,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -29,
+              "ink_past_budget_at_right_anchor": 28
+            }
+          },
+          "widest_fits": "extra"
+        },
+        "10798": {
+          "text": "第131“半人马”装甲师（缺编）",
+          "tier": "narrow",
+          "rasters": {
+            "control": {
+              "width": 432,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                414,
+                43
+              ],
+              "pixels_sha256": "85fea4d8ce36b464c287e43d05a61d1ce51cb906b6d570981b8fb14682cfdfdd",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                18,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -83,
+              "ink_past_budget_at_right_anchor": 82
+            },
+            "narrow": {
+              "width": 385,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                371,
+                43
+              ],
+              "pixels_sha256": "c7d639cc34a8d76b182a4fa9974be3c58ac0badec202a46c1d461fb3eb1ab06b",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                14,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -36,
+              "ink_past_budget_at_right_anchor": 35
+            },
+            "extra": {
+              "width": 327,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                315,
+                43
+              ],
+              "pixels_sha256": "04ecb9b3bc834af9a2696950986278049997ab56efad1b9f7658bedd2cb9c36c",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                12,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 22,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 385,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                371,
+                43
+              ],
+              "pixels_sha256": "c7d639cc34a8d76b182a4fa9974be3c58ac0badec202a46c1d461fb3eb1ab06b",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                14,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -36,
+              "ink_past_budget_at_right_anchor": 35
+            },
+            "smiley_context": {
+              "width": 295,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                282,
+                37
+              ],
+              "pixels_sha256": "68aa8350c5bc2b57790862906a56d571e7af9025b65de8ba93df192c72bccd70",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                13,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 54,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 295,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                282,
+                37
+              ],
+              "pixels_sha256": "68aa8350c5bc2b57790862906a56d571e7af9025b65de8ba93df192c72bccd70",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                13,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 54,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 250,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                240,
+                37
+              ],
+              "pixels_sha256": "54f2d83210159c2098df4a48c12e72736501f9e69b49df617ca5986a52e1d4b9",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 99,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 431,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                413,
+                43
+              ],
+              "pixels_sha256": "0a1863d2fa2c0d135f016d3b8f059ddedf1be85f48453b82f0ff6131769af8e6",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                18,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -82,
+              "ink_past_budget_at_right_anchor": 81
+            },
+            "upstream_compressed": {
+              "width": 384,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                370,
+                43
+              ],
+              "pixels_sha256": "27b7eafba88b22fef3ca9af786f46402966ae69f992a50679ab5123632ee9f03",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                14,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -35,
+              "ink_past_budget_at_right_anchor": 34
+            }
+          },
+          "widest_fits": "extra"
+        },
+        "10379": {
+          "text": "第101“的里雅斯特”摩托化步兵师",
+          "tier": "extra",
+          "rasters": {
+            "control": {
+              "width": 464,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                463,
+                43
+              ],
+              "pixels_sha256": "2869c0d5d92bd5dedf744683be1879ebd6ba1e474143cc4ae19667f46660aad7",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                1,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -115,
+              "ink_past_budget_at_right_anchor": 114
+            },
+            "narrow": {
+              "width": 414,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                414,
+                43
+              ],
+              "pixels_sha256": "183c3c6fe69ebde59a6ffacbbe8e727ee352604d9642d834ef2e0fdbff2b265a",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                0,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                4
+              ],
+              "horizontal_margin": -65,
+              "ink_past_budget_at_right_anchor": 64
+            },
+            "extra": {
+              "width": 352,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                351,
+                43
+              ],
+              "pixels_sha256": "da174b8934892359bc64325280edb2ca4bcfc32c4c5e0f3e5331158e9341fa23",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                1,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -3,
+              "ink_past_budget_at_right_anchor": 2
+            },
+            "contextual": {
+              "width": 352,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                351,
+                43
+              ],
+              "pixels_sha256": "da174b8934892359bc64325280edb2ca4bcfc32c4c5e0f3e5331158e9341fa23",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                1,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -3,
+              "ink_past_budget_at_right_anchor": 2
+            },
+            "smiley_context": {
+              "width": 271,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                271,
+                37
+              ],
+              "pixels_sha256": "789afba27c41140a4da046a0a6d09796a236c7a5100bc75a336de7c51934b7d4",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                1
+              ],
+              "horizontal_margin": 78,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 319,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                319,
+                37
+              ],
+              "pixels_sha256": "552c3c7aafa3321a8eb6ca42c9954fdf20c03a49ae1383a4f32075643cf6aa3d",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                4
+              ],
+              "horizontal_margin": 30,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 271,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                271,
+                37
+              ],
+              "pixels_sha256": "789afba27c41140a4da046a0a6d09796a236c7a5100bc75a336de7c51934b7d4",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                1
+              ],
+              "horizontal_margin": 78,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 463,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                463,
+                43
+              ],
+              "pixels_sha256": "bc975d282274f3b21988cc71111f97cf7a5e19bde311df8539c8ca170a4df17a",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                0,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                4
+              ],
+              "horizontal_margin": -114,
+              "ink_past_budget_at_right_anchor": 113
+            },
+            "upstream_compressed": {
+              "width": 413,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                413,
+                43
+              ],
+              "pixels_sha256": "0a3365c7c9f4863d465972dc93940fa43f9daf630b69661bbc19a5c9f236a3c6",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                0,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                4
+              ],
+              "horizontal_margin": -64,
+              "ink_past_budget_at_right_anchor": 63
+            }
+          },
+          "widest_fits": null
+        },
+        "10848": {
+          "text": "第136“法西斯青年”装甲师",
+          "tier": "narrow",
+          "rasters": {
+            "control": {
+              "width": 376,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                375,
+                43
+              ],
+              "pixels_sha256": "496a2f69dce339157fecfae128d1f3ee08400a0d2d6c07f668905a4a08a3d16d",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                1,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": -27,
+              "ink_past_budget_at_right_anchor": 26
+            },
+            "narrow": {
+              "width": 336,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                335,
+                43
+              ],
+              "pixels_sha256": "43ccc3a6d073ab712339dde3baab5b0bc036c5ad08008e0a138c6e6fb4f2740e",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                1,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 13,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "extra": {
+              "width": 285,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                285,
+                43
+              ],
+              "pixels_sha256": "810c3c3524baaa0459f3fdd216b399b524a972c52410df1abf5a0968529b6d47",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                0,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                19
+              ],
+              "horizontal_margin": 64,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 336,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                335,
+                43
+              ],
+              "pixels_sha256": "43ccc3a6d073ab712339dde3baab5b0bc036c5ad08008e0a138c6e6fb4f2740e",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                1,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 13,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_context": {
+              "width": 256,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                256,
+                37
+              ],
+              "pixels_sha256": "28c58d80c157f937cfbd5a754b4f2eefa6614e63b78350e29c3e43abaa5cdf39",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                4
+              ],
+              "horizontal_margin": 93,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 256,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                256,
+                37
+              ],
+              "pixels_sha256": "28c58d80c157f937cfbd5a754b4f2eefa6614e63b78350e29c3e43abaa5cdf39",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                4
+              ],
+              "horizontal_margin": 93,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 217,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                217,
+                37
+              ],
+              "pixels_sha256": "48baf5c956b64c55606a1fbb428ec1eaa5d8d938756b6a5a541d902ae4a61377",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                0,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                1
+              ],
+              "horizontal_margin": 132,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 375,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                375,
+                43
+              ],
+              "pixels_sha256": "de65d290b51a52164d9943a58b15d441b0de914e371904ccec106db5b0833a6d",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                0,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                4
+              ],
+              "horizontal_margin": -26,
+              "ink_past_budget_at_right_anchor": 25
+            },
+            "upstream_compressed": {
+              "width": 335,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                335,
+                43
+              ],
+              "pixels_sha256": "f87f8988081076c428537a45bbb37f63a1326a740be406735cd4b9d34755f0fa",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                0,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                4
+              ],
+              "horizontal_margin": 14,
+              "ink_past_budget_at_right_anchor": 0
+            }
+          },
+          "widest_fits": "narrow"
+        },
+        "14796": {
+          "text": "第999非洲师（缺编）",
+          "tier": "control",
+          "rasters": {
+            "control": {
+              "width": 291,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                274,
+                43
+              ],
+              "pixels_sha256": "8e7169b34bf52c3d313e6ee272e29cf65196c531607c481ee62c77cba7ddd7b5",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                17,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 58,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "narrow": {
+              "width": 261,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                246,
+                43
+              ],
+              "pixels_sha256": "5cd9ab3d9d2d5daf7820603b5d7da8c20dff8ea20a39fd86bd433a9008047949",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                15,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 88,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "extra": {
+              "width": 222,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                209,
+                43
+              ],
+              "pixels_sha256": "1f7e23d94f03c42185f2dab1da6db0dd2a309662db0b6584a5abcafbbd1aa43c",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                13,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 127,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "contextual": {
+              "width": 291,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                274,
+                43
+              ],
+              "pixels_sha256": "8e7169b34bf52c3d313e6ee272e29cf65196c531607c481ee62c77cba7ddd7b5",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                17,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 58,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_context": {
+              "width": 257,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                243,
+                37
+              ],
+              "pixels_sha256": "05f6830e274e664fd889abd44cc6ceaa2a9d61b94532acc25ee278a978f72ee0",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                14,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 92,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_narrow": {
+              "width": 219,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                207,
+                37
+              ],
+              "pixels_sha256": "e4f13d5e17d45c105ae2de773c40c6b5d9bcf319fed050444ec9bece4d284f94",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                12,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 130,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "smiley_extra": {
+              "width": 185,
+              "height": 40,
+              "ink_bounds": [
+                1,
+                3,
+                175,
+                37
+              ],
+              "pixels_sha256": "472810f1e88db02b22f978f5f8bb0d6af39e650d527b07307bcaaeeb9682f08a",
+              "surface_ink_margins_ltrb": [
+                1,
+                3,
+                10,
+                3
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 164,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_condensed": {
+              "width": 291,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                274,
+                43
+              ],
+              "pixels_sha256": "8e7169b34bf52c3d313e6ee272e29cf65196c531607c481ee62c77cba7ddd7b5",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                17,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 58,
+              "ink_past_budget_at_right_anchor": 0
+            },
+            "upstream_compressed": {
+              "width": 261,
+              "height": 48,
+              "ink_bounds": [
+                1,
+                10,
+                246,
+                43
+              ],
+              "pixels_sha256": "5cd9ab3d9d2d5daf7820603b5d7da8c20dff8ea20a39fd86bd433a9008047949",
+              "surface_ink_margins_ltrb": [
+                1,
+                10,
+                15,
+                5
+              ],
+              "side_ink_pixels": [
+                0,
+                0
+              ],
+              "horizontal_margin": 88,
+              "ink_past_budget_at_right_anchor": 0
+            }
+          },
+          "widest_fits": "control"
+        }
+      },
+      "boundaries": {
+        "13": {
+          "text": "第101“的里雅斯特”摩托",
+          "tier": "control",
+          "result": {
+            "width": 345,
+            "height": 48,
+            "ink_bounds": [
+              1,
+              10,
+              345,
+              43
+            ],
+            "pixels_sha256": "e41407448e95fa5efd5e5849f16d5883b0c39cf42a0a563d53585d7e00c4d1f9",
+            "surface_ink_margins_ltrb": [
+              1,
+              10,
+              0,
+              5
+            ],
+            "side_ink_pixels": [
+              0,
+              8
+            ],
+            "horizontal_margin": 4,
+            "ink_past_budget_at_right_anchor": 0
+          }
+        },
+        "14": {
+          "text": "第101“的里雅斯特”摩托化",
+          "tier": "narrow",
+          "result": {
+            "width": 335,
+            "height": 48,
+            "ink_bounds": [
+              1,
+              10,
+              335,
+              43
+            ],
+            "pixels_sha256": "a49e550c7999284a6a04236f7e19a824552f9e1944dff12e81088a18a026011e",
+            "surface_ink_margins_ltrb": [
+              1,
+              10,
+              0,
+              5
+            ],
+            "side_ink_pixels": [
+              0,
+              9
+            ],
+            "horizontal_margin": 14,
+            "ink_past_budget_at_right_anchor": 0
+          }
+        },
+        "16": {
+          "text": "第101“的里雅斯特”摩托化步兵",
+          "tier": "narrow",
+          "result": {
+            "width": 388,
+            "height": 48,
+            "ink_bounds": [
+              1,
+              10,
+              387,
+              43
+            ],
+            "pixels_sha256": "03bda9189b31ae375f9db65de1deb6263811c6531462ffd88ff60328b209ce78",
+            "surface_ink_margins_ltrb": [
+              1,
+              10,
+              1,
+              5
+            ],
+            "side_ink_pixels": [
+              0,
+              0
+            ],
+            "horizontal_margin": -39,
+            "ink_past_budget_at_right_anchor": 38
+          }
+        },
+        "17": {
+          "text": "第101“的里雅斯特”摩托化步兵师",
+          "tier": "extra",
+          "result": {
+            "width": 352,
+            "height": 48,
+            "ink_bounds": [
+              1,
+              10,
+              351,
+              43
+            ],
+            "pixels_sha256": "da174b8934892359bc64325280edb2ca4bcfc32c4c5e0f3e5331158e9341fa23",
+            "surface_ink_margins_ltrb": [
+              1,
+              10,
+              1,
+              5
+            ],
+            "side_ink_pixels": [
+              0,
+              0
+            ],
+            "horizontal_margin": -3,
+            "ink_past_budget_at_right_anchor": 2
+          }
+        }
+      },
+      "dense": {
+        "control": {
+          "雅": {
+            "width": 29,
+            "height": 48,
+            "ink_bounds": [
+              1,
+              10,
+              29,
+              42
+            ],
+            "pixels_sha256": "1861480933c38c6a94d289a4669d291a1078f3d531f61eaa2a339d789626a15e",
+            "surface_ink_margins_ltrb": [
+              1,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              0,
+              10
+            ]
+          },
+          "斯": {
+            "width": 29,
+            "height": 48,
+            "ink_bounds": [
+              1,
+              10,
+              29,
+              43
+            ],
+            "pixels_sha256": "ee48bd67a656452c311b7b5bf8f66012d407cb5b4ad8334a265c4333165441a4",
+            "surface_ink_margins_ltrb": [
+              1,
+              10,
+              0,
+              5
+            ],
+            "side_ink_pixels": [
+              0,
+              6
+            ]
+          },
+          "摩": {
+            "width": 29,
+            "height": 48,
+            "ink_bounds": [
+              1,
+              10,
+              29,
+              42
+            ],
+            "pixels_sha256": "1661308db17f8dd378c222951a8b15f7128c9b466a89f15546d7998afcb8f870",
+            "surface_ink_margins_ltrb": [
+              1,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              0,
+              8
+            ]
+          },
+          "编": {
+            "width": 29,
+            "height": 48,
+            "ink_bounds": [
+              1,
+              10,
+              28,
+              42
+            ],
+            "pixels_sha256": "2ff9f1a7e26270271583f8d8269b7814228f78ce2dbd4bfdf3cc78b563c399d0",
+            "surface_ink_margins_ltrb": [
+              1,
+              10,
+              1,
+              6
+            ],
+            "side_ink_pixels": [
+              0,
+              0
+            ]
+          },
+          "装": {
+            "width": 29,
+            "height": 48,
+            "ink_bounds": [
+              1,
+              10,
+              29,
+              42
+            ],
+            "pixels_sha256": "82fa8db3408fa777c54e346eca9cc2fe7a8168fa9a788d46129d07b2f0e1325f",
+            "surface_ink_margins_ltrb": [
+              1,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              0,
+              5
+            ]
+          },
+          "缺": {
+            "width": 29,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              29,
+              42
+            ],
+            "pixels_sha256": "9246dc99284c9643bfb5ceb21c1c2785ce7354e2de9ec3412c9525ba773aa076",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              1,
+              7
+            ]
+          }
+        },
+        "narrow": {
+          "雅": {
+            "width": 26,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              26,
+              42
+            ],
+            "pixels_sha256": "97665f09e79885e499d33d920cdaac94b9a4a2dd30889bf4626291a742fe4012",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              2,
+              10
+            ]
+          },
+          "斯": {
+            "width": 26,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              26,
+              43
+            ],
+            "pixels_sha256": "9ec2d9ae26030e5d47a4dba7028fe8c891ed5cd41918af2c76fff44687b88518",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              5
+            ],
+            "side_ink_pixels": [
+              4,
+              7
+            ]
+          },
+          "摩": {
+            "width": 26,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              26,
+              42
+            ],
+            "pixels_sha256": "83f7cf01226652c4d7e824b3b0ebafe5a9081e8450ea92182d4447f5fbf8bae0",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              1,
+              12
+            ]
+          },
+          "编": {
+            "width": 26,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              25,
+              42
+            ],
+            "pixels_sha256": "510ce2ce740f499ce315bbb3ff74aee4d90ddcb8bf55f2755c70cfbcf40df8fd",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              1,
+              6
+            ],
+            "side_ink_pixels": [
+              1,
+              0
+            ]
+          },
+          "装": {
+            "width": 26,
+            "height": 48,
+            "ink_bounds": [
+              1,
+              10,
+              26,
+              42
+            ],
+            "pixels_sha256": "c6d4a1755b7a115a07eb74aa105ff2171d31291c7dd2d77362a831ce1e3bcf98",
+            "surface_ink_margins_ltrb": [
+              1,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              0,
+              10
+            ]
+          },
+          "缺": {
+            "width": 27,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              27,
+              42
+            ],
+            "pixels_sha256": "4acc2d4e854b685346c4f8837898f1a43de5e06f1e8ac9c418135c4a69ed96c4",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              2,
+              1
+            ]
+          }
+        },
+        "extra": {
+          "雅": {
+            "width": 22,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              22,
+              42
+            ],
+            "pixels_sha256": "e11f11d6e090f22003792f96c865c7165deb992ba669bd884481268a53cc484c",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              2,
+              19
+            ]
+          },
+          "斯": {
+            "width": 22,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              22,
+              43
+            ],
+            "pixels_sha256": "3894eae43797255bc835ce9c25c42be2573a53b4fd1d686dcf97787704129b12",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              5
+            ],
+            "side_ink_pixels": [
+              5,
+              7
+            ]
+          },
+          "摩": {
+            "width": 22,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              22,
+              42
+            ],
+            "pixels_sha256": "3ba94d6db0ca95835fdf73c54df87b832fe3982ee1edbd49e05eca6c3f1e19e3",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              2,
+              12
+            ]
+          },
+          "编": {
+            "width": 22,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              22,
+              42
+            ],
+            "pixels_sha256": "dd77a2134737438a1688c83cbdcc7f5d90b2b91eb9a460edceba44a11c0c5375",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              3,
+              16
+            ]
+          },
+          "装": {
+            "width": 22,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              22,
+              42
+            ],
+            "pixels_sha256": "1538cb2e799342a576c3c64e457c6d0f57263470437361c0158e6f5d2291c256",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              2,
+              11
+            ]
+          },
+          "缺": {
+            "width": 23,
+            "height": 48,
+            "ink_bounds": [
+              0,
+              10,
+              23,
+              42
+            ],
+            "pixels_sha256": "999fc7b155eeeb47d6686eabf6685149ca4333c552d29ff095f3d4ddb7e618b2",
+            "surface_ink_margins_ltrb": [
+              0,
+              10,
+              0,
+              6
+            ],
+            "side_ink_pixels": [
+              6,
+              1
+            ]
+          }
+        },
+        "smiley_narrow": {
+          "雅": {
+            "width": 22,
+            "height": 40,
+            "ink_bounds": [
+              0,
+              3,
+              22,
+              36
+            ],
+            "pixels_sha256": "5508e771ee6f1e9d6e698586a8fc5b958c51ab312d5ef810d6e4940b276eb08f",
+            "surface_ink_margins_ltrb": [
+              0,
+              3,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              2,
+              3
+            ]
+          },
+          "斯": {
+            "width": 23,
+            "height": 40,
+            "ink_bounds": [
+              0,
+              4,
+              23,
+              36
+            ],
+            "pixels_sha256": "0bc4a377282cd100c876ea6d061496b4723ce38ce00d5163c2dd7b2736e87e1d",
+            "surface_ink_margins_ltrb": [
+              0,
+              4,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              2,
+              1
+            ]
+          },
+          "摩": {
+            "width": 22,
+            "height": 40,
+            "ink_bounds": [
+              0,
+              3,
+              22,
+              36
+            ],
+            "pixels_sha256": "a303370c04ef99fa290973f2716bb951142f7a2587debd432a5a63962a956457",
+            "surface_ink_margins_ltrb": [
+              0,
+              3,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              3,
+              10
+            ]
+          },
+          "编": {
+            "width": 22,
+            "height": 40,
+            "ink_bounds": [
+              1,
+              3,
+              22,
+              36
+            ],
+            "pixels_sha256": "a7f1b1e3a08350c60eece86413070defa2bbddaca1e24d8f898e0687f921d3f2",
+            "surface_ink_margins_ltrb": [
+              1,
+              3,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              0,
+              14
+            ]
+          },
+          "装": {
+            "width": 22,
+            "height": 40,
+            "ink_bounds": [
+              1,
+              3,
+              22,
+              36
+            ],
+            "pixels_sha256": "3323a22f57ef40a19396b1becf25659d0df57fcf19bd6f6cb0a411c673d3551d",
+            "surface_ink_margins_ltrb": [
+              1,
+              3,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              0,
+              4
+            ]
+          },
+          "缺": {
+            "width": 22,
+            "height": 40,
+            "ink_bounds": [
+              1,
+              3,
+              22,
+              36
+            ],
+            "pixels_sha256": "88e24fa4cb555ca05767b8a32b5ea89dccd2d3268609c64e9896b4326212a507",
+            "surface_ink_margins_ltrb": [
+              1,
+              3,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              0,
+              2
+            ]
+          }
+        },
+        "smiley_extra": {
+          "雅": {
+            "width": 19,
+            "height": 40,
+            "ink_bounds": [
+              0,
+              3,
+              18,
+              36
+            ],
+            "pixels_sha256": "610a025f728cc06888930006b84e67602f670e6a3f8bc5458cf2b381e0688261",
+            "surface_ink_margins_ltrb": [
+              0,
+              3,
+              1,
+              4
+            ],
+            "side_ink_pixels": [
+              2,
+              0
+            ]
+          },
+          "斯": {
+            "width": 19,
+            "height": 40,
+            "ink_bounds": [
+              0,
+              4,
+              19,
+              36
+            ],
+            "pixels_sha256": "e182a4121344f1ec627cf5bb9e77a7fa47dc4d6d59f966b21f78ec66ed720492",
+            "surface_ink_margins_ltrb": [
+              0,
+              4,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              2,
+              8
+            ]
+          },
+          "摩": {
+            "width": 19,
+            "height": 40,
+            "ink_bounds": [
+              0,
+              3,
+              19,
+              36
+            ],
+            "pixels_sha256": "4ee2a94ad156b56704f15c789069b50b14a7b7125726c3f3b47f03adbd2d95a3",
+            "surface_ink_margins_ltrb": [
+              0,
+              3,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              5,
+              8
+            ]
+          },
+          "编": {
+            "width": 19,
+            "height": 40,
+            "ink_bounds": [
+              1,
+              3,
+              19,
+              36
+            ],
+            "pixels_sha256": "e3627c51a66c5a7e3f2e56876f605c757c5d52c62c61bb1521851a109718ea53",
+            "surface_ink_margins_ltrb": [
+              1,
+              3,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              0,
+              10
+            ]
+          },
+          "装": {
+            "width": 19,
+            "height": 40,
+            "ink_bounds": [
+              1,
+              3,
+              19,
+              36
+            ],
+            "pixels_sha256": "0dfd7448bd6e7112ee067f7fdb47dbf0360f10df29e8bd7ea85998cb256b4f1f",
+            "surface_ink_margins_ltrb": [
+              1,
+              3,
+              0,
+              4
+            ],
+            "side_ink_pixels": [
+              0,
+              4
+            ]
+          },
+          "缺": {
+            "width": 19,
+            "height": 40,
+            "ink_bounds": [
+              0,
+              3,
+              18,
+              36
+            ],
+            "pixels_sha256": "98c5666a139036b5cc236c0b21e782cb9c42e1b7b2d0ad2e56dd3e0d61029cd6",
+            "surface_ink_margins_ltrb": [
+              0,
+              3,
+              1,
+              4
+            ],
+            "side_ink_pixels": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "align": {
+        "control": {
+          "ascent": 39,
+          "descent": -9
+        },
+        "narrow": {
+          "ascent": 39,
+          "descent": -9
+        },
+        "extra": {
+          "ascent": 39,
+          "descent": -9
+        },
+        "contextual": {
+          "ascent": 39,
+          "descent": -9
+        },
+        "smiley_context": {
+          "ascent": 33,
+          "descent": -7
+        },
+        "smiley_narrow": {
+          "ascent": 33,
+          "descent": -7
+        },
+        "smiley_extra": {
+          "ascent": 33,
+          "descent": -7
+        },
+        "upstream_condensed": {
+          "ascent": 39,
+          "descent": -9
+        },
+        "upstream_compressed": {
+          "ascent": 39,
+          "descent": -9
+        }
+      },
+      "short_sequence_pixels": [
+        "8e7169b34bf52c3d313e6ee272e29cf65196c531607c481ee62c77cba7ddd7b5",
+        "da174b8934892359bc64325280edb2ca4bcfc32c4c5e0f3e5331158e9341fa23",
+        "8e7169b34bf52c3d313e6ee272e29cf65196c531607c481ee62c77cba7ddd7b5"
+      ],
+      "png_sha256": "e6503cd85f0576d30227cc9907e81d3e547f4cb5fc7edfc1f55a57879eb964d9"
+    }
+  }
+}

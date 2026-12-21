@@ -1,6 +1,8 @@
 # 增强型汉化研究 · 名称显示
 
-**[真实中文字形切换](stage2/d1-context-report.md)**　固定 22／33 px，得意黑实验子集按连续字形数量切换两档窄字形，原七例均在模拟横向预算内。分段时规则会中断。[独立复核](stage2/d1-holdout-report.md)建议用 14／17 做下一轮对照。另测的[未来荧黑 Compressed](stage2/d1-compressed-report.md)为 2/7。未做实机验证。
+**[真实部队名称](stage2/d1-real-report.md)**　从 5,392 个可匹配的不同中文标题中分层留出 73 个。按 14／17 字形切换，得意黑在 22／33 px 的模拟预算下均容纳 68 个，9 个有余量用更宽的字形，5 个仍超宽。[未来荧黑直立原型](stage2/d1-upright-report.md)在两档均容纳 45 个。样本特别多取了长标题，不能推断全体比例。
+
+[22 px 对照](stage2/d1-upright-22.png) · [33 px 对照](stage2/d1-upright-33.png) · [最初七例](stage2/d1-context-report.md) · [阈值复核](stage2/d1-holdout-report.md) · [静态窄体](stage2/d1-compressed-report.md)
 
 **[语言隔离](stage2/d1-language-scope-report.md)**　常驻补丁会改变六种语言的部队标题。在隔离目录中，启动前仅向已确认的简中会话提供增强包，其余语言保留原字体。游戏内自动隔离和切换仍未解决。
 

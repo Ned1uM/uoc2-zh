@@ -6,7 +6,7 @@
 
 ## 阶段与交付条件
 
-[语言隔离实验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-language-scope-report.md)仅在启动前选择增强包时有条件通过。[中文上下文窄字形](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-holdout-report.md)已改善七例，存在过度压缩和分段失效风险。下表为研究分支的建议顺序，尚未排期。基础语言包遵循[版本规则](VERSION.md#版本规则)，官方更新引起的加载故障、缺文或关键误导优先处理。
+[语言隔离](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-language-scope-report.md)仅在启动前选择增强包时有条件通过。[独立标题复测](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-real-report.md)发现，按字数切换会让部分标题过窄，极长标题仍可能超宽。继续研究在固定字号下按实际字宽选档。下表为研究分支的建议顺序，尚未排期。基础语言包遵循[版本规则](VERSION.md#版本规则)，官方更新引起的加载故障、缺文或关键误导优先处理。
 
 | 建议阶段 | 玩家能感受到的变化 | 验收依据 |
 |---|---|---|

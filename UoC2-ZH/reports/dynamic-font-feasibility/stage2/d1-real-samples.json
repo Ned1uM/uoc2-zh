@@ -1,0 +1,953 @@
+{
+  "build": 25892462,
+  "localization": "v1.5.1",
+  "corpus": {
+    "units_files": 428,
+    "units_files_by_package": {
+      "base": 136,
+      "dlc1": 26,
+      "dlc10": 18,
+      "dlc2": 34,
+      "dlc3": 22,
+      "dlc4": 33,
+      "dlc5": 14,
+      "dlc6": 29,
+      "dlc7": 29,
+      "dlc8": 39,
+      "dlc9": 48
+    },
+    "input_manifest_digest_sha256": "97fc3a0b327388364aaa111429eb287f2e3c81c2e4a03b8078bdc0e9682d30bc",
+    "explicit_name_brief_occurrences": 30738,
+    "distinct_field_values": 6447,
+    "matched_distinct_field_values": 6399,
+    "excluded_field_values": {
+      "missing_installed_translation_or_units_snapshot": 26,
+      "non_unit_localization_reference": 22
+    },
+    "deduplicated_titles": 5392,
+    "deduplicated_titles_with_type_definition": 5392,
+    "length_distribution": {
+      "2": 8,
+      "3": 48,
+      "4": 144,
+      "5": 549,
+      "6": 853,
+      "7": 1177,
+      "8": 729,
+      "9": 525,
+      "10": 446,
+      "11": 324,
+      "12": 256,
+      "13": 164,
+      "14": 61,
+      "15": 49,
+      "16": 28,
+      "17": 13,
+      "18": 5,
+      "19": 5,
+      "20": 3,
+      "21": 2,
+      "22": 1,
+      "23": 2
+    },
+    "alphabet_size": 662
+  },
+  "seed": "d1-e-real-units-25892462-v1",
+  "previously_used_ids": [
+    10379,
+    10386,
+    10798,
+    10848,
+    12379,
+    12408,
+    12409,
+    13210,
+    13211,
+    14018,
+    14796
+  ],
+  "excluded_previously_used_or_number_variants": 38,
+  "eligible_unique_titles": 5354,
+  "selection": {
+    "extreme": {
+      "eligible_titles": 5354,
+      "target": 6,
+      "selected": 6
+    },
+    "length_13": {
+      "eligible_titles": 164,
+      "target": 5,
+      "selected": 5
+    },
+    "length_14": {
+      "eligible_titles": 59,
+      "target": 5,
+      "selected": 5
+    },
+    "length_15": {
+      "eligible_titles": 47,
+      "target": 5,
+      "selected": 5
+    },
+    "length_16": {
+      "eligible_titles": 27,
+      "target": 5,
+      "selected": 5
+    },
+    "length_17": {
+      "eligible_titles": 12,
+      "target": 5,
+      "selected": 5
+    },
+    "length_18": {
+      "eligible_titles": 5,
+      "target": 5,
+      "selected": 5
+    },
+    "understrength": {
+      "eligible_titles": 14,
+      "target": 6,
+      "selected": 6
+    },
+    "ascii_mix": {
+      "eligible_titles": 229,
+      "target": 6,
+      "selected": 6
+    },
+    "whitespace": {
+      "eligible_titles": 46,
+      "target": 6,
+      "selected": 6
+    },
+    "number_punctuation": {
+      "eligible_titles": 1042,
+      "target": 5,
+      "selected": 5
+    },
+    "normal": {
+      "eligible_titles": 3425,
+      "target": 8,
+      "selected": 8
+    },
+    "short": {
+      "eligible_titles": 1602,
+      "target": 6,
+      "selected": 6
+    }
+  },
+  "samples": [
+    {
+      "n": 11236,
+      "text": "党卫军第17“古兹·冯·伯利辛根”装甲掷弹兵师",
+      "category": "extreme",
+      "length": 23,
+      "same_title_ids": [
+        11236
+      ],
+      "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/units.yml",
+      "definition_source": "base/data/campaigns/france.usc/units.yml"
+    },
+    {
+      "n": 11323,
+      "text": "党卫军第18“霍斯特·维瑟尔”志愿装甲掷弹兵师",
+      "category": "extreme",
+      "length": 23,
+      "same_title_ids": [
+        11323
+      ],
+      "source": "dlc9/data/campaigns/balaton.usc/units.yml",
+      "definition_source": "dlc9/data/campaigns/balaton.usc/units.yml"
+    },
+    {
+      "n": 15405,
+      "text": "“赫尔曼·戈林”伞兵装甲掷弹兵师（部分兵力）",
+      "category": "extreme",
+      "length": 22,
+      "same_title_ids": [
+        15405
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/east_pommern/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 11612,
+      "text": "党卫军第1“阿道夫·希特勒警卫旗队”装甲师",
+      "category": "extreme",
+      "length": 21,
+      "same_title_ids": [
+        11612,
+        11613,
+        11614
+      ],
+      "source": "dlc9/data/campaigns/balaton.usc/scenarios/fruhlingserwachen/units.yml",
+      "definition_source": "dlc9/data/campaigns/balaton.usc/units.yml"
+    },
+    {
+      "n": 11171,
+      "text": "党卫军第16“党卫军全国领袖”装甲掷弹兵师",
+      "category": "extreme",
+      "length": 21,
+      "same_title_ids": [
+        11171
+      ],
+      "source": "dlc9/data/campaigns/balaton.usc/scenarios/fruhlingserwachen/units.yml",
+      "definition_source": "dlc9/data/campaigns/balaton.usc/units.yml"
+    },
+    {
+      "n": 15404,
+      "text": "“赫尔曼·戈林”伞兵装甲掷弹兵师（主力）",
+      "category": "extreme",
+      "length": 20,
+      "same_title_ids": [
+        15404
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 14082,
+      "text": "第63步兵师（山地）（1）",
+      "category": "length_13",
+      "length": 13,
+      "same_title_ids": [
+        14082
+      ],
+      "source": "dlc3/data/campaigns/moscow.usc/units.yml",
+      "definition_source": "dlc3/data/campaigns/moscow.usc/units.yml"
+    },
+    {
+      "n": 12391,
+      "text": "第298步兵师（部分兵力）",
+      "category": "length_13",
+      "length": 13,
+      "same_title_ids": [
+        12391
+      ],
+      "source": "dlc5/data/campaigns/don.usc/scenarios/star/units.yml",
+      "definition_source": "dlc5/data/campaigns/don.usc/units.yml"
+    },
+    {
+      "n": 16400,
+      "text": "党卫军“北欧”（部分兵力）",
+      "category": "length_13",
+      "length": 13,
+      "same_title_ids": [
+        16400
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/riga_memel/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 16644,
+      "text": "第705警卫营及地方警备营",
+      "category": "length_13",
+      "length": 13,
+      "same_title_ids": [
+        16644
+      ],
+      "source": "dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/units.yml",
+      "definition_source": "dlc4/data/scenarios/seydlitz.usc/units.yml"
+    },
+    {
+      "n": 16585,
+      "text": "蒂拉斯波尔筑垒地域（残部）",
+      "category": "length_13",
+      "length": 13,
+      "same_title_ids": [
+        16585
+      ],
+      "source": "dlc2/data/campaigns/barbarossa.usc/scenarios/odessa/units.yml",
+      "definition_source": "dlc2/data/campaigns/barbarossa.usc/units.yml"
+    },
+    {
+      "n": 16450,
+      "text": "党卫军“瓦隆”旅（部分兵力）",
+      "category": "length_14",
+      "length": 14,
+      "same_title_ids": [
+        16450
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 14045,
+      "text": "第62“特伦托”摩托化步兵团",
+      "category": "length_14",
+      "length": 14,
+      "same_title_ids": [
+        14045
+      ],
+      "source": "dlc7/data/campaigns/fox.usc/scenarios/cairo/units.yml",
+      "definition_source": "dlc7/data/campaigns/fox.usc/units.yml"
+    },
+    {
+      "n": 13804,
+      "text": "第558掷弹兵师（部分兵力）",
+      "category": "length_14",
+      "length": 14,
+      "same_title_ids": [
+        13804
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 12857,
+      "text": "第349掷弹兵师（部分兵力）",
+      "category": "length_14",
+      "length": 14,
+      "same_title_ids": [
+        12857
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 10641,
+      "text": "第11空军野战师（部分兵力）",
+      "category": "length_14",
+      "length": 14,
+      "same_title_ids": [
+        10641
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/balaton/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 11314,
+      "text": "第18装甲掷弹兵师（部分兵力）",
+      "category": "length_15",
+      "length": 15,
+      "same_title_ids": [
+        11314
+      ],
+      "source": "dlc8/data/campaigns/kursk.usc/units.yml",
+      "definition_source": "dlc8/data/campaigns/kursk.usc/units.yml"
+    },
+    {
+      "n": 10513,
+      "text": "第10装甲掷弹兵师（部分兵力）",
+      "category": "length_15",
+      "length": 15,
+      "same_title_ids": [
+        10513
+      ],
+      "source": "dlc8/data/campaigns/kursk.usc/scenarios/dnieper/units.yml",
+      "definition_source": "dlc8/data/campaigns/kursk.usc/units.yml"
+    },
+    {
+      "n": 13523,
+      "text": "南斯拉夫人民解放军第48步兵师",
+      "category": "length_15",
+      "length": 15,
+      "same_title_ids": [
+        13523
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/balaton/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 14686,
+      "text": "内务人民委员部第8摩托化步兵师",
+      "category": "length_15",
+      "length": 15,
+      "same_title_ids": [
+        14686
+      ],
+      "source": "dlc3/data/campaigns/moscow.usc/scenarios/kursk_orel_offensive/units.yml",
+      "definition_source": "dlc3/data/campaigns/moscow.usc/units.yml"
+    },
+    {
+      "n": 10645,
+      "text": "南斯拉夫人民解放军第11步兵师",
+      "category": "length_15",
+      "length": 15,
+      "same_title_ids": [
+        10645,
+        10667
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/budapest/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 11928,
+      "text": "内务人民委员部第22摩托化步兵师",
+      "category": "length_16",
+      "length": 16,
+      "same_title_ids": [
+        11928
+      ],
+      "source": "dlc2/data/campaigns/barbarossa.usc/scenarios/hgn/units.yml",
+      "definition_source": "dlc2/data/campaigns/barbarossa.usc/units.yml"
+    },
+    {
+      "n": 16166,
+      "text": "“统帅堂”装甲掷弹兵师（战斗群）",
+      "category": "length_16",
+      "length": 16,
+      "same_title_ids": [
+        16166
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/budapest/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 11737,
+      "text": "党卫军第20“爱沙尼亚”掷弹兵师",
+      "category": "length_16",
+      "length": 16,
+      "same_title_ids": [
+        11737
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 11410,
+      "text": "党卫军第1装甲师“桑迪格”战斗群",
+      "category": "length_16",
+      "length": 16,
+      "same_title_ids": [
+        11410
+      ],
+      "source": "dlc10/data/campaigns/ardennes.usc/scenarios/losheim_gap/units.yml",
+      "definition_source": "dlc10/data/campaigns/ardennes.usc/units.yml"
+    },
+    {
+      "n": 14115,
+      "text": "第66“的里亚斯特”摩托化步兵团",
+      "category": "length_16",
+      "length": 16,
+      "same_title_ids": [
+        14115
+      ],
+      "source": "dlc7/data/campaigns/fox.usc/scenarios/aida/units.yml",
+      "definition_source": "dlc7/data/campaigns/fox.usc/units.yml"
+    },
+    {
+      "n": 10933,
+      "text": "梅塔克萨斯防线（14、15、16）",
+      "category": "length_17",
+      "length": 17,
+      "same_title_ids": [
+        10933
+      ],
+      "source": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/marita/units.yml",
+      "definition_source": "dlc1/data/campaigns/blitzkrieg.usc/units.yml"
+    },
+    {
+      "n": 14699,
+      "text": "党卫军第8“弗洛里安·盖尔”骑兵师",
+      "category": "length_17",
+      "length": 17,
+      "same_title_ids": [
+        14699
+      ],
+      "source": "dlc9/data/campaigns/balaton.usc/scenarios/ploiesti/units.yml",
+      "definition_source": "dlc9/data/campaigns/balaton.usc/units.yml"
+    },
+    {
+      "n": 11402,
+      "text": "意大利第1大西洋海军步兵师（残部）",
+      "category": "length_17",
+      "length": 17,
+      "same_title_ids": [
+        11402
+      ],
+      "source": "dlc10/data/campaigns/ardennes.usc/scenarios/bordeaux/units.yml",
+      "definition_source": "dlc10/data/campaigns/ardennes.usc/units.yml"
+    },
+    {
+      "n": 12927,
+      "text": "党卫军第35警察掷弹兵师（战斗群）",
+      "category": "length_17",
+      "length": 17,
+      "same_title_ids": [
+        12927
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/berlin/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 12354,
+      "text": "内务人民委员部第290步兵团（1）",
+      "category": "length_17",
+      "length": 17,
+      "same_title_ids": [
+        12354
+      ],
+      "source": "dlc8/data/campaigns/kursk.usc/units.yml",
+      "definition_source": "dlc8/data/campaigns/kursk.usc/units.yml"
+    },
+    {
+      "n": 10659,
+      "text": "党卫军第11“北欧”志愿装甲掷弹兵师",
+      "category": "length_18",
+      "length": 18,
+      "same_title_ids": [
+        10659,
+        10660
+      ],
+      "source": "dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/units.yml",
+      "definition_source": "dlc10/data/campaigns/ardennes.usc/units.yml"
+    },
+    {
+      "n": 16162,
+      "text": "“勃兰登堡”装甲掷弹兵师（部分兵力）",
+      "category": "length_18",
+      "length": 18,
+      "same_title_ids": [
+        16162
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/into_yugoslavia/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 11609,
+      "text": "第1党卫军“阿道夫·希特勒警卫旗队”",
+      "category": "length_18",
+      "length": 18,
+      "same_title_ids": [
+        11609
+      ],
+      "source": "dlc8/data/campaigns/zitadelle.usc/scenarios/apennine_blitz/units.yml",
+      "definition_source": "dlc8/data/campaigns/zitadelle.usc/units.yml"
+    },
+    {
+      "n": 15092,
+      "text": "罗马尼亚“图多尔·弗拉迪米雷斯库”师",
+      "category": "length_18",
+      "length": 18,
+      "same_title_ids": [
+        15092
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/budapest/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 16413,
+      "text": "党卫军第31志愿掷弹兵师（部分兵力）",
+      "category": "length_18",
+      "length": 18,
+      "same_title_ids": [
+        16413
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/budapest/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 12307,
+      "text": "第286警备师（缺编）",
+      "category": "understrength",
+      "length": 11,
+      "same_title_ids": [
+        12307
+      ],
+      "source": "dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/units.yml",
+      "definition_source": "dlc4/data/scenarios/seydlitz.usc/units.yml"
+    },
+    {
+      "n": 14881,
+      "text": "美军第9步兵师（缺编）",
+      "category": "understrength",
+      "length": 11,
+      "same_title_ids": [
+        14881
+      ],
+      "source": "base/data/scenarios/kasserine_axis.usc/units.yml",
+      "definition_source": "base/data/scenarios/kasserine_axis.usc/units.yml"
+    },
+    {
+      "n": 11156,
+      "text": "第16装甲师（缺编）",
+      "category": "understrength",
+      "length": 10,
+      "same_title_ids": [
+        11156
+      ],
+      "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/wintergewitter_small/units.yml",
+      "definition_source": "dlc4/data/campaigns/stalingrad.usc/units.yml"
+    },
+    {
+      "n": 15201,
+      "text": "罗马尼亚第20师（缺编）",
+      "category": "understrength",
+      "length": 12,
+      "same_title_ids": [
+        15201
+      ],
+      "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/wintergewitter_small/units.yml",
+      "definition_source": "dlc4/data/campaigns/stalingrad.usc/units.yml"
+    },
+    {
+      "n": 16205,
+      "text": "第125装甲掷弹兵团（缺编）",
+      "category": "understrength",
+      "length": 14,
+      "same_title_ids": [
+        16205
+      ],
+      "source": "dlc7/data/campaigns/fox.usc/scenarios/alam_el_halfa/units.yml",
+      "definition_source": "dlc7/data/campaigns/fox.usc/units.yml"
+    },
+    {
+      "n": 10967,
+      "text": "第150步兵旅（缺编）",
+      "category": "understrength",
+      "length": 11,
+      "same_title_ids": [
+        10967
+      ],
+      "source": "dlc7/data/campaigns/fox.usc/scenarios/cicero/units.yml",
+      "definition_source": "dlc7/data/campaigns/fox.usc/units.yml"
+    },
+    {
+      "n": 16085,
+      "text": "PD 威特防区",
+      "category": "ascii_mix",
+      "length": 7,
+      "same_title_ids": [
+        16085
+      ],
+      "source": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/feint_to_antwerp/units.yml",
+      "definition_source": "dlc1/data/campaigns/blitzkrieg.usc/units.yml"
+    },
+    {
+      "n": 16227,
+      "text": "英国皇家空军地勤人员II",
+      "category": "ascii_mix",
+      "length": 12,
+      "same_title_ids": [
+        16227
+      ],
+      "source": "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+      "definition_source": "dlc7/data/campaigns/fox.usc/units.yml"
+    },
+    {
+      "n": 15962,
+      "text": "第1战斗群（Kom.）",
+      "category": "ascii_mix",
+      "length": 11,
+      "same_title_ids": [
+        15962
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/carpathian_campaign/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 13294,
+      "text": "第3装甲师R战斗群",
+      "category": "ascii_mix",
+      "length": 9,
+      "same_title_ids": [
+        13294
+      ],
+      "source": "dlc10/data/campaigns/ardennes.usc/scenarios/bastogne/units.yml",
+      "definition_source": "dlc10/data/campaigns/ardennes.usc/units.yml"
+    },
+    {
+      "n": 15598,
+      "text": "第1“HG”掷弹兵团",
+      "category": "ascii_mix",
+      "length": 10,
+      "same_title_ids": [
+        15598,
+        15599
+      ],
+      "source": "dlc6/data/campaigns/desert.usc/scenarios/catalyst/units.yml",
+      "definition_source": "dlc6/data/campaigns/desert.usc/units.yml"
+    },
+    {
+      "n": 14361,
+      "text": "第75步兵师 a",
+      "category": "ascii_mix",
+      "length": 8,
+      "same_title_ids": [
+        14361
+      ],
+      "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+      "definition_source": "dlc4/data/campaigns/stalingrad.usc/units.yml"
+    },
+    {
+      "n": 11194,
+      "text": "第173步兵师 a",
+      "category": "whitespace",
+      "length": 9,
+      "same_title_ids": [
+        11194
+      ],
+      "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+      "definition_source": "dlc4/data/campaigns/stalingrad.usc/units.yml"
+    },
+    {
+      "n": 14578,
+      "text": "第83步兵师 a",
+      "category": "whitespace",
+      "length": 8,
+      "same_title_ids": [
+        14578
+      ],
+      "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+      "definition_source": "dlc4/data/campaigns/stalingrad.usc/units.yml"
+    },
+    {
+      "n": 12080,
+      "text": "第24步兵师 a",
+      "category": "whitespace",
+      "length": 8,
+      "same_title_ids": [
+        12080
+      ],
+      "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+      "definition_source": "dlc4/data/campaigns/stalingrad.usc/units.yml"
+    },
+    {
+      "n": 12238,
+      "text": "第273步兵师 a",
+      "category": "whitespace",
+      "length": 9,
+      "same_title_ids": [
+        12238
+      ],
+      "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+      "definition_source": "dlc4/data/campaigns/stalingrad.usc/units.yml"
+    },
+    {
+      "n": 11651,
+      "text": "1-3. 独立防御部队",
+      "category": "whitespace",
+      "length": 11,
+      "same_title_ids": [
+        11651
+      ],
+      "source": "dlc2/data/campaigns/barbarossa.usc/scenarios/jatkosota/units.yml",
+      "definition_source": "dlc2/data/campaigns/barbarossa.usc/units.yml"
+    },
+    {
+      "n": 12575,
+      "text": "2/1 阿登猎兵部队",
+      "category": "whitespace",
+      "length": 10,
+      "same_title_ids": [
+        12575
+      ],
+      "source": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/flanders_cauldron/units.yml",
+      "definition_source": "dlc1/data/campaigns/blitzkrieg.usc/units.yml"
+    },
+    {
+      "n": 16710,
+      "text": "第30军（残部）",
+      "category": "number_punctuation",
+      "length": 8,
+      "same_title_ids": [
+        16710
+      ],
+      "source": "base/data/campaigns/west.usc/scenarios/tunis/units.yml",
+      "definition_source": "base/data/campaigns/france.usc/units.yml"
+    },
+    {
+      "n": 11596,
+      "text": "第1装甲师（主力）",
+      "category": "number_punctuation",
+      "length": 9,
+      "same_title_ids": [
+        11596
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 14539,
+      "text": "第81步兵师（战斗群）",
+      "category": "number_punctuation",
+      "length": 11,
+      "same_title_ids": [
+        14539
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 11515,
+      "text": "第1山地师（部分兵力）",
+      "category": "number_punctuation",
+      "length": 11,
+      "same_title_ids": [
+        11515
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/into_yugoslavia/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 14491,
+      "text": "第7装甲师（部分兵力）",
+      "category": "number_punctuation",
+      "length": 11,
+      "same_title_ids": [
+        14491,
+        14492
+      ],
+      "source": "dlc5/data/campaigns/don.usc/scenarios/gallop/units.yml",
+      "definition_source": "dlc5/data/campaigns/don.usc/units.yml"
+    },
+    {
+      "n": 11883,
+      "text": "第221警备师",
+      "category": "normal",
+      "length": 7,
+      "same_title_ids": [
+        11883,
+        11884
+      ],
+      "source": "dlc2/data/campaigns/barbarossa.usc/scenarios/hgm/units.yml",
+      "definition_source": "dlc2/data/campaigns/barbarossa.usc/units.yml"
+    },
+    {
+      "n": 10862,
+      "text": "第138步兵师",
+      "category": "normal",
+      "length": 7,
+      "same_title_ids": [
+        10862
+      ],
+      "source": "dlc4/data/campaigns/stalingrad.usc/scenarios/astrakhan/units.yml",
+      "definition_source": "dlc4/data/campaigns/stalingrad.usc/units.yml"
+    },
+    {
+      "n": 12070,
+      "text": "第24摩洛哥部队",
+      "category": "normal",
+      "length": 8,
+      "same_title_ids": [
+        12070
+      ],
+      "source": "dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml",
+      "definition_source": "dlc7/data/campaigns/fox.usc/units.yml"
+    },
+    {
+      "n": 12398,
+      "text": "英国第29装甲旅",
+      "category": "normal",
+      "length": 8,
+      "same_title_ids": [
+        12398
+      ],
+      "source": "dlc10/data/campaigns/ardennes.usc/units.yml",
+      "definition_source": "dlc10/data/campaigns/ardennes.usc/units.yml"
+    },
+    {
+      "n": 14254,
+      "text": "美军第6步兵师",
+      "category": "normal",
+      "length": 7,
+      "same_title_ids": [
+        14254
+      ],
+      "source": "base/data/campaigns/tutorial.usc/scenarios/tutorial_93/units.yml",
+      "definition_source": "base/data/campaigns/tutorial.usc/units.yml"
+    },
+    {
+      "n": 15033,
+      "text": "保加利亚装甲旅",
+      "category": "normal",
+      "length": 7,
+      "same_title_ids": [
+        15033
+      ],
+      "source": "dlc9/data/campaigns/balaton.usc/scenarios/wacht_am_donau/units.yml",
+      "definition_source": "dlc9/data/campaigns/balaton.usc/units.yml"
+    },
+    {
+      "n": 15140,
+      "text": "第300特遣师",
+      "category": "normal",
+      "length": 7,
+      "same_title_ids": [
+        15140
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 10762,
+      "text": "匈牙利第12师",
+      "category": "normal",
+      "length": 7,
+      "same_title_ids": [
+        10762
+      ],
+      "source": "dlc9/data/campaigns/berlin.usc/units.yml",
+      "definition_source": "dlc9/data/campaigns/berlin.usc/units.yml"
+    },
+    {
+      "n": 15581,
+      "text": "伯克曼集群",
+      "category": "short",
+      "length": 5,
+      "same_title_ids": [
+        15581
+      ],
+      "source": "dlc5/data/campaigns/don.usc/scenarios/star/units.yml",
+      "definition_source": "dlc5/data/campaigns/don.usc/units.yml"
+    },
+    {
+      "n": 13182,
+      "text": "第3龙骑兵团",
+      "category": "short",
+      "length": 6,
+      "same_title_ids": [
+        13182
+      ],
+      "source": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/trondheim/units.yml",
+      "definition_source": "dlc1/data/campaigns/blitzkrieg.usc/units.yml"
+    },
+    {
+      "n": 15912,
+      "text": "里贾纳战斗群",
+      "category": "short",
+      "length": 6,
+      "same_title_ids": [
+        15912
+      ],
+      "source": "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+      "definition_source": "dlc1/data/campaigns/blitzkrieg.usc/units.yml"
+    },
+    {
+      "n": 14576,
+      "text": "第83步兵军",
+      "category": "short",
+      "length": 6,
+      "same_title_ids": [
+        14576,
+        14579
+      ],
+      "source": "dlc8/data/campaigns/kursk.usc/scenarios/smolensk1943/units.yml",
+      "definition_source": "dlc8/data/campaigns/kursk.usc/units.yml"
+    },
+    {
+      "n": 13140,
+      "text": "第39团",
+      "category": "short",
+      "length": 4,
+      "same_title_ids": [
+        13140
+      ],
+      "source": "dlc10/data/campaigns/ardennes.usc/scenarios/losheim_gap/units.yml",
+      "definition_source": "dlc10/data/campaigns/ardennes.usc/units.yml"
+    },
+    {
+      "n": 14308,
+      "text": "第71步兵师",
+      "category": "short",
+      "length": 6,
+      "same_title_ids": [
+        14308,
+        14310,
+        14317
+      ],
+      "source": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_braun/units.yml",
+      "definition_source": "dlc1/data/campaigns/blitzkrieg.usc/units.yml"
+    }
+  ]
+}
