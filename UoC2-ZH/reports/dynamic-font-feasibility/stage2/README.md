@@ -4,6 +4,8 @@
 
 ## 标题字体实验
 
+[同名部队跨兵种的间距复核](d1-profiles-report.md) · [标题与类型名册](d1-roster-report.md) · [标点紧排](d1-spacing-report.md)
+
 [固定窗口标题位置](d1-position-report.md) · [等比缩小](d1-optical-report.md) · [逐像素避让](d1-clearance-report.md) · [负左边距](d1-bearing-report.md)
 
 [窗口布局](d1-layout-report.md) · [共用窗口加宽的副作用](d1-shared-report.md)

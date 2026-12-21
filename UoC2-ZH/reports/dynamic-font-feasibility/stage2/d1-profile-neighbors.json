@@ -1,0 +1,31 @@
+{
+  "live": false,
+  "selection_sha256": "52b3545bc30eada1025b5239565adbcf0a42c2ee71e5a3831fb45c1941bde4ba",
+  "tight_titles": 289,
+  "sizes": {
+    "22": {
+      "neighbors": 1019,
+      "shared": 4,
+      "substantial": 1,
+      "crossing_8x": 0,
+      "inspect": [
+        {
+          "n": 13257,
+          "tier": "extra18tight",
+          "crossing_pixels": 0,
+          "at": 6,
+          "pair": "T”",
+          "alpha_overlap": 2,
+          "substantial_overlap": 1
+        }
+      ]
+    },
+    "33": {
+      "neighbors": 1019,
+      "shared": 4,
+      "substantial": 0,
+      "crossing_8x": 0,
+      "inspect": []
+    }
+  }
+}

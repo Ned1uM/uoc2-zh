@@ -1,6 +1,8 @@
 # 增强型汉化研究 · 名称显示
 
-**[固定窗口内的标题避让实验](stage2/d1-position-report.md)**　纳入人物、上边和副标题的像素间距，得意黑原型在七个静态配对中有六个满足两档缩放。10798 仍会碰到人物。直立原型通过一例。此结果只说明离线几何关系，可读性、同名异兵种和其他缩放仍需核查。
+**[同名部队跨兵种的标题间距](stage2/d1-profiles-report.md)**　得意黑原型在 100% 和 150% 下有 5,266/5,392 个标题满足所有已知配对的间距要求。原七例中的 10798 经标点紧排达标，10379 换用另一兵种图仍未达标。离线几何检查尚不能确认实机可读性。
+
+[标题与兵种名册](stage2/d1-roster-report.md) · [标点紧排和原尺寸图](stage2/d1-spacing-report.md) · [此前七例的位置实验](stage2/d1-position-report.md)
 
 [人物相交数据](stage2/d1-clearance-report.md) · [等比缩小与原像素对比](stage2/d1-optical-report.md) · [补空格引起的选档变化](stage2/d1-bearing-report.md) · [窗口尺寸](stage2/d1-layout-report.md) · [共用窗口加宽的副作用](stage2/d1-shared-report.md)
 
