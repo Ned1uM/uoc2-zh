@@ -1,0 +1,757 @@
+{
+  "build": 25892462,
+  "language": "chi",
+  "live_game": false,
+  "source": "https://github.com/welai/glow-sans/releases/download/v0.93/",
+  "coverage_sample": "0123456789“”人兵化半师年托摩斯步法洲特甲的第编缺装西里雅青非马（）",
+  "fonts": {
+    "base": {
+      "name": "Noto Serif CJK SC Bold",
+      "version": "Version 1.001;PS 1.001;hotconv 16.6.54;makeotf.lib2.5.65590",
+      "has_cff": true,
+      "outline_signature": "OTTO",
+      "covered": 39,
+      "missing": "",
+      "requested": "NotoSerifCJKsc-Bold.otf",
+      "opened_path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+      "opened_sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+      "source_and_alias_raster_equal_at_both_sizes": true
+    },
+    "condensed": {
+      "name": "Glow Sans SC Condensed Bold",
+      "version": "Version 0.93",
+      "has_cff": true,
+      "outline_signature": "OTTO",
+      "covered": 39,
+      "missing": "",
+      "archive": "GlowSansSC-Condensed-v0.93.zip",
+      "member": "GlowSansSC-Condensed-Bold.otf",
+      "width": "Condensed",
+      "official_zip_md5": "3e4175253e324d11596a8a66beb1a5af",
+      "zip_sha256": "9eb59505b8b6a863f8b61b9941fd2ac4b748e501d5c272987c3408052b0765aa",
+      "font_sha256": "bf629288eac53fc31ff0be445e8dab7844a2a6982dcdeecd3db1cfa358b532d7",
+      "otf_only_lookup_miss": true,
+      "requested": "D1GlowSCCondensed-Bold.ttf",
+      "opened_path": "mods/D1GlowSCCondensed/assets/fonts/D1GlowSCCondensed-Bold.ttf",
+      "opened_sha256": "bf629288eac53fc31ff0be445e8dab7844a2a6982dcdeecd3db1cfa358b532d7",
+      "source_and_alias_raster_equal_at_both_sizes": true
+    },
+    "compressed": {
+      "name": "Glow Sans SC Compressed Bold",
+      "version": "Version 0.93",
+      "has_cff": true,
+      "outline_signature": "OTTO",
+      "covered": 39,
+      "missing": "",
+      "archive": "GlowSansSC-Compressed-v0.93.zip",
+      "member": "GlowSansSC-Compressed-Bold.otf",
+      "width": "Compressed",
+      "official_zip_md5": "da1bf2ab932eed8fb387da22e1374467",
+      "zip_sha256": "fe0fa382c8f5be8c1632cbc5837f7da3730b18b4dba12d351812d07d6d6bb56f",
+      "font_sha256": "8e9c8145a17723954741e4b6a3b4c5a1d70a1c66ac4169719c723d5bb20ad2a0",
+      "otf_only_lookup_miss": true,
+      "requested": "D1GlowSCCompressed-Bold.ttf",
+      "opened_path": "mods/D1GlowSCCompressed/assets/fonts/D1GlowSCCompressed-Bold.ttf",
+      "opened_sha256": "8e9c8145a17723954741e4b6a3b4c5a1d70a1c66ac4169719c723d5bb20ad2a0",
+      "source_and_alias_raster_equal_at_both_sizes": true
+    }
+  },
+  "simulated_viewport": {
+    "100": {
+      "physical_size_px": 22,
+      "width_budget_px": 232,
+      "vertical_bounds_px": [
+        10,
+        42
+      ],
+      "png_sha256": "b3b11e5e3fdc6915340d7d666ed17867c1a6f460117ccbf5f768abea4fb0035e"
+    },
+    "150": {
+      "physical_size_px": 33,
+      "width_budget_px": 349,
+      "vertical_bounds_px": [
+        16,
+        64
+      ],
+      "png_sha256": "d548ca38b47889699a1095f23bf1f897b4a06fdfcfbcf40e1ab9eb22171d269c"
+    }
+  },
+  "samples": {
+    "100": {
+      "13211": {
+        "text": "第3步兵师（摩托化）（缺编）",
+        "base": {
+          "w": 298,
+          "h": 32,
+          "y": 10,
+          "width_margin": -66,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            7,
+            284,
+            29
+          ],
+          "ink_past_simulated_left_px": 66,
+          "pixels_sha256": "7d7ca67e62634191d187766e3c952e0479d66cc3bfa3876212d2340222a8a70e"
+        },
+        "condensed": {
+          "w": 268,
+          "h": 32,
+          "y": 10,
+          "width_margin": -36,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            7,
+            256,
+            29
+          ],
+          "ink_past_simulated_left_px": 35,
+          "pixels_sha256": "fdbbb5ad03cb76bec19eefa06dee809b3163eebba4d5b798050fb8df17827980"
+        },
+        "compressed": {
+          "w": 238,
+          "h": 32,
+          "y": 10,
+          "width_margin": -6,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            7,
+            229,
+            29
+          ],
+          "ink_past_simulated_left_px": 6,
+          "pixels_sha256": "6e3a2c6f8c80147a4c647f8a0221dbec3362e466c66428cba41ffdb24cc2790f"
+        }
+      },
+      "12409": {
+        "text": "第29步兵师（摩托化）（缺编）",
+        "base": {
+          "w": 311,
+          "h": 32,
+          "y": 10,
+          "width_margin": -79,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            7,
+            297,
+            29
+          ],
+          "ink_past_simulated_left_px": 79,
+          "pixels_sha256": "303bc23e540bdbcce746498ac4a3897d73d691a92cca0771c11978e9556e4541"
+        },
+        "condensed": {
+          "w": 280,
+          "h": 32,
+          "y": 10,
+          "width_margin": -48,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            7,
+            268,
+            29
+          ],
+          "ink_past_simulated_left_px": 47,
+          "pixels_sha256": "c37365a5b434880b0ccc407f5f2d3414a88cf58830853b718df7c342e5e14372"
+        },
+        "compressed": {
+          "w": 249,
+          "h": 32,
+          "y": 10,
+          "width_margin": -17,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            7,
+            240,
+            29
+          ],
+          "ink_past_simulated_left_px": 17,
+          "pixels_sha256": "333d312e6678e76791e70308c45730dd5b1a64a6030e11511b114e93bc21e65c"
+        }
+      },
+      "14018": {
+        "text": "第60步兵师（摩托化）（缺编）",
+        "base": {
+          "w": 311,
+          "h": 32,
+          "y": 10,
+          "width_margin": -79,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            7,
+            297,
+            29
+          ],
+          "ink_past_simulated_left_px": 79,
+          "pixels_sha256": "97d8c0b8e4fb5889133824f767a3965faed93156a2e3de32273f7b05b90f291b"
+        },
+        "condensed": {
+          "w": 282,
+          "h": 32,
+          "y": 10,
+          "width_margin": -50,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            7,
+            270,
+            29
+          ],
+          "ink_past_simulated_left_px": 49,
+          "pixels_sha256": "4ee6dd783429decd1ac5c41e22eb9ae6238d523c49e1fdfb6fb7d9a9ea0f7888"
+        },
+        "compressed": {
+          "w": 252,
+          "h": 32,
+          "y": 10,
+          "width_margin": -20,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            7,
+            242,
+            29
+          ],
+          "ink_past_simulated_left_px": 20,
+          "pixels_sha256": "85ac40421af13e33e6cc97e6e5ce6b388770c19d14ed83941b88941b40050115"
+        }
+      },
+      "10798": {
+        "text": "第131“半人马”装甲师（缺编）",
+        "base": {
+          "w": 324,
+          "h": 32,
+          "y": 10,
+          "width_margin": -92,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            7,
+            310,
+            29
+          ],
+          "ink_past_simulated_left_px": 92,
+          "pixels_sha256": "d4fd76675f1632b2369b8b255f12fd69204dba3775911eaae563dc44f13d9bc5"
+        },
+        "condensed": {
+          "w": 287,
+          "h": 32,
+          "y": 10,
+          "width_margin": -55,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            7,
+            275,
+            29
+          ],
+          "ink_past_simulated_left_px": 54,
+          "pixels_sha256": "9deec19013516833ca7f57e0d9f9c44dc131fa98144aef917fd93ac32aec768c"
+        },
+        "compressed": {
+          "w": 256,
+          "h": 32,
+          "y": 10,
+          "width_margin": -24,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            7,
+            246,
+            29
+          ],
+          "ink_past_simulated_left_px": 24,
+          "pixels_sha256": "39614d1970532c07331d0e677309f56542b8db176c2f189a767492bd96cb1a43"
+        }
+      },
+      "10379": {
+        "text": "第101“的里雅斯特”摩托化步兵师",
+        "base": {
+          "w": 346,
+          "h": 32,
+          "y": 10,
+          "width_margin": -114,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            7,
+            346,
+            29
+          ],
+          "ink_past_simulated_left_px": 114,
+          "pixels_sha256": "7987ef6edfec4e8725721e6a2e333d271e6257ce0b7d77708880352741867274"
+        },
+        "condensed": {
+          "w": 309,
+          "h": 32,
+          "y": 10,
+          "width_margin": -77,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            7,
+            308,
+            29
+          ],
+          "ink_past_simulated_left_px": 76,
+          "pixels_sha256": "6a3dfe515a97c0b6c0807a6ac8e17e413039b73767f74a149d230c59c5ab51e4"
+        },
+        "compressed": {
+          "w": 275,
+          "h": 32,
+          "y": 10,
+          "width_margin": -43,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            7,
+            275,
+            29
+          ],
+          "ink_past_simulated_left_px": 43,
+          "pixels_sha256": "3d128bc60c981f34ccad4577f6bfedcf680d427eb3d0def60b8a80be8418a7dc"
+        }
+      },
+      "10848": {
+        "text": "第136“法西斯青年”装甲师",
+        "base": {
+          "w": 280,
+          "h": 32,
+          "y": 10,
+          "width_margin": -48,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            6,
+            280,
+            29
+          ],
+          "ink_past_simulated_left_px": 48,
+          "pixels_sha256": "653a0c06af71018d2b3af3ce270a9ff357ebfabc065af22d355af6ebaecb5811"
+        },
+        "condensed": {
+          "w": 250,
+          "h": 32,
+          "y": 10,
+          "width_margin": -18,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            7,
+            249,
+            29
+          ],
+          "ink_past_simulated_left_px": 17,
+          "pixels_sha256": "485afef7c6b872d76840482e5b2523275b296d521d1043bd9cee807b758e706f"
+        },
+        "compressed": {
+          "w": 223,
+          "h": 32,
+          "y": 10,
+          "width_margin": 9,
+          "fits_simulation": true,
+          "ink_bbox": [
+            0,
+            7,
+            223,
+            29
+          ],
+          "ink_past_simulated_left_px": 0,
+          "pixels_sha256": "00d795f4dfe7f06e3331cd9db845972fe225bdbbc76222e573fc59811c524396"
+        }
+      },
+      "14796": {
+        "text": "第999非洲师（缺编）",
+        "base": {
+          "w": 214,
+          "h": 32,
+          "y": 10,
+          "width_margin": 18,
+          "fits_simulation": true,
+          "ink_bbox": [
+            0,
+            7,
+            200,
+            29
+          ],
+          "ink_past_simulated_left_px": 0,
+          "pixels_sha256": "3a35af91eb777a8a42b0ee323af9da21ebb1da0c38f2230745e24e17ec8ea65b"
+        },
+        "condensed": {
+          "w": 194,
+          "h": 32,
+          "y": 10,
+          "width_margin": 38,
+          "fits_simulation": true,
+          "ink_bbox": [
+            1,
+            7,
+            182,
+            29
+          ],
+          "ink_past_simulated_left_px": 0,
+          "pixels_sha256": "3ea9c53cfe0ff8b0f89334344b4adae93150a89aaf701f7b18eedefca25a92a8"
+        },
+        "compressed": {
+          "w": 174,
+          "h": 32,
+          "y": 10,
+          "width_margin": 58,
+          "fits_simulation": true,
+          "ink_bbox": [
+            0,
+            7,
+            164,
+            29
+          ],
+          "ink_past_simulated_left_px": 0,
+          "pixels_sha256": "7c31b2c6e946a984a6fe1b3a7dc3a882459c098ae4ca0895185147e28dbf9366"
+        }
+      }
+    },
+    "150": {
+      "13211": {
+        "text": "第3步兵师（摩托化）（缺编）",
+        "base": {
+          "w": 448,
+          "h": 48,
+          "y": 16,
+          "width_margin": -99,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            9,
+            427,
+            42
+          ],
+          "ink_past_simulated_left_px": 99,
+          "pixels_sha256": "d6cd9004149b963bc79059ec852185e975198282b1390ab4e0196bd142170130"
+        },
+        "condensed": {
+          "w": 402,
+          "h": 48,
+          "y": 16,
+          "width_margin": -53,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            385,
+            43
+          ],
+          "ink_past_simulated_left_px": 52,
+          "pixels_sha256": "a9490f51e60ab543fed032b366bf88136a9bf5bb0d18c6efcce085a111a47330"
+        },
+        "compressed": {
+          "w": 358,
+          "h": 48,
+          "y": 16,
+          "width_margin": -9,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            344,
+            43
+          ],
+          "ink_past_simulated_left_px": 8,
+          "pixels_sha256": "c9d772ba40329621e418c311e44ac51ad18c22c7302a622d962d0d54834879ab"
+        }
+      },
+      "12409": {
+        "text": "第29步兵师（摩托化）（缺编）",
+        "base": {
+          "w": 467,
+          "h": 48,
+          "y": 16,
+          "width_margin": -118,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            9,
+            446,
+            42
+          ],
+          "ink_past_simulated_left_px": 118,
+          "pixels_sha256": "53896fffb70e6b9bda6700893f47c8832dbd1b4448c10bd78e3e15f89f60db8b"
+        },
+        "condensed": {
+          "w": 420,
+          "h": 48,
+          "y": 16,
+          "width_margin": -71,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            402,
+            43
+          ],
+          "ink_past_simulated_left_px": 70,
+          "pixels_sha256": "6050ce2e0e8227edf9d6352839e67342a50473171ecbb7a6abb2e33918ea9fd0"
+        },
+        "compressed": {
+          "w": 374,
+          "h": 48,
+          "y": 16,
+          "width_margin": -25,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            360,
+            43
+          ],
+          "ink_past_simulated_left_px": 24,
+          "pixels_sha256": "3bfc476e3a66006ae357dec167c7ec612ea4978c38ef91859c8e3f649b3f5514"
+        }
+      },
+      "14018": {
+        "text": "第60步兵师（摩托化）（缺编）",
+        "base": {
+          "w": 467,
+          "h": 48,
+          "y": 16,
+          "width_margin": -118,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            9,
+            446,
+            42
+          ],
+          "ink_past_simulated_left_px": 118,
+          "pixels_sha256": "d9c8022282549a887568fd2ca86149323e8ce8d13cedc5f766e2b2a9a2c8190f"
+        },
+        "condensed": {
+          "w": 423,
+          "h": 48,
+          "y": 16,
+          "width_margin": -74,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            406,
+            43
+          ],
+          "ink_past_simulated_left_px": 73,
+          "pixels_sha256": "bab0edfbb91626ea4306406be01a69b3dd31a18b805d55233392351bfd57aba6"
+        },
+        "compressed": {
+          "w": 378,
+          "h": 48,
+          "y": 16,
+          "width_margin": -29,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            363,
+            43
+          ],
+          "ink_past_simulated_left_px": 28,
+          "pixels_sha256": "64b2e985e8ffe093b73fc517f6e262f62bb3b5c912564e8be06b6d6adb8c642c"
+        }
+      },
+      "10798": {
+        "text": "第131“半人马”装甲师（缺编）",
+        "base": {
+          "w": 486,
+          "h": 48,
+          "y": 16,
+          "width_margin": -137,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            9,
+            465,
+            42
+          ],
+          "ink_past_simulated_left_px": 137,
+          "pixels_sha256": "42a013cf0b6e85f3a3869e3ec7291e439f0c343a9705419eae486b70dee3f728"
+        },
+        "condensed": {
+          "w": 431,
+          "h": 48,
+          "y": 16,
+          "width_margin": -82,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            413,
+            43
+          ],
+          "ink_past_simulated_left_px": 81,
+          "pixels_sha256": "0a1863d2fa2c0d135f016d3b8f059ddedf1be85f48453b82f0ff6131769af8e6"
+        },
+        "compressed": {
+          "w": 384,
+          "h": 48,
+          "y": 16,
+          "width_margin": -35,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            370,
+            43
+          ],
+          "ink_past_simulated_left_px": 34,
+          "pixels_sha256": "27b7eafba88b22fef3ca9af786f46402966ae69f992a50679ab5123632ee9f03"
+        }
+      },
+      "10379": {
+        "text": "第101“的里雅斯特”摩托化步兵师",
+        "base": {
+          "w": 519,
+          "h": 48,
+          "y": 16,
+          "width_margin": -170,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            9,
+            519,
+            42
+          ],
+          "ink_past_simulated_left_px": 170,
+          "pixels_sha256": "cc51aeda0281410f533a5f77130dde68ec86463fd6de718eadc0874c76542af5"
+        },
+        "condensed": {
+          "w": 463,
+          "h": 48,
+          "y": 16,
+          "width_margin": -114,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            463,
+            43
+          ],
+          "ink_past_simulated_left_px": 113,
+          "pixels_sha256": "bc975d282274f3b21988cc71111f97cf7a5e19bde311df8539c8ca170a4df17a"
+        },
+        "compressed": {
+          "w": 413,
+          "h": 48,
+          "y": 16,
+          "width_margin": -64,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            413,
+            43
+          ],
+          "ink_past_simulated_left_px": 63,
+          "pixels_sha256": "0a3365c7c9f4863d465972dc93940fa43f9daf630b69661bbc19a5c9f236a3c6"
+        }
+      },
+      "10848": {
+        "text": "第136“法西斯青年”装甲师",
+        "base": {
+          "w": 420,
+          "h": 48,
+          "y": 16,
+          "width_margin": -71,
+          "fits_simulation": false,
+          "ink_bbox": [
+            0,
+            9,
+            420,
+            42
+          ],
+          "ink_past_simulated_left_px": 71,
+          "pixels_sha256": "b720f4711dfb1851f8a4bfb721bf3e114c84f4a9965834a8f1458c0086735133"
+        },
+        "condensed": {
+          "w": 375,
+          "h": 48,
+          "y": 16,
+          "width_margin": -26,
+          "fits_simulation": false,
+          "ink_bbox": [
+            1,
+            10,
+            375,
+            43
+          ],
+          "ink_past_simulated_left_px": 25,
+          "pixels_sha256": "de65d290b51a52164d9943a58b15d441b0de914e371904ccec106db5b0833a6d"
+        },
+        "compressed": {
+          "w": 335,
+          "h": 48,
+          "y": 16,
+          "width_margin": 14,
+          "fits_simulation": true,
+          "ink_bbox": [
+            1,
+            10,
+            335,
+            43
+          ],
+          "ink_past_simulated_left_px": 0,
+          "pixels_sha256": "f87f8988081076c428537a45bbb37f63a1326a740be406735cd4b9d34755f0fa"
+        }
+      },
+      "14796": {
+        "text": "第999非洲师（缺编）",
+        "base": {
+          "w": 321,
+          "h": 48,
+          "y": 16,
+          "width_margin": 28,
+          "fits_simulation": true,
+          "ink_bbox": [
+            0,
+            9,
+            300,
+            42
+          ],
+          "ink_past_simulated_left_px": 0,
+          "pixels_sha256": "a47b9e378bfb95556e1bc25c2d6914585d382f530339bd9e7db8d0e0f491f065"
+        },
+        "condensed": {
+          "w": 291,
+          "h": 48,
+          "y": 16,
+          "width_margin": 58,
+          "fits_simulation": true,
+          "ink_bbox": [
+            1,
+            10,
+            274,
+            43
+          ],
+          "ink_past_simulated_left_px": 0,
+          "pixels_sha256": "8e7169b34bf52c3d313e6ee272e29cf65196c531607c481ee62c77cba7ddd7b5"
+        },
+        "compressed": {
+          "w": 261,
+          "h": 48,
+          "y": 16,
+          "width_margin": 88,
+          "fits_simulation": true,
+          "ink_bbox": [
+            1,
+            10,
+            246,
+            43
+          ],
+          "ink_past_simulated_left_px": 0,
+          "pixels_sha256": "5cd9ab3d9d2d5daf7820603b5d7da8c20dff8ea20a39fd86bd433a9008047949"
+        }
+      }
+    }
+  }
+}

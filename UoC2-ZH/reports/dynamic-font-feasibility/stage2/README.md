@@ -4,6 +4,8 @@
 
 ## 标题字体实验
 
+[未来荧黑 Compressed](d1-compressed-report.md) · [中文 calt 原型](d1-context-report.md) · [长度阈值与独立样本](d1-holdout-report.md)
+
 [语言隔离](d1-language-scope-report.md) · [OTF、未来荧黑与得意黑对照](d1-candidates-report.md) · [先前的资源加载和缓存验证](d1-isolation-report.md)
 
 ## Gemini 交接
