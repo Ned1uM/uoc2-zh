@@ -15,7 +15,7 @@ python -B -X utf8 tools/project_status.py
 
 [v1.5.1 正式版](reports/v1.5.1-stable-acceptance.md)已完成实机验收。16,805 条英文分支均有复核记录，22 条暂译留待补证。
 
-研究分支当前只验证[独立加载部队标题字体](reports/dynamic-font-feasibility/stage2/PROMPTS.md)。基础包发布状态不变。其他事项见[反馈台账](../FEEDBACK.md)和[分阶段计划](../ROADMAP.md)。
+研究分支先读 [D1 离线结论](reports/dynamic-font-feasibility/stage2/d1-isolation-report.md)和[下一步建议](reports/dynamic-font-feasibility/stage2/PROMPTS.md)。语言隔离未通过，尚未实机验证。基础包发布状态不变。其他事项见[反馈台账](../FEEDBACK.md)和[分阶段计划](../ROADMAP.md)。
 
 ## 技能调用
 

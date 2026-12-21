@@ -1,0 +1,729 @@
+{
+  "build": 25892462,
+  "localization": "v1.5.1",
+  "fingerprints_checked": 24,
+  "baseline_matches_archive_and_unchanged": true,
+  "extra_hashes": {
+    "lib/uoc2/common/compatibility.pyc": "1ab4a58b336662cc085d7f8cd42acad9922ab536c8929723e96c4b630c2b1a90"
+  },
+  "installed_yaml_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+  "static": {
+    "font_family_rule": "str",
+    "default_family": "LiberationSans",
+    "font_directory": "assets/fonts",
+    "sheets_directory": "config/ui/sheets",
+    "unit_font_static_usages": [
+      {
+        "module": "uoc2/common/sheets/unit_sheet.pyc",
+        "function": "_render_unit_sheet",
+        "first_line": 37
+      },
+      {
+        "module": "uoc2/constants.pyc",
+        "function": "<module>",
+        "first_line": 1
+      }
+    ]
+  },
+  "font_sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+  "scope": "isolated package list, native resolver and SDL_ttf",
+  "policy_allows_both_paths_static": true,
+  "schema_checked_statically": true,
+  "cjk_substitution": {
+    "Courier": "NotoSansMonoCJKsc",
+    "LiberationMono": "NotoSansMonoCJKsc",
+    "LiberationSans": "NotoSansCJKsc",
+    "LiberationSerif": "NotoSerifCJKsc"
+  },
+  "sample": "甲乙丙丁戊己AB29（缺编）",
+  "checked_styles": [
+    "combat.info_font",
+    "combat.retreat_num_font",
+    "combat.retreat_text_font",
+    "combat.shift_font",
+    "combat.title_font",
+    "combat.titlebar_font",
+    "combat.titlebar_sup_font",
+    "combat.totals_font",
+    "objective.bonus_description_font",
+    "objective.bonus_font",
+    "objective.bonus_name_font",
+    "objective.objective_font",
+    "objective.subtitle_font",
+    "objective.title_font",
+    "score.objective_font",
+    "score.objective_font_turns",
+    "score.subtitle_font",
+    "score.title_font",
+    "score.total_font",
+    "unit.ap_font",
+    "unit.current_font",
+    "unit.exp_font",
+    "unit.losses_font",
+    "unit.max_font",
+    "unit.movement_value_font",
+    "unit.spec_flags_font",
+    "unit.spec_key_font",
+    "unit.spec_value_font",
+    "unit.unit_font",
+    "unit.unit_type_font",
+    "unit.value_font"
+  ],
+  "all_other_sheet_configurations_equal": true,
+  "all_other_unit_styles_equal": true,
+  "phases": [
+    {
+      "phase": "A",
+      "packages": [
+        "$ISOLATED/user/UoC2_ZH_Proofread",
+        "$GAME/_packages/dlc10",
+        "$GAME/_packages/dlc9",
+        "$GAME/_packages/dlc8",
+        "$GAME/_packages/dlc7",
+        "$GAME/_packages/dlc6",
+        "$GAME/_packages/dlc5",
+        "$GAME/_packages/dlc4",
+        "$GAME/_packages/dlc3",
+        "$GAME/_packages/dlc2",
+        "$GAME/_packages/dlc1",
+        "$GAME/_packages/base"
+      ],
+      "unit_yml": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "unit_font": {
+        "font_weight": "bold",
+        "font_size": 22,
+        "font_family": "LiberationSerif",
+        "text_shadow": [
+          0,
+          3,
+          3,
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "color": [
+          0.91,
+          0.89,
+          0.86
+        ]
+      },
+      "language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "languages": {
+        "chi": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 16,
+              "width": 201,
+              "height": 23
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            }
+          },
+          "title_resolution": {
+            "filename": "NotoSerifCJKsc-Bold.otf",
+            "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "control_resolutions_sha256": "5acc84ac112a86c5115ae3aa7983f2c7621e7f4b2a032dd8c218fa19ee1207b3"
+        },
+        "eng": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 22,
+              "width": 132,
+              "height": 25
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 16,
+              "width": 96,
+              "height": 18
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 22,
+              "width": 132,
+              "height": 25
+            }
+          },
+          "title_resolution": {
+            "filename": "LiberationSerif-Bold.ttf",
+            "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+            "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+          },
+          "control_resolutions_sha256": "6bbcc55888c14d643c39e5703d137f53205eda3012ed0475ae583032c6acfb4f"
+        },
+        "jpn": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 16,
+              "width": 201,
+              "height": 23
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            }
+          },
+          "title_resolution": {
+            "filename": "NotoSerifCJKsc-Bold.otf",
+            "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "control_resolutions_sha256": "5acc84ac112a86c5115ae3aa7983f2c7621e7f4b2a032dd8c218fa19ee1207b3"
+        },
+        "kor": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 16,
+              "width": 201,
+              "height": 23
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            }
+          },
+          "title_resolution": {
+            "filename": "NotoSerifCJKsc-Bold.otf",
+            "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "control_resolutions_sha256": "5acc84ac112a86c5115ae3aa7983f2c7621e7f4b2a032dd8c218fa19ee1207b3"
+        },
+        "rus": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 22,
+              "width": 132,
+              "height": 25
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 16,
+              "width": 96,
+              "height": 18
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 22,
+              "width": 132,
+              "height": 25
+            }
+          },
+          "title_resolution": {
+            "filename": "LiberationSerif-Bold.ttf",
+            "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+            "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+          },
+          "control_resolutions_sha256": "6bbcc55888c14d643c39e5703d137f53205eda3012ed0475ae583032c6acfb4f"
+        }
+      }
+    },
+    {
+      "phase": "B",
+      "packages": [
+        "$ISOLATED/mods/UoC2_D1_IsolationProbe",
+        "$ISOLATED/user/UoC2_ZH_Proofread",
+        "$GAME/_packages/dlc10",
+        "$GAME/_packages/dlc9",
+        "$GAME/_packages/dlc8",
+        "$GAME/_packages/dlc7",
+        "$GAME/_packages/dlc6",
+        "$GAME/_packages/dlc5",
+        "$GAME/_packages/dlc4",
+        "$GAME/_packages/dlc3",
+        "$GAME/_packages/dlc2",
+        "$GAME/_packages/dlc1",
+        "$GAME/_packages/base"
+      ],
+      "unit_yml": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml",
+        "$ISOLATED/mods/UoC2_D1_IsolationProbe/config/ui/sheets/unit.patch.yml"
+      ],
+      "unit_font": {
+        "font_weight": "bold",
+        "font_size": 22,
+        "font_family": "UoC2D1Isolation",
+        "text_shadow": [
+          0,
+          3,
+          3,
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "color": [
+          0.91,
+          0.89,
+          0.86
+        ]
+      },
+      "language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "languages": {
+        "chi": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$ISOLATED/mods/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+              "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+              "size": 22,
+              "width": 154,
+              "height": 22
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 16,
+              "width": 201,
+              "height": 23
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            }
+          },
+          "title_resolution": {
+            "filename": "UoC2D1Isolation-Bold.ttf",
+            "path": "$ISOLATED/mods/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+            "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98"
+          },
+          "control_resolutions_sha256": "5acc84ac112a86c5115ae3aa7983f2c7621e7f4b2a032dd8c218fa19ee1207b3"
+        },
+        "eng": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$ISOLATED/mods/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+              "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+              "size": 22,
+              "width": 154,
+              "height": 22
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 16,
+              "width": 96,
+              "height": 18
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 22,
+              "width": 132,
+              "height": 25
+            }
+          },
+          "title_resolution": {
+            "filename": "UoC2D1Isolation-Bold.ttf",
+            "path": "$ISOLATED/mods/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+            "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98"
+          },
+          "control_resolutions_sha256": "6bbcc55888c14d643c39e5703d137f53205eda3012ed0475ae583032c6acfb4f"
+        },
+        "jpn": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$ISOLATED/mods/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+              "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+              "size": 22,
+              "width": 154,
+              "height": 22
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 16,
+              "width": 201,
+              "height": 23
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            }
+          },
+          "title_resolution": {
+            "filename": "UoC2D1Isolation-Bold.ttf",
+            "path": "$ISOLATED/mods/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+            "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98"
+          },
+          "control_resolutions_sha256": "5acc84ac112a86c5115ae3aa7983f2c7621e7f4b2a032dd8c218fa19ee1207b3"
+        },
+        "kor": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$ISOLATED/mods/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+              "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+              "size": 22,
+              "width": 154,
+              "height": 22
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 16,
+              "width": 201,
+              "height": 23
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            }
+          },
+          "title_resolution": {
+            "filename": "UoC2D1Isolation-Bold.ttf",
+            "path": "$ISOLATED/mods/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+            "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98"
+          },
+          "control_resolutions_sha256": "5acc84ac112a86c5115ae3aa7983f2c7621e7f4b2a032dd8c218fa19ee1207b3"
+        },
+        "rus": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$ISOLATED/mods/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+              "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98",
+              "size": 22,
+              "width": 154,
+              "height": 22
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 16,
+              "width": 96,
+              "height": 18
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 22,
+              "width": 132,
+              "height": 25
+            }
+          },
+          "title_resolution": {
+            "filename": "UoC2D1Isolation-Bold.ttf",
+            "path": "$ISOLATED/mods/UoC2_D1_IsolationProbe/assets/fonts/UoC2D1Isolation-Bold.ttf",
+            "sha256": "67bfaa25fdd9e74368c60405a7987e41f840ec0a316ed910d4a8a3d8dfd3ff98"
+          },
+          "control_resolutions_sha256": "6bbcc55888c14d643c39e5703d137f53205eda3012ed0475ae583032c6acfb4f"
+        }
+      }
+    },
+    {
+      "phase": "A2",
+      "packages": [
+        "$ISOLATED/user/UoC2_ZH_Proofread",
+        "$GAME/_packages/dlc10",
+        "$GAME/_packages/dlc9",
+        "$GAME/_packages/dlc8",
+        "$GAME/_packages/dlc7",
+        "$GAME/_packages/dlc6",
+        "$GAME/_packages/dlc5",
+        "$GAME/_packages/dlc4",
+        "$GAME/_packages/dlc3",
+        "$GAME/_packages/dlc2",
+        "$GAME/_packages/dlc1",
+        "$GAME/_packages/base"
+      ],
+      "unit_yml": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ],
+      "unit_font": {
+        "font_weight": "bold",
+        "font_size": 22,
+        "font_family": "LiberationSerif",
+        "text_shadow": [
+          0,
+          3,
+          3,
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "color": [
+          0.91,
+          0.89,
+          0.86
+        ]
+      },
+      "language_path": "$ISOLATED/user/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "language_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "languages": {
+        "chi": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 16,
+              "width": 201,
+              "height": 23
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            }
+          },
+          "title_resolution": {
+            "filename": "NotoSerifCJKsc-Bold.otf",
+            "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "control_resolutions_sha256": "5acc84ac112a86c5115ae3aa7983f2c7621e7f4b2a032dd8c218fa19ee1207b3"
+        },
+        "eng": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 22,
+              "width": 132,
+              "height": 25
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 16,
+              "width": 96,
+              "height": 18
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 22,
+              "width": 132,
+              "height": 25
+            }
+          },
+          "title_resolution": {
+            "filename": "LiberationSerif-Bold.ttf",
+            "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+            "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+          },
+          "control_resolutions_sha256": "6bbcc55888c14d643c39e5703d137f53205eda3012ed0475ae583032c6acfb4f"
+        },
+        "jpn": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 16,
+              "width": 201,
+              "height": 23
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            }
+          },
+          "title_resolution": {
+            "filename": "NotoSerifCJKsc-Bold.otf",
+            "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "control_resolutions_sha256": "5acc84ac112a86c5115ae3aa7983f2c7621e7f4b2a032dd8c218fa19ee1207b3"
+        },
+        "kor": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 16,
+              "width": 201,
+              "height": 23
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+              "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+              "size": 22,
+              "width": 277,
+              "height": 32
+            }
+          },
+          "title_resolution": {
+            "filename": "NotoSerifCJKsc-Bold.otf",
+            "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "control_resolutions_sha256": "5acc84ac112a86c5115ae3aa7983f2c7621e7f4b2a032dd8c218fa19ee1207b3"
+        },
+        "rus": {
+          "measured": {
+            "unit.unit_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 22,
+              "width": 132,
+              "height": 25
+            },
+            "unit.unit_type_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 16,
+              "width": 96,
+              "height": 18
+            },
+            "unit.value_font": {
+              "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+              "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+              "size": 22,
+              "width": 132,
+              "height": 25
+            }
+          },
+          "title_resolution": {
+            "filename": "LiberationSerif-Bold.ttf",
+            "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+            "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738"
+          },
+          "control_resolutions_sha256": "6bbcc55888c14d643c39e5703d137f53205eda3012ed0475ae583032c6acfb4f"
+        }
+      }
+    }
+  ],
+  "comparison": {
+    "chi": {
+      "changed_styles": [
+        "unit.unit_font"
+      ],
+      "styles_checked": 31,
+      "baseline_handle_reused_on_restore": true,
+      "custom_handle_distinct": true
+    },
+    "eng": {
+      "changed_styles": [
+        "unit.unit_font"
+      ],
+      "styles_checked": 31,
+      "baseline_handle_reused_on_restore": true,
+      "custom_handle_distinct": true
+    },
+    "jpn": {
+      "changed_styles": [
+        "unit.unit_font"
+      ],
+      "styles_checked": 31,
+      "baseline_handle_reused_on_restore": true,
+      "custom_handle_distinct": true
+    },
+    "kor": {
+      "changed_styles": [
+        "unit.unit_font"
+      ],
+      "styles_checked": 31,
+      "baseline_handle_reused_on_restore": true,
+      "custom_handle_distinct": true
+    },
+    "rus": {
+      "changed_styles": [
+        "unit.unit_font"
+      ],
+      "styles_checked": 31,
+      "baseline_handle_reused_on_restore": true,
+      "custom_handle_distinct": true
+    }
+  },
+  "all_non_Chinese_title_styles_also_changed": true,
+  "cache": {
+    "custom_handle_shared_across_languages": true,
+    "stale_style_returns_cached_handle_after_remove": true,
+    "clear_surface_cache_also_leaves_ttf_handle": true,
+    "fresh_scratch_removed_custom_error": "AttributeError: 'NoneType' object has no attribute 'encode'",
+    "fresh_scratch_restored_original_style": true
+  },
+  "game_running_or_ui_tested": false
+}

@@ -1,6 +1,6 @@
 # 简中 Mod 使用反馈
 
-[v1.5.1 正式版](UoC2-ZH/reports/v1.5.1-stable-acceptance.md)已通过验收。研究分支先验证 UI-06 的部队标题字体，其他项目按[路线图](ROADMAP.md)分阶段处理。
+[v1.5.1 正式版](UoC2-ZH/reports/v1.5.1-stable-acceptance.md)已通过验收。UI-06 的[独立字体离线验证](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-isolation-report.md)发现跨语言影响，长名裁切仍未解决。其他项目按[路线图](ROADMAP.md)分阶段处理。
 
 ## 如何记录
 
