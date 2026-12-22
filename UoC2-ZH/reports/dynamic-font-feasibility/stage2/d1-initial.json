@@ -1,0 +1,454 @@
+{
+  "build": 25892462,
+  "live": false,
+  "points": 670,
+  "y": 18,
+  "scales": [
+    100,
+    150
+  ],
+  "px": [
+    22,
+    33
+  ],
+  "gaps": [
+    2,
+    3
+  ],
+  "base_sha256": "b811e8bc280d87575c09664a284cc2b2f428dccea6c96e6735a8c6c6ceab7b79",
+  "original_sha256": "5222868630005eb2b01d64fa0bcbfe4cf1f95f739429a363c9ccbeacc6f76fdd",
+  "mixed_sha256": "21d4eab63a96e033bea98ce5a7fe2d1b5372c90058f43075d4cad5ba3c9b8d98",
+  "targets": [
+    15938,
+    15939
+  ],
+  "preserved_prefix_titles": [
+    11018,
+    11456,
+    11459,
+    12454,
+    12456,
+    13166,
+    13565,
+    14227,
+    14800,
+    14886,
+    15302,
+    15303,
+    15304,
+    15305,
+    15306,
+    15307,
+    15308,
+    15309,
+    15310,
+    15311,
+    15312,
+    16225
+  ],
+  "other_a_controls": [
+    14996,
+    15937
+  ],
+  "selected": {
+    "15938": "extra",
+    "15939": "extra20tight"
+  },
+  "trials": {
+    "15938": [
+      {
+        "tier": "narrow",
+        "measured": [
+          131,
+          197
+        ],
+        "drawn": [
+          131,
+          198
+        ],
+        "rect_match": false,
+        "gaps": [
+          [
+            -8,
+            5,
+            8
+          ],
+          [
+            14,
+            9,
+            13
+          ]
+        ]
+      },
+      {
+        "tier": "extra",
+        "measured": [
+          113,
+          170
+        ],
+        "drawn": [
+          113,
+          170
+        ],
+        "rect_match": true,
+        "gaps": [
+          [
+            10,
+            5,
+            8
+          ],
+          [
+            41,
+            9,
+            13
+          ]
+        ]
+      }
+    ],
+    "15939": [
+      {
+        "tier": "narrow",
+        "measured": [
+          161,
+          242
+        ],
+        "drawn": [
+          161,
+          243
+        ],
+        "rect_match": false,
+        "gaps": [
+          [
+            -38,
+            5,
+            8
+          ],
+          [
+            -31,
+            9,
+            14
+          ]
+        ]
+      },
+      {
+        "tier": "extra",
+        "measured": [
+          138,
+          208
+        ],
+        "drawn": [
+          138,
+          208
+        ],
+        "rect_match": true,
+        "gaps": [
+          [
+            -15,
+            5,
+            8
+          ],
+          [
+            3,
+            9,
+            12
+          ]
+        ]
+      },
+      {
+        "tier": "extratight",
+        "measured": [
+          126,
+          190
+        ],
+        "drawn": [
+          126,
+          190
+        ],
+        "rect_match": true,
+        "gaps": [
+          [
+            -3,
+            5,
+            8
+          ],
+          [
+            21,
+            9,
+            12
+          ]
+        ]
+      },
+      {
+        "tier": "extra20",
+        "measured": [
+          127,
+          191
+        ],
+        "drawn": [
+          127,
+          191
+        ],
+        "rect_match": true,
+        "gaps": [
+          [
+            -4,
+            7,
+            8
+          ],
+          [
+            25,
+            10,
+            13
+          ]
+        ]
+      },
+      {
+        "tier": "extra20tight",
+        "measured": [
+          116,
+          175
+        ],
+        "drawn": [
+          116,
+          175
+        ],
+        "rect_match": true,
+        "gaps": [
+          [
+            7,
+            7,
+            8
+          ],
+          [
+            41,
+            10,
+            14
+          ]
+        ]
+      }
+    ]
+  },
+  "actual": {
+    "15938": [
+      {
+        "measured": [
+          113,
+          27
+        ],
+        "drawn": [
+          113,
+          27
+        ],
+        "raw": [
+          116,
+          27
+        ],
+        "ink_bounds": [
+          123,
+          6,
+          229,
+          32
+        ],
+        "raster": "7d76ddb40db67ad6b826e9a3a4478616add963e5d00098407dc4d7e43a6c5052"
+      },
+      {
+        "measured": [
+          170,
+          40
+        ],
+        "drawn": [
+          170,
+          40
+        ],
+        "raw": [
+          174,
+          40
+        ],
+        "ink_bounds": [
+          185,
+          10,
+          345,
+          48
+        ],
+        "raster": "0893f5a81c6ec408b5821be4b1a25fd3bc93fea119d21b1a3a0b6628b5890144"
+      }
+    ],
+    "15939": [
+      {
+        "measured": [
+          116,
+          27
+        ],
+        "drawn": [
+          116,
+          27
+        ],
+        "raw": [
+          119,
+          27
+        ],
+        "ink_bounds": [
+          120,
+          8,
+          236,
+          32
+        ],
+        "raster": "c43a1ad3cef8f1fa0014a419cdeaca02aab8bcb78a8ef23d809fd56e70edafd0"
+      },
+      {
+        "measured": [
+          175,
+          40
+        ],
+        "drawn": [
+          175,
+          40
+        ],
+        "raw": [
+          179,
+          40
+        ],
+        "ink_bounds": [
+          180,
+          11,
+          354,
+          47
+        ],
+        "raster": "e5495865c057505b4e1d98d71e6cc2c76df9ed61de7fe0d28ddf18dbc657123d"
+      }
+    ]
+  },
+  "pairs": {
+    "15938": {
+      "before": [
+        [
+          "ger_winf2_dlc9",
+          "direct",
+          [
+            -29,
+            6,
+            7
+          ],
+          [
+            -15,
+            10,
+            13
+          ]
+        ]
+      ],
+      "after": [
+        [
+          "ger_winf2_dlc9",
+          "direct",
+          [
+            10,
+            5,
+            8
+          ],
+          [
+            41,
+            9,
+            13
+          ]
+        ]
+      ]
+    },
+    "15939": {
+      "before": [
+        [
+          "ger_winf2_dlc9",
+          "direct",
+          [
+            -65,
+            6,
+            7
+          ],
+          [
+            -68,
+            10,
+            13
+          ]
+        ]
+      ],
+      "after": [
+        [
+          "ger_winf2_dlc9",
+          "direct",
+          [
+            7,
+            7,
+            8
+          ],
+          [
+            41,
+            10,
+            14
+          ]
+        ]
+      ]
+    }
+  },
+  "boundary": {
+    "unrelated_strings": 72,
+    "boundary_strings": 6,
+    "exact_plain_and_literal_scales": 4
+  },
+  "components": {
+    "15938": [
+      {
+        "px": 22,
+        "a_intact": true,
+        "first_han_intact": true,
+        "next_glyph_added_pixels": 3,
+        "a_surface_width": 15,
+        "first_han_surface_width": 13,
+        "min_gap": 2,
+        "raw_size": [
+          116,
+          27
+        ]
+      },
+      {
+        "px": 33,
+        "a_intact": true,
+        "first_han_intact": true,
+        "next_glyph_added_pixels": 0,
+        "a_surface_width": 22,
+        "first_han_surface_width": 19,
+        "min_gap": 2,
+        "raw_size": [
+          174,
+          40
+        ]
+      }
+    ],
+    "15939": [
+      {
+        "px": 22,
+        "a_intact": true,
+        "first_han_intact": true,
+        "next_glyph_added_pixels": 3,
+        "a_surface_width": 15,
+        "first_han_surface_width": 12,
+        "min_gap": 2,
+        "raw_size": [
+          119,
+          27
+        ]
+      },
+      {
+        "px": 33,
+        "a_intact": true,
+        "first_han_intact": true,
+        "next_glyph_added_pixels": 0,
+        "a_surface_width": 22,
+        "first_han_surface_width": 17,
+        "min_gap": 2,
+        "raw_size": [
+          179,
+          40
+        ]
+      }
+    ]
+  }
+}

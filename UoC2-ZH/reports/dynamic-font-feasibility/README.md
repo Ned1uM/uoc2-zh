@@ -1,6 +1,8 @@
 # 增强型汉化研究 · 名称显示
 
-**[同名部队跨兵种的标题间距](stage2/d1-profiles-report.md)**　得意黑原型在 100% 和 150% 下有 5,266/5,392 个标题满足所有已知配对的间距要求。原七例中的 10798 经标点紧排达标，10379 换用另一兵种图仍未达标。离线几何检查尚不能确认实机可读性。
+**[D1-E 联合离线复测](stage2/d1-acceptance-report.md)**　得意黑原型在 100% 和 150% 下有 5,338/5,392 个标题满足所有已知配对的间距要求。与[上一轮](stage2/d1-profiles-report.md)相比新增 72 个，原七例的 13 个配对均达标。仍有 [54 个标题](stage2/d1-remaining.csv)未通过。实机可读性尚未确认。
+
+[100% 原像素对照](stage2/d1-acceptance-22.png) · [150% 原像素对照](stage2/d1-acceptance-33.png) · [补空格](stage2/d1-prefix-report.md) · [逐字间距](stage2/d1-refine-report.md)
 
 [标题与兵种名册](stage2/d1-roster-report.md) · [标点紧排和原尺寸图](stage2/d1-spacing-report.md) · [此前七例的位置实验](stage2/d1-position-report.md)
 
@@ -14,7 +16,7 @@
 
 [22 px 对照](stage2/d1-upright-22.png) · [33 px 对照](stage2/d1-upright-33.png) · [最初七例](stage2/d1-context-report.md) · [阈值复核](stage2/d1-holdout-report.md) · [静态窄体](stage2/d1-compressed-report.md)
 
-**[语言隔离](stage2/d1-language-scope-report.md)**　常驻补丁会改变六种语言的部队标题。在隔离目录中，启动前仅向已确认的简中会话提供增强包，其余语言保留原字体。游戏内自动隔离和切换仍未解决。
+**[语言选择与预启动判定](stage2/d1-langguard-report.md)**　20 组字体请求均不能单独命中简中。28 个合成设置场景只有两个满足保守判定，普通选项菜单切换语言也会触发重新加载。继续保留[预启动选包限制](stage2/d1-language-scope-report.md)，常驻补丁仍有跨语言影响。
 
 **[OTF 与候选字体](stage2/d1-candidates-report.md)**　匹配自定义族请求的文件名后，SDL_ttf 可打开原始 OTF 字节。两档模拟预算下原字体和未来荧黑 Condensed 各容纳 1/7，得意黑 TTF 容纳 3/7。参见 [100%](stage2/d1-candidates-100.png) 与 [150%](stage2/d1-candidates-150.png) 实际离线渲染图。
 

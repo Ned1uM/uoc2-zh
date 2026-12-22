@@ -1,0 +1,827 @@
+{
+  "build": 25892462,
+  "inputs_unchanged": {
+    "files": 24,
+    "sorted_sha256_map_digest": "2f7028002eda9f0966a87618875f8c275817e958320558f40dab83c37649d195"
+  },
+  "yaml": "6.0.5",
+  "synthetic_settings_only": true,
+  "steam_and_writes_simulated": true,
+  "game_launched": false,
+  "package_activation": false,
+  "automatic_isolation_proven": false,
+  "fonts": {
+    "chi_histogram": {
+      "NotoSerifCJKsc-Bold.otf": 27,
+      "NotoSansCJKsc-Bold.otf": 2,
+      "NotoSerifCJKsc-Regular.otf": 2
+    },
+    "chi_title_shared": [
+      "unit.unit_font",
+      "unit.unit_type_font",
+      "unit.max_font",
+      "unit.exp_font",
+      "unit.movement_value_font",
+      "unit.current_font",
+      "unit.ap_font",
+      "unit.losses_font",
+      "unit.value_font",
+      "unit.spec_key_font",
+      "unit.spec_value_font",
+      "combat.titlebar_font",
+      "combat.titlebar_sup_font",
+      "combat.totals_font",
+      "combat.title_font",
+      "combat.info_font",
+      "combat.retreat_text_font",
+      "combat.retreat_num_font",
+      "objective.title_font",
+      "objective.subtitle_font",
+      "objective.objective_font",
+      "objective.bonus_font",
+      "objective.bonus_name_font",
+      "score.title_font",
+      "score.subtitle_font",
+      "score.objective_font",
+      "score.total_font"
+    ],
+    "schema_weight_defaults": [
+      "objective.bonus_description_font",
+      "score.objective_font_turns"
+    ],
+    "languages_order": [
+      "chi",
+      "jpn",
+      "kor",
+      "eng",
+      "ger",
+      "rus"
+    ],
+    "matrix": [
+      {
+        "request": [
+          "Courier",
+          "normal",
+          "normal"
+        ],
+        "filenames": {
+          "chi": "NotoSansMonoCJKsc-Regular.otf",
+          "jpn": "NotoSansMonoCJKsc-Regular.otf",
+          "kor": "NotoSansMonoCJKsc-Regular.otf",
+          "eng": "Courier-Regular.ttf",
+          "ger": "Courier-Regular.ttf",
+          "rus": "LiberationMono-Regular.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "Courier",
+          "italic",
+          "normal"
+        ],
+        "filenames": {
+          "chi": "NotoSansMonoCJKsc-Regular.otf",
+          "jpn": "NotoSansMonoCJKsc-Regular.otf",
+          "kor": "NotoSansMonoCJKsc-Regular.otf",
+          "eng": "Courier-Italic.ttf",
+          "ger": "Courier-Italic.ttf",
+          "rus": "LiberationMono-Italic.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "Courier",
+          "normal",
+          "bold"
+        ],
+        "filenames": {
+          "chi": "NotoSansMonoCJKsc-Bold.otf",
+          "jpn": "NotoSansMonoCJKsc-Bold.otf",
+          "kor": "NotoSansMonoCJKsc-Bold.otf",
+          "eng": "Courier-Bold.ttf",
+          "ger": "Courier-Bold.ttf",
+          "rus": "LiberationMono-Bold.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "Courier",
+          "italic",
+          "bold"
+        ],
+        "filenames": {
+          "chi": "NotoSansMonoCJKsc-Bold.otf",
+          "jpn": "NotoSansMonoCJKsc-Bold.otf",
+          "kor": "NotoSansMonoCJKsc-Bold.otf",
+          "eng": "Courier-BoldItalic.ttf",
+          "ger": "Courier-BoldItalic.ttf",
+          "rus": "LiberationMono-BoldItalic.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationMono",
+          "normal",
+          "normal"
+        ],
+        "filenames": {
+          "chi": "NotoSansMonoCJKsc-Regular.otf",
+          "jpn": "NotoSansMonoCJKsc-Regular.otf",
+          "kor": "NotoSansMonoCJKsc-Regular.otf",
+          "eng": "LiberationMono-Regular.ttf",
+          "ger": "LiberationMono-Regular.ttf",
+          "rus": "LiberationMono-Regular.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationMono",
+          "italic",
+          "normal"
+        ],
+        "filenames": {
+          "chi": "NotoSansMonoCJKsc-Regular.otf",
+          "jpn": "NotoSansMonoCJKsc-Regular.otf",
+          "kor": "NotoSansMonoCJKsc-Regular.otf",
+          "eng": "LiberationMono-Italic.ttf",
+          "ger": "LiberationMono-Italic.ttf",
+          "rus": "LiberationMono-Italic.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationMono",
+          "normal",
+          "bold"
+        ],
+        "filenames": {
+          "chi": "NotoSansMonoCJKsc-Bold.otf",
+          "jpn": "NotoSansMonoCJKsc-Bold.otf",
+          "kor": "NotoSansMonoCJKsc-Bold.otf",
+          "eng": "LiberationMono-Bold.ttf",
+          "ger": "LiberationMono-Bold.ttf",
+          "rus": "LiberationMono-Bold.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationMono",
+          "italic",
+          "bold"
+        ],
+        "filenames": {
+          "chi": "NotoSansMonoCJKsc-Bold.otf",
+          "jpn": "NotoSansMonoCJKsc-Bold.otf",
+          "kor": "NotoSansMonoCJKsc-Bold.otf",
+          "eng": "LiberationMono-BoldItalic.ttf",
+          "ger": "LiberationMono-BoldItalic.ttf",
+          "rus": "LiberationMono-BoldItalic.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationSans",
+          "normal",
+          "normal"
+        ],
+        "filenames": {
+          "chi": "NotoSansCJKsc-Regular.otf",
+          "jpn": "NotoSansCJKsc-Regular.otf",
+          "kor": "NotoSansCJKsc-Regular.otf",
+          "eng": "LiberationSans-Regular.ttf",
+          "ger": "LiberationSans-Regular.ttf",
+          "rus": "LiberationSans-Regular.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationSans",
+          "italic",
+          "normal"
+        ],
+        "filenames": {
+          "chi": "NotoSansCJKsc-Regular.otf",
+          "jpn": "NotoSansCJKsc-Regular.otf",
+          "kor": "NotoSansCJKsc-Regular.otf",
+          "eng": "LiberationSans-Italic.ttf",
+          "ger": "LiberationSans-Italic.ttf",
+          "rus": "LiberationSans-Italic.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationSans",
+          "normal",
+          "bold"
+        ],
+        "filenames": {
+          "chi": "NotoSansCJKsc-Bold.otf",
+          "jpn": "NotoSansCJKsc-Bold.otf",
+          "kor": "NotoSansCJKsc-Bold.otf",
+          "eng": "LiberationSans-Bold.ttf",
+          "ger": "LiberationSans-Bold.ttf",
+          "rus": "LiberationSans-Bold.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationSans",
+          "italic",
+          "bold"
+        ],
+        "filenames": {
+          "chi": "NotoSansCJKsc-Bold.otf",
+          "jpn": "NotoSansCJKsc-Bold.otf",
+          "kor": "NotoSansCJKsc-Bold.otf",
+          "eng": "LiberationSans-BoldItalic.ttf",
+          "ger": "LiberationSans-BoldItalic.ttf",
+          "rus": "LiberationSans-BoldItalic.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationSerif",
+          "normal",
+          "normal"
+        ],
+        "filenames": {
+          "chi": "NotoSerifCJKsc-Regular.otf",
+          "jpn": "NotoSerifCJKsc-Regular.otf",
+          "kor": "NotoSerifCJKsc-Regular.otf",
+          "eng": "LiberationSerif-Regular.ttf",
+          "ger": "LiberationSerif-Regular.ttf",
+          "rus": "LiberationSerif-Regular.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationSerif",
+          "italic",
+          "normal"
+        ],
+        "filenames": {
+          "chi": "NotoSerifCJKsc-Regular.otf",
+          "jpn": "NotoSerifCJKsc-Regular.otf",
+          "kor": "NotoSerifCJKsc-Regular.otf",
+          "eng": "LiberationSerif-Italic.ttf",
+          "ger": "LiberationSerif-Italic.ttf",
+          "rus": "LiberationSerif-Italic.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "LiberationSerif",
+          "normal",
+          "bold"
+        ],
+        "filenames": {
+          "chi": "NotoSerifCJKsc-Bold.otf",
+          "jpn": "NotoSerifCJKsc-Bold.otf",
+          "kor": "NotoSerifCJKsc-Bold.otf",
+          "eng": "LiberationSerif-Bold.ttf",
+          "ger": "LiberationSerif-Bold.ttf",
+          "rus": "LiberationSerif-Bold.ttf"
+        },
+        "changed": []
+      },
+      {
+        "request": [
+          "LiberationSerif",
+          "italic",
+          "bold"
+        ],
+        "filenames": {
+          "chi": "NotoSerifCJKsc-Bold.otf",
+          "jpn": "NotoSerifCJKsc-Bold.otf",
+          "kor": "NotoSerifCJKsc-Bold.otf",
+          "eng": "LiberationSerif-BoldItalic.ttf",
+          "ger": "LiberationSerif-BoldItalic.ttf",
+          "rus": "LiberationSerif-BoldItalic.ttf"
+        },
+        "changed": [
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "UoC2D1Isolation",
+          "normal",
+          "normal"
+        ],
+        "filenames": {
+          "chi": "UoC2D1Isolation-Regular.ttf",
+          "jpn": "UoC2D1Isolation-Regular.ttf",
+          "kor": "UoC2D1Isolation-Regular.ttf",
+          "eng": "UoC2D1Isolation-Regular.ttf",
+          "ger": "UoC2D1Isolation-Regular.ttf",
+          "rus": "UoC2D1Isolation-Regular.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "UoC2D1Isolation",
+          "italic",
+          "normal"
+        ],
+        "filenames": {
+          "chi": "UoC2D1Isolation-Italic.ttf",
+          "jpn": "UoC2D1Isolation-Italic.ttf",
+          "kor": "UoC2D1Isolation-Italic.ttf",
+          "eng": "UoC2D1Isolation-Italic.ttf",
+          "ger": "UoC2D1Isolation-Italic.ttf",
+          "rus": "UoC2D1Isolation-Italic.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "UoC2D1Isolation",
+          "normal",
+          "bold"
+        ],
+        "filenames": {
+          "chi": "UoC2D1Isolation-Bold.ttf",
+          "jpn": "UoC2D1Isolation-Bold.ttf",
+          "kor": "UoC2D1Isolation-Bold.ttf",
+          "eng": "UoC2D1Isolation-Bold.ttf",
+          "ger": "UoC2D1Isolation-Bold.ttf",
+          "rus": "UoC2D1Isolation-Bold.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      },
+      {
+        "request": [
+          "UoC2D1Isolation",
+          "italic",
+          "bold"
+        ],
+        "filenames": {
+          "chi": "UoC2D1Isolation-BoldItalic.ttf",
+          "jpn": "UoC2D1Isolation-BoldItalic.ttf",
+          "kor": "UoC2D1Isolation-BoldItalic.ttf",
+          "eng": "UoC2D1Isolation-BoldItalic.ttf",
+          "ger": "UoC2D1Isolation-BoldItalic.ttf",
+          "rus": "UoC2D1Isolation-BoldItalic.ttf"
+        },
+        "changed": [
+          "chi",
+          "jpn",
+          "kor",
+          "eng",
+          "ger",
+          "rus"
+        ]
+      }
+    ]
+  },
+  "css": {
+    "options": {
+      "chi": [
+        "options.css",
+        "options_chi.css"
+      ],
+      "eng": [
+        "options.css"
+      ]
+    },
+    "sheet": {
+      "chi": [
+        "sheet.css"
+      ],
+      "eng": [
+        "sheet.css"
+      ]
+    },
+    "simulated_chi_sheet": {
+      "chi": [
+        "sheet.css",
+        "sheet_chi.css"
+      ],
+      "eng": [
+        "sheet.css"
+      ]
+    },
+    "static_calls": {
+      "Sheet.show_unit -> set_surface": [
+        74
+      ],
+      "_render_unit_sheet -> unit_font": [
+        100
+      ],
+      "paint_text -> adjust_font": [
+        215
+      ],
+      "adjust_font -> font_properties_no_css": [
+        156
+      ],
+      "Scratch.font_properties_no_css -> _fake_css_node": [
+        116
+      ]
+    }
+  },
+  "menu": {
+    "before": "chi",
+    "after": "eng",
+    "events": [
+      [
+        "widget",
+        "options_general.language_menu",
+        "id_eng"
+      ],
+      [
+        "simulated_save",
+        "eng"
+      ],
+      [
+        "copy_suppressed"
+      ],
+      [
+        "css",
+        "shared.css"
+      ],
+      [
+        "scale",
+        "ui_scaling.yml"
+      ],
+      [
+        "clear_surface_cache"
+      ],
+      "read",
+      "dump_suppressed",
+      [
+        "set_language",
+        "eng"
+      ],
+      [
+        "signal_intercepted",
+        "system.reload_windows"
+      ],
+      [
+        "simulated_save",
+        "eng"
+      ]
+    ]
+  },
+  "settings": {
+    "chi_steam_english": {
+      "request": "chi",
+      "simulated_steam": "english",
+      "queried": false,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "candidate"
+    },
+    "chi_ui150": {
+      "request": "chi",
+      "simulated_steam": null,
+      "queried": false,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "candidate"
+    },
+    "english": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": "eng",
+      "error": null,
+      "preflight": "not_explicit_chi"
+    },
+    "unknown": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": "zzz",
+      "error": null,
+      "preflight": "not_explicit_chi"
+    },
+    "wrong_case": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": "CHI",
+      "error": null,
+      "preflight": "not_explicit_chi"
+    },
+    "no_request": {
+      "request": null,
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "request_not_chi"
+    },
+    "request_mismatch": {
+      "request": "eng",
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "request_not_chi"
+    },
+    "changed": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": "eng",
+      "error": null,
+      "preflight": "snapshot_changed"
+    },
+    "duplicate_chi_last": {
+      "request": "chi",
+      "simulated_steam": "english",
+      "queried": false,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "invalid_settings"
+    },
+    "duplicate_eng_last": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": "eng",
+      "error": null,
+      "preflight": "invalid_settings"
+    },
+    "duplicate_nested": {
+      "request": "chi",
+      "simulated_steam": "english",
+      "queried": false,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "invalid_settings"
+    },
+    "anchor": {
+      "request": "chi",
+      "simulated_steam": "english",
+      "queried": false,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "invalid_settings"
+    },
+    "empty_mapping": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": "eng",
+      "error": null,
+      "preflight": "not_explicit_chi"
+    },
+    "no_language": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": "eng",
+      "error": null,
+      "preflight": "not_explicit_chi"
+    },
+    "empty_file": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": true,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "missing_or_empty"
+    },
+    "null_language": {
+      "request": "chi",
+      "simulated_steam": "tchinese",
+      "queried": true,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "invalid_settings"
+    },
+    "invalid_scale_en": {
+      "request": "chi",
+      "simulated_steam": "english",
+      "queried": true,
+      "settings_language": "eng",
+      "error": null,
+      "preflight": "invalid_settings"
+    },
+    "invalid_scale_zh": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": true,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "invalid_settings"
+    },
+    "unknown_field": {
+      "request": "chi",
+      "simulated_steam": "russian",
+      "queried": true,
+      "settings_language": "rus",
+      "error": null,
+      "preflight": "invalid_settings"
+    },
+    "nul_byte": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": true,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "invalid_settings"
+    },
+    "invalid_yaml": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": null,
+      "error": "ParserError",
+      "preflight": "invalid_settings"
+    },
+    "invalid_utf8": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": false,
+      "settings_language": null,
+      "error": "UnicodeDecodeError",
+      "preflight": "invalid_settings"
+    },
+    "missing_schinese": {
+      "request": "chi",
+      "simulated_steam": "schinese",
+      "queried": true,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "missing_or_empty"
+    },
+    "missing_tchinese": {
+      "request": "chi",
+      "simulated_steam": "tchinese",
+      "queried": true,
+      "settings_language": "chi",
+      "error": null,
+      "preflight": "missing_or_empty"
+    },
+    "missing_german": {
+      "request": "chi",
+      "simulated_steam": "german",
+      "queried": true,
+      "settings_language": "ger",
+      "error": null,
+      "preflight": "missing_or_empty"
+    },
+    "missing_russian": {
+      "request": "chi",
+      "simulated_steam": "russian",
+      "queried": true,
+      "settings_language": "rus",
+      "error": null,
+      "preflight": "missing_or_empty"
+    },
+    "missing_unknown": {
+      "request": "chi",
+      "simulated_steam": "unknown",
+      "queried": true,
+      "settings_language": "eng",
+      "error": null,
+      "preflight": "missing_or_empty"
+    },
+    "missing_None": {
+      "request": "chi",
+      "simulated_steam": null,
+      "queried": true,
+      "settings_language": "eng",
+      "error": null,
+      "preflight": "missing_or_empty"
+    }
+  }
+}

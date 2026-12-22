@@ -4,6 +4,10 @@
 
 ## 标题字体实验
 
+[联合离线复测与原像素对照](d1-acceptance-report.md) · [剩余 54 个标题](d1-remaining.csv) · [语言选择与预启动判定](d1-langguard-report.md)
+
+[自动补空格](d1-prefix-report.md) · [汉字间距](d1-refine-report.md) · [混排试验](d1-mixed-spacing.json) · [扩充字符集复测](d1-replay.json)
+
 [同名部队跨兵种的间距复核](d1-profiles-report.md) · [标题与类型名册](d1-roster-report.md) · [标点紧排](d1-spacing-report.md)
 
 [固定窗口标题位置](d1-position-report.md) · [等比缩小](d1-optical-report.md) · [逐像素避让](d1-clearance-report.md) · [负左边距](d1-bearing-report.md)
@@ -27,7 +31,7 @@
 | 任务 | 原稿 | 复核结论 |
 |---|---|---|
 | [G5 字体与授权](G5.md) | [回稿](G5-result.md) | [部分采纳](G5-review.md)，4 个文件均覆盖 39 个样本字符，未选定发行字体。 |
-| [G7 隔离与回退](G7.md) | [回稿](G7-result.md) | [修订矩阵](G7-review.md)，共 11 项。先检查 T01、T08 的离线部分。 |
+| [G7 隔离与回退](G7.md) | [回稿](G7-result.md) | [修订矩阵](G7-review.md)，共 11 项。T01、T08 见[离线选包](d1-language-scope-report.md)和[选项菜单切换](d1-langguard-report.md)。 |
 
 ## G1　按上下文选择窄字形（D1）
 
