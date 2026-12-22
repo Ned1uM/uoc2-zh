@@ -17,6 +17,6 @@
     "UI-02 已关闭，UI-04、UI-07 暂缓",
     "长篇正文与全量排查分阶段进行，尚未启动"
   ],
-  "next_action": "研究分支 D1/enhanced-dynamic-font。UI-06 的 Alpha 1 仅限简中，《卡塞林》150% 初验长名偏瘦。Alpha 2 仅规划，获准后先验证同源宋体短名保真和长名等比缩小。见 UoC2-ZH/reports/dynamic-font-feasibility/README.md。",
+  "next_action": "研究分支 D1/enhanced-dynamic-font。UI-06 的 Alpha 2 已完成 A/B 同源宋体与《卡塞林》五例离线对照。待评估模型交叠和 100% 可读性，C 阶段全量选档、试装及实机均未授权。见 UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-report.md。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }
