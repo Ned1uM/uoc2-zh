@@ -21,7 +21,7 @@ def samples(rt, paths, unit, inputs, ids):
     return output
 
 
-def board(rt, source, ids, before, after, index):
+def board(rt, source, ids, before, after, index, *, labels=("调整前", "合并后")):
     import d1_context as ctx
     cairo = rt.cairo
     scale = p.gap.SCALES[index]
@@ -63,7 +63,7 @@ def board(rt, source, ids, before, after, index):
         label(f"离线原像素     {scale}%     {px} px", width-22, 19, green, right=True)
         box(0, 59, width, 40, (0.13, 0.20, 0.24))
         label("编号", 20, 67)
-        for col, name in enumerate(("调整前", "合并后")):
+        for col, name in enumerate(labels):
             x = side + col*column + spread
             label(name, x, 67, fg, right=True)
             label("间距", x+65, 67, right=True)

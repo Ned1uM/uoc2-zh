@@ -1,6 +1,6 @@
 # 简中 Mod 使用反馈
 
-[v1.5.1 正式版](UoC2-ZH/reports/v1.5.1-stable-acceptance.md)已通过验收。UI-06 的[联合离线复测](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-acceptance-report.md)仍有 54 个标题未达间距要求，[语言隔离](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-langguard-report.md)与实机可读性待验证。长名裁切尚未解决。其他项目按[路线图](ROADMAP.md)分阶段处理。
+[v1.5.1 正式版](UoC2-ZH/reports/v1.5.1-stable-acceptance.md)已通过验收。UI-06 的 [D1 Alpha 1](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-alpha-report.md)已通过名册内双缩放离线间距检查。**UI-06 仍待实机复测**，重点核对长名可辨性、部队切换和撤回恢复。常驻补丁不能自动隔离语言。其他项目按[路线图](ROADMAP.md)分阶段处理。
 
 ## 如何记录
 

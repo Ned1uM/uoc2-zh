@@ -1,12 +1,12 @@
 # 统一指挥 II · 简体中文精校
 
-> **研究分支**　[字体实验与结论](UoC2-ZH/reports/dynamic-font-feasibility/) · [下一阶段执行提示词](UoC2-ZH/reports/dynamic-font-feasibility/stage2/PROMPTS.md)。增强组件尚未发布。
+> **研究分支 · D1 Alpha 1**　[部队标题试装包](UoC2-ZH/release/d1-alpha1/UoC2-ZH-D1-Alpha1.zip) · [试装与撤回](UoC2-ZH/release/d1-alpha1/README.txt) · [离线验收与原尺寸对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-alpha-report.md)。仅配合下方 v1.5.1 使用，尚未实机验证。**只在简体中文下启用，切换语言前先退出并移出增强包。**
 
 **当前稳定版 [v1.5.1](VERSION.md)** 适用于 Steam Build 25892462。用户已实机试用，加载日志和文件指纹验收通过。在本 GitHub 仓库分发。
 
 [下载稳定版 ZIP](UoC2-ZH/release/v1.5.1/UoC2_ZH_Proofread-v1.5.1.zip) · [构建清单](UoC2-ZH/release/v1.5.1/manifest.json) · [验收报告](UoC2-ZH/reports/v1.5.1-stable-acceptance.md) · [修改记录](UoC2-ZH/CHANGELOG.md)
 
-## 安装与卸载
+## 基础汉化包的安装与卸载
 
 1. 退出游戏，确认版本相符。已安装同一候选且语言文件指纹与清单一致的用户无需重装。先排查工坊及本地的其他中文包，避免覆盖已有目录。
 2. 下载上方 Mod ZIP，解压到 `%LOCALAPPDATA%\.uoc2\_packages`。确认该目录下直接是 `UoC2_ZH_Proofread\localization\chi\strings.yml`。GitHub 自动生成的源码包包含整个项目，不用于安装。

@@ -1,6 +1,8 @@
 # 增强型汉化研究 · 名称显示
 
-**[D1-E 联合离线复测](stage2/d1-acceptance-report.md)**　得意黑原型在 100% 和 150% 下有 5,338/5,392 个标题满足所有已知配对的间距要求。与[上一轮](stage2/d1-profiles-report.md)相比新增 72 个，原七例的 13 个配对均达标。仍有 [54 个标题](stage2/d1-remaining.csv)未通过。实机可读性尚未确认。
+**[D1 Alpha 1 · 试装包验收](stage2/d1-alpha-report.md)**　[下载 ZIP](../../release/d1-alpha1/UoC2-ZH-D1-Alpha1.zip) · [试装与撤回](../../release/d1-alpha1/README.txt) · [100%](stage2/d1-alpha-22.png) · [150%](stage2/d1-alpha-33.png)。5,392 个标题在两档缩放下均达到离线间距要求。仅限简体中文，未验证实机可读性与加载。切换语言前须退出游戏并移出本包。
+
+[D1-E 联合离线复测](stage2/d1-acceptance-report.md)曾有 5,338/5,392 个标题通过。Alpha 1 对[其余 54 个](stage2/d1-remaining.csv)分别采用显示简称或调整字距，保留此前各轮离线证据。
 
 [100% 原像素对照](stage2/d1-acceptance-22.png) · [150% 原像素对照](stage2/d1-acceptance-33.png) · [补空格](stage2/d1-prefix-report.md) · [逐字间距](stage2/d1-refine-report.md)
 

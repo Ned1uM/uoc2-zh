@@ -4,7 +4,9 @@
 
 ## 标题字体实验
 
-[联合离线复测与原像素对照](d1-acceptance-report.md) · [剩余 54 个标题](d1-remaining.csv) · [语言选择与预启动判定](d1-langguard-report.md)
+[D1 Alpha 1 试装与验收](d1-alpha-report.md) · [54 个标题的处理记录](d1-alpha-names.csv) · [语言选择与预启动判定](d1-langguard-report.md)
+
+上轮 [D1-E 联合离线复测](d1-acceptance-report.md)与[当时的 54 个未通过标题](d1-remaining.csv)保留为试装包的对照。
 
 [自动补空格](d1-prefix-report.md) · [汉字间距](d1-refine-report.md) · [混排试验](d1-mixed-spacing.json) · [扩充字符集复测](d1-replay.json)
 
