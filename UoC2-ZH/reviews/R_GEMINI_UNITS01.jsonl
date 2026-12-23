@@ -191,7 +191,7 @@
 {"n": 14717, "note": "L. Afr. Div.为轻型非洲师，refs为ger_pzgr_42，德俄一致，保留候选（可与n=14716统筹）。；base/data/campaigns/france.usc/units.yml"}
 {"n": 14716, "note": "LAD为轻型/轻装非洲师，refs为ger_mot_dlc6，德俄一致，保留候选（可与n=14717统筹）。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 11927, "note": "LLD为Luftlande-Division（空降师），refs为ger_lft_40，德俄一致，国别准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 11749, "note": "LwF为Luftwaffen-Feld-Division（空军野战师），refs为ger_lwf_42，德俄一致保留。；base/data/campaigns/france.usc/units.yml"}
+{"n": 11749, "note": "v1.5.2 1944-06-05，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11749。", "text": "德国第20空军野战师"}
 {"n": 11380, "note": "LwSD为Luftwaffen-Sturm-Division（空军风暴师），refs为ger_lwf_42，德俄一致保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 16782, "note": "Panzer-Division为装甲师，关联n=10508“第10装甲师”，refs为ger_pz_42，译名统一保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 11229, "note": "PzC (KG)为装甲军团战斗群，refs为ger_pz_dlc8，德俄一致，暂留待核PzC与PzG。；dlc8/data/campaigns/kursk.usc/units.yml"}
@@ -384,7 +384,7 @@
 {"n": 16296, "note": "Reg.为团，refs为rom_inf_41/dlc3，德俄一致，未擅补兵种准确保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
 {"n": 16325, "note": "罗语Care为坦克/装甲，refs为rom_s_arm_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 13564, "note": "格式统一：refs为rsi_inf_43，关联n=16793且与n=13549一致，补齐引号对齐意大利师体例。；base/data/campaigns/france.usc/units.yml", "text": "第4“蒙特罗萨”山地师"}
-{"n": 13168, "note": "DF为意语步兵师，refs为rsi_inf_43，德俄一致，圣马可译名准确保留。；base/data/campaigns/france.usc/units.yml"}
+{"n": 13168, "note": "v1.5.2 1944-09-01至1945-04-12，蓝字3898。意大利档案证实 San Marco 为第3海军步兵师，1944至1945年利古里亚作战，与13145联查。见专项表 13168。", "text": "意大利第3“圣马可”海军步兵师"}
 {"n": 16793, "note": "全称Divisione alpina \"Monterosa\"，refs为rsi_inf_43，德俄一致，作为长名锚点保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 13549, "note": "DA为意语山地师，refs为rsi_alp_dlc10，德俄一致，与n=13564统一保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 14245, "note": "SA AD为南非装甲师，refs为sa_arm_dlc8，德俄一致，译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
@@ -417,43 +417,43 @@
 {"n": 11554, "note": "KKD为Kosaken-Kavallerie-Division（哥萨克骑兵师），refs为ss_wcav_dlc8，准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 11042, "note": "Lett. 指拉脱维亚，原候选遗漏国籍；Rst 为残部；dlc9/data/campaigns/berlin.usc/units.yml", "text": "党卫军第15拉脱维亚武装掷弹兵师（残部）"}
 {"n": 12518, "note": "Lettische SS-Fw-Br.为拉脱维亚志愿旅，refs为ss_leg_dlc9，德俄一致保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 12548, "note": "SS \"Das Reich\"为党卫军帝国师，refs为ss_pz_dlc8，未擅补装甲师准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
-{"n": 14698, "note": "亲称Florian Geyer与已裁决16419、16420统一为弗洛里安·盖尔；dlc8/data/campaigns/zitadelle.usc/units.yml", "text": "党卫军第8师“弗洛里安·盖尔”"}
-{"n": 11609, "note": "LSSAH为阿道夫·希特勒警卫旗队，refs为ss_pz_dlc8，德俄一致，未擅补装甲师保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
-{"n": 13637, "note": "Polizei为警察师，refs为ss_pzgr_dlc8，德俄一致，未擅补兵种准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
-{"n": 14500, "note": "Prinz Eugen为欧根亲王，refs为ss_geb_dlc8，德俄一致，未擅补山地师准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
-{"n": 13256, "note": "Totenkopf为骷髅，refs为ss_pz_dlc8；候选修正zh重复“第3”，准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
-{"n": 13979, "note": "Wiking为维京，refs为ss_pzgr_dlc8，德俄一致，未擅补兵种准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
+{"n": 12548, "note": "v1.5.2 1943-07-05至1944-01-13，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 12548。", "text": "党卫军第2“帝国”装甲师"}
+{"n": 14698, "note": "v1.5.2 1943-08-16至1943-10-28，蓝字3926。1943年8月与10月共键，专名和编号为剧本显式标识，补骑兵师。见专项表 14698。", "text": "党卫军第8“弗洛里安·盖尔”骑兵师"}
+{"n": 11609, "note": "v1.5.2 1943-07-05至1944-02-07，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 11609。", "text": "党卫军第1“阿道夫·希特勒警卫旗队”装甲师"}
+{"n": 13637, "note": "v1.5.2 1943-10-15至1944-01-14，蓝字3971。同一师横跨1943年10月22日改编，共用通行全称。见专项表 13637。", "text": "党卫军第4“警察”装甲掷弹兵师"}
+{"n": 14500, "note": "v1.5.2 1944-01-21，蓝字3969。Prinz Eugen 对应第7师，与14501、14502一致。见专项表 14500。", "text": "党卫军第7“欧根亲王”志愿山地师"}
+{"n": 13256, "note": "v1.5.2 1943-07-05至1944-01-13，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 13256。", "text": "党卫军第3“骷髅”装甲师"}
+{"n": 13979, "note": "v1.5.2 1943-08-16至1944-01-29，蓝字3971。同一师横跨1943年10月22日改编，共用通行全称。见专项表 13979。", "text": "党卫军第5“维京”装甲师"}
 {"n": 11608, "note": "SS Br为党卫军旅，refs为ss_inf_dlc8/mot_dlc8，德俄一致，译名准确保留。；dlc8/data/campaigns/kursk.usc/units.yml"}
 {"n": 12928, "note": "SS und Pol. GrD为党卫军警察掷弹兵师，refs为ss_pzgr_42，德俄一致保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 12549, "note": "SS-Das Reich，refs为ss_pz_dlc9，与n=12550一致译为装甲师，保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
-{"n": 12874, "note": "术语统一：依试点将“党卫队”改为“党卫军”；LN保留原文缩写不擅补，refs为ss_pzgr_42。；base/data/campaigns/france.usc/units.yml", "text": "党卫军第34“LN”师"}
+{"n": 12874, "note": "v1.5.2 1945-04-05，蓝字3971。1945年4月的 LN 已改编为第34师，对照12875。见专项表 12874。", "text": "党卫军第34“荷兰国土防卫队”志愿掷弹兵师"}
 {"n": 14699, "note": "采纳称号统一的建议，采用已裁决16419、16420的弗洛里安·盖尔；dlc9/data/campaigns/balaton.usc/units.yml", "text": "党卫军第8“弗洛里安·盖尔”骑兵师"}
 {"n": 12691, "note": "SS-FrGren.为党卫军志愿掷弹兵师，refs为ss_inf_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 12761, "note": "SS-Fwg-GrD为志愿掷弹兵师，refs为ss_winf_dlc10，德俄一致，译名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
-{"n": 12277, "note": "Fwg-PzGrD为志愿装甲掷弹兵师，L指兰格马克，refs为ss_wpzgr_dlc10，准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
+{"n": 12277, "note": "v1.5.2 1945-02-15至1945-04-20，蓝字3971。L 与 Langemarck 对应。1944年10月改志愿掷弹兵师，游戏给装甲掷弹兵模型，师名按编制。见专项表 12277。", "text": "党卫军第27“兰格马克”志愿掷弹兵师"}
 {"n": 12006, "note": "Fwg-PzGrD为志愿装甲掷弹兵师，N指尼德兰，refs为ss_wmot_dlc10，准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
-{"n": 12344, "note": "Fwg-PzGrD为志愿装甲掷弹兵师，W指瓦隆人，refs为ss_wpzgr_dlc10，准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
-{"n": 10897, "note": "严重误译修正：13. SS-Geb 'H'的H指Handschar（弯刀），非霍亨斯陶芬（第9师），与n=10898统一。；base/data/campaigns/france.usc/units.yml", "text": "党卫军第13“弯刀”山地师"}
+{"n": 12344, "note": "v1.5.2 1945-02-15至1945-04-20，蓝字3971。W 与 Wallonien 对应。1944年10月改志愿掷弹兵师，区别突击旅与模型。见专项表 12344。", "text": "党卫军第28“瓦隆”志愿掷弹兵师"}
+{"n": 10897, "note": "v1.5.2 1944-04-01至1944-08-10，蓝字3969。Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。见专项表 10897。", "text": "党卫军第13“弯刀”武装山地师（克罗地亚第1）"}
 {"n": 14248, "note": "术语统一：依试点将“党卫队”统一改为“党卫军”，refs为ss_geb_42/dlc10，Nord准确。；base/data/campaigns/france.usc/units.yml", "text": "党卫军第6“北方”山地师"}
 {"n": 14501, "note": "术语统一：依试点将“党卫队”统一改为“党卫军”，PE为欧根亲王，refs为ss_geb_42。；base/data/campaigns/france.usc/units.yml", "text": "党卫军第7“欧根亲王”志愿山地师"}
 {"n": 12762, "note": "SS-GrD为党卫军掷弹兵师，refs为ss_inf_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 11610, "note": "SS-Gren. Rgt.为党卫军掷弹兵团，refs为ss_inf_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 10898, "note": "Handschar意为弯刀，refs为ss_geb_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
-{"n": 14866, "note": "Hohenstaufen为霍亨斯陶芬，refs为ss_pz_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
-{"n": 11323, "note": "Horst Wessel为霍斯特·维瑟尔，refs为ss_pzgr_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
+{"n": 10898, "note": "v1.5.2 1944-10-03至1945-03-06，蓝字3969。Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。见专项表 10898。", "text": "党卫军第13“弯刀”武装山地师（克罗地亚第1）"}
+{"n": 14866, "note": "v1.5.2 1945-03-06，蓝字3970。H 即 Hohenstaufen。统一与16393的中文专名。见专项表 14866。", "text": "党卫军第9“霍亨施陶芬”装甲师"}
+{"n": 11323, "note": "v1.5.2 1944-10-30，蓝字3971。HW 即 Horst Wessel。核第18师志愿装甲掷弹兵编制，专名按16425统一。见专项表 11323。", "text": "党卫军第18“霍斯特·威塞尔”志愿装甲掷弹兵师"}
 {"n": 11611, "note": "SS-Inf-Brig. (mot.)为摩托化党卫军步兵旅，refs为ss_mot_41/wmot_dlc3，德俄一致保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
 {"n": 11612, "note": "LSSAH为阿道夫·希特勒警卫旗队，refs为ss_pz_dlc9，与n=11614统一保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
-{"n": 11935, "note": "M. Theresia指玛丽亚·特雷西亚，refs为ss_cav_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
+{"n": 11935, "note": "v1.5.2 1944-10-09至1944-10-18，蓝字3926。M. Theresia 对应第22志愿骑兵师，补全专名。见专项表 11935。", "text": "党卫军第22“玛丽亚·特蕾西亚”志愿骑兵师"}
 {"n": 12925, "note": "SS-Pol为党卫军警察掷弹兵师，refs为ss_pzgr_dlc10，与n=12926统一保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 13638, "note": "SS-Polizei为警察装甲掷弹兵师，refs为ss_inf/pzgr_dlc9，与n=13639统一保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 13639, "note": "SS-Polizei PzGrD为警察装甲掷弹兵师，refs为ss_wpzgr_dlc10，德俄一致保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 14502, "note": "Prinz Eugen为欧根亲王，refs为ss_geb_dlc9，与n=14501统一保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 12550, "note": "DR为Das Reich（帝国），PzD为装甲师，refs为ss_pz_43/wpz_dlc10，德俄一致保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 14868, "note": "术语统一：依试点将“党卫队”统一改为“党卫军”，H为霍亨斯陶芬，refs为ss_pz_43/dlc10。；base/data/campaigns/france.usc/units.yml", "text": "党卫军第9“霍亨斯陶芬”装甲师"}
+{"n": 14868, "note": "v1.5.2 1944-06-26至1945-06-16，蓝字3970。H 即 Hohenstaufen。统一与16393的中文专名。见专项表 14868。", "text": "党卫军第9“霍亨施陶芬”装甲师"}
 {"n": 11614, "note": "PzD 'LSSAH'为警卫旗队装甲师，refs为ss_wpz_dlc10，与n=11612统一保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 11236, "note": "GvB为Götz von Berlichingen，refs为ss_pzgr_42，译名“古兹·冯·伯利辛根”准确保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 11235, "note": "SS-PzGrD为党卫军装甲掷弹兵师，refs为ss_wpzgr_dlc10，未擅补荣誉名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
+{"n": 11235, "note": "v1.5.2 1944-12-31至1945-03-23，蓝字3971。与11236同为1944年末至1945年初第17师。见专项表 11235。", "text": "党卫军第17“古兹·冯·伯利辛根”装甲掷弹兵师"}
 {"n": 13640, "note": "术语统一：依试点改“党卫队”为“党卫军”，POL展开为“警察”以对齐n=13638/13639。；base/data/campaigns/france.usc/units.yml", "text": "党卫军第4“警察”装甲掷弹兵师"}
 {"n": 11171, "note": "RFSS为Reichsführer-SS（党卫军全国领袖），refs为ss_pzgr_dlc9，德俄一致保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 13258, "note": "Totenkopf为骷髅，refs为ss_pz_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
@@ -622,9 +622,9 @@
 {"n": 16086, "note": "芬兰语Panssaridivisioona为装甲师，refs为fin_arm_dlc8，德俄一致，译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 16758, "note": "芬兰语ratsuväki prk.为骑兵旅，refs为fin_cav_41/dlc3，德俄一致，国别准确保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
 {"n": 16741, "note": "实际引用中的英德俄源均为 aaa，保留原始占位标记及大小写，不扩写未知文字。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 16728, "note": "Großdeutschland即“大德意志”，refs为ger_gd_dlc8，德俄一致，译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
-{"n": 16731, "note": "Großdeutschland即“大德意志”，refs为ger_wmot_dlc5，未擅补师级准确保留。；dlc5/data/campaigns/don.usc/units.yml"}
-{"n": 16732, "note": "Großdeutschland Div.即“大德意志”师，refs为ger_gd_dlc10，与n=16728一致保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
+{"n": 16728, "note": "v1.5.2 1943-07-05至1944-01-22，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16728。", "text": "“大德意志”装甲掷弹兵师"}
+{"n": 16731, "note": "v1.5.2 1943-02-02至1943-02-20，蓝字3755。1942年6月至1943年2月处于团扩师后、改称装甲掷弹兵师前。见专项表 16731。", "text": "“大德意志”摩托化步兵师"}
+{"n": 16732, "note": "v1.5.2 1945-03-23至1945-06-16，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16732。", "text": "“大德意志”装甲掷弹兵师"}
 {"n": 14919, "note": "Alarmeinh.为Alarm-Einheit（警报部队），Rostow为罗斯托夫，refs为ger_winf_dlc5，准确保留。；dlc5/data/campaigns/don.usc/units.yml"}
 {"n": 14963, "note": "Befh.d.Waff.SS为Befehlshaber der Waffen-SS（武装党卫军司令部），refs为ger_bod_44，保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 15015, "note": "Brig. 'Baur'即鲍尔旅，refs为ger_inf_42，德俄一致，人名准确保留。；base/data/campaigns/france.usc/units.yml"}
@@ -647,4 +647,4 @@
 {"n": 14115, "text": "第66“的里亚斯特”摩托化步兵团", "note": "源英德俄称号不一致，按英文游戏主文本Trento/Trieste保留；RFM型号与意大利摩托化模型一致；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ita_mot_dlc7；俄文 66º RFM «Valtellina»。"}
 {"n": 14714, "text": "第8达拉谟轻步兵部队", "note": "同11443团名，源未明示具体营团层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 uk_inf_dlc7。"}
 {"n": 15822, "text": "第10自行车猎兵战斗群", "note": "三处源第10番号，Rdf. Jg.明确自行车猎兵；KG明示战斗群，未给师级；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_wjag_dlc9。"}
-{"n": 13145, "text": "第3“圣马可”海军步兵师", "note": "意大利海军官方历史明确萨洛共和国同名师；原DG简称与海军命名有冲突，保留原译注明源。https://www.marina.difesa.it/il-tuo-futuro-e-il-mare/formazione-in-marina/formazione_specialistica/sbarco/Pagine/storia.aspx 实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 rsi_inf_dlc10。"}
+{"n": 13145, "text": "意大利第3“圣马可”海军步兵师", "note": "v1.5.2 1945-02-21至1945-03-23，蓝字3898。San Marco 海军步兵师，保留已核定专名和师级。见专项表 13145。"}

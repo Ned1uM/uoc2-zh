@@ -2,8 +2,8 @@
 {"n": 15967, "note": "Korück 590.：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第590后方地区指挥部”；dlc4/data/scenarios/seydlitz.usc/units.yml（ger_sich_dlc4）；俄文 Korück 590."}
 {"n": 16779, "note": "zbV. 805：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第805特遣队”；base/data/scenarios/nordwind.usc/units.yml（ger_bod_44）；俄文 zbV. 805"}
 {"n": 16780, "note": "zbV. 905：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第905特遣队”；base/data/scenarios/nordwind.usc/units.yml（ger_bod_44）；俄文 zbV. 905"}
-{"n": 10520, "note": "10. SS-PzD：沿用党卫军名称，PzD 为装甲师；现采用“党卫军第10装甲师”；base/data/scenarios/wacht_am_rhein.usc/units.yml（ss_pz_43）；俄文 10. SS-PzD", "text": "党卫军第10装甲师"}
-{"n": 14867, "note": "9. SS-PzD：沿用党卫军名称，PzD 为装甲师；现采用“党卫军第9装甲师”；base/data/scenarios/wacht_am_rhein.usc/units.yml（ss_pz_43）；俄文 9. SS-PzD", "text": "党卫军第9装甲师"}
+{"n": 10520, "note": "v1.5.2 1944-12-24，蓝字3970。联查10521与16392，1944年12月第10装甲师专名。见专项表 10520。", "text": "党卫军第10“弗伦茨贝格”装甲师"}
+{"n": 14867, "note": "v1.5.2 1944-12-20，蓝字3970。H 即 Hohenstaufen。统一与16393的中文专名。见专项表 14867。", "text": "党卫军第9“霍亨施陶芬”装甲师"}
 {"n": 16727, "note": "\"Algiers\"：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““阿尔及尔””；base/data/scenarios/kasserine_axis.usc/units.yml（ff_inf_42）；俄文 «Algiers»"}
 {"n": 14445, "note": "7. FJD：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第7空降猎兵师”；base/data/scenarios/nordwind.usc/units.yml（ger_fsjg_42）；俄文 7. FJD"}
 {"n": 10509, "note": "10. PzD \"Gerhardt\"：PzD 为装甲师，保持名称和番号；现采用“第10“格哈特”装甲师”；base/data/scenarios/kasserine_axis.usc/units.yml（ger_pz_42）；俄文 10. PzD «Gerhardt»"}
@@ -43,7 +43,7 @@
 {"n": 15362, "note": "Führer-GrD：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“元首掷弹兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 Führer-GrD"}
 {"n": 15605, "note": "Gr-Reg. Sardinien：团级名称与序号及单位资源对应；现采用“撒丁岛掷弹兵团”；dlc6/data/campaigns/desert.usc/units.yml（ger_inf_eu_dlc6）；俄文 Gr-Reg. Sardinien"}
 {"n": 15607, "note": "Gren. Reg. Rhodos：团级名称与序号及单位资源对应；现采用“罗德岛掷弹兵团”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf_dlc9）；俄文 Gren. Reg. Rhodos"}
-{"n": 15615, "note": "Großdeutschland Div.：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“大德意志师”；dlc8/data/campaigns/kursk.usc/units.yml（ger_pz_dlc8）；俄文 Großdeutschland Div."}
+{"n": 15615, "note": "v1.5.2 仅名册，蓝字3756。仅见库尔斯克名册350，按同战役同名部队使用的1943年5月后师名。见专项表 15615。", "text": "“大德意志”装甲掷弹兵师"}
 {"n": 15628, "note": "Gruppe 'Medem'：具名部队或集群的专名及编组描述对应；现采用““梅德姆”集群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_inf_39）；俄文 Gruppe Medem"}
 {"n": 15803, "note": "I/42 Inf Bat.：营级名称与序号及单位资源对应；现采用“第42团1营”；dlc3/data/campaigns/moscow.usc/units.yml（ger_winf_dlc3）；俄文 I/42 Inf Bat."}
 {"n": 15804, "note": "I/FJR 2：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第2空降猎兵团1营”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_fsjg_dlc8）；俄文 I/FJR 2"}
@@ -61,8 +61,8 @@
 {"n": 15733, "note": "II/IR 16：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第16步兵团2营”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_inf_dlc8）；俄文 II/IR 16"}
 {"n": 15734, "note": "II/IR 65 \"Luftlande\"：Luftlande 与4109及机降部队术语一致；现采用“第65步兵团第2营（机降）”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_inf_dlc8）；俄文 II/IR 65 «Luftlande»", "text": "第65步兵团第2营（机降）"}
 {"n": 15787, "note": "IV. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第4军”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 IV. AK"}
-{"n": 15817, "note": "Jäger-Reg. \"HG\"：团级名称与序号及单位资源对应；现采用““HG”猎兵团”；dlc6/data/campaigns/desert.usc/units.yml（ger_fsjg_dlc6）；俄文 Jäger-Reg. «HG»"}
-{"n": 15818, "note": "Jäger-Reg. 'HG'：团级名称与序号及单位资源对应；现采用““HG”猎兵团”；dlc7/data/campaigns/fox.usc/units.yml（ger_fsjg_dlc7）；俄文 Jäger-Reg. «HG»"}
+{"n": 15817, "note": "v1.5.2 1942-12-19至1943-01-05，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15817。", "text": "“赫尔曼·戈林”猎兵团"}
+{"n": 15818, "note": "v1.5.2 1943-01-24，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15818。", "text": "“赫尔曼·戈林”猎兵团"}
 {"n": 15882, "note": "KG \"Schmidhuber\"：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“施米德胡贝尔战斗群”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_pz_dlc8）；俄文 KG «Schmidhuber»"}
 {"n": 15883, "note": "KG 'Adam'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“亚当战斗群”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_inf_dlc4）；俄文 KG «Adam»"}
 {"n": 15884, "note": "KG 'Aldrian'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“阿尔德里安战斗群”；dlc5/data/campaigns/don.usc/units.yml（ger_winf_dlc5）；俄文 KG «Aldrian»"}
@@ -144,7 +144,7 @@
 {"n": 15994, "note": "LXXXIX. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第89军”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 LXXXIX. AK"}
 {"n": 15995, "note": "LXXXVI. AK：AK 为陆军军级单位，罗马数字及残部标记对应；现采用“第86军”；base/data/campaigns/france.usc/units.yml（ger_inf_42）；俄文 LXXXVI. AK"}
 {"n": 16073, "note": "Ost Btl：营级名称与序号及单位资源对应；现采用“东部营”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Ost Btl"}
-{"n": 16095, "note": "Panzer-Reg. 'HG'：团级名称与序号及单位资源对应；现采用““HG”装甲团”；dlc6/data/campaigns/desert.usc/units.yml（ger_pz_eu_dlc6）；俄文 Panzer-Reg. «HG»"}
+{"n": 16095, "note": "v1.5.2 1943-03-30，蓝字3756。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16095。", "text": "“赫尔曼·戈林”装甲团"}
 {"n": 16122, "note": "Polizei：Polizei 对应游戏单位类型 ger_pol，联查3923警察部队；现采用“警察部队”；dlc2/data/campaigns/barbarossa.usc/units.yml（ger_pol_41）；俄文 Polizei", "text": "警察部队"}
 {"n": 16198, "note": "Pz-Ausb-Vbd. 'Böhmen'：与16197同名同语义；现采用“波希米亚装甲训练部队”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pz_dlc10）；俄文 Pz-Ausb-Vbd. 'Böhmen'", "text": "波希米亚装甲训练部队"}
 {"n": 16197, "note": "Pz-Ausb-Vbd. ‘Böhmen’：Pz-Ausb-Vbd 为装甲训练部队，Vbd 指部队/编队；现采用“波希米亚装甲训练部队”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 Pz-Ausb-Vbd. ‘Böhmen’", "text": "波希米亚装甲训练部队"}
@@ -158,7 +158,7 @@
 {"n": 16154, "text": "肯普夫装甲师", "note": "PzD 'Kempf'：PzD 为装甲师，保持名称和番号；现采用“坎普夫装甲师”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_pz_39）；俄文 PzD «Kempf» 与人物3369 Werner Kempf 肯普夫一致。"}
 {"n": 16155, "note": "PzD 'Lehr'：与16146同名，保留PzD师级编制；现采用“装甲教导师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pz_dlc10）；俄文 PzD «Lehr»", "text": "装甲教导师"}
 {"n": 16156, "note": "PzD 'Müncheberg'：PzD 为装甲师，保持名称和番号；现采用““明谢贝格”装甲师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pz_dlc10）；俄文 PzD 'Müncheberg'"}
-{"n": 16145, "note": "PzD HG：PzD 为装甲师，保持名称和番号；现采用“HG装甲师”；base/data/campaigns/france.usc/units.yml（ger_pz_42）；俄文 PzD HG"}
+{"n": 16145, "note": "v1.5.2 1943-07-09至1944-10-05，蓝字3756。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16145。", "text": "“赫尔曼·戈林”装甲师"}
 {"n": 16146, "note": "PzD Lehr：Lehr 指教导编制，参16006教导旅、16007教导团；现采用“装甲教导师”；base/data/campaigns/france.usc/units.yml（ger_pz_42）；俄文 PzD Lehr", "text": "装甲教导师"}
 {"n": 16147, "note": "PzD ‘Holstein’：PzD 为装甲师，保持名称和番号；现采用““荷尔斯泰因”装甲师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pz_dlc9）；俄文 PzD ‘Holstein’"}
 {"n": 16148, "note": "PzD ‘Müncheberg’：PzD 为装甲师，保持名称和番号；现采用““明谢贝格”装甲师”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pz_dlc9）；俄文 PzD ‘Müncheberg’"}
@@ -221,8 +221,8 @@
 {"n": 16707, "note": "XXXXVII. PzK：PzK 为装甲军，罗马数字按番号对应；现采用“第47装甲军”；base/data/campaigns/france.usc/units.yml（ger_mot_42）；俄文 XXXXVII. PzK"}
 {"n": 16776, "note": "z.b.V. \"Aosta\"：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用““奥斯塔”特遣队”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_res_dlc10）；俄文 z.b.V. \"Aosta\""}
 {"n": 16778, "note": "zbV 'Kaukasien'：Kaukasien 是高加索的德语称呼；z.b.V.为特遣；现采用““高加索”特遣队”；dlc4/data/campaigns/stalingrad.usc/units.yml（ger_pzgr_dlc4）；俄文 zbV «Kaukasien»", "text": "“高加索”特遣队"}
-{"n": 16719, "note": "‘Großdeutschland’ Div.：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“大德意志师”；dlc8/data/campaigns/kursk.usc/units.yml（ger_gd_dlc8）；俄文 «Großdeutschland» Div."}
-{"n": 16720, "note": "‘Großdeutschland’ Div. (KG)：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用“大德意志师（战斗群）”；dlc9/data/campaigns/berlin.usc/units.yml（ger_gd_dlc9）；俄文 ‘Großdeutschland’ Div. (KG)"}
+{"n": 16719, "note": "v1.5.2 1943-07-04至1945-01-22，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16719。", "text": "“大德意志”装甲掷弹兵师"}
+{"n": 16720, "note": "v1.5.2 1944-10-05至1945-01-18，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16720。", "text": "“大德意志”装甲掷弹兵师（战斗群）"}
 {"n": 15081, "note": "Cretan Irregulars：非正规军名称，民族/地点和分组保留；现采用“克里特岛非正规军”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（gr_inf_40）；俄文 Cretan Irregulars"}
 {"n": 15297, "note": "Evros Bde.：旅级称号与序号、国别和单位资源一致；现采用“埃夫罗斯旅”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（gr_inf_40）；俄文 Evros Bde."}
 {"n": 15796, "note": "I ΜΠ：希腊 ΜΠ 为步兵师，罗马数字与中文番号对应；现采用“希腊第1步兵师”；dlc6/data/campaigns/desert.usc/units.yml（gr_inf_dlc6）；俄文 I ΜΠ"}
@@ -414,12 +414,12 @@
 {"n": 16444, "note": "SS-Br. ‘Langemarck’：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“兰格马克”旅”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Langemarck’"}
 {"n": 16445, "note": "SS-Br. ‘Langemarck’ (KG)：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“兰格马克”旅（战斗群）”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Langemarck’ (KG)"}
 {"n": 16446, "note": "SS-Br. ‘Nederland’：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“尼德兰”旅”；dlc9/data/campaigns/berlin.usc/units.yml（ss_mot_dlc9）；俄文 SS-Br. ‘Nederland’"}
-{"n": 16447, "note": "SS-Br. ‘Wallonien’：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“瓦隆人”旅”；dlc8/data/campaigns/kursk.usc/units.yml（ss_leg_dlc8）；俄文 SS-Br. «Wallonien»"}
-{"n": 16448, "note": "SS-Br. ‘Wallonien’ (KG)：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“瓦隆人”旅（战斗群）”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Wallonien’ (KG)"}
-{"n": 16449, "note": "SS-Br. ‘Wallonien’ (Ma)：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“瓦隆人”旅（主力）”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Wallonien’ (Ma)"}
-{"n": 16451, "note": "SS-Brig. ‘Wallonien’：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“瓦隆人”旅”；dlc9/data/campaigns/berlin.usc/units.yml（ss_wleg_dlc9）；俄文 SS-Brig. ‘Wallonien’"}
-{"n": 16453, "note": "SS-IR 'AH'：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用““AH”党卫军步兵团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ss_mot_40）；俄文 SS-IR «AH»"}
-{"n": 16454, "note": "SS-IR 'DF'：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用““DF”党卫军步兵团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ss_mot_40）；俄文 SS-IR «DF»"}
+{"n": 16447, "note": "v1.5.2 1943-11-04至1945-02-10，蓝字2988。SS-Br. 或 SS-Brig. 明示旅级，与16460联查。1945年关卡仍明列旅，不改为第28师。见专项表 16447。", "text": "党卫军第5“瓦隆”志愿突击旅"}
+{"n": 16448, "note": "v1.5.2 1945-04-16，蓝字2988。SS-Br. 或 SS-Brig. 明示旅级，与16460联查。1945年关卡仍明列旅，不改为第28师。见专项表 16448。", "text": "党卫军第5“瓦隆”志愿突击旅（战斗群）"}
+{"n": 16449, "note": "v1.5.2 1944-09-14，蓝字2988。SS-Br. 或 SS-Brig. 明示旅级，与16460联查。1945年关卡仍明列旅，不改为第28师。见专项表 16449。", "text": "党卫军第5“瓦隆”志愿突击旅（主力）"}
+{"n": 16451, "note": "v1.5.2 1944-01-24，蓝字2988。SS-Br. 或 SS-Brig. 明示旅级，与16460联查。1945年关卡仍明列旅，不改为第28师。见专项表 16451。", "text": "党卫军第5“瓦隆”志愿突击旅"}
+{"n": 16453, "note": "v1.5.2 1939-09-01至1940-09-12，蓝字4125。1939至1940年SS-IR明列团级，AH 指当时警卫旗队，区别15984。见专项表 16453。", "text": "党卫军“阿道夫·希特勒警卫旗队”步兵团"}
+{"n": 16454, "note": "v1.5.2 1940-04-18至1940-05-10，蓝字4125。1940年DF为 Der Führer 团，联查16417。见专项表 16454。", "text": "党卫军“元首”步兵团"}
 {"n": 16455, "note": "SS-IR 'Germania'：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用““日耳曼尼亚”党卫军步兵团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ss_mot_40）；俄文 SS-IR «Germania»"}
 {"n": 16458, "note": "SS-Kav.Br.：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军骑兵旅”；dlc2/data/campaigns/barbarossa.usc/units.yml（ss_cav_41）；俄文 SS-Kav.Br."}
 {"n": 16461, "note": "SS-St.Br. 'Dirlewanger'：SS-St.Br. Sturmbrigade 为突击旅，同类词汇保持突击名称；现采用“党卫军“德吕万格”突击旅”；dlc9/data/campaigns/berlin.usc/units.yml（ss_inf_dlc9）；俄文 SS-St.Br. 'Dirlewanger'", "text": "党卫军“德吕万格”突击旅"}

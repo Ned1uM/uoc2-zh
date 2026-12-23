@@ -2,7 +2,7 @@
 {"n": 2849, "note": "Hungarian Mountaineers：游戏资源原始标签，俄文 Венгерские горные стрелки，现译“匈牙利山地步兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/hun_mtn_dlc9.yml"}
 {"n": 2935, "note": "Czechoslovak：游戏资源原始标签，俄文 Чехословаки，现译“捷克斯洛伐克”保留名称、型号或类别信息；base/data/entity_types/nationalities.yml"}
 {"n": 2957, "note": "Yugoslav Partisans：游戏资源原始标签，俄文 Югославские партизаны，现译“南斯拉夫游击队”保留名称、型号或类别信息；base/data/entity_types/unit_types/yug_s_inf_dlc9.yml"}
-{"n": 2987, "note": "Großdeutschland：游戏资源原始标签，俄文 Großdeutschland，现译“大德意志”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_gd_dlc10.yml、base/data/entity_types/unit_types/ger_gd_dlc8.yml"}
+{"n": 2987, "note": "v1.5.2 3种类型，5个共用名称。三种 ger_gd 型均为装甲类，保留专名，蓝字补明游戏兵种。见专项表 2987。", "text": "大德意志装甲部队"}
 {"n": 2988, "note": "SS Waffen Grenadier：游戏资源原始标签，俄文 SS Waffen Grenadier，现译“武装党卫军掷弹兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/ss_leg_dlc10.yml、base/data/entity_types/unit_types/ss_leg_dlc8.yml"}
 {"n": 3041, "note": "KV-85：游戏资源同组 KV-85，俄文 КВ-85，现译“KV-85”保留名称、型号或类别信息；base/data/entity_types/specialists/sov_heavy_tank_dlc8_opt.yml、base/data/entity_types/specialists/sov_heavy_tank_dlc9.yml"}
 {"n": 3042, "note": "KV-85：游戏资源同组 KV-85，俄文 КВ-85，现译“KV-85坦克”保留名称、型号或类别信息；base/data/entity_types/specialists/sov_heavy_tank_dlc8_opt.yml、base/data/entity_types/specialists/sov_heavy_tank_dlc9.yml"}
@@ -152,7 +152,7 @@
 {"n": 3743, "note": "German Leichte Inf.：游戏资源原始标签，俄文 Немецкая легкая пехота，现译“德国轻装步兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_jag_41.yml、base/data/entity_types/unit_types/ger_jag_dlc10.yml"}
 {"n": 3745, "note": "German Volkssturm：游戏资源原始标签，俄文 Немецкий фольксштурм，现译“德国国民突击队”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_inf3_dlc9.yml"}
 {"n": 3753, "note": "German Leichte：游戏资源原始标签，俄文 Немецкие легкие дивизии，现译“德国轻装部队”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_lei_39.yml"}
-{"n": 3754, "note": "German Luftwaffe：游戏资源原始标签，俄文 Немецкие ВВС，现译“德国空军”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_lwf_42.yml、base/data/entity_types/unit_types/ger_lwf_dlc10.yml"}
+{"n": 3754, "note": "v1.5.2 6种类型，51个共用名称。六种步行母型共用，涵盖空军野战师、高射炮师、应急营等地面作战单位。见专项表 3754。", "text": "德国空军地面部队"}
 {"n": 3756, "note": "German Panzer：游戏资源原始标签，俄文 Немецкая бронетехника，现译“德国装甲部队”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_pz1_dlc3.yml、base/data/entity_types/unit_types/ger_pz2_dlc3.yml"}
 {"n": 3757, "note": "German Panzergrenadier：游戏资源原始标签，俄文 Немецкие панцергренадеры，现译“德国装甲掷弹兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_mech_dlc6.yml、base/data/entity_types/unit_types/ger_mech_dlc7.yml"}
 {"n": 3760, "note": "Sd.Kfz. 250：游戏资源同组 Sd.Kfz. 250，俄文 Sd.Kfz. 250，现译“Sd.Kfz.250”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_recon_42.yml、base/data/entity_types/specialists/ger_recon_dlc10.yml"}
@@ -206,7 +206,7 @@
 {"n": 3919, "note": "Soviet Motor Rifles：游戏资源原始标签，俄文 Советские мотострелки，现译“苏联摩托化步兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/sov_gwmrd_dlc3.yml、base/data/entity_types/unit_types/sov_mrd_41.yml"}
 {"n": 3920, "note": "Soviet Mountaineers：游戏资源原始标签，俄文 Советские горные стрелки，现译“苏联山地兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/sov_a_mtn_dlc4.yml、base/data/entity_types/unit_types/sov_a_mtn_dlc7.yml"}
 {"n": 3923, "note": "German Police Unit：游戏资源原始标签，俄文 Немецкий полицейский юнит，现译“德国警察部队”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_pol_41.yml、base/data/entity_types/unit_types/ger_pol_dlc3.yml"}
-{"n": 3924, "note": "German Training Unit：游戏资源原始标签，俄文 Немецкий тренировочный юнит，现译“德国训练部队”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_lehr_41.yml、base/data/entity_types/unit_types/ger_pzgr_dlc3.yml"}
+{"n": 3924, "note": "v1.5.2 2种类型，1个共用名称。两种类型均只对应16006第900教导旅，Lehr 和 Training Unit 依既有教导部队译法统一。见专项表 3924。", "text": "德国教导部队"}
 {"n": 3938, "note": "203mm M1931：游戏资源同组 203mm howitzer M1931 (B-4)，俄文 203-мм гаубица Б-4，现译“M1931式203毫米榴弹炮”保留名称、型号或类别信息；base/data/entity_types/specialists/sov_towed_arty_42_opt.yml、base/data/entity_types/specialists/sov_towed_arty_dlc8_opt.yml"}
 {"n": 3939, "note": "203mm howitzer M1931 (B-4)：游戏资源同组 203mm M1931，俄文 203-мм гаубица обр. 1931 г. (Б-4)，现译“B-4型M1931式203毫米榴弹炮”保留名称、型号或类别信息；base/data/entity_types/specialists/sov_towed_arty_42_opt.yml、base/data/entity_types/specialists/sov_towed_arty_dlc8_opt.yml"}
 {"n": 3968, "note": "Soviet：游戏资源原始标签，俄文 Советск.，现译“苏联”保留名称、型号或类别信息；base/data/entity_types/nationalities.yml"}
@@ -262,7 +262,7 @@
 {"n": 4104, "note": "French Fortress：游戏资源原始标签，俄文 Французская крепость，现译“法国要塞部队”保留名称、型号或类别信息；base/data/entity_types/unit_types/fr_for_40.yml"}
 {"n": 4109, "note": "German Luftlande：游戏资源原始标签，俄文 Немецкие десантники，现译“德国机降部队”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_lft_40.yml"}
 {"n": 4113, "note": "Italian Alpini：游戏资源原始标签，俄文 Итальянские альп. стрелки，现译“意大利山地部队”保留名称、型号或类别信息；base/data/entity_types/unit_types/ita_alp_39.yml、base/data/entity_types/unit_types/ita_alp_dlc4.yml"}
-{"n": 4115, "note": "Italian Motortransport：游戏资源原始标签，俄文 Итальянская мотор. пехота，现译“意大利汽车运输部队”保留名称、型号或类别信息；base/data/entity_types/unit_types/ita_mot_40.yml、base/data/entity_types/unit_types/ita_mot_dlc4.yml"}
+{"n": 4115, "note": "v1.5.2 2种类型，2个共用名称。都灵、帕苏比奥两个可车运步兵师。Motortransport 在此指运载方式，区别运输勤务。见专项表 4115。", "text": "意大利车运步兵"}
 {"n": 4116, "note": "Italian Paratroopers：游戏资源原始标签，俄文 Итальянские парашютисты，现译“意大利伞兵”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
 {"n": 4123, "note": "Spanish Cavalry：游戏资源原始标签，俄文 Испанская кавалерия，现译“西班牙骑兵”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
 {"n": 4132, "note": "Swiss Mountaineers：游戏资源原始标签，俄文 Швейцарские горные стрелки，现译“瑞士山地兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/sws_a_mtn_dlc10.yml、base/data/entity_types/unit_types/sws_mtn_40.yml"}

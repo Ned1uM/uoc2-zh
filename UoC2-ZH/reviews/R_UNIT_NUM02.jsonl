@@ -265,7 +265,7 @@
 {"n": 15208, "note": "Divizia 2 Munte：按 Divizia # Munte 与 罗马尼亚第#山地师 对照国籍、编制及部队编号 2，现译保留；rom_mtn_dlc4；dlc4/data/campaigns/stalingrad.usc/units.yml"}
 {"n": 15212, "note": "Divizia 3 Munte：按 Divizia # Munte 与 罗马尼亚第#山地师 对照国籍、编制及部队编号 3，现译保留；rom_mtn_dlc4；dlc4/data/campaigns/stalingrad.usc/units.yml"}
 {"n": 15218, "note": "Divizia 4 Munte：按 Divizia # Munte 与 罗马尼亚第#山地师 对照国籍、编制及部队编号 4，现译保留；rom_mtn_dlc4；dlc4/data/campaigns/stalingrad.usc/units.yml"}
-{"n": 11606, "note": "1. SA Bde.：按 #. SA Bde. 与 南非第#旅 对照国籍、编制及部队编号 1，现译保留；sa_inf_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
+{"n": 11606, "note": "v1.5.2 1941-01-24至1942-10-23，蓝字3197。南非档案明确 1st South African Infantry Brigade，任务史与原中文相符。见专项表 11606。", "text": "南非第1步兵旅"}
 {"n": 12546, "note": "2. SA Bde.：按 #. SA Bde. 与 南非第#旅 对照国籍、编制及部队编号 2，现译保留；sa_inf_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 13255, "note": "3. SA Bde.：按 #. SA Bde. 与 南非第#旅 对照国籍、编制及部队编号 3，现译保留；sa_inf_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 13636, "note": "4. SA Bde.：按 #. SA Bde. 与 南非第#旅 对照国籍、编制及部队编号 4，现译保留；sa_inf_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
@@ -367,9 +367,9 @@
 {"n": 11485, "note": "1. FjD KG1：按 #. FjD KG# 与 第#空降猎兵师第#战斗群 对照国籍、编制及部队编号 1、1，现译保留；ger_fsjg_42；base/data/campaigns/france.usc/units.yml"}
 {"n": 11486, "note": "1. FjD KG2：按 #. FjD KG# 与 第#空降猎兵师第#战斗群 对照国籍、编制及部队编号 1、2，现译保留；ger_fsjg_42；base/data/campaigns/france.usc/units.yml"}
 {"n": 11487, "note": "1. FjD KG3：按 #. FjD KG# 与 第#空降猎兵师第#战斗群 对照国籍、编制及部队编号 1、3，现译保留；ger_fsjg_42；base/data/campaigns/france.usc/units.yml"}
-{"n": 11368, "note": "19. Flak-Div.：按 #. Flak-Div. 与 第#高炮师 对照国籍、编制及部队编号 19，现译保留；ger_inf_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 11982, "note": "23. Flak-Div.：按 #. Flak-Div. 与 第#高炮师 对照国籍、编制及部队编号 23，现译保留；ger_lwf_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 14826, "note": "9. Flak-Div.：按 #. Flak-Div. 与 第#高炮师 对照国籍、编制及部队编号 9，现译保留；ger_lwf_dlc4；dlc4/data/campaigns/stalingrad.usc/units.yml"}
+{"n": 11368, "note": "v1.5.2 1942-10-23至1943-03-19，蓝字3741。Flak-Div. 的完整兵种名为高射炮师，分别核对9、19、23师。见专项表 11368。", "text": "第19高射炮师"}
+{"n": 11982, "note": "v1.5.2 1945-04-16，蓝字3754。Flak-Div. 的完整兵种名为高射炮师，分别核对9、19、23师。见专项表 11982。", "text": "第23高射炮师"}
+{"n": 14826, "note": "v1.5.2 1942-09-14，蓝字3754。Flak-Div. 的完整兵种名为高射炮师，分别核对9、19、23师。见专项表 14826。", "text": "第9高射炮师"}
 {"n": 11490, "note": "1. FsjgD：按 #. FsjgD 与 第#空降猎兵师 对照国籍、编制及部队编号 1，现译保留；ger_fsjg_dlc8；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 12483, "note": "2. FsjgD：按 #. FsjgD 与 第#空降猎兵师 对照国籍、编制及部队编号 2，现译保留；ger_fsjg_dlc8；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 13579, "note": "4. FsjgD：按 #. FsjgD 与 第#空降猎兵师 对照国籍、编制及部队编号 4，现译保留；ger_fsjg_dlc8；dlc8/data/campaigns/zitadelle.usc/units.yml"}
@@ -560,10 +560,10 @@
 {"n": 15461, "note": "Gebirgs-Reg. 85：按 Gebirgs-Reg. # 与 第#山地团 对照国籍、编制及部队编号 85，现译保留；ger_geb_dlc7；dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 15462, "note": "Gebirgsjäger-Reg. 141：按 Gebirgsjäger-Reg. # 与 第#山地猎兵团 对照国籍、编制及部队编号 141，现译保留；ger_geb_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 15463, "note": "Gebirgsjäger-Reg. 143：按 Gebirgsjäger-Reg. # 与 第#山地猎兵团 对照国籍、编制及部队编号 143，现译保留；ger_geb_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 15598, "note": "Gr-Reg. 1 \"HG\"：按 Gr-Reg. # \"HG\" 与 第#“HG”掷弹兵团 对照国籍、编制及部队编号 1，现译保留；ger_fsjg_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 15600, "note": "Gr-Reg. 2 \"HG\"：按 Gr-Reg. # \"HG\" 与 第#“HG”掷弹兵团 对照国籍、编制及部队编号 2，现译保留；ger_fsjg_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 15599, "note": "Gr-Reg. 1 'HG'：按 Gr-Reg. # 'HG' 与 第#“HG”掷弹兵团 对照国籍、编制及部队编号 1，现译保留；ger_fsjg_dlc7；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 15601, "note": "Gr-Reg. 2 'HG'：按 Gr-Reg. # 'HG' 与 第#“HG”掷弹兵团 对照国籍、编制及部队编号 2，现译保留；ger_fsjg_dlc7；dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 15598, "note": "v1.5.2 1942-12-23至1943-01-05，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15598。", "text": "第1“赫尔曼·戈林”掷弹兵团"}
+{"n": 15600, "note": "v1.5.2 1942-12-23至1943-01-05，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15600。", "text": "第2“赫尔曼·戈林”掷弹兵团"}
+{"n": 15599, "note": "v1.5.2 1943-01-24，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15599。", "text": "第1“赫尔曼·戈林”掷弹兵团"}
+{"n": 15601, "note": "v1.5.2 1943-01-24，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15601。", "text": "第2“赫尔曼·戈林”掷弹兵团"}
 {"n": 15821, "note": "Jg. 10：按 Jg. # 与 第#猎兵师 对照国籍、编制及部队编号 10，现译保留；ger_wjag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 15823, "note": "Jg. 28：按 Jg. # 与 第#猎兵师 对照国籍、编制及部队编号 28，现译保留；ger_wjag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 16119, "note": "Pol. Rgt. 14：按 Pol. Rgt. # 与 第#警察团 对照国籍、编制及部队编号 14，现译保留；ger_pol_dlc5；dlc5/data/campaigns/don.usc/units.yml"}
@@ -572,10 +572,10 @@
 {"n": 16152, "text": "第2“统帅堂”装甲师", "note": "PzD 'Feldherrnhalle' 2：番号放在部队名称前，符合既有语序，核对序号 2；ger_pzgr_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 16171, "note": "PzJg. Abt. 561：按 PzJg. Abt. # 与 第#坦克歼击营 对照国籍、编制及部队编号 561，现译保留；ger_pzgr_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 16172, "note": "PzJg. Abt. 662：按 PzJg. Abt. # 与 第#坦克歼击营 对照国籍、编制及部队编号 662，现译保留；ger_pzgr_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 16210, "note": "Pzgr-Reg. 1 'HG'：按 Pzgr-Reg. # 'HG' 与 第#“HG”装甲掷弹兵团 对照国籍、编制及部队编号 1，现译保留；ger_mech_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 16214, "note": "Pzgr-Reg. 2 'HG'：按 Pzgr-Reg. # 'HG' 与 第#“HG”装甲掷弹兵团 对照国籍、编制及部队编号 2，现译保留；ger_mech_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 16208, "note": "Pzgr-Reg. 1 HG：按 Pzgr-Reg. # HG 与 第#“HG”装甲掷弹兵团 对照国籍、编制及部队编号 1，现译保留；ger_pzgr_dlc7；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 16212, "note": "Pzgr-Reg. 2 HG：按 Pzgr-Reg. # HG 与 第#“HG”装甲掷弹兵团 对照国籍、编制及部队编号 2，现译保留；ger_pzgr_dlc7；dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 16210, "note": "v1.5.2 1943-03-30，蓝字3757。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16210。", "text": "第1“赫尔曼·戈林”装甲掷弹兵团"}
+{"n": 16214, "note": "v1.5.2 1943-03-30，蓝字3757。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16214。", "text": "第2“赫尔曼·戈林”装甲掷弹兵团"}
+{"n": 16208, "note": "v1.5.2 1943-01-22，蓝字3757。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16208。", "text": "第1“赫尔曼·戈林”装甲掷弹兵团"}
+{"n": 16212, "note": "v1.5.2 1943-01-22，蓝字3757。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16212。", "text": "第2“赫尔曼·戈林”装甲掷弹兵团"}
 {"n": 16209, "note": "Pzgr-Reg. 1 Sardinien：按 Pzgr-Reg. # Sardinien 与 第#撒丁岛装甲掷弹兵团 对照国籍、编制及部队编号 1，现译保留；ger_mech_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 16213, "note": "Pzgr-Reg. 2 Sardinien：按 Pzgr-Reg. # Sardinien 与 第#撒丁岛装甲掷弹兵团 对照国籍、编制及部队编号 2，现译保留；ger_mech_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 16531, "note": "Straßen-Bau 1：按 Straßen-Bau # 与 第#修路部队 对照国籍、编制及部队编号 1，现译保留；ger_sich_dlc5；dlc5/data/campaigns/don.usc/units.yml"}

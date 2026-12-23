@@ -10,7 +10,7 @@
 {"n": 10616, "note": "Bde. Group 为旅战斗群，原短名没有步兵字样，11番号与层级准确。 dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 10638, "note": "KDP 为 Karpacka Dywizja Piechoty，pol_inf_39及11番号对应喀尔巴阡步兵师。 dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 10642, "note": "Lw Feld. D 为 Luftwaffen-Feld-Division，空军野战师与 ger_lwf_dlc9、11番号对应。 dlc9/data/campaigns/balaton.usc/units.yml"}
-{"n": 10658, "note": "Nordland 已审16398及目标5608统一北欧；英文为省略兵种的党卫军11师短名，现译适用。 dlc8/data/campaigns/zitadelle.usc/units.yml"}
+{"n": 10658, "note": "v1.5.2 1944-01-14，蓝字3971。1944年1月的第11师，联查10659。见专项表 10658。", "text": "党卫军第11“北欧”志愿装甲掷弹兵师"}
 {"n": 10659, "note": "Fwg-PzGrD 对应志愿装甲掷弹兵师，N 对照同批10658 Nordland 与已审5608采用北欧。 dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 10660, "note": "Norland 是 Nordland 的源拼写变体，与10658、10659及已审5608的北欧统一。 dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 10715, "note": "俄文126-й ЛГСК 为 лёгкий горнострелковый корпус，结合 sov_mtn_dlc9 确认轻型山地步兵军。 dlc9/data/campaigns/berlin.usc/units.yml", "text": "第126轻型山地步兵军"}
