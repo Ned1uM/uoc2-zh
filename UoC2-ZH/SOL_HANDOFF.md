@@ -15,7 +15,7 @@ python -B -X utf8 tools/project_status.py
 
 [v1.5.1 正式版](reports/v1.5.1-stable-acceptance.md)已完成实机验收。16,805 条英文分支均有复核记录，22 条暂译留待补证。
 
-研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 2 离线结果](reports/dynamic-font-feasibility/stage2/d1-serif-report.md)和[实机记录与验收](reports/dynamic-font-feasibility/stage2/TESTS.md)。Alpha 1 仅限简中，试装包和清单按标签保留。基础包与增强包分别验收，维护文档不启动开发。
+研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 2 试装包与离线验收](reports/dynamic-font-feasibility/stage2/d1-serif-alpha-report.md)和[实机记录与验收](reports/dynamic-font-feasibility/stage2/TESTS.md)。两个 Alpha 包互斥，均仅限简中。Alpha 1 有五例实机初验，Alpha 2 尚未实机。基础包与增强包分别验收，维护文档不启动开发。
 
 ## 技能调用
 

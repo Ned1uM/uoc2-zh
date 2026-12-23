@@ -6,11 +6,11 @@
 
 ## 可选的部队标题增强
 
-本分支维护 D1。[Alpha 2 同源宋体原型](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-report.md)已完成《卡塞林》五例离线对照，尚无安装包。查看 [100% 原图](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-100.png) 和 [150% 原图](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-150.png)。
+本分支提供简中专用的 [D1 Alpha 2 试装包](UoC2-ZH/release/d1-alpha2/UoC2-ZH-D1-Alpha2.zip)和[安装与撤回说明](UoC2-ZH/release/d1-alpha2/README.txt)。同源宋体已完成[全量离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-alpha-report.md)，实机待测。查看《卡塞林》与其他长名的 [100% 原图](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-alpha-100.png) 和 [150% 原图](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-alpha-150.png)。
 
 [下载 Alpha 1 ZIP](UoC2-ZH/release/d1-alpha1/UoC2-ZH-D1-Alpha1.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha1/README.txt) · [实机记录](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-alpha-report.md)
 
-Alpha 1 使用得意黑。《卡塞林》150% 缩放初验中五个名称均完整，两个长名偏瘦。**仅限简中，切换语言前请完全退出游戏并移出增强包。**
+Alpha 1 使用得意黑。《卡塞林》150% 缩放初验中五个名称均完整，两个长名偏瘦。**同一时间只启用一个增强包。仅限简中，切换语言前请完全退出游戏并移出增强包。**
 
 ## 基础汉化包的安装与卸载
 

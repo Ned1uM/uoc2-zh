@@ -17,6 +17,6 @@
     "UI-02 已关闭，UI-04、UI-07 暂缓",
     "长篇正文与全量排查分阶段进行，尚未启动"
   ],
-  "next_action": "研究分支 D1/enhanced-dynamic-font。UI-06 的 Alpha 2 已完成 A/B 同源宋体与《卡塞林》五例离线对照。待评估模型交叠和 100% 可读性，C 阶段全量选档、试装及实机均未授权。见 UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-report.md。",
+  "next_action": "研究分支 D1/enhanced-dynamic-font。UI-06 的 D1 Alpha 2 同源宋体试装包已通过 5,392 个标题、10,542 个已知配对的两档离线检查和隔离撤回。等待单独授权后再试装，重点实测 100% 可读性、模型交叠、显示简称和实机撤回。见 UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-alpha-report.md。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }

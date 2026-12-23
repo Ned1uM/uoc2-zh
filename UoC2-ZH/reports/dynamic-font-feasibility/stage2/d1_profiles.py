@@ -100,7 +100,7 @@ def read_roster():
     return direct, conditional, roster.load_type_resources()
 
 
-def load_all(rt, work, sources, build_fonts=True):
+def load_all(rt, work, sources, build_fonts=True, strong_masks=None):
     """Derive per-type profiles, with an independent path resolution check."""
     import d1_population as pop
     pairs, conditional, resources = read_roster()
@@ -134,8 +134,14 @@ def load_all(rt, work, sources, build_fonts=True):
             color = unit["unit_type_colors"][desc["faction"]]
             for scale, layout in layouts.items():
                 if (digest, scale) not in cache:
-                    rows = gap.portrait_masks(rt, kind, layout, asset_scale, paths)[1]
-                    cache[digest, scale] = {y: max(xs) for y, xs in rows.items()}
+                    masks = gap.portrait_masks(rt, kind, layout, asset_scale, paths)
+                    cache[digest, scale] = {y: max(xs) for y, xs in masks[1].items()}
+                    if strong_masks is not None:
+                        strong_masks[digest, scale] = {
+                            y: sum(1 << x for x in xs if x >= 0) for y, xs in masks[128].items()
+                        }
+                if strong_masks is not None:
+                    strong_masks[kind, scale] = strong_masks[digest, scale]
                 at = (layout["title_anchor_after_shadow"][0], pos.anchor_for(unit["unit_type_h"], scale))
                 data, sub = render(unit["unit_type_font"], subtitle, scale, at, color)
                 require(not data["missing"], "Missing subtitle glyph")

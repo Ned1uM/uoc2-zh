@@ -5,7 +5,7 @@ from io import BytesIO
 from d1_paint import require
 
 
-def board(rt, scale, ids, plans, images, results):
+def board(rt, scale, ids, plans, images, results, *, shortened=None):
     cairo = rt.cairo
     px = 22 * scale // 100
     key = str(scale)
@@ -13,12 +13,17 @@ def board(rt, scale, ids, plans, images, results):
     label_face = rt.p.FONT_DIR / "NotoSansCJKsc-Regular.otf"
     left, inset = 92, 20
     cells = (356, 196, 276) if scale == 100 else (526, 248, 396)
+    if shortened is not None:
+        cells = tuple(max(width, max(results[tag][str(n)][key]["width"] for n in ids) + inset + 12)
+                      for width, tag in zip(cells, ("base", "alpha1", "selected"), strict=True))
     right = [left + sum(cells[:i+1]) - inset for i in range(3)]
     width = left + sum(cells)
     header, line = 116, 81 if scale == 100 else 97
     foot = header + line * len(ids)
     small_row = 52 if scale == 100 else 64
     height = foot + 153 + 3*small_row
+    if shortened is not None:
+        height = foot + 82
     page = cairo.ImageSurface(cairo.FORMAT_ARGB32, width, height)
     gc = cairo.Context(page)
     ink, muted, mint = "F1F3EE", "A2B6BD", "7DE4C7"
@@ -65,9 +70,9 @@ def board(rt, scale, ids, plans, images, results):
 
         box(0, 0, width, height, "101D26")
         box(0, 0, width, 4, mint)
-        label("卡塞林", 21, 38, 27, ink, bold=True)
+        label("卡塞林" if shortened is None else "D1", 21, 38, 27, ink, bold=True)
         box(120, 26, 1, 25, "46636B")
-        label("部队标题对照", 138, 39, 18, muted)
+        label("部队标题对照" if shortened is None else "卡塞林五例与全库抽样", 138, 39, 18, muted)
         label(f"离线原尺寸     /     UI {scale}%     /     {px} px", width-inset, 38, 17, mint, True, True)
         box(0, 74, width, header-74, "20333F")
         label("编号", 21, 95, 15, muted)
@@ -87,6 +92,8 @@ def board(rt, scale, ids, plans, images, results):
                 if i == 2:
                     step, half = plans.get(n, (22, False))
                     note = (f"{step}/22" if step != 22 else "原比例") + (" · 标点半宽" if half else "")
+                    if shortened is not None and n in shortened:
+                        note += " · 简写"
                     note += f'   /   {value["width"]} px'
                     color = mint
                 elif value["left_margin"] < 0:
@@ -95,6 +102,16 @@ def board(rt, scale, ids, plans, images, results):
                 label(note, right[i], y+line-19, 14, color, True)
             if row < len(ids)-1:
                 box(inset, y+line-1, width-2*inset, 1, grid)
+
+        if shortened is not None:
+            box(0, foot, width, 1, "47616B")
+            box(0, header+5*line, width, 2, mint)
+            label("上五行为《卡塞林》首回合。下方依次检查同名部队、兵力状态、极长专名和自动补空格。", inset, foot+26, 15, ink)
+            label("标题按相同右锚点原尺寸绘制，含阴影，未叠加游戏图像。简写只影响面板显示。", inset, foot+53, 14, muted)
+            label("D1   /   ALPHA 2", width-inset, foot+54, 14, mint, True, True)
+            stream = BytesIO()
+            page.write_to_png(stream)
+            return stream.getvalue()
 
         n = 10798
         box(0, foot, width, 1, "47616B")

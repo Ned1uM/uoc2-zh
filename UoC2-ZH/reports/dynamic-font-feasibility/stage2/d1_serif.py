@@ -66,12 +66,14 @@ def visual_reference(target, state, rules):
     with TTFont(BytesIO(target), lazy=True, recalcBBoxes=False, recalcTimestamp=False) as face:
         face.setGlyphOrder(list(state.glyph_order))
         source = face.getBestCmap()
-        for text, (size, half) in rules.items():
+        for text, plan in rules.items():
+            size, half = plan[:2]
+            display = plan[2] if len(plan) == 3 else text
             expected = []
-            for ch in text:
+            for i, ch in enumerate(display):
                 base = source[ord(ch)]
                 compact = half and ch in PUNCT
-                if size == 22 and not compact:
+                if (size == 22 and not compact) or (i == 0 and ch == " "):
                     expected.append(ch)
                     continue
                 alternate = state.variants[base, size, compact]
@@ -97,6 +99,9 @@ def visual_reference(target, state, rules):
             b.draw(trial)
             require(b.width == face["hmtx"][alternate][0] == otRound(a.width*size/22),
                     "CharString advance disagrees with hmtx")
+            if original.bounds is None:
+                require(trial.bounds is None and base == source[32], "Unexpected empty outline")
+                continue
             for j, (old, new) in enumerate(zip(original.bounds, trial.bounds, strict=True)):
                 center = pivot if j % 2 else 0
                 require(abs((old-center)*size/22+center-new) <= 1, "Nonuniform scale or displaced glyph")
@@ -108,7 +113,7 @@ def visual_reference(target, state, rules):
     return out.getvalue(), words
 
 
-def check_pixels(rt, source, subset, target, titles, rules, witness):
+def check_pixels(rt, source, subset, target, titles, rules, witness, sizes=(22, 33), generated=()):
     """Compare full SDL surfaces, not just advance widths. No layout fitting in this pass."""
     from d1_replay import fallback_words
     sdl, ttf = ctx.bind_game(rt.p.GAME)
@@ -119,15 +124,27 @@ def check_pixels(rt, source, subset, target, titles, rules, witness):
     extras = set(aux.SECURITY_TITLES + aux.TACTICAL_TITLES) | set(fallback_words()[0])
     extras.update(("第21装甲师 A-17", "第9联队（临时）", "北非 3/4", "第10挪威警卫队",
                    "A军级集群", "玩家自定义部队", "第27步兵旅 j", " ".join(map(chr, range(32, 127)))))
-    require(not extras.intersection(rules), "Auxiliary string is a rule")
+    if generated:
+        extras.update(("第100意大利社会共和国警卫队", "第100捷克斯洛伐克警卫队"))
+    registered = extras.intersection(rules)
+    require(registered <= set(aux.TACTICAL_TITLES) | set(generated), "Unexpected auxiliary substitution")
+    extras.difference_update(registered)
     guards = set()
     for title in rules:
         for extra in ("A", "第", "军", " ", "  ", "\u00a0", "\u0378", "j"):
             guards.update((extra + title, title + extra))
         guards.update((title * 2, title[:-1], title[1:], title[:len(title)//2], title[len(title)//2:]))
-    require(not guards.intersection(rules), "Check nested positive matches explicitly")
+    # A prefix or suffix can itself be another registered full name (or a bearing alias).
+    # All positive runs, including those nested cases, are verified against the direct face.
+    nested = guards.intersection(rules)
+    guards.difference_update(nested)
+    # U+00A0 and U+0020 share CID 1 in the source. Test each actual collision
+    # against the corresponding registered run, separately from the negatives.
+    equivalents = {t: t.replace("\u00a0", " ") for t in guards
+                   if "\u00a0" in t and t.replace("\u00a0", " ") in rules}
+    guards.difference_update(equivalents)
     report = {}
-    for px in (22, 33):
+    for px in sizes:
         with ExitStack() as stack:
             base, plain, mixed = [stack.enter_context(ctx.font_handle(sdl, ttf, data, px))
                                  for data in (source, subset, target)]
@@ -142,6 +159,9 @@ def check_pixels(rt, source, subset, target, titles, rules, witness):
             for text in sorted(guards | extras):
                 require(draw(base, text) == draw(plain, text) == draw(mixed, text),
                         f"Unintended change at {px} px for {text!r}")
+            for alias, canonical in equivalents.items():
+                require(draw(base, alias) == draw(base, canonical) and
+                        draw(mixed, alias) == draw(mixed, canonical), f"Unverified space alias {alias!r}")
             direct = stack.enter_context(ctx.font_handle(sdl, ttf, witness[0], px))
             for title, reference in witness[1].items():
                 require(draw(mixed, title) == draw(direct, reference), f"Wrong outline sequence {title}/{px}")
@@ -156,10 +176,19 @@ def check_pixels(rt, source, subset, target, titles, rules, witness):
                 alternative = canonical.replace(char, other)
                 require(draw(base, alternative) == draw(base, canonical), "Changed cmap alias")
                 aliases[f"U+{ord(other):04X}"] = draw(mixed, alternative) == draw(mixed, canonical)
+            target_count = len(set(titles.values()).intersection(rules))
             report[str(px)] = dict(subset_equal=len(titles), original_pixels_sha256=h.hexdigest(),
-                                   untouched=len(titles)-len(rules), targeted=len(rules),
+                                   untouched=len(titles)-target_count, targeted=target_count,
                                    boundary_variants=len(guards), auxiliary=len(extras), switches=len(IDS),
                                    direct_reference_equal=len(witness[1]), same_glyph_aliases=aliases)
+            if nested:
+                report[str(px)]["nested_positives"] = len(nested)
+            if equivalents:
+                report[str(px)]["equivalent_spaces"] = len(equivalents)
+            if registered:
+                report[str(px)]["registered_tactical"] = sorted(registered.intersection(aux.TACTICAL_TITLES))
+            if generated:
+                report[str(px)]["registered_generated"] = len(generated)
     return report
 
 

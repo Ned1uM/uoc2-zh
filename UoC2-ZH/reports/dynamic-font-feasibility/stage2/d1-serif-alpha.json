@@ -1,0 +1,646 @@
+{
+  "artifacts": {
+    "d1-serif-alpha-100.png": "e617d8157e744b451c644caef3b2f85a8faaf72f6991e057908a6f603b3c3285",
+    "d1-serif-alpha-150.png": "f7bfecf8a7d9d5dce9c8db686c5ee18a3c7e3b1420f88c6d4f8f901a42dccc87",
+    "d1-serif-selected.csv": "e48a7408e6cc480a46885ff9e8f0f46711de6b31e9429395244edf0f4b989863"
+  },
+  "base": "v1.5.1",
+  "build": 25892462,
+  "channel": "D1 Alpha 2",
+  "checks": {
+    "22": {
+      "auxiliary": 49,
+      "boundary_variants": 41394,
+      "direct_reference_equal": 2054,
+      "equivalent_spaces": 5,
+      "nested_positives": 19,
+      "original_pixels_sha256": "a503c00bb928c7e98cf21249a5dab5c121ad21b9d87ba09dd73025fb6c3ec7e9",
+      "registered_generated": 198,
+      "registered_tactical": [
+        "第517伞兵团战斗队"
+      ],
+      "same_glyph_aliases": {
+        "U+2EE2": true,
+        "U+2F08": true
+      },
+      "subset_equal": 5392,
+      "switches": 5,
+      "targeted": 1854,
+      "untouched": 3538
+    },
+    "33": {
+      "auxiliary": 49,
+      "boundary_variants": 41394,
+      "direct_reference_equal": 2054,
+      "equivalent_spaces": 5,
+      "nested_positives": 19,
+      "original_pixels_sha256": "6115c2fc7a466264c0c793d095fe33f726d1a69bb536735cf46eb2f7ee74378b",
+      "registered_generated": 198,
+      "registered_tactical": [
+        "第517伞兵团战斗队"
+      ],
+      "same_glyph_aliases": {
+        "U+2EE2": true,
+        "U+2F08": true
+      },
+      "subset_equal": 5392,
+      "switches": 5,
+      "targeted": 1854,
+      "untouched": 3538
+    },
+    "44": {
+      "auxiliary": 49,
+      "boundary_variants": 41394,
+      "direct_reference_equal": 2054,
+      "equivalent_spaces": 5,
+      "nested_positives": 19,
+      "original_pixels_sha256": "2e72f723de53c2a97917f7e5570a0380b3d58f19040990a815b50a1565c4fa7d",
+      "registered_generated": 198,
+      "registered_tactical": [
+        "第517伞兵团战斗队"
+      ],
+      "same_glyph_aliases": {
+        "U+2EE2": true,
+        "U+2F08": true
+      },
+      "subset_equal": 5392,
+      "switches": 5,
+      "targeted": 1854,
+      "untouched": 3538
+    }
+  },
+  "cold_withdrawal": true,
+  "fonttools": "4.69.1",
+  "harfbuzz": "8.1.1",
+  "inputs": {
+    "d1-layout.json": "4481aa28bc42a184021993f6f07b6a1f75fa2995c1f2de805841184cbc2b71b5",
+    "d1-roster.json": "41d321b88570bd1e4bc361167afdd99cdc71f3e7914960056112bd1f97d1320b",
+    "d1-serif-names.csv": "30eb0c8fcab5535f04e46e9fdd9c7fcb1e943cc4eb9ab9eea665d1d8f54817a2"
+  },
+  "installed": false,
+  "layout": {
+    "auxiliary": {
+      "fallback": {
+        "count": 27,
+        "outside_left_edge": {
+          "ERR: id_unit_name_brief_158_dot__ID": [
+            100,
+            150
+          ],
+          "ERR: id_unit_name_brief_Cat_Eaters": [
+            100,
+            150
+          ],
+          "ERR: id_unit_name_brief_Cats": [
+            100,
+            150
+          ],
+          "ERR: id_unit_name_brief_Mobile_Groups_West": [
+            100,
+            150
+          ],
+          "ERR: id_unit_name_brief_Testung_minus_Festung": [
+            100,
+            150
+          ]
+        }
+      },
+      "generated": {
+        "count": 6,
+        "outside_left_edge": {
+          "第1ERR: id_polish_s_name_brief警卫队": [
+            100,
+            150
+          ],
+          "第1ERR: id_portugese_name_brief警卫队": [
+            100,
+            150
+          ]
+        }
+      },
+      "generated_range": {
+        "actual_deployment_verified": false,
+        "bounds": {
+          "czechoslovak_s": {
+            "100": {
+              "max_model_fraction": 0.10324825986078887,
+              "max_width": 169,
+              "min_frame": 5,
+              "min_marker": 12,
+              "min_subtitle": 14,
+              "titles": 99,
+              "types": [
+                "cz_s_inf2_dlc9",
+                "cz_s_inf_dlc9"
+              ]
+            },
+            "150": {
+              "max_model_fraction": 0.09885172241637544,
+              "max_width": 253,
+              "min_frame": 8,
+              "min_marker": 20,
+              "min_subtitle": 23,
+              "titles": 99,
+              "types": [
+                "cz_s_inf2_dlc9",
+                "cz_s_inf_dlc9"
+              ]
+            }
+          },
+          "rsi": {
+            "100": {
+              "max_model_fraction": 0.07797537619699042,
+              "max_width": 176,
+              "min_frame": 6,
+              "min_marker": 6,
+              "min_subtitle": 16,
+              "titles": 99,
+              "types": [
+                "rsi_inf_43",
+                "rsi_inf_dlc10"
+              ]
+            },
+            "150": {
+              "max_model_fraction": 0.09838032393521295,
+              "max_width": 264,
+              "min_frame": 10,
+              "min_marker": 11,
+              "min_subtitle": 25,
+              "titles": 99,
+              "types": [
+                "rsi_inf_43",
+                "rsi_inf_dlc10"
+              ]
+            }
+          }
+        },
+        "end": 99,
+        "start": 1
+      },
+      "tactical": {
+        "count": 8,
+        "outside_left_edge": {}
+      }
+    },
+    "portraits": 239,
+    "samples": {
+      "10375": {
+        "display": "第101“的里雅斯特”摩步师",
+        "half": true,
+        "size": 15,
+        "text": "第101“的里雅斯特”摩托化步兵师",
+        "widths": [
+          176,
+          264
+        ]
+      },
+      "10386": {
+        "display": "第101摩托化步兵师",
+        "half": false,
+        "size": 20,
+        "text": "第101摩托化步兵师",
+        "widths": [
+          175,
+          262
+        ]
+      },
+      "10798": {
+        "display": "第131“半人马”装甲师（缺编）",
+        "half": true,
+        "size": 14,
+        "text": "第131“半人马”装甲师（缺编）",
+        "widths": [
+          178,
+          267
+        ]
+      },
+      "10845": {
+        "display": "第136“法西斯青年”装甲师",
+        "half": true,
+        "size": 15,
+        "text": "第136“法西斯青年”装甲师",
+        "widths": [
+          176,
+          264
+        ]
+      },
+      "11323": {
+        "display": "党卫军第18维瑟尔装掷师",
+        "half": false,
+        "size": 16,
+        "text": "党卫军第18“霍斯特·维瑟尔”志愿装甲掷弹兵师",
+        "widths": [
+          178,
+          267
+        ]
+      },
+      "11865": {
+        "display": "第21“舒特”装甲师",
+        "half": true,
+        "size": 19,
+        "text": "第21“舒特”装甲师",
+        "widths": [
+          155,
+          232
+        ]
+      },
+      "11866": {
+        "display": "第21“斯滕霍夫”装甲师",
+        "half": true,
+        "size": 16,
+        "text": "第21“斯滕霍夫”装甲师",
+        "widths": [
+          162,
+          243
+        ]
+      },
+      "13243": {
+        "display": "第3装甲师战斗群一部",
+        "half": false,
+        "size": 16,
+        "text": "第3装甲师（战斗群）（部分兵力）",
+        "widths": [
+          153,
+          229
+        ]
+      },
+      "15007": {
+        "display": "拉姆克旅",
+        "half": false,
+        "size": 22,
+        "text": "拉姆克旅",
+        "widths": [
+          88,
+          132
+        ]
+      },
+      "15349": {
+        "display": "索尔塔瓦拉第1筑垒地域",
+        "half": false,
+        "size": 15,
+        "text": "索尔塔瓦拉第1筑垒地域",
+        "widths": [
+          159,
+          240
+        ]
+      },
+      "15830": {
+        "display": "德国非洲军战斗群",
+        "half": false,
+        "size": 20,
+        "text": "德国非洲军战斗群",
+        "widths": [
+          160,
+          240
+        ]
+      }
+    },
+    "scales": {
+      "100": {
+        "composite_sha256": "b56a9ca571a4d5b2b5c2a9a95bf1197a142a4da0c158aa8460ea9206f4c4d609",
+        "conditional": 1185,
+        "direct": 9357,
+        "max_model_fraction": [
+          0.12,
+          14804,
+          "aus_inf_dlc4"
+        ],
+        "max_width": 198,
+        "min_anchor": 0,
+        "min_frame": 2,
+        "min_marker": 2,
+        "min_subtitle": 11,
+        "model_strong_pairs": 3614,
+        "model_strong_titles": 2437,
+        "strong_over_10_percent": 532,
+        "titles": 5392,
+        "with_prefix": 11
+      },
+      "150": {
+        "composite_sha256": "869d531a5841db1032055cdbc8e0c4fa9ebdb66e7b64b2eae2a000537894a452",
+        "conditional": 1185,
+        "direct": 9357,
+        "max_model_fraction": [
+          0.12,
+          14681,
+          "yug_inf_41"
+        ],
+        "max_width": 297,
+        "min_anchor": 0,
+        "min_frame": 4,
+        "min_marker": 3,
+        "min_subtitle": 17,
+        "model_strong_pairs": 3653,
+        "model_strong_titles": 2470,
+        "strong_over_10_percent": 563,
+        "titles": 5392,
+        "with_prefix": 11
+      }
+    },
+    "short_only_model": 19,
+    "threshold_percent": 12,
+    "types": 589,
+    "unit_h": 14
+  },
+  "live": false,
+  "package": {
+    "build": 25892462,
+    "files_sha256": {
+      "OFL.txt": "5fd1420c454b105caeb8a3773d2a636aca3101d12f3f04421930db81eb6867dd",
+      "README.txt": "c7327655c41c6eb43e76a5e8d7c48b016d631e68ec4f55e234f7342038ae8b9e",
+      "assets/fonts/UoC2D1Serif-Bold.ttf": "4146b5a1532e6d43ae1cbd053a63a651e91ba580f8e3f2c11ebbe41cb408faba",
+      "config/ui/sheets/unit.patch.yml": "4961453309875bec2fbfc5329acde0cd932b179a80755f00fbc59052c37be559"
+    },
+    "font_styles_opened": [
+      "unit.unit_font",
+      "unit.unit_type_font",
+      "unit.value_font"
+    ],
+    "live_game_tested": false,
+    "package": "UoC2-ZH-D1-Alpha2",
+    "prestart": [
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "chi",
+        "effective": "chi",
+        "exposed": true,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2-ZH-D1-Alpha2",
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "chi",
+        "title": {
+          "opened": true,
+          "path": "$USER_PACKAGES/UoC2-ZH-D1-Alpha2/assets/fonts/UoC2D1Serif-Bold.ttf",
+          "sha256": "4146b5a1532e6d43ae1cbd053a63a651e91ba580f8e3f2c11ebbe41cb408faba",
+          "size": 22
+        },
+        "unit_h": 14,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$USER_PACKAGES/UoC2-ZH-D1-Alpha2/config/ui/sheets/unit.patch.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "eng",
+        "effective": "eng",
+        "exposed": false,
+        "other_fonts_sha256": "c78bd04cbc7ba2e686de776a5d17405470a6e2a24b924b795591b7f4566491ca",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "eng",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "jpn",
+        "effective": "jpn",
+        "exposed": false,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "jpn",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "kor",
+        "effective": "kor",
+        "exposed": false,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "kor",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "rus",
+        "effective": "rus",
+        "exposed": false,
+        "other_fonts_sha256": "c78bd04cbc7ba2e686de776a5d17405470a6e2a24b924b795591b7f4566491ca",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "rus",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "ger",
+        "effective": "ger",
+        "exposed": false,
+        "other_fonts_sha256": "c78bd04cbc7ba2e686de776a5d17405470a6e2a24b924b795591b7f4566491ca",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "ger",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      }
+    ],
+    "resident_cross_language": {
+      "active_languages": [
+        "chi",
+        "eng",
+        "jpn",
+        "kor",
+        "rus",
+        "ger"
+      ],
+      "active_title": {
+        "opened": true,
+        "path": "$USER_PACKAGES/UoC2-ZH-D1-Alpha2/assets/fonts/UoC2D1Serif-Bold.ttf",
+        "sha256": "4146b5a1532e6d43ae1cbd053a63a651e91ba580f8e3f2c11ebbe41cb408faba",
+        "size": 22
+      },
+      "automatic_isolation": false,
+      "startup_disabled_stays_disabled": {
+        "opened": true,
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "size": 22
+      }
+    },
+    "sheet_changes": [
+      "unit.unit_font.font_family",
+      "unit.unit_h"
+    ],
+    "styles_checked": 31,
+    "uncertain_prestart": [
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "chi",
+        "effective": "chi",
+        "exposed": false,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": null,
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": null,
+        "effective": "chi",
+        "exposed": false,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "chi",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "jpn",
+        "effective": "jpn",
+        "exposed": false,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "chi",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      }
+    ],
+    "withdrawn": {
+      "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+      "packages": [
+        "UoC2_ZH_Proofread"
+      ],
+      "title": {
+        "opened": true,
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "size": 22
+      },
+      "unit_h": 28,
+      "unit_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ]
+    },
+    "zip_sha256": "faa5b322a36ff24b7ad44c7a079000bb158d14a08451115e0de8d92569375e72"
+  },
+  "selection": {
+    "adjacent": 178,
+    "available": 0,
+    "blank": 1,
+    "codepoints": 43029,
+    "full_size_halt": 185,
+    "full_size_unmodified": 3538,
+    "generated_rules": 198,
+    "glyphs": 65535,
+    "prefix_rules": 2,
+    "punctuation_only_edits": 15,
+    "retained": 5271,
+    "rules": 2054,
+    "short": 121,
+    "tiers": {
+      "14": 71,
+      "15": 243,
+      "16": 199,
+      "17": 223,
+      "18": 123,
+      "19": 314,
+      "20": 290,
+      "21": 206,
+      "22": 3723
+    },
+    "titles": 5392,
+    "uvs": 9,
+    "variants": 1612,
+    "variants_before": 1847
+  },
+  "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/32a5844539f2e348ed36b44e990f9b06d7fb89fe/NotoSerifCJKsc-Bold.otf",
+  "source_sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+  "subset_sha256": "e1ff45bf9d7afff6301d643c2fd54305681650ff6329e071b13e91f224242872"
+}
