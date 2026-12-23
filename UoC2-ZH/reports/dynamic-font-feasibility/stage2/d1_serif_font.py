@@ -207,11 +207,11 @@ def _append_variants(font, specs, halts):
     return tuple(order), variants, positioning
 
 
-def expand(control: bytes, candidates: Iterable[Mapping[str, Plan]]) -> Expanded:
+def expand(control: bytes, candidates: Iterable[Mapping[str, Plan]], *, postscript=POSTSCRIPT) -> Expanded:
     """Add the union of the requested variants once, leaving source rules intact."""
     with _open(control) as font:
         cmap = font.getBestCmap()
-        _require(len(cmap) == CODEPOINTS and font["name"].getDebugName(6) == POSTSCRIPT,
+        _require(len(cmap) == CODEPOINTS and font["name"].getDebugName(6) == postscript,
                  "Use the same-source control from subset()")
         punctuation = {cmap[ord(ch)] for ch in PUNCTUATION}
         specs, choices = set(), {}

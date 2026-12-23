@@ -56,7 +56,7 @@ def inputs(rt, path):
     return source, blob, titles
 
 
-def visual_reference(target, state, rules):
+def visual_reference(target, state, rules, *, compound=None):
     """Bypass GSUB via unambiguous, test-only code points for each expected outline."""
     from fontTools.ttLib import TTFont
     from fontTools.pens.boundsPen import BoundsPen
@@ -67,6 +67,11 @@ def visual_reference(target, state, rules):
         face.setGlyphOrder(list(state.glyph_order))
         source = face.getBestCmap()
         for text, plan in rules.items():
+            if compound and text in compound:
+                cp = points.setdefault(compound[text], 0xe000 + len(points))
+                require(cp not in source and cp <= 0xf8ff, "Conflicting compound reference")
+                words[text] = chr(cp)
+                continue
             size, half = plan[:2]
             display = plan[2] if len(plan) == 3 else text
             expected = []

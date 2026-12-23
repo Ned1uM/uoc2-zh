@@ -1,0 +1,20 @@
+{
+  "archive": "UoC2-ZH-D1-Alpha3.zip",
+  "automatic_language_isolation": false,
+  "base_version": "v1.5.1",
+  "base_zip_sha256": "6c43c358ae52573bd2002ac7cf1bb03489ac33c60726bd2953a8ba8c6c892a43",
+  "build": 25892462,
+  "channel": "alpha",
+  "files_sha256": {
+    "OFL.txt": "5fd1420c454b105caeb8a3773d2a636aca3101d12f3f04421930db81eb6867dd",
+    "README.txt": "1136292915c1dead3b2c49481af204aa3f10268c7a36644f26393829b973ed0e",
+    "assets/fonts/UoC2D1Serif3-Bold.ttf": "4e391e9453d4439c245acb4a52e95213c09d83dfe52bd1bf3a58a86617a67ef5",
+    "config/ui/sheets/unit.patch.yml": "a9cb033be50e2d0bae635b9c4e6ea254492d5dc6c5a3ee666a405473e563dfdc"
+  },
+  "language": "chi",
+  "live_game_tested": false,
+  "report": "../../reports/dynamic-font-feasibility/stage2/d1-a3.json",
+  "report_sha256": "903180a6ba3e55a3120c20c60fa17c9e75c0016eaa465c61d9a60bf4f08e289d",
+  "version": "D1 Alpha 3",
+  "zip_sha256": "b79fb867a0671422b78c9c01ba04743a6ab468d737523781f31f3e7d352495da"
+}

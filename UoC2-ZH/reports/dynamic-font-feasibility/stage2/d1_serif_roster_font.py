@@ -69,11 +69,11 @@ def _append_blank(font, order):
     return name, order
 
 
-def expand(control: bytes, candidates: Iterable[Mapping[str, Plan]]) -> Expanded:
+def expand(control: bytes, candidates: Iterable[Mapping[str, Plan]], *, postscript=serif.POSTSCRIPT) -> Expanded:
     """Add the union of the requested outlines, deferring contextual compilation."""
     with _open(control) as original:
         cmap = original.getBestCmap()
-        _require(len(cmap) == serif.CODEPOINTS and original["name"].getDebugName(6) == serif.POSTSCRIPT,
+        _require(len(cmap) == serif.CODEPOINTS and original["name"].getDebugName(6) == postscript,
                  "Use the same-source control from subset()")
         capacity = serif.MAX_GLYPHS - original["maxp"].numGlyphs
     punctuation = {cmap[ord(ch)] for ch in serif.PUNCTUATION}

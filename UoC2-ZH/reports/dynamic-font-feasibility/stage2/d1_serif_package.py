@@ -1,6 +1,7 @@
-"""Build and verify the independent D1 Alpha 2 user-package ZIP offline."""
+"""Build and verify the versioned D1 serif user packages offline."""
 
 from copy import deepcopy
+from dataclasses import dataclass
 from io import BytesIO
 from pathlib import Path
 import stat
@@ -22,10 +23,37 @@ PATCH_BYTES = f"unit_font:\n  font_family: {FAMILY}\nunit_h: {UNIT_H}\n".encode(
 FILES = (FONT, PATCH, LICENSE, INSTRUCTIONS)
 
 
+@dataclass(frozen=True)
+class Edition:
+    name: str
+    family: str
+    release: Path
+
+    @property
+    def postscript(self):
+        return self.family + "-Bold"
+
+    @property
+    def font(self):
+        return f"assets/fonts/{self.postscript}.ttf"
+
+    @property
+    def patch(self):
+        return f"unit_font:\n  font_family: {self.family}\nunit_h: {UNIT_H}\n".encode()
+
+    @property
+    def files(self):
+        return self.font, PATCH, LICENSE, INSTRUCTIONS
+
+
+A2 = Edition(PACKAGE, FAMILY, RELEASE)
+A3 = Edition("UoC2-ZH-D1-Alpha3", "UoC2D1Serif3", HERE.parents[2] / "release/d1-alpha3")
+
+
 def check_sfnt(font):
     """Check the OpenType directory without a font parser or game dependencies."""
     if not isinstance(font, bytes) or len(font) < 12 or font[:4] != b"OTTO":
-        raise ValueError("Alpha 2 requires OpenType CFF bytes")
+        raise ValueError("serif requires OpenType CFF bytes")
     count = struct.unpack_from(">H", font, 4)[0]
     end = 12 + count * 16
     if end > len(font):
@@ -36,13 +64,13 @@ def check_sfnt(font):
             raise ValueError("Invalid OpenType table directory")
         tables[tag] = (offset, length)
     if b"CFF " not in tables or b"glyf" in tables or b"CFF2" in tables:
-        raise ValueError("Alpha 2 requires a CFF 1 font")
+        raise ValueError("serif requires a CFF 1 font")
     offset, length = tables[b"CFF "]
     if length < 4 or font[offset:offset+2] != b"\x01\x00":
         raise ValueError("Invalid CFF 1 header")
 
 
-def check_font_identity(font):
+def check_font_identity(font, *, edition=A2):
     """Read CID and name metadata during native verification."""
     from fontTools.ttLib import TTFont
 
@@ -54,51 +82,51 @@ def check_font_identity(font):
             name_id: {record.toUnicode() for record in names if record.nameID == name_id}
             for name_id in (0, 1, 6)
         }
-        if (cff.fontNames != [POSTSCRIPT] or not getattr(top, "ROS", None)
-                or top.FamilyName != FAMILY or names_by_id[1] != {FAMILY}
-                or names_by_id[6] != {POSTSCRIPT}
+        if (cff.fontNames != [edition.postscript] or not getattr(top, "ROS", None)
+                or top.FamilyName != edition.family or names_by_id[1] != {edition.family}
+                or names_by_id[6] != {edition.postscript}
                 or not any("Adobe Systems Incorporated" in name for name in names_by_id[0])):
             raise ValueError("Unexpected CID CFF identity or copyright")
 
 
-def make_zip(font_bytes: bytes) -> bytes:
+def make_zip(font_bytes: bytes, *, edition=A2) -> bytes:
     """Write only the four fixed members with deterministic metadata."""
     check_sfnt(font_bytes)
-    entries = {FONT: font_bytes, PATCH: PATCH_BYTES,
-               LICENSE: (RELEASE / LICENSE).read_bytes(),
-               INSTRUCTIONS: (RELEASE / INSTRUCTIONS).read_bytes()}
+    entries = {edition.font: font_bytes, PATCH: edition.patch,
+               LICENSE: (edition.release / LICENSE).read_bytes(),
+               INSTRUCTIONS: (edition.release / INSTRUCTIONS).read_bytes()}
     result = BytesIO()
     with ZipFile(result, "w", compression=ZIP_STORED) as archive:
         for filename, data in sorted(entries.items()):
             if not data:
-                raise ValueError(f"Empty Alpha 2 member: {filename}")
-            entry = ZipInfo(f"{PACKAGE}/{filename}", date_time=(1980, 1, 1, 0, 0, 0))
+                raise ValueError(f"Empty serif member: {filename}")
+            entry = ZipInfo(f"{edition.name}/{filename}", date_time=(1980, 1, 1, 0, 0, 0))
             entry.create_system = 3
             entry.external_attr = (stat.S_IFREG | 0o644) << 16
             archive.writestr(entry, data)
     return result.getvalue()
 
 
-def read_zip(blob) -> dict:
+def read_zip(blob, *, edition=A2) -> dict:
     """Validate the exact regular-file inventory before reading any member."""
-    expected = {f"{PACKAGE}/{name}": name for name in FILES}
+    expected = {f"{edition.name}/{name}": name for name in edition.files}
     try:
         with ZipFile(BytesIO(blob)) as archive:
             entries = archive.infolist()
             if len(entries) != len(expected) or {row.orig_filename for row in entries} != set(expected):
-                raise ValueError("Unexpected or duplicate Alpha 2 ZIP entries")
+                raise ValueError("Unexpected or duplicate serif ZIP entries")
             for row in entries:
                 mode = stat.S_IFMT(row.external_attr >> 16)
                 if (row.filename != row.orig_filename or mode != stat.S_IFREG or row.is_dir()
                         or row.compress_type != ZIP_STORED or row.flag_bits & 1
                         or not 0 < row.file_size == row.compress_size <= len(blob)):
-                    raise ValueError("Unsupported or unsafe Alpha 2 ZIP entry")
+                    raise ValueError("Unsupported or unsafe serif ZIP entry")
             content = {expected[row.filename]: archive.read(row) for row in entries}
     except (BadZipFile, NotImplementedError, RuntimeError) as error:
-        raise ValueError("Invalid Alpha 2 ZIP") from error
-    if content[PATCH] != PATCH_BYTES:
-        raise ValueError("Unexpected Alpha 2 unit patch")
-    check_sfnt(content[FONT])
+        raise ValueError("Invalid serif ZIP") from error
+    if content[PATCH] != edition.patch:
+        raise ValueError("Unexpected serif unit patch")
+    check_sfnt(content[edition.font])
     return content
 
 
@@ -110,22 +138,22 @@ def check_work(work):
     return work
 
 
-def new_context(rt, work, enabled):
+def new_context(rt, work, enabled, *, edition=A2):
     """Park or expose the package, then rebuild native paths and four sheets."""
     work = check_work(work)
     user = safe_child(work, "user")
-    exposed = safe_child(work, "user", PACKAGE)
-    parked = safe_child(work, "staging", PACKAGE)
+    exposed = safe_child(work, "user", edition.name)
+    parked = safe_child(work, "staging", edition.name)
     source, destination = (parked, exposed) if enabled else (exposed, parked)
     if source.is_dir() and not destination.exists():
         source.rename(destination)
     elif source.exists() or not destination.is_dir():
-        raise ValueError("Unexpected isolated Alpha 2 package state")
+        raise ValueError("Unexpected isolated serif package state")
 
     paths = rt.iso.isolated_paths(safe_child(work, "mods"), user)
     paths._build_package_list(False)
     active = sorted(Path(path).name for path in paths._packages if Path(path).parent == user)
-    expected = sorted([BASE_PACKAGE, PACKAGE] if enabled else [BASE_PACKAGE])
+    expected = sorted([BASE_PACKAGE, edition.name] if enabled else [BASE_PACKAGE])
     if active != expected or paths._disabled_packages:
         raise RuntimeError("Unexpected package in native isolation context")
     configs, unit_inputs = {}, None
@@ -136,29 +164,29 @@ def new_context(rt, work, enabled):
     return paths, configs, unit_inputs, active
 
 
-def open_enabled(rt, work):
-    """Re-enable the staged Alpha 2 package only inside its scratch root."""
-    paths, configs, files, _ = new_context(rt, work, True)
+def open_enabled(rt, work, *, edition=A2):
+    """Re-enable the staged serif package only inside its scratch root."""
+    paths, configs, files, _ = new_context(rt, work, True, edition=edition)
     unit = configs["unit"]
-    if (files[-1] != Path(work) / "user" / PACKAGE / PATCH or unit["unit_h"] != UNIT_H
-            or unit["unit_font"]["font_family"] != FAMILY):
-        raise RuntimeError("Unexpected enabled Alpha 2 title configuration")
+    if (files[-1] != Path(work) / "user" / edition.name / PATCH or unit["unit_h"] != UNIT_H
+            or unit["unit_font"]["font_family"] != edition.family):
+        raise RuntimeError("Unexpected enabled serif title configuration")
     return paths, unit
 
 
-def verify_zip(rt, work, blob: bytes) -> dict:
+def verify_zip(rt, work, blob: bytes, *, edition=A2) -> dict:
     """Verify font identity and native selection, ending with the ZIP parked."""
     import d1_language_scope as language_scope
 
     work = check_work(work)
     if any(work.iterdir()):
-        raise ValueError("Alpha 2 verification requires an empty scratch directory")
-    content = read_zip(blob)
-    check_font_identity(content[FONT])
+        raise ValueError("serif verification requires an empty scratch directory")
+    content = read_zip(blob, edition=edition)
+    check_font_identity(content[edition.font], edition=edition)
     for filename in (LICENSE, INSTRUCTIONS):
-        if content[filename] != (RELEASE / filename).read_bytes():
-            raise ValueError(f"Alpha 2 ZIP differs from the release {filename}")
-    rt.iso.policy_check((PATCH, FONT))
+        if content[filename] != (edition.release / filename).read_bytes():
+            raise ValueError(f"serif ZIP differs from the release {filename}")
+    rt.iso.policy_check((PATCH, edition.font))
     language_scope.inspect_condition_entry()
     dictionary = base_dictionary(rt)
     for name in ("mods", "user", "staging"):
@@ -167,35 +195,35 @@ def verify_zip(rt, work, blob: bytes) -> dict:
     dictionary_path.parent.mkdir(parents=True)
     dictionary_path.write_bytes(dictionary)
     for filename, data in content.items():
-        path = safe_child(work, "staging", PACKAGE, *filename.split("/"))
+        path = safe_child(work, "staging", edition.name, *filename.split("/"))
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
 
     languages = (*rt.iso.LANGUAGES, "ger")
     dictionary_sha = sha(dictionary)
     fingerprints = {name: sha(data) for name, data in content.items()}
-    context = new_context(rt, work, False)
+    context = new_context(rt, work, False, edition=edition)
     original = context[1]
     baseline = observe(rt, work, context, languages, dictionary_sha)
     expected = deepcopy(original)
-    expected["unit"]["unit_font"]["font_family"] = FAMILY
+    expected["unit"]["unit_font"]["font_family"] = edition.family
     expected["unit"]["unit_h"] = UNIT_H
-    active_path = f"$USER_PACKAGES/{PACKAGE}/{FONT}"
-    active_patch = f"$USER_PACKAGES/{PACKAGE}/{PATCH}"
+    active_path = f"$USER_PACKAGES/{edition.name}/{edition.font}"
+    active_patch = f"$USER_PACKAGES/{edition.name}/{PATCH}"
 
     def load(enabled, languages):
-        context = new_context(rt, work, enabled)
+        context = new_context(rt, work, enabled, edition=edition)
         if context[1] != (expected if enabled else original):
-            raise RuntimeError("Unexpected Alpha 2 sheet field changes")
+            raise RuntimeError("Unexpected serif sheet field changes")
         rows = observe(rt, work, context, languages, dictionary_sha)
         for language, row in rows.items():
             prior = baseline[language]
             if not enabled and row != prior:
-                raise RuntimeError(f"Alpha 2 withdrawal did not restore baseline: {language}")
-            if enabled and (row["title"]["path"] != active_path or row["title"]["sha256"] != fingerprints[FONT]
+                raise RuntimeError(f"serif withdrawal did not restore baseline: {language}")
+            if enabled and (row["title"]["path"] != active_path or row["title"]["sha256"] != fingerprints[edition.font]
                             or row["unit_inputs"] != [*prior["unit_inputs"], active_patch]
                             or row["unit_h"] != UNIT_H or row["other_fonts_sha256"] != prior["other_fonts_sha256"]):
-                raise RuntimeError(f"Unexpected Alpha 2 font selection: {language}")
+                raise RuntimeError(f"Unexpected serif font selection: {language}")
         return rows
 
     def fresh(requested, confirmed, effective):
@@ -209,17 +237,17 @@ def verify_zip(rt, work, blob: bytes) -> dict:
         resident = load(True, languages)
         parked = load(False, ("eng", "chi"))
     finally:
-        new_context(rt, work, False)
+        new_context(rt, work, False, edition=edition)
 
     withdrawn = load(False, ("chi",))["chi"]
     if rt.p.sha(dictionary_path) != dictionary_sha:
-        raise RuntimeError("Alpha 2 withdrawal changed the base dictionary")
+        raise RuntimeError("serif withdrawal changed the base dictionary")
     for filename, digest in fingerprints.items():
-        path = safe_child(work, "staging", PACKAGE, *filename.split("/"))
+        path = safe_child(work, "staging", edition.name, *filename.split("/"))
         if rt.p.sha(path) != digest:
-            raise RuntimeError("Withdrawn Alpha 2 ZIP bytes changed")
+            raise RuntimeError("Withdrawn serif ZIP bytes changed")
     return dict(
-        build=25892462, live_game_tested=False, package=PACKAGE, zip_sha256=sha(blob),
+        build=25892462, live_game_tested=False, package=edition.name, zip_sha256=sha(blob),
         files_sha256=fingerprints, styles_checked=31, font_styles_opened=list(OPEN_FIELDS),
         sheet_changes=["unit.unit_font.font_family", "unit.unit_h"],
         prestart=gated, uncertain_prestart=uncertain, withdrawn=withdrawn,

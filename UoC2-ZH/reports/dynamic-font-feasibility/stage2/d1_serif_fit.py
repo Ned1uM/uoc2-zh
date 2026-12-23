@@ -19,7 +19,7 @@ STEPS = ((22, False), *((size, True) for size in range(22, 13, -1)))
 LIMIT = 12
 
 
-def uniform(control, text, size, half):
+def uniform(control, text, size, half, *, postscript=base.POSTSCRIPT, place=None):
     """Independent oracle. Force every relevant glyph to one design, without matching any name."""
     from fontTools.otlLib.builder import buildCoverage, buildLookup, buildSingleSubstSubtable
     from fontTools.ttLib.tables import otTables as ot
@@ -28,7 +28,7 @@ def uniform(control, text, size, half):
     # In sorted strings U+0020 sorts first and would be mistaken for the engine's
     # automatic prefix. Here a normal internal or trailing space must scale, too.
     inventory = "".join(sorted(set(text), key=lambda ch: (ch == " ", ch)))
-    state = base.expand(control, [{inventory: (size, half)}])
+    state = base.expand(control, [{inventory: (size, half)}], postscript=postscript)
     with base._open(state.outlines) as face:
         face.setGlyphOrder(list(state.glyph_order))
         table = face["GSUB"].table
@@ -58,12 +58,14 @@ def uniform(control, text, size, half):
         base._append_lookups(table, "calt", lookups, roots)
         if state.positioning:
             base._install_gpos(face, state.positioning)
+        if place is not None:
+            place(face, state.variants)
         return base._save(face)
 
 
-def load(rt, work, titles):
+def load(rt, work, titles, *, layouts=None):
     masks = {}
-    data = profiles.load_all(rt, work, None, build_fonts=False, strong_masks=masks)
+    data = profiles.load_all(rt, work, None, build_fonts=False, strong_masks=masks, layouts=layouts)
     require(data.titles == titles and len(data.resources) == 589 and data.distinct_images == 239,
             "Roster or resources changed")
     require((sum(map(len, data.direct.values())), sum(map(len, data.conditional.values()))) ==
@@ -141,11 +143,12 @@ def measure(render, data, n, text, style, filename, scale, audit=None):
                   model, hits, pixels, kind, rec["prefixed_space"], rec["ink"]["sha256"])
 
 
-def fits(rows, limit=LIMIT):
-    return all(r.ok(s, limit) for r, s in zip(rows, SCALES, strict=True))
+def fits(rows, limit=LIMIT, *, scales=SCALES):
+    return all(r.ok(s, limit) for r, s in zip(rows, scales, strict=True))
 
 
-def trial(rt, work, data, control, targets, collect, label="Trial", neighbors=False):
+def trial(rt, work, data, control, targets, collect, label="Trial", neighbors=False,
+          *, scales=SCALES, make_face=uniform):
     """Always test the complete display string. Never inspect just its advance width."""
     pending = set(targets)
     next_tier = set()
@@ -155,7 +158,7 @@ def trial(rt, work, data, control, targets, collect, label="Trial", neighbors=Fa
         if not ids:
             continue
         print(label, size, half, len(ids), flush=True)
-        face = uniform(control, "".join(targets[n] for n in ids), size, half)
+        face = make_face(control, "".join(targets[n] for n in ids), size, half)
         family = label + str(step)
         paths, unit = paint.isolated(rt, work, family, face)
         style = unit["unit_font"]
@@ -163,10 +166,10 @@ def trial(rt, work, data, control, targets, collect, label="Trial", neighbors=Fa
             for n in ids:
                 display = targets[n]
                 rows = tuple(measure(render, data, n, display, style, family+"-Bold.ttf", scale)
-                             for scale in SCALES)
+                             for scale in scales)
                 plan = (size, half and bool(ab.PUNCT.intersection(display)), display)
                 collect(n, plan, rows)
-                if n in pending and fits(rows):
+                if n in pending and fits(rows, scales=scales):
                     pending.remove(n)
                     if neighbors and 16 <= size <= 21:
                         next_tier.add(n)

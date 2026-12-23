@@ -6,7 +6,9 @@
 
 ## 可选的部队标题增强
 
-本分支提供简中专用的 [D1 Alpha 2 试装包](UoC2-ZH/release/d1-alpha2/UoC2-ZH-D1-Alpha2.zip)和[安装与撤回说明](UoC2-ZH/release/d1-alpha2/README.txt)。同源宋体已完成[全量离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-alpha-report.md)，实机待测。查看《卡塞林》与其他长名的 [100% 原图](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-alpha-100.png) 和 [150% 原图](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-alpha-150.png)。
+[下载 D1 Alpha 3 试装包](UoC2-ZH/release/d1-alpha3/UoC2-ZH-D1-Alpha3.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha3/README.txt) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a3-report.md) · [100% 原图](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a3-100.png) · [150% 原图](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a3-150.png) · [增援窗内部画布](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a3-200.png)
+
+Alpha 3 沿用原版同源宋体。5,392 个已知部队标题均保留全称，其中 114 个极长名分两行。部队面板和增援悬停窗已做离线检查，实机待测。[Alpha 2 单行版](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-alpha-report.md)保留用于对照。
 
 [下载 Alpha 1 ZIP](UoC2-ZH/release/d1-alpha1/UoC2-ZH-D1-Alpha1.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha1/README.txt) · [实机记录](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-alpha-report.md)
 

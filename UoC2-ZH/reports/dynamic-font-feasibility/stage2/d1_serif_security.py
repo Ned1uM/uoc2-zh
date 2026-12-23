@@ -48,7 +48,7 @@ def generated(rt, data):
     return rules
 
 
-def check(render, data, style, filename):
+def check(render, data, style, filename, *, scales=fit.SCALES):
     # Keep all synthetic pairs outside both official roster counts.
     aux = copy(data)
     aux.conditional = {}
@@ -56,7 +56,7 @@ def check(render, data, style, filename):
     report = {}
     for code, country in NATIONS.items():
         metrics = {}
-        for scale in fit.SCALES:
+        for scale in scales:
             rows = [fit.measure(render, aux, code, f"第{i}{country}警卫队", style, filename, scale)
                     for i in range(1, LIMIT+1)]
             require(all(r.ok(scale) and not r.prefix for r in rows), f"Guard geometry conflict {code}/{scale}")

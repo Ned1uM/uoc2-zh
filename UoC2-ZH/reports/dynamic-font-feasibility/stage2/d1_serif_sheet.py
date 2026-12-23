@@ -5,7 +5,7 @@ from io import BytesIO
 from d1_paint import require
 
 
-def board(rt, scale, ids, plans, images, results, *, shortened=None):
+def board(rt, scale, ids, plans, images, results, *, shortened=None, paired=None):
     cairo = rt.cairo
     px = 22 * scale // 100
     key = str(scale)
@@ -19,6 +19,8 @@ def board(rt, scale, ids, plans, images, results, *, shortened=None):
     right = [left + sum(cells[:i+1]) - inset for i in range(3)]
     width = left + sum(cells)
     header, line = 116, 81 if scale == 100 else 97
+    if paired is not None:
+        line = {100: 91, 150: 111, 200: 130}[scale]
     foot = header + line * len(ids)
     small_row = 52 if scale == 100 else 64
     height = foot + 153 + 3*small_row
@@ -73,10 +75,14 @@ def board(rt, scale, ids, plans, images, results, *, shortened=None):
         label("卡塞林" if shortened is None else "D1", 21, 38, 27, ink, bold=True)
         box(120, 26, 1, 25, "46636B")
         label("部队标题对照" if shortened is None else "卡塞林五例与全库抽样", 138, 39, 18, muted)
-        label(f"离线原尺寸     /     UI {scale}%     /     {px} px", width-inset, 38, 17, mint, True, True)
+        context = f"UI {scale}%" if scale != 200 else "增援悬停窗内部画布"
+        label(f"离线原尺寸     /     {context}     /     {px} px", width-inset, 38, 17, mint, True, True)
         box(0, 74, width, header-74, "20333F")
         label("编号", 21, 95, 15, muted)
-        for i, caption in enumerate(("原版宋体", "Alpha 1   得意黑", "Alpha 2   同源宋体")):
+        captions = ("原版宋体", "Alpha 1   得意黑", "Alpha 2   同源宋体")
+        if paired is not None:
+            captions = ("原版宋体", "Alpha 2   同源宋体", "Alpha 3   同源宋体")
+        for i, caption in enumerate(captions):
             label(caption, right[i], 95, 16, mint if i == 2 else ink, True, True)
         for row, n in enumerate(ids):
             y = header + row * line
@@ -92,6 +98,8 @@ def board(rt, scale, ids, plans, images, results, *, shortened=None):
                 if i == 2:
                     step, half = plans.get(n, (22, False))
                     note = (f"{step}/22" if step != 22 else "原比例") + (" · 标点半宽" if half else "")
+                    if paired is not None and n in paired:
+                        note = "14/22 · 双行全称"
                     if shortened is not None and n in shortened:
                         note += " · 简写"
                     note += f'   /   {value["width"]} px'
@@ -106,9 +114,17 @@ def board(rt, scale, ids, plans, images, results, *, shortened=None):
         if shortened is not None:
             box(0, foot, width, 1, "47616B")
             box(0, header+5*line, width, 2, mint)
-            label("上五行为《卡塞林》首回合。下方依次检查同名部队、兵力状态、极长专名和自动补空格。", inset, foot+26, 15, ink)
-            label("标题按相同右锚点原尺寸绘制，含阴影，未叠加游戏图像。简写只影响面板显示。", inset, foot+53, 14, muted)
-            label("D1   /   ALPHA 2", width-inset, foot+54, 14, mint, True, True)
+            first = "上五行为《卡塞林》首回合。下方依次检查同名部队、兵力状态、极长专名和自动补空格。"
+            second = "标题按相同右锚点原尺寸绘制，含阴影，未叠加游戏图像。简写只影响面板显示。"
+            if paired is not None:
+                first = "上五行为《卡塞林》首回合。下方对比专名、番号、兵力状态和自动补空格。"
+                second = "标题含阴影，按相同右锚点原尺寸绘制。未叠加游戏图像。"
+                if scale == 200:
+                    second += "44 px 为增援悬停窗内部绘制尺寸，屏幕显示时另有缩放。"
+            label(first, inset, foot+26, 15, ink)
+            label(second, inset, foot+53, 14, muted)
+            label("D1   /   ALPHA 3" if paired is not None else "D1   /   ALPHA 2",
+                  width-inset, foot+54, 14, mint, True, True)
             stream = BytesIO()
             page.write_to_png(stream)
             return stream.getvalue()

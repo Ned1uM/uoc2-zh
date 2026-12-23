@@ -100,7 +100,7 @@ def read_roster():
     return direct, conditional, roster.load_type_resources()
 
 
-def load_all(rt, work, sources, build_fonts=True, strong_masks=None):
+def load_all(rt, work, sources, build_fonts=True, strong_masks=None, layouts=None):
     """Derive per-type profiles, with an independent path resolution check."""
     import d1_population as pop
     pairs, conditional, resources = read_roster()
@@ -109,7 +109,8 @@ def load_all(rt, work, sources, build_fonts=True, strong_masks=None):
     require(set(pairs) == set(title_by_id), "Title roster mismatch")
     aliases = {n: t.n for t in titles for n in t.ids}
     paths, unit = paint.isolated(rt, work)
-    layouts = {scale: gap.dimensions()[scale, 0] for scale in gap.SCALES}
+    if layouts is None:
+        layouts = {scale: gap.dimensions()[scale, 0] for scale in gap.SCALES}
     catalog = {}
     conf = rt.p.BASE / "config/constants.yml"
     catalog[conf.relative_to(rt.p.GAME).as_posix()] = rt.p.sha(conf)

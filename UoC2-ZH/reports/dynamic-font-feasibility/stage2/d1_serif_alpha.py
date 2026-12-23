@@ -82,12 +82,12 @@ def short_names(titles):
     return short
 
 
-def snapshot(rt, paths, unit, data, name):
+def snapshot(rt, paths, unit, data, name, *, ids=SAMPLES, scales=fit.SCALES):
     images, results = {}, {}
     with paint.painter(rt, paths) as render:
-        for n in SAMPLES:
+        for n in ids:
             results[str(n)] = {}
-            for scale in fit.SCALES:
+            for scale in scales:
                 layout = data.layouts[scale]
                 at = (layout["title_anchor_after_shadow"][0], ab.Y*scale//100)
                 record, image = render(unit["unit_font"], data.titles[n], scale, at)
@@ -117,7 +117,7 @@ def charts(rt, work, data, alpha1, active, chosen, short):
     return pngs
 
 
-def auxiliary(render, data, unit):
+def auxiliary(render, data, unit, *, edition=package.A2, scales=fit.SCALES):
     from d1_replay import fallback_words
     groups = dict(fallback=sorted(fallback_words()[0]), generated=ab.aux.SECURITY_TITLES,
                   tactical=ab.aux.TACTICAL_TITLES)
@@ -128,25 +128,26 @@ def auxiliary(render, data, unit):
             for scale, layout in data.layouts.items():
                 at = (layout["title_anchor_after_shadow"][0], ab.Y*scale//100)
                 row, _ = render(unit["unit_font"], text, scale, at)
-                require(not row["missing"] and row["font"] == Path(package.FONT).name, "Bad auxiliary font")
+                require(not row["missing"] and row["font"] == Path(edition.font).name, "Bad auxiliary font")
                 if row["ink"]["bounds"][0] < layout["border"]:
                     over.setdefault(text, []).append(scale)
         report[group] = dict(count=len(words), outside_left_edge=over)
-    report["generated_range"] = security.check(render, data, unit["unit_font"], Path(package.FONT).name)
+    report["generated_range"] = security.check(render, data, unit["unit_font"], Path(edition.font).name, scales=scales)
     return report
 
 
-def measure_archive(rt, paths, unit, data, chosen, original, moved, short):
+def measure_archive(rt, paths, unit, data, chosen, original, moved, short, *,
+                    edition=package.A2, scales=fit.SCALES, samples=SAMPLES, two_lines=()):
     direct = {(n, t) for n, types in data.direct.items() for t in types}
     conditional = {(n, t) for n, types in data.conditional.items() for t in types}
     by_scale, evidence = {}, StringIO()
     writer = csv.writer(evidence, lineterminator="\n")
     fields = ["width", "margin", "subtitle", "marker", "model", "strong_hits", "strong_pixels", "worst_type"]
-    writer.writerow(["n", "size", "half", "short", "neighbor", "prefix",
-                     *(f"{f}_{s}" for s in fit.SCALES for f in fields)])
+    writer.writerow(["n", "size", "half", "short", "two_lines" if two_lines else "neighbor", "prefix",
+                     *(f"{f}_{s}" for s in scales for f in fields)])
     measured = {}
     with paint.painter(rt, paths) as draw:
-        for scale in fit.SCALES:
+        for scale in scales:
             seen, intersect = set(), set()
             fractions = []
             def audit(n, s, kind, model, subgap, count, pixels):
@@ -159,8 +160,8 @@ def measure_archive(rt, paths, unit, data, chosen, original, moved, short):
 
             rows = []
             for n, title in sorted(data.titles.items()):
-                r = fit.measure(draw, data, n, title, unit["unit_font"], Path(package.FONT).name, scale, audit)
-                expected = chosen[n][1][fit.SCALES.index(scale)]
+                r = fit.measure(draw, data, n, title, unit["unit_font"], Path(edition.font).name, scale, audit)
+                expected = chosen[n][1][scales.index(scale)]
                 require(r == expected, f"Archive vs uniform-tier drift at {n}/{scale}: {r} != {expected}")
                 require(r.ok(scale), f"Layout failure at {n}/{scale}")
                 measured.setdefault(n, []).append(r)
@@ -175,23 +176,23 @@ def measure_archive(rt, paths, unit, data, chosen, original, moved, short):
                 max_model_fraction=max(fractions), strong_over_10_percent=sum(t[0] > .10 for t in fractions),
                 composite_sha256=ab.sha("".join(r.digest for r in rows).encode()))
             print("Archive", scale, by_scale[str(scale)], flush=True)
-        extra = auxiliary(draw, data, unit)
+        extra = auxiliary(draw, data, unit, edition=edition, scales=scales)
 
     for n, rows in measured.items():
         size, half, spelling = chosen[n][0]
         if size == 22 and not half and n not in short:
             continue
-        writer.writerow([n, size, int(half), int(n in short), int(n in moved), int(any(r.prefix for r in rows)),
+        writer.writerow([n, size, int(half), int(n in short), int(n in (two_lines or moved)), int(any(r.prefix for r in rows)),
                          *(value for r in rows for value in (r.width, r.margin, r.subtitle, r.marker, r.model,
                                                              r.hits, r.pixels, r.kind))])
     sample = {str(n): dict(text=data.titles[n], display=chosen[n][0][2], size=chosen[n][0][0],
-                           half=chosen[n][0][1], widths=[r.width for r in measured[n]]) for n in SAMPLES}
+                           half=chosen[n][0][1], widths=[r.width for r in measured[n]]) for n in samples}
     for a, b in ((10379, 10375), (10848, 10845)):
         require(data.aliases[a] == b, f"Changed Wadi alias {a}")
     require(chosen[10375][0][2] != chosen[10386][0][2], "Ambiguous Wadi title")
     layout = dict(scales=by_scale, samples=sample, auxiliary=extra, types=len(data.resources),
                   portraits=data.distinct_images, threshold_percent=fit.LIMIT, unit_h=unit["unit_h"],
-                  short_only_model=sum(fit.fits(original[n][1], 100) for n in short))
+                  short_only_model=sum(fit.fits(original[n][1], 100, scales=scales) for n in short))
     return layout, evidence.getvalue().encode()
 
 
