@@ -95,10 +95,10 @@ class Result:
                 and self.hits * 100 <= self.pixels * limit)
 
 
-def measure(render, data, n, text, style, filename, scale, audit=None):
+def measure(render, data, n, text, style, filename, scale, audit=None, *, anchor_y=ab.Y, fingerprint=None):
     layout = data.layouts[scale]
     right = layout["title_anchor_after_shadow"][0]
-    at = (right, ab.Y * scale // 100)
+    at = (right, anchor_y * scale // 100)
     rec, canvas = render(style, text, scale, at)
     body, plain = render(paint.without_shadow(style), text, scale, at)
     for item in (rec, body):
@@ -139,8 +139,9 @@ def measure(render, data, n, text, style, filename, scale, audit=None):
                 "Per-pair clearance disagrees with composite envelope")
         for (model_gap, _, subgap), count, k in pairs:
             audit(n, scale, k, model_gap, subgap, count, pixels)
+    digest = rec["ink"]["sha256"] if fingerprint is None else fingerprint(rec, canvas, body, plain)
     return Result(rec["painted_rect"][2], rec["ink"]["bounds"], margin, right-end, subtitle, marker,
-                  model, hits, pixels, kind, rec["prefixed_space"], rec["ink"]["sha256"])
+                  model, hits, pixels, kind, rec["prefixed_space"], digest)
 
 
 def fits(rows, limit=LIMIT, *, scales=SCALES):

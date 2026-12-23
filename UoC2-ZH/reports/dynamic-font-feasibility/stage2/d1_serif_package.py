@@ -28,6 +28,7 @@ class Edition:
     name: str
     family: str
     release: Path
+    unit_h: int = UNIT_H
 
     @property
     def postscript(self):
@@ -39,7 +40,7 @@ class Edition:
 
     @property
     def patch(self):
-        return f"unit_font:\n  font_family: {self.family}\nunit_h: {UNIT_H}\n".encode()
+        return f"unit_font:\n  font_family: {self.family}\nunit_h: {self.unit_h}\n".encode()
 
     @property
     def files(self):
@@ -48,6 +49,7 @@ class Edition:
 
 A2 = Edition(PACKAGE, FAMILY, RELEASE)
 A3 = Edition("UoC2-ZH-D1-Alpha3", "UoC2D1Serif3", HERE.parents[2] / "release/d1-alpha3")
+A4 = Edition("UoC2-ZH-D1-Alpha4", "UoC2D1Serif4", HERE.parents[2] / "release/d1-alpha4", unit_h=16)
 
 
 def check_sfnt(font):
@@ -168,7 +170,7 @@ def open_enabled(rt, work, *, edition=A2):
     """Re-enable the staged serif package only inside its scratch root."""
     paths, configs, files, _ = new_context(rt, work, True, edition=edition)
     unit = configs["unit"]
-    if (files[-1] != Path(work) / "user" / edition.name / PATCH or unit["unit_h"] != UNIT_H
+    if (files[-1] != Path(work) / "user" / edition.name / PATCH or unit["unit_h"] != edition.unit_h
             or unit["unit_font"]["font_family"] != edition.family):
         raise RuntimeError("Unexpected enabled serif title configuration")
     return paths, unit
@@ -207,7 +209,7 @@ def verify_zip(rt, work, blob: bytes, *, edition=A2) -> dict:
     baseline = observe(rt, work, context, languages, dictionary_sha)
     expected = deepcopy(original)
     expected["unit"]["unit_font"]["font_family"] = edition.family
-    expected["unit"]["unit_h"] = UNIT_H
+    expected["unit"]["unit_h"] = edition.unit_h
     active_path = f"$USER_PACKAGES/{edition.name}/{edition.font}"
     active_patch = f"$USER_PACKAGES/{edition.name}/{PATCH}"
 
@@ -222,7 +224,8 @@ def verify_zip(rt, work, blob: bytes, *, edition=A2) -> dict:
                 raise RuntimeError(f"serif withdrawal did not restore baseline: {language}")
             if enabled and (row["title"]["path"] != active_path or row["title"]["sha256"] != fingerprints[edition.font]
                             or row["unit_inputs"] != [*prior["unit_inputs"], active_patch]
-                            or row["unit_h"] != UNIT_H or row["other_fonts_sha256"] != prior["other_fonts_sha256"]):
+                            or row["unit_h"] != edition.unit_h
+                            or row["other_fonts_sha256"] != prior["other_fonts_sha256"]):
                 raise RuntimeError(f"Unexpected serif font selection: {language}")
         return rows
 

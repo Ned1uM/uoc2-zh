@@ -3,6 +3,7 @@ import argparse
 from collections import Counter
 from contextlib import contextmanager
 import csv
+from dataclasses import replace
 from io import StringIO
 import json
 from pathlib import Path
@@ -82,14 +83,14 @@ def short_names(titles):
     return short
 
 
-def snapshot(rt, paths, unit, data, name, *, ids=SAMPLES, scales=fit.SCALES):
+def snapshot(rt, paths, unit, data, name, *, ids=SAMPLES, scales=fit.SCALES, anchor_y=ab.Y):
     images, results = {}, {}
     with paint.painter(rt, paths) as render:
         for n in ids:
             results[str(n)] = {}
             for scale in scales:
                 layout = data.layouts[scale]
-                at = (layout["title_anchor_after_shadow"][0], ab.Y*scale//100)
+                at = (layout["title_anchor_after_shadow"][0], anchor_y*scale//100)
                 record, image = render(unit["unit_font"], data.titles[n], scale, at)
                 require(record["font"] == name and not record["missing"], "Wrong sample font")
                 images[n, scale] = at, image
@@ -122,24 +123,29 @@ def auxiliary(render, data, unit, *, edition=package.A2, scales=fit.SCALES):
     groups = dict(fallback=sorted(fallback_words()[0]), generated=ab.aux.SECURITY_TITLES,
                   tactical=ab.aux.TACTICAL_TITLES)
     report = {}
+    anchor_y = unit["unit_h"]
     for group, words in groups.items():
         over = {}
         for text in words:
             for scale, layout in data.layouts.items():
-                at = (layout["title_anchor_after_shadow"][0], ab.Y*scale//100)
+                at = (layout["title_anchor_after_shadow"][0], anchor_y*scale//100)
                 row, _ = render(unit["unit_font"], text, scale, at)
                 require(not row["missing"] and row["font"] == Path(edition.font).name, "Bad auxiliary font")
                 if row["ink"]["bounds"][0] < layout["border"]:
                     over.setdefault(text, []).append(scale)
         report[group] = dict(count=len(words), outside_left_edge=over)
-    report["generated_range"] = security.check(render, data, unit["unit_font"], Path(edition.font).name, scales=scales)
+    report["generated_range"] = security.check(render, data, unit["unit_font"], Path(edition.font).name,
+                                               scales=scales, anchor_y=anchor_y)
     return report
 
 
 def measure_archive(rt, paths, unit, data, chosen, original, moved, short, *,
-                    edition=package.A2, scales=fit.SCALES, samples=SAMPLES, two_lines=()):
+                    edition=package.A2, scales=fit.SCALES, samples=SAMPLES, two_lines=(),
+                    inactive_markers=frozenset(), fingerprint=None):
     direct = {(n, t) for n, types in data.direct.items() for t in types}
     conditional = {(n, t) for n, types in data.conditional.items() for t in types}
+    anchor_y = unit["unit_h"]
+    require(inactive_markers <= data.titles.keys(), "Unknown title in inactive marker set")
     by_scale, evidence = {}, StringIO()
     writer = csv.writer(evidence, lineterminator="\n")
     fields = ["width", "margin", "subtitle", "marker", "model", "strong_hits", "strong_pixels", "worst_type"]
@@ -158,12 +164,19 @@ def measure_archive(rt, paths, unit, data, chosen, original, moved, short, *,
                     intersect.add((n, kind))
                 fractions.append((count/pixels, n, kind))
 
-            rows = []
+            rows, active_gaps, inactive_gaps = [], [], {}
             for n, title in sorted(data.titles.items()):
-                r = fit.measure(draw, data, n, title, unit["unit_font"], Path(edition.font).name, scale, audit)
+                r = fit.measure(draw, data, n, title, unit["unit_font"], Path(edition.font).name, scale, audit,
+                                anchor_y=anchor_y, fingerprint=fingerprint)
                 expected = chosen[n][1][scales.index(scale)]
                 require(r == expected, f"Archive vs uniform-tier drift at {n}/{scale}: {r} != {expected}")
-                require(r.ok(scale), f"Layout failure at {n}/{scale}")
+                if n in inactive_markers:
+                    inactive_gaps[str(n)] = r.marker
+                    accepted = replace(r, marker=999).ok(scale)
+                else:
+                    active_gaps.append(r.marker)
+                    accepted = r.ok(scale)
+                require(accepted, f"Layout failure at {n}/{scale}")
                 measured.setdefault(n, []).append(r)
                 rows.append(r)
             require(seen == direct | conditional, "Missing pair or stale roster")
@@ -171,10 +184,12 @@ def measure_archive(rt, paths, unit, data, chosen, original, moved, short, *,
                 titles=len(rows), direct=len(seen & direct), conditional=len(seen & conditional),
                 with_prefix=sum(r.prefix for r in rows), min_frame=min(r.margin for r in rows),
                 min_anchor=min(r.anchor for r in rows), min_subtitle=min(r.subtitle for r in rows),
-                min_marker=min(r.marker for r in rows), max_width=max(r.width for r in rows),
+                min_marker=min(active_gaps), max_width=max(r.width for r in rows),
                 model_strong_titles=sum(bool(r.hits) for r in rows), model_strong_pairs=len(intersect),
                 max_model_fraction=max(fractions), strong_over_10_percent=sum(t[0] > .10 for t in fractions),
                 composite_sha256=ab.sha("".join(r.digest for r in rows).encode()))
+            if inactive_gaps:
+                by_scale[str(scale)]["inactive_markers"] = inactive_gaps
             print("Archive", scale, by_scale[str(scale)], flush=True)
         extra = auxiliary(draw, data, unit, edition=edition, scales=scales)
 

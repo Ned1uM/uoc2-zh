@@ -141,7 +141,7 @@ def reference(target, aliases, *, start=0xe000):
         return serif._save(face), points
 
 
-def audit(target, rows, aliases, design=14):
+def audit(target, rows, aliases, design=14, *, descent=286):
     """Rebuild expected contour commands from right to left, independent of GSUB.
 
     Compare every control point against the serialized target. Check the one
@@ -161,8 +161,8 @@ def audit(target, rows, aliases, design=14):
         _require(not set(cmap.values()).intersection(aliases.values()) and
                  len(face.getGlyphOrder()) == len(top.FDSelect) == face["maxp"].numGlyphs == len(strings),
                  "Double-line glyph inventory or character map changed")
-        _require((face["hhea"].ascent, face["hhea"].descent, face["hhea"].lineGap) == (1151, -286, 0)
-                 and face["OS/2"].usWinDescent == 286, "Double-line face changed the line metrics")
+        _require((face["hhea"].ascent, face["hhea"].descent, face["hhea"].lineGap) == (1151, -descent, 0)
+                 and face["OS/2"].usWinDescent == descent, "Unexpected double-line font metrics")
         source = {}
         for text, alias in aliases.items():
             actual = RecordingPen()

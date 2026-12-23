@@ -1,0 +1,1793 @@
+{
+  "artifacts": {
+    "d1-a4-100.png": "5f07ffe332fd2503254f4b7b7cd9d9010b4a08b0b60d5bf16ff07cbf867bc5ae",
+    "d1-a4-150.png": "cc612aee451f996c0941cb65d9021de51d28197ddfd0ef68db69951d69763270",
+    "d1-a4-200.png": "02defd448c916111960e5175b69623703669af8a538724cfd8920587663c8613",
+    "d1-a4-positions.csv": "1cc3706402167a6cf676dada46895a1964cd997cb04cd6271633407576addcbb"
+  },
+  "base": "v1.5.1",
+  "build": 25892462,
+  "channel": "D1 Alpha 4",
+  "checks": {
+    "22": {
+      "auxiliary": 41,
+      "boundary_variants": 109784,
+      "direct_reference_equal": 5601,
+      "equivalent_runs": 269,
+      "nested": 217,
+      "original_pixels_sha256": "b399d541c516f7fcd45017030e08478b1880beec47f70a9bdfd942ace94abd25",
+      "positioned": 5543,
+      "subset_equal": 5392,
+      "switches": 5,
+      "targeted": 5601,
+      "untouched": 0,
+      "y_groups": 18
+    },
+    "33": {
+      "auxiliary": 41,
+      "boundary_variants": 109784,
+      "direct_reference_equal": 5601,
+      "equivalent_runs": 269,
+      "nested": 217,
+      "original_pixels_sha256": "9633766700826537ff236dcd7c9a1e0d573fb69e691461ab6942fae18013d619",
+      "positioned": 5543,
+      "subset_equal": 5392,
+      "switches": 5,
+      "targeted": 5601,
+      "untouched": 0,
+      "y_groups": 18
+    },
+    "44": {
+      "auxiliary": 41,
+      "boundary_variants": 109784,
+      "direct_reference_equal": 5601,
+      "equivalent_runs": 269,
+      "nested": 217,
+      "original_pixels_sha256": "e2adf519567c36f6597b46a2e15f69ecad03204ca3cedef76d34be6a5d8e4457",
+      "positioned": 5543,
+      "subset_equal": 5392,
+      "switches": 5,
+      "targeted": 5601,
+      "untouched": 0,
+      "y_groups": 18
+    }
+  },
+  "cold_withdrawal": true,
+  "comparison": {
+    "10780": {
+      "100": {
+        "after": [
+          91,
+          3,
+          234,
+          37
+        ],
+        "before": [
+          91,
+          3,
+          234,
+          37
+        ],
+        "dy": 0,
+        "kind": "ss_pz_43",
+        "min_subtitle": 2,
+        "subtitle": [
+          124,
+          39,
+          236,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          137,
+          5,
+          351,
+          54
+        ],
+        "before": [
+          137,
+          5,
+          351,
+          54
+        ],
+        "dy": 0,
+        "kind": "ss_pz_43",
+        "min_subtitle": 6,
+        "subtitle": [
+          188,
+          60,
+          355,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          181,
+          8,
+          466,
+          71
+        ],
+        "before": [
+          181,
+          7,
+          466,
+          70
+        ],
+        "dy": 1,
+        "kind": "ss_pz_43",
+        "min_subtitle": 9,
+        "subtitle": [
+          249,
+          80,
+          472,
+          115
+        ]
+      }
+    },
+    "10798": {
+      "100": {
+        "after": [
+          58,
+          6,
+          234,
+          24
+        ],
+        "before": [
+          58,
+          3,
+          234,
+          21
+        ],
+        "dy": 3,
+        "kind": "ita_arm_42",
+        "min_subtitle": 15,
+        "subtitle": [
+          124,
+          39,
+          236,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          88,
+          10,
+          353,
+          35
+        ],
+        "before": [
+          88,
+          5,
+          353,
+          30
+        ],
+        "dy": 5,
+        "kind": "ita_arm_42",
+        "min_subtitle": 25,
+        "subtitle": [
+          188,
+          60,
+          355,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          116,
+          15,
+          469,
+          46
+        ],
+        "before": [
+          116,
+          8,
+          469,
+          39
+        ],
+        "dy": 7,
+        "kind": "ita_arm_42",
+        "min_subtitle": 34,
+        "subtitle": [
+          249,
+          80,
+          472,
+          115
+        ]
+      }
+    },
+    "11236": {
+      "100": {
+        "after": [
+          35,
+          3,
+          233,
+          37
+        ],
+        "before": [
+          84,
+          3,
+          234,
+          37
+        ],
+        "dy": 0,
+        "kind": "ss_pzgr_42",
+        "min_subtitle": 2,
+        "subtitle": [
+          107,
+          39,
+          235,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          54,
+          5,
+          351,
+          54
+        ],
+        "before": [
+          126,
+          5,
+          351,
+          54
+        ],
+        "dy": 0,
+        "kind": "ss_pzgr_42",
+        "min_subtitle": 6,
+        "subtitle": [
+          163,
+          60,
+          354,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          71,
+          7,
+          466,
+          71
+        ],
+        "before": [
+          167,
+          6,
+          466,
+          70
+        ],
+        "dy": 1,
+        "kind": "ss_pzgr_42",
+        "min_subtitle": 9,
+        "subtitle": [
+          216,
+          80,
+          470,
+          115
+        ]
+      }
+    },
+    "11865": {
+      "100": {
+        "after": [
+          73,
+          4,
+          236,
+          28
+        ],
+        "before": [
+          73,
+          3,
+          236,
+          27
+        ],
+        "dy": 1,
+        "kind": "ger_pz_42",
+        "min_subtitle": 11,
+        "subtitle": [
+          140,
+          39,
+          236,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          110,
+          6,
+          355,
+          40
+        ],
+        "before": [
+          110,
+          6,
+          355,
+          40
+        ],
+        "dy": 0,
+        "kind": "ger_pz_42",
+        "min_subtitle": 20,
+        "subtitle": [
+          211,
+          60,
+          355,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          147,
+          10,
+          471,
+          53
+        ],
+        "before": [
+          147,
+          8,
+          471,
+          51
+        ],
+        "dy": 2,
+        "kind": "ger_pz_42",
+        "min_subtitle": 27,
+        "subtitle": [
+          280,
+          80,
+          472,
+          115
+        ]
+      }
+    },
+    "11866": {
+      "100": {
+        "after": [
+          74,
+          5,
+          236,
+          25
+        ],
+        "before": [
+          74,
+          3,
+          236,
+          23
+        ],
+        "dy": 2,
+        "kind": "ger_pz_42",
+        "min_subtitle": 14,
+        "subtitle": [
+          140,
+          39,
+          236,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          112,
+          8,
+          355,
+          36
+        ],
+        "before": [
+          112,
+          6,
+          355,
+          34
+        ],
+        "dy": 2,
+        "kind": "ger_pz_42",
+        "min_subtitle": 24,
+        "subtitle": [
+          211,
+          60,
+          355,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          147,
+          12,
+          472,
+          47
+        ],
+        "before": [
+          147,
+          8,
+          472,
+          43
+        ],
+        "dy": 4,
+        "kind": "ger_pz_42",
+        "min_subtitle": 33,
+        "subtitle": [
+          280,
+          80,
+          472,
+          115
+        ]
+      }
+    },
+    "13243": {
+      "100": {
+        "after": [
+          111,
+          3,
+          232,
+          37
+        ],
+        "before": [
+          106,
+          3,
+          234,
+          37
+        ],
+        "dy": 0,
+        "kind": "ger_pz_dlc9",
+        "min_subtitle": 2,
+        "subtitle": [
+          140,
+          39,
+          236,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          168,
+          5,
+          349,
+          54
+        ],
+        "before": [
+          160,
+          5,
+          351,
+          54
+        ],
+        "dy": 0,
+        "kind": "ger_pz_dlc9",
+        "min_subtitle": 6,
+        "subtitle": [
+          211,
+          60,
+          355,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          221,
+          8,
+          463,
+          71
+        ],
+        "before": [
+          212,
+          7,
+          466,
+          70
+        ],
+        "dy": 1,
+        "kind": "ger_pz_dlc9",
+        "min_subtitle": 9,
+        "subtitle": [
+          280,
+          80,
+          472,
+          115
+        ]
+      }
+    },
+    "13806": {
+      "100": {
+        "after": [
+          70,
+          13,
+          236,
+          36
+        ],
+        "before": [
+          70,
+          3,
+          236,
+          26
+        ],
+        "dy": 10,
+        "kind": "ger_vg_44",
+        "min_subtitle": 4,
+        "subtitle": [
+          123,
+          39,
+          235,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          106,
+          19,
+          354,
+          51
+        ],
+        "before": [
+          106,
+          5,
+          354,
+          37
+        ],
+        "dy": 14,
+        "kind": "ger_vg_44",
+        "min_subtitle": 9,
+        "subtitle": [
+          186,
+          60,
+          354,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          141,
+          27,
+          472,
+          68
+        ],
+        "before": [
+          141,
+          7,
+          472,
+          48
+        ],
+        "dy": 20,
+        "kind": "ger_vg_44",
+        "min_subtitle": 12,
+        "subtitle": [
+          247,
+          80,
+          470,
+          115
+        ]
+      }
+    },
+    "14501": {
+      "100": {
+        "after": [
+          97,
+          3,
+          234,
+          37
+        ],
+        "before": [
+          91,
+          3,
+          234,
+          37
+        ],
+        "dy": 0,
+        "kind": "ss_geb_42",
+        "min_subtitle": 3,
+        "subtitle": [
+          123,
+          39,
+          235,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          146,
+          5,
+          351,
+          54
+        ],
+        "before": [
+          137,
+          5,
+          351,
+          54
+        ],
+        "dy": 0,
+        "kind": "ss_geb_42",
+        "min_subtitle": 7,
+        "subtitle": [
+          187,
+          60,
+          354,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          194,
+          7,
+          467,
+          71
+        ],
+        "before": [
+          181,
+          7,
+          466,
+          70
+        ],
+        "dy": 0,
+        "kind": "ss_geb_42",
+        "min_subtitle": 10,
+        "subtitle": [
+          248,
+          80,
+          470,
+          115
+        ]
+      }
+    },
+    "15007": {
+      "100": {
+        "after": [
+          148,
+          12,
+          236,
+          37
+        ],
+        "before": [
+          148,
+          3,
+          236,
+          28
+        ],
+        "dy": 9,
+        "kind": "ger_fsjg_42",
+        "min_subtitle": 2,
+        "subtitle": [
+          171,
+          39,
+          235,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          223,
+          17,
+          355,
+          53
+        ],
+        "before": [
+          223,
+          5,
+          355,
+          41
+        ],
+        "dy": 12,
+        "kind": "ger_fsjg_42",
+        "min_subtitle": 8,
+        "subtitle": [
+          258,
+          60,
+          354,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          296,
+          24,
+          472,
+          71
+        ],
+        "before": [
+          296,
+          6,
+          472,
+          53
+        ],
+        "dy": 18,
+        "kind": "ger_fsjg_42",
+        "min_subtitle": 11,
+        "subtitle": [
+          343,
+          80,
+          470,
+          115
+        ]
+      }
+    },
+    "15830": {
+      "100": {
+        "after": [
+          76,
+          13,
+          236,
+          36
+        ],
+        "before": [
+          76,
+          4,
+          236,
+          27
+        ],
+        "dy": 9,
+        "kind": "ger_pzgr_42",
+        "min_subtitle": 3,
+        "subtitle": [
+          123,
+          39,
+          235,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          115,
+          18,
+          355,
+          51
+        ],
+        "before": [
+          115,
+          6,
+          355,
+          39
+        ],
+        "dy": 12,
+        "kind": "ger_pzgr_42",
+        "min_subtitle": 9,
+        "subtitle": [
+          186,
+          60,
+          354,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          152,
+          26,
+          472,
+          69
+        ],
+        "before": [
+          152,
+          8,
+          472,
+          51
+        ],
+        "dy": 18,
+        "kind": "ger_pzgr_42",
+        "min_subtitle": 11,
+        "subtitle": [
+          247,
+          80,
+          470,
+          115
+        ]
+      }
+    },
+    "16162": {
+      "100": {
+        "after": [
+          76,
+          3,
+          233,
+          37
+        ],
+        "before": [
+          76,
+          3,
+          233,
+          37
+        ],
+        "dy": 0,
+        "kind": "ger_pzgr_dlc9",
+        "min_subtitle": 3,
+        "subtitle": [
+          123,
+          39,
+          235,
+          58
+        ]
+      },
+      "150": {
+        "after": [
+          116,
+          5,
+          351,
+          54
+        ],
+        "before": [
+          116,
+          5,
+          351,
+          54
+        ],
+        "dy": 0,
+        "kind": "ger_pzgr_dlc9",
+        "min_subtitle": 6,
+        "subtitle": [
+          186,
+          60,
+          354,
+          87
+        ]
+      },
+      "200": {
+        "after": [
+          152,
+          7,
+          466,
+          71
+        ],
+        "before": [
+          152,
+          6,
+          466,
+          70
+        ],
+        "dy": 1,
+        "kind": "ger_pzgr_dlc9",
+        "min_subtitle": 9,
+        "subtitle": [
+          247,
+          80,
+          470,
+          115
+        ]
+      }
+    }
+  },
+  "fonttools": "4.69.1",
+  "harfbuzz": "8.1.1",
+  "inputs": {
+    "../../../release/d1-alpha3/manifest.json": "14009d1b14f0242170d0a0bc317951b2b8d4715e2902d42aa4d5f0a94df8549f",
+    "d1-a3-lines.csv": "3630b1cde8eec26eb625bcd8a6fa0e6f4fe6e48ba71c983b856007ebbf505e25",
+    "d1-a3-selected.csv": "8f51ea9718ac118e9b229be84cd3487fa18567f728b7ea666d6a6718893bf0cd",
+    "d1-a4-lines.csv": "871e0739a2e313caab6bcb842438261308948095037978db9709983620d37992",
+    "d1-layout.json": "4481aa28bc42a184021993f6f07b6a1f75fa2995c1f2de805841184cbc2b71b5",
+    "d1-roster.json": "41d321b88570bd1e4bc361167afdd99cdc71f3e7914960056112bd1f97d1320b"
+  },
+  "installed": false,
+  "layout": {
+    "auxiliary": {
+      "fallback": {
+        "count": 27,
+        "outside_left_edge": {
+          "ERR: id_unit_name_brief_158_dot__ID": [
+            100,
+            150,
+            200
+          ],
+          "ERR: id_unit_name_brief_Cat_Eaters": [
+            100,
+            150,
+            200
+          ],
+          "ERR: id_unit_name_brief_Cats": [
+            100,
+            150,
+            200
+          ],
+          "ERR: id_unit_name_brief_Mobile_Groups_West": [
+            100,
+            150,
+            200
+          ],
+          "ERR: id_unit_name_brief_Testung_minus_Festung": [
+            100,
+            150,
+            200
+          ]
+        }
+      },
+      "generated": {
+        "count": 6,
+        "outside_left_edge": {
+          "第1ERR: id_polish_s_name_brief警卫队": [
+            100,
+            150,
+            200
+          ],
+          "第1ERR: id_portugese_name_brief警卫队": [
+            100,
+            150,
+            200
+          ]
+        }
+      },
+      "generated_range": {
+        "actual_deployment_verified": false,
+        "bounds": {
+          "czechoslovak_s": {
+            "100": {
+              "max_model_fraction": 0.11136890951276102,
+              "max_width": 169,
+              "min_frame": 13,
+              "min_marker": 11,
+              "min_subtitle": 5,
+              "titles": 99,
+              "types": [
+                "cz_s_inf2_dlc9",
+                "cz_s_inf_dlc9"
+              ]
+            },
+            "150": {
+              "max_model_fraction": 0.10274314214463841,
+              "max_width": 253,
+              "min_frame": 19,
+              "min_marker": 18,
+              "min_subtitle": 11,
+              "titles": 99,
+              "types": [
+                "cz_s_inf2_dlc9",
+                "cz_s_inf_dlc9"
+              ]
+            },
+            "200": {
+              "max_model_fraction": 0.10884163402350308,
+              "max_width": 338,
+              "min_frame": 26,
+              "min_marker": 24,
+              "min_subtitle": 15,
+              "titles": 99,
+              "types": [
+                "cz_s_inf2_dlc9",
+                "cz_s_inf_dlc9"
+              ]
+            }
+          },
+          "rsi": {
+            "100": {
+              "max_model_fraction": 0.08755129958960328,
+              "max_width": 176,
+              "min_frame": 13,
+              "min_marker": 4,
+              "min_subtitle": 7,
+              "titles": 99,
+              "types": [
+                "rsi_inf_43",
+                "rsi_inf_dlc10"
+              ]
+            },
+            "150": {
+              "max_model_fraction": 0.10497900419916016,
+              "max_width": 264,
+              "min_frame": 19,
+              "min_marker": 7,
+              "min_subtitle": 13,
+              "titles": 99,
+              "types": [
+                "rsi_inf_43",
+                "rsi_inf_dlc10"
+              ]
+            },
+            "200": {
+              "max_model_fraction": 0.10277870773351189,
+              "max_width": 352,
+              "min_frame": 26,
+              "min_marker": 10,
+              "min_subtitle": 17,
+              "titles": 99,
+              "types": [
+                "rsi_inf_43",
+                "rsi_inf_dlc10"
+              ]
+            }
+          }
+        },
+        "end": 99,
+        "start": 1
+      },
+      "tactical": {
+        "count": 8,
+        "outside_left_edge": {}
+      }
+    },
+    "portraits": 239,
+    "samples": {
+      "10780": {
+        "display": "党卫军第12“希特勒青年团”装甲师",
+        "half": true,
+        "size": 14,
+        "text": "党卫军第12“希特勒青年团”装甲师",
+        "widths": [
+          148,
+          223,
+          297
+        ]
+      },
+      "10798": {
+        "display": "第131“半人马”装甲师（缺编）",
+        "half": true,
+        "size": 14,
+        "text": "第131“半人马”装甲师（缺编）",
+        "widths": [
+          178,
+          267,
+          356
+        ]
+      },
+      "11236": {
+        "display": "党卫军第17“古兹·冯·伯利辛根”装甲掷弹兵师",
+        "half": true,
+        "size": 14,
+        "text": "党卫军第17“古兹·冯·伯利辛根”装甲掷弹兵师",
+        "widths": [
+          204,
+          306,
+          408
+        ]
+      },
+      "11865": {
+        "display": "第21“舒特”装甲师",
+        "half": true,
+        "size": 20,
+        "text": "第21“舒特”装甲师",
+        "widths": [
+          163,
+          245,
+          326
+        ]
+      },
+      "11866": {
+        "display": "第21“斯滕霍夫”装甲师",
+        "half": true,
+        "size": 16,
+        "text": "第21“斯滕霍夫”装甲师",
+        "widths": [
+          162,
+          243,
+          325
+        ]
+      },
+      "13243": {
+        "display": "第3装甲师（战斗群）（部分兵力）",
+        "half": true,
+        "size": 14,
+        "text": "第3装甲师（战斗群）（部分兵力）",
+        "widths": [
+          128,
+          192,
+          257
+        ]
+      },
+      "13806": {
+        "display": "第559国民掷弹兵师",
+        "half": false,
+        "size": 19,
+        "text": "第559国民掷弹兵师",
+        "widths": [
+          166,
+          249,
+          332
+        ]
+      },
+      "14501": {
+        "display": "党卫军第7“欧根亲王”志愿山地师",
+        "half": true,
+        "size": 14,
+        "text": "党卫军第7“欧根亲王”志愿山地师",
+        "widths": [
+          142,
+          214,
+          285
+        ]
+      },
+      "15007": {
+        "display": "拉姆克旅",
+        "half": false,
+        "size": 22,
+        "text": "拉姆克旅",
+        "widths": [
+          88,
+          132,
+          176
+        ]
+      },
+      "15830": {
+        "display": "德国非洲军战斗群",
+        "half": false,
+        "size": 20,
+        "text": "德国非洲军战斗群",
+        "widths": [
+          160,
+          240,
+          320
+        ]
+      },
+      "16162": {
+        "display": "“勃兰登堡”装甲掷弹兵师（部分兵力）",
+        "half": true,
+        "size": 14,
+        "text": "“勃兰登堡”装甲掷弹兵师（部分兵力）",
+        "widths": [
+          163,
+          244,
+          326
+        ]
+      }
+    },
+    "scales": {
+      "100": {
+        "composite_sha256": "739a825d48e505d06856c915833bad85f71ca83ddecfb245c6bfbc0ce303d797",
+        "conditional": 1185,
+        "direct": 9357,
+        "inactive_markers": {
+          "11236": -16
+        },
+        "max_model_fraction": [
+          0.12,
+          16599,
+          "us_abn_land_43"
+        ],
+        "max_width": 204,
+        "min_anchor": 0,
+        "min_frame": 2,
+        "min_marker": 2,
+        "min_subtitle": 2,
+        "model_strong_pairs": 4131,
+        "model_strong_titles": 2755,
+        "strong_over_10_percent": 819,
+        "titles": 5392,
+        "with_prefix": 11
+      },
+      "150": {
+        "composite_sha256": "fa63379278a5589734c22f455cac588372561e3a3b2f59c1b625957484129f8e",
+        "conditional": 1185,
+        "direct": 9357,
+        "inactive_markers": {
+          "11236": -21
+        },
+        "max_model_fraction": [
+          0.11997857525441885,
+          12254,
+          "ita_semi_dlc6"
+        ],
+        "max_width": 306,
+        "min_anchor": 0,
+        "min_frame": 3,
+        "min_marker": 3,
+        "min_subtitle": 4,
+        "model_strong_pairs": 4336,
+        "model_strong_titles": 2875,
+        "strong_over_10_percent": 781,
+        "titles": 5392,
+        "with_prefix": 11
+      },
+      "200": {
+        "composite_sha256": "d8153b444f4b8d9b06f18924baeb8bee8b8598f9ee20b394c6021194dcd13433",
+        "conditional": 1185,
+        "direct": 9357,
+        "inactive_markers": {
+          "11236": -28
+        },
+        "max_model_fraction": [
+          0.11999057048562,
+          14780,
+          "sov_mtn_dlc3"
+        ],
+        "max_width": 408,
+        "min_anchor": 0,
+        "min_frame": 4,
+        "min_marker": 4,
+        "min_subtitle": 6,
+        "model_strong_pairs": 4597,
+        "model_strong_titles": 3043,
+        "strong_over_10_percent": 875,
+        "titles": 5392,
+        "with_prefix": 11
+      }
+    },
+    "short_only_model": 0,
+    "threshold_percent": 12,
+    "types": 589,
+    "unit_h": 16
+  },
+  "live": false,
+  "marker_scope": {
+    "contexts": [
+      {
+        "checked_segment_tables": 0,
+        "deployment_records": 1,
+        "player_faction": null,
+        "reason": "standalone",
+        "source": "base/data/scenarios/nordwind.usc",
+        "type": "ss_pzgr_42",
+        "unit_id": 11
+      },
+      {
+        "checked_segment_tables": 0,
+        "deployment_records": 16,
+        "player_faction": "allies",
+        "reason": "excluded_player_faction",
+        "source": "base/data/campaigns/france.usc",
+        "type": "ss_pzgr_42",
+        "unit_id": 228
+      },
+      {
+        "checked_segment_tables": 10,
+        "deployment_records": 16,
+        "player_faction": "allies",
+        "reason": "excluded_player_faction",
+        "source": "base/data/campaigns/west.usc",
+        "type": "ss_pzgr_42",
+        "unit_id": 228
+      }
+    ],
+    "flow_sha256": {
+      "uoc2/common/sheets/unit_sheet.pyc": "af87b3afad34a94f80ebafeb43761aaef3ee08ed6efaa00dc9a17ab907feadb6",
+      "uoc2/state/campaign/campaign.pyc": "0c0c6fb770af899705b8378877f33c5520a979985d9df353d88562c6068ad560",
+      "uoc2/state/campaign/campaign_doc.pyc": "d2fc1b494bb1c7f1a6a32cde44702d3bd61965fe9b01898ef9962816376d826c",
+      "uoc2/state/campaign/segments.pyc": "e5d7e89608c901d352f92be99eb60e89ddd1070de8e720b5885cbdaf20dfbea4",
+      "uoc2/state/entities_view/unit.pyc": "6df9ef8d0d0e74399e03647bb3464b010ac72d6cf8501a352b78c7fd4d6d7434",
+      "uoc2/state/game/game.pyc": "5786c31e62d79e3f9096ecaf7bbbe1ef0826911204aa3e8f8e7f7fed7af40e21"
+    },
+    "inactive_markers": [
+      11236
+    ],
+    "key": "id_unit_name_brief_17_dot__SS_minus_PzGr__singlequote_GvB_singlequote_",
+    "scope": "Build 25892462 official scenarios and campaigns with the v1.5.1 dictionary",
+    "third_party_and_player_renames_checked": false,
+    "title": "党卫军第17“古兹·冯·伯利辛根”装甲掷弹兵师"
+  },
+  "package": {
+    "build": 25892462,
+    "files_sha256": {
+      "OFL.txt": "5fd1420c454b105caeb8a3773d2a636aca3101d12f3f04421930db81eb6867dd",
+      "README.txt": "bf6d1c4a53563ce11a7d1f5093bff136c8d071bad4ec4d05be70062b0af2f6c6",
+      "assets/fonts/UoC2D1Serif4-Bold.ttf": "a962f6b430c680b08341e28f4acdfc96468640fd153e95ba89a8e0da7f79ab65",
+      "config/ui/sheets/unit.patch.yml": "bf0bcfb345cda5035a1a8c50f3808bde11a0ea8a59e9085adb8b92f28687500f"
+    },
+    "font_styles_opened": [
+      "unit.unit_font",
+      "unit.unit_type_font",
+      "unit.value_font"
+    ],
+    "live_game_tested": false,
+    "package": "UoC2-ZH-D1-Alpha4",
+    "prestart": [
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "chi",
+        "effective": "chi",
+        "exposed": true,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2-ZH-D1-Alpha4",
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "chi",
+        "title": {
+          "opened": true,
+          "path": "$USER_PACKAGES/UoC2-ZH-D1-Alpha4/assets/fonts/UoC2D1Serif4-Bold.ttf",
+          "sha256": "a962f6b430c680b08341e28f4acdfc96468640fd153e95ba89a8e0da7f79ab65",
+          "size": 22
+        },
+        "unit_h": 16,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml",
+          "$USER_PACKAGES/UoC2-ZH-D1-Alpha4/config/ui/sheets/unit.patch.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "eng",
+        "effective": "eng",
+        "exposed": false,
+        "other_fonts_sha256": "c78bd04cbc7ba2e686de776a5d17405470a6e2a24b924b795591b7f4566491ca",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "eng",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "jpn",
+        "effective": "jpn",
+        "exposed": false,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "jpn",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "kor",
+        "effective": "kor",
+        "exposed": false,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "kor",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "rus",
+        "effective": "rus",
+        "exposed": false,
+        "other_fonts_sha256": "c78bd04cbc7ba2e686de776a5d17405470a6e2a24b924b795591b7f4566491ca",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "rus",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "ger",
+        "effective": "ger",
+        "exposed": false,
+        "other_fonts_sha256": "c78bd04cbc7ba2e686de776a5d17405470a6e2a24b924b795591b7f4566491ca",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "ger",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/LiberationSerif-Bold.ttf",
+          "sha256": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      }
+    ],
+    "resident_cross_language": {
+      "active_languages": [
+        "chi",
+        "eng",
+        "jpn",
+        "kor",
+        "rus",
+        "ger"
+      ],
+      "active_title": {
+        "opened": true,
+        "path": "$USER_PACKAGES/UoC2-ZH-D1-Alpha4/assets/fonts/UoC2D1Serif4-Bold.ttf",
+        "sha256": "a962f6b430c680b08341e28f4acdfc96468640fd153e95ba89a8e0da7f79ab65",
+        "size": 22
+      },
+      "automatic_isolation": false,
+      "startup_disabled_stays_disabled": {
+        "opened": true,
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "size": 22
+      }
+    },
+    "sheet_changes": [
+      "unit.unit_font.font_family",
+      "unit.unit_h"
+    ],
+    "styles_checked": 31,
+    "uncertain_prestart": [
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "chi",
+        "effective": "chi",
+        "exposed": false,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": null,
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": null,
+        "effective": "chi",
+        "exposed": false,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "chi",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      },
+      {
+        "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+        "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+        "confirmed": "jpn",
+        "effective": "jpn",
+        "exposed": false,
+        "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "requested": "chi",
+        "title": {
+          "opened": true,
+          "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22
+        },
+        "unit_h": 28,
+        "unit_inputs": [
+          "$GAME/_packages/base/config/ui/sheets/unit.yml"
+        ]
+      }
+    ],
+    "withdrawn": {
+      "base_dictionary_path": "$USER_PACKAGES/UoC2_ZH_Proofread/localization/chi/strings.yml",
+      "base_dictionary_sha256": "9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883",
+      "other_fonts_sha256": "12c03670c2ce512e497b87006eb880c62433d224b2dc14c43f07521c4998249f",
+      "packages": [
+        "UoC2_ZH_Proofread"
+      ],
+      "title": {
+        "opened": true,
+        "path": "$GAME/_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+        "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+        "size": 22
+      },
+      "unit_h": 28,
+      "unit_inputs": [
+        "$GAME/_packages/base/config/ui/sheets/unit.yml"
+      ]
+    },
+    "zip_sha256": "0436e7ea06ba2c732f78ccb025a1a175de31486631f7d4f1252c1551d57ea18a"
+  },
+  "selection": {
+    "available": 631,
+    "blank": 1,
+    "codepoints": 43029,
+    "full_size": 3709,
+    "full_size_halt": 192,
+    "generated_rules": 198,
+    "glyphs": 64904,
+    "placements": {
+      "paired": {
+        "55": 114
+      },
+      "regular": {
+        "-455": 3,
+        "-410": 40,
+        "-364": 1161,
+        "-319": 2383,
+        "-273": 23,
+        "-228": 28,
+        "-182": 8,
+        "-137": 18,
+        "-91": 14,
+        "-46": 6,
+        "0": 12,
+        "45": 8,
+        "55": 4,
+        "90": 1
+      },
+      "scaled": {
+        "-455": 4,
+        "-410": 21,
+        "-364": 28,
+        "-319": 959,
+        "-273": 62,
+        "-228": 72,
+        "-182": 49,
+        "-137": 23,
+        "-91": 38,
+        "-46": 28,
+        "0": 46,
+        "45": 59,
+        "55": 50,
+        "90": 45,
+        "135": 49,
+        "180": 27,
+        "226": 7,
+        "272": 2
+      }
+    },
+    "prefix_rules": 11,
+    "retained": 5392,
+    "rules": 5601,
+    "short": 0,
+    "tiers": {
+      "14": 162,
+      "15": 169,
+      "16": 165,
+      "17": 182,
+      "18": 165,
+      "19": 288,
+      "20": 305,
+      "21": 247,
+      "22": 3709
+    },
+    "titles": 5392,
+    "two_lines": 114,
+    "uvs": 9,
+    "variants": 1754
+  },
+  "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/32a5844539f2e348ed36b44e990f9b06d7fb89fe/NotoSerifCJKsc-Bold.otf",
+  "source_sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+  "subset_sha256": "b976ff7721f9ecc8b1f897a84be6d3cff2529a28203181266529407e42f0ee99",
+  "tooltip": {
+    "build": 25892462,
+    "cases": [
+      {
+        "internal": {
+          "border": 2,
+          "content_rect": {
+            "height": 840,
+            "left": 70,
+            "top": 70,
+            "width": 500
+          },
+          "css_files": [
+            "$GAME/_packages/base/config/ui/css/tooltip_enroute_unit.css"
+          ],
+          "effective_scale_percent": 200,
+          "extra_width_css_px": 0,
+          "inner_width": 496,
+          "language": "chi",
+          "native_sheet_scaling_enabled": true,
+          "requested_scale_percent": 200,
+          "shadow": 70,
+          "subtitle_anchor_after_shadow": [
+            472,
+            96
+          ],
+          "subtitle_font_size_px": 32,
+          "title_anchor_after_shadow": [
+            472,
+            32
+          ],
+          "title_anchor_on_surface": [
+            542,
+            102
+          ],
+          "title_bar_bottom_on_surface": 210,
+          "title_font_family_yaml": "UoC2D1Serif4",
+          "title_font_size_px": 44,
+          "waist": 24,
+          "window_size": [
+            640,
+            980
+          ]
+        },
+        "menu": {
+          "css": "tooltip_enroute_unit.css",
+          "image": "tooltip_enroute/enroute_unit_7",
+          "spec_idx": 0,
+          "tooltip_scale": 2.0,
+          "window_size": [
+            640,
+            980
+          ],
+          "yml": "tooltip_enroute_unit.yml"
+        },
+        "outer": {
+          "image_rect": [
+            0,
+            0,
+            320,
+            490
+          ],
+          "image_visible_source_bounds": [
+            0,
+            0,
+            640,
+            910
+          ],
+          "requested_scale_percent": 100,
+          "title_strip_source_bounds": [
+            72,
+            72,
+            568,
+            210
+          ],
+          "viewport_covers_title_strip": true,
+          "window_rect": [
+            0,
+            0,
+            320,
+            455
+          ]
+        }
+      },
+      {
+        "internal": {
+          "border": 2,
+          "content_rect": {
+            "height": 840,
+            "left": 70,
+            "top": 70,
+            "width": 500
+          },
+          "css_files": [
+            "$GAME/_packages/base/config/ui/css/tooltip_enroute_unit.css"
+          ],
+          "effective_scale_percent": 200,
+          "extra_width_css_px": 0,
+          "inner_width": 496,
+          "language": "chi",
+          "native_sheet_scaling_enabled": true,
+          "requested_scale_percent": 200,
+          "shadow": 70,
+          "subtitle_anchor_after_shadow": [
+            472,
+            96
+          ],
+          "subtitle_font_size_px": 32,
+          "title_anchor_after_shadow": [
+            472,
+            32
+          ],
+          "title_anchor_on_surface": [
+            542,
+            102
+          ],
+          "title_bar_bottom_on_surface": 210,
+          "title_font_family_yaml": "UoC2D1Serif4",
+          "title_font_size_px": 44,
+          "waist": 24,
+          "window_size": [
+            640,
+            980
+          ]
+        },
+        "menu": {
+          "css": "tooltip_enroute_unit.css",
+          "image": "tooltip_enroute/enroute_unit_7",
+          "spec_idx": 0,
+          "tooltip_scale": 1.3333333333333333,
+          "window_size": [
+            640,
+            980
+          ],
+          "yml": "tooltip_enroute_unit.yml"
+        },
+        "outer": {
+          "image_rect": [
+            0,
+            0,
+            480,
+            735
+          ],
+          "image_visible_source_bounds": [
+            0,
+            0,
+            640,
+            909
+          ],
+          "requested_scale_percent": 150,
+          "title_strip_source_bounds": [
+            72,
+            72,
+            568,
+            210
+          ],
+          "viewport_covers_title_strip": true,
+          "window_rect": [
+            0,
+            0,
+            480,
+            682
+          ]
+        }
+      }
+    ],
+    "live_game_tested": false,
+    "screen_placement_tested": false
+  },
+  "two_lines": {
+    "changed": [
+      11236,
+      11402,
+      11408,
+      11409,
+      11410,
+      11411,
+      11652,
+      12343,
+      12875,
+      12927,
+      12974,
+      12983,
+      13243,
+      14501,
+      14699,
+      14858,
+      15323,
+      15403,
+      15404,
+      16161,
+      16162,
+      16166,
+      16413,
+      16420
+    ],
+    "exact_outline_commands": 86217,
+    "exceptions": [
+      10780,
+      11171,
+      11928,
+      11994,
+      12354,
+      12355,
+      12444,
+      14166,
+      14647,
+      14686,
+      15092,
+      15404,
+      15405,
+      15847
+    ],
+    "min_body_gap": {
+      "100": 2,
+      "150": 3,
+      "200": 4
+    },
+    "min_punctuation_gap_units": 44,
+    "upper_longer": 100,
+    "whole_names": 114
+  }
+}

@@ -116,7 +116,7 @@ def expand(control: bytes, candidates: Iterable[Mapping[str, Plan]], *, postscri
                     MappingProxyType(positioning), blank)
 
 
-def _subtable(batch, glyph_map):
+def _subtable(batch, glyph_map, *, positioning=False):
     from fontTools.otlLib.builder import buildCoverage
     from fontTools.ttLib.tables import otTables as ot
 
@@ -125,7 +125,14 @@ def _subtable(batch, glyph_map):
     first_glyphs = defaultdict(list)
     for before, records in batch:
         first_glyphs[before[0]].append((before[1:], records))
-    sub = ot.ChainContextSubst()
+    if positioning:
+        sub = ot.ChainContextPos()
+        set_type, rule_type = ot.ChainPosClassSet, ot.ChainPosClassRule
+        sets_attr, rules_attr, records_attr = "ChainPosClassSet", "ChainPosClassRule", "PosLookupRecord"
+    else:
+        sub = ot.ChainContextSubst()
+        set_type, rule_type = ot.ChainSubClassSet, ot.ChainSubClassRule
+        sets_attr, rules_attr, records_attr = "ChainSubClassSet", "ChainSubClassRule", "SubstLookupRecord"
     sub.Format = 2
     sub.Coverage = buildCoverage(first_glyphs, glyph_map)
     sub.InputClassDef = ot.ClassDef()
@@ -135,34 +142,36 @@ def _subtable(batch, glyph_map):
     sub.BacktrackClassDef = ot.ClassDef()
     sub.BacktrackClassDef.classDefs = {}
     sub.LookAheadClassDef = sub.BacktrackClassDef
-    sub.ChainSubClassSet = [None] * (len(classes) + 1)
+    sets = [None] * (len(classes) + 1)
     for first, rows in first_glyphs.items():
-        class_set = ot.ChainSubClassSet()
-        class_set.ChainSubClassRule = []
+        class_set = set_type()
+        rules = []
         for tail, records in rows:
             inputs = [classes[glyph] for glyph in tail]
-            for backtrack, lookahead, substitutions in (([0], [], []), ([], [0], []), ([], [], records)):
-                rule = ot.ChainSubClassRule()
+            for backtrack, lookahead, adjustments in (([0], [], []), ([], [0], []), ([], [], records)):
+                rule = rule_type()
                 rule.Backtrack, rule.Input, rule.LookAhead = backtrack, inputs, lookahead
-                rule.SubstLookupRecord = substitutions
-                class_set.ChainSubClassRule.append(rule)
-        sub.ChainSubClassSet[classes[first]] = class_set
+                setattr(rule, records_attr, adjustments)
+                rules.append(rule)
+        setattr(class_set, rules_attr, rules)
+        sets[classes[first]] = class_set
+    setattr(sub, sets_attr, sets)
     return sub
 
 
-def _context_subtables(rows, glyph_map):
+def _context_subtables(rows, glyph_map, *, positioning=False):
     """Bound inner offsets, which are still 16-bit under an extension lookup."""
     batch, estimated = [], 0
     for before, records in rows:
         # Three rule records and a conservative charge for ClassDef/coverage.
         weight = 42 + 16 * len(before) + 4 * len(records)
         if batch and estimated + weight > 46000:
-            yield _subtable(batch, glyph_map)
+            yield _subtable(batch, glyph_map, positioning=positioning)
             batch, estimated = [], 0
         batch.append((before, records))
         estimated += weight
     if batch:
-        yield _subtable(batch, glyph_map)
+        yield _subtable(batch, glyph_map, positioning=positioning)
 
 
 def _gsub(font, rules):

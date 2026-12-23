@@ -127,14 +127,23 @@ def _capture_render(rt, app, config, common, unit, menu):
 def _internal(rt, scale, active=None):
     app, config, common, unit = _settings(rt, scale)
     menu = _capture_menu(rt, app, config)
-    return app, menu, _capture_render(rt, app, config, common, active or unit, menu)
+    return app, menu, _capture_render(rt, app, config, common, unit if active is None else active, menu)
 
 
-def layouts(rt):
-    """Return the stock panel geometry plus the enroute tooltip's 44 px case."""
+def layouts(rt, *, active=None):
+    """Return panel and tooltip geometry, optionally with the loaded title style."""
     stock = gap.dimensions()
-    _, _, reinforcement = _internal(rt, 100)
-    return {**{scale: stock[scale, 0] for scale in gap.SCALES}, 200: reinforcement}
+    _, _, reinforcement = _internal(rt, 100, active)
+    panels = {scale: stock[scale, 0] for scale in gap.SCALES}
+    if active is not None:
+        scale_int = rt.p.native("tools/draw.pyc", "scale_int", {"ceil": ceil})
+        for scale, layout in panels.items():
+            y = scale_int(active["unit_h"], scale / 100)
+            layout["title_anchor_after_shadow"][1] = y
+            layout["title_anchor_on_surface"][1] = y + layout["shadow"]
+            layout["title_font_family_yaml"] = active["unit_font"]["font_family"]
+            layout["title_font_size_px"] = scale_int(active["unit_font"]["font_size"], scale / 100)
+    return {**panels, 200: reinforcement}
 
 
 def _source_visible_bound(window, image, raster):

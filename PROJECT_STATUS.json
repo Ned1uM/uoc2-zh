@@ -17,6 +17,6 @@
     "UI-02 已关闭，UI-04、UI-07 暂缓",
     "长篇正文与全量排查分阶段进行，尚未启动"
   ],
-  "next_action": "研究分支 D1/enhanced-dynamic-font。UI-06 的 D1 Alpha 3 已离线验收，5,392 个已知标题保留全称，其中 114 个双行。10,542 个配对在两档面板及增援内部画布通过，隔离撤回通过。待单独授权后实测双行可读性、徽章与模型遮挡、增援窗和撤回。见 UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a3-report.md。",
+  "next_action": "研究分支 D1/enhanced-dynamic-font。UI-06 的 D1 Alpha 4 已离线验收，逐名调整高度，保留 5,392 个全称，其中 114 个双行。两档面板及增援内部画布各验 10,542 个配对，隔离撤回通过。另获授权后从《北风行动》第 17 师和第 559 师开始复测，检查模型、徽章、增援和撤回。见 UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a4-report.md。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }

@@ -104,28 +104,29 @@ def _unmapped_regionals(font):
     return result
 
 
-def _rename(font):
-    values = {1: FAMILY, 3: POSTSCRIPT + "-Alpha3", 4: FAMILY + " Bold", 5: f"Version {VERSION}",
-              6: POSTSCRIPT, 16: FAMILY, 18: FAMILY + " Bold", 20: POSTSCRIPT, 21: FAMILY, 25: POSTSCRIPT}
+def _rename(font, *, family=FAMILY, version=VERSION, alpha=3):
+    postscript = family + "-Bold"
+    values = {1: family, 3: postscript + f"-Alpha{alpha}", 4: family + " Bold", 5: f"Version {version}",
+              6: postscript, 16: family, 18: family + " Bold", 20: postscript, 21: family, 25: postscript}
     for rec in font["name"].names:
         if rec.nameID in values:
             rec.string = values[rec.nameID]
         elif rec.nameID == 10:
             rec.string = rec.toUnicode() + (
-                " Modified for UoC2 D1 Alpha 3 from the 1.001 source."
+                f" Modified for UoC2 D1 Alpha {alpha} from the 1.001 source."
                 " Removed 887 unencoded Japanese and Korean localized Han alternates."
             )
     cff = font["CFF "].cff
     top = cff.topDictIndex[0]
     source_ps = cff.fontNames[0]
-    cff.fontNames[0] = POSTSCRIPT
-    top.FamilyName, top.FullName, top.version = FAMILY, FAMILY + " Bold", VERSION
+    cff.fontNames[0] = postscript
+    top.FamilyName, top.FullName, top.version = family, family + " Bold", version
     for fd in top.FDArray:
-        fd.FontName = fd.FontName.replace(source_ps, POSTSCRIPT, 1)
-    font["head"].fontRevision = float(VERSION)
+        fd.FontName = fd.FontName.replace(source_ps, postscript, 1)
+    font["head"].fontRevision = float(version)
 
 
-def subset(source: bytes) -> bytes:
+def subset(source: bytes, *, family=FAMILY, version=VERSION, alpha=3) -> bytes:
     """Keep every mapped character and preserve all shared and SC glyph forms."""
     from fontTools import subset as ft_subset
 
@@ -156,7 +157,7 @@ def subset(source: bytes) -> bytes:
         subsetter.populate(unicodes=unicodes)
         subsetter.subset(font)
         font["cmap"].tables.extend(t for t in empty if t not in font["cmap"].tables)
-        _rename(font)
+        _rename(font, family=family, version=version, alpha=alpha)
         blob = serif._save(font)
     with serif._open(blob) as built:
         _require(serif._cmap_signature(built) == cmap and len(built.getBestCmap()) == serif.CODEPOINTS,

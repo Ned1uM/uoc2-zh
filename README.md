@@ -6,9 +6,9 @@
 
 ## 可选的部队标题增强
 
-[下载 D1 Alpha 3 试装包](UoC2-ZH/release/d1-alpha3/UoC2-ZH-D1-Alpha3.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha3/README.txt) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a3-report.md) · [100% 原图](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a3-100.png) · [150% 原图](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a3-150.png) · [增援窗内部画布](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a3-200.png)
+[下载 D1 Alpha 4 试装包](UoC2-ZH/release/d1-alpha4/UoC2-ZH-D1-Alpha4.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha4/README.txt) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a4-report.md) · [100% 对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a4-100.png) · [150% 对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a4-150.png) · [增援窗内部画布](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a4-200.png)
 
-Alpha 3 沿用原版同源宋体。5,392 个已知部队标题均保留全称，其中 114 个极长名分两行。部队面板和增援悬停窗已做离线检查，实机待测。[Alpha 2 单行版](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-serif-alpha-report.md)保留用于对照。
+Alpha 4 沿用原版同源宋体，逐名调整单行高度，双行优先把完整人名排在上行。5,392 个已知标题均保留全称，其中 114 个分两行。面板和增援悬停窗已做离线检查，实机待测。[Alpha 3 与早期版本](UoC2-ZH/reports/dynamic-font-feasibility/README.md#进度与后续)保留用于对照。
 
 [下载 Alpha 1 ZIP](UoC2-ZH/release/d1-alpha1/UoC2-ZH-D1-Alpha1.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha1/README.txt) · [实机记录](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-alpha-report.md)
 
