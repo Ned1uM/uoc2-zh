@@ -250,7 +250,7 @@
 {"n": 14908, "note": "African irregulars：非正规军名称，民族/地点和分组保留；现采用“非洲非正规军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 African irregulars"}
 {"n": 14951, "note": "Barce Garrison：驻军名称保留对应地点，未增加编制级别；现采用“巴卡驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Барки"}
 {"n": 14964, "note": "Benghazi Garrison：驻军名称保留对应地点，未增加编制级别；现采用“班加西驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_inf_dlc6）；俄文 Гарнизон Бенгази"}
-{"n": 15063, "note": "Centauro (parts)：Centauro 为半人马称号，parts 表明部分兵力，保留；现采用“半人马（部分兵力）”；base/data/campaigns/france.usc/units.yml（ita_arm_42）；俄文 Centauro (част.)"}
+{"n": 15063, "text": "半人马（一部）", "note": "Centauro (parts)：Centauro 为半人马称号，parts 表明部分兵力，保留；现采用“半人马（部分兵力）”；base/data/campaigns/france.usc/units.yml（ita_arm_42）；俄文 Centauro (част.) 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 15067, "note": "Cirene Garrison：驻军名称保留对应地点，未增加编制级别；现采用“昔兰尼驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Кирены"}
 {"n": 16797, "note": "Corpo Italiano di Liberazione：同一单位长短名15040 CIL已采用意大利解放军团；现采用“意大利解放军团”；base/data/campaigns/france.usc/units.yml（ita_allied_43）；同组CIL=意大利解放军团；俄文 Corpo Italiano di Liberazione", "text": "意大利解放军团"}
 {"n": 15097, "note": "Dessie Garrison：驻军名称保留对应地点，未增加编制级别；现采用“德西驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Дэссе"}

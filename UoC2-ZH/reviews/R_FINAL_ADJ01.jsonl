@@ -11,16 +11,16 @@
 {"n": 10852, "text": "第136特遣部队", "note": "z.b.V. 特殊任务单位缩写；原编号保留，不推定具体级别；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_inf_42。"}
 {"n": 13308, "text": "第406特遣部队", "note": "z.b.V. 特殊任务单位缩写；原编号保留，不推定具体级别；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_inf_42。"}
 {"n": 13399, "text": "第442特遣部队", "note": "z.b.V. 特殊任务单位缩写；原编号保留，不推定具体级别；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 ger_sich_dlc4。"}
-{"n": 11040, "text": "德国第15空军野战师（部分兵力）", "note": "v1.5.2 1943-01-01，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11040。"}
-{"n": 14491, "text": "第7装甲师（部分兵力）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc5/data/campaigns/don.usc/units.yml，模型 ger_pz_dlc5。"}
-{"n": 14691, "text": "第8装甲师（部分兵力）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 ger_pz_dlc9。"}
-{"n": 15405, "text": "“赫尔曼·戈林”伞兵装甲掷弹兵师（部分兵力）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_pzgr_dlc9；俄文 Fjg-PzGrD ‘Hermann Göring’ (Tle)。"}
-{"n": 15465, "text": "波兰总督府部队（部分兵力）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_sich_dlc9。"}
-{"n": 16413, "text": "党卫军第31志愿掷弹兵师（部分兵力）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；源资源 base/localization/eng/units.yml。"}
-{"n": 14706, "text": "匈牙利第8骑兵团（部分兵力）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 hun_inf2_dlc9。"}
-{"n": 15245, "text": "罗马尼亚第9骑兵师（部分兵力）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 rom_cav_dlc9。"}
-{"n": 11569, "text": "匈牙利第1骑兵师（部分兵力）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 hun_mot_dlc9。"}
-{"n": 12129, "text": "第258战斗群（部分兵力）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_inf_dlc8。"}
+{"n": 11040, "text": "德国第15空军野战师（一部）", "note": "v1.5.2 1943-01-01，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11040。 LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 14491, "text": "第7装甲师（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc5/data/campaigns/don.usc/units.yml，模型 ger_pz_dlc5。 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 14691, "text": "第8装甲师（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 ger_pz_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 15405, "text": "“赫尔曼·戈林”伞兵装甲掷弹兵师（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_pzgr_dlc9；俄文 Fjg-PzGrD ‘Hermann Göring’ (Tle)。 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 15465, "text": "波兰总督府部队（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_sich_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 16413, "text": "党卫军第31志愿掷弹兵师（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；源资源 base/localization/eng/units.yml。 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 14706, "text": "匈牙利第8骑兵团（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 hun_inf2_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 15245, "text": "罗马尼亚第9骑兵师（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 rom_cav_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 11569, "text": "匈牙利第1骑兵师（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 hun_mot_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 12129, "text": "第258战斗群（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_inf_dlc8。 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 11041, "text": "党卫军第15拉脱维亚武装掷弹兵师", "note": "Lett. SS和11042拉脱维亚名称一致，保留番号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ss_leg_dlc9。"}
 {"n": 11379, "text": "党卫军第19拉脱维亚武装掷弹兵师", "note": "Lett. SS和11042拉脱维亚名称一致，保留番号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ss_leg_dlc9。"}
 {"n": 11051, "text": "第15装甲掷弹兵师", "note": "Pzgr游戏装甲掷弹兵模型，按同番号和类别处理；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ger_pzgr_dlc10；俄文 15. PzGr。"}
@@ -33,7 +33,7 @@
 {"n": 11093, "text": "第164轻型非洲师", "note": "同番号且短名LAD对应相邻L. Afr. Div.轻型非洲师；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_pzgr_42。"}
 {"n": 11097, "text": "第166近卫步枪团", "note": "俄文ГСП及GRR均明确近卫步枪团，编号完整；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 sov_ginf_dlc8；俄文 166. ГСП。"}
 {"n": 11258, "text": "第183近卫步枪团", "note": "俄文ГСП及GRR均明确近卫步枪团，编号完整；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 sov_inf2_dlc9；俄文 183. ГСП。"}
-{"n": 11147, "text": "第16机械化军（部分兵力）", "note": "俄文МК对应机械化军，elements部分兵力，修正层级；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_tank_41；俄文 16-й МК (подразделения)。"}
+{"n": 11147, "text": "第16机械化军（一部）", "note": "俄文МК对应机械化军，elements部分兵力，修正层级；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_tank_41；俄文 16-й МК (подразделения)。 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 11164, "text": "第16步兵军残部", "note": "俄文СК及英文RC一致指步兵军，remnants残部；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_inf_41；俄文 Остатки 16-го СК。"}
 {"n": 11170, "text": "党卫军第16“党卫军全国领袖”装甲掷弹兵师", "note": "v1.5.2 1944-02-15至1945-03-12，蓝字3971。RF-SS 指职衔 Reichsführer SS，联查11171，区别同名突击旅。见专项表 11170。"}
 {"n": 11176, "text": "第16突尼斯部队", "note": "北非维希步兵模型，源只给番号与地域/混合称谓；保留编号，不推定集团军或师团层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_inf_dlc7。"}

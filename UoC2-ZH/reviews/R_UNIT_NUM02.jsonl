@@ -162,14 +162,14 @@
 {"n": 15275, "note": "Divizie 3. de Instructie：按 Divizie #. de Instructie 与 罗马尼亚第#训练师 对照国籍、编制及部队编号 3，现译保留；rom_s_inf_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 15279, "note": "Divizie 6. de Instructie：按 Divizie #. de Instructie 与 罗马尼亚第#训练师 对照国籍、编制及部队编号 6，现译保留；rom_s_inf_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 15282, "note": "Divizie 7. de Instructie：按 Divizie #. de Instructie 与 罗马尼亚第#训练师 对照国籍、编制及部队编号 7，现译保留；rom_s_inf_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 10546, "note": "111. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 111，现译保留；ger_inf_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 10702, "note": "125. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 125，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml"}
-{"n": 11106, "note": "167. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 167，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml"}
-{"n": 11115, "note": "168. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 168，现译保留；ger_inf_dlc8；dlc8/data/campaigns/zitadelle.usc/units.yml"}
-{"n": 12391, "note": "298. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 298，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml"}
-{"n": 12608, "note": "304. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 304，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml"}
-{"n": 12779, "note": "333. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 333，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml"}
-{"n": 12789, "note": "335. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 335，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml"}
+{"n": 10546, "text": "第111步兵师（一部）", "note": "111. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 111，现译保留；ger_inf_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 10702, "text": "第125步兵师（一部）", "note": "125. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 125，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 11106, "text": "第167步兵师（一部）", "note": "167. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 167，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 11115, "text": "第168步兵师（一部）", "note": "168. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 168，现译保留；ger_inf_dlc8；dlc8/data/campaigns/zitadelle.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 12391, "text": "第298步兵师（一部）", "note": "298. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 298，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 12608, "text": "第304步兵师（一部）", "note": "304. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 304，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 12779, "text": "第333步兵师（一部）", "note": "333. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 333，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 12789, "text": "第335步兵师（一部）", "note": "335. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 335，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 15255, "note": "Divizie 11 Infanterie：按 Divizie # Infanterie 与 罗马尼亚第#步兵师 对照国籍、编制及部队编号 11，现译保留；rom_s_inf_dlc9；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 15264, "note": "Divizie 1 Infanterie：按 Divizie # Infanterie 与 罗马尼亚第#步兵师 对照国籍、编制及部队编号 1，现译保留；rom_s_inf_dlc9；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 15267, "note": "Divizie 20 Infanterie：按 Divizie # Infanterie 与 罗马尼亚第#步兵师 对照国籍、编制及部队编号 20，现译保留；rom_s_inf_dlc9；dlc9/data/campaigns/balaton.usc/units.yml"}
@@ -241,12 +241,12 @@
 {"n": 13624, "text": "捷克斯洛伐克第4步兵团", "note": "4. Pěší Pluk：捷克斯洛伐克单位类型 cz_s_inf_dlc9 明确国别，核对序号 4；cz_s_inf_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 13969, "text": "捷克斯洛伐克第5步兵团", "note": "5. Pěší Pluk：捷克斯洛伐克单位类型 cz_s_inf_dlc9 明确国别，核对序号 5；cz_s_inf_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 14234, "text": "捷克斯洛伐克第6步兵团", "note": "6. Pěší Pluk：捷克斯洛伐克单位类型 cz_s_inf_dlc9 明确国别，核对序号 6；cz_s_inf_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 10369, "note": "100. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 100，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 10384, "note": "101. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 101，现译保留；ger_jag_dlc8；dlc8/data/campaigns/kursk.usc/units.yml"}
-{"n": 10592, "note": "117. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 117，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 12334, "note": "28. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 28，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 13955, "note": "5. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 5，现译保留；ger_wjag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 14785, "note": "97. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 97，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
+{"n": 10369, "text": "第100猎兵师（一部）", "note": "100. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 100，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 10384, "text": "第101猎兵师（一部）", "note": "101. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 101，现译保留；ger_jag_dlc8；dlc8/data/campaigns/kursk.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 10592, "text": "第117猎兵师（一部）", "note": "117. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 117，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 12334, "text": "第28猎兵师（一部）", "note": "28. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 28，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 13955, "text": "第5猎兵师（一部）", "note": "5. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 5，现译保留；ger_wjag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 14785, "text": "第97猎兵师（一部）", "note": "97. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 97，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 10785, "note": "12. Tartalék H：按 #. Tartalék H 与 匈牙利第#后备师 对照国籍、编制及部队编号 12，现译保留；hun_inf2_dlc9；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 12011, "note": "23. Tartalék H：按 #. Tartalék H 与 匈牙利第#后备师 对照国籍、编制及部队编号 23，现译保留；hun_inf2_dlc9；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 12557, "note": "2. Tartalék H：按 #. Tartalék H 与 匈牙利第#后备师 对照国籍、编制及部队编号 2，现译保留；hun_inf2_dlc9；dlc9/data/campaigns/balaton.usc/units.yml"}
@@ -373,9 +373,9 @@
 {"n": 11490, "note": "1. FsjgD：按 #. FsjgD 与 第#空降猎兵师 对照国籍、编制及部队编号 1，现译保留；ger_fsjg_dlc8；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 12483, "note": "2. FsjgD：按 #. FsjgD 与 第#空降猎兵师 对照国籍、编制及部队编号 2，现译保留；ger_fsjg_dlc8；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 13579, "note": "4. FsjgD：按 #. FsjgD 与 第#空降猎兵师 对照国籍、编制及部队编号 4，现译保留；ger_fsjg_dlc8；dlc8/data/campaigns/zitadelle.usc/units.yml"}
-{"n": 11515, "note": "1. Geb (Tle)：按 #. Geb (Tle) 与 第#山地师（部分兵力） 对照国籍、编制及部队编号 1，现译保留；ger_geb_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 13195, "note": "3. Geb (Tle)：按 #. Geb (Tle) 与 第#山地师（部分兵力） 对照国籍、编制及部队编号 3，现译保留；ger_geb_dlc8；dlc8/data/campaigns/kursk.usc/units.yml"}
-{"n": 13589, "note": "4. Geb (Tle)：按 #. Geb (Tle) 与 第#山地师（部分兵力） 对照国籍、编制及部队编号 4，现译保留；ger_geb_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
+{"n": 11515, "text": "第1山地师（一部）", "note": "1. Geb (Tle)：按 #. Geb (Tle) 与 第#山地师（部分兵力） 对照国籍、编制及部队编号 1，现译保留；ger_geb_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 13195, "text": "第3山地师（一部）", "note": "3. Geb (Tle)：按 #. Geb (Tle) 与 第#山地师（部分兵力） 对照国籍、编制及部队编号 3，现译保留；ger_geb_dlc8；dlc8/data/campaigns/kursk.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 13589, "text": "第4山地师（一部）", "note": "4. Geb (Tle)：按 #. Geb (Tle) 与 第#山地师（部分兵力） 对照国籍、编制及部队编号 4，现译保留；ger_geb_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 12957, "note": "369. ID (kroat.)：按 #. ID (kroat.) 与 第#步兵师（克罗地亚） 对照国籍、编制及部队编号 369，现译保留；ger_inf2_dlc9；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 13002, "note": "373. ID (kroat.)：按 #. ID (kroat.) 与 第#步兵师（克罗地亚） 对照国籍、编制及部队编号 373，现译保留；ger_inf_42；base/data/campaigns/france.usc/units.yml"}
 {"n": 13103, "note": "392. ID (kroat.)：按 #. ID (kroat.) 与 第#步兵师（克罗地亚） 对照国籍、编制及部队编号 392，现译保留；ger_inf_42；base/data/campaigns/france.usc/units.yml"}
