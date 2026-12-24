@@ -17,6 +17,7 @@
 | 术语或专名 | check_terms → [术语差异](reports/terms.csv)，未覆盖词组人工联查 |
 | 复数、标签、动态参数 | check_interface → [界面样例](reports/interface.json) |
 | 教程目标、按钮和说明 | check_tutorial → [教程引用](reports/tutorial.json) |
+| 发布后复查及[选择性补缺](REVIEW_PLAN.md#选择性补缺) | `check_revisions_152.py` 只在内存合成[修订](reports/recheck-152/changes.csv)与[补缺](reports/recheck-152/supplements.csv)，核验原版、复核稿和目标短名 |
 | 已构建版本的本体及 DLC 目标引用 | `check_scenario_refs.py <版本>`，默认只读，加 `--report` 才生成报告 |
 | 合并规则、键型、格式或发布 | preflight → [YAML 回读](reports/preflight.json)和[风险线索](reports/screening.csv)，只写验收报表 |
 

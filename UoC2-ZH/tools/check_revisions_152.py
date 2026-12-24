@@ -6,7 +6,7 @@ import re
 
 from build_candidate import archive_yaml, digest
 from candidate_checks import regression
-from check_scenario_refs import check_data
+from check_scenario_refs import check_data, reviewed_supplements
 from check_terms import scan as terms
 from merge import controls, parts
 from preflight import check, render, yaml
@@ -117,10 +117,16 @@ def run(d1=None):
         check_revision(n, old["text"], text)
         words[key] = text
         expected[key,] = (text, expected[key,][1])
+    supplements = reviewed_supplements()
+    require(words.keys().isdisjoint(supplements), "补缺不得改写已有词条")
+    for key, text in supplements.items():
+        words[key] = text
+        expected[key,] = (text, "tag:yaml.org,2002:str")
     data = yaml.dump(words, Dumper=yaml.CSafeDumper, encoding="utf-8", allow_unicode=True,
                      sort_keys=False, default_style='"', width=100000)
     decoded = check(data, expected)
-    require(len(decoded) == len(prior) and terms(rows.values()) == terms(original), "术语或条目数回归")
+    require(len(decoded) == len(prior) + len(supplements) and terms(rows.values()) == terms(original),
+            "术语或条目数回归")
     regression({n: item["text"] for n, item in prior.items()})
     regression(texts, revised_objectives=True)
     partial_names(rows)
@@ -128,17 +134,28 @@ def run(d1=None):
             texts[263] == "开始疏散！" and texts[263] in texts[9129] and
             "Zacnete s vystehovanim!" in texts[9129], "炮名或里程碑暗号回归")
     if d1:
-        check_fonts(d1, prior, texts)
+        check_fonts(d1, prior, texts | supplements)
     require(texts[7138] == "奇袭巴库" and texts[7138] in texts[9026], "巴库关名与胜利条件不同")
     require(texts[14706] == texts[14705] + "（一部）" and texts[12348] == texts[12347] + "（一部）",
             "同单位主体或编成尾注回归")
     require(texts[4456] == texts[4663] == "叙利亚特遣军" and texts[6296] == texts[6297] ==
             texts[6787] == texts[6788], "长短名或同地异拼回归")
     before = check_data(buf, "v1.5.2")
-    after = check_data(data, "v1.5.2")
-    require(before == after, "目标引用或同名组发生变化")
+    after = check_data(data, "v1.5.2", reviewed=True)
+    gaps = before["source_missing"]
+    require(len(gaps) == 5 and all(r["field"] == "name_full" and r["key"] in supplements
+                                   for r in gaps), "须重新核对目标缺键")
+    by_key = {row["k"]: row for row in rows.values()}
+    for gap in gaps:
+        brief = by_key[gap["brief"]]
+        require(brief["text"] == prior[brief["n"]]["text"] and
+                supplements[gap["key"]] == f'{brief["text"]}（{brief["en"]}）',
+                f'目标短名或编辑器全称变化 {gap["key"]}')
+    require(after == dict(before, actual_brief_full_pairs=before["actual_brief_full_pairs"] + len(gaps)),
+            "除已补目标全称外，目标引用或同名组发生变化")
     print("已发布快照与复查稿分别校验通过。分支", len(decoded), "旧项修正", len(changed),
-          "白字", sum(rows[n]["module"] == "units" for n in changed), "原版缺键", len(after["source_missing"]))
+          "补缺", len(supplements), "白字", sum(rows[n]["module"] == "units" for n in changed),
+          "已补原版目标全称", len(gaps))
     print("改译指纹", edit_digest((n, prior[n]["text"], texts[n]) for n in changed))
     print("内存 YAML", digest(data))
 

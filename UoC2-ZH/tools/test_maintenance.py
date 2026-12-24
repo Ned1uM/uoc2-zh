@@ -228,6 +228,39 @@ class MaintenanceTests(unittest.TestCase):
             with self.subTest(n=n), self.assertRaisesRegex(ValueError, str(n)):
                 regression({**text, n: wrong}, revised_objectives=True)
 
+    def test_supplements_are_review_only(self):
+        from check_scenario_refs import check_keys
+        from delta import parse, yaml
+        translations = {
+            "id_ff_spec_dlc10_full": "西班牙民族联盟",
+            "id_hq_name_super_brief_AdA": "AdA",
+            "id_hq_name_super_brief_6SS": "6SS",
+            "id_hq_name_super_brief_1BA": "1BA",
+            "id_hq_name_super_brief_Ka": "Ka",
+            "id_objective_name_full_Spas_minus_Demensk": "斯帕斯-杰缅斯克（Spas-Demensk）",
+            "id_objective_name_full_Yelnya": "叶尔尼亚（Yelnya）",
+            "id_objective_name_full_Yartsevo": "亚尔采沃（Yartsevo）",
+            "id_objective_name_full_Dorogobuzh": "多罗戈布日（Dorogobuzh）",
+            "id_objective_name_full_Roslavl": "罗斯拉夫（Roslavl）",
+        }
+        stable = parse(b'id_keep: keep', 'base')
+        source = {"eng": stable, "chi": stable}
+        additions = parse(yaml.safe_dump(translations).encode(), 'supplements')
+        preview = stable | additions
+        check_keys(stable, source)
+        check_keys(preview, source, reviewed=True)
+        with self.assertRaises(ValueError):
+            check_keys(preview, source)
+        key = ("id_ff_spec_dlc10_full",)
+        for wrong in (stable, additions, preview | {("id_extra",): additions[key]},
+                      preview | {key: ("错名", *additions[key][1:])},
+                      preview | {key: ("西班牙民族联盟", 1, "tag:yaml.org,2002:int")}):
+            with self.assertRaises(ValueError):
+                check_keys(wrong, source, reviewed=True)
+        for lang in ("eng", "chi"):
+            with self.subTest(lang=lang), self.assertRaises(ValueError):
+                check_keys(preview, {**source, lang: stable | {key: additions[key]}}, reviewed=True)
+
     def test_face_down_card_can_be_discarded_without_prestige(self):
         from review_cycle import snapshot
         rows, _, _ = snapshot()

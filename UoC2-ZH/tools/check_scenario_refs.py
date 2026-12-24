@@ -1,9 +1,10 @@
 """Read-only regression of scenario objective references and linked localization."""
 import argparse
+import csv
 import json
 from collections import defaultdict
 
-from prepare import P, W, read
+from prepare import P, W, read, sha
 from delta import parse, scan, yaml
 from build_candidate import archive_yaml
 from project_status import require
@@ -22,11 +23,37 @@ def run(version):
     return check_data(archive_yaml(folder / manifest['archive']), version)
 
 
-def check_data(data, version):
-    """Check the supplied bytes, including an in-memory review preview."""
+SUPPLEMENT_TABLE = W / 'reports/recheck-152/supplements.csv'
+SUPPLEMENT_SHA256 = 'b538cbcb713794b18baed509e17b96e69e53fcd7a22d3916507d872d3e0d24ef'
+
+
+def reviewed_supplements():
+    """Only the separately reviewed, build-specific rows may extend a preview."""
+    require(read(W.parent / 'PROJECT_STATUS.json')['build'] == 25892462, '版本变化，须复查补缺范围')
+    require(sha(SUPPLEMENT_TABLE) == SUPPLEMENT_SHA256, '补缺清单已变，须重新核准')
+    with SUPPLEMENT_TABLE.open(encoding='utf-8-sig', newline='') as stream:
+        rows = list(csv.DictReader(stream))
+    values = {r['补缺键']: r['补入文本'] for r in rows}
+    require(len(values) == len(rows) and all(values.values()), '补缺键重复或缺少文本')
+    return values
+
+
+def check_keys(candidate, source, *, reviewed=False):
+    extra = reviewed_supplements() if reviewed else {}
+    if extra:
+        official = {path[0] for lang in ('eng', 'chi') for path in source[lang]}
+        require(not official.intersection(extra), '原版已有补缺键，须重新核对')
+    require(set(candidate) == set(source['chi']) | {(k,) for k in extra}, '候选与核准的中文键集不同')
+    for key, text in extra.items():
+        value, _, tag = candidate[key,]
+        require(tag == 'tag:yaml.org,2002:str' and value == text, f'补缺类型或译文变化 {key}')
+
+
+def check_data(data, version, *, reviewed=False):
+    """Count upstream gaps even when the review supplies the missing value."""
     candidate = parse(data, version)
     source = scan()
-    require(set(candidate) == set(source['chi']), '候选和官方中文键集不同')
+    check_keys(candidate, source, reviewed=reviewed)
     english = source['eng']
     counts = defaultdict(lambda: dict(files=0, objectives=0, references=0, source_missing=0))
     source_missing = []
@@ -45,7 +72,7 @@ def check_data(data, version):
                     continue
                 count['references'] += 1
                 key = (value,)
-                if key in candidate:
+                if key in source['chi']:
                     continue
                 require(key not in english and key not in source['chi'], f'候选缺少原版键 {value}')
                 fallback = item.get('name_brief')

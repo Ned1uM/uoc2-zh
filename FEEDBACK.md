@@ -4,7 +4,7 @@
 
 ## 发布后离线复查
 
-[修订表](UoC2-ZH/reports/recheck-152/changes.csv)中的 118 条仍在复核分片。按原版结算逻辑订正了 [9247 卡牌页脚](UoC2-ZH/reports/recheck-152/runtime.md#背面朝上的卡牌)，已用的翻面牌可弃掉腾槽，不返还声望。已核实并订正[墨索里尼之死、卡昂全城解放时间及科涅夫的方面军番号](UoC2-ZH/reports/recheck-152/README.md#史实订正)。第 9893 条应包含截止回合，第 9329–9331 条的损失或摧毁数必须严格小于上限。相关关卡、原版缺键和未复现的提示见[机制核验](UoC2-ZH/reports/recheck-152/runtime.md)。另有 24 个白字名称修订，试排风险见[兼容性记录](UoC2-ZH/reports/recheck-152/fit.md)。这些记录不改变已发布包的状态。
+[修订表](UoC2-ZH/reports/recheck-152/changes.csv)中的 118 条仍在复核分片。按原版结算逻辑订正了 [9247 卡牌页脚](UoC2-ZH/reports/recheck-152/runtime.md#背面朝上的卡牌)，已用的翻面牌可弃掉腾槽，不返还声望。已核实并订正[墨索里尼之死、卡昂全城解放时间及科涅夫的方面军番号](UoC2-ZH/reports/recheck-152/README.md#史实订正)。第 9893 条应包含截止回合，第 9329–9331 条的损失或摧毁数必须严格小于上限。相关关卡见[机制核验](UoC2-ZH/reports/recheck-152/runtime.md)。另有 [10 处原版缺文](UoC2-ZH/reports/recheck-152/runtime.md#原版既有缺键及运行时边界)已在复核稿补齐。编辑器重新确认纯中文短名仍有同名风险。另有 24 个白字名称修订，试排风险见[兼容性记录](UoC2-ZH/reports/recheck-152/fit.md)。这些记录不改变已发布包的状态。
 
 ## 如何记录
 
