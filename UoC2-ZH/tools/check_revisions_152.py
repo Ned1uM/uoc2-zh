@@ -100,7 +100,7 @@ def run(d1=None):
     changed = {n for n in prior if texts[n] != prior[n]["text"]}
     pending = {n for n in rows if rows[n]["review"].startswith("待合并复核 ")}
     records = table(W / "reports/recheck-152/changes.csv")
-    require(len(records) == 117 and [int(i["序号"]) for i in records] == sorted(changed) and pending == changed,
+    require(len(records) == 118 and [int(i["序号"]) for i in records] == sorted(changed) and pending == changed,
             "复查表、待合并分片和实际改译不一致")
     protected = {n for n in prior if prior[n]["batch"] == "A00" or prior[n]["en"] is None}
     held = {int(row["序号"]) for row in table(folder / "后续版本待校对.csv")}

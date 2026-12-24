@@ -26,7 +26,7 @@
 
 现有 16,805 个英文对应分支已完成首轮复核，另有 36 个中文独有形式。[22 条暂译](UoC2-ZH/release/v1.5.2/后续版本待校对.csv)保留待考。先按[译名规则](UoC2-ZH/REVIEW_PLAN.md#部队名称与兵种)核实文本，再单独检查控件能否完整显示。反馈见[问题台账](FEEDBACK.md)，后续计划见[路线图](ROADMAP.md)。
 
-[发布后全量复查](UoC2-ZH/reports/recheck-152/README.md)记录了 117 条待合并修订，含 [3 处史实订正](UoC2-ZH/reports/recheck-152/README.md#史实订正)。涉及的 [24 个部队名称键](UoC2-ZH/reports/recheck-152/fit.md)已作离线试排，尚未进入下载包。
+[发布后全量复查](UoC2-ZH/reports/recheck-152/README.md)记录了 118 条待合并修订，含 [3 处史实订正](UoC2-ZH/reports/recheck-152/README.md#史实订正)和[已用卡牌的回收提示](UoC2-ZH/reports/recheck-152/runtime.md#背面朝上的卡牌)。涉及的 [24 个部队名称键](UoC2-ZH/reports/recheck-152/fit.md)已作离线试排，尚未进入下载包。
 
 ## 项目导航
 

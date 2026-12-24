@@ -26,6 +26,15 @@
 
 9329 兵力点损失、9330 配属分队损失、9331 城市及桥梁毁坏的提示继承了英文 *more than* 的包含性措辞。实际 `objective_models.pyc` 中 `LossMaxStep` 和 `LossMaxSpec` 继承 `_ObjectiveFulfilled`，其 `future_state`／`get_state:189–197` 在计数达到模型 `num` 时即最终失败。`DestroyMax.future_state`／`get_state:420–428` 同样如此。玩家面板 9894、9895、9897 已正确使用“少于 {}”。复核稿已把编辑器三句同步为“须少于 NUM”。原版资源含 23 处兵力点损失模型及 1 处摧毁数量模型，后者为 `dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/objectives.yml` 目标 7，`num=3`。未找到预置的配属分队损失模型，9330 的证据为编辑器选项和模型逻辑。
 
+### 背面朝上的卡牌
+
+按[机制说明纠错规则](../../REVIEW_PLAN.md#机制说明纠错)订正 9247，保留 8731、8732 的回收说明。原文及新旧译文见[逐条对照](changes.csv)。以下为 Build 25892462 的静态核查，代码路径相对 `lib/uoc2/`。
+
+- **提示冲突**　`common/deck_ctrl.pyc` 的 `DeckCtrl._set_tooltip`（788–818）给已用的可复用牌填入免费或付费说明 8731、8732。在关卡允许用牌时，同一张牌还会显示页脚 9247。原版详情允许弃牌腾槽，页脚却禁止拖入回收栏。
+- **操作和结算**　`state/proxy/deck_proxy.pyc` 107–119 和 `common/deck_ctrl.pyc` 215–223 区分使用与回收。`state/game/actions/card.pyc` 15–32、115–135 禁止再次打出已用牌，行动阶段仍允许回收。`state/campaign/campaign.pyc` 2018–2023 先移出卡牌，仅未用牌增加相应回收声望。1131–1133 在下次会议开始时重置仍留在牌组的可复用牌。
+- **对照实例**　苏军“炮火准备”付费牌的回收值为 10（`_packages/base/data/entity_types/cards/arty_prep_soviet.yml`）。未用时回收可得 10 声望，用后回收腾出槽位、声望不变。若要下次再用，应保留此牌。
+- **离线排版**　按 `tooltip_card.yml` 和 `tooltip_card.css` 的 `footer_text`，UI 150% 使用原版宋体常规体 21 px、宽 300 px。新稿保留一个末尾换行，自动排成 3 行，行宽 295、294、126 px，比稳定版多一行。拖放反馈与整框裁切未实测。
+
 ### 其他已核机制
 
 | 序号 | 判断与依据 |

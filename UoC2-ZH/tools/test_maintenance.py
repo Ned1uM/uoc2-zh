@@ -228,6 +228,18 @@ class MaintenanceTests(unittest.TestCase):
             with self.subTest(n=n), self.assertRaisesRegex(ValueError, str(n)):
                 regression({**text, n: wrong}, revised_objectives=True)
 
+    def test_face_down_card_can_be_discarded_without_prestige(self):
+        from review_cycle import snapshot
+        rows, _, _ = snapshot()
+        footer = rows[9247]["text"]
+        self.assertIn("暂时无法使用", footer)
+        self.assertIn("拖入回收栏将弃掉此牌", footer)
+        self.assertIn("不返还声望", footer)
+        for n in (8731, 8732):
+            with self.subTest(n=n):
+                self.assertIn("拖入回收栏可腾出槽位", rows[n]["text"])
+                self.assertIn("无法回收声望", rows[n]["text"])
+
     def test_historical_milestones(self):
         from review_cycle import snapshot
         rows, _, _ = snapshot()

@@ -60,8 +60,9 @@
 
 - 教程目标 Move to Contact、Outmaneuver、New Hub、Capture Last 分别用“前进接敌”“机动制胜”“新枢纽”“最后夺取”。注意 Capture_Last 和 Capture_last 是不同关卡引用的两个键。
 - 专名保留辨识信息。原文含附标拉丁字母时，先核对对应控件的简中字体。确有缺字时优先用有依据的中文名称，必须保留外文的暗号可用无附标转写，复核记录保留原拼。见[三个实例](reports/recheck-152/runtime.md#简中字体缺字)。
-- Persistent 卡牌用“可复用”，强调下次战役会议可再用。卡牌回收条件另查，不能由此推断本次可以重复使用。
-- Recoup Bin 用“回收栏”。Movement 与 Movement Points 在并列图标里用“移动”和“移动力”。地图位置用“格”，六角网格的显示开关用“六角网格”。
+- Persistent 卡牌用“可复用”。已用的牌背面朝上，保留到下次战役会议才会翻回正面，之后在允许用牌的关卡阶段可以再用。
+- Recoup Bin 用“回收栏”。[已用的翻面牌](reports/recheck-152/runtime.md#背面朝上的卡牌)拖入回收栏会被弃掉，腾出槽位，不返还声望。
+- Movement 与 Movement Points 在并列图标里用“移动”和“移动力”。地图位置用“格”，六角网格的显示开关用“六角网格”。
 
 ## 部队面板实例
 
