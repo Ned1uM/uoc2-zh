@@ -1,10 +1,10 @@
 {
-  "stable": "v1.5.1",
+  "stable": "v1.5.2",
   "candidate": "v1.5.2-rc.1",
   "build": 25892462,
-  "stage": "awaiting_game_test",
+  "stage": "stable",
   "stable_game_tested": true,
-  "candidate_game_tested": false,
+  "candidate_game_tested": true,
   "scope": "v1.5.2-rc.1-scope.json",
   "scope_sha256": "c51b85c55e24cee74799f88c2d993aa3c40b86f0a3ce2d090b89579cea5ebf42",
   "completed_groups": [
@@ -12,10 +12,10 @@
     "unit_types"
   ],
   "paused": [
-    "22条暂译待补证，详见 UoC2-ZH/release/v1.5.1/后续版本待校对.csv",
+    "22条暂译待补证，详见 UoC2-ZH/release/v1.5.2/后续版本待校对.csv",
     "界面排版问题留到 v1.6.0 统一排查，UI-02 已关闭，UI-04 暂缓",
     "v1.6.0 尚未启动，等待用户授权"
   ],
-  "next_action": "v1.5.2-rc.1 基础汉化包已通过离线验收，等待用户实机反馈。重点复测全称、兵种、尾注与长名显示。可选配 D1 Alpha 6，避免混用 Alpha 5。稳定版仍为 v1.5.1。",
-  "evidence": "v1.5.2-rc.1-acceptance.md"
+  "next_action": "v1.5.2 基础汉化已正式交付。保留 22 条暂译和现有排版反馈，后续按用户授权推进。",
+  "evidence": "v1.5.2-stable-acceptance.md"
 }

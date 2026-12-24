@@ -1,10 +1,10 @@
 # 统一指挥 II · 简体中文精校
 
-**当前稳定版 [v1.5.1](VERSION.md)** 适用于 Steam Build 25892462。用户已实机试用，加载日志和文件指纹验收通过。在本 GitHub 仓库分发。
+**当前稳定版 [v1.5.2](VERSION.md)** 适用于 Windows Steam Build 25892462。本版修订 500 条部队名称和 12 条兵种类型，已通过离线检查和用户实机测试。
 
-[下载稳定版 ZIP](UoC2-ZH/release/v1.5.1/UoC2_ZH_Proofread-v1.5.1.zip) · [构建清单](UoC2-ZH/release/v1.5.1/manifest.json) · [验收报告](UoC2-ZH/reports/v1.5.1-stable-acceptance.md) · [修改记录](UoC2-ZH/CHANGELOG.md)
+[下载稳定版 ZIP](UoC2-ZH/release/v1.5.2/UoC2_ZH_Proofread-v1.5.2.zip) · [构建清单](UoC2-ZH/release/v1.5.2/manifest.json) · [验收报告](UoC2-ZH/reports/v1.5.2-stable-acceptance.md) · [修改记录](UoC2-ZH/CHANGELOG.md)
 
-候选包与实测范围见[版本页](VERSION.md)。同一已测 ZIP 转为稳定版后无需重复安装。
+基础包仅含简体中文词典，可独立使用。已安装 v1.5.2-rc.1 的玩家无需重装。本次实测搭配可选的 [D1 Alpha 6](https://github.com/Ned1uM/uoc2-zh/tree/d1-alpha6/UoC2-ZH/release/d1-alpha6) 排版增强包。增强包仍在试用，使用 v1.5.2 时请避免混装旧版 D1。
 
 ## 安装与卸载
 
@@ -15,7 +15,7 @@
 
 ## 发展方向
 
-项目采用[精品汉化路线](ROADMAP.md)，优先处理实机反馈和界面可读性，随后开展军事专名考证、机制与文体精修，并持续跟进官方更新。工作稿已复核全部 16,805 条英文分支，[60 条历史专名](UoC2-ZH/reports/GEMINI-HISTORY-60/)中有 22 条保留暂译。v1.5.1 已完成离线及用户实机验收，相对上一稳定版累计修订81条。排版问题留到 v1.6.0 统一优化。反馈与复测进展见[问题台账](FEEDBACK.md)。
+项目采用[精品汉化路线](ROADMAP.md)，优先处理实机反馈和界面可读性，随后开展军事专名考证、机制与文体精修，并持续跟进官方更新。工作稿已复核全部 16,805 条英文分支，[60 条历史专名](UoC2-ZH/reports/GEMINI-HISTORY-60/)中有 22 条保留暂译。后续排版问题按 v1.6.0 计划统一排查。反馈与复测进展见[问题台账](FEEDBACK.md)。
 
 ## 项目导航
 

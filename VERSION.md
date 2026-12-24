@@ -1,21 +1,22 @@
-# 当前稳定版 v1.5.1
+# 当前稳定版 v1.5.2
 
 | 项目 | 记录 |
 |---|---|
-| 分发 | 指定 GitHub 仓库，Git 标签 `v1.5.1` |
+| 分发 | 指定 GitHub 仓库，Git 标签 `v1.5.2` |
 | 适配 | Windows 本机 Steam Build 25892462，语言 chi |
-| 制品 | [安装包](UoC2-ZH/release/v1.5.1/UoC2_ZH_Proofread-v1.5.1.zip) · [清单](UoC2-ZH/release/v1.5.1/manifest.json) |
-| ZIP SHA-256 | `6c43c358ae52573bd2002ac7cf1bb03489ac33c60726bd2953a8ba8c6c892a43` |
-| strings.yml SHA-256 | `9173ed7716e7509e8e4bc8ba2b8d0e208f0b406f4f79e2c8651c2aa2704b5883` |
-| 来源 | [v1.5.1-rc.2](UoC2-ZH/release/v1.5.1-rc.2/manifest.json)，ZIP 及随包 CSV 逐字节沿用，仅 ZIP 外部文件名变化 |
+| 制品 | [安装包](UoC2-ZH/release/v1.5.2/UoC2_ZH_Proofread-v1.5.2.zip) · [清单](UoC2-ZH/release/v1.5.2/manifest.json) |
+| ZIP SHA-256 | `10083ee7c801efbf455fd3fd1da929015cc058301f1e279254df233bf18358de` |
+| strings.yml SHA-256 | `78d3fb16abf996afb7d1dacb5b7d3e70dcd263709a3ac1ba59b7e35d8ae29979` |
+| 来源 | [v1.5.2-rc.1](UoC2-ZH/release/v1.5.2-rc.1/manifest.json)，ZIP 及随包 CSV 逐字节沿用，仅 ZIP 外部文件名变化 |
 
-相比上一稳定版 v1.5.0 累计修订81条，覆盖16,805条英文对应译文和36条中文独有形式。全部16,805条英文分支均有复核或确认记录（100%），7,023条与官方译文不同，[22条暂译](UoC2-ZH/release/v1.5.1/后续版本待校对.csv)继续随包保存。[正式版验收](UoC2-ZH/reports/v1.5.1-stable-acceptance.md)记录安装、加载日志、用户实机测试范围及未测项目。已安装同一候选的用户无需重装。排版问题留到v1.6.0统一处理，详见[反馈台账](FEEDBACK.md)和[发展路线图](ROADMAP.md)。
+相比 v1.5.1 [修订 512 条](UoC2-ZH/release/v1.5.2/相比稳定版的改动.csv)，含 500 条部队名与 12 条兵种类型。覆盖 16,805 条已复核英文分支及 36 条中文独有形式。7,003 条与官方中文不同，[22 条暂译](UoC2-ZH/release/v1.5.2/后续版本待校对.csv)继续保留。
 
-## 待实测候选 v1.5.2-rc.1
+基础包仅含词典，可以单独安装。此次[实机验收](UoC2-ZH/reports/v1.5.2-stable-acceptance.md)搭配 D1 Alpha 6。D1 仍为可选试装组件，原字体下部分长名称有超宽风险。请避免将本版与 D1 Alpha 5 混用。
 
-[基础包 ZIP](UoC2-ZH/release/v1.5.2-rc.1/UoC2_ZH_Proofread-v1.5.2-rc.1.zip) · [清单](UoC2-ZH/release/v1.5.2-rc.1/manifest.json) · [离线验收与实测重点](UoC2-ZH/reports/v1.5.2-rc.1-acceptance.md) · [改动表](UoC2-ZH/release/v1.5.2-rc.1/相比稳定版的改动.csv)
+## 来源候选 v1.5.2-rc.1
 
-相对 v1.5.1 修订 500 条部队名称和 12 条兵种类型。仅含简中词典，可单独使用。原字体仍有长名超宽风险。另用排版增强包时请配 D1 Alpha 6，避免与 Alpha 5 混装。稳定版下载入口不变。
+- [候选包](UoC2-ZH/release/v1.5.2-rc.1/UoC2_ZH_Proofread-v1.5.2-rc.1.zip) · [原始清单](UoC2-ZH/release/v1.5.2-rc.1/manifest.json) · [离线验收](UoC2-ZH/reports/v1.5.2-rc.1-acceptance.md) · [部队名称与兵种专项复核](UoC2-ZH/reports/v1.5.2-unit-review.md)
+- 已通过实测并原样晋升 v1.5.2，已安装该候选的玩家无需重装。原清单保留构建时状态。
 
 ## 来源候选 v1.5.1-rc.2
 
@@ -33,6 +34,7 @@
 
 ## 历史版本
 
+- [v1.5.1](UoC2-ZH/release/v1.5.1/manifest.json) · [正式版验收](UoC2-ZH/reports/v1.5.1-stable-acceptance.md)
 - [v1.5.0](UoC2-ZH/release/v1.5.0/manifest.json) · [正式版验收](UoC2-ZH/reports/v1.5.0-stable-acceptance.md)
 - [v1.1.0](UoC2-ZH/release/v1.1.0/manifest.json) · [正式版验收](UoC2-ZH/reports/v1.1.0-acceptance.md)
 - [v1.4.0-rc.1](UoC2-ZH/release/v1.4.0-rc.1/manifest.json) · [验收记录](UoC2-ZH/reports/v1.4.0-acceptance.md)
