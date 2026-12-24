@@ -1,6 +1,6 @@
 # Sol 接手指南
 
-> 接手 Ned1uM/uoc2-zh。按两级 AGENTS.md 核对工作树，读本指南、REVIEW_PLAN.md 和 PROGRESS.md 开头。先看项目状态，只做用户本次要求的事。日常只存分片，每新增 20 个百分点才集中合并，不自动发版、安装或启动游戏。
+> 接手 Ned1uM/uoc2-zh。按两级 AGENTS.md 核对工作树，读本指南、REVIEW_PLAN.md 和 PROGRESS.md 开头。先看项目状态，只做用户本次要求的事。日常只存分片。常规复核按累计节点集中合并，全量完成后的授权旧项改译按冻结范围合并。发版、安装及启动游戏分别按用户授权执行。
 
 [仓库约定](../AGENTS.md)规定授权分支、对应工作树、远端与权限。在仓库根目录运行：
 
@@ -17,7 +17,7 @@ python -B -X utf8 tools/project_status.py
 
 **v1.5.2 专项复核**　按[部队名称与兵种](REVIEW_PLAN.md#部队名称与兵种)完成[专项复核](reports/v1.5.2-unit-review.md)，相对 v1.5.1 的 512 条旧项修正已纳入正式版。旧项修正不重复计算进度。历史脚本 `adjudicate.py`、`check_units.py` 会重写旧裁决，勿用来再生成现有分片。
 
-**排版工作范围**　v1.5.1 已完成实机验收。近期获准改译时只对改动词条及相关显示位置做[长度检查](../MAINTENANCE.md#改译时的长度检查)。[全量文本长度排查](../ROADMAP.md#全量文本长度排查计划)及[长篇文本换行与排版优化](../ROADMAP.md#长篇文本换行与排版优化)列入 v1.6.0，尚未启动。未获开发授权前不开展全量扫描或新增检测工具。
+**排版工作范围**　获准改译时只对改动词条及相关显示位置做[长度检查](../MAINTENANCE.md#改译时的长度检查)。[全量文本长度排查](../ROADMAP.md#全量文本长度排查计划)及[长篇文本换行与排版优化](../ROADMAP.md#长篇文本换行与排版优化)列入 v1.6.0，尚未启动。未获开发授权前不开展全量扫描或新增检测工具。
 
 ## 技能调用
 
@@ -50,13 +50,13 @@ Superpowers 按任务选用，普通复核无需整套加载。
 
 **实际问题**　登记[反馈](../FEEDBACK.md)，用 `python -B -X utf8 tools/review_risk.py --ids 5609 9906` 查询实际序号（替换示例）。对照原版、已安装版本和工作稿。只修确认的问题与必要联动。按[排版约定](../ROADMAP.md)暂缓原版遗留、图标重叠等事项。没有需要修改的内容就结束。
 
-**版本交付**　只有存在实际译文差异并需要测试或交付时，按[维护流程](../MAINTENANCE.md)冻结范围并执行[发布检查](../RELEASE_CHECKLIST.md)。旧包用对应标签复验，不用新工作稿重制。实机和发布遵守用户授权。
+**版本交付**　只有存在实际译文差异并需要测试或交付时，按[维护流程](../MAINTENANCE.md)冻结范围并执行[发布检查](../RELEASE_CHECKLIST.md)。旧包用对应标签只读复验，已测候选转正时沿用 ZIP 和两份 CSV 原件。基础包与 D1 各自验收，联装证据注明具体组合。
 
 ## 日常收尾与合并
 
 以下命令在 UoC2-ZH 下用 `python -B -X utf8` 运行。
 
-1. **每批**　只写本批分片、队列和必要证据。运行 `tools/check_queue.py --summary` 和 `tools/project_status.py`，核对分片差异、未完成项、实际改译和存疑。未达[节点](REVIEW_PLAN.md)即停，不动阶段、主文件、报表、离线页、包或标签。
-2. **达标**　获准推进时停止派工，先查 `tools/check_queue.py --complete --summary`，核对基线、分片与联动范围。保留最近候选、完成组、范围与证据，仅将 PROJECT_STATUS.json 的 stage 设为 planning 并更新下一步。新增复核达到节点运行 `tools/merge.py --apply` 一次。全量完成后只修正旧项时改按[冻结清单](REVIEW_PLAN.md#集中合并)执行。裸跑只显示进度。异常即停，不运行 prepare.py，不手改派生表。
-3. **合并后**　复查 `tools/project_status.py`，确认新增归零、累计不变。查差异和 reports/format.csv，运行[对应检查](README.md)及 preflight，按需用 `tools/report.py` 刷新离线页。合并不触发发版。
+1. **每批**　只写本批分片、队列和必要证据。运行 `tools/check_queue.py --summary` 和 `tools/project_status.py`，核对分片差异、未完成项、实际改译和存疑。常规复核未达[节点](REVIEW_PLAN.md#集中合并)时，仅维护当批记录。
+2. **获准合并**　推进时停止派工，先查 `tools/check_queue.py --complete --summary`，核对基线、分片与联动范围。保留最近候选、完成组、范围与证据，仅将 PROJECT_STATUS.json 的 stage 设为 planning 并更新下一步。常规复核按 20% 累计节点运行 `tools/merge.py --apply` 一次。全量完成后，获准仅改旧项时按[冻结清单](REVIEW_PLAN.md#集中合并)使用 `--corrections`，复核计数不变。裸跑只显示进度。异常即停，不运行 prepare.py，不手改派生表。
+3. **合并后**　复查 `tools/project_status.py`，确认新增归零、累计不变。查差异和 reports/format.csv，按[对应检查](README.md#按改动检查)复验，获准更新离线页时用 `tools/report.py` 刷新。合并不触发发版。
 4. **两种收尾都要做**　主窗口独立验收后，仅同步本次相关文件到指定仓库的授权分支，核对远端提交。简报本批必查、抽检、实际改译、未决、已合并数、新增验收数和距节点条数。仅维护工具与文档时不推进进度或阶段。

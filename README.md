@@ -1,21 +1,28 @@
 # 统一指挥 II · 简体中文精校
 
-**当前稳定版 [v1.5.2](VERSION.md)** 适用于 Windows Steam Build 25892462。本版修订 500 条部队名称和 12 条兵种类型，已通过离线检查和用户实机测试。
+**[基础汉化 v1.5.2](VERSION.md)** 适用于 Windows Steam Build 25892462 的简体中文（`chi`）。本版修订 500 条部队名称和 12 条兵种类型。已装未改动的 v1.5.2-rc.1 的玩家无需重装，两个 ZIP 逐字节相同。
 
-[下载稳定版 ZIP](UoC2-ZH/release/v1.5.2/UoC2_ZH_Proofread-v1.5.2.zip) · [构建清单](UoC2-ZH/release/v1.5.2/manifest.json) · [验收报告](UoC2-ZH/reports/v1.5.2-stable-acceptance.md) · [修改记录](UoC2-ZH/CHANGELOG.md)
+| 下载 | 修改内容 | 使用方式 |
+|---|---|---|
+| [基础汉化 v1.5.2 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.2/UoC2-ZH/release/v1.5.2/UoC2_ZH_Proofread-v1.5.2.zip) | 简中词典，决定名称、兵种和其他文本的译法 | 正式版，可单独安装和卸载 |
+| [排版增强 D1 Alpha 6 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/d1-alpha6/UoC2-ZH/release/d1-alpha6/UoC2-ZH-D1-Alpha6.zip) | 单位面板标题字体与布局，长名按整名缩小，少量分两行 | 可选试装包，不含词典，可单独撤回 |
 
-基础包仅含简体中文词典，可独立使用。已安装 v1.5.2-rc.1 的玩家无需重装。本次实测搭配可选的 [D1 Alpha 6](https://github.com/Ned1uM/uoc2-zh/tree/d1-alpha6/UoC2-ZH/release/d1-alpha6) 排版增强包。增强包仍在试用，使用 v1.5.2 时请避免混装旧版 D1。
+本次实测为两包联装，窗口 2560×1351，UI 150%。**只有基础包转正**。Alpha 6 包内说明保留构建时的版本信息，配套复核稿的词典与正式版相同。100% 缩放、单装对照和实机撤回仍待补测。
+
+[构建清单](UoC2-ZH/release/v1.5.2/manifest.json) · [正式版验收](UoC2-ZH/reports/v1.5.2-stable-acceptance.md) · [D1 联装记录与复测清单](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测) · [修改记录](UoC2-ZH/CHANGELOG.md)
 
 ## 安装与卸载
 
-1. 退出游戏，确认版本相符。已安装同一候选且语言文件指纹与清单一致的用户无需重装。先排查工坊及本地的其他中文包，避免覆盖已有目录。
-2. 下载上方 Mod ZIP，解压到 `%LOCALAPPDATA%\.uoc2\_packages`。确认该目录下直接是 `UoC2_ZH_Proofread\localization\chi\strings.yml`。GitHub 自动生成的源码包包含整个项目，不用于安装。
-3. 从 Steam 启动，使用简体中文，检查“剧本编辑器”“独立剧本”等菜单。异常时参阅[维护流程](MAINTENANCE.md)。
-4. 卸载时退出游戏，只将本包目录移出 `_packages`，保留其他用户剧本及工坊内容。重启检查中文恢复。
+1. 完全退出游戏，检查工坊和本地是否有其他中文包或单位面板补丁。将准备替换的旧包备份到 `%LOCALAPPDATA%\.uoc2\_packages` **以外**，只改目录名仍可能被加载。不要混装多个 D1 版本。
+2. 从上表下载所需 ZIP，解压到 `%LOCALAPPDATA%\.uoc2\_packages`。不要使用 GitHub 的源码压缩包。核对以下相对路径，两个包的目录应当并列，不能多套一层。
+   - 基础包 `UoC2_ZH_Proofread\localization\chi\strings.yml`
+   - 可选增强包 `UoC2-ZH-D1-Alpha6\config\ui\sheets\unit.patch.yml`，同目录树内还应有 `assets\fonts\UoC2D1Serif6-Bold.ttf`
+3. 从 Steam 启动简体中文，检查“剧本编辑器”“独立剧本”等菜单。联装时再查看单位标题。显示异常可按[维护流程](MAINTENANCE.md)排查。
+4. 退出游戏，将需要撤回的包目录单独移出 `_packages`。只移出 D1 可保留汉化，移出两包后可对照官方中文。不要改动其他剧本或游戏文件。切换语言、更新游戏或换用其他单位面板补丁前先撤回 D1。
 
 ## 发展方向
 
-项目采用[精品汉化路线](ROADMAP.md)，优先处理实机反馈和界面可读性，随后开展军事专名考证、机制与文体精修，并持续跟进官方更新。工作稿已复核全部 16,805 条英文分支，[60 条历史专名](UoC2-ZH/reports/GEMINI-HISTORY-60/)中有 22 条保留暂译。后续排版问题按 v1.6.0 计划统一排查。反馈与复测进展见[问题台账](FEEDBACK.md)。
+现有 16,805 个英文对应分支已完成首轮复核，另有 36 个中文独有形式。[22 条暂译](UoC2-ZH/release/v1.5.2/后续版本待校对.csv)保留待考。先按[译名规则](UoC2-ZH/REVIEW_PLAN.md#部队名称与兵种)核实文本，再单独检查控件能否完整显示。反馈见[问题台账](FEEDBACK.md)，后续计划见[路线图](ROADMAP.md)。
 
 ## 项目导航
 

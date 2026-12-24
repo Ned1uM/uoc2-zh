@@ -10,15 +10,15 @@
 
 | 阶段 | 操作 |
 |---|---|
-| planning | 到达[合并节点](UoC2-ZH/REVIEW_PLAN.md)后集中更新工作稿，保留最近已构建候选及其原始基线。状态指纹不同可能仅因新增复核记录，不能据此决定发版。历史验收使用对应标签独立检出。 |
+| planning | 按[集中合并规则](UoC2-ZH/REVIEW_PLAN.md#集中合并)更新工作稿。常规复核按累计节点合并。全量完成后的授权旧项改译按冻结范围用 `--corrections`，复核计数不变。保留最近候选及其原始基线，历史验收用对应标签复查。 |
 | building | 用户要求交付且与上一交付包有实际文字变化后，使用新候选号，冻结相对稳定版的累计范围，核对上个候选未丢失的改译与有意回退。 |
 | awaiting_game_test | 离线通过后登记实际完成组和证据，candidate_game_tested 为 false。等待实测不妨碍获准后回到 planning。 |
-| game_tested | 实机通过后登记证据并把 candidate_game_tested 设为 true，保留原始制品。 |
-| stable | 获准确立稳定版后，沿用已测 ZIP 字节和随包表。新版本目录清单记录来源候选、原稳定基线和实测证据。保留原候选号及 scope，不移动旧标签。 |
+| game_tested | 实机通过后登记证据并把 candidate_game_tested 设为 true。记录受测 Build、版本组合和未测项目，保留原始制品。 |
+| stable | 获准转正时，逐字节沿用已测 ZIP、改动表及待校对表。正式版清单记录来源候选、原稳定基线和实测证据。保留原候选清单、范围和标签。 |
 
 日常验收分片不切换阶段。未合并的复核或旧项修正会阻止新构建。紧急加载故障或关键操作误导若需提前交付，单独报请授权，从干净的已交付标签隔离处理，不夹带积压分片。
 
-新范围按[示例](UoC2-ZH/reports/v1.4.0-scope.json)填写 version、base_tag、build 与互斥分组，覆盖累计差异和关联键。录入经确认的文件名与小写 SHA-256 至 scope、scope_sha256，不得为绕过失败自动扩围。旧制品固定，非 planning 阶段当前候选只读验证用 `python -B -X utf8 tools/build_candidate.py --verify`。仅 building 阶段按[清单](RELEASE_CHECKLIST.md)执行构建。
+新范围按[示例](UoC2-ZH/reports/v1.5.2-rc.1-scope.json)填写 version、base_tag、build 与互斥分组，覆盖累计差异和关联键。仅修正旧项时，另按复核规则冻结 edits_sha256。录入经确认的文件名与小写 SHA-256 至 scope、scope_sha256，不得为绕过失败自动扩围。旧制品固定，非 planning 阶段当前候选只读验证用 `python -B -X utf8 tools/build_candidate.py --verify`。仅 building 阶段按[清单](RELEASE_CHECKLIST.md)执行构建。
 
 ## 改译时的长度检查
 
@@ -46,6 +46,8 @@
 Get-FileHash -Algorithm SHA256 -LiteralPath "$env:LOCALAPPDATA\.uoc2\_packages\UoC2_ZH_Proofread\localization\chi\strings.yml"
 ```
 
-比对目标 manifest.json 的 yaml_sha256。获准启动后，查 %LOCALAPPDATA%\.uoc2\log.txt 本次启动段的包顺序和 YAML、缺键、重复 ID 等异常。结合改动表检查新旧版本差异、条件、动态数字、教程与排版。只见目录或共用菜单不能证明胜出。原版已知缺键按验收报告区分。
+比对目标 manifest.json 的 yaml_sha256。获准启动后，查 %LOCALAPPDATA%\.uoc2\log.txt 本次启动段的包顺序和 YAML、缺键、重复 ID 等异常。结合改动表检查新旧版本差异、条件、动态数字、教程与排版。日志证实加载及已进入的场景，具体显示以用户观察或截图为据。原版已知缺键按验收报告区分。
 
-需撤回时退出游戏，移出本次新增包，确认 Build 兼容后恢复原备份，否则保留游戏自带中文。经授权复测，记录最终安装状态、证据和未测范围。
+基础包和 D1 增强包分别核对指纹、兼容性和撤回结果。联装实测记录具体组合，单装和另一组合的显示须另查。
+
+撤回时退出游戏，将目标包移出加载目录。仅撤回 D1 时保留基础包；回退基础包时确认 Build 兼容后恢复原备份，否则保留游戏自带中文。记录已验证的安装或撤回范围。
