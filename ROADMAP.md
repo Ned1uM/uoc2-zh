@@ -10,7 +10,7 @@
 | D2 · UI-01 目标栏 | 独立检查目标名称、时限与奖励 | 对照列宁格勒-诺夫哥罗德战役与柳班进攻战。地图 1667 和里程碑 8990 保留全名 |
 | D3 · 司令部及其余长名 | 按遗留问题安排。UI-03 保留现译，有新证据时再核查 4197、4190 和同系列方面军 | 核对地域、番号、层级与指挥点的可读性 |
 
-主线[发布后复查](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/README.md)的 114 条修订尚未合并。若换用新词典，按[24 个名称键的试排](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/fit.md)复验整名、兵种配对及适用控件。现有联装结论限于受测组合。
+主线[发布后复查](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/README.md)的修订尚未合并。基础包[史实纠错规则](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/REVIEW_PLAN.md#史实纠错)及 [v1.7.0 考证规划](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md#v170-军事历史考证)以主线为准，研究分支保留已测词典。若换用新词典，按[24 个名称键的试排](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/fit.md)复验整名、兵种配对及适用控件。现有联装结论限于受测组合。
 
 ## 界面适配与实测
 
