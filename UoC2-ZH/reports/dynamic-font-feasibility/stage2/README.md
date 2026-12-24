@@ -28,10 +28,22 @@ python -B -X utf8 -m unittest discover -p "test*.py"
 
 [Alpha 1 完整重建](d1-alpha-report.md#复现)另需匹配的本机资源、Python 3.14、FontTools 4.69.1 和指定上游文件。[早期探针](../probe.py)会覆盖[原始记录](../probe-evidence.json)，仅在独立副本重跑。[样式补丁](../resource-probe/UoC2_DynamicFont_StyleProbe/config/ui/sheets/unit.patch.yml)是测试输入，不能安装。
 
-常规检查默认跳过需要本机依赖的原生用例。宋体用例见 [A/B 复现](d1-serif-report.md#复现)、[Alpha 2 复现](d1-serif-alpha-report.md#复现)、[Alpha 3 复现](d1-a3-report.md#复现)、[Alpha 4 复现](d1-a4-report.md#复现)、[Alpha 5 复现](d1-a5-report.md#复现)和[Alpha 6 复现](d1-a6-report.md#复现)。下列 Alpha 1 历史用例需本机 FontTools 轮包及含得意黑、未来荧黑 Condensed 和 Compressed 的归档目录。包的原生检查从探针读取基础词典路径，只接受 v1.5.1 指纹且没有 `--baseline` 选项。若当前安装 v1.5.2，使用隔离的研究工作树和 v1.5.1 备份，在脚本进程中将 `d1_candidates.p.INSTALLED` 指向备份。保留实际安装目录。
+常规检查默认跳过需要本机依赖的原生用例。宋体用例见 [A/B 复现](d1-serif-report.md#复现)、[Alpha 2 复现](d1-serif-alpha-report.md#复现)、[Alpha 3 复现](d1-a3-report.md#复现)、[Alpha 4 复现](d1-a4-report.md#复现)、[Alpha 5 复现](d1-a5-report.md#复现)和[Alpha 6 复现](d1-a6-report.md#复现)。下列 Alpha 1 历史用例需本机 FontTools 轮包及含得意黑、未来荧黑 Condensed 和 Compressed 的归档目录。包的原生检查从探针读取基础词典路径，只接受 v1.5.1 指纹且没有 `--baseline` 选项。从当前 v1.5.2 环境复现时，令 `$base` 指向已核验的 v1.5.1 备份。下例只在脚本进程中指定基线。
 
 ```powershell
-python -B -X utf8 test_d1_alpha_package.py --native --wheel $wheel
+@'
+import runpy
+import sys
+from pathlib import Path
+
+import d1_candidates as native
+
+script = "test_d1_alpha_package.py"
+baseline, wheel = sys.argv[1:]
+native.p.INSTALLED = Path(baseline).resolve(strict=True)
+sys.argv = [script, "--native", "--wheel", wheel]
+runpy.run_path(script, run_name="__main__")
+'@ | python -B -X utf8 - $base $wheel
 python -B -X utf8 test_d1_alpha_font.py --archives $archives --wheel $wheel
 ```
 
