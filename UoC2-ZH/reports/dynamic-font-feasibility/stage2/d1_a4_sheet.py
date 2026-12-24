@@ -57,7 +57,7 @@ def compare(rt, work, data, active, chosen):
     return outputs, samples
 
 
-def board(rt, scale, rows):
+def board(rt, scale, rows, *, review=False):
     c = rt.cairo
     panel = 250*scale//100
     step = 74*scale//100
@@ -100,19 +100,26 @@ def board(rt, scale, rows):
         label(f"离线原尺寸    /    {context}", width-20, 28, 15, "ABD6E5", True)
         fill(0, 56, width, header-56, "22313A")
         label("编号", 18, 76)
-        label("Alpha 3", 80+panel//2-32, 76, 17)
-        label("Alpha 4", 100+panel+panel//2-32, 76, 17, "F3CE91")
-        for i, (n, (before, after, subtitle)) in enumerate(rows.items()):
+        if review:
+            label("Alpha 4  /  v1.5.1", 80+panel//2-72, 76, 17)
+            label("Alpha 5  /  v1.5.2 复核稿", 100+panel+panel//2-100, 76, 17, "F3CE91")
+        else:
+            label("Alpha 3", 80+panel//2-32, 76, 17)
+            label("Alpha 4", 100+panel+panel//2-32, 76, 17, "F3CE91")
+        for i, (n, row) in enumerate(rows.items()):
+            before, after, subtitle = row[:3]
             y = header+i*step
             if not i % 2:
                 fill(0, y, width, step, "1D2A32")
             label(str(n), 16, y+step//2, 14)
-            for x, surface in ((80, before), (100+panel, after)):
+            for x, surface, sub in ((80, before, subtitle), (100+panel, after, row[-1])):
                 fill(x, y+2, panel, step-4, "30383E")
-                for image, left, top in (surface, subtitle):
+                for image, left, top in (surface, sub):
                     gc.set_source_surface(image, x+left, y+top)
                     gc.paint()
-        label("两列使用相同兵种与右对齐位置，保留文字阴影。图中省略单位模型和徽章。", 17, height-26, 14)
+        note = ("右列按复核稿试排，增强包不含译文。两列均保留阴影，省略模型和徽章。"
+                if review else "两列使用相同兵种与右对齐位置，保留文字阴影。图中省略单位模型和徽章。")
+        label(note, 17, height-26, 14)
     out = BytesIO()
     page.write_to_png(out)
     return out.getvalue()

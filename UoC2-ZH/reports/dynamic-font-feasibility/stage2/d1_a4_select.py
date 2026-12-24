@@ -88,14 +88,14 @@ def fingerprint(rec, canvas, body, plain):
     return h.hexdigest()
 
 
-def projector(draw, data, n, text, style, scale):
+def projector(draw, data, n, text, style, scale, *, filename="PositionProbe-Bold.ttf"):
     """Raster once, then intersect shifted ink and model masks without resampling."""
     layout = data.layouts[scale]
     right = layout["title_anchor_after_shadow"][0]
     at = right, ANCHOR * scale // 100
     rec, canvas = draw(style, text, scale, at)
     body, plain = draw(paint.without_shadow(style), text, scale, at)
-    require(not rec["missing"] and rec["font"] == "PositionProbe-Bold.ttf", "Wrong position probe")
+    require(not rec["missing"] and rec["font"] == filename, "Wrong position probe")
     digest = fingerprint(rec, canvas, body, plain)
     name = profiles.profile(canvas)
     pixels = gap.mask(plain, 128)
@@ -145,8 +145,13 @@ def choose(probes, levels, no_marker=False):
 
 def select(rt, work, data, control, generated, inactive_markers):
     choices, breaks, early, revisions = designs(data.titles)
+    return position(rt, work, data, control, generated, inactive_markers, choices, breaks, early, revisions)
+
+
+def position(rt, work, data, control, generated, inactive_markers, choices, breaks, early, revisions,
+             *, build=font.build, double_levels=DOUBLE):
     lines = {data.titles[n]: pair for n, pair in breaks.items()}
-    probe, _, _ = font.build(control, rules(choices, generated, early), lines, {})
+    probe, _, _ = build(control, rules(choices, generated, early), lines, {})
     paths, unit = paint.isolated(rt, work, "PositionProbe", probe)
     offsets, chosen, prefixes, failures = {}, {}, set(), []
     aux = copy(data)
@@ -163,7 +168,7 @@ def select(rt, work, data, control, generated, inactive_markers):
             return rows
 
         for n, (size, half, text) in sorted(choices.items()):
-            levels = DOUBLE if n in breaks else (STOCK+UP if size == 22 else SCALED)
+            levels = double_levels if n in breaks else (STOCK+UP if size == 22 else SCALED)
             rows = measure(data, n, text, levels)
             if rows is None:
                 continue

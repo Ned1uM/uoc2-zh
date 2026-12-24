@@ -50,6 +50,7 @@ class Edition:
 A2 = Edition(PACKAGE, FAMILY, RELEASE)
 A3 = Edition("UoC2-ZH-D1-Alpha3", "UoC2D1Serif3", HERE.parents[2] / "release/d1-alpha3")
 A4 = Edition("UoC2-ZH-D1-Alpha4", "UoC2D1Serif4", HERE.parents[2] / "release/d1-alpha4", unit_h=16)
+A5 = Edition("UoC2-ZH-D1-Alpha5", "UoC2D1Serif5", HERE.parents[2] / "release/d1-alpha5", unit_h=16)
 
 
 def check_sfnt(font):

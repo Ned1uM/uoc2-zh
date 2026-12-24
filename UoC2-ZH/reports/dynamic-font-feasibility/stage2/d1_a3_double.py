@@ -3,6 +3,8 @@
 The caller owns word breaks, exact GSUB lookup, optional automatic leading
 space, and zero-advance padding. All coordinates are in the pinned 1000 em.
 """
+from collections.abc import Mapping
+from fractions import Fraction
 from math import ceil
 from unicodedata import category
 
@@ -18,10 +20,17 @@ _TRACK = 20
 # SDL_ttf build allocates its shaded surface from the outline control box.
 # Leave room for the title's downward shadow without changing line metrics.
 _TAIL = ((500, -690), (505, -690))
+DESIGNS = frozenset((11, 12, 13, 14))
 
 
 def _validate(rows, design):
-    _require(type(design) is int and design == 14, "Only 14/22 was measured for two lines")
+    if isinstance(design, Mapping):
+        sizes = design
+    else:
+        _require(type(design) is int and design == 14, "Use a per-title design for smaller compounds")
+        sizes = dict.fromkeys(rows, design)
+    _require(sizes.keys() == rows.keys() and all(type(size) is int and size in DESIGNS for size in sizes.values()),
+             "Expected a two-line design from 11/22 through 14/22 for every title")
     for text, lines in rows.items():
         _require(isinstance(text, str) and isinstance(lines, (tuple, list)) and len(lines) == 2
                  and all(isinstance(line, str) and line and line.strip() == line for line in lines)
@@ -29,6 +38,7 @@ def _validate(rows, design):
                                                     ("Zl", "Zp") for c in text)
                  and lines[0][-1] not in "“（" and lines[1][0] not in "”）、·",
                  f"Invalid double-line spelling or break in {text!r}")
+    return sizes
 
 
 def _layout(face, lines, halts, ratio):
@@ -60,7 +70,7 @@ def _layout(face, lines, halts, ratio):
 
 def append(outlines: bytes, rows, design=14):
     """Return (expanded bytes, {full spelling: added CID name}) with no new lookups."""
-    _validate(rows, design)
+    sizes = _validate(rows, design)
     if not rows:
         return outlines, {}
     from fontTools.misc.roundTools import otRound
@@ -85,9 +95,13 @@ def append(outlines: bytes, rows, design=14):
         glyphs, strings = face.getGlyphSet(), top.CharStrings
         fd = top.FDSelect[face.getGlyphID(cmap[ord("师")])]
         private = top.FDArray[fd].Private
-        ratio = design / serif.BASE_SIZE
         head, hhea = face["head"], face["hhea"]
         for text, alias in aliases.items():
+            size = sizes[text]
+            # Preserve the historical 14/22 Type 2 programs. Odd smaller
+            # ratios can land exactly on half a unit, so keep their affine
+            # math rational until the pen performs OpenType rounding.
+            ratio = size / serif.BASE_SIZE if size == 14 else Fraction(size, serif.BASE_SIZE)
             advance, positions = _layout(face, rows[text], halts, ratio)
             width = None if advance == private.defaultWidthX else advance - private.nominalWidthX
             pen = T2CharStringPen(width, glyphs)
@@ -151,7 +165,7 @@ def audit(target, rows, aliases, design=14, *, descent=286):
     from fontTools.pens.boundsPen import BoundsPen
     from fontTools.pens.recordingPen import RecordingPen, replayRecording
 
-    _validate(rows, design)
+    sizes = _validate(rows, design)
     _require(set(rows) == set(aliases) and len(set(aliases.values())) == len(aliases),
              "Missing or duplicate double-line CID")
     out = {}
@@ -165,6 +179,7 @@ def audit(target, rows, aliases, design=14, *, descent=286):
                  and face["OS/2"].usWinDescent == descent, "Unexpected double-line font metrics")
         source = {}
         for text, alias in aliases.items():
+            size = sizes[text]
             actual = RecordingPen()
             strings[alias].draw(actual)
             width = face["hmtx"][alias][0]
@@ -182,11 +197,11 @@ def audit(target, rows, aliases, design=14, *, descent=286):
                     cursor += face["hmtx"][base][0] - (500 if ch in "“”（）" else 0)
                     right_delta = cursor + (500 if ch in "“（" else 0)
                     baseline = y + {(300, "，"): 100, (second, "“"): -32, (second, "”"): -32}.get((y, ch), 0)
-                    parts.append([(op, tuple((width - 135 + otRound((u-right_delta)*design/22),
-                                              baseline + otRound(v*design/22)) for u, v in points))
+                    parts.append([(op, tuple((width - 135 + otRound((u-right_delta)*size/22),
+                                              baseline + otRound(v*size/22)) for u, v in points))
                                   for op, points in source[base]])
                     cursor += 20
-                widths.append(otRound((cursor-20)*design/22))
+                widths.append(otRound((cursor-20)*size/22))
                 previous = None
                 for ch, part in zip(line, reversed(parts), strict=True):
                     expected.extend(part)

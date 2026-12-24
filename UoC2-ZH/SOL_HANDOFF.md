@@ -15,7 +15,7 @@ python -B -X utf8 tools/project_status.py
 
 [v1.5.1 正式版](reports/v1.5.1-stable-acceptance.md)已完成实机验收。16,805 条英文分支均有复核记录，22 条暂译留待补证。
 
-研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 4 试装包与离线验收](reports/dynamic-font-feasibility/stage2/d1-a4-report.md)和[实机记录与复测](reports/dynamic-font-feasibility/stage2/TESTS.md)。各 Alpha 包互斥，均仅限简中。Alpha 1 有五例初验，Alpha 3 有两例用户实机截图。Alpha 4 调整断行和单行高度，已完成离线验收，另获授权后再试装及实测。基础包与增强包分别验收，维护文档不启动开发。
+研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 5 试装包与离线验收](reports/dynamic-font-feasibility/stage2/d1-a5-report.md)和[实机记录与复测](reports/dynamic-font-feasibility/stage2/TESTS.md)。各 Alpha 包互斥，均仅限简中。Alpha 1 有五例初验，Alpha 3 有两例用户实机截图。Alpha 5 已对 v1.5.1 和部队名称复核稿 `888df9d` 做离线验收，未合入新译文。复核稿有变动须重核标题和兵种配对。另获授权后再试装及实测。基础包与增强包分别验收，维护文档不启动开发。
 
 ## 技能调用
 

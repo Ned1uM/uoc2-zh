@@ -28,11 +28,11 @@ def subset(source: bytes) -> bytes:
     return a3.subset(source, family=FAMILY, version=VERSION, alpha=4)
 
 
-def _expand(control, plans, lines, line_options):
+def _expand(control, plans, lines, line_options, *, postscript=POSTSCRIPT):
     compound_plans = {text: text.removeprefix(" ") for text in plans if text.removeprefix(" ") in lines}
     normal = {text: plan for text, plan in plans.items() if text not in compound_plans}
     _require(lines.keys() <= plans.keys(), "A two-line title is missing an exact plan")
-    state = roster.expand(control, [normal], postscript=POSTSCRIPT)
+    state = roster.expand(control, [normal], postscript=postscript)
     if not lines:
         return state, {}
     outlines, order, blank = state.outlines, state.glyph_order, state.blank
@@ -41,14 +41,18 @@ def _expand(control, plans, lines, line_options):
         with serif._open(outlines) as face:
             blank, order = roster._append_blank(face, order)
             outlines = serif._save(face)
-    outlines, aliases = double.append(outlines, lines, **(line_options or {}))
+    options = line_options or {}
+    sizes = double._validate(lines, options.get("design", 14))
+    outlines, aliases = double.append(outlines, lines, **options)
     with serif._open(outlines) as face:
         cmap, order = face.getBestCmap(), tuple(face.getGlyphOrder())
     rules = dict(state.rules)
     for text, original in compound_plans.items():
-        expected = (14, any(ch in serif.PUNCTUATION for ch in original), text)
+        expected = (sizes[original], any(ch in serif.PUNCTUATION for ch in original), text)
         _require(plans[text] == expected, f"Unexpected two-line design or display: {text!r}")
-        before, _ = roster._plan(text, plans[text], cmap)
+        # The packed compound's size is already validated above. Reuse the
+        # single-line validator only for the exact text and cmap checks.
+        before, _ = roster._plan(text, (14, expected[1], text), cmap)
         prefix = (before[0],) if text.startswith(" ") else ()
         after = prefix + (aliases[original],) + (blank,) * (len(before) - len(prefix) - 1)
         rules[text, plans[text]] = before, after
@@ -105,9 +109,9 @@ def _gpos(face, offsets, blank):
     serif._append_lookups(table, "kern", lookups, roots)
 
 
-def build(control, plans, lines, offsets, *, line_options=None):
+def build(control, plans, lines, offsets, *, line_options=None, postscript=POSTSCRIPT):
     """Return the exact font, its unpositioned outline state, and two-line CIDs."""
-    state, aliases = _expand(control, plans, lines, line_options)
+    state, aliases = _expand(control, plans, lines, line_options, postscript=postscript)
     substituted = roster.compile_plans(state, plans)
     with serif._open(substituted) as face:
         face.setGlyphOrder(list(state.glyph_order))

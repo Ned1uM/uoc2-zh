@@ -33,8 +33,7 @@ POSITIONS = "d1-a4-positions.csv"
 SCALES = select.SCALES
 
 
-def check_pairs(rt, active, data, actual, lines, aliases, breaks, revisions):
-    audit = double.audit(actual, lines, aliases, descent=font.DESCENT)
+def check_pairs(rt, active, data, lines, breaks, revisions, audit):
     gaps = {s: [] for s in SCALES}
     with paint.painter(rt, active[0]) as draw:
         for n in breaks:
@@ -71,9 +70,16 @@ def positions(chosen, offsets, breaks):
     return table.getvalue().encode(), levels
 
 
-def outputs(rt, work, source, data, control, generated, selection, emblems):
+def outputs(rt, work, source, data, control, generated, selection, emblems, *,
+            edition=EDITION, build=font.build, audit_lines=None, compare=sheet.compare,
+            sample_ids=sheet.KINDS, extra_inputs=(), extra=None):
+    """Share the same isolated archive and raster checks across baseline-positioned editions."""
+    number = {package.A4: 4, package.A5: 5}[edition]
+    version = f"D1 Alpha {number}"
+    archive = edition.name + ".zip"
+    report_name = f"d1-a{number}.json"
     chosen, breaks, revisions, plans, lines, offsets = selection
-    face, state, aliases = font.build(control, plans, lines, offsets)
+    face, state, aliases = build(control, plans, lines, offsets)
     print("Font", ab.sha(face), len(state.variants), len(lines), flush=True)
     with base._open(source) as original, base._open(face) as final:
         require(base._cmap_signature(original) == base._cmap_signature(final), "Changed cmap or UVS")
@@ -84,23 +90,25 @@ def outputs(rt, work, source, data, control, generated, selection, emblems):
         for key in ("hmtx", "vmtx"):
             require(all(original[key][g] == final[key][g] for g in final.getBestCmap().values()),
                     f"Changed mapped metrics in {key}")
-    blob = package.make_zip(face, edition=EDITION)
-    require(blob == package.make_zip(face, edition=EDITION), "Irreproducible ZIP")
+    blob = package.make_zip(face, edition=edition)
+    require(blob == package.make_zip(face, edition=edition), "Irreproducible ZIP")
     with prior.staging() as isolated:
-        audit = package.verify_zip(rt, isolated, blob, edition=EDITION)
-        active = package.open_enabled(rt, isolated, edition=EDITION)
-        path = Path(active[0].font_dir_abs(Path(EDITION.font).name))
+        audit = package.verify_zip(rt, isolated, blob, edition=edition)
+        active = package.open_enabled(rt, isolated, edition=edition)
+        path = Path(active[0].font_dir_abs(Path(edition.font).name))
         actual = path.read_bytes()
-        require(path == isolated / "user" / EDITION.name / EDITION.font and actual == face,
+        require(path == isolated / "user" / edition.name / edition.font and actual == face,
                 "Unexpected mounted font")
-        spacing = check_pairs(rt, active, data, actual, lines, aliases, breaks, revisions)
+        geometry = (double.audit(actual, lines, aliases, descent=font.DESCENT) if audit_lines is None
+                    else audit_lines(actual, lines, aliases, plans))
+        spacing = check_pairs(rt, active, data, lines, breaks, revisions, geometry)
         tooltip = menu.proof(rt, active=active[1])
         case = tooltip["cases"][0]["internal"]
-        require(case["title_anchor_after_shadow"] == [472, 2*EDITION.unit_h] and case["title_font_size_px"] == 44
-                and case["title_font_family_yaml"] == EDITION.family, "Wrong reinforcement binding")
-        pngs, samples = sheet.compare(rt, work, data, active, chosen)
-        layout, _ = prior.measure_archive(rt, *active, data, chosen, {}, set(), {}, edition=EDITION,
-                                          scales=SCALES, samples=sheet.KINDS, two_lines=breaks,
+        require(case["title_anchor_after_shadow"] == [472, 2*edition.unit_h] and case["title_font_size_px"] == 44
+                and case["title_font_family_yaml"] == edition.family, "Wrong reinforcement binding")
+        pngs, samples = compare(rt, work, data, active, chosen)
+        layout, _ = prior.measure_archive(rt, *active, data, chosen, {}, set(), {}, edition=edition,
+                                          scales=SCALES, samples=sample_ids, two_lines=breaks,
                                           inactive_markers=frozenset(emblems["inactive_markers"]),
                                           fingerprint=select.fingerprint)
         # Compare every scaled variant with its source outline. Verify the actual
@@ -109,12 +117,12 @@ def outputs(rt, work, source, data, control, generated, selection, emblems):
         checks = proof.check_pixels(rt, source, control, actual, data.titles, plans, state, offsets,
                                     generated=generated)
         print("Raster checks", checks["22"], flush=True)
-        restored, sheets, _, mounted = package.new_context(rt, isolated, False, edition=EDITION)
+        restored, sheets, _, mounted = package.new_context(rt, isolated, False, edition=edition)
         require(sheets["unit"] == data.unit and mounted == [package.BASE_PACKAGE], "Withdrawal failure")
         before_paths, before_unit = paint.isolated(rt, work)
 
         def sample(paths, unit):
-            return prior.snapshot(rt, paths, unit, data, ab.FONT, ids=sheet.KINDS, scales=SCALES,
+            return prior.snapshot(rt, paths, unit, data, ab.FONT, ids=sample_ids, scales=SCALES,
                                   anchor_y=unit["unit_h"])[1]
 
         require(sample(restored, sheets["unit"]) == sample(before_paths, before_unit),
@@ -129,8 +137,8 @@ def outputs(rt, work, source, data, control, generated, selection, emblems):
                  uvs=uvs, rules=len(plans), generated_rules=len(generated),
                  prefix_rules=sum(t.startswith(" ") for t in plans), placements=levels)
     _, stable = rt.iso.check_baseline()
-    artifacts = {**pngs, POSITIONS: csv_bytes}
-    report = prior.dump(dict(build=25892462, channel="D1 Alpha 4", base="v1.5.1", source=ab.UPSTREAM,
+    artifacts = {**pngs, f"d1-a{number}-positions.csv": csv_bytes}
+    report = prior.dump(dict(build=25892462, channel=version, base="v1.5.1", source=ab.UPSTREAM,
                              source_sha256=ab.sha(source), subset_sha256=ab.sha(control), fonttools="4.69.1",
                              harfbuzz="8.1.1", live=False, installed=False, cold_withdrawal=True,
                              selection=stats, layout=layout, package=audit, checks=checks,
@@ -138,15 +146,16 @@ def outputs(rt, work, source, data, control, generated, selection, emblems):
                              artifacts={n: ab.sha(b) for n, b in artifacts.items()},
                              inputs={n: ab.sha((HERE/n).read_bytes()) for n in
                                      (select.BREAKS, previous.BREAKS, previous.SELECTED, "d1-layout.json",
-                                      "d1-roster.json", "../../../release/d1-alpha3/manifest.json")}))
-    manifest = prior.dump(dict(build=25892462, version="D1 Alpha 4", channel="alpha", live_game_tested=False,
+                                      "d1-roster.json", "../../../release/d1-alpha3/manifest.json", *extra_inputs)},
+                             **(extra or {})))
+    manifest = prior.dump(dict(build=25892462, version=version, channel="alpha", live_game_tested=False,
                                language="chi", automatic_language_isolation=False, base_version="v1.5.1",
-                               base_zip_sha256=stable["zip_sha256"], archive=ARCHIVE, zip_sha256=ab.sha(blob),
+                               base_zip_sha256=stable["zip_sha256"], archive=archive, zip_sha256=ab.sha(blob),
                                files_sha256=audit["files_sha256"], report_sha256=ab.sha(report),
-                               report="../../reports/dynamic-font-feasibility/stage2/"+REPORT))
+                               report="../../reports/dynamic-font-feasibility/stage2/"+report_name))
     print("Selection", stats, flush=True)
-    return {**{HERE/n: b for n, b in artifacts.items()}, HERE/REPORT: report,
-            EDITION.release/"manifest.json": manifest, EDITION.release/ARCHIVE: blob}
+    return {**{HERE/n: b for n, b in artifacts.items()}, HERE/report_name: report,
+            edition.release/"manifest.json": manifest, edition.release/archive: blob}
 
 
 def main():
