@@ -47,7 +47,7 @@
 
 - Set Piece Attack 用“预备攻击”。按钮、教程和人物说明用同一名称。
 - Overrun 作机制名用“突破”。战史叙事按语境区分攻占、冲破和席卷。
-- v1.5.2 [复核规则](https://github.com/Ned1uM/uoc2-zh/blob/40ec303563cd33dccd73df2fc23b4e4357bf020e/UoC2-ZH/REVIEW_PLAN.md#部队名称与兵种)将表示部分兵力的 Tle、Tle.、elements、Elms、parts 统一为“（一部）”。保留“（主力）”“（残部）”“（战斗群）”和分队序号，避免连续括号。此规则限部队名称，v1.5.1 原译保留。
+- [主线复核规则](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/REVIEW_PLAN.md#部队名称与兵种)将表示部分兵力的 Tle、Tle.、elements、elms 与 parts 按完整词、不分大小写处理，统一为“（一部）”。“先头部队”等固定词组按原义保留。保留“（主力）”“（残部）”“（战斗群）”和分队序号，避免连续括号。本分支 v1.5.1 词典保持原样。
 - 部队名称中独立的 (-) 缺编标记统一写作“（缺编）”，保留番号、其他编制和括号。机制提示中的数值负号保留。
 - Extended Movement / Extended Move 用“扩展移动”。Motor Pool 用“车辆调度场”，卡牌与升级界面保持一致。
 

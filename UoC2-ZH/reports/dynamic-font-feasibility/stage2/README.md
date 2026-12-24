@@ -2,7 +2,7 @@
 
 [Alpha 6 统一单行高度](d1-a6-report.md) · [Alpha 5 配旧复核稿 `888df9d`](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
 
-以下报告按实验阶段记录。旧样本的通过率、模型间距和“未实测”只描述当时的实验。当前进展以[验收记录](TESTS.md)为准。
+按[统一排版基准](../../../../ROADMAP.md#界面适配与实测)设计，在 150% 按[现行清单](TESTS.md#实机复测清单)复测。以下报告按实验阶段记录。旧版中的多档选字、间距、实机计划及“未实测”只描述当时状态。复现旧包时仍使用原脚本、原输入和原判据。
 
 ## 按问题查证
 
@@ -11,6 +11,7 @@
 | 字体如何加载 | [查找顺序和缓存](d1-isolation-report.md) · [OTF 与 TTF 对照](d1-candidates-report.md) · [独立包绘制](d1-paint-report.md)。文件名须匹配查找规则，改扩展名不会转换轮廓。 |
 | 哪些改动会影响别处 | [同名资源与补丁竞争](d1-conflict-report.md) · [语言范围](d1-language-scope-report.md) · [启动前选择](d1-langguard-report.md)。常驻补丁会影响其他语言。 |
 | 为什么不直接加宽 | [面板尺寸](d1-layout-report.md) · [共用窗口影响](d1-shared-report.md)。共用窗口加宽曾导致战斗栏数字重叠。 |
+| 为什么单独检查增援窗 | [增援画布与标题位置](d1-a3-report.md)记录 44 px 内部绘字。最终缩放、边缘裁切和点击范围看[实机画面](TESTS.md#实机复测清单)。 |
 | 怎样保留字形比例 | [Alpha 6 的整名配对与规则](d1-a6-report.md#成品回读与限制) · [早期整串选档原型](d1-exact-report.md) · [等比轮廓实验](d1-optical-report.md) · [标题位置](d1-position-report.md)。早期窄体的字号下限不可直接套用到宋体。 |
 | 怎么检查可读性 | [图层相交](d1-clearance-report.md) · [标点间距](d1-spacing-report.md) · [首字边距](d1-bearing-report.md) · [自动补空格](d1-prefix-report.md) · [相邻字距](d1-refine-report.md)。相交像素与文字裁切分开判定。 |
 | 哪些标题被覆盖 | [真实样本](d1-real-report.md) · [全量宽度](d1-population-report.md) · [兵种名册](d1-roster-report.md) · [同名跨兵种](d1-profiles-report.md) · [排除字段](d1-fallback-report.md) |

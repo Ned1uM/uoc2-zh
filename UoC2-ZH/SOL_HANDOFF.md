@@ -1,6 +1,6 @@
 # Sol 接手指南
 
-> 接手 Ned1uM/uoc2-zh。按两级 AGENTS.md 核对工作树，读本指南、REVIEW_PLAN.md 和 PROGRESS.md 开头。先看项目状态，只做用户本次要求的事。日常只存分片，每新增 20 个百分点才集中合并，不自动发版、安装或启动游戏。
+> 本工作树维护 D1，保留 v1.5.1 复现基线。先按两级 AGENTS.md 核对分支与授权。基础汉化改译、集中合并及发版使用 [main 的交接流程](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/SOL_HANDOFF.md)。
 
 [仓库约定](../AGENTS.md)规定授权分支、对应工作树、远端与权限。在仓库根目录运行：
 
@@ -13,9 +13,11 @@ python -B -X utf8 tools/project_status.py
 
 **交付终点为指定 GitHub 仓库。** 词条完成后给出提交链接，版本完成后给出对应包与验收记录链接。核实远端即停，不额外复制、解压到游戏目录、安装或启动游戏。无实测证据时标明未测，不据此转为稳定版。
 
-本分支保留 v1.5.1 实验基线。主线已将 v1.5.2-rc.1 原样晋升 [v1.5.2 正式版](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/reports/v1.5.2-stable-acceptance.md)，保留 22 条暂译。
+状态文件中的词典版本指向复现基线。主线已将 v1.5.2-rc.1 原样晋升 [v1.5.2 正式版](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/reports/v1.5.2-stable-acceptance.md)，保留 22 条暂译。
 
 研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 6 离线验收](reports/dynamic-font-feasibility/stage2/d1-a6-report.md)和[实机初验与复测](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)。用户联装测试反馈正常，D1 保留 Alpha 6。各 Alpha 互斥，仅限简中。配套复核稿 `40ec303` 与 v1.5.2 正式词典一致。基础译文再变时须重核[整名配对](reports/dynamic-font-feasibility/stage2/d1-a6-report.md#两代复核稿的配套检查)。
+
+**排版与复测**　按[统一基准](../ROADMAP.md#界面适配与实测)执行。开启忽略系统 UI 缩放，设计和常规实机只用 150%。保留其他比例的离线检查。增援窗按最终显示独立验收。主线[待合并的 24 个名称键](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/fit.md)须在新组合交付前复验，现有试排未改变 Alpha 6。
 
 ## 技能调用
 
@@ -42,19 +44,12 @@ Superpowers 按任务选用，普通复核无需整套加载。
 2. 执行代理交回变更、复现步骤、证据和未决问题。更换常驻实例时，另附授权范围、分支与工作树、已有未提交修改、已完成的检查和下一步。
 3. 主窗口亲自核对差异与原始证据，按风险复算或复测关键结论，区分离线结果与实机验证。通过验收后仅同步获准内容，核实 GitHub 远端提交。
 
-## 按请求选择一条流程
+## 按请求选择流程
 
-**日常复核**　优先看已确认反馈。只有获准且存在新待审项或新的裁决证据时，才运行 `python -B -X utf8 tools/review_risk.py --remaining`。按实时分布选一个有价值的同类组，工具已叠加待合并分片并从待审数排除已派项。用 `python -B -X utf8 tools/review_risk.py --lookup 关键词` 查最新译文与依据，选项前再按 n 查队列。只读取必要上下文，按[审校与抽检规则](REVIEW_PLAN.md)执行。无需凑批次。仅验收后的分片计入进度。
-
-**实际问题**　登记[反馈](../FEEDBACK.md)，用 `python -B -X utf8 tools/review_risk.py --ids 5609 9906` 查询实际序号（替换示例）。对照原版、已安装版本和工作稿。只修确认的问题与必要联动。按[排版约定](../ROADMAP.md)暂缓原版遗留、图标重叠等事项。没有需要修改的内容就结束。
-
-**版本交付**　只有存在实际译文差异并需要测试或交付时，按[维护流程](../MAINTENANCE.md)冻结范围并执行[发布检查](../RELEASE_CHECKLIST.md)。旧包用对应标签复验，不用新工作稿重制。实机和发布遵守用户授权。
+- **研究与复现。** 按[研究索引](reports/dynamic-font-feasibility/stage2/README.md)选用检查。保留历史选档和测量值，默认只核验已有证据。未经授权不记录新制品、不改活动词典、不启动游戏。
+- **显示反馈。** 用[反馈台账](../FEEDBACK.md)定位版本、画面与文字。按[实机清单](reports/dynamic-font-feasibility/stage2/TESTS.md#实机复测清单)区分单装、联装和撤回。仅提交脱敏摘要，保留必要的复现线索。不上传私人日志、游戏素材或存档。
+- **交付。** 依[研究分支验收清单](../RELEASE_CHECKLIST.md)核对差异。仅同步获准的研究成果至 `D1/enhanced-dynamic-font`。文档维护不改变项目阶段、合并进度、发布包或标签。
 
 ## 日常收尾与合并
 
-以下命令在 UoC2-ZH 下用 `python -B -X utf8` 运行。
-
-1. **每批**　只写本批分片、队列和必要证据。运行 `tools/check_queue.py --summary` 和 `tools/project_status.py`，核对分片差异、未完成项、实际改译和存疑。未达[节点](REVIEW_PLAN.md)即停，不动阶段、主文件、报表、离线页、包或标签。
-2. **达标**　获准推进时停止派工，先查 `tools/check_queue.py --complete --summary`，核对基线、分片与联动范围。保留最近候选、完成组、范围与证据，仅将 PROJECT_STATUS.json 的 stage 设为 planning 并更新下一步。运行 `tools/merge.py --apply` 一次。裸跑只显示进度。异常即停，不运行 prepare.py，不手改派生表。
-3. **合并后**　复查 `tools/project_status.py`，确认新增归零、累计不变。查差异和 reports/format.csv，运行[对应检查](README.md)及 preflight，按需用 `tools/report.py` 刷新离线页。合并不触发发版。
-4. **两种收尾都要做**　主窗口独立验收后，仅同步本次相关文件到指定仓库的授权分支，核对远端提交。简报本批必查、抽检、实际改译、未决、已合并数、新增验收数和距节点条数。仅维护工具与文档时不推进进度或阶段。
+文档改动检查链接、编码和授权范围。当前基础词典的审校与合并在 [main 工作树](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/SOL_HANDOFF.md#日常收尾与合并)执行。本分支的词典合并和构建工具保留作历史复现。原操作步骤可查[旧版交接记录](https://github.com/Ned1uM/uoc2-zh/blob/5a6694178f09c8bde4a1e46b8b70709c0faa995b/UoC2-ZH/SOL_HANDOFF.md#日常收尾与合并)。

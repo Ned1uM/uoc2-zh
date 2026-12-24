@@ -1,36 +1,20 @@
-# 版本验收与GitHub 同步
+# D1 增强包验收与 GitHub 同步
 
-仅在交付版本时使用。记录通过、失败、未测或不适用及依据。普通工作稿、工具或文档维护不打包、不打标签。
+本页用于研究分支。基础汉化的词典、构建和转正沿用 [main 发布清单](https://github.com/Ned1uM/uoc2-zh/blob/main/RELEASE_CHECKLIST.md)。[旧清单](https://github.com/Ned1uM/uoc2-zh/blob/5a6694178f09c8bde4a1e46b8b70709c0faa995b/RELEASE_CHECKLIST.md)只用于追溯。仅维护文档时核对差异、链接和分支，不构建或打标签。
 
 ## 构建前
 
-- [ ] 确认用户授权、范围、目标版本与适配游戏 Build。检查远端、工作树、旧标签及备份。目标版本不得已存在。
-- [ ] 对照上个稳定版与目标清单，解释所有新增、删除、迁移和暂定译文。兼容性变化按[维护流程](MAINTENANCE.md)处理。
+- [ ] 核实授权、目标版本、Build、语言、基础词典及配套范围。保留旧包、标签和已验证的指纹。确认同一时间只启用一个 D1。
+- [ ] 用受测词典核对完整标题、兵种配对和长短名。碰到新译名，先查整名规则及前导空格。配套依据见[两代词典的对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md#两代复核稿的配套检查)。
 
 ## 包与验收
 
-在 UoC2-ZH 依次执行，某步失败先查因。复用同一输入和工具版本已通过的结果；发布验收覆盖全部项目。工具变更另跑 `python -B -X utf8 tools/test_maintenance.py`。
-
-```powershell
-foreach ($script in 'check_queue','preflight','check_terms','check_interface','check_tutorial') {
-    $options = @()
-    if ($script -eq 'check_queue') { $options = @('--summary') }
-    python -B -X utf8 "tools/$script.py" @options
-    if ($LASTEXITCODE -ne 0) { throw "$script 失败" }
-    if ($script -eq 'check_terms' -and (Import-Csv -LiteralPath 'reports/terms.csv')) { throw '先核对术语差异' }
-}
-```
-
-[状态](PROJECT_STATUS.json)为 building 且确需新包时执行 `python -B -X utf8 tools/build_candidate.py <候选号> --base <稳定版>`，先替换尖括号参数。已验证暂存内容再改名，不重复构建。随后 `python -B -X utf8 tools/check_scenario_refs.py <候选号>` 只读核查跨模块引用。仅需生成新验收报告时才用 --report，注意同版本不同候选共用报告名，勿覆盖历史证据。
-
-- [ ] 核对已批准范围、指纹、序号到键的映射及累计差异，检查跨模块目标名称和参数。工具变更先跑 test_maintenance.py。保留原制品和工作数据指纹。
-
-- [ ] 核对源指纹、分片唯一性、未完成任务、术语、控制符、变量、复数键型、换行及教程引用。全量回读 ZIP 内的 YAML，核对每个键与定稿。空缺、加载失败和已知关键操作误导阻止发布。
-- [ ] 保证 ZIP 只有 UoC2_ZH_Proofread/localization/chi/strings.yml。独立保存 ZIP、SHA-256、来源、待校对表、统计和测试记录。确认旧制品未变化。
-- [ ] 仅交付到指定的公开 GitHub 仓库，提交前核查截图、日志及路径是否已脱敏，不另存本地副本、不安装、不启动游戏。无实测证据时保留候选状态并标记未测。仅用户另行授权本机测试时检查实际加载、菜单对照、改动场景、动态数值、排版与回退。记录未测部分。若直接沿用已测包，比较 ZIP 和 YAML 指纹，关联原证据，不重复安装。
-- [ ] 同步 PROJECT_STATUS.json 和相关验收报告。更新 VERSION 及 CHANGELOG 中对应版本索引；稳定版发布时才更新主页下载入口，路线图或操作变化时才改相应指南。核对反馈状态、相对链接和中文编码。
+- [ ] 按[离线流程](UoC2-ZH/reports/dynamic-font-feasibility/stage2/README.md#复现)检查。核对 ZIP 目录、清单、字体、面板补丁、说明、版权与许可。确认不含词典、不覆盖原始资源，加载与撤回不改变基础包或无关控件。
+- [ ] 按[统一基准](ROADMAP.md#界面适配与实测)开启“忽略系统 UI 缩放”，在 UI 150% 下核对字号、位置、分行、徽章、模型和副标题。保留其他比例的自动防裁切检查。微小取整差异不单独阻止交付，新包说明不再要求玩家切档复测。
+- [ ] 实机另需授权。按[关卡清单](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#实机复测清单)对照基础包单装、联装和退出撤回后的同一场景。增援窗单独看最终缩放、裁切与点击区。仅有 44 px 内部画布或进入视图的日志时，最终显示标为未测。
+- [ ] 记录版本组合、加载顺序、实际窗口、UI 设置与观察范围。区分离线验证、实机初验、完整验收。缺字、名称裁切、关键信息被挡、无关控件变化或撤回失败须定位。基础包转正不改变 D1 状态。
 
 ## Git 交付
 
-- [ ] 只暂存相关文件，检查差异、空白及意外包含的本机资料。提交后对该提交创建附注标签。同步指定 origin 的 main 和该标签，禁止强推或移动已有标签。另行创建 GitHub Release、对外发布或上传至其他渠道须单独授权。
-- [ ] 用 git ls-remote 比较远端 main 和附注标签解引用后的提交，检查工作树干净。提供对应版本包、验收证据和提交的 GitHub 链接，列出未验证事项后结束。出现分歧时停止覆盖，先核实差异。
+- [ ] 核对本地 `research/enhanced-dynamic-font` 跟踪远端 `D1/enhanced-dynamic-font`。只暂存授权文件，检查空白、编码、链接和隐私信息，保留原有工作树改动。
+- [ ] 同步到指定 GitHub 研究分支，回读远端提交。获准交付新包时另核对标签与制品指纹，给出证据及未测项。不得移动旧标签或强推。研究内容保持在授权分支。安装、启动游戏和正式发布分别取得授权。

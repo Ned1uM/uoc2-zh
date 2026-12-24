@@ -43,4 +43,4 @@
 
 - 修订号用于已确认的局部错误和小范围兼容修复。次版本用于成组优化。重大兼容性或安装方式变化再考虑主版本。[路线图](ROADMAP.md)中的版本号仅为建议，不代表开发已启动或已承诺发布。
 - 同一版本目录、标签与压缩包固定不变。新版本建立独立目录，记录来源、适配 Build、指纹、改动和测试范围。回退按[维护流程](MAINTENANCE.md)进行。
-- 当前稳定版以本页与对应标签为准。工作树中的候选和构建时状态不得替代已验收基线。
+- 当前稳定版以 [main 版本记录](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md)及相应标签为准。本页 v1.5.1 仅为研究复现基线。[D1 Alpha 6](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)保持独立试装状态。

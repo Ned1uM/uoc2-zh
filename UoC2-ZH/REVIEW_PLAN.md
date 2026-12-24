@@ -1,5 +1,7 @@
 # 词条复核规则
 
+本页记录研究分支 v1.5.1 复现基线的词典流程。现行译名和改译合并规则以 [main](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/REVIEW_PLAN.md) 为准。D1 只做[排版与实测](../ROADMAP.md#界面适配与实测)，不修改基础译文。
+
 ## 集中合并
 
 以 v1.4.0-rc.1 的 7,741 条为起点。固定分母 16,805 条英文分支，每新增 20 个百分点即 3,361 条，累计节点为 **11,102 → 14,463 → 16,805**。跨节点的余量抵扣下一轮，尾批只需 2,342 条。未决不凑数，余下全是疑难时报告缺口，等待裁决。抽检比例与合并进度独立。
@@ -8,7 +10,7 @@
 - 新分片只用 n、note 和可选 text。裁决待决项须写完整 text 并撤下对应 pending 行。旧项有证据才在原生效行更新完整 text 和新 note，裁决时去掉存疑标记，保留原始回稿和 Git 历史。直审存疑只记在 review_queue/任务号.pending.jsonl，附 n、state=存疑、note，不写生效分片。
 - 分片按批同步，不移动或清空。实时数和查询由工具叠加分片生成。PROGRESS.md、translation_status.json 和 CSV 只反映上次合并，离线页以导出为准。节点操作见[Sol 指南](SOL_HANDOFF.md)。
 
-最终节点的所有常规复核已完成且剩余项均为存疑时，用户明确同意保留暂定译文，方可使用 `tools/merge.py --apply --final-with-deferred`。保持原进度计数，仅接受实际验收与必要旧项修正。当前收尾记录见 [v1.5.0 验收](reports/v1.5.0-acceptance.md)。
+最终节点的所有常规复核已完成且剩余项均为存疑时，用户明确同意保留暂定译文，方可使用 `tools/merge.py --apply --final-with-deferred`。保持原进度计数，仅接受实际验收与必要旧项修正。当时的收尾记录见 [v1.5.0 验收](reports/v1.5.0-acceptance.md)。
 
 ## 分级验收与额度控制
 

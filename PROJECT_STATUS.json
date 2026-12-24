@@ -17,6 +17,6 @@
     "UI-02 已关闭，UI-04、UI-07 暂缓",
     "长篇正文与全量排查分阶段进行，尚未启动"
   ],
-  "next_action": "D1 Alpha 6 与 v1.5.2-rc.1 的联装实机初验通过。基础包已在 main 原样晋升 v1.5.2，D1 保留 Alpha 6。本研究分支的 stable、candidate 与 scope 指向 v1.5.1 复现基线。待授权后补测 100% 缩放、极长名、徽章、增援窗与实机撤回。见 UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md。",
+  "next_action": "D1 Alpha 6 与 v1.5.2-rc.1 联装初验通过，仅基础包在 main 原样晋升 v1.5.2。stable、candidate 与 scope 保留 v1.5.1 复现基线。待授权后开启忽略系统 UI 缩放，在 UI 150% 对照单装、联装与实机撤回，检查极长名、模型和徽章，单独验收增援窗。其他比例仅作离线辅助。见 UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }

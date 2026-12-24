@@ -6,6 +6,8 @@
 
 基础包以 `main` 为准。研究工作树的本地 `research/enhanced-dynamic-font` 跟踪远端 `D1/enhanced-dynamic-font`，两端名称不同。保留研究分支的冻结词典基线，不把增强包或试验改动并入稳定版。两包分别授权、验收和发版。
 
+**界面排版**　开启“忽略系统 UI 缩放”时，设计和常规实机验收统一以 **UI 150%** 为准。不同缩放共用排版，不要求切档复测。其他比例的自动检查及增援窗口的独立验收见[界面适配与实测](ROADMAP.md#界面适配与实测)。
+
 接手时读 [项目规则](UoC2-ZH/AGENTS.md)、[Sol 指南](UoC2-ZH/SOL_HANDOFF.md)、[复核规则](UoC2-ZH/REVIEW_PLAN.md) 和[进度](UoC2-ZH/PROGRESS.md)开头。以[项目状态](PROJECT_STATUS.json)和本次用户指令确定工作边界，历史计划不触发执行。
 
 查询复核进度、核查译文或继续审校时使用 `$uoc2-zh-review`。从父工作区启动或技能列表未显示时，直接读取[仓库技能](.agents/skills/uoc2-zh-review/SKILL.md)。按需调用的 Superpowers 技能见 [Sol 指南](UoC2-ZH/SOL_HANDOFF.md#技能调用)。

@@ -1,42 +1,22 @@
-# 技术维护
+# D1 技术维护
 
-日常复核或反馈走 [Sol 指南](UoC2-ZH/SOL_HANDOFF.md)。以下命令从 UoC2-ZH 执行，使用 Python 3.14 和同仓库 UoC2-phase1/vendor。
+[接手指南](UoC2-ZH/SOL_HANDOFF.md) · [研究复现](UoC2-ZH/reports/dynamic-font-feasibility/stage2/README.md#复现) · [验收清单](RELEASE_CHECKLIST.md) · [基础包维护](https://github.com/Ned1uM/uoc2-zh/blob/main/MAINTENANCE.md)
 
 ## 状态维护与复用
 
-[发展路线图](ROADMAP.md)用于安排优先顺序。选定方向或登记反馈不改变阶段。稳定版状态下，candidate 字段指向原样晋升的来源候选，不能据此推断下一版已开工。
-
-[PROJECT_STATUS.json](PROJECT_STATUS.json) 记录当前阶段。scope、evidence 相对 UoC2-ZH/reports。安装依据为实测报告与安装指纹，不能仅凭目录或主菜单判断版本。
-
-| 阶段 | 操作 |
-|---|---|
-| planning | 到达[合并节点](UoC2-ZH/REVIEW_PLAN.md)后集中更新工作稿，保留最近已构建候选及其原始基线。状态指纹不同可能仅因新增复核记录，不能据此决定发版。历史验收使用对应标签独立检出。 |
-| building | 用户要求交付且与上一交付包有实际文字变化后，使用新候选号，冻结相对稳定版的累计范围，核对上个候选未丢失的改译与有意回退。 |
-| awaiting_game_test | 离线通过后登记实际完成组和证据，candidate_game_tested 为 false。等待实测不妨碍获准后回到 planning。 |
-| game_tested | 实机通过后登记证据并把 candidate_game_tested 设为 true，保留原始制品。 |
-| stable | 获准确立稳定版后，沿用已测 ZIP 字节和随包表。新版本目录清单记录来源候选、原稳定基线和实测证据。保留原候选号及 scope，不移动旧标签。 |
-
-日常验收分片不切换阶段。未合并的复核或旧项修正会阻止新构建。紧急加载故障或关键操作误导若需提前交付，单独报请授权，从干净的已交付标签隔离处理，不夹带积压分片。
-
-新范围按[示例](UoC2-ZH/reports/v1.4.0-scope.json)填写 version、base_tag、build 与互斥分组，覆盖累计差异和关联键。录入经确认的文件名与小写 SHA-256 至 scope、scope_sha256，不得为绕过失败自动扩围。旧制品固定，非 planning 阶段当前候选只读验证用 `python -B -X utf8 tools/build_candidate.py --verify`。仅 building 阶段按[清单](RELEASE_CHECKLIST.md)执行构建。
+- [项目状态](PROJECT_STATUS.json)中的 `stable`、`candidate`、`scope` 和实测标记对应 v1.5.1 复现基线。[主线状态](https://github.com/Ned1uM/uoc2-zh/blob/main/PROJECT_STATUS.json)记录实际交付的基础包。历史构建过程见[原维护说明](https://github.com/Ned1uM/uoc2-zh/blob/5a6694178f09c8bde4a1e46b8b70709c0faa995b/MAINTENANCE.md)。
+- [Alpha 6 清单](UoC2-ZH/release/d1-alpha6/manifest.json)记录打包时状态。[联装实机记录](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)对应 v1.5.2-rc.1，正式版沿用受测词典。保留归档的 ZIP、随包说明和清单。
+- 复现旧版本时按[该版脚本和输入](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md#复现)核对离线结果，不用新词典替换基线。基础译名、配套字体和展示控件分别记录。
 
 ## 改译时的长度检查
 
-每次获准改译时，比较新旧译文和官方中文的最长行、断行以及动态参数展开后的长度。优先查看窄栏和共享同一行的图标、奖励、时限或计数。若可能新增或加重遮挡，在本次复核记录中注明键、显示位置和待验证条件。缺少实际布局数据时保留疑点，不凭字数判定溢出。
+按[主线改译检查](https://github.com/Ned1uM/uoc2-zh/blob/main/MAINTENANCE.md#改译时的长度检查)核对文本。在 D1 检查完整标题、兵种和模型配对，核实前导空格、标点及动态名称。全名键须查实际控件。改动单行后检查统一高度，双行检查人名、番号和建制断点。保留完整译名。
 
-[全量文本长度排查](ROADMAP.md#全量文本长度排查计划)单独安排。日常检查不触发全库扫描、工具开发或游戏启动。
+开启“忽略系统 UI 缩放”时，按[150% 统一基准](ROADMAP.md#界面适配与实测)确定字号及位置。其他缩放沿用同一方案，保留离线防裁切检查。模型相交比例用于挑选边界样本，实际可读性看首字、面部、武器、徽章与兵种行。增援窗最终画面独立核对。
 
 ## 官方更新
 
-完整 strings.yml 可能遮盖新增的官方中文。Build 变化或源哈希不符时暂停沿用兼容性结论。保留旧快照和标签，获准后运行 `python -B -X utf8 tools/delta.py`，核对 reports/delta.jsonl、requeue.jsonl 和扫描错误。
-
-| 差异 | 处理 |
-|---|---|
-| 键、来源、类型、英中原文均未变 | 迁移对应译文与审核依据 |
-| 新增或原文变化 | 补译或复核变化部分，连同变量、复数和相关目标检查 |
-| 移除、改名、类型或来源变化 | 人工确认映射，排除废弃键与重复注册，禁止按旧序号直接覆盖 |
-
-同一 Build、键集与键型方可沿用现有验证。官方变化时先迁移冻结资料、数量、映射和定向样例，不能关断言或强套旧序号。历史 build_v1.py、verify_v1.py 仅在匹配首版的标签中使用。
+Build、字体、词典或面板样式变化时，先核对原版加载路径、字体指纹、整名命中与相关控件。具体组合通过验证后再更新兼容范围。基础包的增删改与词典迁移按[官方更新流程](https://github.com/Ned1uM/uoc2-zh/blob/main/MAINTENANCE.md#官方更新)执行。
 
 ## 升级与回退
 
@@ -46,6 +26,6 @@
 Get-FileHash -Algorithm SHA256 -LiteralPath "$env:LOCALAPPDATA\.uoc2\_packages\UoC2_ZH_Proofread\localization\chi\strings.yml"
 ```
 
-比对目标 manifest.json 的 yaml_sha256。获准启动后，查 %LOCALAPPDATA%\.uoc2\log.txt 本次启动段的包顺序和 YAML、缺键、重复 ID 等异常。结合改动表检查新旧版本差异、条件、动态数字、教程与排版。只见目录或共用菜单不能证明胜出。原版已知缺键按验收报告区分。
+分别对照[基础词典清单](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/release/v1.5.2/manifest.json)的 `yaml_sha256` 和 [D1 清单](UoC2-ZH/release/d1-alpha6/manifest.json)的 `files_sha256`。获准启动后核对本次日志的加载顺序、语言及资源错误。画面以实际观察或脱敏截图为准。
 
-需撤回时退出游戏，移出本次新增包，确认 Build 兼容后恢复原备份，否则保留游戏自带中文。经授权复测，记录最终安装状态、证据和未测范围。
+退出游戏后将整个增强包目录移出 `_packages`，保留基础包。获准重启时与单装画面对照，检查字体、位置和点击区是否恢复。切换语言、升级游戏或换用其他面板补丁前先撤回增强包。基础包另按[主线流程](https://github.com/Ned1uM/uoc2-zh/blob/main/MAINTENANCE.md#升级与回退)回退。

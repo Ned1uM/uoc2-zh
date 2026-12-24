@@ -1,6 +1,8 @@
 # 简中精校工作区
 
-[接手](SOL_HANDOFF.md) · [复核规则](REVIEW_PLAN.md) · [进度](PROGRESS.md) · [版本与验收](../VERSION.md) · [安装](../README.md)
+[接手](SOL_HANDOFF.md) · [复核规则](REVIEW_PLAN.md) · [进度](PROGRESS.md) · [版本与验收](../VERSION.md) · [安装](../README.md) · [排版基准](../ROADMAP.md#界面适配与实测) · [D1 实机清单](reports/dynamic-font-feasibility/stage2/TESTS.md#实机复测清单)
+
+本工作树保留 v1.5.1 实验基线。D1 的离线检查见[研究复现](reports/dynamic-font-feasibility/stage2/README.md#复现)。下列词典工具只对应旧基线，当前基础汉化的审校和合并请到 [main](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/README.md)。
 
 ## 工作数据
 
