@@ -13,9 +13,9 @@ python -B -X utf8 tools/project_status.py
 
 **交付终点为指定 GitHub 仓库。** 词条完成后给出提交链接，版本完成后给出对应包与验收记录链接。核实远端即停，不额外复制、解压到游戏目录、安装或启动游戏。无实测证据时标明未测，不据此转为稳定版。
 
-[v1.5.1 正式版](reports/v1.5.1-stable-acceptance.md)已完成实机验收。16,805 条英文分支均有复核记录，22 条暂译留待补证。
+本分支保留 v1.5.1 实验基线。主线已将 v1.5.2-rc.1 原样晋升 [v1.5.2 正式版](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/reports/v1.5.2-stable-acceptance.md)，保留 22 条暂译。
 
-研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 6 离线验收](reports/dynamic-font-feasibility/stage2/d1-a6-report.md)和[实机记录与复测](reports/dynamic-font-feasibility/stage2/TESTS.md)。各 Alpha 互斥，均仅限简中。Alpha 5 有用户实机反馈。Alpha 6 单行与近卫第73步兵师同高，按 v1.5.1 与[部队名称复核稿](https://github.com/Ned1uM/uoc2-zh/blob/40ec303563cd33dccd73df2fc23b4e4357bf020e/UoC2-ZH/reports/v1.5.2-unit-review.md) `40ec303` 重测。新尾注在审校分片中，未合入基础包。译文再变须重核配对。[配套联测](reports/dynamic-font-feasibility/stage2/d1-a6-report.md#两代复核稿的配套检查)已通过，升级试译稿时成对切换。旧复核稿搭配 Alpha 6 有 23 个标题越左框。另获授权后再试装及实测。
+研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 6 离线验收](reports/dynamic-font-feasibility/stage2/d1-a6-report.md)和[实机初验与复测](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)。用户联装测试反馈正常，D1 保留 Alpha 6。各 Alpha 互斥，仅限简中。配套复核稿 `40ec303` 与 v1.5.2 正式词典一致。基础译文再变时须重核[整名配对](reports/dynamic-font-feasibility/stage2/d1-a6-report.md#两代复核稿的配套检查)。
 
 ## 技能调用
 

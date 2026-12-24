@@ -17,6 +17,6 @@
     "UI-02 已关闭，UI-04、UI-07 暂缓",
     "长篇正文与全量排查分阶段进行，尚未启动"
   ],
-  "next_action": "研究分支 D1/enhanced-dynamic-font。UI-06 的 D1 Alpha 6 已离线验收，覆盖稳定版和 v1.5.2 复核稿 40ec303 共 5,815 个标题。单行统一高度，双行单独定位。增强包不含词典。配套词典隔离切换和撤回已通过。试译应使用 40ec303，混用旧复核稿会有 23 个标题越左框。另获授权后配套试装，先复测《普罗霍罗夫卡》两师与近卫第73步兵师，再查尾注、双行、徽章、增援和撤回。见 UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md。",
+  "next_action": "D1 Alpha 6 与 v1.5.2-rc.1 的联装实机初验通过。基础包已在 main 原样晋升 v1.5.2，D1 保留 Alpha 6。本研究分支的 stable、candidate 与 scope 指向 v1.5.1 复现基线。待授权后补测 100% 缩放、极长名、徽章、增援窗与实机撤回。见 UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }

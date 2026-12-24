@@ -1,14 +1,14 @@
 # 统一指挥 II · 简体中文精校
 
-**稳定版 [v1.5.1](VERSION.md)** 适配 Windows Steam Build 25892462，可独立安装和卸载。已完成 16,805 条英文对应文本复核，另有 36 条中文独有形式。[22 条暂译](UoC2-ZH/release/v1.5.1/后续版本待校对.csv)待补证。
+**[基础汉化 v1.5.2](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/VERSION.md)** 适配 Windows Steam Build 25892462，可独立安装和卸载。已复核 16,805 条英文分支，另有 36 条中文独有形式、22 条暂译待补证。
 
-[下载基础汉化 ZIP](UoC2-ZH/release/v1.5.1/UoC2_ZH_Proofread-v1.5.1.zip) · [清单](UoC2-ZH/release/v1.5.1/manifest.json) · [验收](UoC2-ZH/reports/v1.5.1-stable-acceptance.md) · [修改记录](UoC2-ZH/CHANGELOG.md)
+[下载基础汉化 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.2/UoC2-ZH/release/v1.5.2/UoC2_ZH_Proofread-v1.5.2.zip) · [清单](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/release/v1.5.2/manifest.json) · [验收](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/reports/v1.5.2-stable-acceptance.md) · [修改记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/CHANGELOG.md)
 
 ## 可选的部队标题增强
 
 [下载 D1 Alpha 6 试装包](UoC2-ZH/release/d1-alpha6/UoC2-ZH-D1-Alpha6.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha6/README.txt) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md) · [100% 对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-100.png) · [150% 对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-150.png) · [增援窗内部画布](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-200.png)
 
-Alpha 6 沿用原版同源宋体，5,657 个单行名称统一按“近卫第73步兵师”的高度排印，另有 158 个长名分两行。**增强包不含译文。** 搭配 v1.5.1 仍显示原有名称和兵种。“（一部）”及国别括注调整见 [v1.5.2 复核稿](https://github.com/Ned1uM/uoc2-zh/blob/40ec303563cd33dccd73df2fc23b4e4357bf020e/UoC2-ZH/reports/v1.5.2-unit-review.md)。**使用试译稿时，Alpha 6 请配 `40ec303`。** 旧试译稿 `888df9d` 有 23 个长名会越左框。见[配套检查](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md#两代复核稿的配套检查)。实机待测。参见[各版对照](UoC2-ZH/reports/dynamic-font-feasibility/README.md#进度与后续)。
+Alpha 6 沿用原版同源宋体，5,657 个单行名称按“近卫第73步兵师”的高度排印，158 个长名分两行。**基础包提供译文，D1 只调整排版。** 用户联装 v1.5.2-rc.1 和 Alpha 6 后反馈未发现问题，正式版词典与受测词典相同。D1 保留 Alpha 6，详见[实机初验与未测项](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)。避免与旧版 D1 混装。
 
 [下载 Alpha 1 ZIP](UoC2-ZH/release/d1-alpha1/UoC2-ZH-D1-Alpha1.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha1/README.txt) · [实机记录](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-alpha-report.md)
 

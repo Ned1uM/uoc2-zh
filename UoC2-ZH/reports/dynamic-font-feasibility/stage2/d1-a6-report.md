@@ -2,7 +2,7 @@
 
 [试装包](../../../release/d1-alpha6/UoC2-ZH-D1-Alpha6.zip) · [安装与撤回](../../../release/d1-alpha6/README.txt) · [清单](../../../release/d1-alpha6/manifest.json) · [100%](d1-a6-100.png) · [150%](d1-a6-150.png) · [增援内部画布](d1-a6-200.png) · [验收数据](d1-a6.json) · [复测关卡](TESTS.md#alpha-6-离线验收与复测)
 
-**Windows Steam Build 25892462 离线验收通过，未试装 Alpha 6，实机待测。** 各版 D1 互斥，仅限简中。增强包只含标题字体、面板补丁、许可和说明。v1.5.1 可单独使用。对照图左列为 Alpha 5 配旧复核稿 `888df9d`，右列为 Alpha 6 配[修订稿 `40ec303`](https://github.com/Ned1uM/uoc2-zh/blob/40ec303563cd33dccd73df2fc23b4e4357bf020e/UoC2-ZH/reports/v1.5.2-unit-review.md)。均为原尺寸离线绘字，图中省略模型和徽章。
+**Windows Steam Build 25892462 离线验收通过，已完成[联装实机初验](TESTS.md#alpha-6-离线验收与复测)。** 各版 D1 互斥，仅限简中。增强包只含标题字体、面板补丁、许可和说明。v1.5.1 可单独使用。对照图左列为 Alpha 5 配旧复核稿 `888df9d`，右列为 Alpha 6 配[修订稿 `40ec303`](https://github.com/Ned1uM/uoc2-zh/blob/40ec303563cd33dccd73df2fc23b4e4357bf020e/UoC2-ZH/reports/v1.5.2-unit-review.md)。均为原尺寸离线绘字，图中省略模型和徽章。
 
 ## 单行位置与字号
 
@@ -51,7 +51,7 @@
 
 ## 两代复核稿的配套检查
 
-**稳定版 v1.5.1 可直接搭配 Alpha 6。** 试译使用 Alpha 6 配 `40ec303`，Alpha 5 配 `888df9d`。两代试译词典均未合入基础版。切换试译组合时，旧词典和旧增强包应成对备份到 `_packages` 外。
+**Alpha 6 兼容 v1.5.1 和 v1.5.2。** 下表保留历史错配实验。试译稿 `40ec303` 生成的词典与 [v1.5.2 正式版](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/reports/v1.5.2-stable-acceptance.md)逐字节相同。Alpha 5 仅适用于原来配套的旧稿或早期基线，避免与 v1.5.2 混装。
 
 [隔离联测](d1_a6_pair.py)从正式版 ZIP 与两份固定的复核表重建词典，按实际包路径选取文件，再调用游戏的中文查词函数。新版逐一查回 6,399 个已收录的部队名称键。稳定版中有 78 组同名键在修订稿中拆成了不同译名。新版单独去重得到 5,436 个标题，与稳定版并集为 5,815 个。三种画布的白字位置、内框余量和 43 种兵种副标题均符合归档。单独撤回增强包、换回稳定词典、恢复 Alpha 5 旧组合均通过隔离重载，未启动游戏。
 
