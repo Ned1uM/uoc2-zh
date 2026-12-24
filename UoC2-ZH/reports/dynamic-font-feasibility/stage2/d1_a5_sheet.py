@@ -29,40 +29,55 @@ def records(data, review):
 
 
 def compare(rt, work, data, active, chosen, review):
-    edition = package.A4
-    info = json.loads((edition.release / "manifest.json").read_bytes())
-    blob = (edition.release / info["archive"]).read_bytes()
-    require(ab.sha(blob) == info["zip_sha256"], "Changed A4 archive")
-    font = package.read_zip(blob, edition=edition)[edition.font]
+    pairs = [(n, b, kind, data.titles[a], data.titles[b], old, new)
+             for n, a, b, kind, old, new in records(data, review)]
+    return compare_rows(rt, work, data, active, chosen, pairs,
+                        previous_edition=package.A4, current_edition=package.A5, stem="d1-a5")
+
+
+def compare_rows(rt, work, data, active, chosen, pairs, *, previous_edition, current_edition, stem,
+                 headings=None, before_bounds=False):
+    """Render paired titles with each edition's shipped font, anchor and spelling."""
+    info = json.loads((previous_edition.release / "manifest.json").read_bytes())
+    blob = (previous_edition.release / info["archive"]).read_bytes()
+    require(ab.sha(blob) == info["zip_sha256"], f"Changed {previous_edition.family} archive")
+    font = package.read_zip(blob, edition=previous_edition)[previous_edition.font]
     paths, previous = paint.isolated(rt, work, "StableSample", font)
     current = active[1]
     require(previous["unit_type_font"] == current["unit_type_font"] and
             previous["unit_type_h"] == current["unit_type_h"] == 48, "Subtitle style changed")
+    require(current["unit_h"] == current_edition.unit_h, "Unexpected active title anchor")
     outputs, samples = {}, {}
     with paint.painter(rt, paths) as before, paint.painter(rt, active[0]) as after:
         for index, scale in enumerate(vertical.SCALES):
             rows = {}
-            for n, a, b, kind, old, new in records(data, review):
+            for n, b, kind, old_title, new_title, old, new in pairs:
                 desc, = data.resources[kind]["definitions"]
                 unit = rt.p.yaml.safe_load((rt.p.GAME / "_packages" / desc["source"]).read_bytes())
                 color = current["unit_type_colors"][unit["faction"]]
                 x = data.layouts[scale]["title_anchor_after_shadow"][0]
                 at = (x, current["unit_h"]*scale//100)
-                require(current["unit_h"] == edition.unit_h, "Different anchors")
-                old_rec, old_ink = before(previous["unit_font"], data.titles[a], scale, at)
-                rec, ink = after(current["unit_font"], data.titles[b], scale, at)
-                plain = after(paint.without_shadow(current["unit_font"]), data.titles[b], scale, at)
+                old_at = (x, previous_edition.unit_h*scale//100)
+                old_rec, old_ink = before(previous["unit_font"], old_title, scale, old_at)
+                rec, ink = after(current["unit_font"], new_title, scale, at)
+                plain = after(paint.without_shadow(current["unit_font"]), new_title, scale, at)
                 anchor = x, 48*scale//100
                 prev, left = before(previous["unit_type_font"], old, scale, anchor, color)
                 sub, right = after(current["unit_type_font"], new, scale, anchor, color)
                 r = chosen[b][1][index]
                 require(rec["ink"]["bounds"] == r.bounds and vertical.fingerprint(rec, ink, *plain) == r.digest
-                        and old_rec["font"] == "StableSample-Bold.ttf" and rec["font"] == Path(package.A5.font).name
-                        and not prev["missing"] and not sub["missing"], f"Sample drift at {n}/{scale}")
-                samples.setdefault(str(n), {})[str(scale)] = dict(
-                    test_n=b, kind=kind, before=data.titles[a], after=data.titles[b],
+                        and old_rec["font"] == "StableSample-Bold.ttf"
+                        and rec["font"] == Path(current_edition.font).name
+                        and not any(row["missing"] for row in (old_rec, rec, prev, sub)),
+                        f"Sample drift at {n}/{scale}")
+                details = dict(test_n=b, kind=kind, before=old_title, after=new_title,
                     before_subtitle=old, after_subtitle=new, bounds=r.bounds,
                     subtitle_bounds=sub["ink"]["bounds"], min_subtitle=r.subtitle, min_marker=r.marker)
+                if before_bounds:
+                    details["before_bounds"] = old_rec["ink"]["bounds"]
+                    details["before_subtitle_bounds"] = prev["ink"]["bounds"]
+                    details["dy"] = r.bounds[1] - details["before_bounds"][1]
+                samples.setdefault(str(n), {})[str(scale)] = details
                 rows[n] = old_ink, ink, left, right
-            outputs[f"d1-a5-{scale}.png"] = sheet.board(rt, scale, rows, review=True)
+            outputs[f"{stem}-{scale}.png"] = sheet.board(rt, scale, rows, review=True, headings=headings)
     return outputs, samples

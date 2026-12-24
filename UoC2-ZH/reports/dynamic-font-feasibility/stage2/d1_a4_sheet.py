@@ -57,7 +57,7 @@ def compare(rt, work, data, active, chosen):
     return outputs, samples
 
 
-def board(rt, scale, rows, *, review=False):
+def board(rt, scale, rows, *, review=False, headings=None):
     c = rt.cairo
     panel = 250*scale//100
     step = 74*scale//100
@@ -78,14 +78,14 @@ def board(rt, scale, rows, *, review=False):
         handles = {}
         draw = rt.native.renderer(rt.sdl, rt.ttf)
 
-        def label(text, x, center, size=15, color="C6D2D8", end=False):
+        def label(text, x, center, size=15, color="C6D2D8", end=False, *, centered=False):
             if size not in handles:
                 handle = rt.native.open_font(rt.ttf, rt.p.FONT_DIR / "NotoSansCJKsc-Bold.otf", size)
                 stack.callback(rt.ttf.TTF_CloseFont, handle)
                 handles[size] = handle
             pixels = draw(handles[size], text)
             w, h = len(pixels[0]), len(pixels)
-            x -= w if end else 0
+            x -= w//2 if centered else w if end else 0
             y = center - h//2
             require(0 <= x <= width-w and 0 <= y <= height-h, "Caption out of bounds")
             stride = c.ImageSurface.format_stride_for_width(c.FORMAT_A8, w)
@@ -100,7 +100,11 @@ def board(rt, scale, rows, *, review=False):
         label(f"离线原尺寸    /    {context}", width-20, 28, 15, "ABD6E5", True)
         fill(0, 56, width, header-56, "22313A")
         label("编号", 18, 76)
-        if review:
+        if headings is not None:
+            left, right = headings
+            label(left, 80+panel//2, 76, 17, centered=True)
+            label(right, 100+panel+panel//2, 76, 17, "F3CE91", centered=True)
+        elif review:
             label("Alpha 4  /  v1.5.1", 80+panel//2-72, 76, 17)
             label("Alpha 5  /  v1.5.2 复核稿", 100+panel+panel//2-100, 76, 17, "F3CE91")
         else:
@@ -117,8 +121,11 @@ def board(rt, scale, rows, *, review=False):
                 for image, left, top in (surface, sub):
                     gc.set_source_surface(image, x+left, y+top)
                     gc.paint()
-        note = ("右列按复核稿试排，增强包不含译文。两列均保留阴影，省略模型和徽章。"
-                if review else "两列使用相同兵种与右对齐位置，保留文字阴影。图中省略单位模型和徽章。")
+        if headings is not None:
+            note = "两列分别按对应复核稿试排，保留文字阴影。图中省略单位模型和徽章。"
+        else:
+            note = ("右列按复核稿试排，增强包不含译文。两列均保留阴影，省略模型和徽章。"
+                    if review else "两列使用相同兵种与右对齐位置，保留文字阴影。图中省略单位模型和徽章。")
         label(note, 17, height-26, 14)
     out = BytesIO()
     page.write_to_png(out)

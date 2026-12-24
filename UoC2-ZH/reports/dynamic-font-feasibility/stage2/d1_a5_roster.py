@@ -32,9 +32,9 @@ def _git(commit, filename):
         ["git", "show", f"{commit}:UoC2-ZH/{filename}"], cwd=ROOT)
 
 
-def _review():
+def _review(commit=REVIEW, expected_white=317):
     snapshot = _git(BASE, STATUS)
-    csv_blob = _git(REVIEW, REVIEW_CSV)
+    csv_blob = _git(commit, REVIEW_CSV)
     entries = {row["n"]: row for row in json.loads(snapshot)["entries"]}
     rows = list(csv.DictReader(StringIO(csv_blob.decode("utf-8-sig"))))
     white, blue = {}, {}
@@ -51,11 +51,11 @@ def _review():
                 and (is_blue or entry["k"].startswith("id_unit_name_brief_"))
                 and n not in white and n not in blue, f"Unexpected review row {n}")
         (blue if is_blue else white)[n] = dict(key=entry["k"], old=previous, text=revised)
-    require((len(white), len(blue)) == (317, 12), "Review delta differs")
-    require(len({entry["key"] for entry in (*white.values(), *blue.values())}) == 329,
+    require((len(white), len(blue)) == (expected_white, 12), "Review delta differs")
+    require(len({entry["key"] for entry in (*white.values(), *blue.values())}) == expected_white+12,
             "Multiple revised rows share a localization key")
     sources = dict(v151_commit=BASE, v151_status_sha256=sha256(snapshot).hexdigest(),
-                   v152_review_commit=REVIEW, v152_review_csv=REVIEW_CSV,
+                   v152_review_commit=commit, v152_review_csv=REVIEW_CSV,
                    v152_review_csv_sha256=sha256(csv_blob).hexdigest())
     return entries, white, blue, sources
 
@@ -330,16 +330,16 @@ def _expand_blue(rt, work, data, blue):
     return portraits, get, evidence
 
 
-def augment(rt, work, data):
+def augment(rt, work, data, *, review=REVIEW, white_count=317, union=(5392, 270, 20, 5642)):
     """Add reviewed text and native subtitle envelopes to an unmodified Alpha 4 context."""
-    entries, white, blue, sources = _review()
+    entries, white, blue, sources = _review(review, white_count)
     exact, checks = _key_types(rt, data, entries, white)
     expanded, white_mapping = _expand_white(data, white, exact)
     expanded.portraits, expanded.get, blue_evidence = _expand_blue(rt, work, data, blue)
     unique = {row["text"] for row in white.values()}
     base_overlap = unique & set(data.titles.values())
     require((len(data.titles), len(unique), len(base_overlap), len(expanded.titles)) ==
-            (5392, 270, 20, 5642), "Title union differs")
+            union, "Title union differs")
     metadata = dict(sources=sources, checks=checks, white=white_mapping, blue=blue_evidence,
                     counts=dict(white_revisions=len(white), blue_revisions=len(blue),
                                 blue_candidate_stress=len(STRESS), base_titles=len(data.titles),

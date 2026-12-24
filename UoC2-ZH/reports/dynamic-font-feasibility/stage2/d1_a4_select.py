@@ -88,7 +88,7 @@ def fingerprint(rec, canvas, body, plain):
     return h.hexdigest()
 
 
-def projector(draw, data, n, text, style, scale, *, filename="PositionProbe-Bold.ttf"):
+def projector(draw, data, n, text, style, scale, *, filename="PositionProbe-Bold.ttf", coverage=None):
     """Raster once, then intersect shifted ink and model masks without resampling."""
     layout = data.layouts[scale]
     right = layout["title_anchor_after_shadow"][0]
@@ -117,7 +117,10 @@ def projector(draw, data, n, text, style, scale, *, filename="PositionProbe-Bold
 
         def intersection(kind):
             rows = data.strong[kind, scale]
-            return sum((rows.get(y+dy, 0) & mask).bit_count() for y, mask in bits.items())
+            hits = sum((rows.get(y+dy, 0) & mask).bit_count() for y, mask in bits.items())
+            if coverage is not None:
+                coverage.append((hits, data.areas[kind, scale]))
+            return hits
 
         hits, kind = max((intersection(k), k) for k in types)
         return fit.Result(rec["painted_rect"][2], [left, top+dy, end, bottom+dy], margin, right-end,
@@ -149,7 +152,7 @@ def select(rt, work, data, control, generated, inactive_markers):
 
 
 def position(rt, work, data, control, generated, inactive_markers, choices, breaks, early, revisions,
-             *, build=font.build, double_levels=DOUBLE):
+             *, build=font.build, double_levels=DOUBLE, single=None):
     lines = {data.titles[n]: pair for n, pair in breaks.items()}
     probe, _, _ = build(control, rules(choices, generated, early), lines, {})
     paths, unit = paint.isolated(rt, work, "PositionProbe", probe)
@@ -160,7 +163,8 @@ def position(rt, work, data, control, generated, inactive_markers, choices, brea
     with paint.painter(rt, paths) as draw:
         def measure(context, n, text, levels):
             probes = [projector(draw, context, n, text, unit["unit_font"], s) for s in SCALES]
-            pick = choose(probes, levels, n in inactive_markers)
+            pick = (single(probes) if single is not None and n not in breaks else
+                    choose(probes, levels, n in inactive_markers))
             if pick is None:
                 failures.append((text, n))
                 return None

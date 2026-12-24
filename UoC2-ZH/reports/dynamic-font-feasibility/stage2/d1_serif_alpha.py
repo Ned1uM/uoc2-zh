@@ -118,7 +118,8 @@ def charts(rt, work, data, alpha1, active, chosen, short):
     return pngs
 
 
-def auxiliary(render, data, unit, *, edition=package.A2, scales=fit.SCALES):
+def auxiliary(render, data, unit, *, edition=package.A2, scales=fit.SCALES,
+              single_limit=fit.LIMIT, model_limit=None):
     from d1_replay import fallback_words
     groups = dict(fallback=sorted(fallback_words()[0]), generated=ab.aux.SECURITY_TITLES,
                   tactical=ab.aux.TACTICAL_TITLES)
@@ -135,13 +136,14 @@ def auxiliary(render, data, unit, *, edition=package.A2, scales=fit.SCALES):
                     over.setdefault(text, []).append(scale)
         report[group] = dict(count=len(words), outside_left_edge=over)
     report["generated_range"] = security.check(render, data, unit["unit_font"], Path(edition.font).name,
-                                               scales=scales, anchor_y=anchor_y)
+                                               scales=scales, anchor_y=anchor_y, single_limit=single_limit,
+                                               model_limit=model_limit)
     return report
 
 
 def measure_archive(rt, paths, unit, data, chosen, original, moved, short, *,
                     edition=package.A2, scales=fit.SCALES, samples=SAMPLES, two_lines=(),
-                    inactive_markers=frozenset(), fingerprint=None):
+                    inactive_markers=frozenset(), fingerprint=None, single_limit=fit.LIMIT, model_limit=None):
     direct = {(n, t) for n, types in data.direct.items() for t in types}
     conditional = {(n, t) for n, types in data.conditional.items() for t in types}
     anchor_y = unit["unit_h"]
@@ -156,9 +158,15 @@ def measure_archive(rt, paths, unit, data, chosen, original, moved, short, *,
         for scale in scales:
             seen, intersect = set(), set()
             fractions = []
+            coverage = []
             def audit(n, s, kind, model, subgap, count, pixels):
                 require(scale == s and (n, kind) not in seen, "Duplicate pair")
-                require(subgap >= scale//50 and count*100 <= fit.LIMIT*pixels, f"Pair conflict {n}/{kind}")
+                limit = fit.LIMIT if n in two_lines else single_limit
+                require(subgap >= scale//50 and count*100 <= limit*pixels, f"Pair conflict {n}/{kind}")
+                if model_limit is not None and n not in two_lines:
+                    area = data.areas[kind, scale]
+                    require(count*100 <= model_limit*area, f"Model coverage {n}/{kind}/{scale}")
+                    coverage.append((count/area, n, kind, count, area))
                 seen.add((n, kind))
                 if count:
                     intersect.add((n, kind))
@@ -175,7 +183,7 @@ def measure_archive(rt, paths, unit, data, chosen, original, moved, short, *,
                     accepted = replace(r, marker=999).ok(scale)
                 else:
                     active_gaps.append(r.marker)
-                    accepted = r.ok(scale)
+                    accepted = r.ok(scale, fit.LIMIT if n in two_lines else single_limit)
                 require(accepted, f"Layout failure at {n}/{scale}")
                 measured.setdefault(n, []).append(r)
                 rows.append(r)
@@ -190,8 +198,14 @@ def measure_archive(rt, paths, unit, data, chosen, original, moved, short, *,
                 composite_sha256=ab.sha("".join(r.digest for r in rows).encode()))
             if inactive_gaps:
                 by_scale[str(scale)]["inactive_markers"] = inactive_gaps
+            if coverage:
+                by_scale[str(scale)]["max_single_model_coverage"] = max(coverage)
+                by_scale[str(scale)]["tested_single_pairs"] = len(coverage)
+                by_scale[str(scale)]["sample_model_coverage"] = sorted(
+                    (n, kind, hits, area) for _, n, kind, hits, area in coverage if n in samples)
             print("Archive", scale, by_scale[str(scale)], flush=True)
-        extra = auxiliary(draw, data, unit, edition=edition, scales=scales)
+        extra = auxiliary(draw, data, unit, edition=edition, scales=scales,
+                          single_limit=single_limit, model_limit=model_limit)
 
     for n, rows in measured.items():
         size, half, spelling = chosen[n][0]
@@ -208,6 +222,9 @@ def measure_archive(rt, paths, unit, data, chosen, original, moved, short, *,
     layout = dict(scales=by_scale, samples=sample, auxiliary=extra, types=len(data.resources),
                   portraits=data.distinct_images, threshold_percent=fit.LIMIT, unit_h=unit["unit_h"],
                   short_only_model=sum(fit.fits(original[n][1], 100, scales=scales) for n in short))
+    if model_limit is not None:
+        layout["threshold_percent"] = dict(single_ink=single_limit, single_model=model_limit,
+                                           double_ink=fit.LIMIT)
     return layout, evidence.getvalue().encode()
 
 

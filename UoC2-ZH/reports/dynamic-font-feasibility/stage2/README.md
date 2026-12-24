@@ -1,6 +1,6 @@
 # D1 · 研究依据与复现
 
-[Alpha 5 兼容复核稿](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
+[Alpha 6 统一单行高度](d1-a6-report.md) · [Alpha 5 兼容复核稿](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
 
 以下报告按实验阶段记录。旧样本的通过率、模型间距和“未实测”只描述当时的实验。当前进展以[验收记录](TESTS.md)为准。
 
@@ -28,7 +28,7 @@ python -B -X utf8 -m unittest discover -p "test*.py"
 
 [Alpha 1 完整重建](d1-alpha-report.md#复现)另需匹配的本机资源、Python 3.14、FontTools 4.69.1 和指定上游文件。[早期探针](../probe.py)会覆盖[原始记录](../probe-evidence.json)，仅在独立副本重跑。[样式补丁](../resource-probe/UoC2_DynamicFont_StyleProbe/config/ui/sheets/unit.patch.yml)是测试输入，不能安装。
 
-常规检查默认跳过需要本机依赖的原生用例。宋体用例见 [A/B 复现](d1-serif-report.md#复现)、[Alpha 2 复现](d1-serif-alpha-report.md#复现)、[Alpha 3 复现](d1-a3-report.md#复现)、[Alpha 4 复现](d1-a4-report.md#复现)和[Alpha 5 复现](d1-a5-report.md#复现)。其余两组使用本机 FontTools 轮包及含得意黑、未来荧黑 Condensed 和 Compressed 的归档目录，在隔离环境运行。
+常规检查默认跳过需要本机依赖的原生用例。宋体用例见 [A/B 复现](d1-serif-report.md#复现)、[Alpha 2 复现](d1-serif-alpha-report.md#复现)、[Alpha 3 复现](d1-a3-report.md#复现)、[Alpha 4 复现](d1-a4-report.md#复现)、[Alpha 5 复现](d1-a5-report.md#复现)和[Alpha 6 复现](d1-a6-report.md#复现)。其余两组使用本机 FontTools 轮包及含得意黑、未来荧黑 Condensed 和 Compressed 的归档目录，在隔离环境运行。
 
 ```powershell
 python -B -X utf8 test_d1_alpha_package.py --native --wheel $wheel

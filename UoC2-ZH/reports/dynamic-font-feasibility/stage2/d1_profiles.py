@@ -117,7 +117,7 @@ def load_all(rt, work, sources, build_fonts=True, strong_masks=None, layouts=Non
     asset_scale = rt.p.yaml.safe_load(conf.read_bytes())["asset"]["scale"]
     translations = rt.p.yaml.load((rt.p.INSTALLED / rt.iso.LANGUAGE_FILE).read_bytes(),
                                   Loader=rt.p.yaml.CSafeLoader)
-    portraits, cache, markers = {}, {}, {}
+    portraits, cache, markers, areas = {}, {}, {}, {}
     with paint.painter(rt, paths) as render:
         for kind, files in sorted(resources.items()):
             require(len(files["portraits"]["L"]) == len(files["definitions"]) == 1, "Ambiguous asset")
@@ -136,6 +136,8 @@ def load_all(rt, work, sources, build_fonts=True, strong_masks=None, layouts=Non
             for scale, layout in layouts.items():
                 if (digest, scale) not in cache:
                     masks = gap.portrait_masks(rt, kind, layout, asset_scale, paths)
+                    # The denominator includes the part of a model left of the panel edge.
+                    areas[digest, scale] = sum(map(len, masks[128].values()))
                     cache[digest, scale] = {y: max(xs) for y, xs in masks[1].items()}
                     if strong_masks is not None:
                         strong_masks[digest, scale] = {
@@ -143,6 +145,7 @@ def load_all(rt, work, sources, build_fonts=True, strong_masks=None, layouts=Non
                         }
                 if strong_masks is not None:
                     strong_masks[kind, scale] = strong_masks[digest, scale]
+                areas[kind, scale] = areas[digest, scale]
                 at = (layout["title_anchor_after_shadow"][0], pos.anchor_for(unit["unit_type_h"], scale))
                 data, sub = render(unit["unit_type_font"], subtitle, scale, at, color)
                 require(not data["missing"], "Missing subtitle glyph")
@@ -163,7 +166,7 @@ def load_all(rt, work, sources, build_fonts=True, strong_masks=None, layouts=Non
     return SimpleNamespace(direct=pairs, conditional=conditional, resources=resources, titles=title_by_id,
                            aliases=aliases, unit=unit, portraits=portraits, markers=markers, faces=faces,
                            layouts=layouts, get=by_types, catalog=catalog, stats=stats,
-                           distinct_images=len(cache)//len(layouts))
+                           distinct_images=len(cache)//len(layouts), areas=areas)
 
 
 def check_assets(rt, inputs):

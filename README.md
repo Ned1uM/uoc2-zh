@@ -6,9 +6,9 @@
 
 ## 可选的部队标题增强
 
-[下载 D1 Alpha 5 试装包](UoC2-ZH/release/d1-alpha5/UoC2-ZH-D1-Alpha5.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha5/README.txt) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a5-report.md) · [100% 对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a5-100.png) · [150% 对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a5-150.png) · [增援窗内部画布](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a5-200.png)
+[下载 D1 Alpha 6 试装包](UoC2-ZH/release/d1-alpha6/UoC2-ZH-D1-Alpha6.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha6/README.txt) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md) · [100% 对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-100.png) · [150% 对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-150.png) · [增援窗内部画布](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-200.png)
 
-Alpha 5 沿用原版同源宋体，按整名调整字号、位置和断行。稳定版及 v1.5.2 部队名称复核稿合计 5,642 个不同标题，其中 170 个分两行。**增强包不含译文，搭配 v1.5.1 仍显示原有名称和兵种。** 面板和增援悬停窗已通过离线检查，实机待测。参见[各版对照](UoC2-ZH/reports/dynamic-font-feasibility/README.md#进度与后续)。
+Alpha 6 沿用原版同源宋体，5,657 个单行名称统一按“近卫第73步兵师”的高度排印，另有 158 个长名分两行。**增强包不含译文。** 搭配 v1.5.1 仍显示原有名称和兵种。“（一部）”及国别括注调整见 [v1.5.2 复核稿](https://github.com/Ned1uM/uoc2-zh/blob/40ec303563cd33dccd73df2fc23b4e4357bf020e/UoC2-ZH/reports/v1.5.2-unit-review.md)。面板和增援悬停窗已通过离线检查，实机待测。参见[各版对照](UoC2-ZH/reports/dynamic-font-feasibility/README.md#进度与后续)。
 
 [下载 Alpha 1 ZIP](UoC2-ZH/release/d1-alpha1/UoC2-ZH-D1-Alpha1.zip) · [安装与撤回](UoC2-ZH/release/d1-alpha1/README.txt) · [实机记录](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-alpha-report.md)
 

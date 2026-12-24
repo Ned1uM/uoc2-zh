@@ -72,9 +72,9 @@ def positions(chosen, offsets, breaks):
 
 def outputs(rt, work, source, data, control, generated, selection, emblems, *,
             edition=EDITION, build=font.build, audit_lines=None, compare=sheet.compare,
-            sample_ids=sheet.KINDS, extra_inputs=(), extra=None):
+            sample_ids=sheet.KINDS, extra_inputs=(), extra=None, tracking=None, archive_options=None):
     """Share the same isolated archive and raster checks across baseline-positioned editions."""
-    number = {package.A4: 4, package.A5: 5}[edition]
+    number = {package.A4: 4, package.A5: 5, package.A6: 6}[edition]
     version = f"D1 Alpha {number}"
     archive = edition.name + ".zip"
     report_name = f"d1-a{number}.json"
@@ -110,12 +110,12 @@ def outputs(rt, work, source, data, control, generated, selection, emblems, *,
         layout, _ = prior.measure_archive(rt, *active, data, chosen, {}, set(), {}, edition=edition,
                                           scales=SCALES, samples=sample_ids, two_lines=breaks,
                                           inactive_markers=frozenset(emblems["inactive_markers"]),
-                                          fingerprint=select.fingerprint)
+                                          fingerprint=select.fingerprint, **(archive_options or {}))
         # Compare every scaled variant with its source outline. Verify the actual
         # GSUB and GPOS separately against unconditional direct glyph runs.
         ab.visual_reference(actual, state, plans, compound=aliases)
         checks = proof.check_pixels(rt, source, control, actual, data.titles, plans, state, offsets,
-                                    generated=generated)
+                                    generated=generated, tracking=tracking)
         print("Raster checks", checks["22"], flush=True)
         restored, sheets, _, mounted = package.new_context(rt, isolated, False, edition=edition)
         require(sheets["unit"] == data.unit and mounted == [package.BASE_PACKAGE], "Withdrawal failure")

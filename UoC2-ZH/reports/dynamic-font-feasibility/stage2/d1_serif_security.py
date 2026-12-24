@@ -49,7 +49,7 @@ def generated(rt, data):
     return rules
 
 
-def check(render, data, style, filename, *, scales=fit.SCALES, anchor_y=Y):
+def check(render, data, style, filename, *, scales=fit.SCALES, anchor_y=Y, single_limit=fit.LIMIT, model_limit=None):
     # Keep all synthetic pairs outside both official roster counts.
     aux = copy(data)
     aux.conditional = {}
@@ -58,12 +58,21 @@ def check(render, data, style, filename, *, scales=fit.SCALES, anchor_y=Y):
     for code, country in NATIONS.items():
         metrics = {}
         for scale in scales:
-            rows = [fit.measure(render, aux, code, f"第{i}{country}警卫队", style, filename, scale, anchor_y=anchor_y)
+            coverage = []
+            def audit(n, s, kind, model, subgap, count, pixels):
+                if model_limit is not None:
+                    area = data.areas[kind, s]
+                    require(count*100 <= model_limit*area, f"Guard model coverage {n}/{kind}/{s}")
+                    coverage.append(count/area)
+            rows = [fit.measure(render, aux, code, f"第{i}{country}警卫队", style, filename, scale, audit,
+                                anchor_y=anchor_y)
                     for i in range(1, LIMIT+1)]
-            require(all(r.ok(scale) and not r.prefix for r in rows), f"Guard geometry conflict {code}/{scale}")
+            require(all(r.ok(scale, single_limit) and not r.prefix for r in rows), f"Guard geometry conflict {code}/{scale}")
             metrics[str(scale)] = dict(titles=len(rows), types=TYPES[code], max_width=max(r.width for r in rows),
                                        min_frame=min(r.margin for r in rows), min_subtitle=min(r.subtitle for r in rows),
                                        min_marker=min(r.marker for r in rows),
                                        max_model_fraction=max(r.hits/r.pixels for r in rows))
+            if coverage:
+                metrics[str(scale)]["max_single_model_coverage"] = max(coverage)
         report[code] = metrics
     return dict(start=1, end=LIMIT, actual_deployment_verified=False, bounds=report)

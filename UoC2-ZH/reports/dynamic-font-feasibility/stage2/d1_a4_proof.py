@@ -53,9 +53,9 @@ def _direct_base(state, plans):
         return serif._save(face), words, outlines
 
 
-def _placed_reference(direct, order, spacing, offset):
+def _placed_reference(direct, order, spacing, offset, tight=(), amount=0):
     """Apply one offset to every listed glyph without any contextual rules."""
-    if not offset:
+    if not offset and not amount:
         return direct
     from fontTools.otlLib.builder import buildLookup, buildSinglePos, buildValue
 
@@ -66,6 +66,8 @@ def _placed_reference(direct, order, spacing, offset):
         table = face["GPOS"].table
         lookup = buildLookup(subtables, table="GPOS")
         serif._append_lookups(table, "kern", [lookup], [len(table.LookupList.Lookup)])
+        if tight:
+            serif._install_gpos(face, {g: (0, -amount) for g in tight})
         return serif._save(face)
 
 
@@ -100,7 +102,8 @@ def _stress_cases(state, plans, auxiliary):
     return negatives, nested, equivalent
 
 
-def check_pixels(rt, source, control, target, titles, plans, state, offsets, *, sizes=(22, 33, 44), generated=()):
+def check_pixels(rt, source, control, target, titles, plans, state, offsets, *, sizes=(22, 33, 44), generated=(),
+                 tracking=None):
     """Verify exact positioning, outlines and boundary behavior through native SDL_ttf."""
     import d1_alpha_coverage as auxiliary
     from d1_replay import fallback_words
@@ -115,7 +118,7 @@ def check_pixels(rt, source, control, target, titles, plans, state, offsets, *, 
     direct, words, outlines = _direct_base(state, plans)
     groups = defaultdict(list)
     for text in plans:
-        groups[offsets.get(text, 0)].append(text)
+        groups[offsets.get(text, 0), (tracking or {}).get(text.removeprefix(" "), 0)].append(text)
     sdl, ttf = ctx.bind_game(rt.p.GAME)
     version = [ct.c_int() for _ in range(3)]
     ttf.TTF_GetHarfBuzzVersion(*(ct.byref(v) for v in version))
@@ -164,11 +167,22 @@ def _verify(sdl, ttf, draw, source, control, target, titles, plans, state, sizes
                                        untouched=unlisted, targeted=len(plans), boundary_variants=len(guards - extras),
                                        auxiliary=len(guards & extras), nested=len(nested),
                                        equivalent_runs=len(equivalents), direct_reference_equal=0,
-                                       switches=min(5, len(plans)), y_groups=len(groups),
-                                       positioned=sum(len(group) for value, group in groups.items() if value))
-        for offset, texts in sorted(groups.items()):
+                                       switches=min(5, len(plans)), y_groups=len({y for y, _ in groups}),
+                                       positioned=sum(len(group) for (value, _), group in groups.items() if value))
+        for (offset, amount), texts in sorted(groups.items()):
             spacing = {glyph for text in texts for glyph in outlines[text] if glyph != state.blank}
-            reference = _placed_reference(direct, state.glyph_order, spacing, offset)
+            tight = set()
+            if amount:
+                # The witness has no contextual lookups. Never adjust an end glyph
+                # merely because it also occurs inside one of these titles.
+                skip = set()
+                for text in texts:
+                    run = outlines[text]
+                    start = int(text.startswith(" "))
+                    tight.update(run[start:-1])
+                    skip.update(run[:start] + run[-1:])
+                _require(not tight.intersection(skip), "Tracking witness needs an independent end glyph")
+            reference = _placed_reference(direct, state.glyph_order, spacing, offset, tight, amount)
             for px, mixed in candidates.items():
                 with ctx.font_handle(sdl, ttf, reference, px) as witness:
                     for text in texts:
