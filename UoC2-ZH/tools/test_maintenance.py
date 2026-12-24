@@ -211,6 +211,32 @@ class MaintenanceTests(unittest.TestCase):
             with self.subTest(n=n), self.assertRaises(ValueError):
                 regression({**text, n: wrong})
 
+    def test_revised_objective_boundaries(self):
+        from review_cycle import snapshot
+        rows, _, _ = snapshot()
+        text = {n: row["text"] for n, row in rows.items()}
+        regression(text, revised_objectives=True)
+        for n, wrong in [
+            (9329, "指定类型的兵力点损失不得超过 NUM 个。\n"),
+            (9330, "指定类型的配属分队损失不得超过 NUM 支。\n"),
+            (9331, "被摧毁的城市和桥梁合计不得超过 NUM 个。\n"),
+            (9333, "俘获 NUM 人。\n"),
+            (9893, "在第 {} 回合前消灭单位"),
+            (9896, "战俘数至少 {1}（当前：{0}）"),
+            (9897, "摧毁数量不超过 {}（当前：{}）"),
+        ]:
+            with self.subTest(n=n), self.assertRaisesRegex(ValueError, str(n)):
+                regression({**text, n: wrong}, revised_objectives=True)
+
+    def test_partial_names(self):
+        from check_revisions_152 import partial_names
+        from review_cycle import snapshot
+        rows, _, _ = snapshot()
+        partial_names(rows)
+        for n, wrong in [(12348, "美军第28步兵师（部分）"), (16005, "第101空降师（一部）")]:
+            with self.subTest(n=n), self.assertRaisesRegex(ValueError, str(n)):
+                partial_names({**rows, n: dict(rows[n], text=wrong)})
+
     def test_risk(self):
         row = dict(en="Open", text="打开", module="menus")
         for fields, level in [({}, "P2"), ({"text": "{"}, "P0"), ({"en": "{}"}, "P0"),

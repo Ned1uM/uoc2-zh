@@ -2,6 +2,10 @@
 
 当前版本为[基础汉化 v1.5.2](UoC2-ZH/reports/v1.5.2-stable-acceptance.md)。TR-01 已随基础包修订，UI-06 的显示问题继续在独立的 [D1 Alpha 6](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md) 中复测。UI-02 已关闭，UI-04、UI-07 暂缓。[22 条历史暂译](UoC2-ZH/release/v1.5.2/后续版本待校对.csv)单独跟踪。
 
+## 发布后离线复查
+
+[修订表](UoC2-ZH/reports/recheck-152/changes.csv)中的 114 条仍在复核分片。第 9893 条应包含截止回合，第 9329–9331 条的损失或摧毁数必须严格小于上限。相关关卡、原版缺键和未复现的提示见[机制核验](UoC2-ZH/reports/recheck-152/runtime.md)。另有 24 个白字名称修订，试排风险见[兼容性记录](UoC2-ZH/reports/recheck-152/fit.md)。这些记录不改变已发布包的状态。
+
 ## 如何记录
 
 记录 Steam Build、基础包版本、D1 版本或未安装、实际窗口尺寸和 UI 缩放。区分独立剧本与战役路线，写明关卡、阵营、回合、操作和可见文本。单位面板分开抄录白字名称和蓝字兵种。能核实时附安装指纹、同场景对照与日志摘要。相同问题合并证据，可关联 GitHub Issue。仓库公开，截图先去除个人信息。

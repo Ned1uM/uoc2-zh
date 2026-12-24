@@ -12,7 +12,7 @@ from candidate_checks import regression
 from check_terms import scan as terms
 from merge import controls, parts
 from preflight import check, render, yaml
-from prepare import W, lines, read
+from prepare import W, lines, read, sha
 from review_cycle import snapshot
 from unit_contexts_152 import PACKAGES, collect
 
@@ -224,7 +224,14 @@ def verify(d1):
     base, names, shorter = history()
     data = collect()
     check_contexts(data)
-    rows, _, _ = snapshot()
+    rows, _, added = snapshot()
+    if any(row["review"].startswith("待合并复核 ") for row in rows.values()):
+        # Later accepted corrections must not be mistaken for the shipped 512 changes.
+        status = W / "translation_status.json"
+        stable = read(W / "release/v1.5.2/manifest.json")
+        assert not added and sha(status) == stable["status_sha256"], "请在 v1.5.2 标签核验已交付的专项"
+        rows = {item["n"]: item for item in read(status)["entries"]}
+        print("按 v1.5.2 已发布快照核验专项，后续待合并修正须独立检查")
     prior, updated = followup(base)
     assert all(row["text"] == updated.get(n, prior.get(n, base[n]["text"])) for n, row in rows.items())
     with (W / LEDGER).open(encoding="utf-8-sig", newline="") as f:

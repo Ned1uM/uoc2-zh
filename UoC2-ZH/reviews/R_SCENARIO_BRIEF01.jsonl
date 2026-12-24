@@ -16,7 +16,7 @@
 {"n": 7557, "note": "中央集团军群为主要焦点，比亚韦斯托克突出部两侧各一个装甲集群；包围战态势准确。 对照 id_situation_s_hgm_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7571, "note": "北翼集团军群较南翼主攻弱，但承担包围波兰陆军与华沙的北翼钳形攻势。 对照 id_situation_s_modlin_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。", "text": "北方集团军群（B）的兵力弱于在南方担任主攻的友军集团军群，但其任务仍至关重要。在德军包围波兰军队与首都华沙的计划中，它将从北翼实施夹击。"}
 {"n": 7592, "note": "城市毁坏、工业遭围与军队溃散三个让步条件和仍拒绝投降的主句完整。 对照 id_situation_s_sweep_to_the_elbe_c_west_p_base（base/localization/eng/scenarios.yml）。"}
-{"n": 7596, "note": "突尼斯北部桥头堡缩小、后撤无路、补给和预备队短缺与最后抵抗均正确。 对照 id_situation_s_tunis_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7596, "note": "Afrika Korps 和 Afrikakorps 均指 DAK，按 85、92 及术语表使用德国非洲军。", "text": "非洲的轴心国部队被迫退入突尼斯北部不断缩小的桥头堡。\n无路可退，补给匮乏，预备队更少；\n面对盟军在非洲大陆的最后进攻，\n德国非洲军作最后抵抗……\n"}
 {"n": 7598, "note": "野战后勤、补给分配与扩展网络及缺乏补给状态，遵循术语表。 对照 id_situation_s_tutorial_6_c_tutorial_6_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7599, "note": "HQ 教程介绍指挥控制以及特殊行动能力，不误写成普通作战命令。 对照 id_situation_s_tutorial_7_c_tutorial_7_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7600, "note": "移动虽常见，进阶技巧可使几近停滞的攻势延续；原译逻辑齐全。 对照 id_situation_s_tutorial_8_c_tutorial_8_p_base（base/localization/eng/scenarios.yml）。"}

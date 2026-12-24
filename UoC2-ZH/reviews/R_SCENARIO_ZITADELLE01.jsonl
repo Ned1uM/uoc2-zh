@@ -1,12 +1,12 @@
 {"n": 7926, "note": "堡垒失败、苏军预备队反攻、德撤别尔哥罗德，须遏制先头部队撤离哈尔科夫，保护撤路与降低损失。 对照id_dispatch_s_4th_kharkov_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "“堡垒”行动失败后，我军损失惨重、疲惫不堪，\n苏军投入预备队发动强力反攻，我军别无选择只能撤退。\n我们已经放弃别尔哥罗德，红军此刻正在从西面绕过哈尔科夫。\n若想安全撤离该城，必须遏制敌军先头部队。\n幸好这里的地形非常适合坦克作战。\n保持撤退路线畅通，并尽可能减少损失。\n"}
-{"n": 7927, "note": "第4装甲集团军在库尔斯克败后受苏军反攻及预备队南下，哈尔科夫可能再度易手。 对照id_situation_s_4th_kharkov_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "由于没能消灭库尔斯克南部的红军部队，\n第4装甲集团军现在面临被苏军猛烈反扑的威胁。\n苏军投入了大量预备队，此刻正向南推进，\n直逼哈尔科夫。鉴于德军部队已完全精疲力尽，\n看样子这座城市要再度易手了。\n"}
+{"n": 7927, "note": "finds itself under the pressure 指当前已发生反攻，后文苏军正南下。", "text": "由于没能消灭库尔斯克南部的红军部队，\n第4装甲集团军正承受苏军猛烈反攻的压力。\n苏军投入了大量预备队，此刻正向南推进，\n直逼哈尔科夫。鉴于德军部队已完全精疲力尽，\n看样子这座城市要再度易手了。\n"}
 {"n": 7928, "note": "芬兰批准切断摩尔曼斯克铁路，北方增援南调、确保白海城至苏姆斯基波萨德铁路及谢格扎供给通道。 对照id_dispatch_s_belomorsk_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
 {"n": 7929, "note": "1941银狐未能断铁路、北芬兰少战、第9集团军调列宁格勒后芬德联军向白海城再攻，完整。 对照id_situation_s_belomorsk_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
 {"n": 7930, "note": "苏军楔入第9/第2集团军、德国增援将到、哈尔佩接替莫德尔，人物绰号原译符合语境。 对照id_dispatch_s_bobruisk_gap_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
-{"n": 7931, "note": "苏军八月以来推进普里皮特沼泽与博布鲁伊斯克、德军两集团军间缺口，趁疲态反击。 对照id_situation_s_bobruisk_gap_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7931, "note": "back from their forward positions 明示逐离前沿阵地，未规定必须退回出发地。", "text": "红军自8月以来就一直在向前推进，苏联人现\n在打算抵达普里皮特沼泽并占领博布鲁伊斯克。为达成这一目标，\n他们已在第9和第2集团军之间凿出了一个缺口。不过苏军似乎\n已经显露出了疲态。我们现在可以抓准时机发动一次反攻，\n封住缺口，将红军逐出其前沿阵地。\n"}
 {"n": 7932, "note": "美第5集团军薄弱，速趋墨西拿海峡或走弱防山口，阿奎师事件与文体保持。 对照id_dispatch_s_apennine_blitz_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
 {"n": 7933, "note": "那不勒斯突袭后美军混乱、盟军增兵并恢复意军，德第10集团军拟利用。 对照id_situation_s_apennine_blitz_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
-{"n": 7934, "note": "法德增援到来、基辅以西多次反击损伤苏军、夺回聚落，用老兵装甲编队。 对照id_dispatch_s_kiev_zhitomir_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
+{"n": 7934, "note": "inflict losses 未量化损失程度，保留地点和反攻任务。", "text": "从法国和德国赶来的新援军已经抵达，\n我们终于可以阻止苏军在基辅西边的推进了。\n我们准备发动多次反攻，使基辅地区的红军遭受损失，\n并夺回若干先前丢掉的地盘。我们手上有大量的老兵装甲部队，\n应该充分利用。立刻发起反攻！\n"}
 {"n": 7935, "note": "苏军抵科罗斯坚/日托米尔而停，劳斯第4装甲集团军、巴尔克第48军赶来并反攻，游戏现译装甲军符合语境。 对照id_situation_s_kiev_zhitomir_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
 {"n": 7936, "note": "科尔松包围圈困军级兵力，空运不足、苏军围攻，增援赶到需立即解围且不抛下任何人。 对照id_dispatch_s_korsun_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。"}
 {"n": 7937, "note": "1944年1月下旬科尔松突出部六师遭围，空运补给曼施坦因解围；Pocket 应采用包围圈，联查7247科尔松包围圈。 对照id_situation_s_korsun_c_zitadelle_p_base（base/localization/eng/scenarios_zitadelle.yml）。", "text": "1944年1月下旬，德军\n在科尔松-切尔卡瑟地区出现一个暴露的突出部。\n苏联指挥官看到了机会，迅速将大约6个德国师围进了以科尔松镇\n为中心的包围圈。向被困部队供应补给的空运行动就此开始，\n曼施坦因也下令紧急展开解围进攻行动，解救被困部队……\n"}

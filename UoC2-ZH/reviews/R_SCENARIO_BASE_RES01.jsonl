@@ -16,7 +16,7 @@
 {"n": 7514, "note": "基辅两翼突出部50万人、苏军最高统帅部未认识到包围风险，德国陆军总司令部计划双翼装甲突破。 对照 id_scenario_situation_s_kiev_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。精简重复的装甲部队表述。", "text": "德军在基辅南部和北部取得进展后，一个巨大的突出部随之形成。有五十万俄国部队正据守在基辅和第聂伯河沿岸的防线，显然他们正面临着被包围的危险，但苏联武装部队最高统帅部似乎对此毫无察觉。德国陆军总司令部计划以大胆的双翼装甲突击完成合围。虽然这需要将进攻莫斯科的部队转移过来，但其奖励将是一整支苏联方面军的覆灭。"}
 {"n": 7515, "note": "卢加河进攻放缓，苏军反击、展宽战线、地形恶化及后勤问题迫装甲等待步兵补给，随后各方向进攻。 对照 id_scenario_situation_s_leningrad_app_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。", "text": "当北方集团军群靠近卢加河之时，其部队已再也无力维持自巴巴罗萨计划开始以来所保持的行动步伐。苏军的反击加上不断拉长的战线、恶化的地形和后勤问题意味着装甲部队不得不停下来等待补给和步兵跟上。等到这一切都就绪，他们就可以继续向四面八方推进了。"}
 {"n": 7516, "note": "1940罗马尼亚割地、1941夏成为重要轴心成员、7月2日慕尼黑行动，年份和方向准确。 对照 id_scenario_situation_s_munchen_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。"}
-{"n": 7517, "note": "乌曼失利后撤第聂伯，敖德萨被围、罗马尼亚担负攻港、苏军海运补给增援，完整。 对照 id_scenario_situation_s_odessa_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7517, "note": "depleted 描述战斗消耗后的兵力，单写疲劳会使人误解部队状态。", "text": "俄军在乌曼大败，狼狈不堪地撤退至第聂伯河，让重要的敖德萨黑海海军基地陷入了被包围状态。由于德军需要继续向东推进，猛攻黑海重要海军基地的任务就落到了已在比萨拉比亚苦战中损兵折将的罗马尼亚军身上。俄军用船运来了补给和援军，决定进行殊死抵抗。"}
 {"n": 7519, "note": "11月底补给脆弱、战线三倍，德国陆军总司令部误认为敌将崩溃，企图冬前至高加索油田却在罗斯托夫遇强烈抵抗。 对照 id_scenario_situation_s_rostov_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。", "text": "截至十一月底，南方集团军群已经取得了惊人的战果，但同时也将自己置于了一条极其脆弱的补给线的末端。此时战线相较于战役一开始时已拉伸至原来的三倍长度。德国陆军总司令部相信苏联已处于崩溃的边缘，于是下令在冬季来临前发动最后一次进攻，希望能够占据高加索的油田。然而兵力损耗严重的德国装甲部队却在罗斯托夫遭遇了顽强抵抗。"}
 {"n": 7520, "note": "列宁格勒非首要目标、机动师赴莫斯科主攻，步兵苦战完成包围。 对照 id_scenario_situation_s_schlusselburg_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7521, "note": "第11集团军围塞瓦斯托波尔、年底夺 fortress 目标，弹药有而兵力不足、苏军海运增援、严寒地形增加代价。 对照 id_scenario_situation_s_sevastopol_assault_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。", "text": "德国第11集团军包围了塞瓦斯托波尔，德国陆军总司令部已下令要在年底前攻下这座要塞。德军设法屯积了一批弹药，数量足以发动一次进攻，但许多团的兵力严重不足。与此同时，由于苏联海军不断送来补给和增援，俄军的兵力每天都在增长。地形、严寒以及苏军背水一战的阵势将会让每一次进攻都变得代价高昂。"}
@@ -31,7 +31,7 @@
 {"n": 7544, "note": "1939年9月1日4:44后一分钟开炮、舰名与韦斯特普拉特、波兰兵力火力劣势及部分动员准确。 对照 id_situation_s_danzig_corridor_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7547, "note": "敦刻尔克包围区法军精锐、比利时残部及英国远征军大部；装甲暂停数天后因空军失败重启。 对照 id_situation_s_dunkerque_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7549, "note": "克莱斯特五月行动与集中摩托化编组经验，古德里安深入法国、包围马奇诺迫投降。 对照 id_situation_s_fall_rot_east_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。"}
-{"n": 7551, "note": "马奇诺使德军进比利时的设想、英法支援代尔防线；盟军无自身进攻计划，对其他方向攻击脆弱。 对照 id_situation_s_feint_to_antwerp_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7551, "note": "vulnerable 指既有部署容易遭到意料之外的攻击，未断言盟军必定无法应对。", "text": "法国人修筑马其诺防线，认为这样就能迫使德军经比利时进攻。因此，英法两军计划将精锐部队投入“代尔防线”，支援沿线的比利时守军。盟军自己没有进攻计划，一旦德军从意料之外的方向进攻，这样的部署就会让盟军处于不利地位。"}
 {"n": 7554, "note": "假想巴黎战败后丘吉尔坚持布列塔尼要塞大陆立足点，大量英国远征军调入，德军正完成占领法国。 对照 id_situation_s_fortress_brittany_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。", "text": "在盟军从损失惨重的巴黎战场上撤回来的同时，丘吉尔坚持计划要将布列塔尼变成一座要塞，作为欧洲大陆上的一个立足点。大量英国远征军正被重新部署到该处，与此同时，德国装甲部队仍在向前推进，企图完成对法国的占领。"}
 {"n": 7558, "note": "最小北方集团军群须歼西北方面军并迅速渡道加瓦，苏军指挥得当但兵力稀疏预备少。 对照 id_situation_s_hgn_c_barbarossa_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7561, "note": "一月多萨尔防线稳定、二月中旬轴心增援及全天候跑道优势、盟军失主动权，美第2军南翼暴露。 对照 id_situation_s_kasserine_axis_c_kasserine_axis_p_base（base/localization/eng/scenarios.yml）。"}

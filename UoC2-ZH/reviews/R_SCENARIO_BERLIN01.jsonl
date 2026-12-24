@@ -20,7 +20,7 @@
 {"n": 7730, "note": "第3乌克兰机动部队抽赴匈牙利，保加利亚全军、罗第1部分和南斯拉夫游击队支援贝尔格莱德，罗列无误、保增援便宜。 对照id_dispatch_s_into_yugoslavia_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。", "text": "乌克兰第3方面军的大部分机动部队都被抽调到匈牙利去支援马利诺夫斯基的行动了。\n值得庆幸的是，作为补偿，保加利亚全军、罗马尼亚第1集团军的部分军队\n以及南斯拉夫游击队现在都可以支援我们朝贝尔格莱德推进。（注意：\n本场景中保加利亚援军的价格十分便宜。本次行动可多多依靠他们）\n"}
 {"n": 7731, "note": "第2/3/4乌克兰方面军西进，突破西尔米安防线，德军装甲增援造成年底反攻风险。 对照id_dispatch_s_budapest_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。"}
 {"n": 7732, "note": "德一整个装甲集团军至巴拉顿湖以北，承受数日内反攻，再驱离匈牙利、斯南并攻维也纳。 对照id_dispatch_s_balaton_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。"}
-{"n": 7733, "note": "从桑多梅日桥头堡向西解放克拉科夫/卡托维兹，强渡奥得河（7381），步兵负责布雷斯劳与俄斯特拉发。 对照id_dispatch_s_sandomierz_silesia_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。", "text": "从桑多梅日桥头堡突围出去，然后向西进军。解放克拉科夫和卡托维兹的工业区。\n德军很可能会在奥得河上构筑他们的下一道防线。渡过奥得河，\n粉碎在那里遇到的任何抵抗。西里西亚的布雷斯劳和捷克斯洛伐克的俄斯特拉发\n这两座城市可能会有重兵把守。把步兵留下来对付他们，推进的事交给你的坦克。\n"}
+{"n": 7733, "note": "heavily fortified 指工事坚固，不能据此断定驻军强度。保留步兵和坦克的不同任务。", "text": "从桑多梅日桥头堡突围出去，然后向西进军。解放克拉科夫和卡托维兹的工业区。\n德军很可能会在奥得河上构筑他们的下一道防线。渡过奥得河，\n粉碎在那里遇到的任何抵抗。西里西亚的布雷斯劳和捷克斯洛伐克的俄斯特拉发\n这两座城市很可能筑有坚固工事。留下步兵攻坚，推进的事交给你的坦克。\n"}
 {"n": 7734, "note": "攻入摩拉维亚，趁科涅夫部队抵波西米亚抢在美军前解放，尽量保护城市工业且多俘敌。 对照id_dispatch_s_prague_moravia_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。", "text": "捷克斯洛伐克目前仍然是德国国防军的重要生产中心，\n即使第三帝国已摇摇欲坠，这里的抵抗依然顽强。突入摩拉维亚，\n利用科涅夫的部队终于抵达波希米亚本土这一良机，抢在美国人之前解放波希米亚。\n尽量不要破坏捷克的城市及其工业基础设施，并且尽可能多地俘获敌军。\n"}
 {"n": 7735, "note": "1943末白俄罗斯未达目标、1944春失败后进行周密伪装让德预判乌克兰主攻，巴格拉季昂背景准确。 对照id_situation_s_bagration_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。"}
 {"n": 7736, "note": "维斯瓦-奥得后右翼拉长、波美拉尼亚牵制兵力且港口支援东普鲁士，处理该段前不宜攻柏林。 对照id_situation_s_east_pommern_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。"}
@@ -34,7 +34,7 @@
 {"n": 7744, "note": "6月下旬第1及2波罗的海沿岸方面军沿南侧白俄罗斯各方面军推进护翼，7月初延伸过长需休整。 对照id_situation_s_siauliai_madona_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。"}
 {"n": 7745, "note": "1945年1月初波兰和东普鲁士战线相对稳定数月，苏军解放波罗的海及巴尔干，维斯瓦桥头堡仍用于准备。 对照id_situation_s_vistula_oder_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。"}
 {"n": 7746, "note": "1/2月攻势、屈斯特林距柏林70公里、450公里突进及波美拉尼亚与波兹南布雷斯劳包围圈抵抗延迟最终突击。 对照id_situation_s_berlin_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。", "text": "1月和2月维斯瓦河进攻战的巨大成功让红军和波兰军打进了德国本土，\n在屈斯特林占领并守住了一座桥头堡，那里距柏林不过70公里之遥。\n然而，经过了450公里的迅猛推进，再加上在波美拉尼亚以及在波兹南\n和布雷斯劳的包围圈中遭遇了敌军猛烈的抵抗，最终的进攻不得不推迟。直到现在。\n"}
-{"n": 7747, "note": "1944北方集团军群完整及地形难攻，白俄罗斯6月底至8月解放、而波罗的海历四月阵地战，库尔兰包围圈牵制双方。 对照id_situation_s_kurland_pocket_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。", "text": "1944年的北方集团军群状态相对完好，同时还据守着险要的地形，\n这让红军在波罗的海沿岸地区遇到了比其他地方更多的麻烦。白俄罗斯的大部分地区在6月下旬\n到8月初就得到了解放，但同样的事情到了波罗的海沿岸地区却额外历经了四个月的进攻、\n反击和阵地战，最终导致双方的大量兵力都僵持在了库尔兰的包围圈。\n"}
+{"n": 7747, "note": "between late June and August 未指明八月初。four months 为当地作战历时，tied up 指牵制双方兵力。", "text": "1944年的北方集团军群状态相对完好，同时还据守着险要的地形，\n这让红军在波罗的海沿岸地区遇到了比其他地方更多的麻烦。白俄罗斯的大部分地区在6月下旬\n至8月间得到解放，而在波罗的海沿岸，红军为此经历了四个月的进攻、\n反击和阵地战，最终在库尔兰包围圈一带形成僵局，牵制了双方大量兵力。\n"}
 {"n": 7748, "note": "在波兰卢布林政治目标和东普鲁士军事目标间优先前者，至1945东普鲁士强化成军工补给筑垒枢纽。 对照id_situation_s_koenigsberg_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。"}
 {"n": 7749, "note": "1944年1月诺夫哥罗德与列宁格勒解围后推数百公里至爱沙尼亚拉脱维亚，德巩固线，巴格拉季昂南方扰敌。 对照id_situation_s_tallinn_cesis_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。"}
 {"n": 7750, "note": "1944年9月中旬爱沙尼亚大陆及拉脱维亚东部解放，德守里加进路，库尔兰攻势停止与两周停顿令苏有机会。 对照id_situation_s_riga_memel_c_berlin_p_base（base/localization/eng/scenarios_berlin.yml）。"}

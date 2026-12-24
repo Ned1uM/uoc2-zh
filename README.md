@@ -24,6 +24,8 @@
 
 现有 16,805 个英文对应分支已完成首轮复核，另有 36 个中文独有形式。[22 条暂译](UoC2-ZH/release/v1.5.2/后续版本待校对.csv)保留待考。先按[译名规则](UoC2-ZH/REVIEW_PLAN.md#部队名称与兵种)核实文本，再单独检查控件能否完整显示。反馈见[问题台账](FEEDBACK.md)，后续计划见[路线图](ROADMAP.md)。
 
+[发布后全量复查](UoC2-ZH/reports/recheck-152/README.md)记录了 114 条待合并修订和独立排版复测结果。以上下载仍为经过联装初验的 v1.5.2 与 D1 Alpha 6。
+
 ## 项目导航
 
 [项目状态与下一步](PROJECT_STATUS.json) · [复核及额度控制](UoC2-ZH/REVIEW_PLAN.md)

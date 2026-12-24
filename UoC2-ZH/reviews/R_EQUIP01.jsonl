@@ -52,8 +52,8 @@
 {"n": 2878, "note": "同实体 AB，与长/短名序号 2877, 2878 对应；本机实体定义 base/data/entity_types/specialists/rom_recon_dlc9_opt.yml。原文与现译均为 AB 车辆识别码，罗马尼亚侦察装甲实体定义相符，不猜具体扩写。 主代理已核实原回稿疑问。"}
 {"n": 2879, "note": "同实体 TACAM，与长/短名序号 2879, 2880 对应；本机实体定义 base/data/entity_types/specialists/rom_at_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“TACAM坦克歼击车”。"}
 {"n": 2880, "note": "同实体 TACAM，与长/短名序号 2879, 2880 对应；本机实体定义 base/data/entity_types/specialists/rom_at_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“TACAM坦克歼击车”。"}
-{"n": 2881, "note": "同实体 75mm Reşiţa，与长/短名序号 2881, 2882 对应；本机实体定义 base/data/entity_types/specialists/rom_s_towed_gun_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“75毫米Reşiţa反坦克炮”。"}
-{"n": 2882, "note": "同实体 75mm Reşiţa，与长/短名序号 2881, 2882 对应；本机实体定义 base/data/entity_types/specialists/rom_s_towed_gun_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“75毫米Reşiţa反坦克炮”。"}
+{"n": 2881, "note": "Reşiţa 的 ş、ţ 在游戏简中字体中显示为缺字。按同地名 2232 及罗马尼亚军史资料译作雷希察。与 2882 同步，保留 75 毫米及反坦克炮类别。", "text": "75毫米雷希察反坦克炮"}
+{"n": 2882, "note": "同 2881 和地图 2232。简中字体缺 ş、ţ，长短名同用雷希察，保留口径和装备类型，不补原文未写的年份。", "text": "75毫米雷希察反坦克炮"}
 {"n": 2883, "note": "同实体 TAs，与长/短名序号 2883, 2884 对应；本机实体定义 base/data/entity_types/specialists/rom_asg_dlc9.yml。原文与现译均为 TAs，罗马尼亚突击炮配属定义相符，保留装备代码。 主代理已核实原回稿疑问。"}
 {"n": 2884, "note": "同实体 TAs，与长/短名序号 2883, 2884 对应；本机实体定义 base/data/entity_types/specialists/rom_asg_dlc9.yml。原文与现译均为 TAs，罗马尼亚突击炮配属定义相符，保留装备代码。 主代理已核实原回稿疑问。"}
 {"n": 2885, "note": "同实体 47mm Schneider，与长/短名序号 2885, 2886 对应；本机实体定义 base/data/entity_types/specialists/rom_s_towed_at_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“施耐德47毫米反坦克炮”。"}

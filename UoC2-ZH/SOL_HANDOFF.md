@@ -17,6 +17,8 @@ python -B -X utf8 tools/project_status.py
 
 **v1.5.2 专项复核**　按[部队名称与兵种](REVIEW_PLAN.md#部队名称与兵种)完成[专项复核](reports/v1.5.2-unit-review.md)，相对 v1.5.1 的 512 条旧项修正已纳入正式版。旧项修正不重复计算进度。历史脚本 `adjudicate.py`、`check_units.py` 会重写旧裁决，勿用来再生成现有分片。
 
+**发布后复查**　[复查记录](reports/recheck-152/README.md)与[逐项对照](reports/recheck-152/changes.csv)覆盖 114 条待合并修正。运行 `python -B -X utf8 tools/check_revisions_152.py` 检查内存稿。`check_unit_review_152.py` 与 `build_candidate.py --verify` 继续核验旧版。24 个修订白字中有 16 个短名键需补排版规则，另 1 个全名待验。未授权新版本或实机操作。
+
 **排版工作范围**　获准改译时只对改动词条及相关显示位置做[长度检查](../MAINTENANCE.md#改译时的长度检查)。[全量文本长度排查](../ROADMAP.md#全量文本长度排查计划)及[长篇文本换行与排版优化](../ROADMAP.md#长篇文本换行与排版优化)列入 v1.6.0，尚未启动。未获开发授权前不开展全量扫描或新增检测工具。
 
 ## 技能调用

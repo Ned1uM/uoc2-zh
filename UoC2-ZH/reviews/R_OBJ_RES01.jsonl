@@ -326,7 +326,7 @@
 {"n": 6282, "note": "Praha：实际目标含义及德俄名称对应现译“布拉格”，保留；dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [212, 184]"}
 {"n": 6292, "note": "Priekule：实际目标含义及德俄名称对应现译“普列库莱”，保留；dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml turns: 1     type: take     uv: [252, 139]"}
 {"n": 6295, "text": "无产者工厂", "note": "Proletariy Factory：任务名称“Proletariy Factory”含工厂含义，结合俄文“Завод «Пролетарий»”核对；调整为“无产者工厂”；按实际目标译为“无产者工厂”；dlc8/data/campaigns/kursk.usc/scenarios/novorossiysk/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [39, 46]"}
-{"n": 6297, "note": "Proskurow：实际目标含义及德俄名称对应现译“普罗斯库洛夫”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/hgs/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [282, 190]"}
+{"n": 6297, "note": "hgs 目标与 proskurov_chernovtsi 均为 [282,190]。同一地名的两种拉丁文拼写按 2181、6296、6787 统一。", "text": "普罗斯库罗夫"}
 {"n": 6303, "note": "Pyatikhatki：实际目标含义及德俄名称对应现译“皮亚季哈特基”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/mishurin_rog/objectives.yml hold: -1     turns: 5     type: take_hold     uv: [24, 20]"}
 {"n": 6304, "text": "英国皇家空军阿米里亚机场", "note": "RAF El Amariya：地点“RAF El Amariya”与俄文“ВВС Эль-Амария”对应，核对地名音译或通行译名；调整为“英国皇家空军阿米里亚机场”；按实际目标译为“英国皇家空军阿米里亚机场”；dlc7/data/campaigns/fox.usc/scenarios/cairo/objectives.yml turns: 9     type: take     uv: [312, 326]"}
 {"n": 6310, "note": "Radomysl：实际目标含义及德俄名称对应现译“拉多梅什利”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/kiev_zhitomir/objectives.yml turns: 4     type: take     uv: [293, 180]"}
@@ -479,7 +479,7 @@
 {"n": 6772, "note": "Palanga：实际目标含义及德俄名称对应现译“帕兰加”，保留；dlc9/data/campaigns/berlin.usc/scenarios/riga_memel/objectives.yml hold: -1     turns: 3     type: take_hold     uv: [250, 142]"}
 {"n": 6774, "text": "佩尔沃迈斯克", "note": "Pervomaysk：地点“Pervomaysk”与俄文“Первомайск”对应，核对地名音译或通行译名；调整为“佩尔沃迈斯克”；按实际目标译为“佩尔沃迈斯克”；dlc9/data/campaigns/berlin.usc/scenarios/uman_odessa/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [305, 198]"}
 {"n": 6776, "note": "Pont-à-Mousson：实际目标含义及德俄名称对应现译“蓬塔穆松”，保留；dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_braun/objectives.yml turns: 2     type: take     uv: [164, 187]"}
-{"n": 6788, "note": "Proskurow：实际目标含义及德俄名称对应现译“普罗斯库洛夫”，保留；dlc2/data/campaigns/barbarossa.usc/scenarios/hgs/objectives.yml hold: -1     turns: 9     type: take_hold     uv: [282, 190]"}
+{"n": 6788, "note": "hgs 目标与 proskurov_chernovtsi 均为 [282,190]。同一地名的两种拉丁文拼写按 2181、6296、6787 统一。", "text": "普罗斯库罗夫"}
 {"n": 6802, "note": "Saur-Mogila：实际目标含义及德俄名称对应现译“索尔-莫吉拉”，保留；dlc8/data/campaigns/kursk.usc/scenarios/izyum_mius/objectives.yml hold: -1     turns: 2     type: take_hold     uv: [349, 191]"}
 {"n": 6807, "note": "Starokonstantinov：与6503统一旧康斯坦丁诺夫；dlc9/data/campaigns/berlin.usc/scenarios/proskurov_chernovtsi/objectives.yml turns: 1     type: take     uv: [282, 187]"}
 {"n": 6812, "note": "Threaten Kursk：实际目标含义及德俄名称对应现译“威胁库尔斯克”，保留；dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_north/objectives.yml hold: -1     turns: 6     type: take_hold     uv: [330, 166]"}

@@ -56,9 +56,11 @@
 - Supply Dump 用“补给点”，Oversupply 用“随行补给”，Emergency Supply 用“应急补给”。按英文手册第 46 页，移动时普通补给点会被放弃，随行补给可带走，撤退则两者都放弃。
 
 - 编辑器 AI 提示 Move Empty 用“移入驻守”，Beam 用“调集远处闲兵”。依据同名提示 9313、9317。General 在司令部编辑器中用“将领”，见 10210、10211。
-- Take、Hold、Keep Alive 分别为占领、守住、存活。Before Turn 指该回合之前，by Turn 指最迟在该回合。Until Turn 不擅加该回合结束。
+- Take、Hold、Keep Alive 分别为占领、守住、存活。一般文句按语境区别 before、by 和 until。目标说明要与游戏实际判定核对。`unit_kill` 的 9893 虽写 Before Turn，仍允许在指定回合完成，译作“最迟第 {} 回合消灭单位”。`loss_max_step`、`loss_max_spec`、`destroy_max` 达到阈值即失败，译作“少于”。详见[目标条件](reports/recheck-152/runtime.md)。
 
 - 教程目标 Move to Contact、Outmaneuver、New Hub、Capture Last 分别用“前进接敌”“机动制胜”“新枢纽”“最后夺取”。注意 Capture_Last 和 Capture_last 是不同关卡引用的两个键。
+- 专名保留辨识信息。原文含附标拉丁字母时，先核对对应控件的简中字体。确有缺字时优先用有依据的中文名称，必须保留外文的暗号可用无附标转写，复核记录保留原拼。见[三个实例](reports/recheck-152/runtime.md#简中字体缺字)。
+- Persistent 卡牌用“可复用”，强调下次战役会议可再用。卡牌回收条件另查，不能由此推断本次可以重复使用。
 - Recoup Bin 用“回收栏”。Movement 与 Movement Points 在并列图标里用“移动”和“移动力”。地图位置用“格”，六角网格的显示开关用“六角网格”。
 
 ## 部队面板实例

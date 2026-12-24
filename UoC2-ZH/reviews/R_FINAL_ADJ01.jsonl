@@ -17,7 +17,7 @@
 {"n": 15405, "text": "“赫尔曼·戈林”伞兵装甲掷弹兵师（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_pzgr_dlc9；俄文 Fjg-PzGrD ‘Hermann Göring’ (Tle)。 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 15465, "text": "波兰总督府部队（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_sich_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 16413, "text": "党卫军第31志愿掷弹兵师（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；源资源 base/localization/eng/units.yml。 表示部分兵力的白字尾注统一写“（一部）”。"}
-{"n": 14706, "text": "匈牙利第8骑兵团（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 hun_inf2_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。"}
+{"n": 14706, "text": "匈牙利第8野战补充步兵师（一部）", "note": "布达佩斯 1944-10-29，1179 与 1054 同为 hun_inf2_dlc9。按 14705 的 8. Tábori H 保留师名，Tle 为一部。参见复查总表所列匈方战史。"}
 {"n": 15245, "text": "罗马尼亚第9骑兵师（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 rom_cav_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 11569, "text": "匈牙利第1骑兵师（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 hun_mot_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 12129, "text": "第258战斗群（一部）", "note": "Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_inf_dlc8。 表示部分兵力的白字尾注统一写“（一部）”。"}
@@ -31,8 +31,8 @@
 {"n": 11083, "text": "第162突厥斯坦步兵师", "note": "Turk指突厥斯坦的同番号162，两个德步兵资源统一已存在译名；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_inf_42。"}
 {"n": 11092, "text": "第164轻型非洲师", "note": "同番号且短名LAD对应相邻L. Afr. Div.轻型非洲师；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 ger_mot_dlc6。"}
 {"n": 11093, "text": "第164轻型非洲师", "note": "同番号且短名LAD对应相邻L. Afr. Div.轻型非洲师；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_pzgr_42。"}
-{"n": 11097, "text": "第166近卫步枪团", "note": "俄文ГСП及GRR均明确近卫步枪团，编号完整；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 sov_ginf_dlc8；俄文 166. ГСП。"}
-{"n": 11258, "text": "第183近卫步枪团", "note": "俄文ГСП及GRR均明确近卫步枪团，编号完整；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 sov_inf2_dlc9；俄文 183. ГСП。"}
+{"n": 11097, "text": "近卫第166步兵团", "note": "166. GRR 在 taman 为苏军近卫步兵团，同 11098 的全写统一称号位置和 Rifle 译法。"}
+{"n": 11258, "text": "近卫第183步兵团", "note": "183. GRR 在 banat_crisis 为苏军。按 11090、11098 的 Guards Rifle Reg. 统一称号位置和兵种。"}
 {"n": 11147, "text": "第16机械化军（一部）", "note": "俄文МК对应机械化军，elements部分兵力，修正层级；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_tank_41；俄文 16-й МК (подразделения)。 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 11164, "text": "第16步兵军残部", "note": "俄文СК及英文RC一致指步兵军，remnants残部；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_inf_41；俄文 Остатки 16-го СК。"}
 {"n": 11170, "text": "党卫军第16“党卫军全国领袖”装甲掷弹兵师", "note": "v1.5.2 1944-02-15至1945-03-12，蓝字3971。RF-SS 指职衔 Reichsführer SS，联查11171，区别同名突击旅。见专项表 11170。"}
@@ -69,7 +69,7 @@
 {"n": 11443, "text": "达拉谟轻步兵团第1营", "note": "Btl为营，Durham Light inf.团名，英国步兵模型；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 uk_inf_dlc7。"}
 {"n": 11464, "text": "第1殖民地步兵师", "note": "DIC为殖民地步兵师，殖民地步兵模型；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 fr_col_40。"}
 {"n": 11482, "text": "第1伞兵猎兵师", "note": "FJg空降猎兵缩写，游戏德伞兵模型，与伞兵师术语一致；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_fsjg_dlc9。"}
-{"n": 11508, "text": "第1近卫筑垒地域", "note": "俄文ГУР与筑垒地域UR同类，16585已审；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 sov_ginf_dlc8；俄文 1. ГУР。"}
+{"n": 11508, "text": "近卫第1筑垒地域", "note": "GUR 与 Guards Fortified Reg. 对照 11507，国别和筑垒地域见既有德俄对读，统一苏军近卫称号在番号前。"}
 {"n": 11514, "text": "第1山地师", "note": "Geb/Gebirgs.为山地部队，源未明写师旅的简码按同类山地师表示；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_geb_dlc8。"}
 {"n": 13193, "text": "第3山地师", "note": "Geb/Gebirgs.为山地部队，源未明写师旅的简码按同类山地师表示；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_geb_dlc8。"}
 {"n": 13194, "text": "第3山地师（主力）", "note": "Geb/Gebirgs.为山地部队，源未明写师旅的简码按同类山地师表示；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_geb_dlc8。"}
@@ -79,10 +79,10 @@
 {"n": 11519, "text": "第1边防部队", "note": "瑞士步兵模型，Grenz指边防，不猜级别；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 sws_inf_40。"}
 {"n": 11520, "text": "罗马尼亚第1山地集群", "note": "罗马尼亚山地模型，Grup Munte为山地集群；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 rom_mtn_41。"}
 {"n": 12494, "text": "罗马尼亚第2山地集群", "note": "罗马尼亚山地模型，Grup Munte为山地集群；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 rom_mtn_41。"}
-{"n": 11537, "text": "第1近卫坦克旅", "note": "俄文近卫坦克旅及第1/6/8番号，与Guards Tank Bde对应；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 sov_gtank_dlc9；俄文 1-я ГТБр。"}
-{"n": 11538, "text": "第1近卫坦克旅", "note": "俄文近卫坦克旅及第1/6/8番号，与Guards Tank Bde对应；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_tank_41；俄文 1-я ГТБр。"}
-{"n": 14216, "text": "第6近卫坦克旅", "note": "俄文近卫坦克旅及第1/6/8番号，与Guards Tank Bde对应；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 sov_gtank_dlc4；俄文 6-я ГТБ。"}
-{"n": 14672, "text": "第8近卫坦克旅", "note": "俄文近卫坦克旅及第1/6/8番号，与Guards Tank Bde对应；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 sov_gtank_dlc4；俄文 8-я ГТБ。"}
+{"n": 11537, "text": "近卫第1坦克旅", "note": "Guards Tank Bde 与带句点写法均属苏军，按 13944 近卫、番号、坦克旅排序。"}
+{"n": 11538, "text": "近卫第1坦克旅", "note": "Guards Tank Bde 与带句点写法均属苏军，按 13944 近卫、番号、坦克旅排序。"}
+{"n": 14216, "text": "近卫第6坦克旅", "note": "6. Guards TB 为苏军 sov_gtank_dlc4，按 13944 近卫称号在前，保留第6旅。"}
+{"n": 14672, "text": "近卫第8坦克旅", "note": "8. Guards TB 为苏军 sov_gtank_dlc4，按 13944 近卫称号在前，保留第8旅。"}
 {"n": 11540, "text": "保加利亚第1近卫师", "note": "Gvardejska Divizija为近卫师，实际bul模型证实国别非拉脱维亚；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 bul_s_inf_dlc9。"}
 {"n": 11556, "text": "匈牙利第1骑兵旅", "note": "Kav. Bde.骑兵旅，匈牙利骑兵模型，消除科夫误译；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 hun_cav_39。"}
 {"n": 12513, "text": "匈牙利第2骑兵旅", "note": "Kav. Bde.骑兵旅，匈牙利骑兵模型，消除科夫误译；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 hun_cav_39。"}
@@ -150,8 +150,8 @@
 {"n": 12579, "text": "女王直属皇家西肯特团第2营", "note": "2/RWKR和Queen’s own字样，完整团名及营级；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 uk_inf_dlc8；俄文 2/RWKR «Queen's own»。"}
 {"n": 12594, "text": "第2柴郡部队", "note": "源Chesire游戏英军步兵模型，仅编号和名称，避免误推军级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 uk_inf_dlc7。"}
 {"n": 12648, "text": "第30乌拉尔志愿军", "note": "俄文корпус为军，乌拉尔坦克模型，与原译层级一致；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 sov_ural_tank_dlc8；俄文 30-й Уральский добровольческий корпус。"}
-{"n": 12869, "text": "第34摩托化步枪旅", "note": "俄文мотострелковая бргд.明确摩托化步枪旅；实际资源 dlc3/data/campaigns/moscow.usc/units.yml，模型 sov_wmrd_dlc3；俄文 34-я мотострелковая бргд.。"}
-{"n": 13864, "text": "第57摩托化步枪旅", "note": "俄文мотострелковая бргд.明确摩托化步枪旅；实际资源 dlc3/data/campaigns/moscow.usc/units.yml，模型 sov_wmrd_dlc3；俄文 57-я мотострелковая бргд.。"}
+{"n": 12869, "text": "第34摩托化步兵旅", "note": "MR Bde. 的两支苏军单位均用 sov_wmrd_dlc3。与 10990、11576、14126 的 MR Bde 统一译法。"}
+{"n": 13864, "text": "第57摩托化步兵旅", "note": "MR Bde. 的两支苏军单位均用 sov_wmrd_dlc3。与 10990、11576、14126 的 MR Bde 统一译法。"}
 {"n": 13197, "text": "第3意大利山地集群", "note": "Grp.Alpini为意大利山地兵集群，游戏alp模型；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 ita_alp_39。"}
 {"n": 13208, "text": "第3轻骑兵团", "note": "英军装甲模型，Hussars为轻骑兵团传统名称，非军；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 uk_arm_early_dlc6。"}
 {"n": 13217, "text": "德国第3骑兵旅", "note": "Kav. Br.德国骑兵旅的番号，修正德因错字；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 ger_cav_dlc9。"}
@@ -167,12 +167,12 @@
 {"n": 13683, "text": "第50“帝国”旅", "note": "Brg.为旅，意大利装甲模型证实实际单位，移除军级误译；实际资源 base/data/campaigns/france.usc/units.yml，模型 ita_arm_42；俄文 50. Brg. «Imperiale»。"}
 {"n": 13794, "text": "第553、275步兵师（残部）", "note": "俄文残部与两个番号明确，中文标点规范；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_inf_42；俄文 553, 275 ID (остатки)。"}
 {"n": 13924, "text": "第5山地师", "note": "GD与ger_geb山地模型、德语Gebirgsdivision对应，非近卫师；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 ger_geb_dlc8。"}
-{"n": 13928, "text": "第5近卫摩托化步兵旅", "note": "GMRB同MRB摩托化步兵旅前缀G由近卫机械化模型支持；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 sov_gmech_dlc9。"}
+{"n": 13928, "text": "近卫第5摩托化步兵旅", "note": "5. GMRB 在 wacht_am_donau 使用 sov_gwmech_dlc9，按苏军称号在前的体例，只移动近卫两字。"}
 {"n": 13980, "text": "党卫军第5“维京”装甲师", "note": "v1.5.2 1945-03-12，蓝字3970。1945年 W 为 Wiking，同13981。见专项表 13980。"}
 {"n": 13996, "text": "第5山地步兵半旅", "note": "DBIM山地步兵半旅，与自由法国山地模型相符；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ff_mtn_dlc10。"}
 {"n": 14002, "text": "绿霍华德团第5营", "note": "v1.5.2 1942-01-06，蓝字4007。团史馆记载1942年为第5营，Green Howards 是上级团名。见专项表 14002。"}
 {"n": 14004, "text": "第600步兵师（俄籍）", "note": "russ.指人员国别，德方模型，避免把德军编制误标苏军；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ss_leg_dlc9。"}
-{"n": 14167, "text": "第6近卫步兵军", "note": "俄文ГСК与GRC为近卫步兵军，统一军级；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 sov_ginf_dlc8；俄文 6. ГСК。"}
+{"n": 14167, "text": "近卫第6步兵军", "note": "6.GRC 与 14197 的 6. GRC 同义。按 10486 和术语表的苏军近卫步兵军格式。"}
 {"n": 14227, "text": "法国外籍军团第6部队", "note": "源Leg. Etrangere外籍军团，仅编号未给团营层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_inf_dlc7。"}
 {"n": 14263, "text": "第6、7非洲猎骑兵部队", "note": "Chasseurs d’Afrique为非洲猎骑兵，维希骑兵模型，编号完整；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_cav_dlc7。"}
 {"n": 14420, "text": "第7“F. 巴蒂斯蒂”黑衫军部队", "note": "CC.NN.为黑衫军，Battisti是姓名而非宗教名称，保留F.和番号；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ita_ccnn_dlc7；俄文 7ª CC.NN. «F. Battisti»。"}

@@ -19,7 +19,12 @@ TITLE_VARIANTS = {
 def run(version):
     folder = W / 'release' / version
     manifest = read(folder / 'manifest.json')
-    candidate = parse(archive_yaml(folder / manifest['archive']), version)
+    return check_data(archive_yaml(folder / manifest['archive']), version)
+
+
+def check_data(data, version):
+    """Check the supplied bytes, including an in-memory review preview."""
+    candidate = parse(data, version)
     source = scan()
     require(set(candidate) == set(source['chi']), '候选和官方中文键集不同')
     english = source['eng']

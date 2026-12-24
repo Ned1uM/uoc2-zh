@@ -16,7 +16,7 @@
 {"n": 7134, "note": "战事/进军/训练标题 Apennine Blitz 对应“亚平宁闪电战”；关联实际关卡 dlc8/data/campaigns/zitadelle.usc/scenarios/apennine_blitz/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7136, "note": "行动代号 Avalanche 对应“雪崩”；关联实际关卡 base/data/campaigns/west.usc/scenarios/avalanche/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7137, "note": "行动代号 Bagration 对应“巴格拉季昂行动”；关联实际关卡 dlc9/data/campaigns/berlin.usc/scenarios/bagration/main.yml。 保留标题的原有指向、行动代号或序号。"}
-{"n": 7138, "note": "战事/进军/训练标题 Baku Coup 对应“巴库政变”；关联实际关卡 dlc4/data/campaigns/stalingrad.usc/scenarios/baku_coup/main.yml。 保留标题的原有指向、行动代号或序号。"}
+{"n": 7138, "note": "Baku Coup 在 7916–7917 指伞兵奇袭并夺取油田，9027 也讨论占领巴库。关名与胜利条件一并修订。", "text": "奇袭巴库"}
 {"n": 7139, "note": "地理或地点标题 Balaton 对应“巴拉顿湖战役”；关联实际关卡 dlc9/data/campaigns/berlin.usc/scenarios/balaton/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7140, "note": "战事/进军/训练标题 Bánát Crisis 对应“巴纳特危机”；关联实际关卡 dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7141, "note": "战事/进军/训练标题 Barvenkovo Offensive 对应“巴尔文科沃进攻战”；关联实际关卡 dlc3/data/campaigns/moscow.usc/scenarios/barvenkovo_offensive/main.yml。 保留标题的原有指向、行动代号或序号。"}

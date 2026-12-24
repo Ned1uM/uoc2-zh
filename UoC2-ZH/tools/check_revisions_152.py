@@ -1,0 +1,139 @@
+"""Read-only regression of the post-v1.5.2 corrections before a release is planned."""
+import argparse
+import csv
+from pathlib import Path
+import re
+
+from build_candidate import archive_yaml, digest
+from candidate_checks import regression
+from check_scenario_refs import check_data
+from check_terms import scan as terms
+from merge import controls, parts
+from preflight import check, render, yaml
+from prepare import W, read, sha
+from project_status import require
+from review_cycle import edit_digest, snapshot
+
+
+def table(path):
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        return list(csv.DictReader(stream))
+
+
+def partial_names(rows):
+    """Only a tail denotes partial strength. Do not rewrite 'Lead elms.' or 'Italian Elements'."""
+    marks = re.compile(r"\b(?:tle|elements|elms|parts)\b", re.I)
+    hits = {n for n, row in rows.items() if row["module"] == "units" and marks.search(row["en"])}
+    exceptions = {15815: "意大利部队的一部", 16005: "第101空降师先头部队"}
+    require(len(hits) == 195 and exceptions.keys() <= hits, "部分兵力样本发生变化")
+    for n in hits:
+        text = rows[n]["text"]
+        valid = text == exceptions[n] if n in exceptions else text.endswith("（一部）")
+        require(valid, f"部分兵力或先头部队误译 {n}")
+
+
+def check_fonts(research_root, prior, texts):
+    """Use the existing D1 SDL_ttf bindings without loading the game or mounting a mod."""
+    import ctypes as ct
+    import sys
+
+    stage = research_root.resolve() / "UoC2-ZH/reports/dynamic-font-feasibility/stage2"
+    require((stage / "d1_context.py").is_file(), "请提供 D1 研究工作树根目录")
+    sys.path.insert(0, str(stage))
+    import d1_context as ctx
+
+    fonts = sorted(ctx.p.FONT_DIR.glob("*CJKsc-*.otf"))
+    require(len(fonts) == 6, "简中字体清单变化")
+    sdl, ttf = ctx.bind_game(ctx.p.GAME)
+    draw = ctx.renderer(sdl, ttf)
+    glyph = ctx.bind(ttf, "TTF_GlyphIsProvided32", ct.c_int, ct.c_void_p, ct.c_uint32)
+    original = set("".join(row["text"] for row in prior.values())) - set("\r\n\t")
+    revised = set("".join(texts.values())) - set("\r\n\t")
+    require(ttf.TTF_Init() == 0, "SDL_ttf 初始化失败")
+    try:
+        for font in fonts:
+            blob = font.read_bytes()
+            with ctx.font_handle(sdl, ttf, blob, 22) as face:
+                missing = {c for c in original | revised if not glyph(face, ord(c))}
+                require(missing & original == set("şţč"), f"发布版缺字对照变化 {font.name}")
+                require(not missing & revised, f"复查稿仍缺字 {font.name} {sorted(missing & revised)}")
+            for n, line, sizes in [(2881, 0, (16, 24)), (2882, 0, (14, 21)), (9129, 1, (14, 21))]:
+                old = prior[n]["text"].splitlines()[line]
+                control = "".join("\U0010ffff" if c in missing else c for c in old)
+                new = texts[n].splitlines()[line]
+                require(old != control, f"缺字样本变化 {n}")
+                for size in sizes:
+                    with ctx.font_handle(sdl, ttf, blob, size) as face:
+                        old_pixels = ctx.measured(ttf, draw, face, old)
+                        require(old_pixels == ctx.measured(ttf, draw, face, control), f"缺字未复现 {n}")
+                        require(old_pixels != ctx.measured(ttf, draw, face, new), f"改译未生效 {n}")
+    finally:
+        ttf.TTF_Quit()
+    print("简中字体", len(fonts), "发布版字符", len(original), "复查稿字符", len(revised), "修订后缺字 0")
+
+
+def run(d1=None):
+    if not __debug__:
+        raise RuntimeError("预检需要启用断言")
+    folder = W / "release/v1.5.2"
+    manifest = read(folder / "manifest.json")
+    require(sha(W / "translation_status.json") == manifest["status_sha256"], "须以 v1.5.2 为合并快照")
+    require(sha(folder / manifest["archive"]) == manifest["zip_sha256"], "稳定版归档变化")
+    original, buf, expected, _ = render()
+    require(buf == archive_yaml(folder / manifest["archive"]), "词典与稳定版不一致")
+    rows, merged, added = snapshot()
+    prior = {row["n"]: row for row in original}
+    require(len(prior) == 16841 and merged == 16805 and not added and rows.keys() == prior.keys(),
+            "范围变化")
+    texts = {n: r["text"] for n, r in rows.items()}
+    changed = {n for n in prior if texts[n] != prior[n]["text"]}
+    pending = {n for n in rows if rows[n]["review"].startswith("待合并复核 ")}
+    records = table(W / "reports/recheck-152/changes.csv")
+    require(len(records) == 114 and [int(i["序号"]) for i in records] == sorted(changed) and pending == changed,
+            "复查表、待合并分片和实际改译不一致")
+    protected = {n for n in prior if prior[n]["batch"] == "A00" or prior[n]["en"] is None}
+    held = {int(row["序号"]) for row in table(folder / "后续版本待校对.csv")}
+    require(len(held) == 22 and changed.isdisjoint(protected | held), "涉及受保护样本或暂译")
+    words = yaml.load(buf, Loader=yaml.CSafeLoader)
+    for item in records:
+        n = int(item["序号"])
+        old, new = prior[n], rows[n]
+        key, text = new["k"], texts[n]
+        require("/" not in key and words[key] == old["text"], f"改译须为已有的单值键 {n}")
+        require((key, old["en"], old["text"], text, new["review_note"]) ==
+                tuple(item[col].replace("↵", "\n") for col in ("键路径", "英文原文", "v1.5.2", "复查译文", "复核依据")),
+                f"复查表与词条不符 {n}")
+        for signature in (parts, controls, lambda s: re.findall(r"\d+|NUM", s)):
+            require(signature(old["text"]) == signature(text), f"改译的控制符、参数或数字变化 {n}")
+        words[key] = text
+        expected[key,] = (text, expected[key,][1])
+    data = yaml.dump(words, Dumper=yaml.CSafeDumper, encoding="utf-8", allow_unicode=True,
+                     sort_keys=False, default_style='"', width=100000)
+    decoded = check(data, expected)
+    require(len(decoded) == len(prior) and terms(rows.values()) == terms(original), "术语或条目数回归")
+    regression({n: item["text"] for n, item in prior.items()})
+    regression(texts, revised_objectives=True)
+    partial_names(rows)
+    require(texts[2881] == texts[2882] == "75毫米雷希察反坦克炮" and
+            texts[263] == "开始疏散！" and texts[263] in texts[9129] and
+            "Zacnete s vystehovanim!" in texts[9129], "炮名或里程碑暗号回归")
+    if d1:
+        check_fonts(d1, prior, texts)
+    require(texts[7138] == "奇袭巴库" and texts[7138] in texts[9026], "巴库关名与胜利条件不同")
+    require(texts[14706] == texts[14705] + "（一部）" and texts[12348] == texts[12347] + "（一部）",
+            "同单位主体或编成尾注回归")
+    require(texts[4456] == texts[4663] == "叙利亚特遣军" and texts[6296] == texts[6297] ==
+            texts[6787] == texts[6788], "长短名或同地异拼回归")
+    before = check_data(buf, "v1.5.2")
+    after = check_data(data, "v1.5.2")
+    require(before == after, "目标引用或同名组发生变化")
+    print("已发布快照与复查稿分别校验通过。分支", len(decoded), "旧项修正", len(changed),
+          "白字", sum(rows[n]["module"] == "units" for n in changed), "原版缺键", len(after["source_missing"]))
+    print("改译指纹", edit_digest((n, prior[n]["text"], texts[n]) for n in changed))
+    print("内存 YAML", digest(data))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--d1", type=Path, help="传入 D1 工作树根目录，另验六款游戏简中字体")
+    run(parser.parse_args().d1)

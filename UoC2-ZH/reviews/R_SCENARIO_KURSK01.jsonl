@@ -4,7 +4,7 @@
 {"n": 7828, "note": "中央方面军坦克走奥廖尔东平原、西方步兵通过森林绕过博尔霍夫，德有机动预备，必要时布良斯克方面军从东攻奥廖尔。 对照id_dispatch_s_kutuzov_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
 {"n": 7829, "note": "北翼攻势相对弱且谨慎，中央布良斯克西方方面军协同进攻，第30乌拉尔志愿军正到达、经验浅装备良。 对照id_situation_s_kutuzov_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
 {"n": 7830, "note": "米乌斯小突破后快速包围塔甘罗格地区敌军，海军登陆巩固包围圈，对斯大林诺及更远目标授权自行判断。 对照id_dispatch_s_donbass43_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。", "text": "我们不确定这片战区的德国预备队实力如何，\n考虑到自身部队规模较小，只能把目标限制在顿巴斯。\n你需要突破米乌斯河战线的一片狭窄分区，\n迅速包围塔甘罗格一带的敌军。海军登陆可以帮你巩固包围圈。\n根据形势自行决定是否进一步攻下斯大林诺或塔甘罗格以外的目标。\n"}
-{"n": 7831, "note": "7月下旬进攻仓促且敌获悉、绍尔-莫吉拉战果和德军损失、南方面军局部被围撤至米乌斯，两周休整后再攻。 对照id_situation_s_donbass43_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
+{"n": 7831, "note": "rest, repairs, and replenishment 三项并列，补回装备修理，保留两周。", "text": "7月下旬的米乌斯河进攻行动由于稍显仓促，加上被敌人察觉，\n战果好坏参半。尽管苏军在绍尔-莫吉拉一带取得了一些战果，\n让德军机械化部队遭受了严重损失，\n但形势依然危险。由于南方面军的部分部队被包围，\n上级下令撤回米乌斯河一线。经过两周的休整、装备维修和补充，\n前线形势有所转变，现在应当再次进攻顿巴斯。\n"}
 {"n": 7833, "note": "8月中旬以来南方面军迅速解放顿巴斯，托尔布欣坦克和骑兵机械化集群破敌河防，已较初始位置推进350公里。 对照id_situation_s_melitopol_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。", "text": "自8月中旬以来，南方面军\n在解放顿巴斯的进攻中意外迅速地取得了一系列胜利。\n托尔布欣的坦克和骑兵机械化集群粉碎了撤退德军依托\n该地区河流立足的每次尝试。但他们\n已从出发阵地向前推进350公里，下一次尝试或许会更加困难。\n"}
 {"n": 7835, "note": "虽从勒热夫/维亚济马撤退，斯摩棱斯克突出部仍威胁莫斯科，7和8月夺回战略主动权，两年血战后可望突破。 对照id_situation_s_early_smolensk_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
 {"n": 7837, "note": "西方方面军实力相对不足，叶尔尼亚、斯帕斯-杰缅斯克战果未扩展，罗斯拉夫仍被占，可能暂停及卡里宁支援。 对照id_situation_s_smolensk1943_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
@@ -14,7 +14,7 @@
 {"n": 7841, "note": "德守塔曼半岛逾半年、筑防威胁红军、多次进攻未果，9月发现最重要城市防御疏忽。 对照id_situation_s_novorossiysk_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
 {"n": 7842, "note": "掌握新罗西斯克沿海至阿纳帕，德军后撤时牵制全线并尽量切断克里米亚退路，海军登陆支援。 对照id_dispatch_s_taman_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
 {"n": 7843, "note": "新罗西斯克解放出乎德预料、顿巴斯崩溃令塔曼无谓，北高加索方面军须抢主动不放敌撤离。 对照id_situation_s_taman_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
-{"n": 7844, "note": "沃罗涅日方面军在 Tomarovka（目标6584托马罗夫卡）突破，博戈杜霍夫断铁路，草原方面军渡顿涅茨协助。 对照id_dispatch_s_rumyantsev_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。", "text": "德军已有序完成撤退并掘壕固守，但沃罗涅日方面军应\n该有足够的机动部队在托马罗夫卡实现突破，\n深入足够远的地方封锁博戈杜霍夫切断向哈尔科夫输送补给的关键铁路。\n草原方面军将发挥支援作用，渡过顿涅茨河，\n并在必要时拿下别尔哥罗德和哈尔科夫。\n"}
+{"n": 7844, "note": "block 的宾语为通往哈尔科夫的补给铁路，博戈杜霍夫是截断地点。消除封锁城市的误读。", "text": "德军已有序撤退并掘壕固守，但沃罗涅日方面军\n应有足够的机动部队在托马罗夫卡突破，继续向纵深推进，\n在博戈杜霍夫切断向哈尔科夫输送补给的关键铁路。\n草原方面军将发挥支援作用，渡过顿涅茨河，\n并在必要时拿下别尔哥罗德和哈尔科夫。\n"}
 {"n": 7845, "note": "德军南翼精锐耗损及机动预备分散，沃罗涅日与草原方面军预备齐全，正是准备攻势的时机。 对照id_situation_s_rumyantsev_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
 {"n": 7847, "note": "红军粉碎奥廖尔、哈尔科夫、斯大林诺，德军退第聂伯右岸，在乌克兰左岸展开纵横数百公里竞速。 对照id_situation_s_dnieper_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。", "text": "红军的进攻势头不断增强，粉碎了敌军在奥廖尔、\n哈尔科夫以及斯大林诺的防线。与此同时，\n德军决定撤退到第聂伯河右岸更可能守住的一条防线。\n这意味着一场纵横数百公里的速度竞赛即将在乌克兰左岸上演。\n"}
 {"n": 7849, "note": "中央方面军在库图佐夫未切断奥廖尔，向第聂伯推进补救，敌地形优势但兵力稀薄，语义正确。 对照id_situation_s_chernigov_pripyat_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
@@ -22,4 +22,4 @@
 {"n": 7851, "note": "10月中央方面军北调更名白俄罗斯方面军，戈梅利两河汇合且敌筑防，试探无效需新办法。 对照id_situation_s_gomel_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
 {"n": 7852, "note": "柳季日桥头堡越基辅北进，敌坚守不应停顿，向法斯托夫日托米尔，次要攻科罗斯坚别拉亚采尔科维及布克林河湾。 对照id_dispatch_s_kiev_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。", "text": "我们的坦克部队和机械化部队已移动到柳季日桥头堡，\n准备从北面越过基辅发起进攻。即便敌人在城市内负隅顽抗，也不要停下，\n沿着你能找到的任何可通行的道路向法斯托夫和日托米尔推进。\n我们建议对科罗斯坚和别拉亚采尔科维发动次要攻击，\n情况允许的话，进攻可以从布克林河湾方向发起。\n"}
 {"n": 7853, "note": "9月下旬左岸与两个右岸桥头堡已控制，布克林河湾（5554）地形不利坦克，统帅部命令修改方案。 对照id_situation_s_kiev_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。", "text": "沃罗涅日方面军（现乌克兰第1方面军）尽管自9月下旬\n就一直占据第聂伯河的左岸以及两个右岸的桥头堡，\n但一直束手束脚、进展甚微。究其原因，基辅\n以南布克林河湾桥头堡的地形实在不适合坦克作战，情况已糟糕到\n需要苏军最高统帅部直接下令修改方面军作战计划的地步。命令就是命令。\n"}
-{"n": 7855, "note": "科涅夫草原方面军（乌克兰第2）最成功渡河，克里沃罗格后勤枢纽，泥泞和敌增援及持续作战构成风险。 对照id_situation_s_krivoy_rog_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
+{"n": 7855, "note": "has had the most success 包含与其他部队比较的最高级。保留此处明写的乌克兰第2方面军。", "text": "科涅夫将军指挥的草原方面军（现乌克兰第2方面军）\n在第聂伯河渡河作战中战果最大，看来正可向右岸乌克兰纵深进攻，\n一举拿下克里沃罗格这个关键的后勤枢纽。不过，\n数月的战斗和数百公里的行军正在对他们产生影响，\n泥泞的道路和不断获得增援的德军有\n可能会将这个不牢靠的局面变为一场灾难。"}

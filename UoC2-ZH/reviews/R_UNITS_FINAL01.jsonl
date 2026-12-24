@@ -22,7 +22,7 @@
 {"n": 15314, "note": "FGB：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“元首掷弹兵旅”；base/data/campaigns/france.usc/units.yml（ger_pzgr_42）；俄文 FGB"}
 {"n": 15320, "note": "FJ-Brigade \"Ramcke\"：旅级称号与序号、国别和单位资源一致；现采用““拉姆克”空降猎兵旅”；dlc7/data/campaigns/fox.usc/units.yml（ger_fsjg_dlc7）；俄文 FJ-Brigade «Ramcke»"}
 {"n": 15366, "note": "Fallschirmjäger Rgt.：团级名称与序号及单位资源对应；现采用“空降猎兵团”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_fsjg_40）；俄文 Fallschirmjäger Rgt."}
-{"n": 16800, "note": "Fallschirmjäger-Regiment 'Barenthin'：团级名称与序号及单位资源对应；现采用“巴瑞信空降猎兵团”；base/data/campaigns/france.usc/units.yml（ger_fsjg_42）；同组FjR 'Barenthin'=巴瑞信空降猎兵团；俄文 Fallschirmjäger-Regiment «Barenthin»"}
+{"n": 16800, "note": "Barenthin 同姓，15397 与 16800 同指 tutorial_95 的 20 号单位，15330 亦用巴伦廷。16300 只译明示的团级。", "text": "巴伦廷空降猎兵团"}
 {"n": 15372, "note": "Fest. Frankfurt：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“法兰克福要塞”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_res_dlc10）；俄文 Fest. Frankfurt"}
 {"n": 15373, "note": "Fest. Rgt.：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“要塞团”；dlc9/data/campaigns/berlin.usc/units.yml（ger_inf2_dlc9）；俄文 Fest. Rgt."}
 {"n": 15375, "note": "Festung Brigade Belfort：Festung 为要塞，若出现 Regiment/Brigade 则保留团旅层级；现采用“贝尔福要塞旅”；base/data/campaigns/france.usc/units.yml（ger_bod_44）；俄文 Festung Brigade Belfort"}
@@ -45,7 +45,7 @@
 {"n": 15607, "note": "Gren. Reg. Rhodos：团级名称与序号及单位资源对应；现采用“罗德岛掷弹兵团”；dlc9/data/campaigns/balaton.usc/units.yml（ger_inf_dlc9）；俄文 Gren. Reg. Rhodos"}
 {"n": 15615, "note": "v1.5.2 仅名册，蓝字3756。仅见库尔斯克名册350，按同战役同名部队使用的1943年5月后师名。见专项表 15615。", "text": "“大德意志”装甲掷弹兵师"}
 {"n": 15628, "note": "Gruppe 'Medem'：具名部队或集群的专名及编组描述对应；现采用““梅德姆”集群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_inf_39）；俄文 Gruppe Medem"}
-{"n": 15803, "note": "I/42 Inf Bat.：营级名称与序号及单位资源对应；现采用“第42团1营”；dlc3/data/campaigns/moscow.usc/units.yml（ger_winf_dlc3）；俄文 I/42 Inf Bat."}
+{"n": 15803, "note": "刻赤登陆战 1941-12-26 的 I/42 Inf Bat. 明示步兵，按 15731 同团第2营保留团、营两级及编号。", "text": "第42步兵团第1营"}
 {"n": 15804, "note": "I/FJR 2：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第2空降猎兵团1营”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_fsjg_dlc8）；俄文 I/FJR 2"}
 {"n": 15705, "note": "ID 'Ferdinand von Schill'：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““费迪南德·冯·席尔”步兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 ID 'Ferdinand von Schill'"}
 {"n": 15706, "note": "ID 'Scharnhorst'：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““沙恩霍斯特”步兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 ID 'Scharnhorst'"}
@@ -182,7 +182,7 @@
 {"n": 16182, "note": "PzJg-Br. R：PzJg-Br 为坦克歼击旅，保留编组字母；现采用“坦克歼击旅R”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_pzgr_dlc10）；俄文 PzJg-Br. R"}
 {"n": 16183, "note": "PzJg-Br. ‘Feldherrnhalle’：PzJg-Br 为坦克歼击旅，保留编组字母；现采用““统帅堂”坦克歼击旅”；dlc9/data/campaigns/berlin.usc/units.yml（ger_pzgr_dlc9）；俄文 PzJg-Br. ‘Feldherrnhalle’"}
 {"n": 16224, "note": "Pzgr-Reg. 'Afrika'：团级名称与序号及单位资源对应；现采用““非洲”装甲掷弹兵团”；dlc6/data/campaigns/desert.usc/units.yml（ger_mot_dlc6）；俄文 Pzgr-Reg. «Afrika»"}
-{"n": 16300, "note": "Reg. 'Barenthin'：团级名称与序号及单位资源对应；现采用“巴瑞信团”；base/data/campaigns/france.usc/units.yml（ger_fsjg_42）；俄文 Reg. «Barenthin»"}
+{"n": 16300, "note": "Barenthin 同姓，15397 与 16800 同指 tutorial_95 的 20 号单位，15330 亦用巴伦廷。16300 只译明示的团级。", "text": "巴伦廷团"}
 {"n": 16298, "note": "Reg. Nord：团级名称与序号及单位资源对应；现采用“北方团”；dlc3/data/campaigns/moscow.usc/units.yml（ger_pol_dlc3）；俄文 Reg. Nord"}
 {"n": 16343, "note": "Rostow Garnison：驻军名称保留对应地点，未增加编制级别；现采用“罗斯托夫驻军”；dlc5/data/campaigns/don.usc/units.yml（ger_winf_dlc5）；俄文 Гарнизон Ростова"}
 {"n": 16517, "note": "Sperrverb. Oberst Haus：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“豪斯上校阻击特遣队”；dlc9/data/campaigns/berlin.usc/units.yml（ger_winf2_dlc9）；俄文 Sperrverb. Oberst Haus"}

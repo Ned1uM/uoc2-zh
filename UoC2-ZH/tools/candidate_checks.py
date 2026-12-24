@@ -65,9 +65,22 @@ GEOGRAPHIC_LINKS = [(957, 5465), (957, 7142), (992, 5490), (992, 7152),
                     (2683, 6675), (8975, 8977)]
 
 
-def regression(text):
+# The historical release must still reproduce its own wording exactly.
+RECHECK_CASES = {
+    9893: ((1,), "最迟第 1 回合消灭单位"),
+    9896: ((135, 108), "战俘数至少 135（当前：108）"),
+    9897: ((3, 2), "摧毁数量少于 3（当前：2）"),
+    9329: ((), "指定类型的兵力点损失须少于 NUM 个。\n"),
+    9330: ((), "指定类型的配属分队损失须少于 NUM 支。\n"),
+    9331: ((), "被摧毁的城市和桥梁合计须少于 NUM 个。\n"),
+    9333: ((), "战俘数须达 NUM。\n"),
+}
+
+
+def regression(text, *, revised_objectives=False):
     require(text[312] == "地狱火隘口" and "地狱火隘口" in text[9037], "哈法雅山口绰号回归")
-    for n, (args, wanted) in CASES.items():
+    cases = {**CASES, **RECHECK_CASES} if revised_objectives else CASES
+    for n, (args, wanted) in cases.items():
         require(text[n].format(*args) == wanted, f"参数或语义回归 {n}")
     for n, linked in LINKS:
         require(text[n].strip() and text[n].strip() in text[linked], f"名称不一致 {n}/{linked}")
