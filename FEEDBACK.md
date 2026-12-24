@@ -1,12 +1,12 @@
 # 简中 Mod 使用反馈
 
-当前基线为 [v1.5.1](UoC2-ZH/reports/v1.5.1-stable-acceptance.md)，Steam Build 25892462。以下编号沿用原始登记，处理顺序见[路线图](ROADMAP.md)。截图未确认的安装指纹、缩放或具体词条不作实测结论。
+当前基础汉化为 [v1.5.2](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/reports/v1.5.2-stable-acceptance.md)，Steam Build 25892462。研究归档保留 v1.5.1 复现基线。以下编号沿用原始登记，处理顺序见[路线图](ROADMAP.md)。截图未确认的安装指纹、缩放或具体词条不作实测结论。
 
 ## 界面与排版
 
 | 编号 | 首次反馈版本 | 现象与证据 | 处理状态 |
 |---|---|---|---|
-| UI-06 · 部队长名 | v1.5.0-rc.2 | 原版已会越界。瓦迪阿卡利特的 10379、10848 应与其他场景的 10375、10845 联查，10379 不得与 10386 混淆。另见[缺编长名](#rc2-部队长名称补充反馈) | P2 · [实机记录](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md)中，Alpha 1 有两例偏瘦，Alpha 3 的第 17 师人名被拆开，第 559 师单行偏高。Alpha 5 的“帝国”“骷髅”均偏高且高度不同。[Alpha 6](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md)已统一单行高度、放大两师全名。模型遮挡、徽章、增援和撤回待实机复测 |
+| UI-06 · 部队长名 | v1.5.0-rc.2 | 原版已会越界。瓦迪阿卡利特的 10379、10848 应与其他场景的 10375、10845 联查，10379 不得与 10386 混淆。另见[缺编长名](#rc2-部队长名称补充反馈) | P2 · [Alpha 6 离线验收与设计数据](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md)记录统一单行位移和两师全名放大。[v1.5.2 词典联装初验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)反馈正常。旧版偏瘦、拆名和高度差见同页历史记录。基础包单装、模型关键部位、徽章、增援最终排版和撤回待专门复测 |
 | UI-01 · 目标与时限 | v1.1.0-rc.1 | 列宁格勒-诺夫哥罗德战役第二个主目标（ID 1、50 声望）。5947 `id_objective_name_brief_Krasnogvardeysk` 与回合期限重叠。150% 下官方“克拉斯诺伐迪斯克”也重叠，精校“克拉斯诺格瓦尔杰伊斯克”加重 | P2 · [原版对照](UoC2-ZH/reports/v1.5.1-game-test.md)已复现，后续截图仍可见。D2 须复测同键在柳班进攻战的附加目标，保留地图 1667 及里程碑 8990。候选短名尚未采用 |
 | UI-08 · 简报换行 | v1.5.1-rc.2 | 冬季风暴行动形势 7895 在“不太可能实现”后硬换行，电报 7894 自动折行拆开“斯大林格勒”。两条均沿用英文 6 个换行（含末尾），官方中文为连续正文。`briefing.yml` 使用 `multiline`，正文字号 14、宽 444 | P2 · 已确认，纳入[长篇正文专项](ROADMAP.md#长篇文本换行与排版优化)。需同步调整结构检查并复测原场景 |
 

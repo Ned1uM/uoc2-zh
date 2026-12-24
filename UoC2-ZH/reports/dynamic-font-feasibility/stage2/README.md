@@ -1,6 +1,6 @@
 # D1 · 研究依据与复现
 
-[Alpha 6 统一单行高度](d1-a6-report.md) · [Alpha 5 兼容复核稿](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
+[Alpha 6 统一单行高度](d1-a6-report.md) · [Alpha 5 配旧复核稿 `888df9d`](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
 
 以下报告按实验阶段记录。旧样本的通过率、模型间距和“未实测”只描述当时的实验。当前进展以[验收记录](TESTS.md)为准。
 
@@ -11,14 +11,14 @@
 | 字体如何加载 | [查找顺序和缓存](d1-isolation-report.md) · [OTF 与 TTF 对照](d1-candidates-report.md) · [独立包绘制](d1-paint-report.md)。文件名须匹配查找规则，改扩展名不会转换轮廓。 |
 | 哪些改动会影响别处 | [同名资源与补丁竞争](d1-conflict-report.md) · [语言范围](d1-language-scope-report.md) · [启动前选择](d1-langguard-report.md)。常驻补丁会影响其他语言。 |
 | 为什么不直接加宽 | [面板尺寸](d1-layout-report.md) · [共用窗口影响](d1-shared-report.md)。共用窗口加宽曾导致战斗栏数字重叠。 |
-| 怎样保留字形比例 | [整串选档](d1-exact-report.md) · [等比轮廓实验](d1-optical-report.md) · [标题位置](d1-position-report.md)。早期窄体的字号下限不可直接套用到宋体。 |
+| 怎样保留字形比例 | [Alpha 6 的整名配对与规则](d1-a6-report.md#成品回读与限制) · [早期整串选档原型](d1-exact-report.md) · [等比轮廓实验](d1-optical-report.md) · [标题位置](d1-position-report.md)。早期窄体的字号下限不可直接套用到宋体。 |
 | 怎么检查可读性 | [图层相交](d1-clearance-report.md) · [标点间距](d1-spacing-report.md) · [首字边距](d1-bearing-report.md) · [自动补空格](d1-prefix-report.md) · [相邻字距](d1-refine-report.md)。相交像素与文字裁切分开判定。 |
 | 哪些标题被覆盖 | [真实样本](d1-real-report.md) · [全量宽度](d1-population-report.md) · [兵种名册](d1-roster-report.md) · [同名跨兵种](d1-profiles-report.md) · [排除字段](d1-fallback-report.md) |
 | Alpha 1 如何收尾 | [D1-E 联合复测](d1-acceptance-report.md)留下 [54 条](d1-remaining.csv)。[Alpha 1 处理表](d1-alpha-names.csv)区分 39 条显示简称与 15 条字距调整。 |
 
 ## 复现
 
-从本目录运行标准库检查，不需要启动游戏。第一条校验早期实验记录，第二条检查离线字号算法，第三条检查五个 Alpha 包及配套证据。
+从本目录运行标准库检查，不需要启动游戏。第一条校验早期实验记录，第二条检查离线字号算法，第三条检查 Alpha 1 至 Alpha 6 的归档制品及配套证据。
 
 ```powershell
 python -B -X utf8 verify_evidence.py
@@ -28,7 +28,7 @@ python -B -X utf8 -m unittest discover -p "test*.py"
 
 [Alpha 1 完整重建](d1-alpha-report.md#复现)另需匹配的本机资源、Python 3.14、FontTools 4.69.1 和指定上游文件。[早期探针](../probe.py)会覆盖[原始记录](../probe-evidence.json)，仅在独立副本重跑。[样式补丁](../resource-probe/UoC2_DynamicFont_StyleProbe/config/ui/sheets/unit.patch.yml)是测试输入，不能安装。
 
-常规检查默认跳过需要本机依赖的原生用例。宋体用例见 [A/B 复现](d1-serif-report.md#复现)、[Alpha 2 复现](d1-serif-alpha-report.md#复现)、[Alpha 3 复现](d1-a3-report.md#复现)、[Alpha 4 复现](d1-a4-report.md#复现)、[Alpha 5 复现](d1-a5-report.md#复现)和[Alpha 6 复现](d1-a6-report.md#复现)。其余两组使用本机 FontTools 轮包及含得意黑、未来荧黑 Condensed 和 Compressed 的归档目录，在隔离环境运行。
+常规检查默认跳过需要本机依赖的原生用例。宋体用例见 [A/B 复现](d1-serif-report.md#复现)、[Alpha 2 复现](d1-serif-alpha-report.md#复现)、[Alpha 3 复现](d1-a3-report.md#复现)、[Alpha 4 复现](d1-a4-report.md#复现)、[Alpha 5 复现](d1-a5-report.md#复现)和[Alpha 6 复现](d1-a6-report.md#复现)。下列 Alpha 1 历史用例需本机 FontTools 轮包及含得意黑、未来荧黑 Condensed 和 Compressed 的归档目录。包的原生检查从探针读取基础词典路径，只接受 v1.5.1 指纹且没有 `--baseline` 选项。若当前安装 v1.5.2，使用隔离的研究工作树和 v1.5.1 备份，在脚本进程中将 `d1_candidates.p.INSTALLED` 指向备份。保留实际安装目录。
 
 ```powershell
 python -B -X utf8 test_d1_alpha_package.py --native --wheel $wheel
