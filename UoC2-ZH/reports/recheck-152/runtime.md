@@ -48,7 +48,7 @@
 
 - 罗马尼亚资料记载该炮的名称和口径，中文用名与游戏地名 2232 一致。未补写原条目未列的年份。[罗马尼亚国防部军事期刊](https://gmr.mapn.ro/webroot/fileslib/upload/files/arhiva%20GMR/2021%20gmr/2021/4%20proceedings%202021/NISTORESCU.pdf#page=6) · [中国外交部对雷希察市的译名](https://www.mfa.gov.cn/gjhdq_676201/gj_676203/oz_678770/1206_679426/1206x2_679446/201705/t20170531_9344064.shtml)
 - 游戏英文保留捷克语暗号“Začněte s vystěhováním!”。在词典内使用整句去附标转写，准确拼法仍见[复查表](changes.csv)的英文原文。中文释义采用与 263 同名的“开始疏散！”，按斯洛伐克国防部对该暗号的释义核实。[斯洛伐克国防部](https://www.mod.gov.sk/start-the-evacuation/) · [捷克国防部展览资料](https://www.mo.gov.cz/assets/multimedia-a-knihovna/publikace/vystavy/snp.pdf#page=6)
-- 以 6 个 `*CJKsc-*.otf` 分别绘制原文，再将目标字符替换成 U+10FFFF，所得整行像素完全相同。拆分组合附标也不能恢复字符。原始词典 2,293 个不同静态字符有 3 个不支持，修订后 2,289 个全部覆盖。计数不含换行和制表符，不包括动态实参、玩家输入或未来 DLC。检查命令见[复查总表](README.md#离线验收)。
+- 以 6 个 `*CJKsc-*.otf` 分别绘制原文，再将目标字符替换成 U+10FFFF，所得整行像素完全相同。拆分组合附标也不能恢复字符。原始词典 2,293 个不同静态字符有 3 个不支持，修订后 2,288 个全部覆盖。计数不含换行和制表符，不包括动态实参、玩家输入或未来 DLC。检查命令见[复查总表](README.md#离线验收)。
 
 ## 原版既有缺键及运行时边界
 

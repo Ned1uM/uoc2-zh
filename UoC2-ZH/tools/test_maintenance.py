@@ -228,6 +228,29 @@ class MaintenanceTests(unittest.TestCase):
             with self.subTest(n=n), self.assertRaisesRegex(ValueError, str(n)):
                 regression({**text, n: wrong}, revised_objectives=True)
 
+    def test_historical_milestones(self):
+        from review_cycle import snapshot
+        rows, _, _ = snapshot()
+        for n, fact, error in [
+            (8907, "六个多星期", "两个多月"),
+            (9079, "游击队枪决", "殴打致死"),
+            (9151, "科涅夫的乌克兰第2方面军", "乌克兰第1方面军"),
+        ]:
+            with self.subTest(n=n):
+                self.assertIn(fact, rows[n]["text"])
+                self.assertNotIn(error, rows[n]["text"])
+
+    def test_only_approved_front_number_can_change(self):
+        from check_revisions_152 import check_revision
+        old = "反击科涅夫的乌克兰第1方面军。直到 1944 年才获解放。"
+        new = "反击科涅夫的乌克兰第2方面军。直到 1944 年才获解放。"
+        check_revision(9151, old, new)
+        for n, wrong in [(9151, old), (9151, new.replace("1944", "1943")),
+                         (9151, new.replace("第2", "第3")), (9151, new + "{}"),
+                         (9151, new + "//"), (7855, new)]:
+            with self.subTest(n=n, wrong=wrong), self.assertRaisesRegex(ValueError, str(n)):
+                check_revision(n, old, wrong)
+
     def test_partial_names(self):
         from check_revisions_152 import partial_names
         from review_cycle import snapshot

@@ -20,6 +20,17 @@ def table(path):
         return list(csv.DictReader(stream))
 
 
+def check_revision(n, old, text):
+    # 仅放行克里沃罗格里程碑的番号订正，年份和其余文字均须与发布版一致。
+    if n == 9151:
+        front = "科涅夫的乌克兰第1方面军"
+        require(old.count(front) == 1 and text == old.replace(front, "科涅夫的乌克兰第2方面军"),
+                f"仅允许订正科涅夫的方面军番号 {n}")
+        return
+    for signature in (parts, controls, lambda s: re.findall(r"\d+|NUM", s)):
+        require(signature(old) == signature(text), f"改译的控制符、参数或数字变化 {n}")
+
+
 def partial_names(rows):
     """Only a tail denotes partial strength. Do not rewrite 'Lead elms.' or 'Italian Elements'."""
     marks = re.compile(r"\b(?:tle|elements|elms|parts)\b", re.I)
@@ -89,7 +100,7 @@ def run(d1=None):
     changed = {n for n in prior if texts[n] != prior[n]["text"]}
     pending = {n for n in rows if rows[n]["review"].startswith("待合并复核 ")}
     records = table(W / "reports/recheck-152/changes.csv")
-    require(len(records) == 114 and [int(i["序号"]) for i in records] == sorted(changed) and pending == changed,
+    require(len(records) == 117 and [int(i["序号"]) for i in records] == sorted(changed) and pending == changed,
             "复查表、待合并分片和实际改译不一致")
     protected = {n for n in prior if prior[n]["batch"] == "A00" or prior[n]["en"] is None}
     held = {int(row["序号"]) for row in table(folder / "后续版本待校对.csv")}
@@ -103,8 +114,7 @@ def run(d1=None):
         require((key, old["en"], old["text"], text, new["review_note"]) ==
                 tuple(item[col].replace("↵", "\n") for col in ("键路径", "英文原文", "v1.5.2", "复查译文", "复核依据")),
                 f"复查表与词条不符 {n}")
-        for signature in (parts, controls, lambda s: re.findall(r"\d+|NUM", s)):
-            require(signature(old["text"]) == signature(text), f"改译的控制符、参数或数字变化 {n}")
+        check_revision(n, old["text"], text)
         words[key] = text
         expected[key,] = (text, expected[key,][1])
     data = yaml.dump(words, Dumper=yaml.CSafeDumper, encoding="utf-8", allow_unicode=True,
