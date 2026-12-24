@@ -1,4 +1,7 @@
 """Read accepted shards over the last merged snapshot without writing files."""
+import hashlib
+import json
+
 from prepare import W, read, lines
 from project_status import require
 from layout import layout
@@ -21,6 +24,27 @@ def gate(merged, current, stage, final_deferred=0, final_fixes=0):
     progress = merged < current or (final_review and final_fixes > 0 and merged == current)
     require(progress and current <= TOTAL and (current >= goal or final_review), "未到集中合并节点")
     require(stage == "planning", "集中合并前须进入 planning")
+
+
+def edit_digest(edits):
+    """Bind the sorted (row number, stable text, approved text) triples."""
+    data = json.dumps(sorted(edits), ensure_ascii=False, separators=(",", ":"))
+    return hashlib.sha256(data.encode("utf8")).hexdigest()
+
+
+def check_corrections(rows, merged, added, cfg, scope, old):
+    require(cfg["stage"] == "planning" and merged == TOTAL and added == 0,
+            "仅可在全量复核完成的 planning 阶段集中修正旧项")
+    require(scope["base_tag"] == cfg["stable"] and str(scope["build"]) == str(cfg["build"]),
+            "旧项基线或 Build 不符")
+    require(rows.keys() == old.keys() and not any(
+        r["review"] in ("待初审", "待独立复核", "待裁决") for r in rows.values()), "存在待处理项或键变化")
+    ids = [n for group in scope["scope"].values() for n in group]
+    pending = {n for n, r in rows.items() if r["review"].startswith("待合并复核 ")}
+    edits = [(n, old[n], r["text"]) for n, r in rows.items() if old[n] != r["text"]]
+    require(ids and all(type(n) is int for n in ids) and len(ids) == len(set(ids))
+            and set(ids) == pending == {n for n, _, _ in edits}, "旧项修正与冻结范围不一致")
+    require(edit_digest(edits) == scope["edits_sha256"], "修正前后译文与冻结清单不符")
 
 
 def overlay(entries, count, records, held):

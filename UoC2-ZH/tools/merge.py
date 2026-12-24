@@ -8,7 +8,7 @@ def controls(s):return re.findall(r'//|<[^>\n]+>|#[0-9a-fA-F]{6}|\x1b|\t|•',s)
 def csvfile(name,headers,rows):
  with (W/'reports'/name).open('w',encoding='utf-8-sig',newline='') as f:
   wr=csv.writer(f);wr.writerow(headers);wr.writerows(rows)
-def run(final_with_deferred=False):
+def run(final_with_deferred=False, corrections=None):
  from review_cycle import snapshot, gate, LEGACY
  from project_status import load_project, require
  from check_queue import check
@@ -18,7 +18,20 @@ def run(final_with_deferred=False):
   require(not any(r['review'] in ('待初审','待独立复核') for r in rows.values()), '仍有未复核词条')
   deferred=sum(n not in LEGACY and r['review']=='待裁决' for n,r in rows.items())
  fixes=sum(r['review'].startswith('待合并复核 ') for r in rows.values())-added
- gate(merged, merged+added, load_project()[0]['stage'], deferred, fixes)
+ cfg,_=load_project()
+ if corrections:
+  from review_cycle import check_corrections
+  version,digest=corrections
+  require(not final_with_deferred and re.fullmatch(r'v\d+\.\d+\.\d+-rc\.\d+',version),'旧项合并参数无效')
+  file=W/'reports'/f'{version}-scope.json'
+  require(sha(file)==digest,'旧项范围指纹不符')
+  scope=read(file)
+  source=W/'translation_status.json'
+  stable=read(W/'release'/cfg['stable']/'manifest.json')
+  require(scope['version']==version and sha(source)==stable['status_sha256'],'候选号或稳定版工作稿不符')
+  check_corrections(rows,merged,added,cfg,scope,{r['n']:r['text'] for r in read(source)['entries']})
+ else:
+  gate(merged, merged+added, cfg['stage'], deferred, fixes)
  check(complete=True,quiet=True)
  src,modules,approved=base()
  seen={};stats=defaultdict(Counter);issues=[];stage=Counter()
@@ -109,11 +122,14 @@ if __name__=='__main__':
  parser=argparse.ArgumentParser()
  parser.add_argument('--apply',action='store_true',help='达到节点后集中写入工作稿')
  parser.add_argument('--final-with-deferred',action='store_true',help='用户明确批准后，仅在全部初审与独立复核完成时允许最终暂定项集中合并')
+ parser.add_argument('--corrections',nargs=2,metavar=('VERSION','SCOPE_SHA256'),help='仅全量复核完成后按冻结的候选范围与译文修正旧项')
  args=parser.parse_args()
+ if args.corrections and (not args.apply or args.final_with_deferred):
+  parser.error('--corrections 仅与 --apply 一起使用')
  if args.final_with_deferred and not args.apply:
   parser.error('--final-with-deferred 需与 --apply 同时使用')
  if args.apply:
-  run(args.final_with_deferred)
+  run(args.final_with_deferred,args.corrections)
  else:
   from review_cycle import progress
   progress()

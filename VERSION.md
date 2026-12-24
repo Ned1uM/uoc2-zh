@@ -11,6 +11,12 @@
 
 相比上一稳定版 v1.5.0 累计修订81条，覆盖16,805条英文对应译文和36条中文独有形式。全部16,805条英文分支均有复核或确认记录（100%），7,023条与官方译文不同，[22条暂译](UoC2-ZH/release/v1.5.1/后续版本待校对.csv)继续随包保存。[正式版验收](UoC2-ZH/reports/v1.5.1-stable-acceptance.md)记录安装、加载日志、用户实机测试范围及未测项目。已安装同一候选的用户无需重装。排版问题留到v1.6.0统一处理，详见[反馈台账](FEEDBACK.md)和[发展路线图](ROADMAP.md)。
 
+## 待实测候选 v1.5.2-rc.1
+
+[基础包 ZIP](UoC2-ZH/release/v1.5.2-rc.1/UoC2_ZH_Proofread-v1.5.2-rc.1.zip) · [清单](UoC2-ZH/release/v1.5.2-rc.1/manifest.json) · [离线验收与实测重点](UoC2-ZH/reports/v1.5.2-rc.1-acceptance.md) · [改动表](UoC2-ZH/release/v1.5.2-rc.1/相比稳定版的改动.csv)
+
+相对 v1.5.1 修订 500 条部队名称和 12 条兵种类型。仅含简中词典，可单独使用。原字体仍有长名超宽风险。另用排版增强包时请配 D1 Alpha 6，避免与 Alpha 5 混装。稳定版下载入口不变。
+
 ## 来源候选 v1.5.1-rc.2
 
 - [安装包](UoC2-ZH/release/v1.5.1-rc.2/UoC2_ZH_Proofread-v1.5.1-rc.2.zip) · [清单](UoC2-ZH/release/v1.5.1-rc.2/manifest.json) · [离线验收](UoC2-ZH/reports/v1.5.1-rc.2-acceptance.md) · [累计改动表](UoC2-ZH/release/v1.5.1-rc.2/相比稳定版的改动.csv)。

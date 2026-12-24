@@ -893,6 +893,7 @@ holding its breath.
 2898,id_sov_towed_at_dlc9_opt_full,拉丁字母/数字差异,57mm ZiS-2,ZIS-2型57毫米反坦克炮
 2899,id_sov_towed_arty_dlc9_brief,数字差异,122mm M1938,M1938 122毫米榴弹炮
 2900,id_sov_towed_arty_dlc9_full,数字差异,122mm M1938,M1938 122毫米榴弹炮
+2919,id_bul_s_arm_dlc9_brief,行宽增长,Bulgarian Tank,保加利亚坦克部队
 2925,id_bul_s_towed_arty_dlc9_brief,拉丁字母,D-30 Krup 150mm,D-30 Krup 150毫米牵引式火炮
 2926,id_bul_s_towed_arty_dlc9_full,拉丁字母,D-30 Krup 150mm,D-30 Krup 150毫米牵引式火炮
 2927,id_bul_s_towed_at_dlc9_opt_brief,拉丁字母,SHKODA 37 80mm,SHKODA 37型80毫米火炮
@@ -907,6 +908,7 @@ holding its breath.
 2978,id_ger_asg_dlc8_full,行宽增长,StuG IIIG,三号突击炮（G型）
 2985,id_ger_towed_at_dlc8_brief,拉丁字母/数字差异,75mm Pak 40,Pak40型75毫米反坦克炮
 2986,id_ger_towed_at_dlc8_full,拉丁字母/数字差异,75mm Pak 40,Pak40型75毫米反坦克炮
+2987,id_ger_gd_dlc8_brief,行宽增长,Großdeutschland,大德意志装甲部队
 2997,id_ger_towed_at_dlc8_opt_brief,拉丁字母/数字差异,88mm Pak 43,Pak43型88毫米反坦克炮
 2998,id_ger_towed_at_dlc8_opt_full,拉丁字母/数字差异,88mm Pak 43,Pak43型88毫米反坦克炮
 2999,id_ger_pzx_dlc8_brief,行宽增长,PzKpfw.III Ausf.M,三号坦克（M型）
@@ -989,6 +991,7 @@ holding its breath.
 3607,id_card_fw_190a_desc,拉丁字母,Fw 190A aaa,Fw 190A aaa
 3708,id_ger_at_42_brief,拉丁字母,StuG IIIG,StuG IIIG
 3712,id_ger_bod_42_brief,行宽增长,German Bodenständige,德军固定守备部队
+3754,id_ger_lwf_42_brief,行宽增长,German Luftwaffe,德国空军地面部队
 3760,id_ger_recon_42_brief,拉丁字母,Sd.Kfz. 250,Sd.Kfz.250
 3761,id_ger_recon_42_full,拉丁字母,Sd.Kfz. 250,Sd.Kfz.250半履带车
 3762,id_fr_arty_towed_40_brief,数字差异,105 mle 1913,1913年式105毫米野战炮
@@ -1013,6 +1016,8 @@ holding its breath.
 3803,id_uk_armx_40_brief,拉丁字母,Vickers MkVIb,维克斯 Mk VIb
 3804,id_uk_armx_40_full,拉丁字母,Vickers MkVIb,维克斯 Mk VIb
 3841,id_hq_range_and_movement,行宽增长,Range and Movement,指挥范围与移动力
+3851,id_ita_allied_43_brief,行宽增长,Italian Infantry,意大利步兵（盟军）
+3898,id_rsi_inf_43_brief,行宽增长,Italian Infantry,意大利社会共和国步兵
 3936,id_sov_towed_arty_42_brief,数字差异,122mm M1931/37,M1931/37式122毫米火炮
 3937,id_sov_towed_arty_42_full,数字差异,122mm howitzer M1931/37 (A-19),M1931/37式122毫米火炮（A-19型）
 3938,id_sov_towed_arty_42_opt_brief,数字差异,203mm M1931,M1931式203毫米榴弹炮
@@ -3453,10 +3458,19 @@ advance of 5th Panzer Army.
 10350,id_playable_area_corner_line,拉丁字母,"Line on a side has to have abs(dv)==abs(du)/2 ({}, {})!",侧边线必须满足 abs(dv)==abs(du)/2（{}，{}）！
 10366,id_unit_name_brief_100_dot__J_ger__lparenthesis__minus__rparenthesis_,行宽增长,100. Jäger (-),第100猎兵师（缺编）
 10378,id_unit_name_brief_101_dot__DIT,行宽增长/拉丁字母,101. DIT,第101师（DIT）
+10469,id_unit_name_brief_10_dot__Bosanska_Div_dot_,行宽增长,10. Bosanska Div.,南斯拉夫第10“波斯尼亚”步兵师
+10471,id_unit_name_brief_10_dot__DI,行宽增长,10. DI,法国第10步兵师
+10474,id_unit_name_brief_10_dot__Divizija,行宽增长,10. Divizija,克罗地亚第10师
 10476,id_unit_name_brief_10_dot__GA,行宽增长,10. GA,近卫第10集团军
 10497,id_unit_name_brief_10_dot__Indian_Div_dot___lparenthesis__minus__rparenthesis_,行宽增长,10. Indian Div. (-),印度第10师（缺编）
+10520,id_unit_name_brief_10_dot__SS_minus_PzD,行宽增长,10. SS-PzD,党卫军第10“弗伦茨贝格”装甲师
+10619,id_unit_name_brief_11_dot__DF__singlequote_Brennero_singlequote_,行宽增长,11. DF 'Brennero',意大利第11“布雷内罗”步兵师
+10620,id_unit_name_brief_11_dot__DI,行宽增长,11. DI,法国第11步兵师
 10632,id_unit_name_brief_11_dot__Gyalogdand_r,行宽增长,11. Gyalogdandár,匈牙利第11步兵旅
+10639,id_unit_name_brief_11_dot__LWF,行宽增长,11. LWF,德国第11空军野战师
 10644,id_unit_name_brief_11_dot__NKVD,行宽增长,11. NKVD,内务人民委员部第11步兵师
+10654,id_unit_name_brief_11_dot__Reg_dot_,行宽增长,11. Reg.,挪威第11步兵团
+10658,id_unit_name_brief_11_dot__SS__doublequote_Nordland_doublequote_,行宽增长,"11. SS ""Nordland""",党卫军第11“北欧”志愿装甲掷弹兵师
 10715,id_unit_name_brief_126_dot__L_Mountain_Corps,行宽增长,126. L Mountain Corps,第126轻型山地步兵军
 10721,id_unit_name_brief_127_dot__L_Mountain_Corps,行宽增长,127. L Mountain Corps,第127轻型山地步兵军
 10742,id_unit_name_brief_12_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,12. Army (1),第12集团军（1）
@@ -3464,23 +3478,38 @@ advance of 5th Panzer Army.
 10744,id_unit_name_brief_12_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,12. Army (3),第12集团军（3）
 10745,id_unit_name_brief_12_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,12. Army (4),第12集团军（4）
 10746,id_unit_name_brief_12_dot__Army__lparenthesis_5_rparenthesis_,行宽增长,12. Army (5),第12集团军（5）
+10768,id_unit_name_brief_12_dot__LWF,行宽增长,12. LWF,德国第12空军野战师
+10777,id_unit_name_brief_12_dot__Reg_dot_,行宽增长,12. Reg.,挪威第12步兵团
 10798,id_unit_name_brief_131__DC__doublequote_Centauro_doublequote___lparenthesis__minus__rparenthesis_,行宽增长,"131ª DC ""Centauro"" (-)",第131“半人马”装甲师（缺编）
 10852,id_unit_name_brief_136_dot__z_dot_b_dot_V_dot_,行宽增长,136. z.b.V.,第136特遣部队
 10866,id_unit_name_brief_13_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,13. Army (1),第13集团军（1）
 10867,id_unit_name_brief_13_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,13. Army (2),第13集团军（2）
 10868,id_unit_name_brief_13_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,13. Army (3),第13集团军（3）
+10895,id_unit_name_brief_13_dot__Reg_dot_,行宽增长,13. Reg.,挪威第13步兵团
+10954,id_unit_name_brief_14_dot__Reg_dot_,行宽增长,14. Reg.,挪威第14步兵团
 10967,id_unit_name_brief_150_dot__Infantry_Bde_dot___lparenthesis__minus__rparenthesis_,行宽增长,150. Infantry Bde. (-),第150步兵旅（缺编）
 10972,id_unit_name_brief_151_dot__Infantry_Bde_dot___lparenthesis__minus__rparenthesis_,行宽增长,151. Infantry Bde. (-),第151步兵旅（缺编）
+11039,id_unit_name_brief_15_dot__LWF,行宽增长,15. LWF,德国第15空军野战师
 11041,id_unit_name_brief_15_dot__Lett_dot__SS,行宽增长,15. Lett. SS,党卫军第15拉脱维亚武装掷弹兵师
 11042,id_unit_name_brief_15_dot__Lett_dot__SS__lparenthesis_Rst_rparenthesis_,行宽增长,15. Lett. SS (Rst),党卫军第15拉脱维亚武装掷弹兵师（残部）
+11055,id_unit_name_brief_15_dot__Reg_dot_,行宽增长,15. Reg.,挪威第15步兵团
+11133,id_unit_name_brief_16_dot__DI,行宽增长,16. DI,法国第16步兵师
+11146,id_unit_name_brief_16_dot__LWF,行宽增长,16. LWF,德国第16空军野战师
 11149,id_unit_name_brief_16_dot__PDP,行宽增长,16. PDP,第16波美拉尼亚步兵师
+11167,id_unit_name_brief_16_dot__Reg_dot_,行宽增长,16. Reg.,挪威第16步兵团
+11170,id_unit_name_brief_16_dot__SS_minus_PzGr__singlequote_RF_singlequote_,行宽增长,16. SS-PzGr 'RF',党卫军第16“党卫军全国领袖”装甲掷弹兵师
+11227,id_unit_name_brief_17_dot__LWF,行宽增长,17. LWF,德国第17空军野战师
+11235,id_unit_name_brief_17_dot__SS_minus_PzGrD,行宽增长,17. SS-PzGrD,党卫军第17“古兹·冯·伯利辛根”装甲掷弹兵师
 11288,id_unit_name_brief_18_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,18. Army (1),第18集团军（1）
 11289,id_unit_name_brief_18_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,18. Army (2),第18集团军（2）
 11290,id_unit_name_brief_18_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,18. Army (3),第18集团军（3）
+11308,id_unit_name_brief_18_dot__LWF,行宽增长,18. LWF,德国第18空军野战师
+11324,id_unit_name_brief_18_dot__SS_minus_PzGr__singlequote_HW_singlequote_,行宽增长,18. SS-PzGr 'HW',党卫军第18“霍斯特·威塞尔”志愿装甲掷弹兵师
 11379,id_unit_name_brief_19_dot__Lett_dot__SS,行宽增长,19. Lett. SS,党卫军第19拉脱维亚武装掷弹兵师
 11401,id_unit_name_brief_1__CC_dot_NN_dot___doublequote_23_Marzo_doublequote_,数字差异,"1ª CC.NN. ""23 Marzo""",第1“3月23日”黑衫师
 11427,id_unit_name_brief_1_dot__BG,行宽增长,1. BG,波兰第1山地旅
 11469,id_unit_name_brief_1_dot__DLINA,行宽增长,1. DLINA,第1北非轻步兵师
+11471,id_unit_name_brief_1_dot__DM,行宽增长,1. DM,法国第1摩托化步兵师
 11482,id_unit_name_brief_1_dot__FJg,行宽增长,1. FJg,第1伞兵猎兵师
 11488,id_unit_name_brief_1_dot__Fjg_dot__Rgt_dot_,行宽增长,1. Fjg. Rgt.,第1空降猎兵团
 11491,id_unit_name_brief_1_dot__GA,行宽增长,1. GA,近卫第1集团军
@@ -3495,25 +3524,30 @@ advance of 5th Panzer Army.
 11512,id_unit_name_brief_1_dot__Gds_Army__lparenthesis_3_rparenthesis_,行宽增长,1. Gds Army (3),近卫第1集团军（3）
 11520,id_unit_name_brief_1_dot__Grp_dot__Munte,行宽增长,1. Grp. Munte,罗马尼亚第1山地集群
 11556,id_unit_name_brief_1_dot__Kav_dot__Bde,行宽增长,1. Kav. Bde,匈牙利第1骑兵旅
-11557,id_unit_name_brief_1_dot__Komp_dot__I_dot__slash_FjR1,数字差异,1. Komp. I./FjR1,第1空降猎兵团第1营第1连
+11557,id_unit_name_brief_1_dot__Komp_dot__I_dot__slash_FjR1,数字差异,1. Komp. I./FjR1,德国第1空降猎兵团第1营第1连
 11562,id_unit_name_brief_1_dot__LZ,行宽增长,1. LZ,克罗地亚第1猎兵旅
 11577,id_unit_name_brief_1_dot__MTN,行宽增长,1. MTN,匈牙利第1山地部队
 11579,id_unit_name_brief_1_dot__Marine_Rgt_dot_,行宽增长,1. Marine Rgt.,第1海军步兵团
 11588,id_unit_name_brief_1_dot__PL_Mtn,行宽增长,1. PL Mtn,波兰第1山地部队
 11589,id_unit_name_brief_1_dot__P____Pluk,行宽增长,1. Pěší Pluk,捷克斯洛伐克第1步兵团
-11652,id_unit_name_brief_1_plus_2_dot__Komp_dot__I_dot__slash_FjR1,数字差异,1+2. Komp. I./FjR1,第1空降猎兵团第1营第1、2连
+11603,id_unit_name_brief_1_dot__Reg_dot_,行宽增长,1. Reg.,挪威第1步兵团
+11652,id_unit_name_brief_1_plus_2_dot__Komp_dot__I_dot__slash_FjR1,数字差异,1+2. Komp. I./FjR1,德国第1空降猎兵团第1营第1、2连
 11653,id_unit_name_brief_1_plus__32_Army_Tank_Bde_dot_,行宽增长,1+ 32 Army Tank Bde.,第1、32陆军坦克旅
 11657,id_unit_name_brief_1_slash_109_dot__Regiment,数字差异,1/109. Regiment,第109步兵团第1营
 11658,id_unit_name_brief_1_slash_10__Regina_RF,行宽增长/数字差异,1/10ª Regina RF,“里贾纳”第10步兵团第1营
 11659,id_unit_name_brief_1_slash_110_dot__Regiment,数字差异,1/110. Regiment,第110步兵团第1营
 11661,id_unit_name_brief_1_slash_2nd_Punjab_Reg_dot_,数字差异,1/2nd Punjab Reg.,第2旁遮普团第1营
+11748,id_unit_name_brief_20_dot__LWF,行宽增长,20. LWF,德国第20空军野战师
+11749,id_unit_name_brief_20_dot__LwF,行宽增长,20. LwF,德国第20空军野战师
 11830,id_unit_name_brief_21_dot__Army_Reserves,行宽增长,21. Army Reserves,第21集团军预备队
 11831,id_unit_name_brief_21_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,21. Army (1),第21集团军（1）
 11832,id_unit_name_brief_21_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,21. Army (2),第21集团军（2）
 11833,id_unit_name_brief_21_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,21. Army (3),第21集团军（3）
 11834,id_unit_name_brief_21_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,21. Army (4),第21集团军（4）
 11835,id_unit_name_brief_21_dot__Army__lparenthesis_5_rparenthesis_,行宽增长,21. Army (5),第21集团军（5）
+11856,id_unit_name_brief_21_dot__LWF,行宽增长,21. LWF,德国第21空军野战师
 11914,id_unit_name_brief_22_dot__DF__singlequote_C_dot_d_dot__Alpi_singlequote_,拉丁字母,22. DF 'C.d. Alpi',第22“C.d Alpi”步兵师
+11935,id_unit_name_brief_22_dot__SS_minus_M_dot__Theresia,行宽增长,22. SS-M. Theresia,党卫军第22“玛丽亚·特蕾西亚”志愿骑兵师
 12047,id_unit_name_brief_24_dot__Army_Reserevs,行宽增长,24. Army Reserevs,第24集团军预备队
 12048,id_unit_name_brief_24_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,24. Army (1),第24集团军（1）
 12049,id_unit_name_brief_24_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,24. Army (2),第24集团军（2）
@@ -3522,10 +3556,12 @@ advance of 5th Panzer Army.
 12258,id_unit_name_brief_27_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,27. Army (1),第27集团军（1）
 12259,id_unit_name_brief_27_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,27. Army (2),第27集团军（2）
 12260,id_unit_name_brief_27_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,27. Army (3),第27集团军（3）
+12276,id_unit_name_brief_27_dot__SS_minus_FGrD_dot___singlequote_L_singlequote_,行宽增长,27. SS-FGrD. 'L',党卫军第27“兰格马克”志愿掷弹兵师
 12317,id_unit_name_brief_28_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,28. Army (1),第28集团军（1）
 12318,id_unit_name_brief_28_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,28. Army (2),第28集团军（2）
 12319,id_unit_name_brief_28_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,28. Army (3),第28集团军（3）
 12320,id_unit_name_brief_28_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,28. Army (4),第28集团军（4）
+12343,id_unit_name_brief_28_dot__SS_minus_FGrD_dot___singlequote_W_singlequote_,行宽增长,28. SS-FGrD. 'W',党卫军第28“瓦隆”志愿掷弹兵师
 12354,id_unit_name_brief_290_dot__NKVD_Rifle_Reg_dot___lparenthesis_1_rparenthesis_,行宽增长,290. NKVD Rifle Reg. (1),内务人民委员部第290步兵团（1）
 12355,id_unit_name_brief_290_dot__NKVD_Rifle_Reg_dot___lparenthesis_2_rparenthesis_,行宽增长,290. NKVD Rifle Reg. (2),内务人民委员部第290步兵团（2）
 12425,id_unit_name_brief_2__CC_dot_NN_dot___doublequote_28_Ottobre_doublequote_,数字差异,"2ª CC.NN. ""28 Ottobre""",第2“10月28日”黑衫师
@@ -3539,11 +3575,13 @@ advance of 5th Panzer Army.
 12523,id_unit_name_brief_2_dot__Metaxas,行宽增长,2. Metaxas,梅塔克萨斯防线（2）
 12531,id_unit_name_brief_2_dot__PL_Mtn,行宽增长,2. PL Mtn,波兰第2山地部队
 12532,id_unit_name_brief_2_dot__P____Pluk,行宽增长,2. Pěší Pluk,捷克斯洛伐克第2步兵团
+12544,id_unit_name_brief_2_dot__Reg_dot_,行宽增长,2. Reg.,挪威第2步兵团
 12571,id_unit_name_brief_2_slash_109_dot__Regiment,数字差异,2/109. Regiment,第109步兵团第2营
 12572,id_unit_name_brief_2_slash_110_dot__Regiment,数字差异,2/110. Regiment,第110步兵团第2营
 12573,id_unit_name_brief_2_slash_119_dot__Regiment,数字差异,2/119. Regiment,第119步兵团第2营
 12574,id_unit_name_brief_2_slash_120_dot__Regiment,数字差异,2/120. Regiment,第120步兵团第2营
-12875,id_unit_name_brief_34_dot__SS_minus_Frw_minus_GrD__singlequote_LN_singlequote_,行宽增长,34. SS-Frw-GrD 'LN',党卫军第34志愿掷弹兵师（LN）
+12874,id_unit_name_brief_34_dot__SS_minus_Div_dot___singlequote_LN_singlequote_,行宽增长,34. SS-Div. 'LN',党卫军第34“荷兰国土防卫队”志愿掷弹兵师
+12875,id_unit_name_brief_34_dot__SS_minus_Frw_minus_GrD__singlequote_LN_singlequote_,行宽增长,34. SS-Frw-GrD 'LN',党卫军第34“荷兰国土防卫队”志愿掷弹兵师
 13005,id_unit_name_brief_375_dot__ITB,行宽增长,375. ITB,第375独立坦克营
 13017,id_unit_name_brief_37_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,37. Army (1),第37集团军（1）
 13018,id_unit_name_brief_37_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,37. Army (2),第37集团军（2）
@@ -3556,11 +3594,13 @@ advance of 5th Panzer Army.
 13069,id_unit_name_brief_38_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,38. Army (3),第38集团军（3）
 13070,id_unit_name_brief_38_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,38. Army (4),第38集团军（4）
 13071,id_unit_name_brief_38_dot__Army__lparenthesis_5_rparenthesis_,行宽增长,38. Army (5),第38集团军（5）
-13088,id_unit_name_brief_38_dot__SS_minus_GrD__singlequote_N_singlequote_,行宽增长,38. SS-GrD 'N',党卫军第38掷弹兵师（N）
+13088,id_unit_name_brief_38_dot__SS_minus_GrD__singlequote_N_singlequote_,行宽增长,38. SS-GrD 'N',党卫军第38“尼伯龙根”掷弹兵师
 13092,id_unit_name_brief_390_dot__FA,行宽增长,390. FA,第390野战训练师
 13099,id_unit_name_brief_391_dot__FA,行宽增长,391. FA,第391野战训练师
 13154,id_unit_name_brief_3_dot__BG,行宽增长,3. BG,波兰第3山地旅
 13165,id_unit_name_brief_3_dot__DC__singlequote_PADA_singlequote_,拉丁字母,3. DC 'PADA',第3“PADA”快速师
+13168,id_unit_name_brief_3_dot__DF__singlequote_San_Marco_singlequote_,行宽增长,3. DF 'San Marco',意大利第3“圣马可”海军步兵师
+13177,id_unit_name_brief_3_dot__DM,行宽增长,3. DM,法国第3摩托化步兵师
 13185,id_unit_name_brief_3_dot__FjD,行宽增长,3. FjD,第3空降猎兵师
 13186,id_unit_name_brief_3_dot__GA,行宽增长,3. GA,近卫第3集团军
 13218,id_unit_name_brief_3_dot__Komp_dot__I_dot__slash_FjR1,数字差异,3. Komp. I./FjR1,德国第1空降猎兵团第1营第3连
@@ -3570,6 +3610,7 @@ advance of 5th Panzer Army.
 13230,id_unit_name_brief_3_dot__Metaxas,行宽增长,3. Metaxas,梅塔克萨斯防线（3）
 13236,id_unit_name_brief_3_dot__P____Pluk,行宽增长,3. Pěší Pluk,捷克斯洛伐克第3步兵团
 13251,id_unit_name_brief_3_dot__RdM,行宽增长/拉丁字母,3. RdM,第3部队（RdM）
+13252,id_unit_name_brief_3_dot__Reg_dot_,行宽增长,3. Reg.,挪威第3步兵团
 13264,id_unit_name_brief_3_dot__T_CC,行宽增长,3. T CC,第3“T”战斗指挥部
 13276,id_unit_name_brief_3_slash_109_dot__Regiment,数字差异,3/109. Regiment,第109步兵团第3营
 13277,id_unit_name_brief_3_slash_110_dot__Regiment,数字差异,3/110. Regiment,第110步兵团第3营
@@ -3588,8 +3629,8 @@ advance of 5th Panzer Army.
 13405,id_unit_name_brief_44_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,44. Army (2),第44集团军（2）
 13406,id_unit_name_brief_44_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,44. Army (3),第44集团军（3）
 13407,id_unit_name_brief_44_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,44. Army (4),第44集团军（4）
-13415,id_unit_name_brief_44_dot__ID__doublequote_HuD_doublequote_,拉丁字母,"44. ID ""HuD""",第44“HuD”步兵师
-13417,id_unit_name_brief_44_dot__ID__singlequote_HuD_singlequote_,拉丁字母,44. ID 'HuD',第44“HuD”步兵师
+13415,id_unit_name_brief_44_dot__ID__doublequote_HuD_doublequote_,行宽增长,"44. ID ""HuD""",第44“大团长与德意志团长”帝国掷弹兵师
+13417,id_unit_name_brief_44_dot__ID__singlequote_HuD_singlequote_,行宽增长,44. ID 'HuD',第44“大团长与德意志团长”帝国掷弹兵师
 13462,id_unit_name_brief_46_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,46. Army (1),第46集团军（1）
 13463,id_unit_name_brief_46_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,46. Army (2),第46集团军（2）
 13464,id_unit_name_brief_46_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,46. Army (3),第46集团军（3）
@@ -3604,6 +3645,8 @@ advance of 5th Panzer Army.
 13614,id_unit_name_brief_4_dot__LZ,行宽增长,4. LZ,克罗地亚第4猎兵旅
 13619,id_unit_name_brief_4_dot__Metaxas,行宽增长,4. Metaxas,梅塔克萨斯防线（4）
 13624,id_unit_name_brief_4_dot__P____Pluk,行宽增长,4. Pěší Pluk,捷克斯洛伐克第4步兵团
+13635,id_unit_name_brief_4_dot__Reg_dot_,行宽增长,4. Reg.,挪威第4步兵团
+13637,id_unit_name_brief_4_dot__SS__doublequote_Polizei_doublequote_,行宽增长,"4. SS ""Polizei""",党卫军第4“警察”装甲掷弹兵师
 13647,id_unit_name_brief_4_dot__T_bori_H,行宽增长,4. Tábori H,匈牙利第4野战补充步兵师
 13706,id_unit_name_brief_51_dot__Army_Reserves,行宽增长,51. Army Reserves,第51集团军预备队
 13707,id_unit_name_brief_51_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,51. Army (1),第51集团军（1）
@@ -3626,9 +3669,12 @@ advance of 5th Panzer Army.
 13873,id_unit_name_brief_58_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,58. Army (2),第58集团军（2）
 13874,id_unit_name_brief_58_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,58. Army (3),第58集团军（3）
 13875,id_unit_name_brief_58_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,58. Army (4),第58集团军（4）
+13916,id_unit_name_brief_5_dot__DM,行宽增长,5. DM,法国第5摩托化步兵师
 13921,id_unit_name_brief_5_dot__FjD,行宽增长,5. FjD,第5空降猎兵师
 13922,id_unit_name_brief_5_dot__GA,行宽增长,5. GA,近卫第5集团军
+13958,id_unit_name_brief_5_dot__LWF,行宽增长,5. LWF,德国第5空军野战师
 13969,id_unit_name_brief_5_dot__P____Pluk,行宽增长,5. Pěší Pluk,捷克斯洛伐克第5步兵团
+13977,id_unit_name_brief_5_dot__Reg_dot_,行宽增长,5. Reg.,挪威第5步兵团
 13996,id_unit_name_brief_5e_DBIM,行宽增长,5e DBIM,第5山地步兵半旅
 14007,id_unit_name_brief_60_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,60. Army (1),第60集团军（1）
 14008,id_unit_name_brief_60_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,60. Army (2),第60集团军（2）
@@ -3668,25 +3714,34 @@ advance of 5th Panzer Army.
 14227,id_unit_name_brief_6_dot__Leg_dot__Etrangere,行宽增长,6. Leg. Etrangere,法国外籍军团第6部队
 14230,id_unit_name_brief_6_dot__Metaxas,行宽增长,6. Metaxas,梅塔克萨斯防线（6）
 14234,id_unit_name_brief_6_dot__P____Pluk,行宽增长,6. Pěší Pluk,捷克斯洛伐克第6步兵团
+14243,id_unit_name_brief_6_dot__Reg_dot_,行宽增长,6. Reg.,挪威第6步兵团
 14251,id_unit_name_brief_6_dot__T_bori_H,行宽增长,6. Tábori H,匈牙利第6野战补充步兵师
 14420,id_unit_name_brief_7__CC_dot_NN_dot___singlequote_F_dot__Battisti_singlequote_,行宽增长,7ª CC.NN. 'F. Battisti',第7“F. 巴蒂斯蒂”黑衫军部队
 14449,id_unit_name_brief_7_dot__GA,行宽增长,7. GA,近卫第7集团军
 14457,id_unit_name_brief_7_dot__Gds_Army__lparenthesis_1_rparenthesis_,行宽增长,7. Gds Army (1),近卫第7集团军（1）
 14458,id_unit_name_brief_7_dot__Gds_Army__lparenthesis_2_rparenthesis_,行宽增长,7. Gds Army (2),近卫第7集团军（2）
 14459,id_unit_name_brief_7_dot__Gds_Army__lparenthesis_3_rparenthesis_,行宽增长,7. Gds Army (3),近卫第7集团军（3）
+14478,id_unit_name_brief_7_dot__LWF,行宽增长,7. LWF,德国第7空军野战师
 14482,id_unit_name_brief_7_dot__Metaxas,行宽增长,7. Metaxas,梅塔克萨斯防线（7）
+14497,id_unit_name_brief_7_dot__Reg_dot_,行宽增长,7. Reg.,挪威第7步兵团
+14500,id_unit_name_brief_7_dot__SS__doublequote_Prinz_Eugen_doublequote_,行宽增长,"7. SS ""Prinz Eugen""",党卫军第7“欧根亲王”志愿山地师
 14574,id_unit_name_brief_83_dot__Naval_Br,行宽增长,83. Naval Br,第83海军步兵旅
 14640,id_unit_name_brief_8_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,8. Army (1),第8集团军（1）
 14641,id_unit_name_brief_8_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,8. Army (2),第8集团军（2）
 14661,id_unit_name_brief_8_dot__GA,行宽增长,8. GA,近卫第8集团军
+14682,id_unit_name_brief_8_dot__LWF,行宽增长,8. LWF,德国第8空军野战师
+14695,id_unit_name_brief_8_dot__Reg_dot_,行宽增长,8. Reg.,挪威第8步兵团
 14705,id_unit_name_brief_8_dot__T_bori_H,行宽增长,8. Tábori H,匈牙利第8野战补充步兵师
 14714,id_unit_name_brief_8th_Durham_Light,行宽增长,8th Durham Light,第8达拉谟轻步兵部队
 14806,id_unit_name_brief_9_dot__Army__lparenthesis_1_rparenthesis_,行宽增长,9. Army (1),第9集团军（1）
 14807,id_unit_name_brief_9_dot__Army__lparenthesis_2_rparenthesis_,行宽增长,9. Army (2),第9集团军（2）
 14808,id_unit_name_brief_9_dot__Army__lparenthesis_3_rparenthesis_,行宽增长,9. Army (3),第9集团军（3）
 14809,id_unit_name_brief_9_dot__Army__lparenthesis_4_rparenthesis_,行宽增长,9. Army (4),第9集团军（4）
+14817,id_unit_name_brief_9_dot__DM,行宽增长,9. DM,法国第9摩托化步兵师
 14827,id_unit_name_brief_9_dot__GA,行宽增长,9. GA,近卫第9集团军
 14852,id_unit_name_brief_9_dot__Metaxas,行宽增长,9. Metaxas,梅塔克萨斯防线（9）
+14863,id_unit_name_brief_9_dot__Reg_dot_,行宽增长,9. Reg.,挪威第9步兵团
+14867,id_unit_name_brief_9_dot__SS_minus_PzD,行宽增长,9. SS-PzD,党卫军第9“霍亨施陶芬”装甲师
 14892,id_unit_name_brief_AHSP,行宽增长,AHSP,奥洛涅茨同族战士营
 14903,id_unit_name_brief_Abyssinian_irregulars_I,数字差异,Abyssinian irregulars I,阿比西尼亚第1非正规军
 14904,id_unit_name_brief_Abyssinian_irregulars_II,数字差异,Abyssinian irregulars II,阿比西尼亚第2非正规军
@@ -3703,7 +3758,8 @@ advance of 5th Panzer Army.
 15042,id_unit_name_brief_CSH,拉丁字母,CSH,CSH部队
 15047,id_unit_name_brief_Cairo_Garrison_III,拉丁字母,Cairo Garrison III,开罗驻军III
 15052,id_unit_name_brief_Canal_Troops_III,拉丁字母,Canal Troops III,运河部队III
-15063,id_unit_name_brief_Centauro__lparenthesis_parts_rparenthesis_,行宽增长,Centauro (parts),半人马（部分兵力）
+15060,id_unit_name_brief_Cav_dot__Group_8__lparenthesis_1_rparenthesis_,行宽增长,Cav. Group 8 (1),罗马尼亚第8骑兵集群（1）
+15061,id_unit_name_brief_Cav_dot__Group_8__lparenthesis_2_rparenthesis_,行宽增长,Cav. Group 8 (2),罗马尼亚第8骑兵集群（2）
 15072,id_unit_name_brief_Coastal_Army_III,拉丁字母,Coastal Army III,滨海集团军III
 15077,id_unit_name_brief_Corpul_II_dot_,数字差异,Corpul II.,罗马尼亚第2军
 15078,id_unit_name_brief_Corpul_IV_dot_,数字差异,Corpul IV.,罗马尼亚第4军
@@ -3721,9 +3777,17 @@ advance of 5th Panzer Army.
 15360,id_unit_name_brief_FWS,拉丁字母,FWS,FWS守备部队
 15399,id_unit_name_brief_Fj_dot_Pio_dot_Btl_dot___lparenthesis__plus__rparenthesis_,行宽增长,Fj.Pio.Btl. (+),伞兵工兵营（加强）
 15443,id_unit_name_brief_GJR_dot__138,行宽增长,GJR. 138,第138山地猎兵团
+15444,id_unit_name_brief_GR_dot__136,行宽增长,GR. 136,第136山地猎兵团
+15445,id_unit_name_brief_GR_dot__143,行宽增长,GR. 143,第143山地猎兵团
 15467,id_unit_name_brief_GjR_100,行宽增长,GjR 100,第100山地猎兵团
 15468,id_unit_name_brief_GjR_85,行宽增长,GjR 85,第85山地猎兵团
+15472,id_unit_name_brief_Gr_dot_D_dot_,行宽增长,Gr.D.,“大德意志”摩托化步兵师
 15484,id_unit_name_brief_Gr_dot__B_ttcher,行宽增长,Gr. Böttcher,伯特歇尔战斗群
+15598,id_unit_name_brief_Gr_minus_Reg_dot__1__doublequote_HG_doublequote_,行宽增长,"Gr-Reg. 1 ""HG""",第1“赫尔曼·戈林”掷弹兵团
+15599,id_unit_name_brief_Gr_minus_Reg_dot__1__singlequote_HG_singlequote_,行宽增长,Gr-Reg. 1 'HG',第1“赫尔曼·戈林”掷弹兵团
+15600,id_unit_name_brief_Gr_minus_Reg_dot__2__doublequote_HG_doublequote_,行宽增长,"Gr-Reg. 2 ""HG""",第2“赫尔曼·戈林”掷弹兵团
+15601,id_unit_name_brief_Gr_minus_Reg_dot__2__singlequote_HG_singlequote_,行宽增长,Gr-Reg. 2 'HG',第2“赫尔曼·戈林”掷弹兵团
+15615,id_unit_name_brief_Gro_deutschland_Div_dot_,行宽增长,Großdeutschland Div.,“大德意志”装甲掷弹兵师
 15644,id_unit_name_brief_HG_Bedford,行宽增长,HG Bedford,贝德福德本土防卫队
 15645,id_unit_name_brief_HG_Birmingham,行宽增长,HG Birmingham,伯明翰本土防卫队
 15646,id_unit_name_brief_HG_Boston,行宽增长,HG Boston,波士顿本土防卫队
@@ -3826,6 +3890,8 @@ advance of 5th Panzer Army.
 15803,id_unit_name_brief_I_slash_42_Inf_Bat_dot_,数字差异,I/42 Inf Bat.,第42团1营
 15804,id_unit_name_brief_I_slash_FJR_2,数字差异,I/FJR 2,第2空降猎兵团1营
 15815,id_unit_name_brief_Italian_Elements,行宽增长,Italian Elements,意大利部队的一部
+15817,id_unit_name_brief_J_ger_minus_Reg_dot___doublequote_HG_doublequote_,行宽增长,"Jäger-Reg. ""HG""",“赫尔曼·戈林”猎兵团
+15818,id_unit_name_brief_J_ger_minus_Reg_dot___singlequote_HG_singlequote_,行宽增长,Jäger-Reg. 'HG',“赫尔曼·戈林”猎兵团
 15824,id_unit_name_brief_KB_Komovi,行宽增长,KB Komovi,科莫维骑兵（KB）
 15878,id_unit_name_brief_KG_XXXX_PzK,数字差异,KG XXXX PzK,第40装甲军战斗群
 15935,id_unit_name_brief_KODAT,行宽增长,KODAT,德阿部队指挥部
@@ -3837,6 +3903,7 @@ advance of 5th Panzer Army.
 15978,id_unit_name_brief_LI_dot__AK,数字差异,LI. AK,第51军
 15981,id_unit_name_brief_LOW,行宽增长,LOW,海岸陆上防御部队
 15986,id_unit_name_brief_LVIII_dot__PzK,数字差异,LVIII. PzK,第58装甲军
+15987,id_unit_name_brief_LWF__singlequote_Italien_singlequote_,行宽增长,LWF 'Italien',德国“意大利”空军野战师
 15991,id_unit_name_brief_LXXIV_dot__AK,数字差异,LXXIV. AK,第74军
 15992,id_unit_name_brief_LXXV_dot__Btl_coloniale,数字差异,LXXV. Btl coloniale,第75殖民地营
 15993,id_unit_name_brief_LXXXIV_dot__AK,数字差异,LXXXIV. AK,第84军
@@ -3857,6 +3924,7 @@ advance of 5th Panzer Army.
 16061,id_unit_name_brief_OW_Ko_cierzyna,行宽增长,OW Kościerzyna,科希切日纳OW部队
 16079,id_unit_name_brief_Ost_dot__595,行宽增长,Ost. 595,第595东部部队
 16094,id_unit_name_brief_Panzer_minus_Reg_dot__HG,行宽增长,Panzer-Reg. HG,“赫尔曼·戈林”装甲团
+16095,id_unit_name_brief_Panzer_minus_Reg_dot___singlequote_HG_singlequote_,行宽增长,Panzer-Reg. 'HG',“赫尔曼·戈林”装甲团
 16097,id_unit_name_brief_Partisans_I,数字差异,Partisans I,第1游击队
 16098,id_unit_name_brief_Partisans_II,数字差异,Partisans II,第2游击队
 16099,id_unit_name_brief_Partisans_III,数字差异,Partisans III,第3游击队
@@ -3870,10 +3938,13 @@ advance of 5th Panzer Army.
 16107,id_unit_name_brief_Partisans_XI,数字差异,Partisans XI,第11游击队
 16108,id_unit_name_brief_Partisans_XII,数字差异,Partisans XII,第12游击队
 16125,id_unit_name_brief_Pomorze_BK,行宽增长,Pomorze BK,波美拉尼亚骑兵旅
+16145,id_unit_name_brief_PzD_HG,行宽增长,PzD HG,“赫尔曼·戈林”装甲师
 16157,id_unit_name_brief_PzFAD__singlequote_Tatra_singlequote_,行宽增长,PzFAD 'Tatra',“塔特拉”装甲野战训练师
 16170,id_unit_name_brief_PzGr_minus_Reg_dot___singlequote_Afrika_singlequote_,行宽增长,PzGr-Reg. 'Afrika',“非洲”装甲掷弹兵团
 16179,id_unit_name_brief_PzJg_minus_Br_dot__HG,行宽增长,PzJg-Br. HG,“赫尔曼·戈林”坦克歼击旅
 16201,id_unit_name_brief_Pzgr_minus_Brig_dot__10,行宽增长,Pzgr-Brig. 10,第10装甲掷弹兵旅
+16210,id_unit_name_brief_Pzgr_minus_Reg_dot__1__singlequote_HG_singlequote_,行宽增长,Pzgr-Reg. 1 'HG',第1“赫尔曼·戈林”装甲掷弹兵团
+16214,id_unit_name_brief_Pzgr_minus_Reg_dot__2__singlequote_HG_singlequote_,行宽增长,Pzgr-Reg. 2 'HG',第2“赫尔曼·戈林”装甲掷弹兵团
 16221,id_unit_name_brief_Pzgr_minus_Reg_dot__47__lparenthesis__plus__rparenthesis_,行宽增长,Pzgr-Reg. 47 (+),第47装甲掷弹兵团（加强）
 16228,id_unit_name_brief_RAF_Ground_Crews_III,拉丁字母,RAF Ground Crews III,英国皇家空军地勤人员III
 16277,id_unit_name_brief_Raja_JP_dot__5,行宽增长,Raja JP. 5,第5边防猎兵营
@@ -3892,11 +3963,59 @@ advance of 5th Panzer Army.
 16375,id_unit_name_brief_SF_d_singlequote_Altkirch,行宽增长,SF d'Altkirch,阿尔特基什设防区
 16376,id_unit_name_brief_SF_d_singlequote_Erstein,行宽增长,SF d'Erstein,埃尔施泰因设防区
 16380,id_unit_name_brief_SS_GR_dot__12,行宽增长,SS GR. 12,党卫军第12山地猎兵团
+16389,id_unit_name_brief_SS__Das_Reich_,数字差异,SS ‘Das Reich’,党卫军第2“帝国”装甲师
+16390,id_unit_name_brief_SS__Das_Reich___lparenthesis_KG_rparenthesis_,数字差异,SS ‘Das Reich’ (KG),党卫军第2“帝国”装甲师（战斗群）
+16391,id_unit_name_brief_SS__Das_Reich___lparenthesis_Tle_rparenthesis_,数字差异,SS ‘Das Reich’ (Tle),党卫军第2“帝国”装甲师（一部）
+16392,id_unit_name_brief_SS__Frundsberg_,数字差异,SS ‘Frundsberg’,党卫军第10“弗伦茨贝格”装甲师
+16393,id_unit_name_brief_SS__Hofenstaufen_,数字差异,SS ‘Hofenstaufen’,党卫军第9“霍亨施陶芬”装甲师
+16394,id_unit_name_brief_SS__LSSAH_,数字差异,SS ‘LSSAH’,党卫军第1“阿道夫·希特勒警卫旗队”装甲师
+16395,id_unit_name_brief_SS__LSSAH___lparenthesis_KG_rparenthesis_,数字差异,SS ‘LSSAH’ (KG),党卫军第1“阿道夫·希特勒警卫旗队”装甲师（战斗群）
+16396,id_unit_name_brief_SS__LSSAH___lparenthesis_Tle_rparenthesis_,数字差异,SS ‘LSSAH’ (Tle),党卫军第1“阿道夫·希特勒警卫旗队”装甲师（一部）
+16397,id_unit_name_brief_SS__Nederland_,数字差异,SS ‘Nederland’,党卫军第23“尼德兰”志愿装甲掷弹兵师
+16398,id_unit_name_brief_SS__Nordland_,数字差异,SS ‘Nordland’,党卫军第11“北欧”志愿装甲掷弹兵师
+16399,id_unit_name_brief_SS__Nordland___lparenthesis_Ma_rparenthesis_,数字差异,SS ‘Nordland’ (Ma),党卫军第11“北欧”志愿装甲掷弹兵师（主力）
+16400,id_unit_name_brief_SS__Nordland___lparenthesis_Tle_rparenthesis_,数字差异,SS ‘Nordland’ (Tle),党卫军第11“北欧”志愿装甲掷弹兵师（一部）
+16401,id_unit_name_brief_SS__Totenkopf_,数字差异,SS ‘Totenkopf’,党卫军第3“骷髅”装甲师
+16402,id_unit_name_brief_SS__Totenkopf___lparenthesis_KG_rparenthesis_,数字差异,SS ‘Totenkopf’ (KG),党卫军第3“骷髅”装甲师（战斗群）
+16403,id_unit_name_brief_SS__Totenkopf___lparenthesis_Ma_rparenthesis_,行宽增长/数字差异,SS ‘Totenkopf’ (Ma),党卫军第3“骷髅”装甲师（主力）
+16404,id_unit_name_brief_SS__Totenkopf___lparenthesis_Tle_rparenthesis_,行宽增长/数字差异,SS ‘Totenkopf’ (Tle),党卫军第3“骷髅”装甲师（一部）
+16405,id_unit_name_brief_SS__Wiking_,行宽增长,SS ‘Wiking’,党卫军“维京”装甲掷弹兵师
+16406,id_unit_name_brief_SS__Wiking___lparenthesis_Ma_rparenthesis_,数字差异,SS ‘Wiking’ (Ma),党卫军第5“维京”装甲师（主力）
+16407,id_unit_name_brief_SS__Wiking___lparenthesis_Tle_rparenthesis_,数字差异,SS ‘Wiking’ (Tle),党卫军第5“维京”装甲师（一部）
+16414,id_unit_name_brief_SS__singlequote_DR_singlequote_,行宽增长,SS 'DR',党卫军“帝国”摩托化师
+16415,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote_,数字差异,SS 'Das Reich',党卫军第2“帝国”装甲师
+16418,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote___lparenthesis_Tle_dot__rparenthesis_,行宽增长,SS 'Das Reich' (Tle.),党卫军“帝国”装甲掷弹兵师（一部）
+16419,id_unit_name_brief_SS__singlequote_Florian_Geyer_singlequote_,数字差异,SS 'Florian Geyer',党卫军第8“弗洛里安·盖尔”骑兵师
+16420,id_unit_name_brief_SS__singlequote_Florian_Geyer_singlequote___lparenthesis_Rst_rparenthesis_,数字差异,SS 'Florian Geyer' (Rst),党卫军第8“弗洛里安·盖尔”骑兵师（残部）
+16421,id_unit_name_brief_SS__singlequote_Galizische_Nr_dot_1_singlequote_,数字差异,SS 'Galizische Nr.1',党卫军第14“加利西亚第1”武装掷弹兵师
+16422,id_unit_name_brief_SS__singlequote_Galizische_Nr_dot_1_singlequote___lparenthesis_Tle_dot__rparenthesis_,数字差异,SS 'Galizische Nr.1' (Tle.),党卫军第14“加利西亚第1”武装掷弹兵师（一部）
+16423,id_unit_name_brief_SS__singlequote_Handschar_singlequote_,数字差异,SS 'Handschar',党卫军第13“弯刀”武装山地师
+16424,id_unit_name_brief_SS__singlequote_Hitlerjugend_singlequote_,数字差异,SS 'Hitlerjugend',党卫军第12“希特勒青年团”装甲师
+16425,id_unit_name_brief_SS__singlequote_Horst_Wessel_singlequote_,数字差异,SS 'Horst Wessel',党卫军第18“霍斯特·威塞尔”志愿装甲掷弹兵师
+16426,id_unit_name_brief_SS__singlequote_Hunyadi_singlequote_,数字差异,SS 'Hunyadi',党卫军第25“匈雅提”武装掷弹兵师
+16428,id_unit_name_brief_SS__singlequote_LSSAH_singlequote___lparenthesis_Tle_dot__rparenthesis_,行宽增长,SS 'LSSAH' (Tle.),党卫军“阿道夫·希特勒警卫旗队”装甲掷弹兵师（一部）
+16429,id_unit_name_brief_SS__singlequote_L_tzow_singlequote_,数字差异,SS 'Lützow',党卫军第37“吕佐夫”志愿骑兵师
+16430,id_unit_name_brief_SS__singlequote_Maria_Theresia_singlequote_,数字差异,SS 'Maria Theresia',党卫军第22“玛丽亚·特蕾西亚”志愿骑兵师
+16431,id_unit_name_brief_SS__singlequote_Polizei_singlequote_,数字差异,SS 'Polizei',党卫军第4“警察”装甲掷弹兵师
+16432,id_unit_name_brief_SS__singlequote_Polizei_singlequote___lparenthesis_Tle_rparenthesis_,数字差异,SS 'Polizei' (Tle),党卫军第4“警察”装甲掷弹兵师（一部）
+16433,id_unit_name_brief_SS__singlequote_Prinz_Eugen_singlequote_,数字差异,SS 'Prinz Eugen',党卫军第7“欧根亲王”志愿山地师
+16434,id_unit_name_brief_SS__singlequote_Prinz_Eugen_singlequote___lparenthesis_Tle_rparenthesis_,数字差异,SS 'Prinz Eugen' (Tle),党卫军第7“欧根亲王”志愿山地师（一部）
+16435,id_unit_name_brief_SS__singlequote_RF_minus_SS_singlequote_,数字差异,SS 'RF-SS',党卫军第16“党卫军全国领袖”装甲掷弹兵师
+16436,id_unit_name_brief_SS__singlequote_Skanderbeg_singlequote_,数字差异,SS 'Skanderbeg',党卫军第21“斯坎德培”武装山地师
+16437,id_unit_name_brief_SS__singlequote_Skanderbeg_singlequote___lparenthesis_KG_rparenthesis_,数字差异,SS 'Skanderbeg' (KG),党卫军第21“斯坎德培”武装山地师（战斗群）
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,数字差异,SS 'Wiking',党卫军第5“维京”装甲师
+16447,id_unit_name_brief_SS_minus_Br_dot___Wallonien_,行宽增长/数字差异,SS-Br. ‘Wallonien’,党卫军第5“瓦隆”志愿突击旅
+16448,id_unit_name_brief_SS_minus_Br_dot___Wallonien___lparenthesis_KG_rparenthesis_,行宽增长/数字差异,SS-Br. ‘Wallonien’ (KG),党卫军第5“瓦隆”志愿突击旅（战斗群）
+16449,id_unit_name_brief_SS_minus_Br_dot___Wallonien___lparenthesis_Ma_rparenthesis_,行宽增长/数字差异,SS-Br. ‘Wallonien’ (Ma),党卫军第5“瓦隆”志愿突击旅（主力）
+16450,id_unit_name_brief_SS_minus_Br_dot___Wallonien___lparenthesis_Tle_rparenthesis_,行宽增长/数字差异,SS-Br. ‘Wallonien’ (Tle),党卫军第5“瓦隆”志愿突击旅（一部）
+16451,id_unit_name_brief_SS_minus_Brig_dot___Wallonien_,行宽增长/数字差异,SS-Brig. ‘Wallonien’,党卫军第5“瓦隆”志愿突击旅
+16453,id_unit_name_brief_SS_minus_IR__singlequote_AH_singlequote_,行宽增长,SS-IR 'AH',党卫军“阿道夫·希特勒警卫旗队”步兵团
+16460,id_unit_name_brief_SS_minus_SB__doublequote_Wallonien_doublequote_,数字差异,"SS-SB ""Wallonien""",党卫军第5“瓦隆”志愿突击旅
 16469,id_unit_name_brief_Saida_Sector_III,拉丁字母,Saida Sector III,赛达分区III
 16484,id_unit_name_brief_Sector_Reserve_III,拉丁字母,Sector Reserve III,第III区预备队
 16486,id_unit_name_brief_Sevastopol_Fortress__lparenthesis_III_rparenthesis_,拉丁字母,Sevastopol Fortress (III),塞瓦斯托波尔要塞（III）
 16516,id_unit_name_brief_Sperrvbd_dot___singlequote_Bode_singlequote_,行宽增长,Sperrvbd. 'Bode',“博德”阻击部队
-16533,id_unit_name_brief_Stu_dot_Brig_dot__R_dot_F_dot__SS,行宽增长,Stu.Brig. R.F. SS,“RF SS”突击旅
+16533,id_unit_name_brief_Stu_dot_Brig_dot__R_dot_F_dot__SS,行宽增长,Stu.Brig. R.F. SS,“党卫军全国领袖”突击旅
 16544,id_unit_name_brief_Szent_L_szl__H,行宽增长,Szent László H,“圣拉斯洛”步兵师
 16545,id_unit_name_brief_TANCAZO,拉丁字母,TANCAZO,TANCAZO
 16546,id_unit_name_brief_TBF,行宽增长,TBF,弗里斯兰防区部队
@@ -3957,7 +4076,7 @@ advance of 5th Panzer Army.
 16706,id_unit_name_brief_XXV_dot__Brigata_coloniale,数字差异,XXV. Brigata coloniale,第25殖民地旅
 16707,id_unit_name_brief_XXXXVII_dot__PzK,数字差异,XXXXVII. PzK,第47装甲军
 16708,id_unit_name_brief_XXX_Corps,数字差异,XXX Corps,英国第30军
-16709,id_unit_name_brief_XXX_dot__CA,数字差异,XXX. CA,第30军
+16709,id_unit_name_brief_XXX_dot__CA,数字差异,XXX. CA,意大利第30军
 16710,id_unit_name_brief_XXX_dot__Corpo__lparenthesis_remnants_rparenthesis_,数字差异,XXX. Corpo (remnants),第30军（残部）
 16711,id_unit_name_brief_XX_dot__AK__lparenthesis_Remnants_rparenthesis_,数字差异,XX. AK (Remnants),第20军（残部）
 16712,id_unit_name_brief_XX_dot__Brigata_coloniale,数字差异,XX. Brigata coloniale,第20殖民地旅
@@ -3966,9 +4085,14 @@ advance of 5th Panzer Army.
 16715,id_unit_name_brief_X___,数字差异,X ΜΠ,希腊第10步兵师
 16716,id_unit_name_brief_X_dot__Brigate_coloniale,数字差异,X. Brigate coloniale,第10殖民地旅
 16717,id_unit_name_brief_X_dot__MP,数字差异,X. MP,希腊第10步兵师
-16721,id_unit_name_brief__Gro_deutschland__Div_dot___lparenthesis_Tle_rparenthesis_,行宽增长,‘Großdeutschland’ Div. (Tle),“大德意志”师（部分兵力）
+16719,id_unit_name_brief__Gro_deutschland__Div_dot_,行宽增长,‘Großdeutschland’ Div.,“大德意志”装甲掷弹兵师
+16720,id_unit_name_brief__Gro_deutschland__Div_dot___lparenthesis_KG_rparenthesis_,行宽增长,‘Großdeutschland’ Div. (KG),“大德意志”装甲掷弹兵师（战斗群）
+16721,id_unit_name_brief__Gro_deutschland__Div_dot___lparenthesis_Tle_rparenthesis_,行宽增长,‘Großdeutschland’ Div. (Tle),“大德意志”装甲掷弹兵师（一部）
 16725,id_unit_name_brief__doublequote_23_Marzo_doublequote__CCNN,数字差异,"""23 Marzo"" CCNN",“3月23日”黑衫师
 16726,id_unit_name_brief__doublequote_3_Gennaio_doublequote__CCNN,数字差异,"""3 Gennaio"" CCNN",“1月3日”黑衫师
+16728,id_unit_name_brief__doublequote_Gro_deutschland_doublequote__Div_dot_,行宽增长,"""Großdeutschland"" Div.",“大德意志”装甲掷弹兵师
+16731,id_unit_name_brief__singlequote_Gro_deutschland_singlequote_,行宽增长,'Großdeutschland',“大德意志”摩托化步兵师
+16732,id_unit_name_brief__singlequote_Gro_deutschland_singlequote__Div_dot_,行宽增长,'Großdeutschland' Div.,“大德意志”装甲掷弹兵师
 16741,id_unit_name_brief_aaa,拉丁字母,aaa,aaa
 16750,id_unit_name_brief_cro_underscore_inf_underscore_44,拉丁字母,cro_inf_44,cro_inf_44
 16788,id_unit_name_full_2_dot__Divisione_Granatieri__singlequote_Littorio_singlequote_,行宽增长,2. Divisione Granatieri 'Littorio',第2“利托里奥”掷弹兵师

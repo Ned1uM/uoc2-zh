@@ -30,6 +30,29 @@ class CycleTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             gate(7741,11102,"awaiting_game_test")
 
+    def test_completed_corrections(self):
+        from review_cycle import TOTAL, check_corrections, edit_digest
+        old = {1: "旧译", 2: "未改"}
+        rows = {1: dict(text="新译", review="待合并复核 R_a"),
+                2: dict(text="未改", review="独立复核 R_b")}
+        cfg = dict(stage="planning", build=1, stable="v1.0.0")
+        scope = dict(version="v1.0.1-rc.1", base_tag=cfg["stable"], build=1,
+                     scope={"units": [1]}, edits_sha256=edit_digest([(1, "旧译", "新译")]))
+        def check(current=rows, merged=TOTAL, added=0, status=cfg, frozen=scope):
+            check_corrections(current, merged, added, status, frozen, old)
+        check()
+        for args in [dict(merged=TOTAL-1), dict(added=1), dict(status=dict(cfg, stage="stable")),
+                     dict(current={**rows, 2: dict(rows[2], review="待裁决")}),
+                     dict(current={**rows, 1: dict(rows[1], text="未批准")}),
+                     dict(current={**rows, 1: dict(rows[1], text="旧译")}),
+                     dict(current={**rows, 2: dict(rows[2], review="待合并复核 R_b")}),
+                     dict(frozen=dict(scope, base_tag="v0.9.0")), dict(frozen=dict(scope, build=2)),
+                     dict(frozen=dict(scope, scope={"units": [1, 1]})),
+                     dict(frozen=dict(scope, scope={"units": [1, 2]})),
+                     dict(frozen=dict(scope, scope={"units": [2]}))]:
+            with self.subTest(args=args), self.assertRaises(ValueError):
+                check(**args)
+
     def test_guards(self):
         import merge
         import review_cycle
@@ -39,6 +62,14 @@ class CycleTests(unittest.TestCase):
             base.assert_not_called()
             with self.assertRaisesRegex(ValueError,"未合并"):
                 build.run(None,None,False)
+        pending = {1: {"review": "待合并复核 R_a"}}
+        with patch("review_cycle.snapshot", return_value=(pending, 16805, 0)):
+            with self.assertRaisesRegex(ValueError, "未合并"):
+                build.run(None, None, False)
+            with patch.object(merge, "sha", return_value="drift"), patch.object(merge, "base") as base:
+                with self.assertRaisesRegex(ValueError, "范围指纹"):
+                    merge.run(corrections=("v1.5.2-rc.1", "expected"))
+                base.assert_not_called()
 
     def test_merge_in_memory(self):
         import json
@@ -141,7 +172,9 @@ class MaintenanceTests(unittest.TestCase):
     def test_writes_blocked(self):
         cfg, groups = load_project()
         base = scope_baseline(cfg)
-        with patch.object(build, "candidate_data") as prepare, patch.object(Path, "mkdir") as mkdir:
+        # Exercise stage and version guards independently of unmerged reviews in this checkout.
+        with patch("review_cycle.snapshot", return_value=({}, 16805, 0)), \
+                patch.object(build, "candidate_data") as prepare, patch.object(Path, "mkdir") as mkdir:
             with patch.object(build, "load_project", return_value=({**cfg, "stage": "planning"}, groups)):
                 for verify_only in (True, False):
                     with self.assertRaisesRegex(ValueError, "工作稿"):

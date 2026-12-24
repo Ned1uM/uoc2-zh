@@ -17,7 +17,9 @@
 - 新分片只用 n、note 和可选 text。裁决待决项须写完整 text 并撤下对应 pending 行。旧项有证据才在原生效行更新完整 text 和新 note，裁决时去掉存疑标记，保留原始回稿和 Git 历史。直审存疑只记在 review_queue/任务号.pending.jsonl，附 n、state=存疑、note，不写生效分片。
 - 分片按批同步，不移动或清空。实时数和查询由工具叠加分片生成。PROGRESS.md、translation_status.json 和 CSV 只反映上次合并，离线页以导出为准。节点操作见[Sol 指南](SOL_HANDOFF.md)。
 
-最终节点的所有常规复核已完成且剩余项均为存疑时，用户明确同意保留暂定译文，方可使用 `tools/merge.py --apply --final-with-deferred`。保持原进度计数，仅接受实际验收与必要旧项修正。当前收尾记录见 [v1.5.0 验收](reports/v1.5.0-acceptance.md)。
+最终节点的所有常规复核已完成且剩余项均为存疑时，用户明确同意保留暂定译文，方可使用 `tools/merge.py --apply --final-with-deferred`。保持原进度计数，仅接受实际验收与必要旧项修正。当时收尾记录见 [v1.5.0 验收](reports/v1.5.0-acceptance.md)。
+
+全量复核已完成、只有旧项改译且用户授权交付时，在 planning 阶段以稳定版快照为基线，先从获准的对照表冻结[候选范围](reports/v1.5.2-rc.1-scope.json)。`edits_sha256` 由 `review_cycle.edit_digest` 对序号、稳定译文、批准译文的三元组计算。用 `tools/merge.py --apply --corrections <候选号> <范围文件SHA256>` 一次合并。待合并序号、实际改译、冻结清单和译文指纹必须全部吻合。无新增复核，不重复计数。
 
 ## 分级验收与额度控制
 

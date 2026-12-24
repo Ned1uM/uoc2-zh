@@ -1,0 +1,513 @@
+﻿序号,模块,键路径,英文,稳定版译文,候选译文,复核依据
+2919,entities,id_bul_s_arm_dlc9_brief,Bulgarian Tank,保加利亚坦克,保加利亚坦克部队,v1.5.2 1种类型，1个共用名称。保加利亚装甲旅使用的装甲型。与2938统一坦克部队，区别单辆坦克。见专项表 2919。
+2976,entities,id_pol_s_tank_dlc9_brief,Polish Tank,波兰坦克,波兰坦克部队,v1.5.2 2种类型，2个共用名称。两种波兰装甲型均指编组，联查2938。见专项表 2976。
+2987,entities,id_ger_gd_dlc8_brief,Großdeutschland,大德意志,大德意志装甲部队,v1.5.2 3种类型，5个共用名称。三种 ger_gd 型均为装甲类，保留专名，蓝字补明游戏兵种。见专项表 2987。
+3754,entities,id_ger_lwf_42_brief,German Luftwaffe,德国空军,德国空军地面部队,v1.5.2 6种类型，51个共用名称。六种步行母型共用，涵盖空军野战师、高射炮师、应急营等地面作战单位。见专项表 3754。
+3851,entities,id_ita_allied_43_brief,Italian Infantry,意大利步兵,意大利步兵（盟军）,v1.5.2 2种类型，29个共用名称。两个 ita_allied 型均为盟军阵营，区别3857意大利和3898社会共和国步兵。见专项表 3851。
+3898,entities,id_rsi_inf_43_brief,Italian Infantry,意大利步兵,意大利社会共和国步兵,v1.5.2 2种类型，14个共用名称。两种母类型仅用于 rsi，国名依4144，区别意军盟军侧3851。见专项表 3898。
+3924,entities,id_ger_lehr_41_brief,German Training Unit,德国训练部队,德国教导部队,v1.5.2 2种类型，1个共用名称。两种类型均只对应16006第900教导旅，Lehr 和 Training Unit 依既有教导部队译法统一。见专项表 3924。
+3935,entities,id_sov_tank_44_brief,Soviet Tank,苏联坦克,苏联坦克部队,v1.5.2 16种类型，203个共用名称。苏军坦克旅、师等多层级共用，与2938统一类别，不固定层级。见专项表 3935。
+4029,entities,id_us_arm_cc_42_brief,US Combat Command,美军战斗群,美军装甲战斗群,v1.5.2 5种类型，55个共用名称。五种美军装甲战斗群母型，涵盖师属战斗群和临时编组，补装甲。见专项表 4029。
+4115,entities,id_ita_mot_40_brief,Italian Motortransport,意大利汽车运输部队,意大利车运步兵,v1.5.2 2种类型，2个共用名称。都灵、帕苏比奥两个可车运步兵师。Motortransport 在此指运载方式，区别运输勤务。见专项表 4115。
+4122,entities,id_pol_mtn_39_brief,Polish Mountain Division,波兰山地师,波兰山地部队,v1.5.2 1种类型，5个共用名称。波兰山地旅、师共用，德文也作山地兵，不能限定师级。见专项表 4122。
+4136,entities,id_yug_mtn_41_brief,Yugoslav Mountain Division,南斯拉夫山地师,南斯拉夫山地部队,v1.5.2 1种类型，3个共用名称。三个使用者均为旅，德文也作山地兵，避免用师字误导。见专项表 4136。
+10369,units,id_unit_name_brief_100_dot__Jg__lparenthesis_Tle_rparenthesis_,100. Jg (Tle),第100猎兵师（部分兵力）,第100猎兵师（一部）,100. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 100，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+10381,units,id_unit_name_brief_101_dot__J_ger__lparenthesis_Tle_dot__rparenthesis_,101. Jäger (Tle.),第101猎兵师（部分兵力）,第101猎兵师（一部）,"101. Jäger (Tle.) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_eng_42, ger_wjag_dlc5 表示部分兵力的白字尾注统一写“（一部）”。"
+10383,units,id_unit_name_brief_101_dot__Jg__lparenthesis_Tle_dot__rparenthesis_,101. Jg (Tle.),第101猎兵师（部分兵力）,第101猎兵师（一部）,"101. Jg (Tle.) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_jag_dlc9, ger_towed_at_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+10384,units,id_unit_name_brief_101_dot__Jg__lparenthesis_Tle_rparenthesis_,101. Jg (Tle),第101猎兵师（部分兵力）,第101猎兵师（一部）,101. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 101，现译保留；ger_jag_dlc8；dlc8/data/campaigns/kursk.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+10396,units,id_unit_name_brief_102_dot__ID__lparenthesis_Tle_rparenthesis_,102. ID (Tle),第102步兵师（部分兵力）,第102步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+10432,units,id_unit_name_brief_106_dot__ID__lparenthesis_Tle_rparenthesis_,106. ID (Tle),第106步兵师（部分兵力）,第106步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_at_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+10451,units,id_unit_name_brief_108_dot__LD,108. LD,第108轻型师,匈牙利第108轻型师,v1.5.2 1942-05-12，蓝字3846。匈军轻型师的游戏类型为步兵。LD 与德军同形，原译装甲二字不成立。见专项表 10451。
+10469,units,id_unit_name_brief_10_dot__Bosanska_Div_dot_,10. Bosanska Div.,波斯尼亚第10师,南斯拉夫第10“波斯尼亚”步兵师,v1.5.2 1941-04-06，蓝字4135。1941年4月南斯拉夫师，Bosanska 为师名，德文明确加引号，原中文为步兵师。见专项表 10469。
+10471,units,id_unit_name_brief_10_dot__DI,10. DI,第10步兵师,法国第10步兵师,"v1.5.2 1940-04-18至1945-06-20，蓝字3625,4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 10471。"
+10474,units,id_unit_name_brief_10_dot__Divizija,10. Divizija,第10师,克罗地亚第10师,v1.5.2 仅名册，蓝字3610。同组第10师仅有克罗地亚根定义，与第11、12师统一国别。见专项表 10474。
+10490,units,id_unit_name_brief_10_dot__Hadoszt_ly__lparenthesis_Tle_rparenthesis_,10. Hadosztály (Tle),匈牙利第10师（部分兵力）,匈牙利第10师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 hun_inf_dlc9, hun_towed_arty_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+10501,units,id_unit_name_brief_10_dot__LD,10. LD,第10轻型师,匈牙利第10轻型师,v1.5.2 1942-12-25至1943-01-13，蓝字3846。匈军轻型师的游戏类型为步兵。LD 与德军同形，原译装甲二字不成立。见专项表 10501。
+10502,units,id_unit_name_brief_10_dot__LwFD,10. LwFD,第10空军野战师,德国第10空军野战师,v1.5.2 1944-01-14，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 10502。
+10513,units,id_unit_name_brief_10_dot__PzGrD__lparenthesis_Tle_rparenthesis_,10. PzGrD (Tle),第10装甲掷弹兵师（部分兵力）,第10装甲掷弹兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pzgr_dlc8, ger_pzx_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+10517,units,id_unit_name_brief_10_dot__Reg_dot_,10. Reg.,第10团,挪威第10步兵团,v1.5.2 1940-04-15，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 10517。
+10520,units,id_unit_name_brief_10_dot__SS_minus_PzD,10. SS-PzD,党卫军第10装甲师,党卫军第10“弗伦茨贝格”装甲师,v1.5.2 1944-12-24，蓝字3970。联查10521与16392，1944年12月第10装甲师专名。见专项表 10520。
+10531,units,id_unit_name_brief_10e_DI__lparenthesis_R_rparenthesis_,10e DI (R),第10预备步兵师,比利时第10预备步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 10531。
+10546,units,id_unit_name_brief_111_dot__ID__lparenthesis_Tle_dot__rparenthesis_,111. ID (Tle.),第111步兵师（部分兵力）,第111步兵师（一部）,111. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 111，现译保留；ger_inf_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+10547,units,id_unit_name_brief_111_dot__ID__lparenthesis_Tle_rparenthesis_,111. ID (Tle),第111步兵师（部分兵力）,第111步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc8, ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+10560,units,id_unit_name_brief_113_dot__ID__lparenthesis_Tle_rparenthesis_,113. ID (Tle),第113步兵师（部分兵力）,第113步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+10592,units,id_unit_name_brief_117_dot__Jg__lparenthesis_Tle_rparenthesis_,117. Jg (Tle),第117猎兵师（部分兵力）,第117猎兵师（一部）,117. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 117，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+10619,units,id_unit_name_brief_11_dot__DF__singlequote_Brennero_singlequote_,11. DF 'Brennero',第11“布雷内罗”步兵师,意大利第11“布雷内罗”步兵师,v1.5.2 1941-04-06，蓝字3857。保留 Brennero 专名并补回意大利国别。见专项表 10619。
+10620,units,id_unit_name_brief_11_dot__DI,11. DI,第11步兵师,法国第11步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 10620。
+10622,units,id_unit_name_brief_11_dot__Divizija,11. Divizija,第11师,克罗地亚第11师,v1.5.2 仅名册，蓝字3610。按克罗地亚师的编制处理。仅有 Udarna 的词条加“突击”。见专项表 10622。
+10639,units,id_unit_name_brief_11_dot__LWF,11. LWF,第11空军野战师,德国第11空军野战师,v1.5.2 1944-10-05，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 10639。
+10640,units,id_unit_name_brief_11_dot__LwFD,11. LwFD,第11空军野战师,德国第11空军野战师,v1.5.2 1944-09-20至1945-03-06，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 10640。
+10641,units,id_unit_name_brief_11_dot__LwFD__lparenthesis_Tle_rparenthesis_,11. LwFD (Tle),第11空军野战师（部分兵力）,德国第11空军野战师（一部）,v1.5.2 1944-09-20至1945-03-06，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 10641。 德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。表示部分兵力的白字尾注统一写“（一部）”。
+10650,units,id_unit_name_brief_11_dot__PzD__lparenthesis_Tle_rparenthesis_,11. PzD (Tle),第11装甲师（部分兵力）,第11装甲师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_at_dlc8, ger_pz_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+10654,units,id_unit_name_brief_11_dot__Reg_dot_,11. Reg.,第11团,挪威第11步兵团,v1.5.2 1940-04-15，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 10654。
+10658,units,id_unit_name_brief_11_dot__SS__doublequote_Nordland_doublequote_,"11. SS ""Nordland""",党卫军第11“北欧”师,党卫军第11“北欧”志愿装甲掷弹兵师,v1.5.2 1944-01-14，蓝字3971。1944年1月的第11师，联查10659。见专项表 10658。
+10669,units,id_unit_name_brief_11e_DI__lparenthesis_R_rparenthesis_,11e DI (R),第11预备步兵师,比利时第11预备步兵师,v1.5.2 1940-04-10至1940-05-10，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 10669。
+10680,units,id_unit_name_brief_121_dot__ID__lparenthesis_Tle_rparenthesis_,121. ID (Tle),第121步兵师（部分兵力）,第121步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+10702,units,id_unit_name_brief_125_dot__ID__lparenthesis_Tle_dot__rparenthesis_,125. ID (Tle.),第125步兵师（部分兵力）,第125步兵师（一部）,125. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 125，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+10703,units,id_unit_name_brief_125_dot__ID__lparenthesis_Tle_rparenthesis_,125. ID (Tle),第125步兵师（部分兵力）,第125步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+10714,units,id_unit_name_brief_126_dot__ID__lparenthesis_Tle_rparenthesis_,126. ID (Tle),第126步兵师（部分兵力）,第126步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9, ger_towed_at_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+10732,units,id_unit_name_brief_129_dot__ID__lparenthesis_Tle_rparenthesis_,129. ID (Tle),第129步兵师（部分兵力）,第129步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+10750,units,id_unit_name_brief_12_dot__DM,12. DM,第12摩托化师,法国第12摩托化步兵师,v1.5.2 1940-05-12至1940-05-26，蓝字4106。法军1940年摩托化步兵师组，DM 的步兵性质由原中文、法军资料及关卡交叉确认。见专项表 10750。
+10752,units,id_unit_name_brief_12_dot__Divizija,12. Divizija,第12师,克罗地亚第12师,v1.5.2 1944-10-29，蓝字3610。按克罗地亚师的编制处理。仅有 Udarna 的词条加“突击”。见专项表 10752。
+10767,units,id_unit_name_brief_12_dot__LD,12. LD,第12轻型师,匈牙利第12轻型师,v1.5.2 1942-12-25至1943-01-13，蓝字3846。匈军轻型师的游戏类型为步兵。LD 与德军同形，原译装甲二字不成立。见专项表 10767。
+10768,units,id_unit_name_brief_12_dot__LWF,12. LWF,第12空军野战师,德国第12空军野战师,v1.5.2 1945-03-08，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 10768。
+10769,units,id_unit_name_brief_12_dot__LwFD,12. LwFD,第12空军野战师,德国第12空军野战师,v1.5.2 1943-10-15至1945-04-24，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 10769。
+10776,units,id_unit_name_brief_12_dot__PzD__lparenthesis_Tle_rparenthesis_,12. PzD (Tle),第12装甲师（部分兵力）,第12装甲师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc8, ger_pz_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+10777,units,id_unit_name_brief_12_dot__Reg_dot_,12. Reg.,第12团,挪威第12步兵团,v1.5.2 1940-04-15，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 10777。
+10790,units,id_unit_name_brief_12e_DI__lparenthesis_R_rparenthesis_,12e DI (R),第12预备步兵师,比利时第12预备步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 10790。
+10806,units,id_unit_name_brief_131_dot___lparenthesis_L_rparenthesis__Infantry_Bde_dot_,131. (L) Infantry Bde.,第131（L）步兵旅,第131车载步兵旅,v1.5.2 1942-11-12至1943-03-19，蓝字3146。英军第7装甲师序列表列1942年11月至1944年3月为 Lorried Infantry Brigade。见专项表 10806。
+10812,units,id_unit_name_brief_132_dot__ID__lparenthesis_Tle_rparenthesis_,132. ID (Tle),第132步兵师（部分兵力）,第132步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+10863,units,id_unit_name_brief_138_dot__RD__lparenthesis_Tle_dot__rparenthesis_,138. RD (Tle.),第138预备师（部分兵力）,第138预备师（一部）,138. RD (Tle.) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_res_dlc10 表示部分兵力的白字尾注统一写“（一部）”。
+10871,units,id_unit_name_brief_13_dot__DI,13. DI,第13步兵师,法国第13步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 10871。
+10888,units,id_unit_name_brief_13_dot__LD,13. LD,第13轻型师,匈牙利第13轻型师,v1.5.2 1942-12-25至1943-01-13，蓝字3846。匈军轻型师的游戏类型为步兵。LD 与德军同形，原译装甲二字不成立。见专项表 10888。
+10889,units,id_unit_name_brief_13_dot__LwFD,13. LwFD,第13空军野战师,德国第13空军野战师,v1.5.2 1943-10-15至1944-01-14，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 10889。
+10893,units,id_unit_name_brief_13_dot__PzD__lparenthesis_Tle_rparenthesis_,13. PzD (Tle),第13装甲师（部分兵力）,第13装甲师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc8, ger_pz_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+10895,units,id_unit_name_brief_13_dot__Reg_dot_,13. Reg.,第13团,挪威第13步兵团,v1.5.2 1940-04-15，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 10895。
+10897,units,id_unit_name_brief_13_dot__SS_minus_Geb__singlequote_H_singlequote_,13. SS-Geb 'H',党卫军第13“弯刀”山地师,党卫军第13“弯刀”武装山地师,v1.5.2 1944-04-01至1944-08-10，蓝字3969。Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。见专项表 10897。 Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。原键未给出国别序号，去掉补入的括注，原番号及部队称号保留。
+10898,units,id_unit_name_brief_13_dot__SS_minus_Handschar,13. SS-Handschar,党卫军第13“弯刀”山地师,党卫军第13“弯刀”武装山地师,v1.5.2 1944-10-03至1945-03-06，蓝字3969。Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。见专项表 10898。 Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。原键未给出国别序号，去掉补入的括注，原番号及部队称号保留。
+10904,units,id_unit_name_brief_13e_DI__lparenthesis_R_rparenthesis_,13e DI (R),第13预备步兵师,比利时第13预备步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 10904。
+10939,units,id_unit_name_brief_14_dot__DI,14. DI,第14步兵师,法国第14步兵师,"v1.5.2 1940-04-18至1945-06-20，蓝字3625,4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 10939。"
+10954,units,id_unit_name_brief_14_dot__Reg_dot_,14. Reg.,第14团,挪威第14步兵团,v1.5.2 仅名册，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 10954。
+10964,units,id_unit_name_brief_14e_DI,14e DI,第14步兵师,法国第14步兵师,v1.5.2 1945-03-15至1945-03-24，蓝字3625。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 10964。
+10965,units,id_unit_name_brief_14e_DI__lparenthesis_R_rparenthesis_,14e DI (R),第14预备步兵师,比利时第14预备步兵师,v1.5.2 1940-04-10至1940-05-10，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 10965。
+11014,units,id_unit_name_brief_159_dot__RD__lparenthesis_Tle_dot__rparenthesis_,159. RD (Tle.),第159预备师（部分兵力）,第159预备师（一部）,159. RD (Tle.) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_res_dlc10 表示部分兵力的白字尾注统一写“（一部）”。
+11024,units,id_unit_name_brief_15_dot__DM,15. DM,第15摩托化师,法国第15摩托化步兵师,v1.5.2 1940-04-12至1940-05-27，蓝字4106。法军1940年摩托化步兵师组，DM 的步兵性质由原中文、法军资料及关卡交叉确认。见专项表 11024。
+11026,units,id_unit_name_brief_15_dot__Divizija,15. Divizija,第15师,克罗地亚第15师,v1.5.2 仅名册，蓝字3610。按克罗地亚师的编制处理。仅有 Udarna 的词条加“突击”。见专项表 11026。
+11035,units,id_unit_name_brief_15_dot__ID__lparenthesis_Tle_rparenthesis_,15. ID (Tle),第15步兵师（部分兵力）,第15步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+11039,units,id_unit_name_brief_15_dot__LWF,15. LWF,第15空军野战师,德国第15空军野战师,v1.5.2 1942-12-17至1943-02-20，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11039。
+11040,units,id_unit_name_brief_15_dot__LWF__lparenthesis_Tle_dot__rparenthesis_,15. LWF (Tle.),第15空军野战师（部分兵力）,德国第15空军野战师（一部）,v1.5.2 1943-01-01，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11040。 LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。表示部分兵力的白字尾注统一写“（一部）”。
+11043,units,id_unit_name_brief_15_dot__LwFD,15. LwFD,第15空军野战师,德国第15空军野战师,v1.5.2 1943-07-17至1943-09-26，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11043。
+11055,units,id_unit_name_brief_15_dot__Reg_dot_,15. Reg.,第15团,挪威第15步兵团,v1.5.2 仅名册，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 11055。
+11068,units,id_unit_name_brief_15e_DI__lparenthesis_R_rparenthesis_,15e DI (R),第15预备步兵师,比利时第15预备步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 11068。
+11087,units,id_unit_name_brief_163_dot__ID__lparenthesis_Tle_rparenthesis_,163. ID (Tle),第163步兵师（部分兵力）,第163步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11106,units,id_unit_name_brief_167_dot__ID__lparenthesis_Tle_dot__rparenthesis_,167. ID (Tle.),第167步兵师（部分兵力）,第167步兵师（一部）,167. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 167，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+11115,units,id_unit_name_brief_168_dot__ID__lparenthesis_Tle_dot__rparenthesis_,168. ID (Tle.),第168步兵师（部分兵力）,第168步兵师（一部）,168. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 168，现译保留；ger_inf_dlc8；dlc8/data/campaigns/zitadelle.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+11116,units,id_unit_name_brief_168_dot__ID__lparenthesis_Tle_rparenthesis_,168. ID (Tle),第168步兵师（部分兵力）,第168步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11133,units,id_unit_name_brief_16_dot__DI,16. DI,第16步兵师,法国第16步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 11133。
+11146,units,id_unit_name_brief_16_dot__LWF,16. LWF,第16空军野战师,德国第16空军野战师,v1.5.2 1944-06-18至1944-08-01，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11146。
+11147,units,id_unit_name_brief_16_dot__MC__lparenthesis_elements_rparenthesis_,16. MC (elements),第16机械化军（部分兵力）,第16机械化军（一部）,俄文МК对应机械化军，elements部分兵力，修正层级；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_tank_41；俄文 16-й МК (подразделения)。 表示部分兵力的白字尾注统一写“（一部）”。
+11155,units,id_unit_name_brief_16_dot__PzD__lparenthesis_Tle_rparenthesis_,16. PzD (Tle),第16装甲师（部分兵力）,第16装甲师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_heavy_pzx_dlc9, ger_pz_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+11160,units,id_unit_name_brief_16_dot__PzGrD__lparenthesis_Tle_rparenthesis_,16. PzGrD (Tle),第16装甲掷弹兵师（部分兵力）,第16装甲掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pzgr_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+11167,units,id_unit_name_brief_16_dot__Reg_dot_,16. Reg.,第16团,挪威第16步兵团,v1.5.2 仅名册，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 11167。
+11170,units,id_unit_name_brief_16_dot__SS_minus_PzGr__singlequote_RF_singlequote_,16. SS-PzGr 'RF',党卫军第16“RF”装甲掷弹兵师,党卫军第16“党卫军全国领袖”装甲掷弹兵师,v1.5.2 1944-02-15至1945-03-12，蓝字3971。RF-SS 指职衔 Reichsführer SS，联查11171，区别同名突击旅。见专项表 11170。
+11180,units,id_unit_name_brief_16e_DI__lparenthesis_R_rparenthesis_,16e DI (R),第16预备步兵师,比利时第16预备步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 11180。
+11184,units,id_unit_name_brief_170_dot__ID__lparenthesis_Tle_rparenthesis_,170. ID (Tle),第170步兵师（部分兵力）,第170步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11214,units,id_unit_name_brief_17_dot__DI,17. DI,第17步兵师,法国第17步兵师,v1.5.2 仅名册，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 11214。
+11223,units,id_unit_name_brief_17_dot__ID__lparenthesis_Tle_rparenthesis_,17. ID (Tle),第17步兵师（部分兵力）,第17步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+11227,units,id_unit_name_brief_17_dot__LWF,17. LWF,第17空军野战师,德国第17空军野战师,v1.5.2 1944-08-01至1944-08-25，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11227。
+11232,units,id_unit_name_brief_17_dot__PzD__lparenthesis_Tle_rparenthesis_,17. PzD (Tle),第17装甲师（部分兵力）,第17装甲师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc8, ger_pz_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+11235,units,id_unit_name_brief_17_dot__SS_minus_PzGrD,17. SS-PzGrD,党卫军第17装甲掷弹兵师,党卫军第17“古兹·冯·伯利辛根”装甲掷弹兵师,v1.5.2 1944-12-31至1945-03-23，蓝字3971。与11236同为1944年末至1945年初第17师。见专项表 11235。
+11247,units,id_unit_name_brief_17e_DI__lparenthesis_R_rparenthesis_,17e DI (R),第17预备步兵师,比利时第17预备步兵师,v1.5.2 1940-04-10至1940-05-10，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 11247。
+11296,units,id_unit_name_brief_18_dot__DI,18. DI,第18步兵师,法国第18步兵师,v1.5.2 1940-05-10至1940-05-25，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 11296。
+11308,units,id_unit_name_brief_18_dot__LWF,18. LWF,第18空军野战师,德国第18空军野战师,v1.5.2 1944-08-25，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11308。
+11314,units,id_unit_name_brief_18_dot__PzGrD__lparenthesis_Tle_rparenthesis_,18. PzGrD (Tle),第18装甲掷弹兵师（部分兵力）,第18装甲掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pzgr_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+11323,units,id_unit_name_brief_18_dot__SS_minus_Horst_Wessel,18. SS-Horst Wessel,党卫军第18“霍斯特·维瑟尔”志愿装甲掷弹兵师,党卫军第18“霍斯特·威塞尔”志愿装甲掷弹兵师,v1.5.2 1944-10-30，蓝字3971。HW 即 Horst Wessel。核第18师志愿装甲掷弹兵编制，专名按16425统一。见专项表 11323。
+11324,units,id_unit_name_brief_18_dot__SS_minus_PzGr__singlequote_HW_singlequote_,18. SS-PzGr 'HW',党卫军第18“HW”装甲掷弹兵师,党卫军第18“霍斯特·威塞尔”志愿装甲掷弹兵师,v1.5.2 1944-10-05至1945-03-12，蓝字3971。HW 即 Horst Wessel。核第18师志愿装甲掷弹兵编制，专名按16425统一。见专项表 11324。
+11333,units,id_unit_name_brief_18e_DI__lparenthesis_R_rparenthesis_,18e DI (R),第18预备步兵师,比利时第18预备步兵师,v1.5.2 1940-04-10至1940-05-10，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 11333。
+11349,units,id_unit_name_brief_196_dot__ID__lparenthesis_Tle_rparenthesis_,196. ID (Tle),第196步兵师（部分兵力）,第196步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11366,units,id_unit_name_brief_19_dot__DI,19. DI,第19步兵师,法国第19步兵师,"v1.5.2 1940-04-18至1945-03-11，蓝字3625,4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 11366。"
+11368,units,id_unit_name_brief_19_dot__Flak_minus_Div_dot_,19. Flak-Div.,第19高炮师,第19高射炮师,v1.5.2 1942-10-23至1943-03-19，蓝字3741。Flak-Div. 的完整兵种名为高射炮师，分别核对9、19、23师。见专项表 11368。
+11378,units,id_unit_name_brief_19_dot__LD,19. LD,第19轻型师,匈牙利第19轻型师,v1.5.2 1942-07-02至1943-01-13，蓝字3846。匈军轻型师的游戏类型为步兵。LD 与德军同形，原译装甲二字不成立。见专项表 11378。
+11386,units,id_unit_name_brief_19_dot__PzD__lparenthesis_Tle_rparenthesis_,19. PzD (Tle),第19装甲师（部分兵力）,第19装甲师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_at_dlc9, ger_pz_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+11423,units,id_unit_name_brief_1_dot__Arm_Elms,1. Arm Elms,第1装甲师部分兵力,第1装甲师（一部）,Elms 是 elements 的缩写，表示部分兵力；单位类型不能证明其为完整战斗群。 Elms 是 elements 的缩写，表示第1装甲师的一部，统一加括号。
+11471,units,id_unit_name_brief_1_dot__DM,1. DM,第1摩托化师,法国第1摩托化步兵师,v1.5.2 1940-04-12至1940-06-05，蓝字4106。法军1940年摩托化步兵师组，DM 的步兵性质由原中文、法军资料及关卡交叉确认。见专项表 11471。
+11515,units,id_unit_name_brief_1_dot__Geb__lparenthesis_Tle_rparenthesis_,1. Geb (Tle),第1山地师（部分兵力）,第1山地师（一部）,1. Geb (Tle)：按 #. Geb (Tle) 与 第#山地师（部分兵力） 对照国籍、编制及部队编号 1，现译保留；ger_geb_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+11550,units,id_unit_name_brief_1_dot__ID__lparenthesis_Tle_rparenthesis_,1. ID (Tle),第1步兵师（部分兵力）,第1步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11557,units,id_unit_name_brief_1_dot__Komp_dot__I_dot__slash_FjR1,1. Komp. I./FjR1,第1空降猎兵团第1营第1连,德国第1空降猎兵团第1营第1连,v1.5.2 1940-04-15，蓝字3727。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11557。
+11561,units,id_unit_name_brief_1_dot__LD,1. LD,第1轻型师,德国第1轻型师,v1.5.2 1939-09-01，蓝字3753。德军 leichte Division 当期称轻型师，原译装甲二字不成立。区别匈牙利同简码。见专项表 11561。
+11569,units,id_unit_name_brief_1_dot__Lovass_gi_H__lparenthesis_Tle_rparenthesis_,1. Lovassági H (Tle),匈牙利第1骑兵师（部分兵力）,匈牙利第1骑兵师（一部）,Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 hun_mot_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。
+11570,units,id_unit_name_brief_1_dot__LwFD,1. LwFD,第1空军野战师,德国第1空军野战师,v1.5.2 1944-01-14，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11570。
+11571,units,id_unit_name_brief_1_dot__LwFD__lparenthesis_Ma_rparenthesis_,1. LwFD (Ma),第1空军野战师（主力）,德国第1空军野战师（主力）,v1.5.2 仅名册，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11571。
+11572,units,id_unit_name_brief_1_dot__LwFD__lparenthesis_Tle_rparenthesis_,1. LwFD (Tle),第1空军野战师（部分兵力）,德国第1空军野战师（一部）,v1.5.2 仅名册，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11572。 德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。表示部分兵力的白字尾注统一写“（一部）”。
+11603,units,id_unit_name_brief_1_dot__Reg_dot_,1. Reg.,第1团,挪威第1步兵团,v1.5.2 1940-04-09，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 11603。
+11606,units,id_unit_name_brief_1_dot__SA_Bde_dot_,1. SA Bde.,南非第1旅,南非第1步兵旅,v1.5.2 1941-01-24至1942-10-23，蓝字3197。南非档案明确 1st South African Infantry Brigade，任务史与原中文相符。见专项表 11606。
+11609,units,id_unit_name_brief_1_dot__SS__doublequote_LSSAH_doublequote_,"1. SS ""LSSAH""",第1党卫军“阿道夫·希特勒警卫旗队”,党卫军第1“阿道夫·希特勒警卫旗队”装甲师,v1.5.2 1943-07-05至1944-02-07，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 11609。
+11616,units,id_unit_name_brief_1_dot__Ski_minus_Jg__lparenthesis_Tle_rparenthesis_,1. Ski-Jg (Tle),第1滑雪猎兵师（部分兵力）,第1滑雪猎兵师（一部）,1. Ski-Jg (Tle) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_jag_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11641,units,id_unit_name_brief_1_dot__Udarna_Divizija,1. Udarna Divizija,第1突击师,克罗地亚第1突击师,v1.5.2 1944-10-02，蓝字3610。按克罗地亚师的编制处理。仅有 Udarna 的词条加“突击”。见专项表 11641。
+11652,units,id_unit_name_brief_1_plus_2_dot__Komp_dot__I_dot__slash_FjR1,1+2. Komp. I./FjR1,第1空降猎兵团第1营第1、2连,德国第1空降猎兵团第1营第1、2连,v1.5.2 预置，开局1940-04-09，蓝字3727。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11652。
+11660,units,id_unit_name_brief_1_slash_1_dot__ChA,1/1. ChA,1/1 阿登猎兵部队,比利时1/1 阿登猎兵部队,v1.5.2 1940-05-10，蓝字4092。阿登猎兵与12450同属比利时。保留斜线番号，不臆断团营关系。见专项表 11660。
+11666,units,id_unit_name_brief_1e_Div_dot_,1e Div.,第1师,荷兰第1步兵师,v1.5.2 1940-04-10至1940-05-10，蓝字4117。荷军第1至8师为四个军所属步兵师，复原国别及步兵。见专项表 11666。
+11667,units,id_unit_name_brief_1e_RFM,1e RFM,第1海军陆战燧发枪兵团,法国第1海军陆战燧发枪兵团,v1.5.2 1945-02-21至1945-03-15，蓝字3625。法军团级单位，依同关卡和法国军种标明国别，保留 RFM 与 RE 的编制。见专项表 11667。
+11669,units,id_unit_name_brief_1er_RE,1er RE,第1外籍团,法国第1外籍团,v1.5.2 1943-01-18，蓝字3625。法军团级单位，依同关卡和法国军种标明国别，保留 RFM 与 RE 的编制。见专项表 11669。
+11694,units,id_unit_name_brief_203_dot__ID__lparenthesis_Tle_rparenthesis_,203. ID (Tle),第203步兵师（部分兵力）,第203步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11705,units,id_unit_name_brief_205_dot__ID__lparenthesis_Tle_rparenthesis_,205. ID (Tle),第205步兵师（部分兵力）,第205步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11720,units,id_unit_name_brief_208_dot__ID__lparenthesis_Tle_rparenthesis_,208. ID (Tle),第208步兵师（部分兵力）,第208步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_towed_at_dlc9, ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+11735,units,id_unit_name_brief_20_dot__DI,20. DI,第20步兵师,法国第20步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 11735。
+11747,units,id_unit_name_brief_20_dot__LD,20. LD,第20轻型师,匈牙利第20轻型师,v1.5.2 1942-12-25至1943-01-13，蓝字3846。匈军轻型师的游戏类型为步兵。LD 与德军同形，原译装甲二字不成立。见专项表 11747。
+11748,units,id_unit_name_brief_20_dot__LWF,20. LWF,第20空军野战师,德国第20空军野战师,v1.5.2 1944-08-25至1944-09-01，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11748。
+11749,units,id_unit_name_brief_20_dot__LwF,20. LwF,第20空军野战师,德国第20空军野战师,v1.5.2 1944-06-05，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11749。
+11756,units,id_unit_name_brief_20_dot__PzD__lparenthesis_Tle_rparenthesis_,20. PzD (Tle),第20装甲师（部分兵力）,第20装甲师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+11760,units,id_unit_name_brief_20_dot__PzGrD__lparenthesis_Tle_rparenthesis_,20. PzGrD (Tle),第20装甲掷弹兵师（部分兵力）,第20装甲掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pzgr_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+11779,units,id_unit_name_brief_211_dot__ID__lparenthesis_Tle_rparenthesis_,211. ID (Tle),第211步兵师（部分兵力）,第211步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+11787,units,id_unit_name_brief_212_dot__ID__lparenthesis_Tle_rparenthesis_,212. ID (Tle),第212步兵师（部分兵力）,第212步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11802,units,id_unit_name_brief_213_dot__Sich__lparenthesis_Tle_rparenthesis_,213. Sich (Tle),第213警备师（部分兵力）,第213警备师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_sich_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+11807,units,id_unit_name_brief_214_dot__ID__lparenthesis_Tle_rparenthesis_,214. ID (Tle),第214步兵师（部分兵力）,第214步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11811,units,id_unit_name_brief_215_dot__ID__lparenthesis_Tle_rparenthesis_,215. ID (Tle),第215步兵师（部分兵力）,第215步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc9, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+11840,units,id_unit_name_brief_21_dot__DI,21. DI,第21步兵师,法国第21步兵师,v1.5.2 1940-04-14至1940-05-25，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 11840。
+11852,units,id_unit_name_brief_21_dot__ID__lparenthesis_Tle_rparenthesis_,21. ID (Tle),第21步兵师（部分兵力）,第21步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11856,units,id_unit_name_brief_21_dot__LWF,21. LWF,第21空军野战师,德国第21空军野战师,v1.5.2 1944-08-01，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11856。
+11857,units,id_unit_name_brief_21_dot__LwFD,21. LwFD,第21空军野战师,德国第21空军野战师,v1.5.2 1944-01-14至1944-10-11，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11857。
+11858,units,id_unit_name_brief_21_dot__LwFD__lparenthesis_Ma_rparenthesis_,21. LwFD (Ma),第21空军野战师（主力）,德国第21空军野战师（主力）,v1.5.2 1944-09-14至1945-02-20，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11858。
+11859,units,id_unit_name_brief_21_dot__LwFD__lparenthesis_Tle_rparenthesis_,21. LwFD (Tle),第21空军野战师（部分兵力）,德国第21空军野战师（一部）,v1.5.2 1944-09-14至1945-02-20，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11859。 德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。表示部分兵力的白字尾注统一写“（一部）”。
+11915,units,id_unit_name_brief_22_dot__DI,22. DI,第22步兵师,法国第22步兵师,v1.5.2 1940-05-10至1940-05-27，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 11915。
+11925,units,id_unit_name_brief_22_dot__ID__lparenthesis_Tle_rparenthesis_,22. ID (Tle),第22步兵师（部分兵力）,第22步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11935,units,id_unit_name_brief_22_dot__SS_minus_M_dot__Theresia,22. SS-M. Theresia,党卫军第22“特雷西亚”骑兵师,党卫军第22“玛丽亚·特蕾西亚”志愿骑兵师,v1.5.2 1944-10-09至1944-10-18，蓝字3926。M. Theresia 对应第22志愿骑兵师，补全专名。见专项表 11935。
+11980,units,id_unit_name_brief_23_dot__DI,23. DI,第23步兵师,法国第23步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 11980。
+11982,units,id_unit_name_brief_23_dot__Flak_minus_Div_dot_,23. Flak-Div.,第23高炮师,第23高射炮师,v1.5.2 1945-04-16，蓝字3754。Flak-Div. 的完整兵种名为高射炮师，分别核对9、19、23师。见专项表 11982。
+11990,units,id_unit_name_brief_23_dot__ID__lparenthesis_Tle_rparenthesis_,23. ID (Tle),第23步兵师（部分兵力）,第23步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+11993,units,id_unit_name_brief_23_dot__LD,23. LD,第23轻型师,匈牙利第23轻型师,v1.5.2 1942-07-04至1943-01-13，蓝字3846。匈军轻型师的游戏类型为步兵。LD 与德军同形，原译装甲二字不成立。见专项表 11993。
+12000,units,id_unit_name_brief_23_dot__PzD__lparenthesis_Tle_rparenthesis_,23. PzD (Tle),第23装甲师（部分兵力）,第23装甲师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12056,units,id_unit_name_brief_24_dot__DI,24. DI,第24步兵师,法国第24步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 12056。
+12067,units,id_unit_name_brief_24_dot__ID__lparenthesis_Tle_rparenthesis_,24. ID (Tle),第24步兵师（部分兵力）,第24步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_at_dlc9, ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12076,units,id_unit_name_brief_24_dot__PzD__lparenthesis_Tle_rparenthesis_,24. PzD (Tle),第24装甲师（部分兵力）,第24装甲师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12093,units,id_unit_name_brief_251_dot__ID__lparenthesis_Tle_rparenthesis_,251. ID (Tle),第251步兵师（部分兵力）,第251步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9, ger_towed_arty_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12097,units,id_unit_name_brief_252_dot__ID__lparenthesis_Tle_rparenthesis_,252. ID (Tle),第252步兵师（部分兵力）,第252步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc9, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12103,units,id_unit_name_brief_253_dot__ID__lparenthesis_Tle_rparenthesis_,253. ID (Tle),第253步兵师（部分兵力）,第253步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9, ger_towed_at_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12124,units,id_unit_name_brief_257_dot__ID__lparenthesis_Tle_rparenthesis_,257. ID (Tle),第257步兵师（部分兵力）,第257步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_towed_at_dlc9, ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12129,units,id_unit_name_brief_258_dot__KG__lparenthesis_Tle_rparenthesis_,258. KG (Tle),第258战斗群（部分兵力）,第258战斗群（一部）,Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_inf_dlc8。 表示部分兵力的白字尾注统一写“（一部）”。
+12139,units,id_unit_name_brief_25_dot__DM,25. DM,第25摩托化师,法国第25摩托化步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4106。法军1940年摩托化步兵师组，DM 的步兵性质由原中文、法军资料及关卡交叉确认。见专项表 12139。
+12149,units,id_unit_name_brief_25_dot__ID__lparenthesis_Tle_rparenthesis_,25. ID (Tle),第25步兵师（部分兵力）,第25步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_at_dlc8_opt 表示部分兵力的白字尾注统一写“（一部）”。"
+12156,units,id_unit_name_brief_25_dot__PzD__lparenthesis_Tle_rparenthesis_,25. PzD (Tle),第25装甲师（部分兵力）,第25装甲师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12179,units,id_unit_name_brief_263_dot__ID__lparenthesis_Tle_rparenthesis_,263. ID (Tle),第263步兵师（部分兵力）,第263步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12203,units,id_unit_name_brief_26_dot__DI,26. DI,第26步兵师,法国第26步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 12203。
+12213,units,id_unit_name_brief_26_dot__ID__lparenthesis_Tle_rparenthesis_,26. ID (Tle),第26步兵师（部分兵力）,第26步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12276,units,id_unit_name_brief_27_dot__SS_minus_FGrD_dot___singlequote_L_singlequote_,27. SS-FGrD. 'L',党卫军第27志愿掷弹兵师（L）,党卫军第27“兰格马克”志愿掷弹兵师,v1.5.2 1945-01-01至1945-02-20，蓝字3971。L 与 Langemarck 对应。1944年10月改志愿掷弹兵师，游戏给装甲掷弹兵模型，师名按编制。见专项表 12276。
+12277,units,id_unit_name_brief_27_dot__SS_minus_Fwg_minus_PzGrD__singlequote_L_singlequote_,27. SS-Fwg-PzGrD 'L',党卫军第27“兰格马克”志愿装甲掷弹兵师,党卫军第27“兰格马克”志愿掷弹兵师,v1.5.2 1945-02-15至1945-04-20，蓝字3971。L 与 Langemarck 对应。1944年10月改志愿掷弹兵师，游戏给装甲掷弹兵模型，师名按编制。见专项表 12277。
+12291,units,id_unit_name_brief_281_dot__Sich__lparenthesis_Tle_rparenthesis_,281. Sich (Tle),第281警备师（部分兵力）,第281警备师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc9, ger_sich_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12294,units,id_unit_name_brief_282_dot__ID__lparenthesis_Tle_rparenthesis_,282. ID (Tle),第282步兵师（部分兵力）,第282步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+12301,units,id_unit_name_brief_285_dot__Sich__lparenthesis_Tle_rparenthesis_,285. Sich (Tle),第285警备师（部分兵力）,第285警备师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_sich_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12304,units,id_unit_name_brief_286_dot__ID__lparenthesis_Tle_rparenthesis_,286. ID (Tle),第286步兵师（部分兵力）,第286步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12334,units,id_unit_name_brief_28_dot__Jg__lparenthesis_Tle_rparenthesis_,28. Jg (Tle),第28猎兵师（部分兵力）,第28猎兵师（一部）,28. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 28，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+12343,units,id_unit_name_brief_28_dot__SS_minus_FGrD_dot___singlequote_W_singlequote_,28. SS-FGrD. 'W',党卫军第28志愿掷弹兵师（W）,党卫军第28“瓦隆”志愿掷弹兵师,v1.5.2 1945-01-01至1945-02-20，蓝字3971。W 与 Wallonien 对应。1944年10月改志愿掷弹兵师，区别突击旅与模型。见专项表 12343。
+12344,units,id_unit_name_brief_28_dot__SS_minus_Fwg_minus_PzGrD__singlequote_W_singlequote_,28. SS-Fwg-PzGrD 'W',党卫军第28“瓦隆人”志愿装甲掷弹兵师,党卫军第28“瓦隆”志愿掷弹兵师,v1.5.2 1945-02-15至1945-04-20，蓝字3971。W 与 Wallonien 对应。1944年10月改志愿掷弹兵师，区别突击旅与模型。见专项表 12344。
+12353,units,id_unit_name_brief_290_dot__ID__lparenthesis_Tle_rparenthesis_,290. ID (Tle),第290步兵师（部分兵力）,第290步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12360,units,id_unit_name_brief_291_dot__ID__lparenthesis_Tle_rparenthesis_,291. ID (Tle),第291步兵师（部分兵力）,第291步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+12365,units,id_unit_name_brief_292_dot__ID__lparenthesis_Tle_rparenthesis_,292. ID (Tle),第292步兵师（部分兵力）,第292步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_arty_42 表示部分兵力的白字尾注统一写“（一部）”。"
+12374,units,id_unit_name_brief_294_dot__ID__lparenthesis_Tle_rparenthesis_,294. ID (Tle),第294步兵师（部分兵力）,第294步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_arty_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12383,units,id_unit_name_brief_296_dot__ID__lparenthesis_Tle_rparenthesis_,296. ID (Tle),第296步兵师（部分兵力）,第296步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_at_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+12391,units,id_unit_name_brief_298_dot__ID__lparenthesis_Tle_dot__rparenthesis_,298. ID (Tle.),第298步兵师（部分兵力）,第298步兵师（一部）,298. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 298，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+12409,units,id_unit_name_brief_29_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis__minus__rparenthesis_,29. ID (mot.) (-),第29步兵师（摩托化）（缺编）,第29摩托化步兵师（缺编）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ；v1.5.1 UI-05：英文部队名 29. ID (mot.) (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2736。 并列括号中的兵种前置，保留原有编成状态或分队序号。
+12459,units,id_unit_name_brief_2_dot__DI,2. DI,第2步兵师,法国第2步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 12459。
+12473,units,id_unit_name_brief_2_dot__Divizija,2. Divizija,第2师,克罗地亚第2师,v1.5.2 仅名册，蓝字3610。按克罗地亚师的编制处理。仅有 Udarna 的词条加“突击”。见专项表 12473。
+12516,units,id_unit_name_brief_2_dot__LD,2. LD,第2轻型师,德国第2轻型师,v1.5.2 1939-09-01，蓝字3753。德军 leichte Division 当期称轻型师，原译装甲二字不成立。区别匈牙利同简码。见专项表 12516。
+12544,units,id_unit_name_brief_2_dot__Reg_dot_,2. Reg.,第2团,挪威第2步兵团,v1.5.2 1940-04-09，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 12544。
+12548,units,id_unit_name_brief_2_dot__SS__doublequote_Das_Reich_doublequote_,"2. SS ""Das Reich""",第2党卫军师“帝国”,党卫军第2“帝国”装甲师,v1.5.2 1943-07-05至1944-01-13，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 12548。
+12575,units,id_unit_name_brief_2_slash_1_dot__ChA,2/1. ChA,2/1 阿登猎兵部队,比利时2/1 阿登猎兵部队,v1.5.2 1940-05-10至1940-05-27，蓝字4092。阿登猎兵与12450同属比利时。保留斜线番号，不臆断团营关系。见专项表 12575。
+12584,units,id_unit_name_brief_2e_DI,2e DI,第2步兵师,比利时第2步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 12584。
+12586,units,id_unit_name_brief_2e_Div_dot_,2e Div.,第2师,荷兰第2步兵师,v1.5.2 1940-05-10，蓝字4117。荷军第1至8师为四个军所属步兵师，复原国别及步兵。见专项表 12586。
+12603,units,id_unit_name_brief_302_dot__RD__lparenthesis_Mtn_rparenthesis___lparenthesis_1_rparenthesis_,302. RD (Mtn) (1),第302步兵师（山地）（1）,第302山地步兵师（1）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_mtn_dlc3 并列括号中的兵种前置，保留原有编成状态或分队序号。
+12604,units,id_unit_name_brief_302_dot__RD__lparenthesis_Mtn_rparenthesis___lparenthesis_2_rparenthesis_,302. RD (Mtn) (2),第302步兵师（山地）（2）,第302山地步兵师（2）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_mtn_dlc3 并列括号中的兵种前置，保留原有编成状态或分队序号。
+12608,units,id_unit_name_brief_304_dot__ID__lparenthesis_Tle_dot__rparenthesis_,304. ID (Tle.),第304步兵师（部分兵力）,第304步兵师（一部）,304. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 304，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+12609,units,id_unit_name_brief_304_dot__ID__lparenthesis_Tle_rparenthesis_,304. ID (Tle),第304步兵师（部分兵力）,第304步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_arty_42 表示部分兵力的白字尾注统一写“（一部）”。"
+12628,units,id_unit_name_brief_30_dot__DI,30. DI,第30步兵师,法国第30步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 12628。
+12635,units,id_unit_name_brief_30_dot__ID__lparenthesis_Tle_rparenthesis_,30. ID (Tle),第30步兵师（部分兵力）,第30步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12676,units,id_unit_name_brief_31_dot__DI,31. DI,第31步兵师,法国第31步兵师,v1.5.2 1940-04-18至1940-05-28，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 12676。
+12704,units,id_unit_name_brief_320_dot__VGrD__lparenthesis_Tle_rparenthesis_,320. VGrD (Tle),第320国民掷弹兵师（部分兵力）,第320国民掷弹兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9, ger_recon_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12727,units,id_unit_name_brief_327_dot__ID__lparenthesis_Tle_rparenthesis_,327. ID (Tle),第327步兵师（部分兵力）,第327步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_at_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+12738,units,id_unit_name_brief_329_dot__ID__lparenthesis_Tle_rparenthesis_,329. ID (Tle),第329步兵师（部分兵力）,第329步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_at_dlc9, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12747,units,id_unit_name_brief_32_dot__DI,32. DI,第32步兵师,法国第32步兵师,v1.5.2 1940-04-14至1940-06-07，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 12747。
+12755,units,id_unit_name_brief_32_dot__ID__lparenthesis_Tle_rparenthesis_,32. ID (Tle),第32步兵师（部分兵力）,第32步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12776,units,id_unit_name_brief_332_dot__ID__lparenthesis_Tle_rparenthesis_,332. ID (Tle),第332步兵师（部分兵力）,第332步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc8, ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+12779,units,id_unit_name_brief_333_dot__ID__lparenthesis_Tle_dot__rparenthesis_,333. ID (Tle.),第333步兵师（部分兵力）,第333步兵师（一部）,333. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 333，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+12780,units,id_unit_name_brief_333_dot__ID__lparenthesis_Tle_rparenthesis_,333. ID (Tle),第333步兵师（部分兵力）,第333步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+12785,units,id_unit_name_brief_334_dot__ID__lparenthesis_Tle_rparenthesis_,334. ID (Tle),第334步兵师（部分兵力）,第334步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_at_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+12789,units,id_unit_name_brief_335_dot__ID__lparenthesis_Tle_dot__rparenthesis_,335. ID (Tle.),第335步兵师（部分兵力）,第335步兵师（一部）,335. ID (Tle.)：按 #. ID (Tle.) 与 第#步兵师（部分兵力） 对照国籍、编制及部队编号 335，现译保留；ger_winf_dlc5；dlc5/data/campaigns/don.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+12790,units,id_unit_name_brief_335_dot__ID__lparenthesis_Tle_rparenthesis_,335. ID (Tle),第335步兵师（部分兵力）,第335步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_at_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+12799,units,id_unit_name_brief_337_dot__ID__lparenthesis_Tle_rparenthesis_,337. ID (Tle),第337步兵师（部分兵力）,第337步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12835,units,id_unit_name_brief_342_dot__ID__lparenthesis_Tle_rparenthesis_,342. ID (Tle),第342步兵师（部分兵力）,第342步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12857,units,id_unit_name_brief_349_dot__GrD__lparenthesis_Tle_rparenthesis_,349. GrD (Tle),第349掷弹兵师（部分兵力）,第349掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12868,units,id_unit_name_brief_34_dot__ID__lparenthesis_Tle_rparenthesis_,34. ID (Tle),第34步兵师（部分兵力）,第34步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+12874,units,id_unit_name_brief_34_dot__SS_minus_Div_dot___singlequote_LN_singlequote_,34. SS-Div. 'LN',党卫军第34“LN”师,党卫军第34“荷兰国土防卫队”志愿掷弹兵师,v1.5.2 1945-04-05，蓝字3971。1945年4月的 LN 已改编为第34师，对照12875。见专项表 12874。
+12875,units,id_unit_name_brief_34_dot__SS_minus_Frw_minus_GrD__singlequote_LN_singlequote_,34. SS-Frw-GrD 'LN',党卫军第34志愿掷弹兵师（LN）,党卫军第34“荷兰国土防卫队”志愿掷弹兵师,v1.5.2 1944-10-01至1945-02-20，蓝字3971。LN 指 Landstorm Nederland，区别第23师。按关卡明示34师沿用通称，1945年2月10日以前为例外。见专项表 12875。
+12906,units,id_unit_name_brief_359_dot__ID__lparenthesis_Tle_rparenthesis_,359. ID (Tle),第359步兵师（部分兵力）,第359步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_towed_at_dlc9, ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12911,units,id_unit_name_brief_35_dot__DI,35. DI,第35步兵师,法国第35步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 12911。
+12920,units,id_unit_name_brief_35_dot__ID__lparenthesis_Tle_rparenthesis_,35. ID (Tle),第35步兵师（部分兵力）,第35步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+12953,units,id_unit_name_brief_367_dot__ID__lparenthesis_Tle_rparenthesis_,367. ID (Tle),第367步兵师（部分兵力）,第367步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12963,units,id_unit_name_brief_36_dot__DI,36. DI,第36步兵师,法国第36步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 12963。
+12972,units,id_unit_name_brief_36_dot__ID__lparenthesis_Tle_rparenthesis_,36. ID (Tle),第36步兵师（部分兵力）,第36步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12974,units,id_unit_name_brief_36_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis_Tle_rparenthesis_,36. ID (mot.) (Tle),第36步兵师（摩托化）（部分兵力）,第36摩托化步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_mot_dlc8 并列括号中的兵种前置，保留原有编成状态或分队序号。表示部分兵力的白字尾注统一写“（一部）”。
+12990,units,id_unit_name_brief_36e_DI,36e DI,第36步兵师,法国第36步兵师,v1.5.2 1945-03-12至1945-03-15，蓝字3625。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 12990。
+12993,units,id_unit_name_brief_370_dot__ID__lparenthesis_Tle_rparenthesis_,370. ID (Tle),第370步兵师（部分兵力）,第370步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+12997,units,id_unit_name_brief_371_dot__ID__lparenthesis_Tle_rparenthesis_,371. ID (Tle),第371步兵师（部分兵力）,第371步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_towed_at_dlc9, ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+13009,units,id_unit_name_brief_376_dot__ID__lparenthesis_Tle_rparenthesis_,376. ID (Tle),第376步兵师（部分兵力）,第376步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+13030,units,id_unit_name_brief_37_dot__ID__lparenthesis_Tle_rparenthesis_,37. ID (Tle),第37步兵师（部分兵力）,第37步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13054,units,id_unit_name_brief_387_dot__ID__lparenthesis_Tle_rparenthesis_,387. ID (Tle),第387步兵师（部分兵力）,第387步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+13061,units,id_unit_name_brief_389_dot__ID__lparenthesis_Tle_rparenthesis_,389. ID (Tle),第389步兵师（部分兵力）,第389步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13088,units,id_unit_name_brief_38_dot__SS_minus_GrD__singlequote_N_singlequote_,38. SS-GrD 'N',党卫军第38掷弹兵师（N）,党卫军第38“尼伯龙根”掷弹兵师,v1.5.2 1945-03-07，蓝字3971。剧本明确38与N，假想南德关卡日期早于史实成军，保留剧本设定。见专项表 13088。
+13145,units,id_unit_name_brief_3__DG__singlequote_San_Marco_singlequote_,3º DG 'San Marco',第3“圣马可”海军步兵师,意大利第3“圣马可”海军步兵师,v1.5.2 1945-02-21至1945-03-23，蓝字3898。San Marco 海军步兵师，保留已核定专名和师级。见专项表 13145。
+13168,units,id_unit_name_brief_3_dot__DF__singlequote_San_Marco_singlequote_,3. DF 'San Marco',第3“圣马可”步兵师,意大利第3“圣马可”海军步兵师,v1.5.2 1944-09-01至1945-04-12，蓝字3898。意大利档案证实 San Marco 为第3海军步兵师，1944至1945年利古里亚作战，与13145联查。见专项表 13168。
+13169,units,id_unit_name_brief_3_dot__DI,3. DI,第3步兵师,法国第3步兵师,v1.5.2 仅名册，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13169。
+13177,units,id_unit_name_brief_3_dot__DM,3. DM,第3摩托化师,法国第3摩托化步兵师,v1.5.2 1940-05-10至1940-06-05，蓝字4106。法军1940年摩托化步兵师组，DM 的步兵性质由原中文、法军资料及关卡交叉确认。见专项表 13177。
+13181,units,id_unit_name_brief_3_dot__Divizija,3. Divizija,第3师,克罗地亚第3师,v1.5.2 1944-09-20至1945-03-06，蓝字3610。按克罗地亚师的编制处理。仅有 Udarna 的词条加“突击”。见专项表 13181。
+13195,units,id_unit_name_brief_3_dot__Geb__lparenthesis_Tle_rparenthesis_,3. Geb (Tle),第3山地师（部分兵力）,第3山地师（一部）,3. Geb (Tle)：按 #. Geb (Tle) 与 第#山地师（部分兵力） 对照国籍、编制及部队编号 3，现译保留；ger_geb_dlc8；dlc8/data/campaigns/kursk.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+13211,units,id_unit_name_brief_3_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis__minus__rparenthesis_,3. ID (mot.) (-),第3步兵师（摩托化）（缺编）,第3摩托化步兵师（缺编）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ；v1.5.1 UI-05：英文部队名 3. ID (mot.) (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2731。 并列括号中的兵种前置，保留原有编成状态或分队序号。
+13220,units,id_unit_name_brief_3_dot__LD,3. LD,第3轻型师,德国第3轻型师,v1.5.2 1939-09-01，蓝字3753。德军 leichte Division 当期称轻型师，原译装甲二字不成立。区别匈牙利同简码。见专项表 13220。
+13223,units,id_unit_name_brief_3_dot__LwFD,3. LwFD,第3空军野战师,德国第3空军野战师,v1.5.2 1943-09-14，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 13223。
+13242,units,id_unit_name_brief_3_dot__PzD__lparenthesis_KG_rparenthesis___lparenthesis_Ma_rparenthesis_,3. PzD (KG) (Ma),第3装甲师（战斗群）（主力）,第3装甲师战斗群（主力）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc9 战斗群移入名称，主力或一部仍作尾注。
+13243,units,id_unit_name_brief_3_dot__PzD__lparenthesis_KG_rparenthesis___lparenthesis_Tle_rparenthesis_,3. PzD (KG) (Tle),第3装甲师（战斗群）（部分兵力）,第3装甲师战斗群（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc9 战斗群移入名称，主力或一部仍作尾注。表示部分兵力的白字尾注统一写“（一部）”。
+13244,units,id_unit_name_brief_3_dot__PzD__lparenthesis_Tle_rparenthesis_,3. PzD (Tle),第3装甲师（部分兵力）,第3装甲师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+13252,units,id_unit_name_brief_3_dot__Reg_dot_,3. Reg.,第3团,挪威第3步兵团,v1.5.2 1940-04-09，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 13252。
+13256,units,id_unit_name_brief_3_dot__SS__doublequote_Totenkopf_doublequote_,"3. SS ""Totenkopf""",党卫军第3“骷髅”师,党卫军第3“骷髅”装甲师,v1.5.2 1943-07-05至1944-01-13，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 13256。
+13257,units,id_unit_name_brief_3_dot__SS_minus_PzD__singlequote_T_singlequote_,3. SS-PzD 'T',党卫军第3“T”装甲师,党卫军第3“骷髅”装甲师,v1.5.2 1945-03-12，蓝字3970。1945年3月，T 为 Totenkopf，联查13258。见专项表 13257。
+13280,units,id_unit_name_brief_3_slash_1_dot__ChA,3/1. ChA,3/1 阿登猎兵部队,比利时3/1 阿登猎兵部队,v1.5.2 1940-05-10，蓝字4092。阿登猎兵与12450同属比利时。保留斜线番号，不臆断团营关系。见专项表 13280。
+13286,units,id_unit_name_brief_3e_DI,3e DI,第3步兵师,比利时第3步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 13286。
+13288,units,id_unit_name_brief_3e_Div_dot_,3e Div.,第3师,荷兰第3步兵师,v1.5.2 1940-05-10，蓝字4117。荷军第1至8师为四个军所属步兵师，复原国别及步兵。见专项表 13288。
+13290,units,id_unit_name_brief_3e_RE,3e RE,第3外籍团,法国第3外籍团,v1.5.2 1943-01-18，蓝字3625。法军团级单位，依同关卡和法国军种标明国别，保留 RFM 与 RE 的编制。见专项表 13290。
+13322,units,id_unit_name_brief_40_dot__DI,40. DI,第40步兵师,法国第40步兵师,v1.5.2 1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13322。
+13349,units,id_unit_name_brief_41_dot__DI,41. DI,第41步兵师,法国第41步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13349。
+13355,units,id_unit_name_brief_41_dot__ID__lparenthesis_Tle_rparenthesis_,41. ID (Tle),第41步兵师（部分兵力）,第41步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13374,units,id_unit_name_brief_42_dot__DI,42. DI,第42步兵师,法国第42步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13374。
+13389,units,id_unit_name_brief_43_dot__DI,43. DI,第43步兵师,法国第43步兵师,v1.5.2 1940-04-18至1940-06-07，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13389。
+13410,units,id_unit_name_brief_44_dot__DI,44. DI,第44步兵师,法国第44步兵师,v1.5.2 1940-04-18至1940-06-13，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13410。
+13415,units,id_unit_name_brief_44_dot__ID__doublequote_HuD_doublequote_,"44. ID ""HuD""",第44“HuD”步兵师,第44“大团长与德意志团长”帝国掷弹兵师,v1.5.2 1943-10-15至1945-03-06，蓝字3741。HuD 指 Hoch- und Deutschmeister。1943年6月1日后改称帝国掷弹兵师。两种引号同名。见专项表 13415。
+13417,units,id_unit_name_brief_44_dot__ID__singlequote_HuD_singlequote_,44. ID 'HuD',第44“HuD”步兵师,第44“大团长与德意志团长”帝国掷弹兵师,v1.5.2 1944-05-11至1945-03-12，蓝字3741。HuD 指 Hoch- und Deutschmeister。1943年6月1日后改称帝国掷弹兵师。两种引号同名。见专项表 13417。
+13434,units,id_unit_name_brief_45_dot__DI,45. DI,第45步兵师,法国第45步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13434。
+13440,units,id_unit_name_brief_45_dot__ID__lparenthesis_Tle_rparenthesis_,45. ID (Tle),第45步兵师（部分兵力）,第45步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc9, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+13451,units,id_unit_name_brief_45_dot__VGrD__lparenthesis_Tle_rparenthesis_,45. VGrD (Tle),第45国民掷弹兵师（部分兵力）,第45国民掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13470,units,id_unit_name_brief_46_dot__ID__lparenthesis_Tle_rparenthesis_,46. ID (Tle),第46步兵师（部分兵力）,第46步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+13492,units,id_unit_name_brief_47_dot__DI,47. DI,第47步兵师,法国第47步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13492。
+13567,units,id_unit_name_brief_4_dot__DI,4. DI,第4步兵师,法国第4步兵师,v1.5.2 1940-05-26，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13567。
+13589,units,id_unit_name_brief_4_dot__Geb__lparenthesis_Tle_rparenthesis_,4. Geb (Tle),第4山地师（部分兵力）,第4山地师（一部）,4. Geb (Tle)：按 #. Geb (Tle) 与 第#山地师（部分兵力） 对照国籍、编制及部队编号 4，现译保留；ger_geb_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+13613,units,id_unit_name_brief_4_dot__LD,4. LD,第4轻型师,德国第4轻型师,v1.5.2 1939-09-01，蓝字3753。德军 leichte Division 当期称轻型师，原译装甲二字不成立。区别匈牙利同简码。见专项表 13613。
+13617,units,id_unit_name_brief_4_dot__LwFD,4. LwFD,第4空军野战师,德国第4空军野战师,v1.5.2 1943-09-14至1944-06-23，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 13617。
+13628,units,id_unit_name_brief_4_dot__PzD__lparenthesis_Tle_rparenthesis_,4. PzD (Tle),第4装甲师（部分兵力）,第4装甲师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_at_dlc9, ger_pz_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+13635,units,id_unit_name_brief_4_dot__Reg_dot_,4. Reg.,第4团,挪威第4步兵团,v1.5.2 1940-04-09至1940-04-15，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 13635。
+13637,units,id_unit_name_brief_4_dot__SS__doublequote_Polizei_doublequote_,"4. SS ""Polizei""",党卫军第4师“警察”,党卫军第4“警察”装甲掷弹兵师,v1.5.2 1943-10-15至1944-01-14，蓝字3971。同一师横跨1943年10月22日改编，共用通行全称。见专项表 13637。
+13656,units,id_unit_name_brief_4e_DI,4e DI,第4步兵师,比利时第4步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 13656。
+13658,units,id_unit_name_brief_4e_Div_dot_,4e Div.,第4师,荷兰第4步兵师,v1.5.2 1940-04-10至1940-05-10，蓝字4117。荷军第1至8师为四个军所属步兵师，复原国别及步兵。见专项表 13658。
+13690,units,id_unit_name_brief_50_dot__ID__lparenthesis_Tle_rparenthesis_,50. ID (Tle),第50步兵师（部分兵力）,第50步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+13713,units,id_unit_name_brief_51_dot__DI,51. DI,第51步兵师,法国第51步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13713。
+13726,units,id_unit_name_brief_52_dot__DI,52. DI,第52步兵师,法国第52步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13726。
+13731,units,id_unit_name_brief_52_dot__ID__lparenthesis_Tle_rparenthesis_,52. ID (Tle),第52步兵师（部分兵力）,第52步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+13744,units,id_unit_name_brief_53_dot__DI,53. DI,第53步兵师,法国第53步兵师,v1.5.2 1940-05-10至1940-05-27，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13744。
+13755,units,id_unit_name_brief_541_dot__GrD__lparenthesis_Tle_rparenthesis_,541. GrD (Tle),第541掷弹兵师（部分兵力）,第541掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13759,units,id_unit_name_brief_542_dot__GrD__lparenthesis_Tle_rparenthesis_,542. GrD (Tle),第542掷弹兵师（部分兵力）,第542掷弹兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9, ger_towed_at_dlc9_opt 表示部分兵力的白字尾注统一写“（一部）”。"
+13762,units,id_unit_name_brief_544_dot__VGrD__lparenthesis_Tle_rparenthesis_,544. VGrD (Tle),第544国民掷弹兵师（部分兵力）,第544国民掷弹兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9, ger_towed_at_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+13765,units,id_unit_name_brief_545_dot__GrD__lparenthesis_Tle_rparenthesis_,545. GrD (Tle),第545掷弹兵师（部分兵力）,第545掷弹兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9, ger_towed_arty_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+13770,units,id_unit_name_brief_547_dot__GrD__lparenthesis_Tle_rparenthesis_,547. GrD (Tle),第547掷弹兵师（部分兵力）,第547掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13776,units,id_unit_name_brief_549_dot__GrD__lparenthesis_Tle_rparenthesis_,549. GrD (Tle),第549掷弹兵师（部分兵力）,第549掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13782,units,id_unit_name_brief_54_dot__DI,54. DI,第54步兵师,法国第54步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13782。
+13792,units,id_unit_name_brief_551_dot__GrD__lparenthesis_Tle_rparenthesis_,551. GrD (Tle),第551掷弹兵师（部分兵力）,第551掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13804,units,id_unit_name_brief_558_dot__GrD__lparenthesis_Tle_rparenthesis_,558. GrD (Tle),第558掷弹兵师（部分兵力）,第558掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13812,units,id_unit_name_brief_55_dot__DI,55. DI,第55步兵师,法国第55步兵师,v1.5.2 1940-04-18至1940-05-27，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13812。
+13827,units,id_unit_name_brief_561_dot__GrD__lparenthesis_Tle_rparenthesis_,561. GrD (Tle),第561掷弹兵师（部分兵力）,第561掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13830,units,id_unit_name_brief_562_dot__GrD__lparenthesis_Tle_rparenthesis_,562. GrD (Tle),第562掷弹兵师（部分兵力）,第562掷弹兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9, ger_towed_arty_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+13833,units,id_unit_name_brief_563_dot__GrD__lparenthesis_Tle_rparenthesis_,563. GrD (Tle),第563掷弹兵师（部分兵力）,第563掷弹兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13841,units,id_unit_name_brief_56_dot__DI,56. DI,第56步兵师,法国第56步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13841。
+13844,units,id_unit_name_brief_56_dot__ID__lparenthesis_Tle_rparenthesis_,56. ID (Tle),第56步兵师（部分兵力）,第56步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13858,units,id_unit_name_brief_57_dot__DI,57. DI,第57步兵师,法国第57步兵师,v1.5.2 1940-04-18至1940-05-10，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13858。
+13863,units,id_unit_name_brief_57_dot__ID__lparenthesis_Tle_rparenthesis_,57. ID (Tle),第57步兵师（部分兵力）,第57步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+13876,units,id_unit_name_brief_58_dot__DI,58. DI,第58步兵师,法国第58步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 13876。
+13882,units,id_unit_name_brief_58_dot__ID__lparenthesis_Tle_rparenthesis_,58. ID (Tle),第58步兵师（部分兵力）,第58步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+13916,units,id_unit_name_brief_5_dot__DM,5. DM,第5摩托化师,法国第5摩托化步兵师,v1.5.2 1940-05-10至1940-05-26，蓝字4106。法军1940年摩托化步兵师组，DM 的步兵性质由原中文、法军资料及关卡交叉确认。见专项表 13916。
+13919,units,id_unit_name_brief_5_dot__Divizija,5. Divizija,第5师,克罗地亚第5师,v1.5.2 1945-03-06，蓝字3610。按克罗地亚师的编制处理。仅有 Udarna 的词条加“突击”。见专项表 13919。
+13955,units,id_unit_name_brief_5_dot__Jg__lparenthesis_Tle_rparenthesis_,5. Jg (Tle),第5猎兵师（部分兵力）,第5猎兵师（一部）,5. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 5，现译保留；ger_wjag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+13957,units,id_unit_name_brief_5_dot__LD,5. LD,第5轻型师,德国第5轻型师,v1.5.2 仅名册，蓝字3753。德军 leichte Division 当期称轻型师，原译装甲二字不成立。区别匈牙利同简码。见专项表 13957。
+13958,units,id_unit_name_brief_5_dot__LWF,5. LWF,第5空军野战师,德国第5空军野战师,v1.5.2 1943-02-09，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 13958。
+13959,units,id_unit_name_brief_5_dot__LwFD,5. LwFD,第5空军野战师,德国第5空军野战师,v1.5.2 1943-09-07至1943-09-26，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 13959。
+13960,units,id_unit_name_brief_5_dot__LwFD__lparenthesis_Ma_rparenthesis_,5. LwFD (Ma),第5空军野战师（主力）,德国第5空军野战师（主力）,v1.5.2 1944-03-05，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 13960。
+13961,units,id_unit_name_brief_5_dot__LwFD__lparenthesis_Tle_rparenthesis_,5. LwFD (Tle),第5空军野战师（部分兵力）,德国第5空军野战师（一部）,v1.5.2 1944-03-05，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 13961。 德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。表示部分兵力的白字尾注统一写“（一部）”。
+13975,units,id_unit_name_brief_5_dot__PzD__lparenthesis_Tle_rparenthesis_,5. PzD (Tle),第5装甲师（部分兵力）,第5装甲师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc9, ger_pz_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+13977,units,id_unit_name_brief_5_dot__Reg_dot_,5. Reg.,第5团,挪威第5步兵团,v1.5.2 1940-04-09至1940-04-15，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 13977。
+13979,units,id_unit_name_brief_5_dot__SS__doublequote_Wiking_doublequote_,"5. SS ""Wiking""",党卫军第5师“维京”,党卫军第5“维京”装甲师,v1.5.2 1943-08-16至1944-01-29，蓝字3971。同一师横跨1943年10月22日改编，共用通行全称。见专项表 13979。
+13980,units,id_unit_name_brief_5_dot__SS_minus_PzD__singlequote_W_singlequote_,5. SS-PzD 'W',党卫军第5“W”装甲师,党卫军第5“维京”装甲师,v1.5.2 1945-03-12，蓝字3970。1945年 W 为 Wiking，同13981。见专项表 13980。
+13997,units,id_unit_name_brief_5e_DI,5e DI,第5步兵师,比利时第5步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 13997。
+13998,units,id_unit_name_brief_5e_Div_dot_,5e Div.,第5师,荷兰第5步兵师,v1.5.2 1940-04-10至1940-05-10，蓝字4117。荷军第1至8师为四个军所属步兵师，复原国别及步兵。见专项表 13998。
+14002,units,id_unit_name_brief_5th_Green_Howards,5th Green Howards,第5绿霍华德部队,绿霍华德团第5营,v1.5.2 1942-01-06，蓝字4007。团史馆记载1942年为第5营，Green Howards 是上级团名。见专项表 14002。
+14013,units,id_unit_name_brief_60_dot__DI,60. DI,第60步兵师,法国第60步兵师,v1.5.2 1940-04-14至1940-05-26，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14013。
+14018,units,id_unit_name_brief_60_dot__ID__lparenthesis_mot_dot__rparenthesis___lparenthesis__minus__rparenthesis_,60. ID (mot.) (-),第60步兵师（摩托化）（缺编）,第60摩托化步兵师（缺编）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ；v1.5.1 UI-05：英文部队名 60. ID (mot.) (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:2741。 并列括号中的兵种前置，保留原有编成状态或分队序号。
+14036,units,id_unit_name_brief_61_dot__DI,61. DI,第61步兵师,法国第61步兵师,v1.5.2 1940-05-10至1940-05-25，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14036。
+14040,units,id_unit_name_brief_61_dot__ID__lparenthesis_Tle_rparenthesis_,61. ID (Tle),第61步兵师（部分兵力）,第61步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+14054,units,id_unit_name_brief_62_dot__DI,62. DI,第62步兵师,法国第62步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14054。
+14061,units,id_unit_name_brief_62_dot__ID__lparenthesis_Tle_rparenthesis_,62. ID (Tle),第62步兵师（部分兵力）,第62步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_arty_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+14077,units,id_unit_name_brief_63_dot__DI,63. DI,第63步兵师,法国第63步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14077。
+14082,units,id_unit_name_brief_63_dot__RD__lparenthesis_Mtn_rparenthesis___lparenthesis_1_rparenthesis_,63. RD (Mtn) (1),第63步兵师（山地）（1）,第63山地步兵师（1）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_mtn_dlc3 并列括号中的兵种前置，保留原有编成状态或分队序号。
+14083,units,id_unit_name_brief_63_dot__RD__lparenthesis_Mtn_rparenthesis___lparenthesis_2_rparenthesis_,63. RD (Mtn) (2),第63步兵师（山地）（2）,第63山地步兵师（2）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 sov_mtn_dlc3 并列括号中的兵种前置，保留原有编成状态或分队序号。
+14133,units,id_unit_name_brief_67_dot__DI,67. DI,第67步兵师,法国第67步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14133。
+14142,units,id_unit_name_brief_68_dot__DI,68. DI,第68步兵师,法国第68步兵师,v1.5.2 1940-04-14至1940-05-27，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14142。
+14147,units,id_unit_name_brief_68_dot__ID__lparenthesis_Tle_rparenthesis_,68. ID (Tle),第68步兵师（部分兵力）,第68步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pzx_dlc9, ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+14157,units,id_unit_name_brief_69_dot__ID__lparenthesis_Tle_rparenthesis_,69. ID (Tle),第69步兵师（部分兵力）,第69步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+14183,units,id_unit_name_brief_6_dot__DI,6. DI,第6步兵师,法国第6步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14183。
+14189,units,id_unit_name_brief_6_dot__Divizija,6. Divizija,第6师,克罗地亚第6师,v1.5.2 仅名册，蓝字3610。按克罗地亚师的编制处理。仅有 Udarna 的词条加“突击”。见专项表 14189。
+14226,units,id_unit_name_brief_6_dot__LD,6. LD,第6轻型师,匈牙利第6轻型师,v1.5.2 1942-06-28至1943-02-24，蓝字3846。匈军轻型师的游戏类型为步兵。LD 与德军同形，原译装甲二字不成立。见专项表 14226。
+14228,units,id_unit_name_brief_6_dot__LwFD,6. LwFD,第6空军野战师,德国第6空军野战师,v1.5.2 1943-09-14至1944-06-23，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 14228。
+14239,units,id_unit_name_brief_6_dot__PzD__lparenthesis_Tle_rparenthesis_,6. PzD (Tle),第6装甲师（部分兵力）,第6装甲师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+14243,units,id_unit_name_brief_6_dot__Reg_dot_,6. Reg.,第6团,挪威第6步兵团,v1.5.2 1940-04-09至1940-04-15，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 14243。
+14258,units,id_unit_name_brief_6_dot__VGrD__lparenthesis_Tle_rparenthesis_,6. VGrD (Tle),第6国民掷弹兵师（部分兵力）,第6国民掷弹兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9, ger_towed_at_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+14264,units,id_unit_name_brief_6e_DI,6e DI,第6步兵师,比利时第6步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 14264。
+14265,units,id_unit_name_brief_6e_Div_dot_,6e Div.,第6师,荷兰第6步兵师,v1.5.2 1940-04-10至1940-05-10，蓝字4117。荷军第1至8师为四个军所属步兵师，复原国别及步兵。见专项表 14265。
+14274,units,id_unit_name_brief_707_dot__ID__lparenthesis_Tle_rparenthesis_,707. ID (Tle),第707步兵师（部分兵力）,第707步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9, ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+14283,units,id_unit_name_brief_70_dot__DI,70. DI,第70步兵师,法国第70步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14283。
+14299,units,id_unit_name_brief_712_dot__ID__lparenthesis_Tle_rparenthesis_,712. ID (Tle),第712步兵师（部分兵力）,第712步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf2_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+14308,units,id_unit_name_brief_71_dot__DI,71. DI,第71步兵师,法国第71步兵师,v1.5.2 1940-04-18至1940-05-27，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14308。
+14329,units,id_unit_name_brief_72_dot__ID__lparenthesis_Tle_rparenthesis_,72. ID (Tle),第72步兵师（部分兵力）,第72步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+14338,units,id_unit_name_brief_73_dot__ID__lparenthesis_Tle_rparenthesis_,73. ID (Tle),第73步兵师（部分兵力）,第73步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+14355,units,id_unit_name_brief_75_dot__ID__lparenthesis_Tle_rparenthesis_,75. ID (Tle),第75步兵师（部分兵力）,第75步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_towed_at_dlc9_opt, ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+14371,units,id_unit_name_brief_76_dot__ID__lparenthesis_Tle_rparenthesis_,76. ID (Tle),第76步兵师（部分兵力）,第76步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_towed_at_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+14398,units,id_unit_name_brief_78_dot__ID__lparenthesis_Tle_rparenthesis_,78. ID (Tle),第78步兵师（部分兵力）,第78步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+14412,units,id_unit_name_brief_79_dot__ID__lparenthesis_Tle_rparenthesis_,79. ID (Tle),第79步兵师（部分兵力）,第79步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_asg_dlc8, ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+14436,units,id_unit_name_brief_7_dot__DI,7. DI,第7步兵师,法国第7步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14436。
+14443,units,id_unit_name_brief_7_dot__Divizija,7. Divizija,第7师,克罗地亚第7师,v1.5.2 仅名册，蓝字3610。按克罗地亚师的编制处理。仅有 Udarna 的词条加“突击”。见专项表 14443。
+14471,units,id_unit_name_brief_7_dot__ID__lparenthesis_Tle_rparenthesis_,7. ID (Tle),第7步兵师（部分兵力）,第7步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+14477,units,id_unit_name_brief_7_dot__LD,7. LD,第7轻型师,匈牙利第7轻型师,v1.5.2 1942-06-28至1943-02-24，蓝字3846。匈军轻型师的游戏类型为步兵。LD 与德军同形，原译装甲二字不成立。见专项表 14477。
+14478,units,id_unit_name_brief_7_dot__LWF,7. LWF,第7空军野战师,德国第7空军野战师,v1.5.2 1942-12-12至1943-02-15，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 14478。
+14491,units,id_unit_name_brief_7_dot__PzD__lparenthesis_Tle_dot__rparenthesis_,7. PzD (Tle.),第7装甲师（部分兵力）,第7装甲师（一部）,Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc5/data/campaigns/don.usc/units.yml，模型 ger_pz_dlc5。 表示部分兵力的白字尾注统一写“（一部）”。
+14492,units,id_unit_name_brief_7_dot__PzD__lparenthesis_Tle_rparenthesis_,7. PzD (Tle),第7装甲师（部分兵力）,第7装甲师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc8, ger_pz_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+14497,units,id_unit_name_brief_7_dot__Reg_dot_,7. Reg.,第7团,挪威第7步兵团,v1.5.2 1940-04-09，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 14497。
+14500,units,id_unit_name_brief_7_dot__SS__doublequote_Prinz_Eugen_doublequote_,"7. SS ""Prinz Eugen""",党卫军第7师“欧根亲王”,党卫军第7“欧根亲王”志愿山地师,v1.5.2 1944-01-21，蓝字3969。Prinz Eugen 对应第7师，与14501、14502一致。见专项表 14500。
+14515,units,id_unit_name_brief_7e_DI__lparenthesis_R_rparenthesis_,7e DI (R),第7预备步兵师,比利时第7预备步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 14515。
+14516,units,id_unit_name_brief_7e_Div_dot_,7e Div.,第7师,荷兰第7步兵师,v1.5.2 1940-05-10，蓝字4117。荷军第1至8师为四个军所属步兵师，复原国别及步兵。见专项表 14516。
+14541,units,id_unit_name_brief_81_dot__ID__lparenthesis_Tle_rparenthesis_,81. ID (Tle),第81步兵师（部分兵力）,第81步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+14554,units,id_unit_name_brief_82_dot__ID__lparenthesis_Tle_rparenthesis_,82. ID (Tle),第82步兵师（部分兵力）,第82步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_towed_at_dlc9, ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+14570,units,id_unit_name_brief_83_dot__ID__lparenthesis_Tle_rparenthesis_,83. ID (Tle),第83步兵师（部分兵力）,第83步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+14607,units,id_unit_name_brief_86_dot__ID__lparenthesis_Tle_rparenthesis_,86. ID (Tle),第86步兵师（部分兵力）,第86步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+14618,units,id_unit_name_brief_87_dot__ID__lparenthesis_Tle_rparenthesis_,87. ID (Tle),第87步兵师（部分兵力）,第87步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9, ger_towed_at_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+14625,units,id_unit_name_brief_88_dot__ID__lparenthesis_Tle_rparenthesis_,88. ID (Tle),第88步兵师（部分兵力）,第88步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_at_dlc9, ger_inf_dlc8 表示部分兵力的白字尾注统一写“（一部）”。"
+14630,units,id_unit_name_brief_89_dot__ID__lparenthesis_Tle_rparenthesis_,89. ID (Tle),第89步兵师（部分兵力）,第89步兵师（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_heavy_pzx_dlc9, ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+14652,units,id_unit_name_brief_8_dot__DI,8. DI,第8步兵师,法国第8步兵师,v1.5.2 1940-04-18至1940-06-05，蓝字4105。DI 为步兵师，法国与自由法国军均可用法国标识。区别比利时 DI。见专项表 14652。
+14682,units,id_unit_name_brief_8_dot__LWF,8. LWF,第8空军野战师,德国第8空军野战师,v1.5.2 1942-12-16至1943-02-15，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 14682。
+14691,units,id_unit_name_brief_8_dot__PzD__lparenthesis_Tle_dot__rparenthesis_,8. PzD (Tle.),第8装甲师（部分兵力）,第8装甲师（一部）,Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 ger_pz_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。
+14692,units,id_unit_name_brief_8_dot__PzD__lparenthesis_Tle_rparenthesis_,8. PzD (Tle),第8装甲师（部分兵力）,第8装甲师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_pz_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+14695,units,id_unit_name_brief_8_dot__Reg_dot_,8. Reg.,第8团,挪威第8步兵团,v1.5.2 1940-04-09，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 14695。
+14698,units,id_unit_name_brief_8_dot__SS__doublequote_Florian_Geyer_doublequote_,"8. SS ""Florian Geyer""",党卫军第8师“弗洛里安·盖尔”,党卫军第8“弗洛里安·盖尔”骑兵师,v1.5.2 1943-08-16至1943-10-28，蓝字3926。1943年8月与10月共键，专名和编号为剧本显式标识，补骑兵师。见专项表 14698。
+14706,units,id_unit_name_brief_8_dot__T_bori_H__lparenthesis_Tle_rparenthesis_,8. Tábori H (Tle),匈牙利第8骑兵团（部分兵力）,匈牙利第8骑兵团（一部）,Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 hun_inf2_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。
+14711,units,id_unit_name_brief_8e_DI__lparenthesis_R_rparenthesis_,8e DI (R),第8预备步兵师,比利时第8预备步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 14711。
+14712,units,id_unit_name_brief_8e_Div_dot_,8e Div.,第8师,荷兰第8步兵师,v1.5.2 1940-05-10，蓝字4117。荷军第1至8师为四个军所属步兵师，复原国别及步兵。见专项表 14712。
+14753,units,id_unit_name_brief_93_dot__ID__lparenthesis_Tle_rparenthesis_,93. ID (Tle),第93步兵师（部分兵力）,第93步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_winf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+14767,units,id_unit_name_brief_95_dot__ID__lparenthesis_Tle_rparenthesis_,95. ID (Tle),第95步兵师（部分兵力）,第95步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+14776,units,id_unit_name_brief_96_dot__ID__lparenthesis_Tle_rparenthesis_,96. ID (Tle),第96步兵师（部分兵力）,第96步兵师（一部）,按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_inf_dlc9 表示部分兵力的白字尾注统一写“（一部）”。
+14785,units,id_unit_name_brief_97_dot__Jg__lparenthesis_Tle_rparenthesis_,97. Jg (Tle),第97猎兵师（部分兵力）,第97猎兵师（一部）,97. Jg (Tle)：按 #. Jg (Tle) 与 第#猎兵师（部分兵力） 对照国籍、编制及部队编号 97，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml 表示部分兵力的白字尾注统一写“（一部）”。
+14817,units,id_unit_name_brief_9_dot__DM,9. DM,第9摩托化师,法国第9摩托化步兵师,v1.5.2 1940-04-12至1940-05-10，蓝字4106。法军1940年摩托化步兵师组，DM 的步兵性质由原中文、法军资料及关卡交叉确认。见专项表 14817。
+14826,units,id_unit_name_brief_9_dot__Flak_minus_Div_dot_,9. Flak-Div.,第9高炮师,第9高射炮师,v1.5.2 1942-09-14，蓝字3754。Flak-Div. 的完整兵种名为高射炮师，分别核对9、19、23师。见专项表 14826。
+14847,units,id_unit_name_brief_9_dot__LD,9. LD,第9轻型师,匈牙利第9轻型师,v1.5.2 1942-06-28至1943-02-24，蓝字3846。匈军轻型师的游戏类型为步兵。LD 与德军同形，原译装甲二字不成立。见专项表 14847。
+14848,units,id_unit_name_brief_9_dot__LwFD,9. LwFD,第9空军野战师,德国第9空军野战师,v1.5.2 1944-01-14，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 14848。
+14857,units,id_unit_name_brief_9_dot__PzD__lparenthesis_KG_rparenthesis___lparenthesis_Ma_rparenthesis_,9. PzD (KG) (Ma),第9装甲师（战斗群）（主力）,第9装甲师战斗群（主力）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_heavy_pzx_dlc9, ger_pz_dlc9 战斗群移入名称，主力或一部仍作尾注。"
+14858,units,id_unit_name_brief_9_dot__PzD__lparenthesis_KG_rparenthesis___lparenthesis_Tle_rparenthesis_,9. PzD (KG) (Tle),第9装甲师（战斗群）（部分兵力）,第9装甲师战斗群（一部）,"按完整英文番号与军制规则复核，保留尾注及分队序号。关联类型 ger_arty_dlc8, ger_pz_dlc9 战斗群移入名称，主力或一部仍作尾注。表示部分兵力的白字尾注统一写“（一部）”。"
+14863,units,id_unit_name_brief_9_dot__Reg_dot_,9. Reg.,第9团,挪威第9步兵团,v1.5.2 1940-04-15，蓝字4119。挪威第1至16团的同组步兵团。原10团混入瑞典，按挪威序列处理。见专项表 14863。
+14866,units,id_unit_name_brief_9_dot__SS_minus_Hohenstaufen,9. SS-Hohenstaufen,党卫军第9“霍亨斯陶芬”装甲师,党卫军第9“霍亨施陶芬”装甲师,v1.5.2 1945-03-06，蓝字3970。H 即 Hohenstaufen。统一与16393的中文专名。见专项表 14866。
+14867,units,id_unit_name_brief_9_dot__SS_minus_PzD,9. SS-PzD,党卫军第9装甲师,党卫军第9“霍亨施陶芬”装甲师,v1.5.2 1944-12-20，蓝字3970。H 即 Hohenstaufen。统一与16393的中文专名。见专项表 14867。
+14868,units,id_unit_name_brief_9_dot__SS_minus_PzD__singlequote_H_singlequote_,9. SS-PzD 'H',党卫军第9“霍亨斯陶芬”装甲师,党卫军第9“霍亨施陶芬”装甲师,v1.5.2 1944-06-26至1945-06-16，蓝字3970。H 即 Hohenstaufen。统一与16393的中文专名。见专项表 14868。
+14887,units,id_unit_name_brief_9e_DI__lparenthesis_R_rparenthesis_,9e DI (R),第9预备步兵师,比利时第9预备步兵师,v1.5.2 1940-04-10至1940-05-27，蓝字4093。比利时步兵师，DI (R) 的预备性质保留。排除跨国共键11665。见专项表 14887。
+15044,units,id_unit_name_brief_C_dot__Btl_dot__cmdo,C. Btl. cmdo,C突击营,英国C突击营,v1.5.2 预置，开局1941-06-08，蓝字3976。保留 C 字母及营级，补回英国国别。见专项表 15044。
+15056,units,id_unit_name_brief_Cav_dot__Group_42__lparenthesis_1_rparenthesis_,Cav. Group 42 (1),第42骑兵集群（1）,苏联第42骑兵集群（1）,v1.5.2 1941-10-18，蓝字3909。克里米亚苏军骑兵，Group为集群，恢复国别及分组序号。见专项表 15056。
+15057,units,id_unit_name_brief_Cav_dot__Group_42__lparenthesis_2_rparenthesis_,Cav. Group 42 (2),第42骑兵集群（2）,苏联第42骑兵集群（2）,v1.5.2 1941-10-18，蓝字3909。克里米亚苏军骑兵，Group为集群，恢复国别及分组序号。见专项表 15057。
+15058,units,id_unit_name_brief_Cav_dot__Group_48__lparenthesis_1_rparenthesis_,Cav. Group 48 (1),第48骑兵集群（1）,苏联第48骑兵集群（1）,v1.5.2 1941-10-18，蓝字3909。克里米亚苏军骑兵，Group为集群，恢复国别及分组序号。见专项表 15058。
+15059,units,id_unit_name_brief_Cav_dot__Group_48__lparenthesis_2_rparenthesis_,Cav. Group 48 (2),第48骑兵集群（2）,苏联第48骑兵集群（2）,v1.5.2 1941-10-18，蓝字3909。克里米亚苏军骑兵，Group为集群，恢复国别及分组序号。见专项表 15059。
+15060,units,id_unit_name_brief_Cav_dot__Group_8__lparenthesis_1_rparenthesis_,Cav. Group 8 (1),第8骑兵集群（1）,罗马尼亚第8骑兵集群（1）,v1.5.2 1941-10-22至1941-12-26，蓝字3893。第8骑兵集群对应罗马尼亚阵营，原译苏联有误。见专项表 15060。
+15061,units,id_unit_name_brief_Cav_dot__Group_8__lparenthesis_2_rparenthesis_,Cav. Group 8 (2),第8骑兵集群（2）,罗马尼亚第8骑兵集群（2）,v1.5.2 1941-10-22至1941-12-26，蓝字3893。第8骑兵集群对应罗马尼亚阵营，原译苏联有误。见专项表 15061。
+15063,units,id_unit_name_brief_Centauro__lparenthesis_parts_rparenthesis_,Centauro (parts),半人马（部分兵力）,半人马（一部）,Centauro (parts)：Centauro 为半人马称号，parts 表明部分兵力，保留；现采用“半人马（部分兵力）”；base/data/campaigns/france.usc/units.yml（ita_arm_42）；俄文 Centauro (част.) 表示部分兵力的白字尾注统一写“（一部）”。
+15245,units,id_unit_name_brief_Divizia_9_Cavalerie__lparenthesis_Tle_dot__rparenthesis_,Divizia 9 Cavalerie (Tle.),罗马尼亚第9骑兵师（部分兵力）,罗马尼亚第9骑兵师（一部）,Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 rom_cav_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。
+15405,units,id_unit_name_brief_Fjg_minus_PzGrD__Hermann_G_ring___lparenthesis_Tle_rparenthesis_,Fjg-PzGrD HG (Tle),“赫尔曼·戈林”伞兵装甲掷弹兵师（部分兵力）,“赫尔曼·戈林”伞兵装甲掷弹兵师（一部）,Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_pzgr_dlc9；俄文 Fjg-PzGrD ‘Hermann Göring’ (Tle)。 表示部分兵力的白字尾注统一写“（一部）”。
+15423,units,id_unit_name_brief_Folgore_CG,Folgore CG,“闪电”CG,“闪电”战斗群,v1.5.2 1945-03-21，蓝字3851。意大利军史记载1945年 Gruppo di Combattimento Folgore。与15456同组。见专项表 15423。
+15444,units,id_unit_name_brief_GR_dot__136,GR. 136,第136GR部队,第136山地猎兵团,v1.5.2 1943-08-07，蓝字3728。北方战区136、143均见山地猎兵团名册，关卡使用山地猎兵，排除集团军。见专项表 15444。
+15445,units,id_unit_name_brief_GR_dot__143,GR. 143,第143GR部队,第143山地猎兵团,v1.5.2 1943-08-07，蓝字3728。北方战区136、143均见山地猎兵团名册，关卡使用山地猎兵，排除集团军。见专项表 15445。
+15465,units,id_unit_name_brief_Gen_dot__Gouv_dot___lparenthesis_Tle_rparenthesis_,Gen. Gouv. (Tle),波兰总督府部队（部分兵力）,波兰总督府部队（一部）,Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_sich_dlc9。 表示部分兵力的白字尾注统一写“（一部）”。
+15472,units,id_unit_name_brief_Gr_dot_D_dot_,Gr.D.,“大德意志”师,“大德意志”摩托化步兵师,v1.5.2 1942-06-28至1943-02-24，蓝字3755。1942年6月至1943年2月处于团扩师后、改称装甲掷弹兵师前。见专项表 15472。
+15598,units,id_unit_name_brief_Gr_minus_Reg_dot__1__doublequote_HG_doublequote_,"Gr-Reg. 1 ""HG""",第1“HG”掷弹兵团,第1“赫尔曼·戈林”掷弹兵团,v1.5.2 1942-12-23至1943-01-05，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15598。
+15599,units,id_unit_name_brief_Gr_minus_Reg_dot__1__singlequote_HG_singlequote_,Gr-Reg. 1 'HG',第1“HG”掷弹兵团,第1“赫尔曼·戈林”掷弹兵团,v1.5.2 1943-01-24，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15599。
+15600,units,id_unit_name_brief_Gr_minus_Reg_dot__2__doublequote_HG_doublequote_,"Gr-Reg. 2 ""HG""",第2“HG”掷弹兵团,第2“赫尔曼·戈林”掷弹兵团,v1.5.2 1942-12-23至1943-01-05，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15600。
+15601,units,id_unit_name_brief_Gr_minus_Reg_dot__2__singlequote_HG_singlequote_,Gr-Reg. 2 'HG',第2“HG”掷弹兵团,第2“赫尔曼·戈林”掷弹兵团,v1.5.2 1943-01-24，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15601。
+15615,units,id_unit_name_brief_Gro_deutschland_Div_dot_,Großdeutschland Div.,大德意志师,“大德意志”装甲掷弹兵师,v1.5.2 仅名册，蓝字3756。仅见库尔斯克名册350，按同战役同名部队使用的1943年5月后师名。见专项表 15615。
+15616,units,id_unit_name_brief_Groupe_du_Nord,Groupe du Nord,北方集群,维希法国北方集群,v1.5.2 1943-03-30，蓝字4073。Groupe 在此为集群，恢复维希法国标识，避免误作集团军群。见专项表 15616。
+15617,units,id_unit_name_brief_Groupe_du_Sud,Groupe du Sud,南方集群,维希法国南方集群,v1.5.2 1943-03-30，蓝字4073。Groupe 在此为集群，恢复维希法国标识，避免误作集团军群。见专项表 15617。
+15817,units,id_unit_name_brief_J_ger_minus_Reg_dot___doublequote_HG_doublequote_,"Jäger-Reg. ""HG""",“HG”猎兵团,“赫尔曼·戈林”猎兵团,v1.5.2 1942-12-19至1943-01-05，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15817。
+15818,units,id_unit_name_brief_J_ger_minus_Reg_dot___singlequote_HG_singlequote_,Jäger-Reg. 'HG',“HG”猎兵团,“赫尔曼·戈林”猎兵团,v1.5.2 1943-01-24，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15818。
+15939,units,id_unit_name_brief_K_dot__Abt_dot__A__lparenthesis_Tle_rparenthesis_,K. Abt. A (Tle),A军级集群（部分兵力）,A军级集群（一部）,核对作战单位原名、国别和编制缩写，区分集群与集团军群。 表示部分兵力的白字尾注统一写“（一部）”。
+15941,units,id_unit_name_brief_K_dot__Abt_dot__B__lparenthesis_Tle_rparenthesis_,K. Abt. B (Tle),B军级集群（部分兵力）,B军级集群（一部）,核对作战单位原名、国别和编制缩写，区分集群与集团军群。 表示部分兵力的白字尾注统一写“（一部）”。
+15984,units,id_unit_name_brief_LSSAH,LSSAH,“阿道夫·希特勒警卫旗队”,党卫军“阿道夫·希特勒警卫旗队”,v1.5.2 1940-08-07至1941-04-14，蓝字4125。1940年至1941年4月尚未成师，LSSAH 本身为完整专名。见专项表 15984。
+15987,units,id_unit_name_brief_LWF__singlequote_Italien_singlequote_,LWF 'Italien',“意大利”空军野战师,德国“意大利”空军野战师,v1.5.2 1944-09-01，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 15987。
+16011,units,id_unit_name_brief_Lichte_Div_dot_,Lichte Div.,轻型师,荷兰轻型师,v1.5.2 1940-04-10至1940-05-10，蓝字4118。Lichte Div. 明示轻型师，不凭摩托化模型补装甲。见专项表 16011。
+16012,units,id_unit_name_brief_Lw_dot__Sperr_dot__Gr_dot__Meyer,Lw. Sperr. Gr. Meyer,迈耶空军阻击集群,德国空军迈耶阻击集群,v1.5.2 1944-07-17，蓝字3754。德军 Lw. Sperr. Gr. Meyer，恢复国别、军种与指挥官姓氏。见专项表 16012。
+16013,units,id_unit_name_brief_Lw_dot__minus_Verband,Lw.-Verband,空军部队,德国空军部队,v1.5.2 1944-09-20至1945-01-12，蓝字3754。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 16013。
+16014,units,id_unit_name_brief_Lwf_minus_J_ger_minus_Brig_dot__1,Lwf-Jäger-Brig. 1,空军第1猎兵旅,德国空军第1猎兵旅,v1.5.2 仅名册，蓝字3727。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 16014。
+16072,units,id_unit_name_brief_Oravsk__Skupina,Oravská Skupina,奥拉瓦集群,捷克斯洛伐克奥拉瓦集群,v1.5.2 1944-08-29，蓝字2936。Oravská Skupina 为奥拉瓦集群，补回捷克斯洛伐克国别。见专项表 16072。
+16081,units,id_unit_name_brief_PD_dot__Vak_Asten,PD. Vak Asten,PD 阿斯滕防区,皮尔师阿斯滕防区,v1.5.2 1940-04-10至1940-05-10，蓝字4117。荷军 Peeldivisie 按驻地划分五个防区。PD 与 Vak 分别为皮尔师和防区。见专项表 16081。
+16082,units,id_unit_name_brief_PD_dot__Vak_Bakel,PD. Vak Bakel,PD 贝克尔防区,皮尔师贝克尔防区,v1.5.2 1940-04-10至1940-05-10，蓝字4117。荷军 Peeldivisie 按驻地划分五个防区。PD 与 Vak 分别为皮尔师和防区。见专项表 16082。
+16083,units,id_unit_name_brief_PD_dot__Vak_Erp,PD. Vak Erp,PD 厄尔普防区,皮尔师厄尔普防区,v1.5.2 1940-04-10至1940-05-10，蓝字4117。荷军 Peeldivisie 按驻地划分五个防区。PD 与 Vak 分别为皮尔师和防区。见专项表 16083。
+16084,units,id_unit_name_brief_PD_dot__Vak_Schaijk,PD. Vak Schaijk,PD 舍伊克防区,皮尔师舍伊克防区,v1.5.2 1940-04-10至1940-05-10，蓝字4117。荷军 Peeldivisie 按驻地划分五个防区。PD 与 Vak 分别为皮尔师和防区。见专项表 16084。
+16085,units,id_unit_name_brief_PD_dot__Vak_Weert,PD. Vak Weert,PD 威特防区,皮尔师威特防区,v1.5.2 1940-04-10至1940-05-10，蓝字4117。荷军 Peeldivisie 按驻地划分五个防区。PD 与 Vak 分别为皮尔师和防区。见专项表 16085。
+16095,units,id_unit_name_brief_Panzer_minus_Reg_dot___singlequote_HG_singlequote_,Panzer-Reg. 'HG',“HG”装甲团,“赫尔曼·戈林”装甲团,v1.5.2 1943-03-30，蓝字3756。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16095。
+16145,units,id_unit_name_brief_PzD_HG,PzD HG,HG装甲师,“赫尔曼·戈林”装甲师,v1.5.2 1943-07-09至1944-10-05，蓝字3756。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16145。
+16162,units,id_unit_name_brief_PzGrD__Brandenburg___lparenthesis_Tle_rparenthesis_,PzGrD ‘Brandenburg’ (Tle),“勃兰登堡”装甲掷弹兵师（部分兵力）,“勃兰登堡”装甲掷弹兵师（一部）,"PzGrD ‘Brandenburg’ (Tle) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_pzgr_dlc9, ger_spec_dlc9 表示部分兵力的白字尾注统一写“（一部）”。"
+16208,units,id_unit_name_brief_Pzgr_minus_Reg_dot__1_HG,Pzgr-Reg. 1 HG,第1“HG”装甲掷弹兵团,第1“赫尔曼·戈林”装甲掷弹兵团,v1.5.2 1943-01-22，蓝字3757。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16208。
+16210,units,id_unit_name_brief_Pzgr_minus_Reg_dot__1__singlequote_HG_singlequote_,Pzgr-Reg. 1 'HG',第1“HG”装甲掷弹兵团,第1“赫尔曼·戈林”装甲掷弹兵团,v1.5.2 1943-03-30，蓝字3757。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16210。
+16212,units,id_unit_name_brief_Pzgr_minus_Reg_dot__2_HG,Pzgr-Reg. 2 HG,第2“HG”装甲掷弹兵团,第2“赫尔曼·戈林”装甲掷弹兵团,v1.5.2 1943-01-22，蓝字3757。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16212。
+16214,units,id_unit_name_brief_Pzgr_minus_Reg_dot__2__singlequote_HG_singlequote_,Pzgr-Reg. 2 'HG',第2“HG”装甲掷弹兵团,第2“赫尔曼·戈林”装甲掷弹兵团,v1.5.2 1943-03-30，蓝字3757。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 16214。
+16265,units,id_unit_name_brief_RR_dot__1,RR. 1,第1RR骑兵部队,第1骑兵团,v1.5.2 1939-09-01至1940-05-10，蓝字4108。RR 对应德军第1骑兵旅及扩师后的 Reiter-Regiment，保留本团番号。见专项表 16265。
+16266,units,id_unit_name_brief_RR_dot__2,RR. 2,第2RR骑兵部队,第2骑兵团,v1.5.2 1939-09-01至1940-05-10，蓝字4108。RR 对应德军第1骑兵旅及扩师后的 Reiter-Regiment，保留本团番号。见专项表 16266。
+16267,units,id_unit_name_brief_RR_dot__21,RR. 21,第21RR骑兵部队,第21骑兵团,v1.5.2 1940-05-10至1940-06-22，蓝字4108。RR 对应德军第1骑兵旅及扩师后的 Reiter-Regiment，保留本团番号。见专项表 16267。
+16268,units,id_unit_name_brief_RR_dot__22,RR. 22,第22RR骑兵部队,第22骑兵团,v1.5.2 1940-05-10，蓝字4108。RR 对应德军第1骑兵旅及扩师后的 Reiter-Regiment，保留本团番号。见专项表 16268。
+16273,units,id_unit_name_brief_R_chla_Div_zia,Rýchla Divízia,快速师,斯洛伐克快速师,v1.5.2 1941-06-26至1943-02-09，蓝字4127。与同国快速师词条联查。保留师级，区别误译的远征集团军。见专项表 16273。
+16383,units,id_unit_name_brief_SS_Kav_dot__Div_dot___lparenthesis_Tle_rparenthesis_,SS Kav. Div. (Tle),党卫军骑兵师（部分兵力）,党卫军骑兵师（一部）,SS Kav. Div. (Tle) ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ss_cav_dlc8 表示部分兵力的白字尾注统一写“（一部）”。
+16389,units,id_unit_name_brief_SS__Das_Reich_,SS ‘Das Reich’,党卫军“帝国”,党卫军第2“帝国”装甲师,v1.5.2 1943-07-04至1943-11-04，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 16389。
+16390,units,id_unit_name_brief_SS__Das_Reich___lparenthesis_KG_rparenthesis_,SS ‘Das Reich’ (KG),党卫军“帝国”（战斗群）,党卫军第2“帝国”装甲师（战斗群）,v1.5.2 1944-03-04，蓝字3970。1944年3月的帝国师，联查12550。保留战斗群与部分兵力的区别。见专项表 16390。
+16391,units,id_unit_name_brief_SS__Das_Reich___lparenthesis_Tle_rparenthesis_,SS ‘Das Reich’ (Tle),党卫军“帝国”（部分兵力）,党卫军第2“帝国”装甲师（一部）,v1.5.2 1944-03-04，蓝字3970。1944年3月的帝国师，联查12550。保留战斗群与部分兵力的区别。见专项表 16391。 1944年3月的帝国师，联查12550。保留战斗群与部分兵力的区别。表示部分兵力的白字尾注统一写“（一部）”。
+16392,units,id_unit_name_brief_SS__Frundsberg_,SS ‘Frundsberg’,党卫军“弗伦茨贝格”,党卫军第10“弗伦茨贝格”装甲师,v1.5.2 1944-03-16至1945-04-19，蓝字3970。Frundsberg 对应10521的第10装甲师。见专项表 16392。
+16393,units,id_unit_name_brief_SS__Hofenstaufen_,SS ‘Hofenstaufen’,党卫军“霍亨施陶芬”,党卫军第9“霍亨施陶芬”装甲师,v1.5.2 1944-03-16至1945-03-06，蓝字3970。Hofenstaufen 为 Hohenstaufen 异拼，联查14866、14868。见专项表 16393。
+16394,units,id_unit_name_brief_SS__LSSAH_,SS ‘LSSAH’,党卫军“警卫旗队”,党卫军第1“阿道夫·希特勒警卫旗队”装甲师,v1.5.2 1943-07-06至1945-03-06，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 16394。
+16395,units,id_unit_name_brief_SS__LSSAH___lparenthesis_KG_rparenthesis_,SS ‘LSSAH’ (KG),党卫军“警卫旗队”（战斗群）,党卫军第1“阿道夫·希特勒警卫旗队”装甲师（战斗群）,v1.5.2 1944-03-07，蓝字3970。1944年3月的 LSSAH 战斗群，联查11612、11614。见专项表 16395。
+16396,units,id_unit_name_brief_SS__LSSAH___lparenthesis_Tle_rparenthesis_,SS ‘LSSAH’ (Tle),党卫军“警卫旗队”（部分兵力）,党卫军第1“阿道夫·希特勒警卫旗队”装甲师（一部）,v1.5.2 1943-10-30，蓝字3970。克里沃罗格10月15日起每回合5天，第4回合增援已过10月22日改编。见专项表 16396。 克里沃罗格10月15日起每回合5天，第4回合增援已过10月22日改编。表示部分兵力的白字尾注统一写“（一部）”。
+16397,units,id_unit_name_brief_SS__Nederland_,SS ‘Nederland’,党卫军“尼德兰”,党卫军第23“尼德兰”志愿装甲掷弹兵师,v1.5.2 1945-04-16，蓝字3971。1945年4月，已由第4旅改为第23师。与12006同名，区别16446旅。见专项表 16397。
+16398,units,id_unit_name_brief_SS__Nordland_,SS ‘Nordland’,党卫军“北欧”,党卫军第11“北欧”志愿装甲掷弹兵师,v1.5.2 1944-01-14至1945-04-19，蓝字3971。Nordland 与10659为同一第11师，保留志愿与兵种。见专项表 16398。
+16399,units,id_unit_name_brief_SS__Nordland___lparenthesis_Ma_rparenthesis_,SS ‘Nordland’ (Ma),党卫军“北欧”（主力）,党卫军第11“北欧”志愿装甲掷弹兵师（主力）,v1.5.2 仅名册，蓝字3971。仅柏林战役名册，Nordland 主力与16398、16400同组，未证实关卡出场。见专项表 16399。
+16400,units,id_unit_name_brief_SS__Nordland___lparenthesis_Tle_rparenthesis_,SS ‘Nordland’ (Tle),党卫军“北欧”（部分兵力）,党卫军第11“北欧”志愿装甲掷弹兵师（一部）,v1.5.2 1944-09-14至1944-10-05，蓝字3971。Nordland 与10659为同一第11师，保留志愿与兵种。见专项表 16400。 Nordland 与10659为同一第11师，保留志愿与兵种。表示部分兵力的白字尾注统一写“（一部）”。
+16401,units,id_unit_name_brief_SS__Totenkopf_,SS ‘Totenkopf’,党卫军“骷髅”,党卫军第3“骷髅”装甲师,v1.5.2 1943-07-04至1945-03-06，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 16401。
+16402,units,id_unit_name_brief_SS__Totenkopf___lparenthesis_KG_rparenthesis_,SS ‘Totenkopf’ (KG),党卫军“骷髅”（战斗群）,党卫军第3“骷髅”装甲师（战斗群）,v1.5.2 1944-07-20至1945-04-16，蓝字3970。第3装甲师在1944至1945年的战斗群，区别整师。见专项表 16402。
+16403,units,id_unit_name_brief_SS__Totenkopf___lparenthesis_Ma_rparenthesis_,SS ‘Totenkopf’ (Ma),党卫军“骷髅”（主力）,党卫军第3“骷髅”装甲师（主力）,v1.5.2 1943-10-15至1944-07-24，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 16403。
+16404,units,id_unit_name_brief_SS__Totenkopf___lparenthesis_Tle_rparenthesis_,SS ‘Totenkopf’ (Tle),党卫军“骷髅”（部分兵力）,党卫军第3“骷髅”装甲师（一部）,v1.5.2 1943-10-15至1945-04-16，蓝字3970。同一师横跨1943年10月22日改编，共用通行全称。见专项表 16404。 同一师横跨1943年10月22日改编，共用通行全称。表示部分兵力的白字尾注统一写“（一部）”。
+16405,units,id_unit_name_brief_SS__Wiking_,SS ‘Wiking’,党卫军“维京”,党卫军“维京”装甲掷弹兵师,v1.5.2 1943-07-17至1943-10-15，蓝字4125。各关初始部署均在1943年10月22日改编前，按部署时师名。见专项表 16405。
+16406,units,id_unit_name_brief_SS__Wiking___lparenthesis_Ma_rparenthesis_,SS ‘Wiking’ (Ma),党卫军“维京”（主力）,党卫军第5“维京”装甲师（主力）,v1.5.2 1944-01-24至1944-07-18，蓝字4125。1944年已为第5装甲师，游戏仍用摩托化类型，主力与部分兵力分列。见专项表 16406。
+16407,units,id_unit_name_brief_SS__Wiking___lparenthesis_Tle_rparenthesis_,SS ‘Wiking’ (Tle),党卫军“维京”（部分兵力）,党卫军第5“维京”装甲师（一部）,v1.5.2 1944-01-24至1944-07-18，蓝字4125。1944年已为第5装甲师，游戏仍用摩托化类型，主力与部分兵力分列。见专项表 16407。 1944年已为第5装甲师，游戏仍用摩托化类型，主力与部分兵力分列。表示部分兵力的白字尾注统一写“（一部）”。
+16408,units,id_unit_name_brief_SS__doublequote_Das_Reich_doublequote_,"SS ""Das Reich""",党卫军“帝国”,党卫军“帝国”摩托化师,v1.5.2 1940-09-10至1942-01-08，蓝字4125。巴巴罗萨、莫斯科的 Reich 师，早期基辅变体年份异常见表。见专项表 16408。
+16409,units,id_unit_name_brief_SS__doublequote_LSSAH_doublequote_,"SS ""LSSAH""",党卫军“警卫旗队”,党卫军“阿道夫·希特勒警卫旗队”摩托化师,v1.5.2 1941-06-24至1942-08-18，蓝字4125。1941年旅级与名义1942年8月场景共键，取本组后期摩托化师名。见专项表 16409。
+16410,units,id_unit_name_brief_SS__doublequote_Totenkopf_doublequote_,"SS ""Totenkopf""",党卫军“骷髅”,党卫军“骷髅”摩托化师,v1.5.2 1941-06-22至1942-01-07，蓝字4125。1941年至1942年初的骷髅师，尚未改称装甲掷弹兵师。见专项表 16410。
+16411,units,id_unit_name_brief_SS__doublequote_Wiking_doublequote_,"SS ""Wiking""",党卫军“维京”,党卫军“维京”摩托化师,v1.5.2 1941-06-22至1942-08-18，蓝字4125。1941年至1942年8月为摩托化阶段，另见16405、16406。见专项表 16411。
+16413,units,id_unit_name_brief_SS__singlequote_31_dot__Fr_dot__minus_Gr_dot__singlequote___lparenthesis_Tle_rparenthesis_,SS '31. Fr.-Gr.' (Tle),党卫军第31志愿掷弹兵师（部分兵力）,党卫军第31志愿掷弹兵师（一部）,Tle/Tle.表示部分兵力，参考已确认10381；保留单位名称、编号；源资源 base/localization/eng/units.yml。 表示部分兵力的白字尾注统一写“（一部）”。
+16414,units,id_unit_name_brief_SS__singlequote_DR_singlequote_,SS 'DR',党卫军“帝国”,党卫军“帝国”摩托化师,v1.5.2 1941-04-06，蓝字4125。南斯拉夫战事，DR 为 Reich 师，1941年4月尚未改编。见专项表 16414。
+16415,units,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote_,SS 'Das Reich',党卫军“帝国”,党卫军第2“帝国”装甲师,"v1.5.2 1943-02-02至1945-03-06，蓝字3970,3971。同一师横跨1943年10月22日改编，共用通行全称。见专项表 16415。"
+16418,units,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote___lparenthesis_Tle_dot__rparenthesis_,SS 'Das Reich' (Tle.),党卫军“帝国”（部分兵力）,党卫军“帝国”装甲掷弹兵师（一部）,v1.5.2 仅名册，蓝字3971。仅顿河名册403。联查该战役帝国师与分团16416、16417，按1942年末至1943年初编制。见专项表 16418。 仅顿河名册403。联查该战役帝国师与分团16416、16417，按1942年末至1943年初编制。表示部分兵力的白字尾注统一写“（一部）”。
+16419,units,id_unit_name_brief_SS__singlequote_Florian_Geyer_singlequote_,SS 'Florian Geyer',党卫军“弗洛里安·盖尔”,党卫军第8“弗洛里安·盖尔”骑兵师,v1.5.2 1944-08-29至1944-11-19，蓝字3926。骑兵第8师的通称，1944年秋，残部保留。见专项表 16419。
+16420,units,id_unit_name_brief_SS__singlequote_Florian_Geyer_singlequote___lparenthesis_Rst_rparenthesis_,SS 'Florian Geyer' (Rst),党卫军“弗洛里安·盖尔”（残部）,党卫军第8“弗洛里安·盖尔”骑兵师（残部）,v1.5.2 1944-10-29，蓝字3926。骑兵第8师的通称，1944年秋，残部保留。见专项表 16420。
+16421,units,id_unit_name_brief_SS__singlequote_Galizische_Nr_dot_1_singlequote_,SS 'Galizische Nr.1',党卫军“加利西亚第1”,党卫军第14“加利西亚第1”武装掷弹兵师,v1.5.2 1944-07-13至1945-03-22，蓝字2988。Galizische Nr.1 是地区序号，补全第14师和兵种，按剧本明示保留加利西亚称号。见专项表 16421。 Galizische Nr.1 是地区序号，补全第14师和兵种，按剧本明示保留加利西亚称号。原键明示 Galizische Nr.1，地区序号用中文引号接在第14之后。
+16422,units,id_unit_name_brief_SS__singlequote_Galizische_Nr_dot_1_singlequote___lparenthesis_Tle_dot__rparenthesis_,SS 'Galizische Nr.1' (Tle.),党卫军“加利西亚第1”（部分兵力）,党卫军第14“加利西亚第1”武装掷弹兵师（一部）,v1.5.2 1944-08-29至1944-10-29，蓝字2988。Galizische Nr.1 是地区序号，补全第14师和兵种，按剧本明示保留加利西亚称号。见专项表 16422。 Galizische Nr.1 是地区序号，补全第14师和兵种，按剧本明示保留加利西亚称号。原键明示 Galizische Nr.1，地区序号用中文引号接在第14之后。表示部分兵力的白字尾注统一写“（一部）”。
+16423,units,id_unit_name_brief_SS__singlequote_Handschar_singlequote_,SS 'Handschar',党卫军“弯刀”,党卫军第13“弯刀”武装山地师,v1.5.2 1944-09-20至1945-03-06，蓝字3969。Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。见专项表 16423。 Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。原键未给出国别序号，去掉补入的括注，原番号及部队称号保留。
+16424,units,id_unit_name_brief_SS__singlequote_Hitlerjugend_singlequote_,SS 'Hitlerjugend',党卫军“希特勒青年团”,党卫军第12“希特勒青年团”装甲师,v1.5.2 1945-03-06，蓝字3970。1945年3月，联查10780、10781。见专项表 16424。
+16425,units,id_unit_name_brief_SS__singlequote_Horst_Wessel_singlequote_,SS 'Horst Wessel',党卫军“霍斯特·威塞尔”,党卫军第18“霍斯特·威塞尔”志愿装甲掷弹兵师,v1.5.2 1944-07-28至1945-04-16，蓝字3971。HW 即 Horst Wessel。核第18师志愿装甲掷弹兵编制，专名按16425统一。见专项表 16425。
+16426,units,id_unit_name_brief_SS__singlequote_Hunyadi_singlequote_,SS 'Hunyadi',党卫军“匈雅提”,党卫军第25“匈雅提”武装掷弹兵师,v1.5.2 1945-01-12，蓝字2988。匈牙利第1师，1944年11月组建。1945年1月剧本见第25师。见专项表 16426。 匈牙利第1师，1944年11月组建。1945年1月剧本见第25师。原键未给出国别序号，去掉补入的括注，原番号及部队称号保留。
+16427,units,id_unit_name_brief_SS__singlequote_LSSAH_singlequote_,SS 'LSSAH',党卫军“警卫旗队”,党卫军“阿道夫·希特勒警卫旗队”装甲掷弹兵师,v1.5.2 1943-02-02至1943-02-24，蓝字3971。顿河战役及1943年2月出场组。16428仅见顿河名册402，保留一部。见专项表 16427。
+16428,units,id_unit_name_brief_SS__singlequote_LSSAH_singlequote___lparenthesis_Tle_dot__rparenthesis_,SS 'LSSAH' (Tle.),党卫军“警卫旗队”（部分兵力）,党卫军“阿道夫·希特勒警卫旗队”装甲掷弹兵师（一部）,v1.5.2 仅名册，蓝字3971。顿河战役及1943年2月出场组。16428仅见顿河名册402，保留一部。见专项表 16428。 顿河战役及1943年2月出场组。16428仅见顿河名册402，保留一部。表示部分兵力的白字尾注统一写“（一部）”。
+16429,units,id_unit_name_brief_SS__singlequote_L_tzow_singlequote_,SS 'Lützow',党卫军“吕佐夫”,党卫军第37“吕佐夫”志愿骑兵师,v1.5.2 1945-03-22至1945-04-16，蓝字3926。1945年2月成立，第37师，区别同名舰船。见专项表 16429。
+16430,units,id_unit_name_brief_SS__singlequote_Maria_Theresia_singlequote_,SS 'Maria Theresia',党卫军“玛丽亚·特蕾西亚”,党卫军第22“玛丽亚·特蕾西亚”志愿骑兵师,v1.5.2 1944-08-29至1944-10-29，蓝字3926。M. Theresia 对应第22志愿骑兵师，补全专名。见专项表 16430。
+16431,units,id_unit_name_brief_SS__singlequote_Polizei_singlequote_,SS 'Polizei',党卫军“警察”,党卫军第4“警察”装甲掷弹兵师,v1.5.2 1944-08-29至1944-10-29，蓝字3971。1944年下半年第4师编制，联查13639、13640。区别列宁格勒残留战斗群。见专项表 16431。
+16432,units,id_unit_name_brief_SS__singlequote_Polizei_singlequote___lparenthesis_Tle_rparenthesis_,SS 'Polizei' (Tle),党卫军“警察”（部分兵力）,党卫军第4“警察”装甲掷弹兵师（一部）,v1.5.2 1944-08-29至1944-10-29，蓝字3971。1944年下半年第4师编制，联查13639、13640。区别列宁格勒残留战斗群。见专项表 16432。 1944年下半年第4师编制，联查13639、13640。区别列宁格勒残留战斗群。表示部分兵力的白字尾注统一写“（一部）”。
+16433,units,id_unit_name_brief_SS__singlequote_Prinz_Eugen_singlequote_,SS 'Prinz Eugen',党卫军“欧根亲王”,党卫军第7“欧根亲王”志愿山地师,v1.5.2 1944-09-20至1944-10-29，蓝字3969。Prinz Eugen 对应第7师，与14501、14502一致。见专项表 16433。
+16434,units,id_unit_name_brief_SS__singlequote_Prinz_Eugen_singlequote___lparenthesis_Tle_rparenthesis_,SS 'Prinz Eugen' (Tle),党卫军“欧根亲王”（部分兵力）,党卫军第7“欧根亲王”志愿山地师（一部）,v1.5.2 1944-09-20，蓝字3969。Prinz Eugen 对应第7师，与14501、14502一致。见专项表 16434。 Prinz Eugen 对应第7师，与14501、14502一致。表示部分兵力的白字尾注统一写“（一部）”。
+16435,units,id_unit_name_brief_SS__singlequote_RF_minus_SS_singlequote_,SS 'RF-SS',党卫军“全国领袖”,党卫军第16“党卫军全国领袖”装甲掷弹兵师,v1.5.2 1945-03-06，蓝字3971。RF-SS 指职衔 Reichsführer SS，联查11171，区别同名突击旅。见专项表 16435。
+16436,units,id_unit_name_brief_SS__singlequote_Skanderbeg_singlequote_,SS 'Skanderbeg',党卫军“斯坎德培”,党卫军第21“斯坎德培”武装山地师,v1.5.2 1944-09-20，蓝字3969。1944年9月第21师尚存。见专项表 16436。 1944年9月第21师尚存。 1944年9月第21师尚存。原键未给出国别序号，去掉补入的括注，原番号及部队称号保留。
+16437,units,id_unit_name_brief_SS__singlequote_Skanderbeg_singlequote___lparenthesis_KG_rparenthesis_,SS 'Skanderbeg' (KG),党卫军“斯坎德培”（战斗群）,党卫军第21“斯坎德培”武装山地师（战斗群）,v1.5.2 1944-09-20，蓝字3969。1944年9月第21师尚存。见专项表 16437。 1944年9月第21师尚存。保留战斗群标记。 1944年9月第21师尚存。保留战斗群标记。原键未给出国别序号，去掉补入的括注，原番号及部队称号保留。
+16438,units,id_unit_name_brief_SS__singlequote_Totenkopf_singlequote_,SS 'Totenkopf',党卫军“骷髅”,党卫军“骷髅”装甲掷弹兵师,"v1.5.2 1940-05-16至1943-02-24，蓝字3971,4125。1940年摩托化阶段与1943年2月共键。按所覆盖时期后段用装甲掷弹兵师，不提前跨至装甲师。见专项表 16438。"
+16439,units,id_unit_name_brief_SS__singlequote_Totenkopf_singlequote___lparenthesis_Tle_dot__rparenthesis_,SS 'Totenkopf' (Tle.),党卫军“骷髅”（部分兵力）,党卫军“骷髅”装甲掷弹兵师（一部）,v1.5.2 仅名册，蓝字3971。仅顿河名册401，依同战役1943年2月整师及该时期编制恢复。见专项表 16439。 仅顿河名册401，依同战役1943年2月整师及该时期编制恢复。表示部分兵力的白字尾注统一写“（一部）”。
+16440,units,id_unit_name_brief_SS__singlequote_VT_singlequote_,SS 'VT',党卫军“特别机动部队”,党卫军特别机动师,v1.5.2 1940-04-10至1940-06-05，蓝字4125。VT 指1940年西线的 Verfügung 师，尚未称帝国师。见专项表 16440。
+16441,units,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,SS 'Wiking',党卫军“维京”,党卫军第5“维京”装甲师,"v1.5.2 1942-07-17至1945-03-06，蓝字3970,4125。同一师横跨1943年10月22日改编，共用通行全称。见专项表 16441。"
+16447,units,id_unit_name_brief_SS_minus_Br_dot___Wallonien_,SS-Br. ‘Wallonien’,党卫军“瓦隆人”旅,党卫军第5“瓦隆”志愿突击旅,v1.5.2 1943-11-04至1945-02-10，蓝字2988。SS-Br. 或 SS-Brig. 明示旅级，与16460联查。1945年关卡仍明列旅，不改为第28师。见专项表 16447。
+16448,units,id_unit_name_brief_SS_minus_Br_dot___Wallonien___lparenthesis_KG_rparenthesis_,SS-Br. ‘Wallonien’ (KG),党卫军“瓦隆人”旅（战斗群）,党卫军第5“瓦隆”志愿突击旅（战斗群）,v1.5.2 1945-04-16，蓝字2988。SS-Br. 或 SS-Brig. 明示旅级，与16460联查。1945年关卡仍明列旅，不改为第28师。见专项表 16448。
+16449,units,id_unit_name_brief_SS_minus_Br_dot___Wallonien___lparenthesis_Ma_rparenthesis_,SS-Br. ‘Wallonien’ (Ma),党卫军“瓦隆人”旅（主力）,党卫军第5“瓦隆”志愿突击旅（主力）,v1.5.2 1944-09-14，蓝字2988。SS-Br. 或 SS-Brig. 明示旅级，与16460联查。1945年关卡仍明列旅，不改为第28师。见专项表 16449。
+16450,units,id_unit_name_brief_SS_minus_Br_dot___Wallonien___lparenthesis_Tle_rparenthesis_,SS-Br. ‘Wallonien’ (Tle),党卫军“瓦隆”旅（部分兵力）,党卫军第5“瓦隆”志愿突击旅（一部）,v1.5.2 仅名册，蓝字2988。Wallonien 旅级词条。科尔孙所用旅为第5志愿突击旅，部分兵力键仅见战役名册。见专项表 16450。 Wallonien 旅级词条。科尔孙所用旅为第5志愿突击旅，部分兵力键仅见战役名册。表示部分兵力的白字尾注统一写“（一部）”。
+16451,units,id_unit_name_brief_SS_minus_Brig_dot___Wallonien_,SS-Brig. ‘Wallonien’,党卫军“瓦隆人”旅,党卫军第5“瓦隆”志愿突击旅,v1.5.2 1944-01-24，蓝字2988。SS-Br. 或 SS-Brig. 明示旅级，与16460联查。1945年关卡仍明列旅，不改为第28师。见专项表 16451。
+16453,units,id_unit_name_brief_SS_minus_IR__singlequote_AH_singlequote_,SS-IR 'AH',“AH”党卫军步兵团,党卫军“阿道夫·希特勒警卫旗队”步兵团,v1.5.2 1939-09-01至1940-09-12，蓝字4125。1939至1940年SS-IR明列团级，AH 指当时警卫旗队，区别15984。见专项表 16453。
+16454,units,id_unit_name_brief_SS_minus_IR__singlequote_DF_singlequote_,SS-IR 'DF',“DF”党卫军步兵团,党卫军“元首”步兵团,v1.5.2 1940-04-18至1940-05-10，蓝字4125。1940年DF为 Der Führer 团，联查16417。见专项表 16454。
+16459,units,id_unit_name_brief_SS_minus_Polizei_minus_Div_dot_,SS-Polizei-Div.,党卫军警察师,党卫军“警察”师战斗群,v1.5.2 1944-01-14，蓝字3927。列宁格勒1944年1月，未摩托化的原师留北方作战，4月方归队。区别南方改编的第4师。见专项表 16459。
+16460,units,id_unit_name_brief_SS_minus_SB__doublequote_Wallonien_doublequote_,"SS-SB ""Wallonien""",党卫军“瓦隆”突击旅,党卫军第5“瓦隆”志愿突击旅,v1.5.2 1944-01-29，蓝字3927。Wallonien 旅级词条。科尔孙所用旅为第5志愿突击旅，部分兵力键仅见战役名册。见专项表 16460。
+16509,units,id_unit_name_brief_Sp_dot__Vbd_dot__601,Sp. Vbd. 601,第601特种部队,第601阻击特遣队,v1.5.2 1945-04-16，蓝字3741。Sp. Vbd. 同一组的 Bergen、Herzog 有 Sperrverband 记录，联查16517至16520。601据同组释义。见专项表 16509。
+16510,units,id_unit_name_brief_Sp_dot__Vbd_dot__Bergen,Sp. Vbd. Bergen,贝尔根特种部队,贝尔根阻击特遣队,v1.5.2 1944-06-23，蓝字3744。Sp. Vbd. 同一组的 Bergen、Herzog 有 Sperrverband 记录，联查16517至16520。601据同组释义。见专项表 16510。
+16511,units,id_unit_name_brief_Sp_dot__Vbd_dot__Herzog,Sp. Vbd. Herzog,赫尔佐格特种部队,赫尔佐格阻击特遣队,v1.5.2 1945-01-12，蓝字3741。Sp. Vbd. 同一组的 Bergen、Herzog 有 Sperrverband 记录，联查16517至16520。601据同组释义。见专项表 16511。
+16533,units,id_unit_name_brief_Stu_dot_Brig_dot__R_dot_F_dot__SS,Stu.Brig. R.F. SS,“RF SS”突击旅,“党卫军全国领袖”突击旅,v1.5.2 1943-10-09，蓝字3971。Sturmbrigade RF SS 的职衔与11171相同，按旅级剧本名，16536属假想分支。见专项表 16533。
+16536,units,id_unit_name_brief_Sturmbrigade__doublequote_RF_SS_doublequote_,"Sturmbrigade ""RF SS""",“党卫军帝国元首”突击旅,“党卫军全国领袖”突击旅,v1.5.2 1944-01-17，蓝字4125。Sturmbrigade RF SS 的职衔与11171相同，按旅级剧本名，16536属假想分支。见专项表 16536。
+16643,units,id_unit_name_brief_WG_SS_minus_Skanderbeg,WG SS-Skanderbeg,党卫军“斯坎德培”武装山地部队,党卫军“斯坎德培”团级战斗群,v1.5.2 1944-12-01，蓝字3969。1944年12月的 Wacht am Donau。11至12月编制仅余 Regimentsgruppe，区别9月师级的16436。见专项表 16643。
+16709,units,id_unit_name_brief_XXX_dot__CA,XXX. CA,第30军,意大利第30军,v1.5.2 1943-04-06，蓝字3857。XXX CA 指意大利第30军。保留军级，区别同番号英军。见专项表 16709。
+16719,units,id_unit_name_brief__Gro_deutschland__Div_dot_,‘Großdeutschland’ Div.,大德意志师,“大德意志”装甲掷弹兵师,v1.5.2 1943-07-04至1945-01-22，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16719。
+16720,units,id_unit_name_brief__Gro_deutschland__Div_dot___lparenthesis_KG_rparenthesis_,‘Großdeutschland’ Div. (KG),大德意志师（战斗群）,“大德意志”装甲掷弹兵师（战斗群）,v1.5.2 1944-10-05至1945-01-18，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16720。
+16721,units,id_unit_name_brief__Gro_deutschland__Div_dot___lparenthesis_Tle_rparenthesis_,‘Großdeutschland’ Div. (Tle),“大德意志”师（部分兵力）,“大德意志”装甲掷弹兵师（一部）,v1.5.2 1944-07-10至1945-01-12，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16721。 1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。表示部分兵力的白字尾注统一写“（一部）”。
+16728,units,id_unit_name_brief__doublequote_Gro_deutschland_doublequote__Div_dot_,"""Großdeutschland"" Div.",“大德意志”师,“大德意志”装甲掷弹兵师,v1.5.2 1943-07-05至1944-01-22，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16728。
+16731,units,id_unit_name_brief__singlequote_Gro_deutschland_singlequote_,'Großdeutschland',“大德意志”,“大德意志”摩托化步兵师,v1.5.2 1943-02-02至1943-02-20，蓝字3755。1942年6月至1943年2月处于团扩师后、改称装甲掷弹兵师前。见专项表 16731。
+16732,units,id_unit_name_brief__singlequote_Gro_deutschland_singlequote__Div_dot_,'Großdeutschland' Div.,“大德意志”师,“大德意志”装甲掷弹兵师,v1.5.2 1945-03-23至1945-06-16，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16732。

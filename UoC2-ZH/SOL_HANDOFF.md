@@ -15,7 +15,7 @@ python -B -X utf8 tools/project_status.py
 
 当前常规复核收尾已完成，16,805条英文分支均有复核记录。v1.5.1-rc.2 通过用户实机测试及日志审核，已原样转为[v1.5.1 正式版](reports/v1.5.1-stable-acceptance.md)，相对 v1.5.0 累计81条改译，22条暂译保留随包待校对清单。用户要求排版问题留到 v1.6.0 统一处理，UI-01、UI-03、UI-05/UI-06、UI-08 按反馈纳入后续排查。UI-02 沿用原版并关闭，UI-04、UI-07 保留此前暂缓决定。以[反馈台账](../FEEDBACK.md)及[路线图](../ROADMAP.md)为准，v1.6.0 尚未启动。
 
-**v1.5.2 专项复核**　按[部队名称与兵种](REVIEW_PLAN.md#部队名称与兵种)完成[专项复核](reports/v1.5.2-unit-review.md)，累计 512 条旧项修正只在原审校分片，含白字尾注与相邻括号的统一处理。旧项修正不重复计算进度。历史脚本 `adjudicate.py`、`check_units.py` 会重写旧裁决，勿用来再生成现有分片。
+**v1.5.2 专项复核**　按[部队名称与兵种](REVIEW_PLAN.md#部队名称与兵种)完成[专项复核](reports/v1.5.2-unit-review.md)，累计 512 条旧项修正已纳入 [v1.5.2-rc.1 基础候选](reports/v1.5.2-rc.1-acceptance.md)，离线验收通过，等待实机反馈。旧项修正不重复计算进度。历史脚本 `adjudicate.py`、`check_units.py` 会重写旧裁决，勿用来再生成现有分片。
 
 **排版工作范围**　v1.5.1 已完成实机验收。近期获准改译时只对改动词条及相关显示位置做[长度检查](../MAINTENANCE.md#改译时的长度检查)。[全量文本长度排查](../ROADMAP.md#全量文本长度排查计划)及[长篇文本换行与排版优化](../ROADMAP.md#长篇文本换行与排版优化)列入 v1.6.0，尚未启动。未获开发授权前不开展全量扫描或新增检测工具。
 
@@ -57,6 +57,6 @@ Superpowers 按任务选用，普通复核无需整套加载。
 以下命令在 UoC2-ZH 下用 `python -B -X utf8` 运行。
 
 1. **每批**　只写本批分片、队列和必要证据。运行 `tools/check_queue.py --summary` 和 `tools/project_status.py`，核对分片差异、未完成项、实际改译和存疑。未达[节点](REVIEW_PLAN.md)即停，不动阶段、主文件、报表、离线页、包或标签。
-2. **达标**　获准推进时停止派工，先查 `tools/check_queue.py --complete --summary`，核对基线、分片与联动范围。保留最近候选、完成组、范围与证据，仅将 PROJECT_STATUS.json 的 stage 设为 planning 并更新下一步。运行 `tools/merge.py --apply` 一次。裸跑只显示进度。异常即停，不运行 prepare.py，不手改派生表。
+2. **达标**　获准推进时停止派工，先查 `tools/check_queue.py --complete --summary`，核对基线、分片与联动范围。保留最近候选、完成组、范围与证据，仅将 PROJECT_STATUS.json 的 stage 设为 planning 并更新下一步。新增复核达到节点运行 `tools/merge.py --apply` 一次。全量完成后只修正旧项时改按[冻结清单](REVIEW_PLAN.md#集中合并)执行。裸跑只显示进度。异常即停，不运行 prepare.py，不手改派生表。
 3. **合并后**　复查 `tools/project_status.py`，确认新增归零、累计不变。查差异和 reports/format.csv，运行[对应检查](README.md)及 preflight，按需用 `tools/report.py` 刷新离线页。合并不触发发版。
 4. **两种收尾都要做**　主窗口独立验收后，仅同步本次相关文件到指定仓库的授权分支，核对远端提交。简报本批必查、抽检、实际改译、未决、已合并数、新增验收数和距节点条数。仅维护工具与文档时不推进进度或阶段。
