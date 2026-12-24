@@ -7,7 +7,9 @@
 | [基础汉化 v1.5.2 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.2/UoC2-ZH/release/v1.5.2/UoC2_ZH_Proofread-v1.5.2.zip) | 简中词典，决定名称、兵种和其他文本的译法 | 正式版，可单独安装和卸载 |
 | [排版增强 D1 Alpha 6 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/d1-alpha6/UoC2-ZH/release/d1-alpha6/UoC2-ZH-D1-Alpha6.zip) | 单位面板标题字体与布局，长名按整名缩小，少量分两行 | 可选试装包，不含词典，可单独撤回 |
 
-本次实测为两包联装，窗口 2560×1351，UI 150%。**只有基础包转正**。Alpha 6 包内说明保留构建时的版本信息，配套复核稿的词典与正式版相同。100% 缩放、单装对照和实机撤回仍待补测。
+两包在 2560×1351 窗口、UI 150% 下完成联装初验。**仅基础包转正**。D1 仍需对照基础包单装、增援窗最终显示和实机撤回。
+
+**排版按一套设置验收。** 开启“忽略系统 UI 缩放”时，以 UI 150% 为准。Alpha 6 随包说明中的双档实测要求已取消，玩家无需切换缩放或分辨率。其他比例的离线检查见[界面适配与实测](ROADMAP.md#界面适配与实测)。
 
 [构建清单](UoC2-ZH/release/v1.5.2/manifest.json) · [正式版验收](UoC2-ZH/reports/v1.5.2-stable-acceptance.md) · [D1 联装记录与复测清单](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测) · [修改记录](UoC2-ZH/CHANGELOG.md)
 
@@ -24,7 +26,7 @@
 
 现有 16,805 个英文对应分支已完成首轮复核，另有 36 个中文独有形式。[22 条暂译](UoC2-ZH/release/v1.5.2/后续版本待校对.csv)保留待考。先按[译名规则](UoC2-ZH/REVIEW_PLAN.md#部队名称与兵种)核实文本，再单独检查控件能否完整显示。反馈见[问题台账](FEEDBACK.md)，后续计划见[路线图](ROADMAP.md)。
 
-[发布后全量复查](UoC2-ZH/reports/recheck-152/README.md)记录了 114 条待合并修订和独立排版复测结果。以上下载仍为经过联装初验的 v1.5.2 与 D1 Alpha 6。
+[发布后全量复查](UoC2-ZH/reports/recheck-152/README.md)记录了 114 条待合并修订。涉及的 [24 个部队名称键](UoC2-ZH/reports/recheck-152/fit.md)已作离线试排，尚未进入下载包。
 
 ## 项目导航
 
