@@ -18,15 +18,19 @@
     "长篇正文与全量排查分阶段进行，尚未启动"
   ],
   "enhancement": {
-    "version": "D1 Alpha 7",
-    "tag": "enhanced-d1-alpha7",
+    "version": "v1.0.0-rc.1",
+    "tag": "enhanced-v1.0.0-rc.1",
     "stage": "awaiting_game_test",
-    "manifest": "UoC2-ZH/release/d1-alpha7/manifest.json",
-    "base_version": "v1.5.3-rc.1",
+    "manifest": "UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json",
+    "base_version": "v1.5.3",
+    "base_tag": "v1.5.3",
+    "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
     "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
-    "zip_sha256": "78a3d8855b3e68592f476bd6f967325bf163f3dc4d44d6092f90ac0684ace29b",
-    "live_game_tested": false
+    "zip_sha256": "7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19",
+    "live_game_tested": false,
+    "source_resources_game_tested": true,
+    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md"
   },
-  "next_action": "主线稳定版仍为 v1.5.2。v1.5.3-rc.1 配 D1 Alpha 7 在 UI 150% 联装初验中，骷髅师、帝国师和第72师第266步兵团的标题均通过，见 stage2/TESTS.md。待核对其余样本、基础单装、增援窗口边缘及点击区和独立撤回。两包未转正。上面的 stable、candidate、scope 和下方 evidence 为 v1.5.1 复现基线。D2、D3、正文排版和 R1 未启动。",
+  "next_action": "主线正式版 v1.5.3 配界面增强候选 v1.0.0-rc.1。新组合通过离线验收与隔离撤回。来源组合已实测名称、部队及司令部增援和卡牌。待授权验证新目录实机加载及北风行动单装、联装和只撤回增强包的对照。任务目标判定和编辑器布局延期。D2、D3、正文排版和 R1 依路线图。顶层版本与证据字段对应 v1.5.1 复现基线。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }

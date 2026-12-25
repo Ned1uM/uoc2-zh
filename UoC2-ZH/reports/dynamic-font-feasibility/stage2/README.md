@@ -1,10 +1,10 @@
 # D1 · 研究依据与复现
 
-[Alpha 7 候选词典适配](d1-a7-report.md) · [Alpha 6 统一单行高度](d1-a6-report.md) · [Alpha 5 配旧复核稿 `888df9d`](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
+[增强候选配套验收](enhanced-v1.0.0-rc.1.md) · [Alpha 7 候选词典适配](d1-a7-report.md) · [Alpha 6 统一单行高度](d1-a6-report.md) · [Alpha 5 配旧复核稿 `888df9d`](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
 
-按[统一排版基准](../../../../ROADMAP.md#界面适配与实测)设计，Alpha 7 的常规实机复测按 [150% 清单](TESTS.md#alpha-7-待验范围)。以下报告按实验阶段记录。旧版中的多档选字、间距、实机计划及“未实测”只描述当时状态。复现旧包时仍使用原脚本、原输入和原判据。
+现行组合为精校 v1.5.3 与增强 v1.0.0-rc.1。常规实机按[统一排版基准](../../../../ROADMAP.md#界面适配与实测)及 [150% 清单](TESTS.md#增强候选实机待验)执行。以下历史报告保留各阶段的脚本、输入和判据。
 
-Alpha 7 使用 v1.5.3-rc.1 的冻结候选词典重算标题和兵种，见[试装包、原尺寸图与离线复现](d1-a7-report.md)。v1.5.2 配 Alpha 6 保留[联装初验记录](TESTS.md#alpha-6-离线验收与复测)。跨控件调用链和新资料见主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)。
+增强候选沿用 Alpha 7 字体与排版，更新安装根目录和随包说明。按[现行复现命令](enhanced-v1.0.0-rc.1.md#复现)核验两个 ZIP 的实际词典、标题与兵种和隔离撤回。Alpha 7 的[试装包、原尺寸图与离线复现](d1-a7-report.md)及 Alpha 6 的[联装初验记录](TESTS.md#alpha-6-离线验收与复测)留作归档。跨控件调用链见主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)。
 
 ## 按问题查证
 
@@ -21,7 +21,7 @@ Alpha 7 使用 v1.5.3-rc.1 的冻结候选词典重算标题和兵种，见[试�
 
 ## 复现
 
-从本目录运行标准库检查，不需要启动游戏。第一条校验早期实验记录，第二条检查离线字号算法，第三条检查 Alpha 1 至 Alpha 6 的归档制品及配套证据。
+当前配套按[验收复现](enhanced-v1.0.0-rc.1.md#复现)运行。历史试验可从本目录运行标准库检查，校验早期实验记录、离线字号算法及归档证据。全部操作可离线完成。
 
 ```powershell
 python -B -X utf8 verify_evidence.py
@@ -31,7 +31,7 @@ python -B -X utf8 -m unittest discover -p "test*.py"
 
 [Alpha 1 完整重建](d1-alpha-report.md#复现)另需匹配的本机资源、Python 3.14、FontTools 4.69.1 和指定上游文件。[早期探针](../probe.py)会覆盖[原始记录](../probe-evidence.json)，仅在独立副本重跑。[样式补丁](../resource-probe/UoC2_DynamicFont_StyleProbe/config/ui/sheets/unit.patch.yml)是测试输入，不能安装。
 
-常规检查默认跳过需要本机依赖的原生用例。宋体用例见 [A/B 复现](d1-serif-report.md#复现)、[Alpha 2 复现](d1-serif-alpha-report.md#复现)、[Alpha 3 复现](d1-a3-report.md#复现)、[Alpha 4 复现](d1-a4-report.md#复现)、[Alpha 5 复现](d1-a5-report.md#复现)和[Alpha 6 复现](d1-a6-report.md#复现)。下列 Alpha 1 历史用例需本机 FontTools 轮包及含得意黑、未来荧黑 Condensed 和 Compressed 的归档目录。包的原生检查从探针读取基础词典路径，只接受 v1.5.1 指纹且没有 `--baseline` 选项。从当前 v1.5.2 环境复现时，令 `$base` 指向已核验的 v1.5.1 备份。下例只在脚本进程中指定基线。
+常规检查默认跳过需要本机依赖的原生用例。宋体用例见 [A/B 复现](d1-serif-report.md#复现)、[Alpha 2 复现](d1-serif-alpha-report.md#复现)、[Alpha 3 复现](d1-a3-report.md#复现)、[Alpha 4 复现](d1-a4-report.md#复现)、[Alpha 5 复现](d1-a5-report.md#复现)和[Alpha 6 复现](d1-a6-report.md#复现)。下列 Alpha 1 历史用例需本机 FontTools 轮包及含得意黑、未来荧黑 Condensed 和 Compressed 的归档目录。包的原生检查从探针读取基础词典路径，只接受 v1.5.1 指纹且没有 `--baseline` 选项。令 `$base` 指向已核验的 v1.5.1 备份。下例只在脚本进程中指定基线。
 
 ```powershell
 @'

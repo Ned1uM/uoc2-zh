@@ -1,5 +1,11 @@
 # 修改记录
 
+## 界面增强 v1.0.0-rc.1 · 候选
+
+- 与精校 v1.5.3 配套发布。两包分别编号、安装与撤回。增强包的新安装目录为 `UoC2-ZH-Enhanced`。
+- 收录 D1，沿用 Alpha 7 的字体、面板补丁和 OFL。随包说明已更新。新组合通过 5,412 个标题、10,631 组配对和独立撤回的[离线验收](reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)。
+- [原组合实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md)覆盖称号、增援点击及卡牌。新目录加载及《北风行动》的三项实机对照尚待完成。任务目标判定和编辑器布局延期。
+
 ## 2026-12-25 · 界面增强 D1 Alpha 7 试装
 
 - [Alpha 7](reports/dynamic-font-feasibility/stage2/d1-a7-report.md)按 v1.5.3-rc.1 的实际短名和兵种重算。适配 163 个新增标题，处理 Buffs 中 ff 的连字次序，保留统一单行高度和完整人名。部分部队标题通过[联装初验](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-联装初验)。
