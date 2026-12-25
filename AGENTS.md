@@ -6,6 +6,8 @@
 
 基础包以 `main` 为准。研究工作树的本地 `research/enhanced-dynamic-font` 跟踪远端 `D1/enhanced-dynamic-font`，两端名称不同。保留研究分支的冻结词典基线，不把增强包或试验改动并入稳定版。两包分别授权、验收和发版。
 
+方案 B 的资源分工与阶段边界见[研究路线](ROADMAP.md#方案-b-与推进顺序)。[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)维护全项目规划，[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)统一维护逆向证据和复查工具。本分支保留增强包和历史复现入口，文档维护与后续开发分别授权。
+
 **界面排版**　开启“忽略系统 UI 缩放”时，设计和常规实机验收统一以 **UI 150%** 为准。不同缩放共用排版，不要求切档复测。其他比例的自动检查及增援窗口的独立验收见[界面适配与实测](ROADMAP.md#界面适配与实测)。
 
 接手时读 [项目规则](UoC2-ZH/AGENTS.md)、[Sol 指南](UoC2-ZH/SOL_HANDOFF.md)、[复核规则](UoC2-ZH/REVIEW_PLAN.md) 和[进度](UoC2-ZH/PROGRESS.md)开头。以[项目状态](PROJECT_STATUS.json)和本次用户指令确定工作边界，历史计划不触发执行。

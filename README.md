@@ -20,6 +20,10 @@
 2. 启动游戏，选择简体中文，核对“剧本编辑器”“独立剧本”等菜单。试装增强包前完全退出游戏，将 ZIP 内的 `UoC2-ZH-D1-Alpha6` 与 `UoC2_ZH_Proofread` 并列放置。
 3. 退出游戏，将要卸载的目录移出 `_packages`。只撤回 D1 时保留 `UoC2_ZH_Proofread`。在加载目录内改名仍可能被游戏扫描。异常见[维护流程](MAINTENANCE.md)。
 
+## 研究计划
+
+后续采用方案 B。D1 用定制同源字体，D2 分开核查目标与计分面板的 YAML 和字体，D3 普通窗口优先用中文 CSS。Alpha 7 待为主线复查稿的 16 个短名键、15 个不同标题补规则。当前下载仍为 Alpha 6。UI-08 简报按控件另外核查。[研究路线](ROADMAP.md) · [主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md) · [调用与复查工具](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
+
 ## 项目导航
 
 [路线图](ROADMAP.md) · [问题台账](FEEDBACK.md) · [项目状态](PROJECT_STATUS.json) · [发布验收](RELEASE_CHECKLIST.md) · [接手指南](UoC2-ZH/SOL_HANDOFF.md) · [复核规则](UoC2-ZH/REVIEW_PLAN.md) · [工作区](UoC2-ZH/README.md) · [第一阶段资料](UoC2-phase1/README.md)

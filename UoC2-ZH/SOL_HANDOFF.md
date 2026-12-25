@@ -1,6 +1,6 @@
 # Sol 接手指南
 
-> 本工作树维护 D1，保留 v1.5.1 复现基线。先按两级 AGENTS.md 核对分支与授权。基础汉化改译、集中合并及发版使用 [main 的交接流程](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/SOL_HANDOFF.md)。
+> 本工作树维护界面增强研究和 D1，保留 v1.5.1 复现基线。先按两级 AGENTS.md 核对分支与授权。基础汉化改译、集中合并及发版使用 [main 的交接流程](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/SOL_HANDOFF.md)。
 
 [仓库约定](../AGENTS.md)规定授权分支、对应工作树、远端与权限。在仓库根目录运行：
 
@@ -17,7 +17,9 @@ python -B -X utf8 tools/project_status.py
 
 研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 6 离线验收](reports/dynamic-font-feasibility/stage2/d1-a6-report.md)和[实机初验与复测](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)。用户联装测试反馈正常，D1 保留 Alpha 6。各 Alpha 互斥，仅限简中。配套复核稿 `40ec303` 与 v1.5.2 正式词典一致。基础译文再变时须重核[整名配对](reports/dynamic-font-feasibility/stage2/d1-a6-report.md#两代复核稿的配套检查)。
 
-**排版与复测**　按[统一基准](../ROADMAP.md#界面适配与实测)执行。开启忽略系统 UI 缩放，设计和常规实机只用 150%。保留其他比例的离线检查。增援窗按最终显示独立验收。主线[待合并的 24 个名称键](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/fit.md)须在新组合交付前复验，现有试排未改变 Alpha 6。
+**排版与复测**　按[统一基准](../ROADMAP.md#界面适配与实测)执行。开启忽略系统 UI 缩放，设计和常规实机只用 150%。保留其他比例的离线检查。增援窗按最终显示独立验收。主线[待合并的 24 个名称键](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/fit.md)须在新组合交付前复验。Alpha 7 拟补 16 个短名键、15 个不同标题，现有试排沿用 Alpha 6。
+
+方案 B 的定制字体、中文 CSS 与面板 YAML 分工见[研究路线](../ROADMAP.md#方案-b-与推进顺序)。全项目进度以[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)为准，调用证据和复查工具在主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)维护。
 
 ## 技能调用
 

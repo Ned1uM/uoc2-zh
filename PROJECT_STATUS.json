@@ -14,9 +14,9 @@
   ],
   "paused": [
     "22条暂译待补证，详见 UoC2-ZH/release/v1.5.1/后续版本待校对.csv",
-    "UI-02 已关闭，UI-04、UI-07 暂缓",
+    "UI-02 已关闭，UI-03 等待新证据，UI-04、UI-07 暂缓",
     "长篇正文与全量排查分阶段进行，尚未启动"
   ],
-  "next_action": "D1 Alpha 6 与 v1.5.2-rc.1 联装初验通过，仅基础包在 main 原样晋升 v1.5.2。stable、candidate 与 scope 保留 v1.5.1 复现基线。待授权后开启忽略系统 UI 缩放，在 UI 150% 对照单装、联装与实机撤回，检查极长名、模型和徽章，单独验收增援窗。其他比例仅作离线辅助。见 UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md。",
+  "next_action": "方案 B 第一步已完成，调用索引和复验工具在 main 的 UoC2-ZH/reports/localization-trace。D1 Alpha 6 与 v1.5.2-rc.1 联装初验通过，基础包在 main 原样晋升 v1.5.2。stable、candidate 与 scope 是 v1.5.1 复现基线。Alpha 7 待为 16 个短名键、15 个不同标题补规则。D2 拟分验目标和计分面板的字体与 YAML，D3 恢复时优先中文 CSS，UI-08 按控件核查。开启忽略系统 UI 缩放，UI 150% 用于设计和常规实机，其他比例离线检查，增援最终画面及点击区独立验收。见 ROADMAP.md。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }
