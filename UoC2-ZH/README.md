@@ -2,6 +2,8 @@
 
 [接手](SOL_HANDOFF.md) · [复核规则](REVIEW_PLAN.md) · [进度](PROGRESS.md) · [版本与验收](../VERSION.md) · [安装](../README.md) · [排版基准](../ROADMAP.md#界面适配与实测) · [发布后复查](reports/recheck-152/README.md)
 
+[v1.5.3 军事专名复核](reports/recheck-152/README.md#v153-专项范围与拟译)为下一步计划。复查稿与正式包分开核对。配套版本和验收边界见[版本兼容表](../README.md#版本兼容表)与[两包发布清单](../RELEASE_CHECKLIST.md)。
+
 ## 工作数据
 
 - `batches`、`reviews` 和 `review_queue` 保留初审、复核及交接证据。实时进度运行 `python -B -X utf8 tools/project_status.py`。按[集中合并规则](REVIEW_PLAN.md#集中合并)用 `merge.py --apply` 生成 translation_status.json、进度和[对照表](reports/comparison.csv)。常规复核按 20% 节点合并，全量完成后的授权旧项改译用 `--corrections`，复核计数不变。派生结果由对应脚本生成。report.py 生成[离线页](index.html)，其内容以最后导出时为准。

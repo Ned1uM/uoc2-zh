@@ -2,6 +2,7 @@
 
 | 项目 | 记录 |
 |---|---|
+| 包名 | 《统一指挥 II》简体中文精校（基础包） |
 | 分发 | 指定 GitHub 仓库，Git 标签 `v1.5.2` |
 | 适配 | Windows 本机 Steam Build 25892462，语言 chi |
 | 制品 | [安装包](UoC2-ZH/release/v1.5.2/UoC2_ZH_Proofread-v1.5.2.zip) · [清单](UoC2-ZH/release/v1.5.2/manifest.json) |
@@ -11,7 +12,15 @@
 
 相比 v1.5.1 [修订 512 条](UoC2-ZH/release/v1.5.2/相比稳定版的改动.csv)，含 500 条部队名与 12 条兵种类型。覆盖 16,805 条已复核英文分支及 36 条中文独有形式。7,003 条与官方中文不同，[22 条暂译](UoC2-ZH/release/v1.5.2/后续版本待校对.csv)继续保留。
 
-基础包仅含词典，可以单独安装。此次[实机验收](UoC2-ZH/reports/v1.5.2-stable-acceptance.md)搭配 D1 Alpha 6。D1 仍为可选试装组件，原字体下部分长名称有超宽风险。请避免将本版与 D1 Alpha 5 混用。
+## 当前配套
+
+[基础包 v1.5.2](README.md#版本兼容表)仅含词典，可独立安装。可选的《统一指挥 II》简体中文界面增强现为 [D1 Alpha 6](https://github.com/Ned1uM/uoc2-zh/tree/d1-alpha6/UoC2-ZH/release/d1-alpha6)，暂无增强包正式版。此组合在 Steam Build 25892462 的简中环境下联装初验通过。基础包原版字体下部分长名有超宽风险。请勿搭配 Alpha 5。
+
+| 联装核对项 | 依据 |
+|---|---|
+| v1.5.2 与 v1.5.2-rc.1 | 两版词典的完整 SHA-256 见页首，均为同一份受测译文 |
+| D1 Alpha 6 ZIP SHA-256 | `34a4f317a047973db0d86a0c1a628fbd6eec8b953ede85aa00b3434ff3379930` |
+| 证据边界 | [Alpha 6 清单](https://github.com/Ned1uM/uoc2-zh/blob/d1-alpha6/UoC2-ZH/release/d1-alpha6/manifest.json)中的 v1.5.1 和实测标志记录构建时基线。后续适配看[联装实测记录](UoC2-ZH/reports/v1.5.2-stable-acceptance.md)及[增强包待验项](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测) |
 
 ## 来源候选 v1.5.2-rc.1
 
@@ -47,6 +56,13 @@
 
 ## 版本规则
 
-- 修订号用于已确认的局部错误和小范围兼容修复。次版本用于成组优化。重大兼容性或安装方式变化再考虑主版本。[路线图](ROADMAP.md)中的版本号仅为建议，不代表开发已启动或已承诺发布。
-- 同一版本目录、标签与压缩包固定不变。新版本建立独立目录，记录来源、适配 Build、指纹、改动和测试范围。回退按[维护流程](MAINTENANCE.md)进行。
-- 当前稳定版以本页与对应标签为准。工作树中的候选和构建时状态不得替代已验收基线。
+两包配套测试，各自编号、独立安装、撤回、验收和发版。每个包转正均须明确授权。相同数字在两个包中不表示配套。
+
+| 发行线 | 标签和版本号 | 交付方式 |
+|---|---|---|
+| 《统一指挥 II》简体中文精校 | 沿用 `vX.Y.Z`，候选加 `-rc.N` | 主线仅交付简中词典。修订号用于已确认的局部问题，次版本用于成组优化 |
+| 《统一指挥 II》简体中文界面增强 | 使用 `enhanced-` 前缀，如 `enhanced-v1.0.0-rc.1`、`enhanced-v1.0.0` | 每个版本只提供一个统一增强包。D1、D2、D3 为内部专项。通过验收的新增功能递增次版本，兼容性修复递增修订号，如 v1.0.1、v1.0.2 |
+
+- 已有 `d1-alpha1` 至 `d1-alpha6` 等试验标签原样保留。D1 Alpha 7 仍属专项试装。首个统一候选和后续功能见[路线图](ROADMAP.md#增强包版本计划)。计划号不代表已有制品或发布日期。
+- 每个增强版本标明 Steam Build、适配的基础包版本和词典 SHA-256。依据[配套检查](MAINTENANCE.md#两包配套与兼容性)更新[主页兼容表](README.md#版本兼容表)。纯正文修订未触及增强项时，复核后可沿用增强包。紧急译文修复可单独交付。
+- 新版本独立建目录，保留既有压缩包、清单、候选、标签及测试证据。正式版沿用受测内容，按[发布清单](RELEASE_CHECKLIST.md)核验。重大兼容性或安装方式变化再考虑主版本升级。

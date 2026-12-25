@@ -13,15 +13,13 @@ python -B -X utf8 tools/project_status.py
 
 **交付终点为指定 GitHub 仓库。** 词条完成后给出提交链接，版本完成后给出对应包与验收记录链接。核实远端即停，不额外复制、解压到游戏目录、安装或启动游戏。无实测证据时标明未测，不据此转为稳定版。
 
-当前常规复核收尾已完成，16,805条英文分支均有复核记录。[v1.5.2 正式版](reports/v1.5.2-stable-acceptance.md)原样沿用 v1.5.2-rc.1。已通过用户联装实测和日志核查，保留 22 条暂译。D1 增强包仍为独立 Alpha 6。UI-01、UI-06、UI-08 留待排版排查。UI-05 的缺编标记已修订，长名归入 UI-06。UI-02 已关闭，UI-03、UI-04、UI-07 暂缓，UI-09 计分固定英文仅登记。以[反馈台账](../FEEDBACK.md)及[路线图](../ROADMAP.md)为准，v1.6.0 尚未启动。
+## 当前工作与下一步
 
-**v1.5.2 专项复核**　按[部队名称与兵种](REVIEW_PLAN.md#部队名称与兵种)完成[专项复核](reports/v1.5.2-unit-review.md)，相对 v1.5.1 的 512 条旧项修正已纳入正式版。旧项修正不重复计算进度。历史脚本 `adjudicate.py`、`check_units.py` 会重写旧裁决，勿用来再生成现有分片。
-
-**发布后复查**　[复查记录](reports/recheck-152/README.md)与[逐项对照](reports/recheck-152/changes.csv)覆盖 118 条待合并修正。另有 [10 条补缺](reports/recheck-152/supplements.csv)，不计入旧项。按[史实纠错](REVIEW_PLAN.md#史实纠错)、[机制说明纠错](REVIEW_PLAN.md#机制说明纠错)和[选择性补缺](REVIEW_PLAN.md#选择性补缺)分别核查。运行 `python -B -X utf8 tools/check_revisions_152.py` 检查内存稿。附加 `--d1` 路径只增加字体缺字检查。`check_unit_review_152.py` 与 `build_candidate.py --verify` 继续核验旧版。[24 个名称键](reports/recheck-152/fit.md)有 16 个短名键对应 15 个新字串，全名 16800 的实际使用位置另查。若将来纳入 9893、9896，构建前核对新旧目标断言。未授权新版本或实机操作。
-
-**接下来**　方案 B 第一步的[汉化调用资料](reports/localization-trace/)已归入主线。先讨论[军事专名与称号](reports/recheck-152/README.md#留待讨论)，从 13556 与 13654 开始，保留未决项。待范围确定后再考虑修订版。旧项和新增键的合并路径不同，现有构建工具仍限制为相同键集，补缺必须另验。增强资源只在[研究分支](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/ROADMAP.md)开发。
-
-**排版工作范围**　遵循[统一基准](../ROADMAP.md#界面适配与实测)。开启忽略系统 UI 缩放，设计及常规实机只按 150%。其他比例保留离线检查，增援窗另验。获准改译时只对改动词条及相关显示位置做[长度检查](../MAINTENANCE.md#改译时的长度检查)。[全量文本长度排查](../ROADMAP.md#全量文本长度排查计划)及[长篇文本换行与排版优化](../ROADMAP.md#长篇文本换行与排版优化)列入 v1.6.0，尚未启动。未获开发授权前不开展全量扫描或新增检测工具。
+- **已交付**　16,805 个英文对应分支已复核。[基础包 v1.5.2](reports/v1.5.2-stable-acceptance.md)原样沿用受测候选，含 [512 项名称与兵种修订](reports/v1.5.2-unit-review.md)，保留 22 条暂译。增强包 D1 Alpha 6 仅为联装初验。查[当前配套](../README.md#版本兼容表)和[反馈状态](../FEEDBACK.md)。旧工具 `adjudicate.py`、`check_units.py` 会重写历史裁决，不用于再生成现有分片。
+- **下一步待授权**　v1.5.3 以 [118 条旧译修订](reports/recheck-152/changes.csv)和 [10 条独立补缺](reports/recheck-152/supplements.csv)为起点，专项核查同类称号、缩写、营团隶属和同部异译。按[已定原则](REVIEW_PLAN.md#部队名称与兵种)和[四例](reports/recheck-152/README.md#v153-专项范围与拟译)执行。规划尚未写入正式译文，不要预填最终改动数。
+- **核验复查稿**　`python -B -X utf8 tools/check_revisions_152.py` 校验当前内存稿。附加 `--d1` 路径只检查字体覆盖。旧项和补缺分开验收，现有构建器要求键集一致，须先支持获准的新增清单，再验 9893、9896 等联动断言。正式版继续用 `check_unit_review_152.py` 与 `build_candidate.py --verify` 核验。
+- **增强配套**　[初始试排](reports/recheck-152/fit.md)涉及 24 个名称键，16 个短名键对应 15 个未命中标题。按 v1.5.3-rc.1 定稿重算 D1 Alpha 7 的受影响标题和兵种配对。遵循[统一基准](../ROADMAP.md#界面适配与实测)，开启忽略系统 UI 缩放，只用 150% 设计和常规实测，其他比例离线回归，增援窗另验。独立的[研究分支](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/ROADMAP.md)维护一个增强包。
+- **后续规划**　D1 完整验收即可按授权独立转正。D2、D3 与 v1.6.0 的 E1–E4 依[路线图](../ROADMAP.md)推进。日常改译只查受影响的[显示位置](../MAINTENANCE.md#改译时的长度检查)。[R1](../ROADMAP.md#r1-深层汉化可行性研究)仅列评估方向，未启动运行时补丁开发。
 
 ## 技能调用
 
@@ -52,9 +50,9 @@ Superpowers 按任务选用，普通复核无需整套加载。
 
 **日常复核**　优先看已确认反馈。只有获准且存在新待审项或新的裁决证据时，才运行 `python -B -X utf8 tools/review_risk.py --remaining`。按实时分布选一个有价值的同类组，工具已叠加待合并分片并从待审数排除已派项。用 `python -B -X utf8 tools/review_risk.py --lookup 关键词` 查最新译文与依据，选项前再按 n 查队列。只读取必要上下文，按[审校与抽检规则](REVIEW_PLAN.md)执行。无需凑批次。仅验收后的分片计入进度。
 
-**实际问题**　登记[反馈](../FEEDBACK.md)，用 `python -B -X utf8 tools/review_risk.py --ids 5609 9906` 查询实际序号（替换示例）。对照原版、已安装版本和工作稿。只修确认的问题与必要联动。按[排版约定](../ROADMAP.md)暂缓原版遗留、图标重叠等事项。没有需要修改的内容就结束。
+**实际问题**　登记[反馈](../FEEDBACK.md)，用 `python -B -X utf8 tools/review_risk.py --ids 5609 9906` 查询实际序号（替换示例）。对照原版、已安装版本和工作稿。只修确认的问题与必要联动。按[反馈台账](../FEEDBACK.md)区分已关闭、暂缓和待复测项。原版已有的问题按[纠错与补缺规则](REVIEW_PLAN.md)逐项判断。没有需要修改的内容就结束。
 
-**版本交付**　只有存在实际译文差异并需要测试或交付时，按[维护流程](../MAINTENANCE.md)冻结范围并执行[发布检查](../RELEASE_CHECKLIST.md)。旧包用对应标签只读复验，已测候选转正时沿用 ZIP 和两份 CSV 原件。基础包与 D1 各自验收，联装证据注明具体组合。
+**版本交付**　基础包有实际译文差异并需要测试或交付时，按[维护流程](../MAINTENANCE.md)冻结范围。两包配套测试、独立发版，各自按[发布清单](../RELEASE_CHECKLIST.md)验收。记录受测指纹和未测范围。旧包用对应标签复验，授权转正时沿用通过实测的制品。
 
 ## 日常收尾与合并
 
