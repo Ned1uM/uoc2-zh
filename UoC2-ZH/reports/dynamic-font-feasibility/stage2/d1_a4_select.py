@@ -151,8 +151,14 @@ def select(rt, work, data, control, generated, inactive_markers):
     return position(rt, work, data, control, generated, inactive_markers, choices, breaks, early, revisions)
 
 
+class UnfittedPositions(RuntimeError):
+    def __init__(self, failures):
+        super().__init__(f"Unfitted positions: {len(failures)} {failures[:25]}")
+        self.failures = tuple(failures)
+
+
 def position(rt, work, data, control, generated, inactive_markers, choices, breaks, early, revisions,
-             *, build=font.build, double_levels=DOUBLE, single=None):
+             *, build=font.build, double_levels=DOUBLE, single=None, model_limit=None):
     lines = {data.titles[n]: pair for n, pair in breaks.items()}
     probe, _, _ = build(control, rules(choices, generated, early), lines, {})
     paths, unit = paint.isolated(rt, work, "PositionProbe", probe)
@@ -162,10 +168,11 @@ def position(rt, work, data, control, generated, inactive_markers, choices, brea
     aux.conditional = {}
     with paint.painter(rt, paths) as draw:
         def measure(context, n, text, levels):
-            probes = [projector(draw, context, n, text, unit["unit_font"], s) for s in SCALES]
+            masks = [] if model_limit is not None and single is not None and n not in breaks else None
+            probes = [projector(draw, context, n, text, unit["unit_font"], s, coverage=masks) for s in SCALES]
             pick = (single(probes) if single is not None and n not in breaks else
                     choose(probes, levels, n in inactive_markers))
-            if pick is None:
+            if pick is None or masks is not None and any(100*hits > model_limit*area for hits, area in masks):
                 failures.append((text, n))
                 return None
             offsets[text], rows = pick
@@ -185,7 +192,8 @@ def position(rt, work, data, control, generated, inactive_markers, choices, brea
             code, = (code for code, country in security.NATIONS.items() if country in text)
             rows = measure(aux, code, text, SCALED)
             require(not rows or not any(r.prefix for r in rows), "Guard gained an unexpected prefix")
-    require(not failures, f"Unfitted positions: {len(failures)} {failures[:25]}")
+    if failures:
+        raise UnfittedPositions(failures)
     require(early <= prefixes and chosen.keys() == choices.keys(), "Lost prefix or roster title")
     plans = rules(choices, generated, prefixes)
     require(plans.keys() == offsets.keys(), "Position map is incomplete")

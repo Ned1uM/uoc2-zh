@@ -79,10 +79,10 @@ def _append_tracking(face, sequences):
     serif._append_lookups(table, "kern", lookups, roots)
 
 
-def build(control, plans, lines, offsets, *, tracking=None):
+def build(control, plans, lines, offsets, *, tracking=None, postscript=POSTSCRIPT):
     """Return (font, outline state, compound aliases), preserving the A5 layout API."""
     sizes = {text: plans[text][0] for text in lines}
-    actual, state, aliases = a4.build(control, plans, lines, offsets, postscript=POSTSCRIPT,
+    actual, state, aliases = a4.build(control, plans, lines, offsets, postscript=postscript,
                                      line_options={"design": sizes})
     if not tracking:
         return actual, state, aliases

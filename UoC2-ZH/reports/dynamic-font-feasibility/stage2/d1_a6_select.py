@@ -57,17 +57,20 @@ def designs(titles, table=HERE / TABLE):
     return choices, breaks, prefixes
 
 
-def refit_singles(rt, work, data, control):
+def refit_singles(rt, work, data, control, *, targets=None, postscript=font.POSTSCRIPT, min_size=13):
     """Search in descending order. Project at the real widget anchor to preserve pixel rounding."""
-    pending = {n for n, t in data.titles.items() if t not in TRACKING}
+    targets = data.titles if targets is None else targets
+    pending = {n for n in targets if data.titles[n] not in TRACKING}
     selected = {}
     for i, (size, half) in enumerate(fit.STEPS):
+        if size < min_size:
+            break
         keys = sorted(n for n in pending if i != 1 or ab.PUNCT.intersection(data.titles[n]))
         if not keys:
             continue
         family = f"Tier{i}"
         face = fit.uniform(control, "".join(data.titles[n] for n in keys), size, half,
-                           postscript=font.POSTSCRIPT)
+                           postscript=postscript)
         paths, unit = paint.isolated(rt, work, family, face)
         with paint.painter(rt, paths) as draw:
             for n in keys:

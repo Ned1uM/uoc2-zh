@@ -1,10 +1,10 @@
 # D1 · 研究依据与复现
 
-[Alpha 6 统一单行高度](d1-a6-report.md) · [Alpha 5 配旧复核稿 `888df9d`](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
+[Alpha 7 候选词典适配](d1-a7-report.md) · [Alpha 6 统一单行高度](d1-a6-report.md) · [Alpha 5 配旧复核稿 `888df9d`](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
 
-按[统一排版基准](../../../../ROADMAP.md#界面适配与实测)设计，在 150% 按[现行清单](TESTS.md#实机复测清单)复测。以下报告按实验阶段记录。旧版中的多档选字、间距、实机计划及“未实测”只描述当时状态。复现旧包时仍使用原脚本、原输入和原判据。
+按[统一排版基准](../../../../ROADMAP.md#界面适配与实测)设计，Alpha 7 的常规实机复测按 [150% 清单](TESTS.md#alpha-7-待验范围)。以下报告按实验阶段记录。旧版中的多档选字、间距、实机计划及“未实测”只描述当时状态。复现旧包时仍使用原脚本、原输入和原判据。
 
-当前为 v1.5.2 配套 Alpha 6 联装初验。Alpha 7 计划按 v1.5.3-rc.1 最终词典重算标题，见[待验范围](TESTS.md#alpha-7-待验范围)。下列工具、基线和历史报告依各版输入复现。跨控件调用链和新资料见主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)。
+Alpha 7 使用 v1.5.3-rc.1 的冻结候选词典重算标题和兵种，见[试装包、原尺寸图与离线复现](d1-a7-report.md)。v1.5.2 配 Alpha 6 保留[联装初验记录](TESTS.md#alpha-6-离线验收与复测)。跨控件调用链和新资料见主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)。
 
 ## 按问题查证
 

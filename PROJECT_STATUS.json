@@ -17,6 +17,16 @@
     "UI-02 已关闭，UI-03 等待新证据，UI-04、UI-07 暂缓",
     "长篇正文与全量排查分阶段进行，尚未启动"
   ],
-  "next_action": "当前主线基础包 v1.5.2，D1 Alpha 6 联装初验。stable、candidate、scope 及实测标记保留 v1.5.1 研究复现基线。已定两包配套测试、独立安装卸载和发版。待授权后以扩展同类军事专名复查后的 v1.5.3-rc.1 配套 D1 Alpha 7，按最终词典重算标题。统一增强包由 v1.0.0-rc.1 起步，D1 完整验收并获独立授权后可发 v1.0.0，后续 v1.1.0 加 D2、v1.2.0 加 D3、v1.3.0 配合正文排版。按 150% 核对单装、联装、实机独立撤回和增援。R1 独立评估存证。当前仅维护文档，尚未开始新版本开发。见 ROADMAP.md。",
+  "enhancement": {
+    "version": "D1 Alpha 7",
+    "tag": "enhanced-d1-alpha7",
+    "stage": "awaiting_game_test",
+    "manifest": "UoC2-ZH/release/d1-alpha7/manifest.json",
+    "base_version": "v1.5.3-rc.1",
+    "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+    "zip_sha256": "78a3d8855b3e68592f476bd6f967325bf163f3dc4d44d6092f90ac0684ace29b",
+    "live_game_tested": false
+  },
+  "next_action": "主线稳定版仍为 v1.5.2。v1.5.3-rc.1 配 D1 Alpha 7 已完成离线验收，等待授权安装及实测。按 UI 150% 检查基础单装、联装、增援和独立撤回，尤其注意完整称号、Buffs、模型与徽章。两包未转正。上面的 stable、candidate、scope 和下方 evidence 为 v1.5.1 复现基线。D2、D3、正文排版和 R1 未启动。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }

@@ -4,7 +4,7 @@
 
 ## 构建前
 
-- [ ] 核实授权、增强版本、Build、语言、已纳入的专项，以及配套基础包版本和词典 SHA-256。首个候选以 v1.5.3-rc.1 与 D1 Alpha 7 的验证为起点。配套记录更新到[主线 README](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md)。同一时间只启用一份增强制品或历史试装包。
+- [ ] 核实授权、增强版本、Build、语言、已纳入的专项，以及配套基础包版本和词典 SHA-256。试装标签 `enhanced-d1-alpha7` 配 v1.5.3-rc.1。独立回读入口见[验收与复现](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)。首个统一候选另行授权。配套记录更新到[主线 README](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md)。同一时间只启用一份增强制品或历史试装包。
 - [ ] 用受测词典核对完整标题、兵种配对和长短名。碰到新译名，先查整名规则及前导空格。配套依据见[两代词典的对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md#两代复核稿的配套检查)。
 
 ## 包与验收

@@ -1,5 +1,10 @@
 # 修改记录
 
+## 2026-12-25 · 界面增强 D1 Alpha 7 试装
+
+- [Alpha 7](reports/dynamic-font-feasibility/stage2/d1-a7-report.md)按 v1.5.3-rc.1 的实际短名和兵种重算。适配 163 个新增标题，处理 Buffs 中 ff 的连字次序，保留统一单行高度和完整人名。实机待验。
+- 下面为冻结的基础词典版本历史。当前译文和候选验收由 [main](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md) 维护。
+
 各版本按交付当时的仓库状态和反馈范围记录。当前下载入口见[项目首页](../README.md)，新增问题见[反馈台账](../FEEDBACK.md)。
 
 ## v1.5.1 · 稳定版

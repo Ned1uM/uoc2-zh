@@ -103,12 +103,13 @@ def _stress_cases(state, plans, auxiliary):
 
 
 def check_pixels(rt, source, control, target, titles, plans, state, offsets, *, sizes=(22, 33, 44), generated=(),
-                 tracking=None):
+                 tracking=None, extra_boundary=()):
     """Verify exact positioning, outlines and boundary behavior through native SDL_ttf."""
     import d1_alpha_coverage as auxiliary
     from d1_replay import fallback_words
 
     extras = set(auxiliary.SECURITY_TITLES + auxiliary.TACTICAL_TITLES) | set(fallback_words()[0])
+    extras.update(extra_boundary)
     extras.update(("第21装甲师 A-17", "第9联队（临时）", "北非 3/4", "第10挪威警卫队", "A军级集群",
                    "玩家自定义部队", "第27步兵旅 j", " ".join(map(chr, range(32, 127)))))
     if generated:

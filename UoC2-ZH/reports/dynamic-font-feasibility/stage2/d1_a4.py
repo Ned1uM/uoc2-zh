@@ -72,9 +72,10 @@ def positions(chosen, offsets, breaks):
 
 def outputs(rt, work, source, data, control, generated, selection, emblems, *,
             edition=EDITION, build=font.build, audit_lines=None, compare=sheet.compare,
-            sample_ids=sheet.KINDS, extra_inputs=(), extra=None, tracking=None, archive_options=None):
+            sample_ids=sheet.KINDS, extra_inputs=(), extra=None, tracking=None, archive_options=None,
+            paired=None, extra_artifacts=None, extra_boundary=()):
     """Share the same isolated archive and raster checks across baseline-positioned editions."""
-    number = {package.A4: 4, package.A5: 5, package.A6: 6}[edition]
+    number = {package.A4: 4, package.A5: 5, package.A6: 6, package.A7: 7}[edition]
     version = f"D1 Alpha {number}"
     archive = edition.name + ".zip"
     report_name = f"d1-a{number}.json"
@@ -93,7 +94,8 @@ def outputs(rt, work, source, data, control, generated, selection, emblems, *,
     blob = package.make_zip(face, edition=edition)
     require(blob == package.make_zip(face, edition=edition), "Irreproducible ZIP")
     with prior.staging() as isolated:
-        audit = package.verify_zip(rt, isolated, blob, edition=edition)
+        audit = package.verify_zip(rt, isolated, blob, edition=edition,
+                                   dictionary=None if paired is None else paired.raw)
         active = package.open_enabled(rt, isolated, edition=edition)
         path = Path(active[0].font_dir_abs(Path(edition.font).name))
         actual = path.read_bytes()
@@ -115,7 +117,7 @@ def outputs(rt, work, source, data, control, generated, selection, emblems, *,
         # GSUB and GPOS separately against unconditional direct glyph runs.
         ab.visual_reference(actual, state, plans, compound=aliases)
         checks = proof.check_pixels(rt, source, control, actual, data.titles, plans, state, offsets,
-                                    generated=generated, tracking=tracking)
+                                    generated=generated, tracking=tracking, extra_boundary=extra_boundary)
         print("Raster checks", checks["22"], flush=True)
         restored, sheets, _, mounted = package.new_context(rt, isolated, False, edition=edition)
         require(sheets["unit"] == data.unit and mounted == [package.BASE_PACKAGE], "Withdrawal failure")
@@ -137,8 +139,9 @@ def outputs(rt, work, source, data, control, generated, selection, emblems, *,
                  uvs=uvs, rules=len(plans), generated_rules=len(generated),
                  prefix_rules=sum(t.startswith(" ") for t in plans), placements=levels)
     _, stable = rt.iso.check_baseline()
-    artifacts = {**pngs, f"d1-a{number}-positions.csv": csv_bytes}
-    report = prior.dump(dict(build=25892462, channel=version, base="v1.5.1", source=ab.UPSTREAM,
+    base_package = stable if paired is None else paired.fingerprint()
+    artifacts = {**pngs, f"d1-a{number}-positions.csv": csv_bytes, **(extra_artifacts or {})}
+    report = prior.dump(dict(build=25892462, channel=version, base=base_package["version"], source=ab.UPSTREAM,
                              source_sha256=ab.sha(source), subset_sha256=ab.sha(control), fonttools="4.69.1",
                              harfbuzz="8.1.1", live=False, installed=False, cold_withdrawal=True,
                              selection=stats, layout=layout, package=audit, checks=checks,
@@ -149,10 +152,11 @@ def outputs(rt, work, source, data, control, generated, selection, emblems, *,
                                       "d1-roster.json", "../../../release/d1-alpha3/manifest.json", *extra_inputs)},
                              **(extra or {})))
     manifest = prior.dump(dict(build=25892462, version=version, channel="alpha", live_game_tested=False,
-                               language="chi", automatic_language_isolation=False, base_version="v1.5.1",
-                               base_zip_sha256=stable["zip_sha256"], archive=archive, zip_sha256=ab.sha(blob),
+                               language="chi", automatic_language_isolation=False, base_version=base_package["version"],
+                               base_zip_sha256=base_package["zip_sha256"], archive=archive, zip_sha256=ab.sha(blob),
                                files_sha256=audit["files_sha256"], report_sha256=ab.sha(report),
-                               report="../../reports/dynamic-font-feasibility/stage2/"+report_name))
+                               report="../../reports/dynamic-font-feasibility/stage2/"+report_name,
+                               **({} if paired is None else {"base_yaml_sha256": base_package["yaml_sha256"]})))
     print("Selection", stats, flush=True)
     return {**{HERE/n: b for n, b in artifacts.items()}, HERE/report_name: report,
             edition.release/"manifest.json": manifest, edition.release/archive: blob}

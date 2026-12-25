@@ -8,12 +8,12 @@
 
 | 增强版本规划 | 范围与交付条件 |
 |---|---|
-| v1.0.0-rc.1 → v1.0.0 | 收录 D1。先以基础包 v1.5.3-rc.1 配套开发和验证 D1 Alpha 7，再按目标词典确定增强候选。D1 完成离线与实机验收并取得独立发布授权后即可转正，D2、D3 可后续纳入 |
+| v1.0.0-rc.1 → v1.0.0 | 收录 D1。先完成 v1.5.3-rc.1 与 D1 Alpha 7 的实机复测，再按目标词典确定增强候选。D1 完成离线与实机验收并取得独立发布授权后即可转正，D2、D3 可后续纳入 |
 | v1.1.0 | 在 D1 之上加入 D2 目标与计分面板 |
 | v1.2.0 | 在同包加入 D3 司令部及相关窗口 |
 | v1.3.0 | 配合基础包的正文排版，完善所需界面资源 |
 
-增强包用 `enhanced-v1.0.0-rc.1`、`enhanced-v1.0.0` 等标签，兼容修复使用补丁号。历史 `d1-alphaN` 标签和制品保留。清单与兼容表记录实际受测的基础版本和词典 SHA-256。正文等更新未影响增强项时，复核后可继续使用已发增强版本。紧急译文修复可单独发布。当前仍是基础 v1.5.2 配套 D1 Alpha 6 联装初验，表中增强版本均为后续规划。
+增强包用 `enhanced-v1.0.0-rc.1`、`enhanced-v1.0.0` 等标签，兼容修复使用补丁号。历史 `d1-alphaN` 标签和制品保留。清单与兼容表记录实际受测的基础版本和词典 SHA-256。正文等更新未影响增强项时，复核后可继续使用已发增强版本。紧急译文修复可单独发布。v1.5.2 与 Alpha 6 留存联装初验。当前试装为 [D1 Alpha 7](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)，使用独立标签 `enhanced-d1-alpha7`。表中版本均为后续规划。
 
 ## 方案 B 与推进顺序
 
@@ -21,7 +21,7 @@
 
 | 专项 | 路径与验收重点 |
 |---|---|
-| D1 · UI-06 部队名称 | [Alpha 6](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md)已离线验收并有[联装实机初验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)。Alpha 7 以最终 v1.5.3-rc.1 词典重算整名、兵种配对、分行、字号与位置，验极长名、蓝字、模型、徽章及增援。部队全名按实际控件另验 |
+| D1 · UI-06 部队名称 | 已按 v1.5.3-rc.1 重算 201 个变化短名键和 10,631 个实际候选配对，处理英文连字与新增双行。按[清单](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md)查实机模型、徽章、增援及撤回。全名 16789、16800 分开核对 |
 | D2 · UI-01 目标与计分 | 优先用目标面板 YAML 为 `objective_font` 和 `bonus_name_font` 接入专用排版，核对奖励数字。追踪分数独立测。地图有目标时优先读 5947，改 5947 会影响地图，即使保留 1667。5947 现译、城市键 1667 和独立里程碑 8990 均保留 |
 | D3 · UI-03 司令部 | 有新证据时优先试 `hq_sheet_chi.css` 的 `#hq_name`，查 4197、4190 和同类方面军。详情、选择器及增援提示分别核实名称、指挥点和将领。UI-03 暂缓，保留现译 |
 
@@ -49,7 +49,7 @@
 
 ## 全量文本长度排查计划
 
-基础包 v1.5.3 从 [118 条修订和 10 条补缺](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/README.md)出发，扩到同类军事专名专项。[旧稿试排](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/fit.md)的 24 个名称键、16 个未命中短名键和 15 个标题是原草稿范围，最终配套按冻结后的 v1.5.3-rc.1 重算。
+基础包 v1.5.3-rc.1 从 [118 条修订和 10 条补缺](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/README.md)出发，扩到同类军事专名专项。[旧稿试排](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/fit.md)的 24 个名称键、16 个未命中短名键和 15 个标题是原草稿范围，按冻结的 v1.5.3-rc.1 重算后，实际变更 201 个短名键，新增 163 个完整标题。
 
 基础包 v1.6.0 分为 E1 全量排查、E2 长篇正文、E3 交互界面、E4 字幕与特殊文本。v1.7.0 史实、v1.8.0 机制与文体、v1.9.0 综合验收及 v2.0.0 远期目标由主线维护。[全量排查](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md#全量文本长度排查计划) · [阶段与交付条件](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md#阶段与交付条件)
 

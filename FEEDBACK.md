@@ -1,12 +1,12 @@
 # 简中 Mod 使用反馈
 
-当前基础汉化为 [v1.5.2](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/reports/v1.5.2-stable-acceptance.md)，Steam Build 25892462。研究归档保留 v1.5.1 复现基线。以下编号沿用原始登记。处理顺序见[研究路线](ROADMAP.md)，调用与复查依据见主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)。截图未确认的安装指纹、缩放或具体词条不作实测结论。
+当前基础汉化稳定版为 [v1.5.2](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/reports/v1.5.2-stable-acceptance.md)，Steam Build 25892462。研究归档保留 v1.5.1 复现基线。以下编号沿用原始登记。处理顺序见[研究路线](ROADMAP.md)，调用与复查依据见主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)。截图未确认的安装指纹、缩放或具体词条不作实测结论。
 
 ## 界面与排版
 
 | 编号 | 首次反馈版本 | 现象与证据 | 处理状态 |
 |---|---|---|---|
-| UI-06 · 部队长名 | v1.5.0-rc.2 | 原版已会越界。瓦迪阿卡利特的 10379、10848 应与其他场景的 10375、10845 联查，10379 不得与 10386 混淆。另见[缺编长名](#rc2-部队长名称补充反馈) | P2 · [Alpha 6 离线验收与设计数据](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md)记录统一单行位移和两师全名放大。[v1.5.2 词典联装初验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)反馈正常。Alpha 7 计划配套 v1.5.3-rc.1，依最终词典重算标题。完成 D1 独立验收后可作为[增强包首版](ROADMAP.md#阶段与交付条件)。按[实机清单](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#实机复测清单)对照单装、联装与撤回，查双行、模型、徽章和增援最终显示 |
+| UI-06 · 部队长名 | v1.5.0-rc.2 | 原版已会越界。瓦迪阿卡利特的 10379、10848 应与其他场景的 10375、10845 联查，10379 不得与 10386 混淆。另见[缺编长名](#rc2-部队长名称补充反馈) | P2 · [Alpha 6 离线验收与设计数据](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md)记录统一单行位移和两师全名放大。[v1.5.2 词典联装初验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)反馈正常。[Alpha 7](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md) 已通过 v1.5.3-rc.1 配套离线检查。13556 的 ff 连字已回归，重点复测 12455、13165 的称号末尾及 14706 的“一部”。完成 D1 独立验收后可作为[增强包首版](ROADMAP.md#阶段与交付条件)。按[实机清单](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)对照单装、联装与撤回，查双行、模型、徽章和增援最终显示 |
 | UI-01 · 目标与时限 | v1.1.0-rc.1 | 列宁格勒-诺夫哥罗德战役第二个主目标（ID 1、50 声望）。5947 `id_objective_name_brief_Krasnogvardeysk` 与回合期限重叠。150% 下官方“克拉斯诺伐迪斯克”也重叠，精校“克拉斯诺格瓦尔杰伊斯克”加重 | P2 · [原版对照](UoC2-ZH/reports/v1.5.1-game-test.md)已复现，后续截图仍可见。D2 优先研究目标专用字体与面板 YAML。地图有目标时优先读 5947，保留全称。柳班额外目标、追踪分数及难度期限见[离线参考](ROADMAP.md#d2-离线参考) |
 | UI-09 · 计分固定英文 | v1.5.2 | 追踪分数时，26 条目标在中文短名前后拼出 `Destroy` 或 `Keep … Alive` | P2 · [离线重放](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/localization-trace/计分面板英文拼接.csv)确认，暂未实测。D2 单独检查计分布局，固定英文仅登记。纳入 [R1](ROADMAP.md#r1-深层汉化可行性研究)，单独评估 |
 | UI-08 · 简报换行 | v1.5.1-rc.2 | 冬季风暴行动形势 7895 在“不太可能实现”后出现大段留白，电报 7894 自动折行拆开“斯大林格勒”。两条均沿用英文 6 个换行（含末尾），官方中文为连续正文。`briefing.yml` 使用 `multiline`，正文字号 14、宽 444 | P2 · 已确认，纳入[长篇正文专项](ROADMAP.md#长篇文本换行与排版优化)。按空白分词复验战役电报、选关侧栏与可进入的独立剧本弹窗 |

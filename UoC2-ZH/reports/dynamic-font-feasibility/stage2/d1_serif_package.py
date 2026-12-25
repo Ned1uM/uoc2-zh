@@ -52,6 +52,7 @@ A3 = Edition("UoC2-ZH-D1-Alpha3", "UoC2D1Serif3", HERE.parents[2] / "release/d1-
 A4 = Edition("UoC2-ZH-D1-Alpha4", "UoC2D1Serif4", HERE.parents[2] / "release/d1-alpha4", unit_h=16)
 A5 = Edition("UoC2-ZH-D1-Alpha5", "UoC2D1Serif5", HERE.parents[2] / "release/d1-alpha5", unit_h=16)
 A6 = Edition("UoC2-ZH-D1-Alpha6", "UoC2D1Serif6", HERE.parents[2] / "release/d1-alpha6", unit_h=16)
+A7 = Edition("UoC2-ZH-D1-Alpha7", "UoC2D1Serif7", HERE.parents[2] / "release/d1-alpha7", unit_h=16)
 
 
 def check_sfnt(font):
@@ -178,7 +179,7 @@ def open_enabled(rt, work, *, edition=A2):
     return paths, unit
 
 
-def verify_zip(rt, work, blob: bytes, *, edition=A2) -> dict:
+def verify_zip(rt, work, blob: bytes, *, edition=A2, dictionary=None) -> dict:
     """Verify font identity and native selection, ending with the ZIP parked."""
     import d1_language_scope as language_scope
 
@@ -192,7 +193,8 @@ def verify_zip(rt, work, blob: bytes, *, edition=A2) -> dict:
             raise ValueError(f"serif ZIP differs from the release {filename}")
     rt.iso.policy_check((PATCH, edition.font))
     language_scope.inspect_condition_entry()
-    dictionary = base_dictionary(rt)
+    if dictionary is None:
+        dictionary = base_dictionary(rt)
     for name in ("mods", "user", "staging"):
         safe_child(work, name).mkdir()
     dictionary_path = safe_child(work, "user", BASE_PACKAGE, *rt.iso.LANGUAGE_FILE.split("/"))

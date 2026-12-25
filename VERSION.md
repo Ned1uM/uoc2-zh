@@ -13,6 +13,12 @@
 
 相比上一稳定版 v1.5.0 累计修订81条，覆盖16,805条英文对应译文和36条中文独有形式。全部16,805条英文分支均有复核或确认记录（100%），7,023条与官方译文不同，[22条暂译](UoC2-ZH/release/v1.5.1/后续版本待校对.csv)继续随包保存。[正式版验收](UoC2-ZH/reports/v1.5.1-stable-acceptance.md)记录安装、加载日志、用户实机测试范围及未测项目。已安装同一候选的用户无需重装。后续排版计划见[反馈台账](FEEDBACK.md)和[发展路线图](ROADMAP.md)。
 
+## 界面增强 D1 Alpha 7
+
+2026-12-25 · Windows Steam Build 25892462 · 简体中文。试装标签 `enhanced-d1-alpha7`，配套 [v1.5.3-rc.1](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3-rc.1/VERSION.md)，对应词典 SHA-256 为 `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e`。
+
+[试装 ZIP](UoC2-ZH/release/d1-alpha7/UoC2-ZH-D1-Alpha7.zip) 的 SHA-256 为 `78a3d8855b3e68592f476bd6f967325bf163f3dc4d44d6092f90ac0684ace29b`。详见[制品清单](UoC2-ZH/release/d1-alpha7/manifest.json)、[离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)及[实机待验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)。候选语料共 5,412 个不同标题和 10,631 个配对，5,284 个单行和 128 个双行。辅助回归另含历史译文，数字不叠加。未安装或实测，统一增强候选尚未发版。
+
 ## 来源候选 v1.5.1-rc.2
 
 - [安装包](UoC2-ZH/release/v1.5.1-rc.2/UoC2_ZH_Proofread-v1.5.1-rc.2.zip) · [清单](UoC2-ZH/release/v1.5.1-rc.2/manifest.json) · [离线验收](UoC2-ZH/reports/v1.5.1-rc.2-acceptance.md) · [累计改动表](UoC2-ZH/release/v1.5.1-rc.2/相比稳定版的改动.csv)。
@@ -46,4 +52,4 @@
 增强版本使用 `enhanced-v1.0.0-rc.1`、`enhanced-v1.0.0` 等标签，兼容修复使用补丁号。原 `d1-alphaN` 和基础包版本标签继续用于各自的归档复现。
 
 - 同一版本目录、标签与压缩包固定不变。新版本建立独立目录，记录来源、适配 Build、指纹、改动和测试范围。回退按[维护流程](MAINTENANCE.md)进行。
-- 当前稳定版以 [main 版本记录](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md)及相应标签为准。本页 v1.5.1 仅为研究复现基线。[D1 Alpha 6](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)保持独立试装状态。
+- 当前稳定版以 [main 版本记录](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md)及相应标签为准。本页 v1.5.1 仅为研究复现基线。[D1 Alpha 6](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)保留旧组合初验记录。现行试装包为 D1 Alpha 7。
