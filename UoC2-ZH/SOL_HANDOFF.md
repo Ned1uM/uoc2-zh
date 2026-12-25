@@ -15,9 +15,9 @@ python -B -X utf8 tools/project_status.py
 
 ## 当前工作与下一步
 
-- **当前候选**　基础稳定版仍为 v1.5.2，Alpha 6 联装初验仅适用于旧组合。主线已交付 [v1.5.3-rc.1](reports/v1.5.3-rc.1-acceptance.md)，研究分支交付 [D1 Alpha 7](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)。新组合已安装，部分部队标题通过[联装初验](../FEEDBACK.md#d1-alpha-7-联装初验)。候选修订 297 条，另补 10 个无序号键。16,805 个英文分支已复核，保留 36 个中文独有形式和 22 条暂译。
-- **下一步**　“骷髅”“帝国”和第72师第266步兵团的标题已通过，无需补图。按[关卡与文本](reports/v1.5.3-rc.1-acceptance.md#实机复测顺序)和[增强检查](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md)核对其余样本、基础单装、增援窗口边缘和点击区及只撤回增强包后的结果。开启忽略系统 UI 缩放，以 UI 150% 为准。两包转正各须独立授权。
-- **复验**　按[复验命令](reports/v1.5.3-rc.1-acceptance.md#复验)及[补缺规则](../MAINTENANCE.md#按清单加入缺键)操作。历史 118 条通过 `check_revisions_152.py --historical` 重放，当前候选用 `check_release_153.py`。新改译见[专项表](reports/v1.5.3-military.csv)。不要用旧版 adjudicate.py 或 check_units.py 重写分片。
+- **当前配套**　[精校 v1.5.3 正式版](reports/v1.5.3-stable-acceptance.md)与[界面增强 v1.0.0-rc.1 候选版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)。基础包晋升自 v1.5.3-rc.1，修订 297 条，另补 10 个无序号键。增强候选沿用 D1 Alpha 7 字体和面板补丁，新根目录为 `UoC2-ZH-Enhanced`。16,805 个英文分支已复核，保留 36 个中文独有形式和 22 条暂译。
+- **下一步**　[联装实测](reports/v1.5.3-game-test.md)已核对代表名称、增援窗口两缘点击和实际部署、卡牌结算。获准实测时，以 UI 150% 和忽略系统 UI 缩放开启的设置，在独立剧本《北风行动》同一存档对照基础包单装、新目录联装、只撤回增强后的画面。确认无误再申请增强包转正。任务目标判定和编辑器布局一并延期。
+- **复验**　按[正式版验收](reports/v1.5.3-stable-acceptance.md)与[补缺规则](../MAINTENANCE.md#按清单加入缺键)操作。`check_release_153.py` 核验来源候选。另比对正式 ZIP 和两份 CSV 的实际指纹。历史 118 条通过 `check_revisions_152.py --historical` 重放。新改译见[专项表](reports/v1.5.3-military.csv)。不要用旧版 adjudicate.py 或 check_units.py 重写分片。
 - **边界**　UI-03、04、07 暂缓，UI-09 仅登记。D2、D3、v1.6.0 及后续版本均未启动，R1 仅规划。以[路线图](../ROADMAP.md)和[台账](../FEEDBACK.md)为准。
 
 ## 技能调用
@@ -51,7 +51,7 @@ Superpowers 按任务选用，普通复核无需整套加载。
 
 **实际问题**　登记[反馈](../FEEDBACK.md)，用 `python -B -X utf8 tools/review_risk.py --ids 5609 9906` 查询实际序号（替换示例）。对照原版、已安装版本和工作稿。只修确认的问题与必要联动。按[反馈台账](../FEEDBACK.md)区分已关闭、暂缓和待复测项。原版已有的问题按[纠错与补缺规则](REVIEW_PLAN.md)逐项判断。没有需要修改的内容就结束。
 
-**版本交付**　基础包有实际译文差异并需要测试或交付时，按[维护流程](../MAINTENANCE.md)冻结范围。两包配套测试、独立发版，各自按[发布清单](../RELEASE_CHECKLIST.md)验收。记录受测指纹和未测范围。旧包用对应标签复验，授权转正时沿用通过实测的制品。
+**版本交付**　两包按[版本规则](../VERSION.md#版本规则)独立编号、配套发布，分别按[发布清单](../RELEASE_CHECKLIST.md)验收。部队名变化必须复验 D1。与增强无关的正文更新可复核后沿用原增强制品。新清单标明配套版本和指纹，主页并列下载链接。保留所有旧包、标签和清单。
 
 ## 日常收尾与合并
 

@@ -1,10 +1,10 @@
 {
-  "stable": "v1.5.2",
+  "stable": "v1.5.3",
   "candidate": "v1.5.3-rc.1",
   "build": 25892462,
-  "stage": "awaiting_game_test",
+  "stage": "stable",
   "stable_game_tested": true,
-  "candidate_game_tested": false,
+  "candidate_game_tested": true,
   "scope": "v1.5.3-rc.1-scope.json",
   "scope_sha256": "6ca690902c423a499494636843772ee6b6d427e4916beb327fdaa61966a2299e",
   "completed_groups": [
@@ -12,12 +12,27 @@
     "military_names"
   ],
   "paused": [
-    "22 条暂译待补证，详见 UoC2-ZH/release/v1.5.2/后续版本待校对.csv",
+    "22 条暂译待补证，详见 UoC2-ZH/release/v1.5.3/后续版本待校对.csv",
     "UI-03、UI-04 和 UI-07 暂缓，UI-09 仅登记",
     "v1.6.0 至 v1.9.0 尚未启动，v2.0.0 为长期目标",
     "R1 仅规划独立可行性研究，不开发运行时补丁，不阻塞两包发版",
-    "H1 史实指挥官补全与考证仅存档方案评估，暂不立项，未排期，见 ROADMAP.md"
+    "H1 史实指挥官补全与考证仅存档方案评估，暂不立项，未排期，见 ROADMAP.md",
+    "编辑器布局与任务目标判定一起延期。后续核对塔曼截止回合、摩拉维亚-布拉格战役战俘数恰好达到 135 的结算。"
   ],
-  "next_action": "v1.5.3-rc.1 已离线验收，含 297 条修订和 10 个补缺键。与 D1 Alpha 7 在 UI 150% 联装初验中，骷髅师、帝国师和第72师第266步兵团的标题均通过，见 FEEDBACK.md。待核对其余样本、基础单装、增援窗口边缘及点击区和独立撤回。两包分别验收，均未转正。",
-  "evidence": "v1.5.3-rc.1-acceptance.md"
+  "next_action": "基础包 v1.5.3 正式版配界面增强 v1.0.0-rc.1（D1）。候选词典和 Alpha 7 联装已测代表标题、增援窗口两缘点击、实际部署及卡牌结算。新版两包完成离线加载与撤回。实机复测时用独立剧本《北风行动》同一存档，对照基础包单装、联装新目录和只移出增强包后的画面。通过后另行确认增强包转正。",
+  "evidence": "v1.5.3-stable-acceptance.md",
+  "enhancement": {
+    "version": "v1.0.0-rc.1",
+    "tag": "enhanced-v1.0.0-rc.1",
+    "archive": "UoC2-ZH-Enhanced-v1.0.0-rc.1.zip",
+    "zip_sha256": "7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19",
+    "components": [
+      "D1"
+    ],
+    "stage": "awaiting_game_test",
+    "base_version": "v1.5.3",
+    "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+    "manifest": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json",
+    "live_game_tested": false
+  }
 }

@@ -8,7 +8,7 @@
 
 ## 专名核查入口
 
-- [同类军事专名复核](reports/v1.5.3-military.md)已合入候选。11431、比军斜线编制、MD 与山地模型、KN 和 RV 等疑点保留，22 条旧暂译继续单列。见[新组合复测顺序](reports/v1.5.3-rc.1-acceptance.md#实机复测顺序)。
+- [同类军事专名复核](reports/v1.5.3-military.md)已合入 v1.5.3 正式版。11431、比军斜线编制、MD 与山地模型、KN 和 RV 等疑点保留，22 条旧暂译继续单列。见[配套实机记录](reports/v1.5.3-game-test.md)。
 - [卢森堡旅游局的 Our 河资料](https://www.visitluxembourg.com/place/the-our) 用于区分河名与英语代词。
 - [意大利国防部海军档案](https://www.difesa.it/assets/allegati/43025/archivio_della_marina.pdf#page=87) 用于 Supermarina 的机构语境。
 - [瑞典广播电台对 Hakkaa päälle 的说明](https://www.sverigesradio.se/artikel/hakkaa-paalle-ar-ett-gammalt-finskt-krigsrop-fran-1600-talet) 用于芬兰语呼号。

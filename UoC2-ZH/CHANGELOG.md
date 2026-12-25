@@ -2,11 +2,17 @@
 
 各版本按交付当时的仓库状态和反馈范围记录。当前下载入口见[项目首页](../README.md)，新增问题见[反馈台账](../FEEDBACK.md)。
 
+## v1.5.3 · 2026-12-25 · 基础包正式版
+
+- [精校 v1.5.3](release/v1.5.3/manifest.json)原样采用 v1.5.3-rc.1 的 ZIP 和两份 CSV。相比 v1.5.2 修订 297 条，补齐 10 个原版缺键。[验收与复验](reports/v1.5.3-stable-acceptance.md)。
+- 同批提供[界面增强 v1.0.0-rc.1](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)。仅含 D1，沿用 Alpha 7 字体与补丁。新目录为 `UoC2-ZH-Enhanced`。升级时先移出旧版。两包独立编号、配套发布、分别撤回。
+- [原组合实机记录](reports/v1.5.3-game-test.md)包括部队与司令部增援两缘点击、部署和卡牌结算。新组合已通过离线验证，尚待同场景实机对照。编辑器布局和任务目标判定延期。
+
 ## v1.5.3-rc.1 · 2026-12-25 · 候选
 
 - [全部 297 条改译](release/v1.5.3-rc.1/相比稳定版的改动.csv)包括已核实的 118 条复查稿和[新增 179 条军事专名](reports/v1.5.3-military.md)。部队名共改 203 条。恢复 Buffs，展开阿尔卑斯猎兵与意军快速师称号，按年代区分黑衫师和黑衫集群。
 - 编辑器五个目标全称用中英双名，另外补一个配属分队全称和四个司令部极简名。[十键清单](reports/recheck-152/supplements.csv)单独验收。调整目标截止回合、战俘数、卡牌回收及已查实的史实表述。
-- [候选离线验收](reports/v1.5.3-rc.1-acceptance.md)通过，D1 Alpha 7 在研究分支独立试装。部分部队标题通过[联装初验](../FEEDBACK.md#d1-alpha-7-联装初验)，稳定版仍为 v1.5.2。
+- [候选离线验收](reports/v1.5.3-rc.1-acceptance.md)通过，D1 Alpha 7 在研究分支独立试装。部分部队标题通过[联装初验](../FEEDBACK.md#d1-alpha-7-联装初验)，当时稳定版为 v1.5.2。
 
 ## v1.5.2 · 基础汉化稳定版
 

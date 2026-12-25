@@ -1,4 +1,24 @@
-# 当前稳定版 v1.5.2
+# 当前稳定版 v1.5.3
+
+2026-12-25 · Windows Steam Build 25892462 · 简体中文（`chi`）
+
+## 当前配套
+
+| 制品与状态 | 标签 | ZIP SHA-256 |
+|---|---|---|
+| [基础包 v1.5.3](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3/UoC2-ZH/release/v1.5.3/UoC2_ZH_Proofread-v1.5.3.zip) · 正式版 | `v1.5.3` | `11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217` |
+| [增强包 v1.0.0-rc.1](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.0.0-rc.1/UoC2-ZH/release/enhanced-v1.0.0-rc.1/UoC2-ZH-Enhanced-v1.0.0-rc.1.zip) · 候选版，仅含 D1 | `enhanced-v1.0.0-rc.1` | `7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19` |
+
+[基础清单](UoC2-ZH/release/v1.5.3/manifest.json)与[增强清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json)互记版本、标签和 ZIP 指纹。基础包的 `strings.yml` SHA-256 为 `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e`。
+
+- **基础包**　[正式版验收](UoC2-ZH/reports/v1.5.3-stable-acceptance.md)保留受测候选 ZIP 和两份 CSV 的全部字节。相对 v1.5.2 [修订 297 条](UoC2-ZH/release/v1.5.3/相比稳定版的改动.csv)，[补齐 10 键](UoC2-ZH/reports/recheck-152/supplements.csv)。16,805 个已复核英文分支、36 个中文独有形式和 10 个补缺合计 16,851 个词典分支。[22 条暂译](UoC2-ZH/release/v1.5.3/后续版本待校对.csv)继续保留。
+- **增强包**　[新版验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)复核字体、面板、许可、说明和隔离撤回。字体与面板补丁沿用 Alpha 7。安装目录改为 `UoC2-ZH-Enhanced`。联装实测见[原组合记录](UoC2-ZH/reports/v1.5.3-game-test.md)，新版目录的同场景实机对照尚未完成。
+
+## 来源候选 v1.5.3-rc.1 与 D1 Alpha 7
+
+[基础候选](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3-rc.1/UoC2-ZH/release/v1.5.3-rc.1/manifest.json)已原样晋升。[D1 Alpha 7](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/release/d1-alpha7/manifest.json)保留原标签和[构建证据](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)。试装版的目录名和说明只适用于该归档。
+
+## 上一稳定版 v1.5.2
 
 | 项目 | 记录 |
 |---|---|
@@ -12,28 +32,13 @@
 
 相比 v1.5.1 [修订 512 条](UoC2-ZH/release/v1.5.2/相比稳定版的改动.csv)，含 500 条部队名与 12 条兵种类型。覆盖 16,805 条已复核英文分支及 36 条中文独有形式。7,003 条与官方中文不同，[22 条暂译](UoC2-ZH/release/v1.5.2/后续版本待校对.csv)继续保留。
 
-## 当前配套
+### v1.5.2 与 D1 Alpha 6 联装初验
 
-### 基础候选 v1.5.3-rc.1 与 D1 Alpha 7
-
-2026-12-25 · Windows Steam Build 25892462 · 简体中文。两个包已离线验收并联装实测，部分部队标题[初验通过](FEEDBACK.md#d1-alpha-7-联装初验)。两包仍须分别完成验收。D1 是专项试装，统一增强候选尚未发行。
-
-| 内容 | 来源或 SHA-256 |
-|---|---|
-| [基础候选](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3-rc.1/UoC2-ZH/release/v1.5.3-rc.1/UoC2_ZH_Proofread-v1.5.3-rc.1.zip) · `v1.5.3-rc.1` | `11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217` |
-| [候选清单](UoC2-ZH/release/v1.5.3-rc.1/manifest.json) · strings.yml | `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e` |
-| [D1 Alpha 7](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-d1-alpha7/UoC2-ZH/release/d1-alpha7/UoC2-ZH-D1-Alpha7.zip) · `enhanced-d1-alpha7` | `78a3d8855b3e68592f476bd6f967325bf163f3dc4d44d6092f90ac0684ace29b` |
-| [增强清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/release/d1-alpha7/manifest.json) · 标题字体 | `82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1` |
-
-[基础包验收](UoC2-ZH/reports/v1.5.3-rc.1-acceptance.md)核对 297 处改译、10 个补缺、零删除。增强包按候选 5,412 个完整标题与 10,631 个配对回归。5,284 个单行，128 个双行。保留[构建时的实机清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)和[原尺寸对照](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-150.png)。
-
-### 稳定基础版与既有联装初验
-
-[基础包 v1.5.2](README.md#版本兼容表)仅含词典，可独立安装。对应的《统一指挥 II》简体中文界面增强为 [D1 Alpha 6](https://github.com/Ned1uM/uoc2-zh/tree/d1-alpha6/UoC2-ZH/release/d1-alpha6)，暂无增强包正式版。此组合在 Steam Build 25892462 的简中环境下联装初验通过。基础包原版字体下部分长名有超宽风险。请勿搭配 Alpha 5。
+[基础包 v1.5.2](README.md#版本兼容表)仅含词典，可独立安装。对应的《统一指挥 II》简体中文界面增强为 [D1 Alpha 6](https://github.com/Ned1uM/uoc2-zh/tree/d1-alpha6/UoC2-ZH/release/d1-alpha6)。此组合在 Steam Build 25892462 的简中环境下联装初验通过。基础包原版字体下部分长名有超宽风险。请勿搭配 Alpha 5。
 
 | 联装核对项 | 依据 |
 |---|---|
-| v1.5.2 与 v1.5.2-rc.1 | 两版词典的完整 SHA-256 见页首，均为同一份受测译文 |
+| v1.5.2 与 v1.5.2-rc.1 | 两版词典的完整 SHA-256 见上方 v1.5.2 记录，均为同一份受测译文 |
 | D1 Alpha 6 ZIP SHA-256 | `34a4f317a047973db0d86a0c1a628fbd6eec8b953ede85aa00b3434ff3379930` |
 | 证据边界 | [Alpha 6 清单](https://github.com/Ned1uM/uoc2-zh/blob/d1-alpha6/UoC2-ZH/release/d1-alpha6/manifest.json)中的 v1.5.1 和实测标志记录构建时基线。后续适配看[联装实测记录](UoC2-ZH/reports/v1.5.2-stable-acceptance.md)及[增强包待验项](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测) |
 
@@ -71,13 +76,15 @@
 
 ## 版本规则
 
-两包配套测试，各自编号、独立安装、撤回、验收和发版。每个包转正均须明确授权。相同数字在两个包中不表示配套。
+基础包与界面增强包**独立编号、配套发布、分别验收**。两包各有一个安装目录，可单独安装和撤回。基础包只含词典，统一增强包按版本纳入 D1、D2、D3 等专项。
 
-| 发行线 | 标签和版本号 | 交付方式 |
+| 发行线 | 标签 | 编号原则 |
 |---|---|---|
-| 《统一指挥 II》简体中文精校 | 沿用 `vX.Y.Z`，候选加 `-rc.N` | 主线仅交付简中词典。修订号用于已确认的局部问题，次版本用于成组优化 |
-| 《统一指挥 II》简体中文界面增强 | 使用 `enhanced-` 前缀，如 `enhanced-v1.0.0-rc.1`、`enhanced-v1.0.0` | 每个版本只提供一个统一增强包。D1、D2、D3 为内部专项。通过验收的新增功能递增次版本，兼容性修复递增修订号，如 v1.0.1、v1.0.2 |
+| 简体中文精校 | `vX.Y.Z`，候选加 `-rc.N` | 修订号用于局部订正，次版本用于成组优化 |
+| 简体中文界面增强 | `enhanced-vX.Y.Z`，候选加 `-rc.N` | 兼容性修复递增修订号，纳入已验收的新功能递增次版本 |
 
-- 已有 `d1-alpha1` 至 `d1-alpha6` 等试验标签原样保留。D1 Alpha 7 属专项试装，使用独立标签 `enhanced-d1-alpha7`。首个统一候选和后续功能见[路线图](ROADMAP.md#增强包版本计划)。计划号不代表已有制品或发布日期。
-- 每个增强版本标明 Steam Build、适配的基础包版本和词典 SHA-256。依据[配套检查](MAINTENANCE.md#两包配套与兼容性)更新[主页兼容表](README.md#版本兼容表)。纯正文修订未触及增强项时，复核后可沿用增强包。紧急译文修复可单独交付。
-- 新版本独立建目录，保留既有压缩包、清单、候选、标签及测试证据。正式版沿用受测内容，按[发布清单](RELEASE_CHECKLIST.md)核验。重大兼容性或安装方式变化再考虑主版本升级。
+1. 每次发布都给出明确的配套组合。主页并列展示两个下载链接、各自的正式或候选状态与验收范围。一个包转正不会改变另一个包的状态。
+2. 修改部队名、兵种或配对关系，必须用新词典复验 D1。新增名称、分行、徽章和副标题均须复核。出现不匹配时先更新增强资源，再推荐新组合。
+3. 仅修改与增强无关的正文，复核后可沿用现有增强包。只更新增强资源时同样可沿用已核验的基础包。未变化的一方保留原版本号和下载文件。
+4. 同批生成的两份清单互记对方的版本、标签和 ZIP SHA-256，增强清单另记基础词典指纹、Steam Build 和适用语言。复用历史制品时，在新清单和[兼容表](README.md#版本兼容表)登记新配对，保留旧清单原有记录。
+5. 每个新版本使用独立目录和附注标签。保留历史候选、Alpha、制品、清单和证据。紧急单包修复按[兼容性检查](MAINTENANCE.md#两包配套与兼容性)单列，未验证的组合不推荐。发版前按[发布清单](RELEASE_CHECKLIST.md)分别核验。
