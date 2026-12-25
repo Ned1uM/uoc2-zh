@@ -2,7 +2,7 @@
 
 [接手](SOL_HANDOFF.md) · [复核规则](REVIEW_PLAN.md) · [v1.5.1 进度快照](PROGRESS.md) · [版本与验收](../VERSION.md) · [安装](../README.md) · [排版基准](../ROADMAP.md#界面适配与实测) · [D1 实机清单](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)
 
-本工作树维护《统一指挥 II》简体中文界面增强。[D1 Alpha 7](reports/dynamic-font-feasibility/stage2/d1-a7-report.md)配 v1.5.3-rc.1 已离线通过，待授权实测。现行双包配套计划见[阶段与交付条件](../ROADMAP.md#阶段与交付条件)，D1 的旧版检查见[研究复现](reports/dynamic-font-feasibility/stage2/README.md#复现)。以下词典工具和数据保留作 v1.5.1 复现。当前基础汉化的审校和合并在 [main 工作区](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/README.md)。
+本工作树维护《统一指挥 II》简体中文界面增强。[D1 Alpha 7](reports/dynamic-font-feasibility/stage2/d1-a7-report.md)配 v1.5.3-rc.1 已通过离线检查及部分部队标题的[联装初验](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-联装初验)。现行双包配套计划见[阶段与交付条件](../ROADMAP.md#阶段与交付条件)，D1 的旧版检查见[研究复现](reports/dynamic-font-feasibility/stage2/README.md#复现)。以下词典工具和数据保留作 v1.5.1 复现。当前基础汉化的审校和合并在 [main 工作区](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/README.md)。
 
 ## 冻结工作数据
 

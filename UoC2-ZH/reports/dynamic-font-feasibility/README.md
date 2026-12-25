@@ -1,6 +1,6 @@
 # D1 · 部队名称显示
 
-**[D1 Alpha 7](stage2/d1-a7-report.md) 与 v1.5.3-rc.1 配套。** Windows Steam Build 25892462，简体中文。按实际候选查词，5,412 个标题和 10,631 个配对完成离线验收，实机待测。[试装包](../../release/d1-alpha7/UoC2-ZH-D1-Alpha7.zip) · [面板对照](stage2/d1-a7-150.png) · [增援对照](stage2/d1-a7-reinforcement.png)
+**[D1 Alpha 7](stage2/d1-a7-report.md) 与 v1.5.3-rc.1 配套。** Windows Steam Build 25892462，简体中文。按实际候选查词，5,412 个标题和 10,631 个配对完成离线验收，部分部队标题已通过[联装初验](stage2/TESTS.md#alpha-7-联装初验)。[试装包](../../release/d1-alpha7/UoC2-ZH-D1-Alpha7.zip) · [面板对照](stage2/d1-a7-150.png) · [增援对照](stage2/d1-a7-reinforcement.png)
 
 稳定基础包 v1.5.2 的 Alpha 6 初验留作历史依据。各版 D1 互斥。D1 是统一增强包的首项，D2 和 D3 后续纳入。主线[版本兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表)与[本地化追踪](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)分别维护现行配套和游戏调用证据。
 

@@ -1,12 +1,12 @@
 # 《统一指挥 II》简体中文界面增强
 
-**D1 Alpha 7 试装包与基础候选 v1.5.3-rc.1 配套。** 适用于 Windows Steam Build 25892462 的简体中文。基础包提供词典，增强包调整部队标题的字体和位置。两包均已离线验收，实际画面和实机撤回待测。
+**D1 Alpha 7 试装包与基础候选 v1.5.3-rc.1 配套。** 适用于 Windows Steam Build 25892462 的简体中文。基础包提供词典，增强包调整部队标题的字体和位置。两包均已离线验收，部分部队标题已通过[联装初验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-联装初验)。
 
 | 版本 | 下载与验证 |
 |---|---|
 | 界面增强 D1 Alpha 7 | [试装 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-d1-alpha7/UoC2-ZH/release/d1-alpha7/UoC2-ZH-D1-Alpha7.zip) · [清单](UoC2-ZH/release/d1-alpha7/manifest.json) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md) |
 | 简体中文精校 v1.5.3-rc.1 | [候选 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3-rc.1/UoC2-ZH/release/v1.5.3-rc.1/UoC2_ZH_Proofread-v1.5.3-rc.1.zip) · [验收与改译](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3-rc.1/UoC2-ZH/reports/v1.5.3-rc.1-acceptance.md) |
-| 上一组合 | [稳定基础包 v1.5.2](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/VERSION.md)配 [D1 Alpha 6](UoC2-ZH/release/d1-alpha6/UoC2-ZH-D1-Alpha6.zip)，仅此组合有联装初验 |
+| 上一组合 | [稳定基础包 v1.5.2](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/VERSION.md)配 [D1 Alpha 6](UoC2-ZH/release/d1-alpha6/UoC2-ZH-D1-Alpha6.zip)，保留该组合的联装初验记录 |
 
 ## 当前部队标题试装包
 

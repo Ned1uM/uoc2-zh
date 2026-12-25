@@ -17,7 +17,7 @@
 
 2026-12-25 · Windows Steam Build 25892462 · 简体中文。试装标签 `enhanced-d1-alpha7`，配套 [v1.5.3-rc.1](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3-rc.1/VERSION.md)，对应词典 SHA-256 为 `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e`。
 
-[试装 ZIP](UoC2-ZH/release/d1-alpha7/UoC2-ZH-D1-Alpha7.zip) 的 SHA-256 为 `78a3d8855b3e68592f476bd6f967325bf163f3dc4d44d6092f90ac0684ace29b`。详见[制品清单](UoC2-ZH/release/d1-alpha7/manifest.json)、[离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)及[实机待验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)。候选语料共 5,412 个不同标题和 10,631 个配对，5,284 个单行和 128 个双行。辅助回归另含历史译文，数字不叠加。未安装或实测，统一增强候选尚未发版。
+[试装 ZIP](UoC2-ZH/release/d1-alpha7/UoC2-ZH-D1-Alpha7.zip) 的 SHA-256 为 `78a3d8855b3e68592f476bd6f967325bf163f3dc4d44d6092f90ac0684ace29b`。详见[制品清单](UoC2-ZH/release/d1-alpha7/manifest.json)、[离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)及[实机待验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)。候选语料共 5,412 个不同标题和 10,631 个配对，5,284 个单行和 128 个双行。辅助回归另含历史译文，数字不叠加。部分部队标题通过[联装初验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-联装初验)，统一增强候选尚未发版。
 
 ## 来源候选 v1.5.1-rc.2
 

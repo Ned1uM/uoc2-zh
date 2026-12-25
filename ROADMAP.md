@@ -57,7 +57,7 @@
 
 UI-08 随主线[长篇文本换行与排版优化](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md#长篇文本换行与排版优化)处理。先核对《冬季风暴行动》7894 电报与 7895 形势说明各自的控件和入口。150% 下简报弹窗正文名义宽 666 px，战役选关侧栏正文名义宽 414 px。战役开场弹窗移除形势说明，独立剧本分支保留该区域，实际关卡入口仍需核实。按控件整理普通正文断行，保留语义分段、列表、变量和控制符。换行替换成空格仍保留同样的分词边界，以 SDL_ttf 离线测宽，两个样本连写后在弹窗均由 6 行变 5 行，7895 在侧栏仍为 8 行。[控件与复现资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
 
-UI-02 保持关闭，UI-04 与 UI-07 保持暂缓。22 条暂译和后续考证按[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)处理。
+UI-04 与 UI-07 保持暂缓。22 条暂译和后续考证按[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)处理。
 
 ## R1 深层汉化可行性研究
 

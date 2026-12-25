@@ -15,9 +15,9 @@ python -B -X utf8 tools/project_status.py
 
 状态文件中的词典版本指向复现基线。主线已将 v1.5.2-rc.1 原样晋升 [v1.5.2 正式版](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/reports/v1.5.2-stable-acceptance.md)，保留 22 条暂译。
 
-研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 7 离线验收与复现](reports/dynamic-font-feasibility/stage2/d1-a7-report.md)和[实机清单](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)。本次试装与 v1.5.3-rc.1 配套，两包均未实测。旧 Alpha 6 与 v1.5.2 的初验不迁移。各 Alpha 互斥，仅限简中。基础译文变化后须重算完整标题、兵种及条件配对。
+研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 7 离线验收与复现](reports/dynamic-font-feasibility/stage2/d1-a7-report.md)和[实机清单](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)。本次试装与 v1.5.3-rc.1 配套，“骷髅”“帝国”和第72师第266步兵团的标题已通过[联装初验](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-联装初验)。旧 Alpha 6 与 v1.5.2 的初验不迁移。各 Alpha 互斥，仅限简中。基础译文变化后须重算完整标题、兵种及条件配对。
 
-**排版与复测**　按[统一基准](../ROADMAP.md#界面适配与实测)开启“忽略系统 UI 缩放”。等待授权后以 150% 核对基础单装、配套联装和独立撤回，增援窗口的最终图像和点击区另验。对照 13556 的 Buffs 连字、12455 与 13165 的完整姓名及旧边界样本。其他比例只做离线检查。
+**排版与复测**　按[统一基准](../ROADMAP.md#界面适配与实测)开启“忽略系统 UI 缩放”。以 150% 核对剩余样本、基础单装和独立撤回，增援窗口的最终图像和点击区另验。对照 13556 的 Buffs 连字、12455 与 13165 的完整姓名及旧边界样本。其他比例只做离线检查。
 
 方案 B 分工见[研究路线](../ROADMAP.md#方案-b-与推进顺序)。D1、D2、D3 逐项纳入同一增强包。首版 D1 完整验收并取得独立发布授权后即可转正，后续专项及 [R1](../ROADMAP.md#r1-深层汉化可行性研究)分别按规划推进。全项目阶段以[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)为准，调用证据和复查工具在主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)维护。
 
