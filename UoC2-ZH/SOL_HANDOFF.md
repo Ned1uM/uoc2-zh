@@ -13,11 +13,13 @@ python -B -X utf8 tools/project_status.py
 
 **交付终点为指定 GitHub 仓库。** 词条完成后给出提交链接，版本完成后给出对应包与验收记录链接。核实远端即停，不额外复制、解压到游戏目录、安装或启动游戏。无实测证据时标明未测，不据此转为稳定版。
 
-当前常规复核收尾已完成，16,805条英文分支均有复核记录。[v1.5.2 正式版](reports/v1.5.2-stable-acceptance.md)原样沿用 v1.5.2-rc.1。已通过用户联装实测和日志核查，保留 22 条暂译。D1 增强包仍为独立 Alpha 6。UI-01、UI-06、UI-08 留待排版排查。UI-05 的缺编标记已修订，长名归入 UI-06。UI-02 已关闭，UI-03 待新证据，UI-04、UI-07 暂缓。以[反馈台账](../FEEDBACK.md)及[路线图](../ROADMAP.md)为准，v1.6.0 尚未启动。
+当前常规复核收尾已完成，16,805条英文分支均有复核记录。[v1.5.2 正式版](reports/v1.5.2-stable-acceptance.md)原样沿用 v1.5.2-rc.1。已通过用户联装实测和日志核查，保留 22 条暂译。D1 增强包仍为独立 Alpha 6。UI-01、UI-06、UI-08 留待排版排查。UI-05 的缺编标记已修订，长名归入 UI-06。UI-02 已关闭，UI-03、UI-04、UI-07 暂缓，UI-09 计分固定英文仅登记。以[反馈台账](../FEEDBACK.md)及[路线图](../ROADMAP.md)为准，v1.6.0 尚未启动。
 
 **v1.5.2 专项复核**　按[部队名称与兵种](REVIEW_PLAN.md#部队名称与兵种)完成[专项复核](reports/v1.5.2-unit-review.md)，相对 v1.5.1 的 512 条旧项修正已纳入正式版。旧项修正不重复计算进度。历史脚本 `adjudicate.py`、`check_units.py` 会重写旧裁决，勿用来再生成现有分片。
 
-**发布后复查**　[复查记录](reports/recheck-152/README.md)与[逐项对照](reports/recheck-152/changes.csv)覆盖 118 条待合并修正。另有 [10 条补缺](reports/recheck-152/supplements.csv)，不计入旧项。按[史实纠错](REVIEW_PLAN.md#史实纠错)、[机制说明纠错](REVIEW_PLAN.md#机制说明纠错)和[选择性补缺](REVIEW_PLAN.md#选择性补缺)分别核查。运行 `python -B -X utf8 tools/check_revisions_152.py` 检查内存稿。附加 `--d1` 路径只增加字体缺字检查。`check_unit_review_152.py` 与 `build_candidate.py --verify` 继续核验旧版。[24 个名称键](reports/recheck-152/fit.md)有 16 个短名待补规则及一个全名控件待验。若将来纳入 9893、9896，构建前核对新旧目标断言。未授权新版本或实机操作。
+**发布后复查**　[复查记录](reports/recheck-152/README.md)与[逐项对照](reports/recheck-152/changes.csv)覆盖 118 条待合并修正。另有 [10 条补缺](reports/recheck-152/supplements.csv)，不计入旧项。按[史实纠错](REVIEW_PLAN.md#史实纠错)、[机制说明纠错](REVIEW_PLAN.md#机制说明纠错)和[选择性补缺](REVIEW_PLAN.md#选择性补缺)分别核查。运行 `python -B -X utf8 tools/check_revisions_152.py` 检查内存稿。附加 `--d1` 路径只增加字体缺字检查。`check_unit_review_152.py` 与 `build_candidate.py --verify` 继续核验旧版。[24 个名称键](reports/recheck-152/fit.md)有 16 个短名键对应 15 个新字串，全名 16800 的实际使用位置另查。若将来纳入 9893、9896，构建前核对新旧目标断言。未授权新版本或实机操作。
+
+**接下来**　方案 B 第一步的[汉化调用资料](reports/localization-trace/)已归入主线。先讨论[军事专名与称号](reports/recheck-152/README.md#留待讨论)，从 13556 与 13654 开始，保留未决项。待范围确定后再考虑修订版。旧项和新增键的合并路径不同，现有构建工具仍限制为相同键集，补缺必须另验。增强资源只在[研究分支](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/ROADMAP.md)开发。
 
 **排版工作范围**　遵循[统一基准](../ROADMAP.md#界面适配与实测)。开启忽略系统 UI 缩放，设计及常规实机只按 150%。其他比例保留离线检查，增援窗另验。获准改译时只对改动词条及相关显示位置做[长度检查](../MAINTENANCE.md#改译时的长度检查)。[全量文本长度排查](../ROADMAP.md#全量文本长度排查计划)及[长篇文本换行与排版优化](../ROADMAP.md#长篇文本换行与排版优化)列入 v1.6.0，尚未启动。未获开发授权前不开展全量扫描或新增检测工具。
 

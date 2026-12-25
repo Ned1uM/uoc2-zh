@@ -1,0 +1,27 @@
+﻿战役或独立剧本包,场景,玩家阵营,目标编号,模型,汉化序号,短名键,v1.5.2 短名,计分函数离线输出,原始文件（相对 _packages）,引用行,状态
+france.usc,科尔马包围圈,allies,4,unit_kill,5361,id_objective_name_brief_106_dot__PzBde,第106装甲旅,Destroy 第106装甲旅,base/data/campaigns/france.usc/scenarios/colmar_pocket/objectives.yml,23,原函数离线重放，未实机
+france.usc,龙骑兵,allies,14,unit_kill,5362,id_objective_name_brief_11_dot__PzD,第11装甲师,Destroy 第11装甲师,base/data/campaigns/france.usc/scenarios/dragoon/objectives.yml,106,原函数离线重放，未实机
+west.usc,科尔马包围圈,allies,4,unit_kill,5361,id_objective_name_brief_106_dot__PzBde,第106装甲旅,Destroy 第106装甲旅,base/data/campaigns/west.usc/scenarios/colmar_pocket/objectives.yml,23,原函数离线重放，未实机
+west.usc,龙骑兵,allies,14,unit_kill,5362,id_objective_name_brief_11_dot__PzD,第11装甲师,Destroy 第11装甲师,base/data/campaigns/west.usc/scenarios/dragoon/objectives.yml,106,原函数离线重放，未实机
+tutorial_6.usc,基础补给训练,allies,2,unit_kill,5658,id_objective_name_brief_Destroy_Unit,摧毁单位,Destroy 摧毁单位,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml,25,原函数离线重放，未实机
+blitzkrieg.usc,穿越斯堪的纳维亚山脉,axis,3,unit_kill,5365,id_objective_name_brief_148_dot__Bde,第148旅,Destroy 第148旅,dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml,40,原函数离线重放，未实机
+blitzkrieg.usc,穿越斯堪的纳维亚山脉,axis,5,unit_kill,5367,id_objective_name_brief_15_dot__Bde,第15旅,Destroy 第15旅,dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml,69,原函数离线重放，未实机
+blitzkrieg.usc,穿越斯堪的纳维亚山脉,axis,6,unit_kill,5363,id_objective_name_brief_146_dot__Bde,第146旅,Destroy 第146旅,dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml,85,原函数离线重放，未实机
+blitzkrieg.usc,穿越斯堪的纳维亚山脉,axis,7,unit_kill,5364,id_objective_name_brief_147_dot__Bde,第147旅,Destroy 第147旅,dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml,102,原函数离线重放，未实机
+ardennes.usc,葡萄牙,axis,4,unit_kill,5706,id_objective_name_brief_Eliminate_Churchill,消灭丘吉尔,Destroy 消灭丘吉尔,dlc10/data/campaigns/ardennes.usc/scenarios/portugal/objectives.yml,40,原函数离线重放，未实机
+ardennes.usc,葡萄牙,axis,9,unit_survive,6413,id_objective_name_brief_Save_Italia_exclamation_,拯救意大利！,Keep 拯救意大利！ Alive,dlc10/data/campaigns/ardennes.usc/scenarios/portugal/objectives.yml,116,原函数离线重放，未实机
+ardennes.usc,至日行动,axis,10,unit_kill,5654,id_objective_name_brief_Destroy_12_dot__GTC,消灭近卫第12坦克军,Destroy 消灭近卫第12坦克军,dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/objectives.yml,105,原函数离线重放，未实机
+stalingrad.usc,第3次哈尔科夫战役,axis,7,unit_kill,5370,id_objective_name_brief_25_dot__Tank_Corps,第25坦克军,Destroy 第25坦克军,dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_kharkov/objectives.yml,96,原函数离线重放，未实机
+stalingrad.usc,捕鲟与猎鸨,axis,3,unit_kill,5373,id_objective_name_brief_47th_Army,第47集团军,Destroy 第47集团军,dlc4/data/campaigns/stalingrad.usc/scenarios/crimea_1942/objectives.yml,40,原函数离线重放，未实机
+stalingrad.usc,雷雨行动,axis,7,unit_survive,5366,id_objective_name_brief_14th_Panzer,第14装甲师,Keep 第14装甲师 Alive,dlc4/data/campaigns/stalingrad.usc/scenarios/gewitterwolke/objectives.yml,86,原函数离线重放，未实机
+desert.usc,安巴阿拉吉,allies,6,unit_kill,5759,id_objective_name_brief_Ft_dot__Toselli_Garrison,托赛里堡驻军,Destroy 托赛里堡驻军,dlc6/data/campaigns/desert.usc/scenarios/amba_alagi/objectives.yml,89,原函数离线重放，未实机
+desert.usc,战斧行动,allies,8,unit_survive,5375,id_objective_name_brief_6_dot__RTR,第6皇家坦克团,Keep 第6皇家坦克团 Alive,dlc6/data/campaigns/desert.usc/scenarios/battleaxe/objectives.yml,107,原函数离线重放，未实机
+desert.usc,伊庇鲁斯进攻,allies,4,unit_kill,5846,id_objective_name_brief_Julia_Division,朱莉亚师,Destroy 朱莉亚师,dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/objectives.yml,59,原函数离线重放，未实机
+kursk.usc,伊久姆-米乌斯河,soviet,13,unit_kill,5643,id_objective_name_brief_Defeat_SS__Totenkopf_,击败党卫军第3“骷髅”师,Destroy 击败党卫军第3“骷髅”师,dlc8/data/campaigns/kursk.usc/scenarios/izyum_mius/objectives.yml,87,原函数离线重放，未实机
+kursk.usc,塔曼,soviet,3,unit_kill,6682,id_objective_name_brief_Wipe_Out_98_dot__ID,消灭第98步兵师,Destroy 消灭第98步兵师,dlc8/data/campaigns/kursk.usc/scenarios/taman/objectives.yml,37,原函数离线重放，未实机
+kursk.usc,塔曼,soviet,5,unit_kill,6681,id_objective_name_brief_Wipe_Out_370_dot__ID,消灭第370步兵师,Destroy 消灭第370步兵师,dlc8/data/campaigns/kursk.usc/scenarios/taman/objectives.yml,68,原函数离线重放，未实机
+zitadelle.usc,奥廖尔-布良斯克,axis,6,unit_kill,6377,id_objective_name_brief_Rout_1st_TC,击溃第1坦克军,Destroy 击溃第1坦克军,dlc8/data/campaigns/zitadelle.usc/scenarios/orel_bryansk/objectives.yml,74,原函数离线重放，未实机
+zitadelle.usc,奥廖尔-布良斯克,axis,7,unit_kill,6378,id_objective_name_brief_Rout_2nd_MC,击溃第2机械化军,Destroy 击溃第2机械化军,dlc8/data/campaigns/zitadelle.usc/scenarios/orel_bryansk/objectives.yml,91,原函数离线重放，未实机
+zitadelle.usc,堡垒行动南线,axis,7,unit_kill,5655,id_objective_name_brief_Destroy_375_dot__RD,消灭第375步兵师,Destroy 消灭第375步兵师,dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_south/objectives.yml,88,原函数离线重放，未实机
+balaton.usc,图尔达战役,axis,8,unit_kill,5626,id_objective_name_brief_Crush_group_Niculescu,击溃尼库列斯库集群,Destroy 击溃尼库列斯库集群,dlc9/data/campaigns/balaton.usc/scenarios/torda/objectives.yml,120,原函数离线重放，未实机
+berlin.usc,塔林-采西斯战役,soviet,7,unit_kill,5608,id_objective_name_brief_Clear_out_SS__Nordland_,肃清党卫军第11“北欧”志愿装甲掷弹兵师,Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师,dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/objectives.yml,82,原函数离线重放，未实机

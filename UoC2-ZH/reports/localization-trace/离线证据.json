@@ -1,0 +1,6425 @@
+{
+  "checks": [
+    {
+      "group": "资源包",
+      "case": "两层补丁",
+      "result": [
+        "base/q.yml",
+        "middle/q.patch.yml",
+        "high/q.patch.yml"
+      ]
+    },
+    {
+      "group": "资源包",
+      "case": "整份词典截断下层",
+      "result": [
+        "middle/q.yml",
+        "high/q.patch.yml"
+      ]
+    },
+    {
+      "group": "资源包",
+      "case": "同包完整文件优先",
+      "result": [
+        "high/q.yml"
+      ]
+    },
+    {
+      "group": "资源包",
+      "case": "补丁没有底本",
+      "result": null
+    },
+    {
+      "group": "资源包",
+      "case": "保留未修改字段，列表整体替换",
+      "result": {
+        "a": {
+          "y": 1,
+          "f": 8,
+          "z": 3
+        },
+        "b": [
+          4
+        ]
+      }
+    },
+    {
+      "group": "资源包",
+      "case": "映射直接改为标量触发类型错误",
+      "result": "AttributeError"
+    },
+    {
+      "group": "查词",
+      "case": "跨词典重复键保留先到者",
+      "result": "中文"
+    },
+    {
+      "group": "查词",
+      "case": "重复键记错",
+      "result": true
+    },
+    {
+      "group": "查词",
+      "case": "production=False, default_to_eng=False, id_only",
+      "result": "EN"
+    },
+    {
+      "group": "查词",
+      "case": "production=True, default_to_eng=False, id_only",
+      "result": "ERR: id_only"
+    },
+    {
+      "group": "查词",
+      "case": "production=True, default_to_eng=True, id_only",
+      "result": "EN"
+    },
+    {
+      "group": "查词",
+      "case": "production=True, default_to_eng=False, id_dev_x",
+      "result": "DEV"
+    },
+    {
+      "group": "查词",
+      "case": "production=True, default_to_eng=True, id_missing",
+      "result": "ERR: id_missing"
+    },
+    {
+      "group": "查词",
+      "case": "production=False, default_to_eng=False, id_missing",
+      "result": "ERR: id_missing"
+    },
+    {
+      "group": "查词",
+      "case": "数字字符串",
+      "result": "123"
+    },
+    {
+      "group": "查词",
+      "case": "字面值",
+      "result": "entr"
+    },
+    {
+      "group": "查词",
+      "case": "空对象",
+      "result": null
+    },
+    {
+      "group": "查词",
+      "case": "空普通词条",
+      "result": "ERR: empty id_empty"
+    },
+    {
+      "group": "查词",
+      "case": "无参普通格式串",
+      "result": "{0}/{1}"
+    },
+    {
+      "group": "查词",
+      "case": "缺位置参数",
+      "result": "ERR: id_fmt"
+    },
+    {
+      "group": "查词",
+      "case": "两个位置参数",
+      "result": "2/5"
+    },
+    {
+      "group": "查词",
+      "case": "无参复数",
+      "result": "ERR: idp_x"
+    },
+    {
+      "group": "查词",
+      "case": "整型 1",
+      "result": "默认 1"
+    },
+    {
+      "group": "查词",
+      "case": "字符串 1",
+      "result": "单数 1"
+    },
+    {
+      "group": "查词",
+      "case": "无对应命名参数",
+      "result": "KeyError"
+    },
+    {
+      "group": "查词",
+      "case": "两组等长全中文编辑器名字发生冲突",
+      "result": true
+    },
+    {
+      "group": "查词",
+      "case": "增加不同 ASCII 字母后区分",
+      "result": true
+    },
+    {
+      "group": "界面",
+      "case": "虚拟中文样式按顺序加入",
+      "result": [
+        [
+          "briefing.css",
+          "briefing_chi.css"
+        ],
+        150
+      ]
+    },
+    {
+      "group": "界面",
+      "case": "英文不使用中文覆盖",
+      "result": [
+        [
+          "briefing.css"
+        ],
+        150
+      ]
+    },
+    {
+      "group": "界面",
+      "case": "未列入缩放名单",
+      "result": [
+        [
+          "test.css"
+        ],
+        100
+      ]
+    },
+    {
+      "group": "界面",
+      "case": "简中映射走常规字形样式",
+      "result": "NotoSerifCJKsc-Bold.otf"
+    },
+    {
+      "group": "界面",
+      "case": "D1 自定义字体名",
+      "result": "UoC2D1Serif6-Bold.ttf"
+    },
+    {
+      "group": "折行",
+      "case": "空行折叠",
+      "result": [
+        "甲乙 丙丁"
+      ]
+    },
+    {
+      "group": "折行",
+      "case": "紧邻词块",
+      "result": [
+        "甲乙",
+        "丙丁"
+      ]
+    },
+    {
+      "group": "折行",
+      "case": "连续汉字",
+      "result": [
+        "甲乙丙丁"
+      ]
+    },
+    {
+      "group": "折行",
+      "case": "恰好等宽",
+      "result": [
+        "",
+        "甲乙丙丁"
+      ]
+    },
+    {
+      "group": "折行",
+      "case": "标点可置于行首",
+      "result": [
+        "甲乙丙",
+        "",
+        "，丁戊"
+      ]
+    },
+    {
+      "group": "折行",
+      "case": "不换行空格与全角空格",
+      "result": [
+        "甲 乙"
+      ]
+    },
+    {
+      "group": "折行",
+      "case": "零宽空格",
+      "result": [
+        "甲​乙"
+      ]
+    },
+    {
+      "group": "折行",
+      "case": "字面标签",
+      "result": [
+        "甲<br>乙"
+      ]
+    },
+    {
+      "group": "简报近似",
+      "case": "situation 换行与空格等价",
+      "result": true
+    },
+    {
+      "group": "简报近似",
+      "case": "situation 删除换行改变折行",
+      "result": true
+    },
+    {
+      "group": "简报近似",
+      "case": "dispatch 换行与空格等价",
+      "result": true
+    },
+    {
+      "group": "简报近似",
+      "case": "dispatch 删除换行改变折行",
+      "result": true
+    },
+    {
+      "group": "简报近似",
+      "case": "形势说明首行",
+      "result": "不太可能实现"
+    },
+    {
+      "group": "简报近似",
+      "case": "电报地名拆开",
+      "result": true
+    },
+    {
+      "group": "简报近似",
+      "case": "连写后该地名完整",
+      "result": true
+    },
+    {
+      "group": "地图",
+      "case": "只传城市",
+      "result": "城市全称"
+    },
+    {
+      "group": "地图",
+      "case": "同时传入城市与目标",
+      "result": "目标短名"
+    },
+    {
+      "group": "地图",
+      "case": "只有目标",
+      "result": "目标短名"
+    },
+    {
+      "group": "地图",
+      "case": "城市标签关闭",
+      "result": null
+    },
+    {
+      "group": "地图",
+      "case": "空标签回到地图编号",
+      "result": "99"
+    },
+    {
+      "group": "编辑器",
+      "case": "添加单位初次写入的国籍提示",
+      "result": [
+        "sc_add_unit.nationality",
+        "text",
+        "Select Nationality"
+      ]
+    },
+    {
+      "group": "教程",
+      "case": "文本项目数",
+      "result": 376
+    },
+    {
+      "group": "教程",
+      "case": "不同键数",
+      "result": 366
+    },
+    {
+      "group": "教程",
+      "case": "涵盖 v1.5.2 全部 id_t_ 顶层键",
+      "result": true
+    },
+    {
+      "group": "计分面板",
+      "case": "base/data/campaigns/france.usc/scenarios/colmar_pocket/objectives.yml #4",
+      "result": "Destroy 第106装甲旅"
+    },
+    {
+      "group": "计分面板",
+      "case": "base/data/campaigns/france.usc/scenarios/dragoon/objectives.yml #14",
+      "result": "Destroy 第11装甲师"
+    },
+    {
+      "group": "计分面板",
+      "case": "base/data/campaigns/west.usc/scenarios/colmar_pocket/objectives.yml #4",
+      "result": "Destroy 第106装甲旅"
+    },
+    {
+      "group": "计分面板",
+      "case": "base/data/campaigns/west.usc/scenarios/dragoon/objectives.yml #14",
+      "result": "Destroy 第11装甲师"
+    },
+    {
+      "group": "计分面板",
+      "case": "base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml #2",
+      "result": "Destroy 摧毁单位"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml #3",
+      "result": "Destroy 第148旅"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml #5",
+      "result": "Destroy 第15旅"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml #6",
+      "result": "Destroy 第146旅"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml #7",
+      "result": "Destroy 第147旅"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc10/data/campaigns/ardennes.usc/scenarios/portugal/objectives.yml #4",
+      "result": "Destroy 消灭丘吉尔"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc10/data/campaigns/ardennes.usc/scenarios/portugal/objectives.yml #9",
+      "result": "Keep 拯救意大利！ Alive"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/objectives.yml #10",
+      "result": "Destroy 消灭近卫第12坦克军"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_kharkov/objectives.yml #7",
+      "result": "Destroy 第25坦克军"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc4/data/campaigns/stalingrad.usc/scenarios/crimea_1942/objectives.yml #3",
+      "result": "Destroy 第47集团军"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc4/data/campaigns/stalingrad.usc/scenarios/gewitterwolke/objectives.yml #7",
+      "result": "Keep 第14装甲师 Alive"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc6/data/campaigns/desert.usc/scenarios/amba_alagi/objectives.yml #6",
+      "result": "Destroy 托赛里堡驻军"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc6/data/campaigns/desert.usc/scenarios/battleaxe/objectives.yml #8",
+      "result": "Keep 第6皇家坦克团 Alive"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/objectives.yml #4",
+      "result": "Destroy 朱莉亚师"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc8/data/campaigns/kursk.usc/scenarios/izyum_mius/objectives.yml #13",
+      "result": "Destroy 击败党卫军第3“骷髅”师"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc8/data/campaigns/kursk.usc/scenarios/taman/objectives.yml #3",
+      "result": "Destroy 消灭第98步兵师"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc8/data/campaigns/kursk.usc/scenarios/taman/objectives.yml #5",
+      "result": "Destroy 消灭第370步兵师"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc8/data/campaigns/zitadelle.usc/scenarios/orel_bryansk/objectives.yml #6",
+      "result": "Destroy 击溃第1坦克军"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc8/data/campaigns/zitadelle.usc/scenarios/orel_bryansk/objectives.yml #7",
+      "result": "Destroy 击溃第2机械化军"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_south/objectives.yml #7",
+      "result": "Destroy 消灭第375步兵师"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc9/data/campaigns/balaton.usc/scenarios/torda/objectives.yml #8",
+      "result": "Destroy 击溃尼库列斯库集群"
+    },
+    {
+      "group": "计分面板",
+      "case": "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/objectives.yml #7",
+      "result": "Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师"
+    },
+    {
+      "group": "计分面板",
+      "case": "对照组 unit_kill",
+      "result": "第106装甲旅"
+    },
+    {
+      "group": "计分面板",
+      "case": "对照组 take_hold",
+      "result": "第106装甲旅"
+    }
+  ],
+  "briefing_approximation": {
+    "situation": {
+      "lf": 6,
+      "width": 666,
+      "font": 21,
+      "lengths": [
+        441.0,
+        505.6,
+        651.0,
+        567.0,
+        504.0,
+        452.3
+      ],
+      "joined_lengths": [
+        652.6,
+        651.0,
+        651.0,
+        651.0,
+        515.3
+      ],
+      "first_end": "不太可能实现",
+      "joined_first_end": "勒附近25万",
+      "term_split": false,
+      "term_intact_after": true
+    },
+    "dispatch": {
+      "lf": 6,
+      "width": 666,
+      "font": 21,
+      "lengths": [
+        462.0,
+        525.0,
+        420.0,
+        656.4,
+        588.0,
+        431.3
+      ],
+      "joined_lengths": [
+        651.0,
+        651.0,
+        651.0,
+        651.0,
+        473.3
+      ],
+      "first_end": "量，指挥官，",
+      "joined_first_end": "已不多。你的",
+      "term_split": true,
+      "term_intact_after": true
+    }
+  },
+  "pinned_modules": {
+    "uoc2/paths": "97c5e67a935881d217b3cb2b947bb8aab7192f75512fac6e0535bb75ea7e00d4",
+    "tools/yaml_": "5e0fdd4bf329a47c8b7c83956c29a94cdaa0ba8e1a70516dd2862a8298439533",
+    "tools/localization": "765d3d78bd05daaeaa5f9010dbf616543d30990a93b03e1c58e6c304dd1a4894",
+    "engine/ui/builder": "823bed5129dd4ba3984d4d343b7f5b2a1a2257cbdb2a4ebe40e854dc2b90cca8",
+    "engine/ui/widgets/multiline": "82c89f923b720c63d5b02712d8ae17ae290740fd4ffcd1b114d799b10db6d09a",
+    "engine/gl/scratch": "21c83639619e7391b02bc7c779bc8be89cd0ce2f3ab988caea8dd1682df4db04",
+    "uoc2/common/sheets/score_sheet": "1281dc7bc157ee583de6e0ae8312c006f3e8b24c295fdfa59ca7b8e35e40e4d6",
+    "uoc2/common/scalables": "21db8e83e8e4a11de80790df84776010880209dc0a74f1a673f9a0c991535bde",
+    "uoc2/scenario_editor/ctrl": "5fcbabcb69c82e7aea3ac23054590c2625e5d2e8cc945d054fed758bb209582e",
+    "uoc2/common/tutorial": "b6135e45d2016ff6fc2269eabf741e95c5669e61c626a744281db90ad311f1be"
+  },
+  "score_labels": [
+    {
+      "file": "base/data/campaigns/france.usc/scenarios/colmar_pocket/objectives.yml",
+      "scene": "科尔马包围圈",
+      "id": 4,
+      "faction": "allies",
+      "key": "id_objective_name_brief_106_dot__PzBde",
+      "model": "unit_kill",
+      "text": "Destroy 第106装甲旅",
+      "table_rows": 4,
+      "n": 5361,
+      "line": 23
+    },
+    {
+      "file": "base/data/campaigns/france.usc/scenarios/dragoon/objectives.yml",
+      "scene": "龙骑兵",
+      "id": 14,
+      "faction": "allies",
+      "key": "id_objective_name_brief_11_dot__PzD",
+      "model": "unit_kill",
+      "text": "Destroy 第11装甲师",
+      "table_rows": 8,
+      "n": 5362,
+      "line": 106
+    },
+    {
+      "file": "base/data/campaigns/west.usc/scenarios/colmar_pocket/objectives.yml",
+      "scene": "科尔马包围圈",
+      "id": 4,
+      "faction": "allies",
+      "key": "id_objective_name_brief_106_dot__PzBde",
+      "model": "unit_kill",
+      "text": "Destroy 第106装甲旅",
+      "table_rows": 4,
+      "n": 5361,
+      "line": 23
+    },
+    {
+      "file": "base/data/campaigns/west.usc/scenarios/dragoon/objectives.yml",
+      "scene": "龙骑兵",
+      "id": 14,
+      "faction": "allies",
+      "key": "id_objective_name_brief_11_dot__PzD",
+      "model": "unit_kill",
+      "text": "Destroy 第11装甲师",
+      "table_rows": 8,
+      "n": 5362,
+      "line": 106
+    },
+    {
+      "file": "base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml",
+      "scene": "基础补给训练",
+      "id": 2,
+      "faction": "allies",
+      "key": "id_objective_name_brief_Destroy_Unit",
+      "model": "unit_kill",
+      "text": "Destroy 摧毁单位",
+      "table_rows": 4,
+      "n": 5658,
+      "line": 25
+    },
+    {
+      "file": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml",
+      "scene": "穿越斯堪的纳维亚山脉",
+      "id": 3,
+      "faction": "axis",
+      "key": "id_objective_name_brief_148_dot__Bde",
+      "model": "unit_kill",
+      "text": "Destroy 第148旅",
+      "table_rows": 7,
+      "n": 5365,
+      "line": 40
+    },
+    {
+      "file": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml",
+      "scene": "穿越斯堪的纳维亚山脉",
+      "id": 5,
+      "faction": "axis",
+      "key": "id_objective_name_brief_15_dot__Bde",
+      "model": "unit_kill",
+      "text": "Destroy 第15旅",
+      "table_rows": 7,
+      "n": 5367,
+      "line": 69
+    },
+    {
+      "file": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml",
+      "scene": "穿越斯堪的纳维亚山脉",
+      "id": 6,
+      "faction": "axis",
+      "key": "id_objective_name_brief_146_dot__Bde",
+      "model": "unit_kill",
+      "text": "Destroy 第146旅",
+      "table_rows": 7,
+      "n": 5363,
+      "line": 85
+    },
+    {
+      "file": "dlc1/data/campaigns/blitzkrieg.usc/scenarios/scandes/objectives.yml",
+      "scene": "穿越斯堪的纳维亚山脉",
+      "id": 7,
+      "faction": "axis",
+      "key": "id_objective_name_brief_147_dot__Bde",
+      "model": "unit_kill",
+      "text": "Destroy 第147旅",
+      "table_rows": 7,
+      "n": 5364,
+      "line": 102
+    },
+    {
+      "file": "dlc10/data/campaigns/ardennes.usc/scenarios/portugal/objectives.yml",
+      "scene": "葡萄牙",
+      "id": 4,
+      "faction": "axis",
+      "key": "id_objective_name_brief_Eliminate_Churchill",
+      "model": "unit_kill",
+      "text": "Destroy 消灭丘吉尔",
+      "table_rows": 8,
+      "n": 5706,
+      "line": 40
+    },
+    {
+      "file": "dlc10/data/campaigns/ardennes.usc/scenarios/portugal/objectives.yml",
+      "scene": "葡萄牙",
+      "id": 9,
+      "faction": "axis",
+      "key": "id_objective_name_brief_Save_Italia_exclamation_",
+      "model": "unit_survive",
+      "text": "Keep 拯救意大利！ Alive",
+      "table_rows": 8,
+      "n": 6413,
+      "line": 116
+    },
+    {
+      "file": "dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/objectives.yml",
+      "scene": "至日行动",
+      "id": 10,
+      "faction": "axis",
+      "key": "id_objective_name_brief_Destroy_12_dot__GTC",
+      "model": "unit_kill",
+      "text": "Destroy 消灭近卫第12坦克军",
+      "table_rows": 8,
+      "n": 5654,
+      "line": 105
+    },
+    {
+      "file": "dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_kharkov/objectives.yml",
+      "scene": "第3次哈尔科夫战役",
+      "id": 7,
+      "faction": "axis",
+      "key": "id_objective_name_brief_25_dot__Tank_Corps",
+      "model": "unit_kill",
+      "text": "Destroy 第25坦克军",
+      "table_rows": 8,
+      "n": 5370,
+      "line": 96
+    },
+    {
+      "file": "dlc4/data/campaigns/stalingrad.usc/scenarios/crimea_1942/objectives.yml",
+      "scene": "捕鲟与猎鸨",
+      "id": 3,
+      "faction": "axis",
+      "key": "id_objective_name_brief_47th_Army",
+      "model": "unit_kill",
+      "text": "Destroy 第47集团军",
+      "table_rows": 4,
+      "n": 5373,
+      "line": 40
+    },
+    {
+      "file": "dlc4/data/campaigns/stalingrad.usc/scenarios/gewitterwolke/objectives.yml",
+      "scene": "雷雨行动",
+      "id": 7,
+      "faction": "axis",
+      "key": "id_objective_name_brief_14th_Panzer",
+      "model": "unit_survive",
+      "text": "Keep 第14装甲师 Alive",
+      "table_rows": 6,
+      "n": 5366,
+      "line": 86
+    },
+    {
+      "file": "dlc6/data/campaigns/desert.usc/scenarios/amba_alagi/objectives.yml",
+      "scene": "安巴阿拉吉",
+      "id": 6,
+      "faction": "allies",
+      "key": "id_objective_name_brief_Ft_dot__Toselli_Garrison",
+      "model": "unit_kill",
+      "text": "Destroy 托赛里堡驻军",
+      "table_rows": 6,
+      "n": 5759,
+      "line": 89
+    },
+    {
+      "file": "dlc6/data/campaigns/desert.usc/scenarios/battleaxe/objectives.yml",
+      "scene": "战斧行动",
+      "id": 8,
+      "faction": "allies",
+      "key": "id_objective_name_brief_6_dot__RTR",
+      "model": "unit_survive",
+      "text": "Keep 第6皇家坦克团 Alive",
+      "table_rows": 7,
+      "n": 5375,
+      "line": 107
+    },
+    {
+      "file": "dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/objectives.yml",
+      "scene": "伊庇鲁斯进攻",
+      "id": 4,
+      "faction": "allies",
+      "key": "id_objective_name_brief_Julia_Division",
+      "model": "unit_kill",
+      "text": "Destroy 朱莉亚师",
+      "table_rows": 8,
+      "n": 5846,
+      "line": 59
+    },
+    {
+      "file": "dlc8/data/campaigns/kursk.usc/scenarios/izyum_mius/objectives.yml",
+      "scene": "伊久姆-米乌斯河",
+      "id": 13,
+      "faction": "soviet",
+      "key": "id_objective_name_brief_Defeat_SS__Totenkopf_",
+      "model": "unit_kill",
+      "text": "Destroy 击败党卫军第3“骷髅”师",
+      "table_rows": 6,
+      "n": 5643,
+      "line": 87
+    },
+    {
+      "file": "dlc8/data/campaigns/kursk.usc/scenarios/taman/objectives.yml",
+      "scene": "塔曼",
+      "id": 3,
+      "faction": "soviet",
+      "key": "id_objective_name_brief_Wipe_Out_98_dot__ID",
+      "model": "unit_kill",
+      "text": "Destroy 消灭第98步兵师",
+      "table_rows": 5,
+      "n": 6682,
+      "line": 37
+    },
+    {
+      "file": "dlc8/data/campaigns/kursk.usc/scenarios/taman/objectives.yml",
+      "scene": "塔曼",
+      "id": 5,
+      "faction": "soviet",
+      "key": "id_objective_name_brief_Wipe_Out_370_dot__ID",
+      "model": "unit_kill",
+      "text": "Destroy 消灭第370步兵师",
+      "table_rows": 5,
+      "n": 6681,
+      "line": 68
+    },
+    {
+      "file": "dlc8/data/campaigns/zitadelle.usc/scenarios/orel_bryansk/objectives.yml",
+      "scene": "奥廖尔-布良斯克",
+      "id": 6,
+      "faction": "axis",
+      "key": "id_objective_name_brief_Rout_1st_TC",
+      "model": "unit_kill",
+      "text": "Destroy 击溃第1坦克军",
+      "table_rows": 6,
+      "n": 6377,
+      "line": 74
+    },
+    {
+      "file": "dlc8/data/campaigns/zitadelle.usc/scenarios/orel_bryansk/objectives.yml",
+      "scene": "奥廖尔-布良斯克",
+      "id": 7,
+      "faction": "axis",
+      "key": "id_objective_name_brief_Rout_2nd_MC",
+      "model": "unit_kill",
+      "text": "Destroy 击溃第2机械化军",
+      "table_rows": 6,
+      "n": 6378,
+      "line": 91
+    },
+    {
+      "file": "dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_south/objectives.yml",
+      "scene": "堡垒行动南线",
+      "id": 7,
+      "faction": "axis",
+      "key": "id_objective_name_brief_Destroy_375_dot__RD",
+      "model": "unit_kill",
+      "text": "Destroy 消灭第375步兵师",
+      "table_rows": 6,
+      "n": 5655,
+      "line": 88
+    },
+    {
+      "file": "dlc9/data/campaigns/balaton.usc/scenarios/torda/objectives.yml",
+      "scene": "图尔达战役",
+      "id": 8,
+      "faction": "axis",
+      "key": "id_objective_name_brief_Crush_group_Niculescu",
+      "model": "unit_kill",
+      "text": "Destroy 击溃尼库列斯库集群",
+      "table_rows": 8,
+      "n": 5626,
+      "line": 120
+    },
+    {
+      "file": "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/objectives.yml",
+      "scene": "塔林-采西斯战役",
+      "id": 7,
+      "faction": "soviet",
+      "key": "id_objective_name_brief_Clear_out_SS__Nordland_",
+      "model": "unit_kill",
+      "text": "Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师",
+      "table_rows": 7,
+      "n": 5608,
+      "line": 82
+    }
+  ],
+  "objectives_tables": 337,
+  "tutorial_bindings": [
+    [
+      "id_t_campaign_conference_turn_1_main_1",
+      "base/config/tutorials/campaign_conference.yml",
+      3,
+      "turn_1",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_1_1",
+      "base/config/tutorials/campaign_conference.yml",
+      4,
+      "turn_1",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_1_2",
+      "base/config/tutorials/campaign_conference.yml",
+      5,
+      "turn_1",
+      "page_1",
+      "main_1_2"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_2",
+      "base/config/tutorials/campaign_conference.yml",
+      7,
+      "turn_1",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_orders_2",
+      "base/config/tutorials/campaign_conference.yml",
+      8,
+      "turn_1",
+      "page_2",
+      "orders"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_2_1",
+      "base/config/tutorials/campaign_conference.yml",
+      9,
+      "turn_1",
+      "page_2",
+      "main_2_1"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_2_2",
+      "base/config/tutorials/campaign_conference.yml",
+      10,
+      "turn_1",
+      "page_2",
+      "main_2_2"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_orders_3",
+      "base/config/tutorials/campaign_conference.yml",
+      13,
+      "turn_1",
+      "page_3",
+      "orders"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_3",
+      "base/config/tutorials/campaign_conference.yml",
+      14,
+      "turn_1",
+      "page_3",
+      "main"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_3_1",
+      "base/config/tutorials/campaign_conference.yml",
+      15,
+      "turn_1",
+      "page_3",
+      "main_3_1"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_4",
+      "base/config/tutorials/campaign_conference.yml",
+      18,
+      "turn_1",
+      "page_4",
+      "main"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_4_1",
+      "base/config/tutorials/campaign_conference.yml",
+      19,
+      "turn_1",
+      "page_4",
+      "main_4_1"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_5",
+      "base/config/tutorials/campaign_conference.yml",
+      22,
+      "turn_1",
+      "page_5",
+      "main"
+    ],
+    [
+      "id_t_campaign_conference_turn_1_main_5_1",
+      "base/config/tutorials/campaign_conference.yml",
+      23,
+      "turn_1",
+      "page_5",
+      "main_5_1"
+    ],
+    [
+      "id_t_campaign_segment_turn_1_main_1",
+      "base/config/tutorials/campaign_segment.yml",
+      3,
+      "turn_1",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_campaign_segment_turn_1_main_1_1",
+      "base/config/tutorials/campaign_segment.yml",
+      4,
+      "turn_1",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_campaign_segment_turn_1_main_1_2",
+      "base/config/tutorials/campaign_segment.yml",
+      5,
+      "turn_1",
+      "page_1",
+      "main_1_2"
+    ],
+    [
+      "id_t_campaign_segment_turn_1_main_1_3",
+      "base/config/tutorials/campaign_segment.yml",
+      6,
+      "turn_1",
+      "page_1",
+      "main_1_3"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1",
+      "base/config/tutorials/tutorial_5.yml",
+      3,
+      "turn_1",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_orders_1",
+      "base/config/tutorials/tutorial_5.yml",
+      6,
+      "turn_1",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_tips_1",
+      "base/config/tutorials/tutorial_5.yml",
+      7,
+      "turn_1",
+      "page_1",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1a",
+      "base/config/tutorials/tutorial_5.yml",
+      11,
+      "turn_1",
+      "page_1a",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_orders_1",
+      "base/config/tutorials/tutorial_5.yml",
+      14,
+      "turn_1",
+      "page_1a",
+      "orders_id_t_tutorial_5_turn_1_orders_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_tips_1a",
+      "base/config/tutorials/tutorial_5.yml",
+      15,
+      "turn_1",
+      "page_1a",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1b",
+      "base/config/tutorials/tutorial_5.yml",
+      17,
+      "turn_1",
+      "page_1b",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_orders_1",
+      "base/config/tutorials/tutorial_5.yml",
+      20,
+      "turn_1",
+      "page_1b",
+      "orders_id_t_tutorial_5_turn_1_orders_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_tips_1b",
+      "base/config/tutorials/tutorial_5.yml",
+      21,
+      "turn_1",
+      "page_1b",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1c",
+      "base/config/tutorials/tutorial_5.yml",
+      23,
+      "turn_1",
+      "page_1c",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_orders_1c",
+      "base/config/tutorials/tutorial_5.yml",
+      24,
+      "turn_1",
+      "page_1c",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1c_1",
+      "base/config/tutorials/tutorial_5.yml",
+      25,
+      "turn_1",
+      "page_1c",
+      "main_1c_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1c_2",
+      "base/config/tutorials/tutorial_5.yml",
+      26,
+      "turn_1",
+      "page_1c",
+      "main_1c_2"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_tips_1c",
+      "base/config/tutorials/tutorial_5.yml",
+      28,
+      "turn_1",
+      "page_1c",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1d",
+      "base/config/tutorials/tutorial_5.yml",
+      31,
+      "turn_1",
+      "page_1d",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1d_1",
+      "base/config/tutorials/tutorial_5.yml",
+      32,
+      "turn_1",
+      "page_1d",
+      "main_1d_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_orders_1d",
+      "base/config/tutorials/tutorial_5.yml",
+      33,
+      "turn_1",
+      "page_1d",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1d_2",
+      "base/config/tutorials/tutorial_5.yml",
+      34,
+      "turn_1",
+      "page_1d",
+      "main_1d_2"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_tips_1d",
+      "base/config/tutorials/tutorial_5.yml",
+      36,
+      "turn_1",
+      "page_1d",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1e",
+      "base/config/tutorials/tutorial_5.yml",
+      40,
+      "turn_1",
+      "page_1e",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1e_1",
+      "base/config/tutorials/tutorial_5.yml",
+      41,
+      "turn_1",
+      "page_1e",
+      "main_1e_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_orders_1e",
+      "base/config/tutorials/tutorial_5.yml",
+      42,
+      "turn_1",
+      "page_1e",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1e_2",
+      "base/config/tutorials/tutorial_5.yml",
+      43,
+      "turn_1",
+      "page_1e",
+      "main_1e_2"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1f",
+      "base/config/tutorials/tutorial_5.yml",
+      46,
+      "turn_1",
+      "page_1f",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_1f_1",
+      "base/config/tutorials/tutorial_5.yml",
+      47,
+      "turn_1",
+      "page_1f",
+      "main_1f_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_orders_1f",
+      "base/config/tutorials/tutorial_5.yml",
+      48,
+      "turn_1",
+      "page_1f",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_tips_1f",
+      "base/config/tutorials/tutorial_5.yml",
+      50,
+      "turn_1",
+      "page_1f",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_2",
+      "base/config/tutorials/tutorial_5.yml",
+      55,
+      "turn_1",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_2_2",
+      "base/config/tutorials/tutorial_5.yml",
+      56,
+      "turn_1",
+      "page_2",
+      "main_2_2"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_orders_2",
+      "base/config/tutorials/tutorial_5.yml",
+      57,
+      "turn_1",
+      "page_2",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_tips_2",
+      "base/config/tutorials/tutorial_5.yml",
+      59,
+      "turn_1",
+      "page_2",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_8",
+      "base/config/tutorials/tutorial_5.yml",
+      66,
+      "turn_1",
+      "page_8",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_main_8_1",
+      "base/config/tutorials/tutorial_5.yml",
+      67,
+      "turn_1",
+      "page_8",
+      "main_8_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_orders_8",
+      "base/config/tutorials/tutorial_5.yml",
+      68,
+      "turn_1",
+      "page_8",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_1_tips_8",
+      "base/config/tutorials/tutorial_5.yml",
+      70,
+      "turn_1",
+      "page_8",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_1",
+      "base/config/tutorials/tutorial_5.yml",
+      74,
+      "turn_2",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_1_2",
+      "base/config/tutorials/tutorial_5.yml",
+      75,
+      "turn_2",
+      "page_1",
+      "main_1_2"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_1_3",
+      "base/config/tutorials/tutorial_5.yml",
+      76,
+      "turn_2",
+      "page_1",
+      "main_1_3"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_1_1",
+      "base/config/tutorials/tutorial_5.yml",
+      78,
+      "turn_2",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_tips_1",
+      "base/config/tutorials/tutorial_5.yml",
+      80,
+      "turn_2",
+      "page_1",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_orders_1a",
+      "base/config/tutorials/tutorial_5.yml",
+      85,
+      "turn_2",
+      "page_1a",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_1a",
+      "base/config/tutorials/tutorial_5.yml",
+      86,
+      "turn_2",
+      "page_1a",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_1a_1",
+      "base/config/tutorials/tutorial_5.yml",
+      87,
+      "turn_2",
+      "page_1a",
+      "main_1a_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_orders_1a_1",
+      "base/config/tutorials/tutorial_5.yml",
+      88,
+      "turn_2",
+      "page_1a",
+      "orders_1a_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_tips_1a",
+      "base/config/tutorials/tutorial_5.yml",
+      90,
+      "turn_2",
+      "page_1a",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_2",
+      "base/config/tutorials/tutorial_5.yml",
+      95,
+      "turn_2",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_2_1",
+      "base/config/tutorials/tutorial_5.yml",
+      96,
+      "turn_2",
+      "page_2",
+      "main_2_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_orders_2",
+      "base/config/tutorials/tutorial_5.yml",
+      97,
+      "turn_2",
+      "page_2",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_2_2",
+      "base/config/tutorials/tutorial_5.yml",
+      98,
+      "turn_2",
+      "page_2",
+      "main_2_2"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_tips_2",
+      "base/config/tutorials/tutorial_5.yml",
+      100,
+      "turn_2",
+      "page_2",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_3",
+      "base/config/tutorials/tutorial_5.yml",
+      103,
+      "turn_2",
+      "page_3",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_3_1",
+      "base/config/tutorials/tutorial_5.yml",
+      104,
+      "turn_2",
+      "page_3",
+      "main_3_1"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_orders_3",
+      "base/config/tutorials/tutorial_5.yml",
+      105,
+      "turn_2",
+      "page_3",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_3_2",
+      "base/config/tutorials/tutorial_5.yml",
+      106,
+      "turn_2",
+      "page_3",
+      "main_3_2"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_orders_4",
+      "base/config/tutorials/tutorial_5.yml",
+      108,
+      "turn_2",
+      "page_4",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_main_4",
+      "base/config/tutorials/tutorial_5.yml",
+      109,
+      "turn_2",
+      "page_4",
+      "main_4"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_tips_4",
+      "base/config/tutorials/tutorial_5.yml",
+      111,
+      "turn_2",
+      "page_4",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_5_turn_3_main_1",
+      "base/config/tutorials/tutorial_5.yml",
+      115,
+      "turn_3",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_3_orders_1",
+      "base/config/tutorials/tutorial_5.yml",
+      116,
+      "turn_3",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_tips_4",
+      "base/config/tutorials/tutorial_5.yml",
+      118,
+      "turn_3",
+      "page_1",
+      "tips_id_t_tutorial_5_turn_2_tips_4"
+    ],
+    [
+      "id_t_tutorial_5_turn_3_main_1",
+      "base/config/tutorials/tutorial_5.yml",
+      122,
+      "turn_3",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_3_orders_1",
+      "base/config/tutorials/tutorial_5.yml",
+      123,
+      "turn_3",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_tips_4",
+      "base/config/tutorials/tutorial_5.yml",
+      125,
+      "turn_3",
+      "page_1",
+      "tips_id_t_tutorial_5_turn_2_tips_4"
+    ],
+    [
+      "id_t_tutorial_5_turn_3_main_1",
+      "base/config/tutorials/tutorial_5.yml",
+      129,
+      "turn_3",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_5_turn_3_orders_1",
+      "base/config/tutorials/tutorial_5.yml",
+      130,
+      "turn_3",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_5_turn_2_tips_4",
+      "base/config/tutorials/tutorial_5.yml",
+      132,
+      "turn_3",
+      "page_1",
+      "tips_id_t_tutorial_5_turn_2_tips_4"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_1",
+      "base/config/tutorials/tutorial_6.yml",
+      3,
+      "turn_1",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_1_1",
+      "base/config/tutorials/tutorial_6.yml",
+      4,
+      "turn_1",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_1_2",
+      "base/config/tutorials/tutorial_6.yml",
+      5,
+      "turn_1",
+      "page_1",
+      "main_1_2"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_orders_1",
+      "base/config/tutorials/tutorial_6.yml",
+      7,
+      "turn_1",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_2",
+      "base/config/tutorials/tutorial_6.yml",
+      11,
+      "turn_1",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_orders_2",
+      "base/config/tutorials/tutorial_6.yml",
+      12,
+      "turn_1",
+      "page_2",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_2b",
+      "base/config/tutorials/tutorial_6.yml",
+      13,
+      "turn_1",
+      "page_2",
+      "main_2b"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_tips_2",
+      "base/config/tutorials/tutorial_6.yml",
+      15,
+      "turn_1",
+      "page_2",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_3",
+      "base/config/tutorials/tutorial_6.yml",
+      19,
+      "turn_1",
+      "page_3",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_3_1",
+      "base/config/tutorials/tutorial_6.yml",
+      21,
+      "turn_1",
+      "page_3",
+      "main_3_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_3_2",
+      "base/config/tutorials/tutorial_6.yml",
+      23,
+      "turn_1",
+      "page_3",
+      "main_3_2"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_6",
+      "base/config/tutorials/tutorial_6.yml",
+      28,
+      "turn_1",
+      "page_6",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_orders_6",
+      "base/config/tutorials/tutorial_6.yml",
+      29,
+      "turn_1",
+      "page_6",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_6_1",
+      "base/config/tutorials/tutorial_6.yml",
+      31,
+      "turn_1",
+      "page_6",
+      "main_6_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_tips_6",
+      "base/config/tutorials/tutorial_6.yml",
+      33,
+      "turn_1",
+      "page_6",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_orders_7",
+      "base/config/tutorials/tutorial_6.yml",
+      37,
+      "turn_1",
+      "page_7",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_7",
+      "base/config/tutorials/tutorial_6.yml",
+      38,
+      "turn_1",
+      "page_7",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_7_1",
+      "base/config/tutorials/tutorial_6.yml",
+      40,
+      "turn_1",
+      "page_7",
+      "main_7_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_orders_7_1",
+      "base/config/tutorials/tutorial_6.yml",
+      42,
+      "turn_1",
+      "page_7",
+      "orders_7_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_10",
+      "base/config/tutorials/tutorial_6.yml",
+      47,
+      "turn_1",
+      "page_10",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_10_1",
+      "base/config/tutorials/tutorial_6.yml",
+      48,
+      "turn_1",
+      "page_10",
+      "main_10_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_10_2",
+      "base/config/tutorials/tutorial_6.yml",
+      50,
+      "turn_1",
+      "page_10",
+      "main_10_2"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_11",
+      "base/config/tutorials/tutorial_6.yml",
+      52,
+      "turn_1",
+      "page_11",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_orders_11",
+      "base/config/tutorials/tutorial_6.yml",
+      53,
+      "turn_1",
+      "page_11",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_11_1",
+      "base/config/tutorials/tutorial_6.yml",
+      54,
+      "turn_1",
+      "page_11",
+      "main_11_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_main_11_2",
+      "base/config/tutorials/tutorial_6.yml",
+      55,
+      "turn_1",
+      "page_11",
+      "main_11_2"
+    ],
+    [
+      "id_t_tutorial_6_turn_1_tips_11",
+      "base/config/tutorials/tutorial_6.yml",
+      57,
+      "turn_1",
+      "page_11",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_1",
+      "base/config/tutorials/tutorial_6.yml",
+      62,
+      "turn_2",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_1_1",
+      "base/config/tutorials/tutorial_6.yml",
+      64,
+      "turn_2",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_1_2",
+      "base/config/tutorials/tutorial_6.yml",
+      65,
+      "turn_2",
+      "page_1",
+      "main_1_2"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_1_3",
+      "base/config/tutorials/tutorial_6.yml",
+      66,
+      "turn_2",
+      "page_1",
+      "main_1_3"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_orders_2",
+      "base/config/tutorials/tutorial_6.yml",
+      70,
+      "turn_2",
+      "page_2",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_2",
+      "base/config/tutorials/tutorial_6.yml",
+      71,
+      "turn_2",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_2_1",
+      "base/config/tutorials/tutorial_6.yml",
+      73,
+      "turn_2",
+      "page_2",
+      "main_2_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_2_2",
+      "base/config/tutorials/tutorial_6.yml",
+      74,
+      "turn_2",
+      "page_2",
+      "main_2_2"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_3",
+      "base/config/tutorials/tutorial_6.yml",
+      77,
+      "turn_2",
+      "page_3",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_orders_3",
+      "base/config/tutorials/tutorial_6.yml",
+      78,
+      "turn_2",
+      "page_3",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_3_1",
+      "base/config/tutorials/tutorial_6.yml",
+      79,
+      "turn_2",
+      "page_3",
+      "main_3_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_3_2",
+      "base/config/tutorials/tutorial_6.yml",
+      81,
+      "turn_2",
+      "page_3",
+      "main_3_2"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_4",
+      "base/config/tutorials/tutorial_6.yml",
+      85,
+      "turn_2",
+      "page_4",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_orders_4",
+      "base/config/tutorials/tutorial_6.yml",
+      86,
+      "turn_2",
+      "page_4",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_4_1",
+      "base/config/tutorials/tutorial_6.yml",
+      87,
+      "turn_2",
+      "page_4",
+      "main_4_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_orders_4_1",
+      "base/config/tutorials/tutorial_6.yml",
+      89,
+      "turn_2",
+      "page_4",
+      "orders_4_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_5",
+      "base/config/tutorials/tutorial_6.yml",
+      93,
+      "turn_2",
+      "page_5",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_orders_5",
+      "base/config/tutorials/tutorial_6.yml",
+      94,
+      "turn_2",
+      "page_5",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_5_1",
+      "base/config/tutorials/tutorial_6.yml",
+      95,
+      "turn_2",
+      "page_5",
+      "main_5_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_main_5_2",
+      "base/config/tutorials/tutorial_6.yml",
+      96,
+      "turn_2",
+      "page_5",
+      "main_5_2"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_tips_5",
+      "base/config/tutorials/tutorial_6.yml",
+      98,
+      "turn_2",
+      "page_5",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_6_turn_3_orders_1",
+      "base/config/tutorials/tutorial_6.yml",
+      104,
+      "turn_3",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_6_turn_3_main_1",
+      "base/config/tutorials/tutorial_6.yml",
+      105,
+      "turn_3",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_3_main_1_1",
+      "base/config/tutorials/tutorial_6.yml",
+      106,
+      "turn_3",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_3_tips_1",
+      "base/config/tutorials/tutorial_6.yml",
+      108,
+      "turn_3",
+      "page_1",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_6_turn_4_main_1",
+      "base/config/tutorials/tutorial_6.yml",
+      113,
+      "turn_4",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_4_main_1_1",
+      "base/config/tutorials/tutorial_6.yml",
+      114,
+      "turn_4",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_2_tips_5",
+      "base/config/tutorials/tutorial_6.yml",
+      116,
+      "turn_4",
+      "page_1",
+      "orders_id_t_tutorial_6_turn_2_tips_5"
+    ],
+    [
+      "id_t_tutorial_6_turn_4_tips_1",
+      "base/config/tutorials/tutorial_6.yml",
+      117,
+      "turn_4",
+      "page_1",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_6_turn_5_main_1",
+      "base/config/tutorials/tutorial_6.yml",
+      121,
+      "turn_5",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_6_turn_5_main_1_1",
+      "base/config/tutorials/tutorial_6.yml",
+      122,
+      "turn_5",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_6_turn_5_main_1_2",
+      "base/config/tutorials/tutorial_6.yml",
+      123,
+      "turn_5",
+      "page_1",
+      "main_1_2"
+    ],
+    [
+      "id_t_tutorial_6_turn_5_orders_1",
+      "base/config/tutorials/tutorial_6.yml",
+      125,
+      "turn_5",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_1",
+      "base/config/tutorials/tutorial_7.yml",
+      3,
+      "turn_1",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_orders_1",
+      "base/config/tutorials/tutorial_7.yml",
+      4,
+      "turn_1",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_1_1",
+      "base/config/tutorials/tutorial_7.yml",
+      5,
+      "turn_1",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_tips_1",
+      "base/config/tutorials/tutorial_7.yml",
+      8,
+      "turn_1",
+      "page_1",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_2",
+      "base/config/tutorials/tutorial_7.yml",
+      13,
+      "turn_1",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_2_1",
+      "base/config/tutorials/tutorial_7.yml",
+      15,
+      "turn_1",
+      "page_2",
+      "main_2_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_tips_2",
+      "base/config/tutorials/tutorial_7.yml",
+      17,
+      "turn_1",
+      "page_2",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_4",
+      "base/config/tutorials/tutorial_7.yml",
+      22,
+      "turn_1",
+      "page_4",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_orders_4",
+      "base/config/tutorials/tutorial_7.yml",
+      23,
+      "turn_1",
+      "page_4",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_4_1",
+      "base/config/tutorials/tutorial_7.yml",
+      24,
+      "turn_1",
+      "page_4",
+      "main_4_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_4_2",
+      "base/config/tutorials/tutorial_7.yml",
+      25,
+      "turn_1",
+      "page_4",
+      "main_4_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_tips_4",
+      "base/config/tutorials/tutorial_7.yml",
+      27,
+      "turn_1",
+      "page_4",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_6",
+      "base/config/tutorials/tutorial_7.yml",
+      31,
+      "turn_1",
+      "page_6",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_6_1",
+      "base/config/tutorials/tutorial_7.yml",
+      32,
+      "turn_1",
+      "page_6",
+      "main_6_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_6_2",
+      "base/config/tutorials/tutorial_7.yml",
+      34,
+      "turn_1",
+      "page_6",
+      "main_6_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_7",
+      "base/config/tutorials/tutorial_7.yml",
+      39,
+      "turn_1",
+      "page_7",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_7_1",
+      "base/config/tutorials/tutorial_7.yml",
+      40,
+      "turn_1",
+      "page_7",
+      "main_7_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_orders_7",
+      "base/config/tutorials/tutorial_7.yml",
+      41,
+      "turn_1",
+      "page_7",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_7_2",
+      "base/config/tutorials/tutorial_7.yml",
+      42,
+      "turn_1",
+      "page_7",
+      "main_7_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_tips_7",
+      "base/config/tutorials/tutorial_7.yml",
+      44,
+      "turn_1",
+      "page_7",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_8",
+      "base/config/tutorials/tutorial_7.yml",
+      49,
+      "turn_1",
+      "page_8",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_8_1",
+      "base/config/tutorials/tutorial_7.yml",
+      50,
+      "turn_1",
+      "page_8",
+      "main_8_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_orders_8",
+      "base/config/tutorials/tutorial_7.yml",
+      51,
+      "turn_1",
+      "page_8",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_8_2",
+      "base/config/tutorials/tutorial_7.yml",
+      52,
+      "turn_1",
+      "page_8",
+      "main_8_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_tips_8",
+      "base/config/tutorials/tutorial_7.yml",
+      54,
+      "turn_1",
+      "page_8",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_9",
+      "base/config/tutorials/tutorial_7.yml",
+      58,
+      "turn_1",
+      "page_9",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_9_1",
+      "base/config/tutorials/tutorial_7.yml",
+      60,
+      "turn_1",
+      "page_9",
+      "main_9_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_9_2",
+      "base/config/tutorials/tutorial_7.yml",
+      61,
+      "turn_1",
+      "page_9",
+      "main_9_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_orders_9",
+      "base/config/tutorials/tutorial_7.yml",
+      63,
+      "turn_1",
+      "page_9",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_10",
+      "base/config/tutorials/tutorial_7.yml",
+      67,
+      "turn_1",
+      "page_10",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_orders_10",
+      "base/config/tutorials/tutorial_7.yml",
+      68,
+      "turn_1",
+      "page_10",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_10_1",
+      "base/config/tutorials/tutorial_7.yml",
+      69,
+      "turn_1",
+      "page_10",
+      "main_10_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_10_2",
+      "base/config/tutorials/tutorial_7.yml",
+      71,
+      "turn_1",
+      "page_10",
+      "main_10_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_12",
+      "base/config/tutorials/tutorial_7.yml",
+      73,
+      "turn_1",
+      "page_12",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_12_1",
+      "base/config/tutorials/tutorial_7.yml",
+      74,
+      "turn_1",
+      "page_12",
+      "main_12_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_orders_12",
+      "base/config/tutorials/tutorial_7.yml",
+      75,
+      "turn_1",
+      "page_12",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_main_12_2",
+      "base/config/tutorials/tutorial_7.yml",
+      76,
+      "turn_1",
+      "page_12",
+      "main_12_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_1_tips_12",
+      "base/config/tutorials/tutorial_7.yml",
+      78,
+      "turn_1",
+      "page_12",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_1",
+      "base/config/tutorials/tutorial_7.yml",
+      82,
+      "turn_2",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_1_1",
+      "base/config/tutorials/tutorial_7.yml",
+      83,
+      "turn_2",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_1_2",
+      "base/config/tutorials/tutorial_7.yml",
+      84,
+      "turn_2",
+      "page_1",
+      "main_1_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_orders_1",
+      "base/config/tutorials/tutorial_7.yml",
+      85,
+      "turn_2",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_orders_2",
+      "base/config/tutorials/tutorial_7.yml",
+      88,
+      "turn_2",
+      "page_2",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_2",
+      "base/config/tutorials/tutorial_7.yml",
+      89,
+      "turn_2",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_2_1",
+      "base/config/tutorials/tutorial_7.yml",
+      90,
+      "turn_2",
+      "page_2",
+      "main_2_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_2_2",
+      "base/config/tutorials/tutorial_7.yml",
+      91,
+      "turn_2",
+      "page_2",
+      "main_2_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_tips_2",
+      "base/config/tutorials/tutorial_7.yml",
+      93,
+      "turn_2",
+      "page_2",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_3",
+      "base/config/tutorials/tutorial_7.yml",
+      97,
+      "turn_2",
+      "page_3",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_3_1",
+      "base/config/tutorials/tutorial_7.yml",
+      98,
+      "turn_2",
+      "page_3",
+      "main_3_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_3_2",
+      "base/config/tutorials/tutorial_7.yml",
+      99,
+      "turn_2",
+      "page_3",
+      "main_3_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_3_3",
+      "base/config/tutorials/tutorial_7.yml",
+      100,
+      "turn_2",
+      "page_3",
+      "main_3_3"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_orders_3",
+      "base/config/tutorials/tutorial_7.yml",
+      101,
+      "turn_2",
+      "page_3",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_5",
+      "base/config/tutorials/tutorial_7.yml",
+      107,
+      "turn_2",
+      "page_5",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_5_1",
+      "base/config/tutorials/tutorial_7.yml",
+      108,
+      "turn_2",
+      "page_5",
+      "main_5_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_orders_5",
+      "base/config/tutorials/tutorial_7.yml",
+      109,
+      "turn_2",
+      "page_5",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_5_2",
+      "base/config/tutorials/tutorial_7.yml",
+      110,
+      "turn_2",
+      "page_5",
+      "main_5_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_tips_5",
+      "base/config/tutorials/tutorial_7.yml",
+      112,
+      "turn_2",
+      "page_5",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_6",
+      "base/config/tutorials/tutorial_7.yml",
+      117,
+      "turn_2",
+      "page_6",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_6_1",
+      "base/config/tutorials/tutorial_7.yml",
+      118,
+      "turn_2",
+      "page_6",
+      "main_6_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_orders_6",
+      "base/config/tutorials/tutorial_7.yml",
+      119,
+      "turn_2",
+      "page_6",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_7",
+      "base/config/tutorials/tutorial_7.yml",
+      123,
+      "turn_2",
+      "page_7",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_orders_7",
+      "base/config/tutorials/tutorial_7.yml",
+      124,
+      "turn_2",
+      "page_7",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_7_1",
+      "base/config/tutorials/tutorial_7.yml",
+      125,
+      "turn_2",
+      "page_7",
+      "main_7_1"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_7_2",
+      "base/config/tutorials/tutorial_7.yml",
+      126,
+      "turn_2",
+      "page_7",
+      "main_7_2"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_tips_7",
+      "base/config/tutorials/tutorial_7.yml",
+      128,
+      "turn_2",
+      "page_7",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_8",
+      "base/config/tutorials/tutorial_7.yml",
+      132,
+      "turn_2",
+      "page_8",
+      "main"
+    ],
+    [
+      "id_t_tutorial_7_turn_2_main_8_1",
+      "base/config/tutorials/tutorial_7.yml",
+      133,
+      "turn_2",
+      "page_8",
+      "main_8_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_1",
+      "base/config/tutorials/tutorial_8.yml",
+      3,
+      "turn_1",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_1_1",
+      "base/config/tutorials/tutorial_8.yml",
+      4,
+      "turn_1",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_1_2",
+      "base/config/tutorials/tutorial_8.yml",
+      6,
+      "turn_1",
+      "page_1",
+      "main_1_2"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_tips_1",
+      "base/config/tutorials/tutorial_8.yml",
+      8,
+      "turn_1",
+      "page_1",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_2",
+      "base/config/tutorials/tutorial_8.yml",
+      11,
+      "turn_1",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_2",
+      "base/config/tutorials/tutorial_8.yml",
+      12,
+      "turn_1",
+      "page_2",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_2_2",
+      "base/config/tutorials/tutorial_8.yml",
+      13,
+      "turn_1",
+      "page_2",
+      "main_2_2"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_2_1",
+      "base/config/tutorials/tutorial_8.yml",
+      14,
+      "turn_1",
+      "page_2",
+      "main_2_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_tips_2",
+      "base/config/tutorials/tutorial_8.yml",
+      16,
+      "turn_1",
+      "page_2",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_3",
+      "base/config/tutorials/tutorial_8.yml",
+      19,
+      "turn_1",
+      "page_3",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_3",
+      "base/config/tutorials/tutorial_8.yml",
+      20,
+      "turn_1",
+      "page_3",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_tips_3",
+      "base/config/tutorials/tutorial_8.yml",
+      22,
+      "turn_1",
+      "page_3",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_4",
+      "base/config/tutorials/tutorial_8.yml",
+      27,
+      "turn_1",
+      "page_4",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_4",
+      "base/config/tutorials/tutorial_8.yml",
+      28,
+      "turn_1",
+      "page_4",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_tips_4",
+      "base/config/tutorials/tutorial_8.yml",
+      30,
+      "turn_1",
+      "page_4",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_5",
+      "base/config/tutorials/tutorial_8.yml",
+      35,
+      "turn_1",
+      "page_5",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_5_1",
+      "base/config/tutorials/tutorial_8.yml",
+      37,
+      "turn_1",
+      "page_5",
+      "main_5_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_5",
+      "base/config/tutorials/tutorial_8.yml",
+      38,
+      "turn_1",
+      "page_5",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_7",
+      "base/config/tutorials/tutorial_8.yml",
+      42,
+      "turn_1",
+      "page_7",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_7_1",
+      "base/config/tutorials/tutorial_8.yml",
+      43,
+      "turn_1",
+      "page_7",
+      "main_7_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_7",
+      "base/config/tutorials/tutorial_8.yml",
+      45,
+      "turn_1",
+      "page_7",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_7_2",
+      "base/config/tutorials/tutorial_8.yml",
+      46,
+      "turn_1",
+      "page_7",
+      "main_7_2"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_9",
+      "base/config/tutorials/tutorial_8.yml",
+      50,
+      "turn_1",
+      "page_9",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_9",
+      "base/config/tutorials/tutorial_8.yml",
+      51,
+      "turn_1",
+      "page_9",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_9_1",
+      "base/config/tutorials/tutorial_8.yml",
+      52,
+      "turn_1",
+      "page_9",
+      "main_9_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_tips_9",
+      "base/config/tutorials/tutorial_8.yml",
+      54,
+      "turn_1",
+      "page_9",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_10",
+      "base/config/tutorials/tutorial_8.yml",
+      57,
+      "turn_1",
+      "page_10",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_10",
+      "base/config/tutorials/tutorial_8.yml",
+      58,
+      "turn_1",
+      "page_10",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_10_1",
+      "base/config/tutorials/tutorial_8.yml",
+      59,
+      "turn_1",
+      "page_10",
+      "main_10_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_tips_10",
+      "base/config/tutorials/tutorial_8.yml",
+      61,
+      "turn_1",
+      "page_10",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_11",
+      "base/config/tutorials/tutorial_8.yml",
+      64,
+      "turn_1",
+      "page_11",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_11",
+      "base/config/tutorials/tutorial_8.yml",
+      66,
+      "turn_1",
+      "page_11",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_11_1",
+      "base/config/tutorials/tutorial_8.yml",
+      67,
+      "turn_1",
+      "page_11",
+      "main_11_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_11_2",
+      "base/config/tutorials/tutorial_8.yml",
+      68,
+      "turn_1",
+      "page_11",
+      "main_11_2"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_12",
+      "base/config/tutorials/tutorial_8.yml",
+      72,
+      "turn_1",
+      "page_12",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_12_1",
+      "base/config/tutorials/tutorial_8.yml",
+      74,
+      "turn_1",
+      "page_12",
+      "main_12_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_12_2",
+      "base/config/tutorials/tutorial_8.yml",
+      75,
+      "turn_1",
+      "page_12",
+      "main_12_2"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_12",
+      "base/config/tutorials/tutorial_8.yml",
+      77,
+      "turn_1",
+      "page_12",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_13",
+      "base/config/tutorials/tutorial_8.yml",
+      81,
+      "turn_1",
+      "page_13",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_13_1",
+      "base/config/tutorials/tutorial_8.yml",
+      82,
+      "turn_1",
+      "page_13",
+      "main_13_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_13_2",
+      "base/config/tutorials/tutorial_8.yml",
+      84,
+      "turn_1",
+      "page_13",
+      "main_13_2"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_13",
+      "base/config/tutorials/tutorial_8.yml",
+      86,
+      "turn_1",
+      "page_13",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_14",
+      "base/config/tutorials/tutorial_8.yml",
+      89,
+      "turn_1",
+      "page_14",
+      "main"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_14",
+      "base/config/tutorials/tutorial_8.yml",
+      90,
+      "turn_1",
+      "page_14",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_14b",
+      "base/config/tutorials/tutorial_8.yml",
+      91,
+      "turn_1",
+      "page_14",
+      "main_14b"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_tips_14",
+      "base/config/tutorials/tutorial_8.yml",
+      94,
+      "turn_1",
+      "page_14",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_15",
+      "base/config/tutorials/tutorial_8.yml",
+      98,
+      "turn_1",
+      "page_15",
+      "main_15"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_orders_15",
+      "base/config/tutorials/tutorial_8.yml",
+      99,
+      "turn_1",
+      "page_15",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_main_15_1",
+      "base/config/tutorials/tutorial_8.yml",
+      100,
+      "turn_1",
+      "page_15",
+      "main_15_1"
+    ],
+    [
+      "id_t_tutorial_8_turn_1_tips_15",
+      "base/config/tutorials/tutorial_8.yml",
+      102,
+      "turn_1",
+      "page_15",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_1",
+      "base/config/tutorials/tutorial_91.yml",
+      3,
+      "turn_1",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_1_1",
+      "base/config/tutorials/tutorial_91.yml",
+      5,
+      "turn_1",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_1",
+      "base/config/tutorials/tutorial_91.yml",
+      6,
+      "turn_1",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_2",
+      "base/config/tutorials/tutorial_91.yml",
+      9,
+      "turn_1",
+      "page_2",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_2",
+      "base/config/tutorials/tutorial_91.yml",
+      10,
+      "turn_1",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_2_1",
+      "base/config/tutorials/tutorial_91.yml",
+      11,
+      "turn_1",
+      "page_2",
+      "main_2_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_2b",
+      "base/config/tutorials/tutorial_91.yml",
+      13,
+      "turn_1",
+      "page_2",
+      "orders_2b"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_3",
+      "base/config/tutorials/tutorial_91.yml",
+      18,
+      "turn_1",
+      "page_3",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_3_1",
+      "base/config/tutorials/tutorial_91.yml",
+      19,
+      "turn_1",
+      "page_3",
+      "main_3_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_3_2",
+      "base/config/tutorials/tutorial_91.yml",
+      21,
+      "turn_1",
+      "page_3",
+      "main_3_2"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_tips_3",
+      "base/config/tutorials/tutorial_91.yml",
+      23,
+      "turn_1",
+      "page_3",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_8",
+      "base/config/tutorials/tutorial_91.yml",
+      27,
+      "turn_1",
+      "page_8",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_8",
+      "base/config/tutorials/tutorial_91.yml",
+      28,
+      "turn_1",
+      "page_8",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_8_1",
+      "base/config/tutorials/tutorial_91.yml",
+      29,
+      "turn_1",
+      "page_8",
+      "main_8_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_tips_8",
+      "base/config/tutorials/tutorial_91.yml",
+      31,
+      "turn_1",
+      "page_8",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_9",
+      "base/config/tutorials/tutorial_91.yml",
+      35,
+      "turn_1",
+      "page_9",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_9",
+      "base/config/tutorials/tutorial_91.yml",
+      36,
+      "turn_1",
+      "page_9",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_9_1",
+      "base/config/tutorials/tutorial_91.yml",
+      37,
+      "turn_1",
+      "page_9",
+      "main_9_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_9_2",
+      "base/config/tutorials/tutorial_91.yml",
+      38,
+      "turn_1",
+      "page_9",
+      "main_9_2"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_9_3",
+      "base/config/tutorials/tutorial_91.yml",
+      39,
+      "turn_1",
+      "page_9",
+      "main_9_3"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_12",
+      "base/config/tutorials/tutorial_91.yml",
+      43,
+      "turn_1",
+      "page_12",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_12",
+      "base/config/tutorials/tutorial_91.yml",
+      44,
+      "turn_1",
+      "page_12",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_12_1",
+      "base/config/tutorials/tutorial_91.yml",
+      45,
+      "turn_1",
+      "page_12",
+      "main_12_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_12_2",
+      "base/config/tutorials/tutorial_91.yml",
+      46,
+      "turn_1",
+      "page_12",
+      "main_12_2"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_tips_12",
+      "base/config/tutorials/tutorial_91.yml",
+      48,
+      "turn_1",
+      "page_12",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_14",
+      "base/config/tutorials/tutorial_91.yml",
+      51,
+      "turn_1",
+      "page_14",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_14",
+      "base/config/tutorials/tutorial_91.yml",
+      52,
+      "turn_1",
+      "page_14",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_14_1",
+      "base/config/tutorials/tutorial_91.yml",
+      53,
+      "turn_1",
+      "page_14",
+      "main_14_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_tips_14",
+      "base/config/tutorials/tutorial_91.yml",
+      55,
+      "turn_1",
+      "page_14",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_16",
+      "base/config/tutorials/tutorial_91.yml",
+      59,
+      "turn_1",
+      "page_16",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_16",
+      "base/config/tutorials/tutorial_91.yml",
+      60,
+      "turn_1",
+      "page_16",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_16_1",
+      "base/config/tutorials/tutorial_91.yml",
+      61,
+      "turn_1",
+      "page_16",
+      "main_16_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_16_2",
+      "base/config/tutorials/tutorial_91.yml",
+      62,
+      "turn_1",
+      "page_16",
+      "main_16_2"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_tips_16",
+      "base/config/tutorials/tutorial_91.yml",
+      64,
+      "turn_1",
+      "page_16",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_17",
+      "base/config/tutorials/tutorial_91.yml",
+      67,
+      "turn_1",
+      "page_17",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_17",
+      "base/config/tutorials/tutorial_91.yml",
+      68,
+      "turn_1",
+      "page_17",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_17_1",
+      "base/config/tutorials/tutorial_91.yml",
+      69,
+      "turn_1",
+      "page_17",
+      "main_17_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_17_2",
+      "base/config/tutorials/tutorial_91.yml",
+      70,
+      "turn_1",
+      "page_17",
+      "main_17_2"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_17_3",
+      "base/config/tutorials/tutorial_91.yml",
+      71,
+      "turn_1",
+      "page_17",
+      "main_17_3"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_tips_17",
+      "base/config/tutorials/tutorial_91.yml",
+      73,
+      "turn_1",
+      "page_17",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_19",
+      "base/config/tutorials/tutorial_91.yml",
+      76,
+      "turn_1",
+      "page_19",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_19",
+      "base/config/tutorials/tutorial_91.yml",
+      77,
+      "turn_1",
+      "page_19",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_19_1",
+      "base/config/tutorials/tutorial_91.yml",
+      78,
+      "turn_1",
+      "page_19",
+      "main_19_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_19_2",
+      "base/config/tutorials/tutorial_91.yml",
+      79,
+      "turn_1",
+      "page_19",
+      "main_19_2"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_tips_19",
+      "base/config/tutorials/tutorial_91.yml",
+      81,
+      "turn_1",
+      "page_19",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_20",
+      "base/config/tutorials/tutorial_91.yml",
+      84,
+      "turn_1",
+      "page_20",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_20",
+      "base/config/tutorials/tutorial_91.yml",
+      85,
+      "turn_1",
+      "page_20",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_20_1",
+      "base/config/tutorials/tutorial_91.yml",
+      86,
+      "turn_1",
+      "page_20",
+      "main_20_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_20_2",
+      "base/config/tutorials/tutorial_91.yml",
+      87,
+      "turn_1",
+      "page_20",
+      "main_20_2"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_tips_20",
+      "base/config/tutorials/tutorial_91.yml",
+      89,
+      "turn_1",
+      "page_20",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_22",
+      "base/config/tutorials/tutorial_91.yml",
+      93,
+      "turn_1",
+      "page_22",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_22_1",
+      "base/config/tutorials/tutorial_91.yml",
+      94,
+      "turn_1",
+      "page_22",
+      "main_22_1"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_22",
+      "base/config/tutorials/tutorial_91.yml",
+      95,
+      "turn_1",
+      "page_22",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_22_2",
+      "base/config/tutorials/tutorial_91.yml",
+      96,
+      "turn_1",
+      "page_22",
+      "main_22_2"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_orders_24",
+      "base/config/tutorials/tutorial_91.yml",
+      99,
+      "turn_1",
+      "page_24",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_main_24",
+      "base/config/tutorials/tutorial_91.yml",
+      100,
+      "turn_1",
+      "page_24",
+      "main"
+    ],
+    [
+      "id_t_tutorial_91_turn_1_tips_24",
+      "base/config/tutorials/tutorial_91.yml",
+      102,
+      "turn_1",
+      "page_24",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_orders_1",
+      "base/config/tutorials/tutorial_92.yml",
+      3,
+      "turn_1",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_main_1",
+      "base/config/tutorials/tutorial_92.yml",
+      4,
+      "turn_1",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_main_1_1",
+      "base/config/tutorials/tutorial_92.yml",
+      6,
+      "turn_1",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_tips_1",
+      "base/config/tutorials/tutorial_92.yml",
+      8,
+      "turn_1",
+      "page_1",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_main_4",
+      "base/config/tutorials/tutorial_92.yml",
+      11,
+      "turn_1",
+      "page_4",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_main_4_1",
+      "base/config/tutorials/tutorial_92.yml",
+      12,
+      "turn_1",
+      "page_4",
+      "main_4_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_main_4_2",
+      "base/config/tutorials/tutorial_92.yml",
+      13,
+      "turn_1",
+      "page_4",
+      "main_4_2"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_main_5",
+      "base/config/tutorials/tutorial_92.yml",
+      17,
+      "turn_1",
+      "page_5",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_main_5_1",
+      "base/config/tutorials/tutorial_92.yml",
+      18,
+      "turn_1",
+      "page_5",
+      "main_5_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_orders_5",
+      "base/config/tutorials/tutorial_92.yml",
+      19,
+      "turn_1",
+      "page_5",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_main_5b",
+      "base/config/tutorials/tutorial_92.yml",
+      20,
+      "turn_1",
+      "page_5",
+      "main_5b"
+    ],
+    [
+      "id_t_tutorial_92_turn_1_tips_5",
+      "base/config/tutorials/tutorial_92.yml",
+      22,
+      "turn_1",
+      "page_5",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_1",
+      "base/config/tutorials/tutorial_92.yml",
+      28,
+      "turn_2",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_orders_1",
+      "base/config/tutorials/tutorial_92.yml",
+      29,
+      "turn_2",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_1_1",
+      "base/config/tutorials/tutorial_92.yml",
+      30,
+      "turn_2",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_2",
+      "base/config/tutorials/tutorial_92.yml",
+      34,
+      "turn_2",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_2_1",
+      "base/config/tutorials/tutorial_92.yml",
+      35,
+      "turn_2",
+      "page_2",
+      "main_2_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_orders_2",
+      "base/config/tutorials/tutorial_92.yml",
+      36,
+      "turn_2",
+      "page_2",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_2_2",
+      "base/config/tutorials/tutorial_92.yml",
+      37,
+      "turn_2",
+      "page_2",
+      "main_2_2"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_3",
+      "base/config/tutorials/tutorial_92.yml",
+      41,
+      "turn_2",
+      "page_3",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_3_1",
+      "base/config/tutorials/tutorial_92.yml",
+      42,
+      "turn_2",
+      "page_3",
+      "main_3_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_orders_3",
+      "base/config/tutorials/tutorial_92.yml",
+      43,
+      "turn_2",
+      "page_3",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_3c",
+      "base/config/tutorials/tutorial_92.yml",
+      44,
+      "turn_2",
+      "page_3",
+      "main_3c"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_tips_3",
+      "base/config/tutorials/tutorial_92.yml",
+      46,
+      "turn_2",
+      "page_3",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_orders_4",
+      "base/config/tutorials/tutorial_92.yml",
+      48,
+      "turn_2",
+      "page_4",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_4",
+      "base/config/tutorials/tutorial_92.yml",
+      49,
+      "turn_2",
+      "page_4",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_4b",
+      "base/config/tutorials/tutorial_92.yml",
+      50,
+      "turn_2",
+      "page_4",
+      "main_4b"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_orders_5",
+      "base/config/tutorials/tutorial_92.yml",
+      52,
+      "turn_2",
+      "page_5",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_5",
+      "base/config/tutorials/tutorial_92.yml",
+      53,
+      "turn_2",
+      "page_5",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_5b",
+      "base/config/tutorials/tutorial_92.yml",
+      54,
+      "turn_2",
+      "page_5",
+      "main_5b"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_tips_5",
+      "base/config/tutorials/tutorial_92.yml",
+      56,
+      "turn_2",
+      "page_5",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_6",
+      "base/config/tutorials/tutorial_92.yml",
+      58,
+      "turn_2",
+      "page_6",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_6_1",
+      "base/config/tutorials/tutorial_92.yml",
+      59,
+      "turn_2",
+      "page_6",
+      "main_6_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_6_2",
+      "base/config/tutorials/tutorial_92.yml",
+      60,
+      "turn_2",
+      "page_6",
+      "main_6_2"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_tips_6",
+      "base/config/tutorials/tutorial_92.yml",
+      62,
+      "turn_2",
+      "page_6",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_orders_7",
+      "base/config/tutorials/tutorial_92.yml",
+      65,
+      "turn_2",
+      "page_7",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_main_7",
+      "base/config/tutorials/tutorial_92.yml",
+      66,
+      "turn_2",
+      "page_7",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_2_orders_7_1",
+      "base/config/tutorials/tutorial_92.yml",
+      68,
+      "turn_2",
+      "page_7",
+      "orders_7_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_main_1",
+      "base/config/tutorials/tutorial_92.yml",
+      72,
+      "turn_3",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_main_1_1",
+      "base/config/tutorials/tutorial_92.yml",
+      73,
+      "turn_3",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_orders_1",
+      "base/config/tutorials/tutorial_92.yml",
+      74,
+      "turn_3",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_orders_2",
+      "base/config/tutorials/tutorial_92.yml",
+      77,
+      "turn_3",
+      "page_2",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_main_2",
+      "base/config/tutorials/tutorial_92.yml",
+      78,
+      "turn_3",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_main_2_1",
+      "base/config/tutorials/tutorial_92.yml",
+      79,
+      "turn_3",
+      "page_2",
+      "main_2_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_orders_2_1",
+      "base/config/tutorials/tutorial_92.yml",
+      80,
+      "turn_3",
+      "page_2",
+      "orders_2_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_orders_3",
+      "base/config/tutorials/tutorial_92.yml",
+      83,
+      "turn_3",
+      "page_3",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_main_3",
+      "base/config/tutorials/tutorial_92.yml",
+      84,
+      "turn_3",
+      "page_3",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_orders_4",
+      "base/config/tutorials/tutorial_92.yml",
+      87,
+      "turn_3",
+      "page_4",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_main_4",
+      "base/config/tutorials/tutorial_92.yml",
+      88,
+      "turn_3",
+      "page_4",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_main_4_1",
+      "base/config/tutorials/tutorial_92.yml",
+      89,
+      "turn_3",
+      "page_4",
+      "main_4_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_main_4_2",
+      "base/config/tutorials/tutorial_92.yml",
+      90,
+      "turn_3",
+      "page_4",
+      "main_4_2"
+    ],
+    [
+      "id_t_tutorial_92_turn_3_tips_4",
+      "base/config/tutorials/tutorial_92.yml",
+      92,
+      "turn_3",
+      "page_4",
+      "tips"
+    ],
+    [
+      "id_t_tutorial_92_turn_4_orders_1",
+      "base/config/tutorials/tutorial_92.yml",
+      96,
+      "turn_4",
+      "page_1",
+      "orders"
+    ],
+    [
+      "id_t_tutorial_92_turn_4_main_1",
+      "base/config/tutorials/tutorial_92.yml",
+      97,
+      "turn_4",
+      "page_1",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_4_main_1_1",
+      "base/config/tutorials/tutorial_92.yml",
+      98,
+      "turn_4",
+      "page_1",
+      "main_1_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_4_main_2",
+      "base/config/tutorials/tutorial_92.yml",
+      100,
+      "turn_4",
+      "page_2",
+      "main"
+    ],
+    [
+      "id_t_tutorial_92_turn_4_main_2_1",
+      "base/config/tutorials/tutorial_92.yml",
+      101,
+      "turn_4",
+      "page_2",
+      "main_2_1"
+    ],
+    [
+      "id_t_tutorial_92_turn_4_main_2_2",
+      "base/config/tutorials/tutorial_92.yml",
+      102,
+      "turn_4",
+      "page_2",
+      "main_2_2"
+    ]
+  ],
+  "source": {
+    "build": "25892462",
+    "production_in_library_zip": false,
+    "build_constants_sha256": "1b4bfb5be277d61ae702f4db622a32a854227de7e82cfa820e92a9a68470fdd5",
+    "release_yaml_sha256": "78d3fb16abf996afb7d1dacb5b7d3e70dcd263709a3ac1ba59b7e35d8ae29979",
+    "d1_alpha6_files_sha256": {
+      "OFL.txt": "5fd1420c454b105caeb8a3773d2a636aca3101d12f3f04421930db81eb6867dd",
+      "README.txt": "6e9918b69efd05b4c54a7ea2a52ba618ffc7381a53beb0aaede127e51bafef2c",
+      "assets/fonts/UoC2D1Serif6-Bold.ttf": "296caa9d3224276800358fe968595758d0694b2b70ab97a71ceeb5142608a950",
+      "config/ui/sheets/unit.patch.yml": "93f3bdd8d11e2a81dde9d8ba4888c12e5b7dd01c788fdda1666fc66de159216e"
+    },
+    "other_modules": {
+      "uoc2/main": "1f27ce8f1d98652e5219ab7c85d5eeafeddc5d2b7173bfd3f2d44bdc33511a4f",
+      "uoc2/settings": "0cd93d8538d2d71e3bf025bf949529868395c00c437261e4055f36a2d4b6c0ce",
+      "uoc2/globals": "9ca37914263073236d067ed730022749ee5e1538634e9654babddabef2e86e2c",
+      "uoc2/constants": "bfdd3abc62b82658992081ab21aecfaa0ca9fcb81dad5077827929174b2271ad",
+      "uoc2/game_world/ctrl": "627bfd2875afd01e7ae9e1239d377fbf8fd9db24eed02541ecdc1ab37cb2fee9",
+      "uoc2/game_world/hq_ctrl": "d78e6320b34fcdf22e12ad3c3da18f4f25a285cf3aafa38ee657ee236b763a00",
+      "uoc2/main_screen/campaign_ctrl": "9ac7f7c256c3ac5861618c5b7fcdad0b5891af1341343dacfd45349a46f3c56d",
+      "uoc2/scenario_editor/edit_ctrl": "87d884ca8bbe13d1ccc01c2c81c4223ffe79ed8616499055abc67b117ea0ace8",
+      "uoc2/common/sheet": "82278bc645304f120a4abe80d91dee55283df633837a655b7d94c35e0796547f",
+      "uoc2/common/sheets/unit_sheet": "af87b3afad34a94f80ebafeb43761aaef3ee08ed6efaa00dc9a17ab907feadb6",
+      "uoc2/common/sheets/combat_sheet": "5ff51d1cc952bdfcfe841c671fd437bff861e930048692046dbad9c63cfbafab",
+      "uoc2/common/sheets/objective_sheet": "0677bbbb8750bdbc1b6a7dd1b4c531011d27f72ed11cecbd27e766623b5efe89",
+      "uoc2/state/game/combat": "732610916d66bf468b484783284e3683e8d135a804a0be5f179db6f0050eea84",
+      "tools/draw": "1bd5d4587f4a778d77d8f359ffa2c38ba1db4a4b9c5d5b69e0a38a66e4f8ecfe",
+      "engine/ui/stub": "3e7752407cc91441152244cc5639927bc72e5487c6c515f22762a1755d07203d",
+      "tools/css/css": "273cd997e186cb9a4b87121f78c7f246983902cc52461f673ff13cb6724d9cbd",
+      "tools/css/css_node": "86e98343690ee4db19f97e2f690e44cbc2bca5cda7abc8e4b72bb8ee466a405d",
+      "engine/ui/tooltips": "f93ab03678add3e8076b9c42d5bfbd7be6bd4dbbae5cc1e49091a09b837f8a4a",
+      "uoc2/main_screen/tooltips": "eeb62c1272d04e0e658f37873ce15c9a8f5351a646516eb8748999f4b6100df4",
+      "uoc2/state/campaign/campaign_info": "fd1f68d2018216c927d515ac6182c70c0f37b7fc603a42fc485e785031bbc1b5",
+      "uoc2/state/campaign/campaign": "0c0c6fb770af899705b8378877f33c5520a979985d9df353d88562c6068ad560",
+      "uoc2/state/campaign/campaign_doc": "d2fc1b494bb1c7f1a6a32cde44702d3bd61965fe9b01898ef9962816376d826c",
+      "uoc2/state/entities/objective": "d82974d5c4864e1a0bcf2942aae3884f91ac4f825f40792c5d77f90c1e5eaf2c",
+      "uoc2/state/entities_view/objective": "05f4512e0501ac9cc2c06101e77c24ba4cba64a5a21a6b49e2c6f6fa35c11c82",
+      "uoc2/state/entities/objective_models": "cae7be7a5c90d1b3744e5c81d16b2124652602854058206dc58d5842cc4220ff",
+      "uoc2/state/game/game": "5786c31e62d79e3f9096ecaf7bbbe1ef0826911204aa3e8f8e7f7fed7af40e21",
+      "uoc2/common/tooltips": "35ff21e5d04735722b006a86d89a0f506cece2540185d895ed03b5415eefb615",
+      "uoc2/common/hex_object": "9cfb802343daa8af5c7d23bfcc833138bfb132993e181869a65d0b2c17ce78ff",
+      "uoc2/main_screen/cinematic": "86156307a3d75d2b4313ef62321275e6394465c0647b77391eb3672e3c7927b9",
+      "uoc2/state/entities/unit": "b821468cfa15fe666a2179ac9d834d28b0f2e139ef7172b3cfdaf687bc8eb8fa",
+      "uoc2/state/entities_view/unit": "6df9ef8d0d0e74399e03647bb3464b010ac72d6cf8501a352b78c7fd4d6d7434",
+      "uoc2/main_screen/opt_ctrl": "a1fc49d2c7f7a9923d74b8b572919fec72871ff57341798204d9e18205948204",
+      "uoc2/common/animations/objective_captured": "285011056f6baedb67c2a129164d2dc87c1ba3d466c9d7adabe6ab8be4175d5b"
+    },
+    "config_sha256": {
+      "game.yml": "acbb649e7153dddb2510e8b2a329c3bac76463d636e29d1dcfcab18a77ee6e72",
+      "ui_scaling.yml": "d3e24413f68337bf2f4978fd95d0cd924dcf0777002408531005bdc6b671e21e",
+      "tooltips.yml": "ef2ebd6fbbf673de25bd7fe75cdfa9dabe0f28f6ecbb862eb929d24edf7bb645",
+      "ui/css/shared.css": "f0704575f458ec4264f59cca48618cac1432fee5bd70b2a01372fd58a1b82dbb",
+      "ui/css/sheet.css": "857c700bec26d42e9ffa396e2d31bfb9c94b59fceb52aa2a8e73a392fa840336",
+      "ui/css/hq_sheet.css": "7dee29b45a56109b2d4c63ffb344cfc2f24bce78565b2272cdd41ea1f2bb836f",
+      "ui/css/briefing.css": "4acf0392ec7ad9de6dcfa8a7bdfb932fe75ada42baefc5460b7a02be52fe982b",
+      "ui/css/campaign_sidebar_game.css": "2cd7ffa4ac8cbdeac069809874d69518623fe8c1edd9cc66685fab40df4962b2",
+      "ui/sheets/common.yml": "7394818b3052ac99c774a215a57fe9dbd58c0cf00d75ff8527518fd5ad9bb1ae",
+      "ui/sheets/score.yml": "203a8bdc31e1b9d1606fdd37e2eb35bff0d747fb620c1180190491062f9ac455",
+      "ui/sheets/objective.yml": "185d4a85d166d6b0044492d02629f7f35bc361a48a0828d842ce5eb6ba18d6cb",
+      "ui/sheets/unit.yml": "9b07019261be7ec216a84fd4beb5c88ed3655412e72c7d645312144d17456287"
+    }
+  },
+  "totals": {
+    "yml_scanned": 14667,
+    "yml_lines_per_key": 44665,
+    "pyc_lines_per_key": 535,
+    "keys_with_any_literal": 14482,
+    "files_with_literals": 4475,
+    "tutorial_lines": 376,
+    "before_dynamic": 14845,
+    "dynamic_keys": 798,
+    "dynamic_locations": 854,
+    "keys_with_references": 15643,
+    "unlocated": 1153,
+    "pending_edits": 118,
+    "manual_calls": 5,
+    "top_level": 16786,
+    "branches": 16841,
+    "supplements": 10,
+    "score_records": 26,
+    "score_files": 20,
+    "score_keys": 24,
+    "checks": 84,
+    "plural_keys": 22,
+    "plural_variants": 55,
+    "plural_variants_differ": 0
+  },
+  "focus_references": {
+    "id_hq_army_text_ardennes_7_2": {
+      "n": [
+        [
+          28,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/hqs.yml",
+          37,
+          "CampaignCtrl._create_army_text · ardennes 司令部 7，按编号 7 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_balaton_2_2": {
+      "n": [
+        [
+          42,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/hqs.yml",
+          7,
+          "CampaignCtrl._create_army_text · balaton 司令部 2，按编号 2 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_balaton_1_2": {
+      "n": [
+        [
+          44,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/hqs.yml",
+          1,
+          "CampaignCtrl._create_army_text · balaton 司令部 1，按编号 1 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_kursk_15_1": {
+      "n": [
+        [
+          53,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/hqs.yml",
+          85,
+          "CampaignCtrl._create_army_text · kursk 司令部 15，按编号 15 取部队沿革第 1 段",
+          "dynamic"
+        ],
+        [
+          "dlc8/data/campaigns/kursk.usc/hqs.yml",
+          151,
+          "CampaignCtrl._create_army_text · kursk 司令部 26，按编号 15 取部队沿革第 1 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_don_5_2": {
+      "n": [
+        [
+          81,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc5/data/campaigns/don.usc/hqs.yml",
+          25,
+          "CampaignCtrl._create_army_text · don 司令部 5，按编号 5 取部队沿革第 2 段",
+          "dynamic"
+        ],
+        [
+          "dlc5/data/campaigns/don.usc/hqs.yml",
+          31,
+          "CampaignCtrl._create_army_text · don 司令部 6，按编号 5 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_don_2_2": {
+      "n": [
+        [
+          83,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc5/data/campaigns/don.usc/hqs.yml",
+          7,
+          "CampaignCtrl._create_army_text · don 司令部 2，按编号 2 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_fox_1_1": {
+      "n": [
+        [
+          84,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/hqs.yml",
+          1,
+          "CampaignCtrl._create_army_text · fox 司令部 1，按编号 1 取部队沿革第 1 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_fox_3_1": {
+      "n": [
+        [
+          86,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/hqs.yml",
+          13,
+          "CampaignCtrl._create_army_text · fox 司令部 3，按编号 3 取部队沿革第 1 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_desert_8_2": {
+      "n": [
+        [
+          95,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/hqs.yml",
+          43,
+          "CampaignCtrl._create_army_text · desert 司令部 8，按编号 8 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_desert_6_1": {
+      "n": [
+        [
+          96,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/hqs.yml",
+          31,
+          "CampaignCtrl._create_army_text · desert 司令部 6，按编号 6 取部队沿革第 1 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_stalingrad_14_2": {
+      "n": [
+        [
+          105,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/hqs.yml",
+          79,
+          "CampaignCtrl._create_army_text · stalingrad 司令部 14，按编号 14 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_stalingrad_2_1": {
+      "n": [
+        [
+          110,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/hqs.yml",
+          7,
+          "CampaignCtrl._create_army_text · stalingrad 司令部 2，按编号 2 取部队沿革第 1 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_stalingrad_2_2": {
+      "n": [
+        [
+          111,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/hqs.yml",
+          7,
+          "CampaignCtrl._create_army_text · stalingrad 司令部 2，按编号 2 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_stalingrad_18_2": {
+      "n": [
+        [
+          115,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/hqs.yml",
+          103,
+          "CampaignCtrl._create_army_text · stalingrad 司令部 18，按编号 18 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_stalingrad_16_1": {
+      "n": [
+        [
+          118,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/hqs.yml",
+          91,
+          "CampaignCtrl._create_army_text · stalingrad 司令部 16，按编号 16 取部队沿革第 1 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_moscow_28_2": {
+      "n": [
+        [
+          126,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc3/data/campaigns/moscow.usc/hqs.yml",
+          163,
+          "CampaignCtrl._create_army_text · moscow 司令部 28，按编号 28 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_barbarossa_2_1": {
+      "n": [
+        [
+          138,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/hqs.yml",
+          7,
+          "CampaignCtrl._create_army_text · barbarossa 司令部 2，按编号 2 取部队沿革第 1 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_army_text_barbarossa_4_2": {
+      "n": [
+        [
+          142,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/hqs.yml",
+          19,
+          "CampaignCtrl._create_army_text · barbarossa 司令部 4，按编号 4 取部队沿革第 2 段",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_plan_fox_launch_herkules": {
+      "n": [
+        [
+          229,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/fronts/africa/segments/s_42_07_africa_A/data.yml",
+          2
+        ]
+      ],
+      "call": null
+    },
+    "id_milestone_saving_private_student": {
+      "n": [
+        [
+          251,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/main.yml",
+          19
+        ]
+      ],
+      "call": null
+    },
+    "id_card_persistent": {
+      "n": [
+        [
+          432,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "lib/engine/ui/custom/card_face.pyc",
+          180,
+          "render_card_face_bg"
+        ]
+      ],
+      "call": null
+    },
+    "id_cities_label_Krasnogvardeysk": {
+      "n": [
+        [
+          1667,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/maps/europe_10/features/cities/0036_0016.yml",
+          26
+        ]
+      ],
+      "call": null
+    },
+    "id_rom_towed_gun_dlc9_brief": {
+      "n": [
+        [
+          2881,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/entity_types/specialists/rom_s_towed_gun_dlc9.yml",
+          3
+        ],
+        [
+          "base/data/entity_types/specialists/rom_towed_gun_dlc9.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_rom_towed_gun_dlc9_full": {
+      "n": [
+        [
+          2882,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/entity_types/specialists/rom_s_towed_gun_dlc9.yml",
+          4
+        ],
+        [
+          "base/data/entity_types/specialists/rom_towed_gun_dlc9.yml",
+          4
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_name_brief_2nd_Baltic": {
+      "n": [
+        [
+          4197,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/hqs.yml",
+          158
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/hqs.yml",
+          90
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml",
+          90
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/riga_memel/hqs.yml",
+          384
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/siauliai_madona/hqs.yml",
+          385
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/hqs.yml",
+          286
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_name_brief_Sonderk_dot__Syrien": {
+      "n": [
+        [
+          4456,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/hqs.yml",
+          122
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/importer/hqs.yml",
+          196
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/mesopotamian_blitz/hqs.yml",
+          384
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/suez/hqs.yml",
+          678
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/wustensturm/hqs.yml",
+          286
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_name_full_Sonderk_dot__Syrien": {
+      "n": [
+        [
+          4663,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/hqs.yml",
+          123
+        ]
+      ],
+      "call": null
+    },
+    "id_objective_name_brief_106_dot__PzBde": {
+      "n": [
+        [
+          5361,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/scenarios/colmar_pocket/objectives.yml",
+          23
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/colmar_pocket/objectives.yml",
+          23
+        ]
+      ],
+      "call": null
+    },
+    "id_objective_name_brief_Krasnogvardeysk": {
+      "n": [
+        [
+          5947,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc3/data/campaigns/moscow.usc/scenarios/lyuban_offensive/objectives.yml",
+          56
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml",
+          10
+        ]
+      ],
+      "call": null
+    },
+    "id_objective_name_brief_Proskurow": {
+      "n": [
+        [
+          6297,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/hgs/objectives.yml",
+          41
+        ]
+      ],
+      "call": null
+    },
+    "id_objective_name_brief_Save_Italia_exclamation_": {
+      "n": [
+        [
+          6413,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/scenarios/portugal/objectives.yml",
+          116
+        ]
+      ],
+      "call": null
+    },
+    "id_objective_name_full_Proskurow": {
+      "n": [
+        [
+          6788,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/hgs/objectives.yml",
+          42
+        ]
+      ],
+      "call": null
+    },
+    "id_scenario_name_s_baku_coup_c_stalingrad_p_base": {
+      "n": [
+        [
+          7138,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/baku_coup/locale.yml",
+          4
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/baku_coup/variants/makhachkala/locale.yml",
+          4
+        ]
+      ],
+      "call": null
+    },
+    "id_scenario_situation_s_odessa_c_barbarossa_p_base": {
+      "n": [
+        [
+          7517,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/odessa/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_c_west_p_base": {
+      "n": [
+        [
+          7531,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/west.usc/locale.yml",
+          6
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_feint_to_antwerp_c_blitzkrieg_p_base": {
+      "n": [
+        [
+          7551,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/feint_to_antwerp/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_tunis_c_west_p_base": {
+      "n": [
+        [
+          7596,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/west.usc/scenarios/tunis/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_disaster_alamein_c_fox_p_base": {
+      "n": [
+        [
+          7627,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/disaster_alamein/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_gazala_c_fox_p_base": {
+      "n": [
+        [
+          7634,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/gazala/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_mesopotamian_blitz_c_fox_p_base": {
+      "n": [
+        [
+          7647,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/mesopotamian_blitz/locale.yml",
+          3
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/mesopotamian_blitz/variants/limit_vf_losses_importer/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_theseus_c_fox_p_base": {
+      "n": [
+        [
+          7656,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/theseus/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_tobruk_assault_c_fox_p_base": {
+      "n": [
+        [
+          7657,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tobruk_assault/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_tobruk_assault_c_fox_p_base": {
+      "n": [
+        [
+          7658,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tobruk_assault/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_tunisia_c_fox_p_base": {
+      "n": [
+        [
+          7664,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tunisia/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_sandomierz_silesia_c_berlin_p_base": {
+      "n": [
+        [
+          7733,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/sandomierz_silesia/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_kurland_pocket_c_berlin_p_base": {
+      "n": [
+        [
+          7747,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/locale.yml",
+          5
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/variants/jugla/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_defence_of_tobruk_c_desert_p_base": {
+      "n": [
+        [
+          7776,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/defence_of_tobruk/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_defence_of_tobruk_c_desert_p_base": {
+      "n": [
+        [
+          7777,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/defence_of_tobruk/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_el_agheila_c_desert_p_base": {
+      "n": [
+        [
+          7781,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/el_agheila/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_ethiopian_blitz_c_desert_p_base": {
+      "n": [
+        [
+          7784,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/ethiopian_blitz/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_lancer_c_desert_p_base": {
+      "n": [
+        [
+          7796,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/lancer/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_dnieper_c_don_p_base": {
+      "n": [
+        [
+          7804,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc5/data/campaigns/don.usc/scenarios/dnieper/locale.yml",
+          3
+        ],
+        [
+          "dlc5/data/campaigns/don.usc/scenarios/dnieper/variants/rostov/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_donbass43_c_kursk_p_base": {
+      "n": [
+        [
+          7831,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/donbass43/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_rumyantsev_c_kursk_p_base": {
+      "n": [
+        [
+          7844,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/rumyantsev/locale.yml",
+          3
+        ],
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/rumyantsev/variants/no_topfenkopf/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_krivoy_rog_c_kursk_p_base": {
+      "n": [
+        [
+          7855,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/krivoy_rog/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_voronezh_c_stalingrad_p_base": {
+      "n": [
+        [
+          7884,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/voronezh/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_fall_blau_2_c_stalingrad_p_base": {
+      "n": [
+        [
+          7886,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/fall_blau_2/locale.yml",
+          3
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/fall_blau_2/variants/rossosh/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_crimea_1942_c_stalingrad_p_base": {
+      "n": [
+        [
+          7891,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/crimea_1942/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_wintergewitter_small_c_stalingrad_p_base": {
+      "n": [
+        [
+          7894,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/wintergewitter_small/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_wintergewitter_small_c_stalingrad_p_base": {
+      "n": [
+        [
+          7895,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/wintergewitter_small/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_baku_coup_c_stalingrad_p_base": {
+      "n": [
+        [
+          7916,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/baku_coup/locale.yml",
+          5
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/baku_coup/variants/makhachkala/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_christmas_chir_c_stalingrad_p_base": {
+      "n": [
+        [
+          7921,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/christmas_chir/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_yerevan_c_stalingrad_p_base": {
+      "n": [
+        [
+          7924,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_yerevan_c_stalingrad_p_base": {
+      "n": [
+        [
+          7925,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_4th_kharkov_c_zitadelle_p_base": {
+      "n": [
+        [
+          7927,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/zitadelle.usc/scenarios/4th_kharkov/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_situation_s_bobruisk_gap_c_zitadelle_p_base": {
+      "n": [
+        [
+          7931,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/zitadelle.usc/scenarios/bobruisk_gap/locale.yml",
+          5
+        ]
+      ],
+      "call": null
+    },
+    "id_dispatch_s_kiev_zhitomir_c_zitadelle_p_base": {
+      "n": [
+        [
+          7934,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/zitadelle.usc/scenarios/kiev_zhitomir/locale.yml",
+          3
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_sheet_items_shift_naval_guns": {
+      "n": [
+        [
+          8395,
+          ""
+        ]
+      ],
+      "refs": [],
+      "call": "common/tooltips.pyc 101、118、186 · 海军炮火修正由战斗面板据控件名拼出详细提示。"
+    },
+    "id_super_tooltip_card_persistent": {
+      "n": [
+        [
+          8730,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "lib/uoc2/common/deck_ctrl.pyc",
+          792,
+          "DeckCtrl._set_tooltip"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_card_persistent_face_down_free": {
+      "n": [
+        [
+          8731,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "lib/uoc2/common/deck_ctrl.pyc",
+          794,
+          "DeckCtrl._set_tooltip"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_card_persistent_face_down": {
+      "n": [
+        [
+          8732,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "lib/uoc2/common/deck_ctrl.pyc",
+          796,
+          "DeckCtrl._set_tooltip"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_hq_bar_bridge_repair": {
+      "n": [
+        [
+          8773,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tooltips.yml",
+          997
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_hq_bar_bridge_create": {
+      "n": [
+        [
+          8774,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tooltips.yml",
+          1001
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_west_according_to_plan_details": {
+      "n": [
+        [
+          8907,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/west.usc/main.yml",
+          65,
+          "MilestoneInfo / milestone_super_tooltip · west 里程碑 according_to_plan 的提示详情",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_moscow_we_bring_you_bread": {
+      "n": [
+        [
+          8990,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc3/data/campaigns/moscow.usc/main.yml",
+          21,
+          "MilestoneInfo · moscow 里程碑 we_bring_you_bread 的提示正文",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_stalingrad_storming_the_heavens_details": {
+      "n": [
+        [
+          9003,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/main.yml",
+          22,
+          "MilestoneInfo / milestone_super_tooltip · stalingrad 里程碑 storming_the_heavens 的提示详情",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_stalingrad_rattenkrieg_details": {
+      "n": [
+        [
+          9005,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/main.yml",
+          27,
+          "MilestoneInfo / milestone_super_tooltip · stalingrad 里程碑 rattenkrieg 的提示详情",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_stalingrad_beaucoup_baku_buckaroo_BBQ": {
+      "n": [
+        [
+          9026,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/main.yml",
+          82,
+          "MilestoneInfo · stalingrad 里程碑 beaucoup_baku_buckaroo_BBQ 的提示正文",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_fox_heia_safari_details": {
+      "n": [
+        [
+          9065,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/main.yml",
+          17,
+          "MilestoneInfo / milestone_super_tooltip · fox 里程碑 heia_safari 的提示详情",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_fox_uno_duce_una_voce_details": {
+      "n": [
+        [
+          9079,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/main.yml",
+          52,
+          "MilestoneInfo / milestone_super_tooltip · fox 里程碑 uno_duce_una_voce 的提示详情",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_berlin_zacnete_s_vystehovanim_details": {
+      "n": [
+        [
+          9129,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/main.yml",
+          78,
+          "MilestoneInfo / milestone_super_tooltip · berlin 里程碑 zacnete_s_vystehovanim 的提示详情",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_kursk_too_many_fires_details": {
+      "n": [
+        [
+          9141,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/main.yml",
+          16,
+          "MilestoneInfo / milestone_super_tooltip · kursk 里程碑 too_many_fires 的提示详情",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_kursk_pasta_manganese_details": {
+      "n": [
+        [
+          9151,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/main.yml",
+          41,
+          "MilestoneInfo / milestone_super_tooltip · kursk 里程碑 pasta_manganese 的提示详情",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_milestone_kursk_no_cats_in_our_neighborhood_details": {
+      "n": [
+        [
+          9153,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/main.yml",
+          46,
+          "MilestoneInfo / milestone_super_tooltip · kursk 里程碑 no_cats_in_our_neighborhood 的提示详情",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_footer_use_card_face_down": {
+      "n": [
+        [
+          9247,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "lib/uoc2/common/deck_ctrl.pyc",
+          818,
+          "DeckCtrl._set_tooltip"
+        ]
+      ],
+      "call": null
+    },
+    "id_footer_unit_sheet_hold": {
+      "n": [
+        [
+          9256,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "lib/uoc2/common/tooltips.pyc",
+          80,
+          "unit_sheet_super_tooltip"
+        ]
+      ],
+      "call": null
+    },
+    "id_footer_hide_show_sidebar": {
+      "n": [
+        [
+          9265,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tooltips.yml",
+          691
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_entity_edit_menu_loss_max_step": {
+      "n": [
+        [
+          9329,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tooltips.yml",
+          1855,
+          "Tooltips.load_tooltips · entity_edit_menu.loss_max_step 以 super: auto 取详细提示",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_entity_edit_menu_loss_max_spec": {
+      "n": [
+        [
+          9330,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tooltips.yml",
+          1858,
+          "Tooltips.load_tooltips · entity_edit_menu.loss_max_spec 以 super: auto 取详细提示",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_entity_edit_menu_destroy_max": {
+      "n": [
+        [
+          9331,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tooltips.yml",
+          1861,
+          "Tooltips.load_tooltips · entity_edit_menu.destroy_max 以 super: auto 取详细提示",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_entity_edit_menu_prisoners": {
+      "n": [
+        [
+          9333,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tooltips.yml",
+          1867,
+          "Tooltips.load_tooltips · entity_edit_menu.prisoners 以 super: auto 取详细提示",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_entity_edit_menu_hq_upgrade": {
+      "n": [
+        [
+          9336,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tooltips.yml",
+          1878,
+          "Tooltips.load_tooltips · entity_edit_menu.hq_upgrade 以 super: auto 取详细提示",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_super_tooltip_entity_edit_menu_specialist": {
+      "n": [
+        [
+          9337,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tooltips.yml",
+          1881,
+          "Tooltips.load_tooltips · entity_edit_menu.specialist 以 super: auto 取详细提示",
+          "dynamic"
+        ]
+      ],
+      "call": null
+    },
+    "id_t_tutorial_6_turn_1_main_1_1": {
+      "n": [
+        [
+          9400,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tutorials/tutorial_6.yml",
+          4,
+          "turn_1 / page_1 / main_1_1",
+          "tutorial"
+        ]
+      ],
+      "call": null
+    },
+    "id_t_tutorial_8_turn_1_main_10_1": {
+      "n": [
+        [
+          9541,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tutorials/tutorial_8.yml",
+          59,
+          "turn_1 / page_10 / main_10_1",
+          "tutorial"
+        ]
+      ],
+      "call": null
+    },
+    "id_t_tutorial_91_turn_1_main_12": {
+      "n": [
+        [
+          9588,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tutorials/tutorial_91.yml",
+          43,
+          "turn_1 / page_12 / main",
+          "tutorial"
+        ]
+      ],
+      "call": null
+    },
+    "id_t_tutorial_92_turn_1_main_4_2": {
+      "n": [
+        [
+          9636,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/tutorials/tutorial_92.yml",
+          13,
+          "turn_1 / page_4 / main_4_2",
+          "tutorial"
+        ]
+      ],
+      "call": null
+    },
+    "id_track_objectives": {
+      "n": [
+        [
+          9739,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/config/ui/yml/options_gameplay.yml",
+          52
+        ],
+        [
+          "lib/uoc2/game_world/ctrl.pyc",
+          4748,
+          "GameWorldCtrl._create_menu_ctrl"
+        ]
+      ],
+      "call": null
+    },
+    "id_equipment_armor": {
+      "n": [
+        [
+          9826,
+          ""
+        ]
+      ],
+      "refs": [],
+      "call": "game_world/hq_ctrl.pyc 829–840 · 兵力池装备菜单按 equipment 拼键，传入国籍短名和数量。"
+    },
+    "id_equipment_type_armor": {
+      "n": [
+        [
+          9840,
+          ""
+        ]
+      ],
+      "refs": [],
+      "call": "game_world/ctrl.pyc 1903–1919 · 重组通知按 equipment 取装备类别，再填入消息。"
+    },
+    "id_sheet_unit_kill_turn": {
+      "n": [
+        [
+          9893,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "lib/uoc2/common/sheets/objective_sheet.pyc",
+          357,
+          "bonus_objective_sub_text"
+        ]
+      ],
+      "call": null
+    },
+    "id_sheet_prisoners": {
+      "n": [
+        [
+          9896,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "lib/uoc2/common/sheets/objective_sheet.pyc",
+          366,
+          "bonus_objective_sub_text"
+        ]
+      ],
+      "call": null
+    },
+    "id_sheet_turn": {
+      "n": [
+        [
+          9925,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "lib/uoc2/common/sheets/objective_sheet.pyc",
+          190,
+          "_render_objective_sheet"
+        ],
+        [
+          "lib/uoc2/common/sheets/score_sheet.pyc",
+          142,
+          "_render_score_sheet"
+        ]
+      ],
+      "call": null
+    },
+    "id_combat_sheet_defender_armor_bonus": {
+      "n": [
+        [
+          9984,
+          ""
+        ]
+      ],
+      "refs": [],
+      "call": null
+    },
+    "id_combat_sheet_no_hq_attacks_while_hq_is_disbanded": {
+      "n": [
+        [
+          10024,
+          ""
+        ]
+      ],
+      "refs": [],
+      "call": "state/game/combat.pyc 142 → common/sheets/combat_sheet.pyc 621 · 司令部解散时的攻击条件。"
+    },
+    "id_combat_sheet_no_attacks_across_impassable": {
+      "n": [
+        [
+          10031,
+          ""
+        ]
+      ],
+      "refs": [],
+      "call": "state/game/combat.pyc 113、1019 → common/sheets/combat_sheet.pyc 621 · 不可通行格边的攻击条件。"
+    },
+    "id_combat_sheet_entr": {
+      "n": [
+        [
+          10051,
+          ""
+        ]
+      ],
+      "refs": [],
+      "call": null
+    },
+    "id_combat_sheet_fort": {
+      "n": [
+        [
+          10052,
+          ""
+        ]
+      ],
+      "refs": [],
+      "call": null
+    },
+    "id_edit_select_nationality": {
+      "n": [
+        [
+          10216,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "lib/uoc2/scenario_editor/ctrl.pyc",
+          1049,
+          "ScenarioEditorCtrl.slot_add_menu_event"
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_166_dot__GRR": {
+      "n": [
+        [
+          11097,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          2014
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_183_dot__GRR": {
+      "n": [
+        [
+          11258,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/units.yml",
+          777
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/units.yml",
+          1058
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__GUR": {
+      "n": [
+        [
+          11508,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          630
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__Guards_Fortified_Reg_dot_": {
+      "n": [
+        [
+          11530,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/budapest/units.yml",
+          1608
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          4784
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__Guards_Tank_Bde": {
+      "n": [
+        [
+          11537,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          458
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__Guards_Tank_Bde_dot_": {
+      "n": [
+        [
+          11538,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/gates_of_moscow/units.yml",
+          1977
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/units.yml",
+          3626
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/scenarios/moscow_defensive/units.yml",
+          931
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/scenarios/rzhev_offensive/units.yml",
+          1467
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          3626
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_28_dot__US_ID__lparenthesis_elms_rparenthesis_": {
+      "n": [
+        [
+          12348,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/scenarios/race_to_the_meuse/units.yml",
+          725
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          390
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_34_dot__MR_Bde_dot_": {
+      "n": [
+        [
+          12869,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc3/data/campaigns/moscow.usc/scenarios/kursk_orel_offensive/units.yml",
+          607
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/scenarios/moscow_offensive_left/units.yml",
+          1013
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          3950
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_4_dot__Guards_Cav_dot__Corps": {
+      "n": [
+        [
+          13595,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/budapest/units.yml",
+          233
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/uman_odessa/units.yml",
+          547
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          286
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_57_dot__MR_Bde_dot_": {
+      "n": [
+        [
+          13864,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          3954
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_5_dot__GMRB": {
+      "n": [
+        [
+          13928,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/wacht_am_donau/units.yml",
+          945
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/units.yml",
+          726
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_65__RFM__singlequote_Valtellina_singlequote_": {
+      "n": [
+        [
+          14101,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/aida/units.yml",
+          137
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/alam_el_halfa/units.yml",
+          243
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/disaster_alamein/units.yml",
+          329
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/el_alamein_1/units.yml",
+          173
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/emergenza_a/units.yml",
+          37
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/gazala/units.yml",
+          219
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/gondar/units.yml",
+          33
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/gondar/variants/asmara/units.yml",
+          5
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/sudan/units.yml",
+          37
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/theseus/units.yml",
+          99
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tobruk_disaster/units.yml",
+          247
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          210
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_66__RFM__singlequote_Valtellina_singlequote_": {
+      "n": [
+        [
+          14115,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/aida/units.yml",
+          151
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/alam_el_halfa/units.yml",
+          257
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/disaster_alamein/units.yml",
+          343
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/el_alamein_1/units.yml",
+          187
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/emergenza_a/units.yml",
+          55
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/gazala/units.yml",
+          237
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/gondar/units.yml",
+          47
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/gondar/variants/asmara/units.yml",
+          19
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/sudan/units.yml",
+          47
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/theseus/units.yml",
+          113
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tobruk_disaster/units.yml",
+          261
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          214
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_6_dot_GRC": {
+      "n": [
+        [
+          14167,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          454
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_6_dot__Guards_TB": {
+      "n": [
+        [
+          14216,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/2nd_kharkov/units.yml",
+          1079
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/astrakhan/units.yml",
+          1585
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/gewitterwolke/units.yml",
+          1485
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          2310
+        ],
+        [
+          "dlc4/data/scenarios/seydlitz.usc/units.yml",
+          2310
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_7e_DBIM": {
+      "n": [
+        [
+          14514,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/units.yml",
+          397
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          2082
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_8_dot__Guards_TB": {
+      "n": [
+        [
+          14672,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/disaster_on_the_volga/units.yml",
+          1581
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          2242
+        ],
+        [
+          "dlc4/data/scenarios/seydlitz.usc/units.yml",
+          2242
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_8_dot__T_bori_H__lparenthesis_Tle_rparenthesis_": {
+      "n": [
+        [
+          14706,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/budapest/units.yml",
+          1452
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          4524
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Eastern_Mobile_Group": {
+      "n": [
+        [
+          15289,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          1854
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/husky/units.yml",
+          267
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          1854
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Eastern_Mobile_Groups": {
+      "n": [
+        [
+          15290,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          538
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          538
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_FjR__singlequote_Barenthin_singlequote_": {
+      "n": [
+        [
+          15397,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          66
+        ],
+        [
+          "base/data/campaigns/tutorial.usc/scenarios/tutorial_95/units.yml",
+          25
+        ],
+        [
+          "base/data/campaigns/tutorial.usc/units.yml",
+          66
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          66
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_I_slash_42_Inf_Bat_dot_": {
+      "n": [
+        [
+          15803,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc3/data/campaigns/moscow.usc/scenarios/kerch_landing/units.yml",
+          223
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          4490
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Reg_dot___singlequote_Barenthin_singlequote_": {
+      "n": [
+        [
+          16300,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          186
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          186
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_St_tzpunkt_Sollum": {
+      "n": [
+        [
+          16525,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1146
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_full_Fallschirmj_ger_minus_Regiment__singlequote_Barenthin_singlequote_": {
+      "n": [
+        [
+          16800,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          67
+        ],
+        [
+          "base/data/campaigns/tutorial.usc/units.yml",
+          67
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          67
+        ]
+      ],
+      "call": null
+    },
+    "id_objective_name_full_Spas_minus_Demensk": {
+      "n": [],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml",
+          11
+        ]
+      ],
+      "call": null
+    },
+    "id_objective_name_full_Yelnya": {
+      "n": [],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml",
+          25
+        ]
+      ],
+      "call": null
+    },
+    "id_objective_name_full_Yartsevo": {
+      "n": [],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml",
+          38
+        ]
+      ],
+      "call": null
+    },
+    "id_objective_name_full_Dorogobuzh": {
+      "n": [],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/early_smolensk/objectives.yml",
+          72
+        ]
+      ],
+      "call": null
+    },
+    "id_objective_name_full_Roslavl": {
+      "n": [],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/smolensk1943/objectives.yml",
+          25
+        ]
+      ],
+      "call": null
+    },
+    "id_ff_spec_dlc10_full": {
+      "n": [],
+      "refs": [
+        [
+          "base/data/entity_types/specialists/ff_spec_dlc10.yml",
+          4
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_name_super_brief_AdA": {
+      "n": [],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/hqs.yml",
+          166
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_name_super_brief_6SS": {
+      "n": [],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/hqs.yml",
+          298
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_name_super_brief_1BA": {
+      "n": [],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/hqs.yml",
+          70
+        ]
+      ],
+      "call": null
+    },
+    "id_hq_name_super_brief_Ka": {
+      "n": [],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/hqs.yml",
+          52
+        ]
+      ],
+      "call": null
+    }
+  }
+}

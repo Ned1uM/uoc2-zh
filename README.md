@@ -28,6 +28,10 @@
 
 [发布后全量复查](UoC2-ZH/reports/recheck-152/README.md)记录了 118 条待合并修订，含 [3 处史实订正](UoC2-ZH/reports/recheck-152/README.md#史实订正)和[已用卡牌的回收提示](UoC2-ZH/reports/recheck-152/runtime.md#背面朝上的卡牌)。另有 [10 条原版补缺](UoC2-ZH/reports/recheck-152/runtime.md#原版既有缺键及运行时边界)，涉及剧本编辑器目标全称、配属分队和司令部。[24 个修订的部队名称键](UoC2-ZH/reports/recheck-152/fit.md)已作离线试排。以上变更均未进入下载包。
 
+## 查询词条
+
+[下载离线词条索引](https://github.com/Ned1uM/uoc2-zh/raw/refs/heads/main/UoC2-ZH/reports/localization-trace/汉化词条索引.html) 后用浏览器打开，输入序号、名称或关卡即可查来源和共用位置。索引以 v1.5.2 为准，另列复查稿，使用时无需安装 Mod。详见[使用说明和离线证据](UoC2-ZH/reports/localization-trace/)。
+
 ## 项目导航
 
 [项目状态与下一步](PROJECT_STATUS.json) · [复核及额度控制](UoC2-ZH/REVIEW_PLAN.md)
