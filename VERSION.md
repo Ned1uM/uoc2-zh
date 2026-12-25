@@ -16,7 +16,7 @@
 
 ### 基础候选 v1.5.3-rc.1 与 D1 Alpha 7
 
-2026-12-25 · Windows Steam Build 25892462 · 简体中文。两个包已离线验收，均未安装或实测，分别等待验收和发布授权。D1 是专项试装，统一增强候选尚未发行。
+2026-12-25 · Windows Steam Build 25892462 · 简体中文。两个包已离线验收并联装实测，部分部队标题[初验通过](FEEDBACK.md#d1-alpha-7-联装初验)。两包仍须分别完成验收。D1 是专项试装，统一增强候选尚未发行。
 
 | 内容 | 来源或 SHA-256 |
 |---|---|
@@ -25,7 +25,7 @@
 | [D1 Alpha 7](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-d1-alpha7/UoC2-ZH/release/d1-alpha7/UoC2-ZH-D1-Alpha7.zip) · `enhanced-d1-alpha7` | `78a3d8855b3e68592f476bd6f967325bf163f3dc4d44d6092f90ac0684ace29b` |
 | [增强清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/release/d1-alpha7/manifest.json) · 标题字体 | `82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1` |
 
-[基础包验收](UoC2-ZH/reports/v1.5.3-rc.1-acceptance.md)核对 297 处改译、10 个补缺、零删除。增强包按候选 5,412 个完整标题与 10,631 个配对回归。5,284 个单行，128 个双行。保留[实机待验项](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)和[原尺寸对照](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-150.png)。
+[基础包验收](UoC2-ZH/reports/v1.5.3-rc.1-acceptance.md)核对 297 处改译、10 个补缺、零删除。增强包按候选 5,412 个完整标题与 10,631 个配对回归。5,284 个单行，128 个双行。保留[构建时的实机清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)和[原尺寸对照](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-150.png)。
 
 ### 稳定基础版与既有联装初验
 

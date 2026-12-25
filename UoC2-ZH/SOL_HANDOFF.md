@@ -15,10 +15,10 @@ python -B -X utf8 tools/project_status.py
 
 ## 当前工作与下一步
 
-- **当前候选**　基础稳定版仍为 v1.5.2，Alpha 6 联装初验仅适用于旧组合。主线已交付 [v1.5.3-rc.1](reports/v1.5.3-rc.1-acceptance.md)，研究分支交付 [D1 Alpha 7](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)。新组合仅离线验收，未安装、未实测。候选修订 297 条，另补 10 个无序号键。16,805 个英文分支已复核，保留 36 个中文独有形式和 22 条暂译。
-- **下一步**　等待用户授权安装和实机测试。按[关卡与文本](reports/v1.5.3-rc.1-acceptance.md#实机复测顺序)和[增强检查](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md)记录基础单装、联装、增援最终显示和只撤回增强包后的结果。开启忽略系统 UI 缩放，以 UI 150% 为准。两包转正各须独立授权。
+- **当前候选**　基础稳定版仍为 v1.5.2，Alpha 6 联装初验仅适用于旧组合。主线已交付 [v1.5.3-rc.1](reports/v1.5.3-rc.1-acceptance.md)，研究分支交付 [D1 Alpha 7](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)。新组合已安装，部分部队标题通过[联装初验](../FEEDBACK.md#d1-alpha-7-联装初验)。候选修订 297 条，另补 10 个无序号键。16,805 个英文分支已复核，保留 36 个中文独有形式和 22 条暂译。
+- **下一步**　“骷髅”“帝国”和第72师第266步兵团的标题已通过，无需补图。按[关卡与文本](reports/v1.5.3-rc.1-acceptance.md#实机复测顺序)和[增强检查](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md)核对其余样本、基础单装、增援窗口边缘和点击区及只撤回增强包后的结果。开启忽略系统 UI 缩放，以 UI 150% 为准。两包转正各须独立授权。
 - **复验**　按[复验命令](reports/v1.5.3-rc.1-acceptance.md#复验)及[补缺规则](../MAINTENANCE.md#按清单加入缺键)操作。历史 118 条通过 `check_revisions_152.py --historical` 重放，当前候选用 `check_release_153.py`。新改译见[专项表](reports/v1.5.3-military.csv)。不要用旧版 adjudicate.py 或 check_units.py 重写分片。
-- **边界**　UI-02 已关闭，UI-03、04、07 暂缓，UI-09 仅登记。D2、D3、v1.6.0 及后续版本均未启动，R1 仅规划。以[路线图](../ROADMAP.md)和[台账](../FEEDBACK.md)为准。
+- **边界**　UI-03、04、07 暂缓，UI-09 仅登记。D2、D3、v1.6.0 及后续版本均未启动，R1 仅规划。以[路线图](../ROADMAP.md)和[台账](../FEEDBACK.md)为准。
 
 ## 技能调用
 

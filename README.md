@@ -4,8 +4,8 @@
 
 | 下载 | 内容 | 状态 |
 |---|---|---|
-| [基础包 v1.5.3-rc.1 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3-rc.1/UoC2-ZH/release/v1.5.3-rc.1/UoC2_ZH_Proofread-v1.5.3-rc.1.zip) | 相对 v1.5.2 修订 297 条，另补 10 个缺键 | 候选，离线通过，待实测 |
-| [增强包 D1 Alpha 7 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-d1-alpha7/UoC2-ZH/release/d1-alpha7/UoC2-ZH-D1-Alpha7.zip) | 仅调整部队标题，按新词典重新排版，不含词典 | 配套候选的独立试装包，待实测 |
+| [基础包 v1.5.3-rc.1 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3-rc.1/UoC2-ZH/release/v1.5.3-rc.1/UoC2_ZH_Proofread-v1.5.3-rc.1.zip) | 相对 v1.5.2 修订 297 条，另补 10 个缺键 | 候选，部分部队标题通过联装初验 |
+| [增强包 D1 Alpha 7 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-d1-alpha7/UoC2-ZH/release/d1-alpha7/UoC2-ZH-D1-Alpha7.zip) | 仅调整部队标题，按新词典重新排版，不含词典 | 独立试装包，部分部队标题通过联装初验 |
 | [基础包 v1.5.2 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.2/UoC2-ZH/release/v1.5.2/UoC2_ZH_Proofread-v1.5.2.zip) | 简中词典，本版修订 500 条部队名称和 12 条兵种类型 | 正式版，可单独安装和卸载 |
 | [增强包 D1 Alpha 6 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/d1-alpha6/UoC2-ZH/release/d1-alpha6/UoC2-ZH-D1-Alpha6.zip) | 单位标题字体与布局，长名按整名缩小，少量分两行 | 可选试装，不含词典，可单独撤回 |
 
@@ -14,7 +14,7 @@
 | 基础包 | 增强包 | 已确认的范围 |
 |---|---|---|
 | v1.5.3-rc.1 | 不安装 | [基础包验收](UoC2-ZH/reports/v1.5.3-rc.1-acceptance.md)通过，原版字体下长标题仍可能越框 |
-| v1.5.3-rc.1 | D1 Alpha 7 | [离线配套检查](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)覆盖 5,412 个标题、10,631 个配对。单装、联装、增援与独立撤回均待实机 |
+| v1.5.3-rc.1 | D1 Alpha 7 | [离线配套检查](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)覆盖 5,412 个标题、10,631 个配对。[联装初验](FEEDBACK.md#d1-alpha-7-联装初验)已确认部分标题，单装、增援点击区和独立撤回待验 |
 | v1.5.3-rc.1 | D1 Alpha 6 或更早 | 不建议联装。旧版未按本次 163 个新增完整标题适配 |
 | v1.5.2 | 不安装 | 基础包可独立使用。原版字体下部分长名有超宽风险，单装画面未逐项实测 |
 | v1.5.2 或原样的 v1.5.2-rc.1 | D1 Alpha 6 | 2560×1351 窗口、UI 150% 联装初验正常。极长名、徽章和模型边界、增援最终显示与实机撤回仍待专项复测 |
