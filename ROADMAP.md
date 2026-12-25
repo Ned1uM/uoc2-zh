@@ -2,15 +2,28 @@
 
 全项目阶段、版本及优先级以[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)为准。调用链、资源字段、离线证据和复查工具统一维护在主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)。本页记录研究分支的方案及验收边界，具体执行以[项目状态](PROJECT_STATUS.json)及用户授权为准。
 
+## 阶段与交付条件
+
+《统一指挥 II》简体中文精校维护译文。《统一指挥 II》简体中文界面增强维护显示资源。两包配套测试，分别安装、卸载、验收和发布。增强包只有一个，依次纳入 D1、D2、D3。发布兼容表和版本规则以[主线 README](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md)和[主线 VERSION.md](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则)为准。
+
+| 增强版本规划 | 范围与交付条件 |
+|---|---|
+| v1.0.0-rc.1 → v1.0.0 | 收录 D1。先以基础包 v1.5.3-rc.1 配套开发和验证 D1 Alpha 7，再按目标词典确定增强候选。D1 完成离线与实机验收并取得独立发布授权后即可转正，D2、D3 可后续纳入 |
+| v1.1.0 | 在 D1 之上加入 D2 目标与计分面板 |
+| v1.2.0 | 在同包加入 D3 司令部及相关窗口 |
+| v1.3.0 | 配合基础包的正文排版，完善所需界面资源 |
+
+增强包用 `enhanced-v1.0.0-rc.1`、`enhanced-v1.0.0` 等标签，兼容修复使用补丁号。历史 `d1-alphaN` 标签和制品保留。清单与兼容表记录实际受测的基础版本和词典 SHA-256。正文等更新未影响增强项时，复核后可继续使用已发增强版本。紧急译文修复可单独发布。当前仍是基础 v1.5.2 配套 D1 Alpha 6 联装初验，表中增强版本均为后续规划。
+
 ## 方案 B 与推进顺序
 
-按 D1、D2、D3 顺序推进方案 B。定制字体提供整名排版，面板 YAML 只给指定面板字段接入字体或调整样式，中文专用 CSS 处理普通窗口。基础包维护译文，增强资源单独配套、验收与撤回。调用资料已归入主线，D1 Alpha 7、D2 Alpha 1 和 D3 Alpha 1 尚未开始开发。
+定制字体负责整名排版，面板 YAML 为指定字段接入字体或调整样式，中文专用 CSS 处理普通窗口。
 
-| 阶段 | 路径 | 验收重点 |
-|---|---|---|
-| D1 · UI-06 部队名称 | [Alpha 6](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md)已离线验收，与 v1.5.2-rc.1 [联装实机初验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)无异常。正式版沿用受测词典。后续 Alpha 7 拟为 16 个短名键、15 个不同标题补整名规则 | 按[主线试排](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/fit.md)复验复用规则、全部相关兵种、模型、徽章、蓝字及增援。对应全名键 16800 按实际控件另验 |
-| D2 · UI-01 目标与计分 | 优先研究独立字体经 objective 面板 YAML 接入指定字段，保留 5947 现译。主目标用 `objective_font`，额外目标用 `bonus_name_font`。保留同字体字段中的奖励数字可读性 | 检查列宁格勒-诺夫哥罗德与柳班。目标存在时，地图优先读 5947，改 5947 会影响地图，即使 1667 仍为全称。里程碑 8990 独立保留全称 |
-| D3 · UI-03 司令部 | 有新证据时优先试 `hq_sheet_chi.css` 的 `#hq_name`，查 4197、4190 和同类方面军。现译保留，UI-03 仍暂缓 | 核对地域、番号、层级、指挥点与将领。详情、选择器及增援提示分别核验 |
+| 专项 | 路径与验收重点 |
+|---|---|
+| D1 · UI-06 部队名称 | [Alpha 6](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md)已离线验收并有[联装实机初验](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)。Alpha 7 以最终 v1.5.3-rc.1 词典重算整名、兵种配对、分行、字号与位置，验极长名、蓝字、模型、徽章及增援。部队全名按实际控件另验 |
+| D2 · UI-01 目标与计分 | 优先用目标面板 YAML 为 `objective_font` 和 `bonus_name_font` 接入专用排版，核对奖励数字。追踪分数独立测。地图有目标时优先读 5947，改 5947 会影响地图，即使保留 1667。5947 现译、城市键 1667 和独立里程碑 8990 均保留 |
+| D3 · UI-03 司令部 | 有新证据时优先试 `hq_sheet_chi.css` 的 `#hq_name`，查 4197、4190 和同类方面军。详情、选择器及增援提示分别核实名称、指挥点和将领。UI-03 暂缓，保留现译 |
 
 ### D2 离线参考
 
@@ -24,22 +37,28 @@
 | 柳班进攻战 · 追踪目标，额外目标名称与说明分两行 | 分别 231、232 px，每行可用 255 px |
 | 两关 · 追踪分数 | 按场景测得 418 或 430 px，可用 337 px |
 
-追踪分数由 `score.yml` 的 `objective_font` 和 `objective_font_turns` 分别控制名称和期限，另查已完成状态及分值。UI-09 的 26 条记录由计分函数拼接 `Destroy` 或 `Keep … Alive`，仅登记，保留共用短名。[目标、计分与地图调用依据](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
+追踪分数由 `score.yml` 的 `objective_font` 和 `objective_font_turns` 分别控制名称和期限，另查已完成状态及分值。UI-09 的 26 条记录由计分函数拼接 `Destroy` 或 `Keep … Alive`，纳入 [R1](#r1-深层汉化可行性研究)，保留共用短名。[目标、计分与地图调用依据](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
 
 ## 界面适配与实测
 
 沿用[主线标准](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md#界面适配与实测)。开启“忽略系统 UI 缩放”（`ui.ignore_system_ui_scaling: true`），**D1、D2、D3 统一以 UI 150%（`ui.scale: 150`）作为唯一设计与常规实机验收基准**。同一控件随界面等比缩放，字号、位置、字距、分行和容许遮挡共用一套规则。
 
-- **面板。** 同一 Build、场景和窗口下观察文字与模型的相对位置。记录实际窗口尺寸与 UI 设置，按需对照官方中文、基础包、联装及撤回。不要求玩家切换缩放或分辨率重复测试。
+- **面板。** 同一 Build、场景和窗口下观察文字与模型的相对位置。记录实际窗口尺寸与 UI 设置，对照基础包单装、配套联装和实机独立撤回，必要时补官方中文对照。不要求玩家切换缩放或分辨率重复测试。
 - **离线。** 保留 100% 等其他比例的自动检查。取整引起的微小间距差异不单独阻止交付。出现实际裁切、缺字或遮挡关键信息时定位原因，有具体反馈再按原配置复现。Alpha 6 归档脚本的多画布检查保留用于复现。
-- **增援。** 44 px 为内部绘字字号。仍在 150% 下单独核对部队和司令部增援的最终显示、屏幕边缘裁切与点击区。见[实机复测清单](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#实机复测清单)及[反馈台账](FEEDBACK.md)。
+- **增援。** 44 px 为内部绘字字号。仍在 150% 下按已纳入的专项单独核对部队和司令部增援的最终显示、屏幕边缘裁切与点击区。见[实机复测清单](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#实机复测清单)及[反馈台账](FEEDBACK.md)。
 
 ## 全量文本长度排查计划
 
-见主线[全量文本长度排查计划](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md#全量文本长度排查计划)。
+基础包 v1.5.3 从 [118 条修订和 10 条补缺](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/README.md)出发，扩到同类军事专名专项。[旧稿试排](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/fit.md)的 24 个名称键、16 个未命中短名键和 15 个标题是原草稿范围，最终配套按冻结后的 v1.5.3-rc.1 重算。
+
+基础包 v1.6.0 分为 E1 全量排查、E2 长篇正文、E3 交互界面、E4 字幕与特殊文本。v1.7.0 史实、v1.8.0 机制与文体、v1.9.0 综合验收及 v2.0.0 远期目标由主线维护。[全量排查](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md#全量文本长度排查计划) · [阶段与交付条件](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md#阶段与交付条件)
 
 ## 长篇文本换行与排版优化
 
 UI-08 随主线[长篇文本换行与排版优化](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md#长篇文本换行与排版优化)处理。先核对《冬季风暴行动》7894 电报与 7895 形势说明各自的控件和入口。150% 下简报弹窗正文名义宽 666 px，战役选关侧栏正文名义宽 414 px。战役开场弹窗移除形势说明，独立剧本分支保留该区域，实际关卡入口仍需核实。按控件整理普通正文断行，保留语义分段、列表、变量和控制符。换行替换成空格仍保留同样的分词边界，以 SDL_ttf 离线测宽，两个样本连写后在弹窗均由 6 行变 5 行，7895 在侧栏仍为 8 行。[控件与复现资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
 
 UI-02 保持关闭，UI-04 与 UI-07 保持暂缓。22 条暂译和后续考证按[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)处理。
+
+## R1 深层汉化可行性研究
+
+此项仅列入长期规划，评估普通资源限制、解决途径、跨版本兼容性和维护成本，保留调用依据及未验项。范围包括计分面板英文拼接的 26 条记录、战斗工事 `entr` 和 `fort` 参数、编辑器初始 `Select Nationality` 及后续覆盖、运行时动态字号，以及跨时期复用同键。R1 不开发运行时补丁，也不阻塞基础包和增强包独立验收与发版。[主线 R1](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md#r1-深层汉化可行性研究) · [调用证据](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)

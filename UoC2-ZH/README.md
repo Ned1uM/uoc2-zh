@@ -1,16 +1,16 @@
-# 简中精校工作区
+# 界面增强工作区与历史复现
 
-[接手](SOL_HANDOFF.md) · [复核规则](REVIEW_PLAN.md) · [进度](PROGRESS.md) · [版本与验收](../VERSION.md) · [安装](../README.md) · [排版基准](../ROADMAP.md#界面适配与实测) · [D1 实机清单](reports/dynamic-font-feasibility/stage2/TESTS.md#实机复测清单)
+[接手](SOL_HANDOFF.md) · [复核规则](REVIEW_PLAN.md) · [v1.5.1 进度快照](PROGRESS.md) · [版本与验收](../VERSION.md) · [安装](../README.md) · [排版基准](../ROADMAP.md#界面适配与实测) · [D1 实机清单](reports/dynamic-font-feasibility/stage2/TESTS.md#实机复测清单)
 
-本工作树保留 v1.5.1 实验基线。D1 的离线检查见[研究复现](reports/dynamic-font-feasibility/stage2/README.md#复现)。下列词典工具只对应旧基线，当前基础汉化的审校和合并请到 [main](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/README.md)。
+本工作树维护《统一指挥 II》简体中文界面增强。现行双包配套计划见[阶段与交付条件](../ROADMAP.md#阶段与交付条件)，D1 的旧版检查见[研究复现](reports/dynamic-font-feasibility/stage2/README.md#复现)。以下词典工具和数据保留作 v1.5.1 复现。当前基础汉化的审校和合并在 [main 工作区](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/README.md)。
 
-## 工作数据
+## 冻结工作数据
 
-- `batches`、`reviews` 和 `review_queue` 保留初审、复核及交接证据。实时进度运行 `python -B -X utf8 tools/project_status.py`。仅在[合并节点](REVIEW_PLAN.md)用 `merge.py --apply` 生成 translation_status.json、进度和[对照表](reports/comparison.csv)。不要手改派生结果。report.py 生成[离线页](index.html)，其内容以最后导出时为准。
+- `batches`、`reviews` 和 `review_queue` 保留初审、复核及交接证据。查询冻结快照时运行 `python -B -X utf8 tools/project_status.py`。归档流程中的 `merge.py --apply` 会重建 translation_status.json、进度和[对照表](reports/comparison.csv)，仅在独立复现环境按[旧版合并规则](REVIEW_PLAN.md)运行。不要手改派生结果。report.py 生成[离线页](index.html)，其内容以最后导出时为准。
 - [术语表](GLOSSARY.md) · [文体](STYLE_GUIDE.md) · [风险线索与专名依据](ISSUES.md) · [待裁决](reports/questions.csv) · [早期记录](REVIEW_HISTORY.md)
 - [第一阶段调查](../UoC2-phase1/README.md)和[源指纹](../UoC2-phase1/inventory/files.json)只读。prepare.py 会重建任务及确认样本，仅用于隔离环境复现初始数据，日常禁止运行。
 
-## 按改动检查
+## 冻结工具与检查
 
 从本目录执行 `python -B -X utf8 tools/脚本名.py`。出现异常先查因，勿沿用旧报告。检查后核对修改范围和[格式表](reports/format.csv)。
 

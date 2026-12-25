@@ -1,6 +1,6 @@
-# 简中精校工作区
+# 简体中文界面增强研究工作区
 
 遵循[仓库约定](../AGENTS.md)。按 [Sol 指南](SOL_HANDOFF.md)选择对应流程。仅写仓库内授权范围，使用 `python -B -X utf8`，不用系统临时目录、付费服务，不动游戏、设置、存档和数值。中文沟通。
 
-- [当前术语](GLOSSARY.md)、[文体](STYLE_GUIDE.md)与只读[第一阶段术语](../UoC2-phase1/GLOSSARY.md)、[确认样本](../UoC2-phase1/samples.csv)联查。50 条样本不得改动，冲突交主代理。
-- 分片、抽检和验收见[复核规则](REVIEW_PLAN.md)。初审已完成，[历史协议](REVIEW_HISTORY.md)仅供追溯，不得据此续派、清空或重建分片。
+- 研究树的词典、术语和文体记录供 v1.5.1 复现。配套测试按[主线兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表)核对实际词典及指纹。现行[术语](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/GLOSSARY.md)与[文体](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/STYLE_GUIDE.md)由主线维护。[确认样本](../UoC2-phase1/samples.csv)共 50 条，只读，冲突交主代理。
+- 增强包见[分项验收清单](../RELEASE_CHECKLIST.md)，基础包见[主线复核规则](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/REVIEW_PLAN.md)。初审已完成，[历史协议](REVIEW_HISTORY.md)仅供追溯，不得据此续派、清空或重建分片。

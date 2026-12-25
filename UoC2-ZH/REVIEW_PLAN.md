@@ -1,6 +1,6 @@
 # 词条复核规则
 
-本页记录研究分支 v1.5.1 复现基线的词典流程。现行译名和改译合并规则以 [main](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/REVIEW_PLAN.md) 为准。D1 只做[排版与实测](../ROADMAP.md#界面适配与实测)，不修改基础译文。
+本页记录研究分支 v1.5.1 复现基线的词典流程。现行译名和改译合并规则以 [main](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/REVIEW_PLAN.md) 为准。本分支负责[界面增强与验证](../ROADMAP.md#界面适配与实测)，基础译文及复查合并在主线维护。
 
 ## 集中合并
 

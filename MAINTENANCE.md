@@ -1,4 +1,4 @@
-# D1 技术维护
+# 简体中文界面增强技术维护
 
 [接手指南](UoC2-ZH/SOL_HANDOFF.md) · [研究复现](UoC2-ZH/reports/dynamic-font-feasibility/stage2/README.md#复现) · [验收清单](RELEASE_CHECKLIST.md) · [基础包维护](https://github.com/Ned1uM/uoc2-zh/blob/main/MAINTENANCE.md)
 
@@ -7,6 +7,8 @@
 - [项目状态](PROJECT_STATUS.json)中的 `stable`、`candidate`、`scope` 和实测标记对应 v1.5.1 复现基线。[主线状态](https://github.com/Ned1uM/uoc2-zh/blob/main/PROJECT_STATUS.json)记录实际交付的基础包。历史构建过程见[原维护说明](https://github.com/Ned1uM/uoc2-zh/blob/5a6694178f09c8bde4a1e46b8b70709c0faa995b/MAINTENANCE.md)。
 - [Alpha 6 清单](UoC2-ZH/release/d1-alpha6/manifest.json)记录打包时状态。[联装实机记录](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)对应 v1.5.2-rc.1，正式版沿用受测词典。保留归档的 ZIP、随包说明和清单。
 - 复现旧版本时按[该版脚本和输入](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a6-report.md#复现)核对离线结果，不用新词典替换基线。基础译名、配套字体和展示控件分别记录。
+
+- 当前维护对象为统一增强包。D1、D2、D3 内部逐项纳入。双包发版条件见[研究路线](ROADMAP.md#阶段与交付条件)，配套关系、基础版本与词典指纹见[主线 README](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md)。基础包正文变化未触及增强项时，复核实际影响并更新配套记录即可沿用旧增强版。紧急译文修复可先单发。
 
 ## 改译时的长度检查
 
@@ -26,6 +28,6 @@ Build、字体、词典或面板样式变化时，先核对原版加载路径、
 Get-FileHash -Algorithm SHA256 -LiteralPath "$env:LOCALAPPDATA\.uoc2\_packages\UoC2_ZH_Proofread\localization\chi\strings.yml"
 ```
 
-分别对照[基础词典清单](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/release/v1.5.2/manifest.json)的 `yaml_sha256` 和 [D1 清单](UoC2-ZH/release/d1-alpha6/manifest.json)的 `files_sha256`。获准启动后核对本次日志的加载顺序、语言及资源错误。画面以实际观察或脱敏截图为准。
+按实际组合到[主线兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md)核对记录的基础版本和词典指纹。复现 Alpha 6 联装时，对照[基础词典清单](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.2/UoC2-ZH/release/v1.5.2/manifest.json)的 `yaml_sha256` 和 [D1 清单](UoC2-ZH/release/d1-alpha6/manifest.json)的 `files_sha256`。获准启动后核对本次日志的加载顺序、语言及资源错误。画面以实际观察或脱敏截图为准。
 
 退出游戏后将整个增强包目录移出 `_packages`，保留基础包。获准重启时与单装画面对照，检查字体、位置和点击区是否恢复。切换语言、升级游戏或换用其他面板补丁前先撤回增强包。基础包另按[主线流程](https://github.com/Ned1uM/uoc2-zh/blob/main/MAINTENANCE.md#升级与回退)回退。

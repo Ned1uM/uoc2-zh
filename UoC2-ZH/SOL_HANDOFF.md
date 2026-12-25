@@ -1,6 +1,6 @@
 # Sol 接手指南
 
-> 本工作树维护界面增强研究和 D1，保留 v1.5.1 复现基线。先按两级 AGENTS.md 核对分支与授权。基础汉化改译、集中合并及发版使用 [main 的交接流程](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/SOL_HANDOFF.md)。
+> 本工作树维护统一的简体中文界面增强包，保留 v1.5.1 复现基线。先按两级 AGENTS.md 核对分支与授权。基础汉化改译、集中合并及发版使用 [main 的交接流程](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/SOL_HANDOFF.md)。
 
 [仓库约定](../AGENTS.md)规定授权分支、对应工作树、远端与权限。在仓库根目录运行：
 
@@ -9,7 +9,7 @@ Set-Location -LiteralPath '.\UoC2-ZH'
 python -B -X utf8 tools/project_status.py
 ```
 
-[状态文件](../PROJECT_STATUS.json)给出稳定版、候选、阶段、暂停项、证据与下一步。只问状态时到此为止。候选累计范围不等于本轮新增复核数。历史报告与旧标签只按需查阅，不能触发任务。
+[状态文件](../PROJECT_STATUS.json)的稳定版、候选和实测标记对应 v1.5.1 冻结基线，下一步字段记录现行计划。基础包实时状态查[主线状态](https://github.com/Ned1uM/uoc2-zh/blob/main/PROJECT_STATUS.json)。复现报告和旧标签按需查阅。
 
 **交付终点为指定 GitHub 仓库。** 词条完成后给出提交链接，版本完成后给出对应包与验收记录链接。核实远端即停，不额外复制、解压到游戏目录、安装或启动游戏。无实测证据时标明未测，不据此转为稳定版。
 
@@ -17,9 +17,9 @@ python -B -X utf8 tools/project_status.py
 
 研究分支 `D1/enhanced-dynamic-font` 先读 [Alpha 6 离线验收](reports/dynamic-font-feasibility/stage2/d1-a6-report.md)和[实机初验与复测](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)。用户联装测试反馈正常，D1 保留 Alpha 6。各 Alpha 互斥，仅限简中。配套复核稿 `40ec303` 与 v1.5.2 正式词典一致。基础译文再变时须重核[整名配对](reports/dynamic-font-feasibility/stage2/d1-a6-report.md#两代复核稿的配套检查)。
 
-**排版与复测**　按[统一基准](../ROADMAP.md#界面适配与实测)执行。开启忽略系统 UI 缩放，设计和常规实机只用 150%。保留其他比例的离线检查。增援窗按最终显示独立验收。主线[待合并的 24 个名称键](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/recheck-152/fit.md)须在新组合交付前复验。Alpha 7 拟补 16 个短名键、15 个不同标题，现有试排沿用 Alpha 6。
+**排版与复测**　按[统一基准](../ROADMAP.md#界面适配与实测)开启“忽略系统 UI 缩放”。UI 150% 用于设计和常规实机，其他比例离线防裁切，增援按最终图像和点击区独立验收。获准开发后先用最终 v1.5.3-rc.1 词典重算 D1 Alpha 7 的整名及兵种。旧稿试排范围见[待验清单](reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-7-待验范围)。
 
-方案 B 的定制字体、中文 CSS 与面板 YAML 分工见[研究路线](../ROADMAP.md#方案-b-与推进顺序)。全项目进度以[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)为准，调用证据和复查工具在主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)维护。
+方案 B 分工见[研究路线](../ROADMAP.md#方案-b-与推进顺序)。D1、D2、D3 逐项纳入同一增强包。首版 D1 完整验收并取得独立发布授权后即可转正，后续专项及 [R1](../ROADMAP.md#r1-深层汉化可行性研究)分别按规划推进。全项目阶段以[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)为准，调用证据和复查工具在主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)维护。
 
 ## 技能调用
 

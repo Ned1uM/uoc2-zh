@@ -4,7 +4,7 @@
 
 接手时先确认 `git rev-parse --show-toplevel`、`git remote get-url origin` 和 `git status --short --branch`。联网维护时获取授权分支的远端状态。若对应工作树干净且仅落后于该远端分支，可快进同步。若有本地未提交改动或分支分歧，先分析并保留所有已有工作，禁止直接覆盖或强制推送。主窗口独立验收通过后，将本次授权变更提交并同步到指定仓库的授权分支，确认远端提交。跨分支同步只移植本次授权变更，不夹带其他改动。查询状态或讨论不触发修改、提交或推送。
 
-基础包以 `main` 为准。研究工作树的本地 `research/enhanced-dynamic-font` 跟踪远端 `D1/enhanced-dynamic-font`，两端名称不同。保留研究分支的冻结词典基线，不把增强包或试验改动并入稳定版。两包分别授权、验收和发版。
+《统一指挥 II》简体中文精校在 `main` 维护。《统一指挥 II》简体中文界面增强在研究分支维护，本地 `research/enhanced-dynamic-font` 跟踪远端 `D1/enhanced-dynamic-font`。D1、D2、D3 逐项纳入同一增强包。两包配套测试、独立安装卸载和验收发布，增强制品不带词典。冻结的 v1.5.1 词典和工具用于研究复现。现行兼容表和版本规则见[主线 README](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md)及[版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则)。
 
 方案 B 的资源分工与阶段边界见[研究路线](ROADMAP.md#方案-b-与推进顺序)。[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)维护全项目规划，[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)统一维护逆向证据和复查工具。本分支保留增强包和历史复现入口，文档维护与后续开发分别授权。
 
@@ -33,7 +33,7 @@
 
 ## 后续维护的主要目标
 
-常规首轮复核已结束。新增英文分支按[复核规则](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/REVIEW_PLAN.md#集中合并)计算进度。复查和订正已验收词条不重复计数，先留证据与待决项。获准交付改译时按稳定快照冻结范围，核验后集中合并。只有实际译文变化且需要交付时才构建。公开发布和其他外部上传须另获明确授权。
+常规首轮复核已结束。新增英文分支按[复核规则](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/REVIEW_PLAN.md#集中合并)计算进度。复查和订正已验收词条不重复计数，先留证据与待决项。获准交付改译时按稳定快照冻结范围，核验后集中合并。按各包的实际变更和交付授权构建。公开发布和其他外部上传须另获明确授权。
 
 **交付仅到指定 GitHub 仓库。** 新词条验收后同步分片和证据，新版本完成后同步仓库内制品、清单及对应标签。核对远端后提供链接即结束。本地工作树仅用于必要的编辑、构建、验证和 Git 同步，不另存交付副本，不更新本机已装 Mod，不改游戏目录或启动游戏。仅在用户另行明确要求本机操作时执行对应步骤。
 

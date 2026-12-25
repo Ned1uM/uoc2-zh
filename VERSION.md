@@ -41,6 +41,9 @@
 
 ## 版本规则
 
-- 修订号用于已确认的局部错误和小范围兼容修复。次版本用于成组优化。重大兼容性或安装方式变化再考虑主版本。[路线图](ROADMAP.md)中的版本号仅为建议，不代表开发已启动或已承诺发布。
+现行两包的版本规则以[主线 VERSION.md](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则)为准。受测组合和适配范围见[主线兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表)，基础词典 SHA-256 见[主线版本记录](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#当前配套)。上文保留 v1.5.1 基线，当前增强版规划见[阶段与交付条件](ROADMAP.md#阶段与交付条件)。
+
+增强版本使用 `enhanced-v1.0.0-rc.1`、`enhanced-v1.0.0` 等标签，兼容修复使用补丁号。原 `d1-alphaN` 和基础包版本标签继续用于各自的归档复现。
+
 - 同一版本目录、标签与压缩包固定不变。新版本建立独立目录，记录来源、适配 Build、指纹、改动和测试范围。回退按[维护流程](MAINTENANCE.md)进行。
 - 当前稳定版以 [main 版本记录](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md)及相应标签为准。本页 v1.5.1 仅为研究复现基线。[D1 Alpha 6](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)保持独立试装状态。
