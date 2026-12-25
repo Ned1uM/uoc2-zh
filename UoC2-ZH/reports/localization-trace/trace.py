@@ -13,7 +13,7 @@ from collections import Counter, defaultdict
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from probe import (GAME, HERE, MEMBER, REPO, codes, experiment, read_code,
-                   release_bytes, release_strings, require_build, sha)
+                   release_bytes, release_strings, decode_strings, require_build, sha)
 from dynamic_refs import collect
 
 REPORTS = REPO / "UoC2-ZH/reports"
@@ -138,22 +138,44 @@ def check_installed():
     print("已核对本机基础词典和增强包四个文件。")
 
 
-def attach_changes(keys, values):
-    changes = read_csv(REPORTS / "recheck-152/changes.csv")
-    for row in changes:
-        n, _, name, _, before, after = row[:6]
-        rec = keys[name]
-        required(rec["n"] == [[int(n), ""]] and "draft" not in rec and
-                 values[name] == before.replace("↵", "\n") and before != after,
-                 "修订序号、键或基线不符 " + n)
-        rec["draft"] = after.replace("↵", "\n")
-        if row[-1]:
-            rec["fit"] = row[-1]
+def candidate_bytes():
+    folder = REPORTS.parent / "release/v1.5.3-rc.1"
+    meta = json.loads((folder / "manifest.json").read_bytes())
+    path = folder / "UoC2_ZH_Proofread-v1.5.3-rc.1.zip"
+    required(meta["version"] == folder.name and meta["source_version"] == "v1.5.2"
+             and meta["archive"] == path.name and sha(path.read_bytes()) == meta["zip_sha256"],
+             "候选包或来源变化")
+    with zipfile.ZipFile(path) as archive:
+        required(archive.namelist() == [MEMBER], "候选 ZIP 目录异常")
+        data = archive.read(MEMBER)
+    required(sha(data) == meta["yaml_sha256"] ==
+             "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+             "候选词典变化，须重审引用及改译")
+    return data
+
+
+def attach_changes(keys, values, candidate, line_numbers):
+    initial = read_csv(REPORTS / "recheck-152/changes.csv")
+    military = read_csv(REPORTS / "v1.5.3-military.csv")
+    required((len(initial), len(military)) == (118, 179), "候选改译表行数变化")
+    edits = [(*row[:6], row[-1]) for row in initial]
+    edits.extend((row[0], "units", *row[1:5], "") for row in military)
     for key, call in CALLS.items():
         keys[key]["call"] = call
-    required(all(keys[row[2]]["hits"] or keys[row[2]].get("call") for row in changes),
-             "修订中有未核对的调用位置")
-    return len(changes)
+    for n, module, name, _, before, after, fit in edits:
+        rec = keys[name]
+        required(rec["n"] == [[int(n), ""]] and rec["module"] == module and "draft" not in rec
+                 and values[name] == before.replace("↵", "\n")
+                 and candidate[name] == after.replace("↵", "\n") and before != after,
+                 "修订序号、键或译文不符 " + n)
+        required(rec["hits"] or rec.get("call"), "修订中有未核对的调用位置 " + n)
+        rec["draft"] = candidate[name]
+        rec["candidate_line"] = line_numbers[name]
+        if fit:
+            rec["fit"] = fit
+    required({k for k, v in values.items() if candidate[k] != v} == {r[2] for r in edits},
+             "候选与两份改译清单的差异不符")
+    return len(edits)
 
 
 def build():
@@ -163,13 +185,18 @@ def build():
     released = release_bytes().decode("utf-8-sig")
     released_at={m[1]:line for line,s in enumerate(released.splitlines(),1)
                   if (m:=re.match(r'^"(idp?_\w+)":',s))}
+    payload = candidate_bytes()
+    candidate = decode_strings(payload)
+    lines = {m[1]: i for i, line in enumerate(payload.decode("utf-8-sig").splitlines(), 1)
+             if (m := re.match(r'^"(idp?_\w+)":', line))}
     rows=read_csv(REPORTS/"comparison.csv")
-    required([int(r[0]) for r in rows] == list(range(1, 16842)) and {r[2]:r[5] for r in rows}==values,"序号表不再匹配 v1.5.2 正式包")
+    required([int(r[0]) for r in rows] == list(range(1, 16842)) and {r[2] for r in rows} == values.keys() and
+             all(candidate[r[2]] == r[5] for r in rows), "序号表与两版词典不符")
     keys={}
     for r in rows:
         n,category,name,_,_,text=r[:6]
         root,_,branch=name.partition("/")
-        preview=" ".join(text.split())
+        preview=" ".join(values[name].split())
         key=keys.setdefault(root,dict(module=category,n=[],preview=preview[:32],truncated=len(preview)>32,
                                       src=r[11],line=r[12],chi=released_at[root]))
         key["n"].append([int(n),branch])
@@ -184,8 +211,10 @@ def build():
              sha((REPORTS/"recheck-152/supplements.csv").read_bytes()) ==
              "b538cbcb713794b18baed509e17b96e69e53fcd7a22d3916507d872d3e0d24ef" and not {r[0] for r in supp}.intersection(set(keys)|by_lang["chi"]|by_lang["eng"]),
              "补缺清单或原版词典已有变化")
+    required(set(candidate) == set(values) | {r[0] for r in supp} and
+             all(candidate[r[0]] == r[1] for r in supp), "候选补缺不符")
     for r in supp:
-        keys[r[0]]=dict(module="待补缺",n=[],preview=r[1],src="",line="",context=r[3])
+        keys[r[0]]=dict(module="候选补缺",n=[],preview=r[1],src="",line="",context=r[3],candidate_line=lines[r[0]])
     files,refs,totals=get_refs(keys)
     evidence=experiment()
     indices={f:i for i,f in enumerate(files)}
@@ -212,7 +241,8 @@ def build():
              "引用范围有变化，先复核动态拼键、词典及游戏资源")
     for k,rec in keys.items():
         rec["hits"]=refs.get(k,[])
-    totals["pending_edits"] = attach_changes(keys, values)
+    totals["candidate_edits"] = attach_changes(keys, values, candidate, lines)
+    evidence["candidate_yaml_sha256"] = sha(payload)
     totals["manual_calls"] = len(CALLS)
     scores=evidence["score_labels"]
     for row in scores:

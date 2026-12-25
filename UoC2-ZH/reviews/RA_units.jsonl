@@ -7,9 +7,9 @@
 {"n": 14927, "text": "第169侦察营", "note": "原文 Auklf-Abt. 是 Aufkl-Abt. 的拼写倒置，引用为德军骑兵。 引用：ger_cav_39。"}
 {"n": 14941, "text": "英国第1近卫旅", "note": "Gds. 为 Guards，旅番号第1。 引用：uk_inf_42。"}
 {"n": 14942, "text": "英国第2及第1空降旅", "note": "原文顺序为 2 & 1，均为空降旅。 引用：uk_ab_42。"}
-{"n": 14948, "text": "第1班达部队", "note": "Banda 是当地非正规部队称谓，引用为意军殖民部队，非军。 引用：ita_col_dlc6。"}
-{"n": 14949, "text": "第2班达部队", "note": "Banda 是当地非正规部队称谓，引用为意军殖民部队，非军。 引用：ita_col_dlc6。"}
-{"n": 14950, "text": "第3班达部队", "note": "Banda 是当地非正规部队称谓，引用为意军殖民部队，非军。 引用：ita_col_dlc6。"}
+{"n": 14948, "text": "第1非正规队", "note": "意属东非 Banda 是当地非正规编组。保留罗马数字所指的队号，不视为人名。（专项表 14948，意9）"}
+{"n": 14949, "text": "第2非正规队", "note": "意属东非 Banda 是当地非正规编组。保留罗马数字所指的队号，不视为人名。（专项表 14949，意9）"}
+{"n": 14950, "text": "第3非正规队", "note": "意属东非 Banda 是当地非正规编组。保留罗马数字所指的队号，不视为人名。（专项表 14950，意9）"}
 {"n": 14953, "text": "第211炮兵连", "note": "意大利语 Batteria 是炮兵连。 引用：ita_a_towed_at_dlc8, ita_allied_dlc8。"}
 {"n": 14954, "text": "第306炮兵连", "note": "意大利语 Batteria 是炮兵连。 引用：ita_a_towed_at_dlc8, ita_allied_dlc8。"}
 {"n": 14955, "text": "第763炮兵连", "note": "意大利语 Batteria 是炮兵连。 引用：ita_a_towed_arty_dlc8_opt, ita_allied_dlc8。"}
@@ -17,8 +17,8 @@
 {"n": 14957, "text": "“拉戈”炮兵连", "note": "意大利语 Batteria 是炮兵连。 引用：ita_a_towed_arty_dlc8_opt, ita_allied_dlc8。"}
 {"n": 14959, "text": "施工营", "note": "Bau Btl. 为施工营。 引用：ger_winf3_dlc9。"}
 {"n": 14960, "text": "施工部队", "note": "Bau Truppen 为施工部队；引用包括工兵。 引用：ger_eng_dlc4, ger_sich_dlc4。"}
-{"n": 14966, "text": "第7贝尔萨列里团", "note": "Bersaglieri 指意大利快速步兵，Reg. 为团。 引用：ita_arty_towed_dlc6, ita_mot_dlc6。"}
-{"n": 14967, "text": "第9贝尔萨列里团", "note": "Bersaglieri 指意大利快速步兵，Reg. 为团。 引用：ita_eng_39, ita_mot_dlc6。"}
+{"n": 14966, "text": "第7轻步兵团", "note": "Bersaglieri 是意大利轻步兵兵种，与 14421、3106、3376、3862 一致，保留团号。（专项表 14966，意6）"}
+{"n": 14967, "text": "第9轻步兵团", "note": "Bersaglieri 是意大利轻步兵兵种，与 14802、3106、3376、3862 一致，保留团号。（专项表 14967，意6）"}
 {"n": 14972, "text": "边境警卫队", "note": "Border Guards 指边境警卫，引用为挪威步兵。 引用：nor_inf_40。"}
 {"n": 14982, "text": "罗马尼亚第1要塞旅", "note": "Fort. 指要塞，引用为罗马尼亚步兵。 引用：rom_inf_41, rom_inf_dlc3。"}
 {"n": 14984, "text": "罗马尼亚第2要塞旅", "note": "Fort. 指要塞，引用为罗马尼亚步兵。 引用：rom_inf_41, rom_inf_dlc3。"}
@@ -48,8 +48,8 @@
 {"n": 15443, "text": "第138山地猎兵团", "note": "GJR 为 Gebirgsjäger-Regiment，引用为德军山地步兵。 引用：ger_eng_42, ger_geb_40。"}
 {"n": 15467, "text": "第100山地猎兵团", "note": "GjR 为 Gebirgsjäger-Regiment，引用为德军山地步兵。 引用：ger_geb_40。"}
 {"n": 15468, "text": "第85山地猎兵团", "note": "GjR 为 Gebirgsjäger-Regiment，引用为德军山地步兵。 引用：ger_geb_40。"}
-{"n": 15968, "text": "E军级支队", "note": "Korps-Abteilung 为军级支队，不是军团营。 引用：ger_inf_dlc8。"}
-{"n": 15969, "text": "C军级支队", "note": "Korps-Abteilung 为军级支队，与 E 的军制一致。 引用：ger_inf_dlc8。"}
+{"n": 15968, "text": "E军级集群", "note": "1943 年11月 Korps-Abteilung E 与 15944 的 K. Abt. 同一称法。对照 15970，不按军番号处理。（专项表 15968，德4）"}
+{"n": 15969, "text": "C军级集群", "note": "1943 年11月 Korps-Abteilung C 与 15942 的 K. Abt. 同一称法。对照 15970，不按军番号处理。（专项表 15969，德4）"}
 {"n": 15974, "text": "克拉科夫骑兵旅", "note": "BK 为波兰骑兵旅，引用为波兰骑兵。 引用：pol_cav_39。"}
 {"n": 15977, "text": "克雷索瓦骑兵旅", "note": "BK 为波兰骑兵旅，引用为波兰骑兵。 引用：pol_cav_39。"}
 {"n": 15982, "text": "远程沙漠群", "note": "LRDG 为 Long Range Desert Group，引用为英国机动及侦察部队。 引用：uk_mot_dlc7, uk_recon_dlc6_opt。"}

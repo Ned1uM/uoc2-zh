@@ -25,7 +25,7 @@
 {"n": 11379, "text": "党卫军第19拉脱维亚武装掷弹兵师", "note": "Lett. SS和11042拉脱维亚名称一致，保留番号；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ss_leg_dlc9。"}
 {"n": 11051, "text": "第15装甲掷弹兵师", "note": "Pzgr游戏装甲掷弹兵模型，按同番号和类别处理；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ger_pzgr_dlc10；俄文 15. PzGr。"}
 {"n": 13247, "text": "第3装甲掷弹兵师", "note": "Pzgr游戏装甲掷弹兵模型，按同番号和类别处理；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ger_pzgr_dlc10。"}
-{"n": 11059, "text": "第15步枪旅", "note": "原文Schützen-Brigade明确旅级，与德军步兵模型对应；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ger_inf_dlc7。"}
+{"n": 11059, "text": "第15步兵旅", "note": "与 16470 的第15旅同为 Schützen-Brigade。另参 10661、16471、16473。（专项表 11059，词典互证）"}
 {"n": 11065, "text": "党卫军第15武装掷弹兵师", "note": "WGD-SS同12422、12987术语及武装军团模型；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ss_wleg_dlc10。"}
 {"n": 11082, "text": "第162突厥斯坦步兵师", "note": "Turk指突厥斯坦的同番号162，两个德步兵资源统一已存在译名；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 ger_inf_dlc8。"}
 {"n": 11083, "text": "第162突厥斯坦步兵师", "note": "Turk指突厥斯坦的同番号162，两个德步兵资源统一已存在译名；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_inf_42。"}
@@ -36,12 +36,12 @@
 {"n": 11147, "text": "第16机械化军（一部）", "note": "俄文МК对应机械化军，elements部分兵力，修正层级；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_tank_41；俄文 16-й МК (подразделения)。 表示部分兵力的白字尾注统一写“（一部）”。"}
 {"n": 11164, "text": "第16步兵军残部", "note": "俄文СК及英文RC一致指步兵军，remnants残部；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_inf_41；俄文 Остатки 16-го СК。"}
 {"n": 11170, "text": "党卫军第16“党卫军全国领袖”装甲掷弹兵师", "note": "v1.5.2 1944-02-15至1945-03-12，蓝字3971。RF-SS 指职衔 Reichsführer SS，联查11171，区别同名突击旅。见专项表 11170。"}
-{"n": 11176, "text": "第16突尼斯部队", "note": "北非维希步兵模型，源只给番号与地域/混合称谓；保留编号，不推定集团军或师团层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_inf_dlc7。"}
-{"n": 11237, "text": "第17塞内加尔部队", "note": "北非维希步兵模型，源只给番号与地域/混合称谓；保留编号，不推定集团军或师团层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_inf_dlc7。"}
-{"n": 11912, "text": "第22阿尔及利亚部队", "note": "北非维希步兵模型，源只给番号与地域/混合称谓；保留编号，不推定集团军或师团层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_inf_dlc7。"}
+{"n": 11176, "text": "第16突尼斯步兵团", "note": "16e RTT 对照同军制 13663。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 11176，法1）"}
+{"n": 11237, "text": "塞内加尔第17散兵团", "note": "17e RTS 对照 12440 的 15e RTS。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 11237，法1）"}
+{"n": 11912, "text": "阿尔及利亚第22散兵团", "note": "22e RTA 对照 11670。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 11912，法1）"}
 {"n": 12070, "text": "第24摩洛哥部队", "note": "北非维希步兵模型，源只给番号与地域/混合称谓；保留编号，不推定集团军或师团层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_inf_dlc7。"}
-{"n": 12071, "text": "第24混合部队", "note": "北非维希步兵模型，源只给番号与地域/混合称谓；保留编号，不推定集团军或师团层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_inf_dlc7。"}
-{"n": 12397, "text": "第29阿尔及利亚部队", "note": "北非维希步兵模型，源只给番号与地域/混合称谓；保留编号，不推定集团军或师团层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_inf_dlc7。"}
+{"n": 12071, "text": "第24殖民地混编团", "note": "24e RMC，区别 12070 的 Marocain，不能改写后者。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 12071，法1）"}
+{"n": 12397, "text": "阿尔及利亚第29散兵团", "note": "29e RTA 对照 11670。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 12397，法1）"}
 {"n": 14510, "text": "第7突尼斯部队", "note": "北非维希步兵模型，源只给番号与地域/混合称谓；保留编号，不推定集团军或师团层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_inf_dlc7。"}
 {"n": 11215, "text": "第17轻型步兵师", "note": "DLI法语轻步兵师，法国步兵模型支持；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 fr_inf_40。"}
 {"n": 11324, "text": "党卫军第18“霍斯特·威塞尔”志愿装甲掷弹兵师", "note": "v1.5.2 1944-10-05至1945-03-12，蓝字3971。HW 即 Horst Wessel。核第18师志愿装甲掷弹兵编制，专名按16425统一。见专项表 11324。"}
@@ -68,7 +68,7 @@
 {"n": 11440, "text": "伞兵旅第1营", "note": "Btl营，Para Bde伞兵旅，按修饰关系排列；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 uk_ab_dlc7。"}
 {"n": 11443, "text": "达拉谟轻步兵团第1营", "note": "Btl为营，Durham Light inf.团名，英国步兵模型；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 uk_inf_dlc7。"}
 {"n": 11464, "text": "第1殖民地步兵师", "note": "DIC为殖民地步兵师，殖民地步兵模型；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 fr_col_40。"}
-{"n": 11482, "text": "第1伞兵猎兵师", "note": "FJg空降猎兵缩写，游戏德伞兵模型，与伞兵师术语一致；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_fsjg_dlc9。"}
+{"n": 11482, "text": "第1空降猎兵师", "note": "FJg 对照 11484 的 FjD，消除伞兵猎兵两次释义。兵种 3727 仍显示德国伞兵。（专项表 11482，德3）"}
 {"n": 11508, "text": "近卫第1筑垒地域", "note": "GUR 与 Guards Fortified Reg. 对照 11507，国别和筑垒地域见既有德俄对读，统一苏军近卫称号在番号前。"}
 {"n": 11514, "text": "第1山地师", "note": "Geb/Gebirgs.为山地部队，源未明写师旅的简码按同类山地师表示；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_geb_dlc8。"}
 {"n": 13193, "text": "第3山地师", "note": "Geb/Gebirgs.为山地部队，源未明写师旅的简码按同类山地师表示；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_geb_dlc8。"}
@@ -90,15 +90,15 @@
 {"n": 11652, "text": "德国第1空降猎兵团第1营第1、2连", "note": "v1.5.2 预置，开局1940-04-09，蓝字3727。德军空军地面单位或空降猎兵。按原单位隶属补国别，不改变连营顺序、主力或部分兵力。见专项表 11652。"}
 {"n": 11558, "text": "第1骑兵师", "note": "南斯拉夫骑兵模型，Konica为骑兵，Div.师；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 yug_cav_41；俄文 1. Potiska Div.。"}
 {"n": 12514, "text": "第2骑兵师", "note": "南斯拉夫骑兵模型，Konica为骑兵，Div.师；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 yug_cav_41。"}
-{"n": 11577, "text": "匈牙利第1山地部队", "note": "MTN山地，未明示层级，避免山脉部队误译；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 hun_inf_41。"}
-{"n": 14330, "text": "第72山地部队", "note": "MTN山地，苏军山地模型，未明示层级；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_mtn_41。"}
+{"n": 11577, "text": "匈牙利第1山地旅", "note": "喀尔巴阡集群 1941 年第1山地旅，对照 11544，区别后期师级 11545。（专项表 11577，匈1）"}
+{"n": 14330, "text": "第72山地步兵师", "note": "1941 年6月西南方面军第26集团军第8步兵军下辖第72山地步兵师。MTN 结合番号与时间判明。（专项表 14330，苏3）"}
 {"n": 11585, "text": "第1步兵师", "note": "斯洛伐克步兵模型、PD步兵师，保留；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 svk_inf_dlc8。"}
-{"n": 11588, "text": "波兰第1山地部队", "note": "波兰山地模型，PL国别及Mtn山地，源省级别；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 pol_mtn_39。"}
-{"n": 12531, "text": "波兰第2山地部队", "note": "波兰山地模型，PL国别及Mtn山地，源省级别；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 pol_mtn_39。"}
+{"n": 11588, "text": "波兰第1山地旅", "note": "1939 年波兰山地旅战序与同包 11427 的 BG 相合。仅名册可查，不认定关卡部署。（专项表 11588，波2）"}
+{"n": 12531, "text": "波兰第2山地旅", "note": "1939 年波兰山地旅战序与同包 12434 的 BG 相合。仅名册可查，不认定关卡部署。（专项表 12531，波2）"}
 {"n": 11605, "text": "南非第1步兵师", "note": "南非师级模型（sa_inf_div），SAD国别师级对应；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 sa_inf_div_dlc6。"}
 {"n": 11613, "text": "党卫军第1“阿道夫·希特勒警卫旗队”装甲师", "note": "对应11614同番号LSSAH全称，补PzD类别；实际资源 base/data/scenarios/wacht_am_rhein.usc/units.yml，模型 ss_pz_43；俄文 1. SS-PzD «LAH»。"}
 {"n": 11617, "text": "斯洛伐克快速师", "note": "斯洛伐克语快速师，机动模型，纠正为集团军；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 svk_mot_dlc4；俄文 Rychlá divize。"}
-{"n": 11618, "text": "第1摩洛哥斯帕希骑兵部队", "note": "源Spahi Mar.，模型为维希骑兵，Mar.可表摩洛哥，原海军步兵不符；不推定师；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_cav_dlc7。"}
+{"n": 11618, "text": "第1摩洛哥斯帕希骑兵团", "note": "1er RSM 与 13642 的斯帕希团对照。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 11618，法1）"}
 {"n": 11641, "text": "克罗地亚第1突击师", "note": "v1.5.2 1944-10-02，蓝字3610。按克罗地亚师的编制处理。仅有 Udarna 的词条加“突击”。见专项表 11641。"}
 {"n": 11642, "text": "第1人民山地师", "note": "VGeb源缩写、德山地模型吻合；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 ger_geb_dlc9。"}
 {"n": 11644, "text": "捷克斯洛伐克第1军", "note": "Sbor军级，捷克斯洛伐克步兵模型；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 cz_s_inf2_dlc9。"}
@@ -107,7 +107,7 @@
 {"n": 14422, "text": "7,8,12. 独立防御部队", "note": "俄文ОИП为独立机枪营体系的缩写仍有炮兵疑点，原BRO编号保留，避免将并列编号误译为单一防御工事团；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_inf_41；俄文 7,8,12. ОИП。"}
 {"n": 14885, "text": "9-10. 独立防御部队", "note": "俄文ОИП为独立机枪营体系的缩写仍有炮兵疑点，原BRO编号保留，避免将并列编号误译为单一防御工事团；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 sov_inf_41；俄文 9-10. ОИП。"}
 {"n": 11656, "text": "第1摩托化步兵师", "note": "DMI为Division motorisée d’infanterie，自由法国步兵模型，未出现摩洛哥；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ff_inf_dlc10。"}
-{"n": 11658, "text": "“里贾纳”第10步兵团第1营", "note": "1/10ª与其他英印斜线编号形式一致，Regina步兵团；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 ita_allied_dlc8。"}
+{"n": 11658, "text": "第10“王后”步兵团第1营", "note": "Regina 为步兵团称号。原作 1/10 与勒罗斯军邮第1营营部相符，10 是团号。（专项表 11658，意8）"}
 {"n": 11661, "text": "第2旁遮普团第1营", "note": "Punjab Reg.旁遮普团，斜线编号前营后团；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 ind_inf_dlc6。"}
 {"n": 13278, "text": "第15旁遮普团第3营", "note": "Punjab Reg.旁遮普团，斜线编号前营后团；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 ind_inf_dlc6。"}
 {"n": 11662, "text": "国王直属皇家团第1营", "note": "1/KORR营级表示；KORR为King’s Own Royal Regiment；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 uk_inf_dlc8。"}
@@ -119,10 +119,10 @@
 {"n": 12589, "text": "阿尔及利亚第2散兵团", "note": "RTA同已审13291及14517阿尔及利亚散兵团；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ff_inf_dlc7。"}
 {"n": 13283, "text": "阿尔及利亚第3散兵团", "note": "RTA同已审13291及14517阿尔及利亚散兵团；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ff_inf_dlc7。"}
 {"n": 14267, "text": "阿尔及利亚第6散兵团", "note": "RTA同已审13291及14517阿尔及利亚散兵团；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ff_inf_dlc7。"}
-{"n": 11677, "text": "第1旁遮普部队", "note": "Punjab印度步兵模型，源未写级别，保留番号、旁遮普并避免军级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ind_inf_dlc7。"}
-{"n": 11070, "text": "第15旁遮普部队", "note": "Punjab印度步兵模型，源未写级别，保留番号、旁遮普并避免军级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ind_inf_dlc7。"}
-{"n": 12597, "text": "第2旁遮普部队", "note": "Punjab印度步兵模型，源未写级别，保留番号、旁遮普并避免军级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ind_inf_dlc7。"}
-{"n": 11678, "text": "第1陶尔哈姆雷茨部队", "note": "英国摩托化模型，Tower Hamlets为名称，源无军级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 uk_mot_dlc7。"}
+{"n": 11677, "text": "第1旁遮普团", "note": "紧急救援A 中单位 497–499 并列，英印军第1旁遮普团有档案可查。对照 11661、13278，未写营号则不补。（专项表 11677，英6）"}
+{"n": 11070, "text": "第15旁遮普团", "note": "紧急救援A 中单位 497–499 并列，英印军第15旁遮普团有档案可查。对照 11661、13278，未写营号则不补。（专项表 11070，英6）"}
+{"n": 12597, "text": "第2旁遮普团", "note": "紧急救援A 中单位 497–499 并列，英印军第2旁遮普团有档案可查。对照 11661、13278，未写营号则不补。（专项表 12597，英6）"}
+{"n": 11678, "text": "陶尔哈姆雷茨步枪团第1营", "note": "1941 年北非英军第2装甲师支援群，澳军官史称 1st Battalion, Tower Hamlets Rifles，不把 1st 作团号。（专项表 11678，英5）"}
 {"n": 11750, "text": "第20摩托化师a队", "note": "俄文МД (a)为摩托化师a组，保留分组编号；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 sov_a_mtn_dlc4；俄文 20-я МД (a)。"}
 {"n": 12022, "text": "第242摩托化师a队", "note": "俄文МД (a)为摩托化师a组，保留分组编号；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 sov_a_mtn_dlc4；俄文 242-я МД (a)。"}
 {"n": 12013, "text": "第23占位部队", "note": "德俄源明确junk及俄语占位标记，模型匈牙利步兵，原译沿海不符；保留占位标签的编号；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 hun_inf_dlc4；俄文 Затычка? :)。"}
@@ -132,7 +132,7 @@
 {"n": 14884, "text": "第9占位部队", "note": "德俄源明确junk及俄语占位标记，模型匈牙利步兵，原译沿海不符；保留占位标签的编号；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 hun_inf_dlc4；俄文 Затычка?。"}
 {"n": 12114, "text": "第255海军步兵旅（1）", "note": "Naval Inf. Bde明示海军步兵旅，分组编号清楚；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 sov_nvl_dlc8。"}
 {"n": 12115, "text": "第255海军步兵旅（2）", "note": "Naval Inf. Bde明示海军步兵旅，分组编号清楚；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 sov_nvl_dlc8。"}
-{"n": 12233, "text": "第271人民掷弹兵师", "note": "V.Gr.及德步兵模型与人民掷弹兵术语一致；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 ger_inf2_dlc9。"}
+{"n": 12233, "text": "第271国民掷弹兵师", "note": "康拉德行动 V.Gr. 与 11781、12232 对应同番号 VGrD，称谓与 3778 一致。实际蓝字仍取 3741。（专项表 12233，词典互证）"}
 {"n": 12276, "text": "党卫军第27“兰格马克”志愿掷弹兵师", "note": "v1.5.2 1945-01-01至1945-02-20，蓝字3971。L 与 Langemarck 对应。1944年10月改志愿掷弹兵师，游戏给装甲掷弹兵模型，师名按编制。见专项表 12276。"}
 {"n": 12343, "text": "党卫军第28“瓦隆”志愿掷弹兵师", "note": "v1.5.2 1945-01-01至1945-02-20，蓝字3971。W 与 Wallonien 对应。1944年10月改志愿掷弹兵师，区别突击旅与模型。见专项表 12343。"}
 {"n": 12875, "text": "党卫军第34“荷兰国土防卫队”志愿掷弹兵师", "note": "v1.5.2 1944-10-01至1945-02-20，蓝字3971。LN 指 Landstorm Nederland，区别第23师。按关卡明示34师沿用通称，1945年2月10日以前为例外。见专项表 12875。"}
@@ -140,16 +140,16 @@
 {"n": 12287, "text": "第281警备师（2）", "note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc3/data/campaigns/moscow.usc/units.yml，模型 ger_sich_dlc3。"}
 {"n": 12288, "text": "第281警备师（3）", "note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc3/data/campaigns/moscow.usc/units.yml，模型 ger_sich_dlc3。"}
 {"n": 12307, "text": "第286警备师（缺编）", "note": "德警备步兵模型，SD警备师，同组分队编号及减号保留；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 ger_sich_dlc4。；v1.5.1 UI-05：英文部队名 286. SD (-) 中独立 (-) 表示缺编，按用户确认译法改为“（缺编）”，原番号、兵种、专名及其他括号保留。实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml:3269。"}
-{"n": 12455, "text": "第2“EFTdF”快速师", "note": "意大利骑兵模型与DC快速师（Divisione Celere）吻合，称号原样保留；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 ita_cav_39；俄文 2. DC «EFTdF»。"}
+{"n": 12455, "text": "第2“铁头埃马努埃莱·菲利贝托”快速师", "note": "1941 年对南战序第2快速师称号为 Emanuele Filiberto Testa di Ferro。骑兵蓝字 4114 不代替师名，13164 只写公爵。（专项表 12455，意2）"}
 {"n": 12458, "text": "第2“利托里奥”掷弹兵师", "note": "16788配对全名Divisione Granatieri明确掷弹兵师；实际资源 base/data/campaigns/france.usc/units.yml，模型 rsi_inf_43；俄文 2. DG «Littorio»。"}
 {"n": 16788, "text": "第2“利托里奥”掷弹兵师", "note": "原文全称Granatieri明确掷弹兵，与12458同一部队；实际资源 base/data/campaigns/france.usc/units.yml，模型 rsi_inf_43；俄文 2. Divisione Granatieri «Littorio»。"}
 {"n": 12479, "text": "第2“赫尔曼·戈林”伞兵装甲师", "note": "FPzD与俄文Hermann Göring、游戏德国装甲模型，D为师；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_pz_dlc9；俄文 2. FPzD ‘Hermann Göring’。"}
-{"n": 12576, "text": "第2/3营（第25东非旅）", "note": "25. EAB东非旅，斜线号码为营的复合编号；按同原文保留；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 uk_col_dlc6。"}
-{"n": 12577, "text": "第2/4营（第25东非旅）", "note": "25. EAB东非旅，斜线号码为营的复合编号；按同原文保留；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 uk_col_dlc6。"}
+{"n": 12576, "text": "第25东非旅第2/3营", "note": "25. EAB 是所属旅。按原文保留斜线营号，不拆作两个营。对照 11440。（专项表 12576，词典互证）"}
+{"n": 12577, "text": "第25东非旅第2/4营", "note": "25. EAB 是所属旅。按原文保留斜线营号，不拆作两个营。对照 11440。（专项表 12577，词典互证）"}
 {"n": 12578, "text": "皇家爱尔兰燧发枪团第2营", "note": "2/RIF斜线表示第二营，团名完整；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 uk_inf_dlc8。"}
-{"n": 12579, "text": "女王直属皇家西肯特团第2营", "note": "2/RWKR和Queen’s own字样，完整团名及营级；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 uk_inf_dlc8；俄文 2/RWKR «Queen's own»。"}
-{"n": 12594, "text": "第2柴郡部队", "note": "源Chesire游戏英军步兵模型，仅编号和名称，避免误推军级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 uk_inf_dlc7。"}
-{"n": 12648, "text": "第30乌拉尔志愿军", "note": "俄文корпус为军，乌拉尔坦克模型，与原译层级一致；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 sov_ural_tank_dlc8；俄文 30-й Уральский добровольческий корпус。"}
+{"n": 12579, "text": "王后直属皇家西肯特团第2营", "note": "Queens / Queen’s RWK 与 12579 的 Queen’s Own 指同一团称号，纪念威廉四世王后。仅写 RWKR 的 11663 不补。（专项表 12579，英3）"}
+{"n": 12594, "text": "柴郡团第2营", "note": "Chesire 为 Cheshire 异拼。第2营在战时赴中东，和 11441 区分营号，保留西塞罗假想部署。（专项表 12594，英5）"}
+{"n": 12648, "text": "第30乌拉尔志愿坦克军", "note": "苏军第30乌拉尔志愿坦克军，蓝字 3935。1943-10-26 改番号，基辅与改编前共键，依原文明写的30号。（专项表 12648，苏2）"}
 {"n": 12869, "text": "第34摩托化步兵旅", "note": "MR Bde. 的两支苏军单位均用 sov_wmrd_dlc3。与 10990、11576、14126 的 MR Bde 统一译法。"}
 {"n": 13864, "text": "第57摩托化步兵旅", "note": "MR Bde. 的两支苏军单位均用 sov_wmrd_dlc3。与 10990、11576、14126 的 MR Bde 统一译法。"}
 {"n": 13197, "text": "第3意大利山地集群", "note": "Grp.Alpini为意大利山地兵集群，游戏alp模型；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 ita_alp_39。"}
@@ -164,7 +164,7 @@
 {"n": 13454, "text": "第462预备师", "note": "Res及德步兵模型与预备师语义相合；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_inf_42。"}
 {"n": 13654, "text": "皇家东肯特团第4营", "note": "4/REKR英步兵营级斜线番号，调整修饰关系；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 uk_inf_dlc8。"}
 {"n": 13660, "text": "摩洛哥第4散兵团", "note": "RTM为摩洛哥散兵团，法军步兵模型；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ff_inf_dlc10。"}
-{"n": 13683, "text": "第50“帝国”旅", "note": "Brg.为旅，意大利装甲模型证实实际单位，移除军级误译；实际资源 base/data/campaigns/france.usc/units.yml，模型 ita_arm_42；俄文 50. Brg. «Imperiale»。"}
+{"n": 13683, "text": "第50“Imperiali”旅", "note": "1943 年突尼斯第50旅，称号指旅长 Giovanni Imperiali。按 16000 与美军战史校正异拼，不按帝国释义。（专项表 13683，意7）"}
 {"n": 13794, "text": "第553、275步兵师（残部）", "note": "俄文残部与两个番号明确，中文标点规范；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_inf_42；俄文 553, 275 ID (остатки)。"}
 {"n": 13924, "text": "第5山地师", "note": "GD与ger_geb山地模型、德语Gebirgsdivision对应，非近卫师；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 ger_geb_dlc8。"}
 {"n": 13928, "text": "近卫第5摩托化步兵旅", "note": "5. GMRB 在 wacht_am_donau 使用 sov_gwmech_dlc9，按苏军称号在前的体例，只移动近卫两字。"}
@@ -173,9 +173,9 @@
 {"n": 14002, "text": "绿霍华德团第5营", "note": "v1.5.2 1942-01-06，蓝字4007。团史馆记载1942年为第5营，Green Howards 是上级团名。见专项表 14002。"}
 {"n": 14004, "text": "第600步兵师（俄籍）", "note": "russ.指人员国别，德方模型，避免把德军编制误标苏军；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ss_leg_dlc9。"}
 {"n": 14167, "text": "近卫第6步兵军", "note": "6.GRC 与 14197 的 6. GRC 同义。按 10486 和术语表的苏军近卫步兵军格式。"}
-{"n": 14227, "text": "法国外籍军团第6部队", "note": "源Leg. Etrangere外籍军团，仅编号未给团营层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_inf_dlc7。"}
-{"n": 14263, "text": "第6、7非洲猎骑兵部队", "note": "Chasseurs d’Afrique为非洲猎骑兵，维希骑兵模型，编号完整；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 vf_cav_dlc7。"}
-{"n": 14420, "text": "第7“F. 巴蒂斯蒂”黑衫军部队", "note": "CC.NN.为黑衫军，Battisti是姓名而非宗教名称，保留F.和番号；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ita_ccnn_dlc7；俄文 7ª CC.NN. «F. Battisti»。"}
+{"n": 14227, "text": "第6外籍步兵团", "note": "6e REI 对照 14266。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 14227，法1）"}
+{"n": 14263, "text": "第6、7非洲猎骑兵团", "note": "6e、7e RCA 并列，保留两号。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 14263，法1）"}
+{"n": 14420, "text": "第7“F. 巴蒂斯蒂”黑衫军团", "note": "东非名册与驻德西的第7黑衫军团相符。按生效拼写保留 F. 和 Battisti，不补人名全称。（专项表 14420，意4）"}
 {"n": 14447, "text": "第7航空师", "note": "Flieger与德伞兵模型对应第7航空师历史字面称号，KG作战群，避免军团误译；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 ger_fsjg_40。"}
 {"n": 14448, "text": "第7航空师（战斗群）", "note": "Flieger与德伞兵模型对应第7航空师历史字面称号，KG作战群，避免军团误译；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 ger_fsjg_40。"}
 {"n": 14646, "text": "第8边防部队", "note": "匈牙利步兵模型，Border不明示师级；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 hun_inf_41。"}
@@ -204,7 +204,7 @@
 {"n": 15008, "text": "萨瓦旅", "note": "Savski源萨瓦河地域称谓，南斯拉夫步兵模型，Brig.旅；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 yug_inf_41。"}
 {"n": 15030, "text": "第23旅（1）", "note": "Brigata旅级，罗马尼亚模型，番号与分组准确；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 rom_inf_41。"}
 {"n": 15031, "text": "第23旅（2）", "note": "Brigata旅级，罗马尼亚模型，番号与分组准确；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 rom_inf_41。"}
-{"n": 15036, "text": "撒哈拉车辆部队", "note": "CAA-Sahariane字面撒哈拉部队，意大利摩托化模型，避免未经确认连级与机械化；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 ita_mot_dlc6。"}
+{"n": 15036, "text": "撒哈拉汽车航空连队", "note": "CAA 为 Compagnie auto-avio-sahariane。保留汽车与航空两义，不能由称谓推断剧本实际装备。（专项表 15036，意9）"}
 {"n": 15038, "text": "“阿里亚特”战斗群", "note": "CB源缩写，英美战斗指挥部模型及Ariete称号一致；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 us_arm_cc_dlc8；俄文 CB «Ariete»。"}
 {"n": 15044, "text": "英国C突击营", "note": "v1.5.2 预置，开局1941-06-08，蓝字3976。保留 C 字母及营级，补回英国国别。见专项表 15044。"}
 {"n": 15062, "text": "“半人马”", "note": "Centauro意大利语半人马，与装甲模型称号对应；实际资源 base/data/campaigns/france.usc/units.yml，模型 ita_arm_42。"}
@@ -217,7 +217,7 @@
 {"n": 15250, "text": "罗马尼亚近卫师（2）", "note": "Divizia Garda近卫师，罗军步兵模型与两分组相符；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 rom_inf_41。"}
 {"n": 15251, "text": "罗马尼亚边防师（1）", "note": "Divizia Graniceri边防师，罗军步兵模型、连续分组；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 rom_inf_41。"}
 {"n": 15252, "text": "罗马尼亚边防师（2）", "note": "Divizia Graniceri边防师，罗军步兵模型、连续分组；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 rom_inf_41。"}
-{"n": 15253, "text": "“都铎·弗拉基米雷斯库”师", "note": "英文人名缩写T.及Vladimirescu，游戏罗马尼亚步兵模型；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 rom_s_inf_dlc9。"}
+{"n": 15253, "text": "“图多尔·弗拉迪米雷斯库”师", "note": "T. Vladimirescu 与 15092 作同一人名，均用 rom_s_inf_dlc9。两处部队 ID 分列。（专项表 15253，罗1）"}
 {"n": 15254, "text": "“大罗马尼亚”装甲师", "note": "罗语Romania Mare称号，实际装甲模型确认；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 rom_arm_dlc9。"}
 {"n": 15293, "text": "特种旅", "note": "Erikoisprikaati芬语特种旅，芬猎兵模型支持；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 fin_jag_dlc8。"}
 {"n": 15298, "text": "元首护卫旅", "note": "德装甲掷弹兵模型与FBB/FB Brigade机动卫队旅同组，原贝尔福地名无源；保留缩写并标旅级；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_pzgr_42。 游戏阿登1944德装甲掷弹兵模型与Führer-Begleit-Brigade对应。https://www.flamesofwar.com/Portals/0/Documents/Briefings/Fuhrer-Brigades.pdf#page=2 实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_pzgr_42。"}
@@ -264,39 +264,39 @@
 {"n": 15464, "text": "波兰总督府部队（主力）", "note": "Gen.Gouv.名称及Ma主力，与同组15465对应；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_sich_dlc9。"}
 {"n": 15472, "text": "“大德意志”摩托化步兵师", "note": "v1.5.2 1942-06-28至1943-02-24，蓝字3755。1942年6月至1943年2月处于团扩师后、改称装甲掷弹兵师前。见专项表 15472。"}
 {"n": 15477, "text": "第752特遣掷弹兵团", "note": "Gr.Reg.及z.b.V.明确团级及特殊任务，同其他z.b.V.锚点；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_bod_44。"}
-{"n": 15478, "text": "亚伯拉罕战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15479, "text": "阿尔门丁格尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15480, "text": "阿梅瑟战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15481, "text": "奥勒布战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15482, "text": "艾克斯战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ger_wvg_dlc10。"}
-{"n": 15483, "text": "伯赫梅战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_inf_dlc8。"}
-{"n": 15484, "text": "伯特歇尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15485, "text": "巴贝尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_inf_dlc8。"}
-{"n": 15486, "text": "巴瓦尔德战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_winf2_dlc9。"}
-{"n": 15487, "text": "贝克尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15488, "text": "卑尔根战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15489, "text": "伯格尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15490, "text": "柏林战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ger_wvg_dlc10。"}
-{"n": 15491, "text": "鲍曼战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15492, "text": "布劳恩战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc8/data/campaigns/kursk.usc/units.yml，模型 ger_inf_dlc8。"}
-{"n": 15493, "text": "布莱特战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15495, "text": "道纳尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15496, "text": "德克尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15497, "text": "德内克战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_winf2_dlc9。"}
-{"n": 15498, "text": "丹尼克战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ger_wvg_dlc10。"}
-{"n": 15499, "text": "菲舍尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15500, "text": "弗洛尔克战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15501, "text": "弗雷德里希战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc3/data/campaigns/moscow.usc/units.yml，模型 ger_winf_dlc3。"}
-{"n": 15502, "text": "古姆贝战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ger_wvg_dlc10。"}
-{"n": 15503, "text": "高德克战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15504, "text": "格勒克战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15505, "text": "戈内尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_winf_dlc9。"}
-{"n": 15506, "text": "格罗利格战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc3/data/campaigns/moscow.usc/units.yml，模型 ger_wmot_dlc3。"}
-{"n": 15507, "text": "古姆贝战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_winf2_dlc9。"}
-{"n": 15508, "text": "汉尼拔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_sich_dlc9。"}
-{"n": 15509, "text": "哈特内克战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15510, "text": "凯瑟尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_inf2_dlc9。"}
-{"n": 15511, "text": "基尔战斗群", "note": "Gr.为人名或地名集群缩写，游戏部队模型与原专名拼写核对，按音译/既有地名保留，不扩展姓名或级别；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 nl_inf_40。"}
+{"n": 15478, "text": "亚伯拉罕集群", "note": "Gr. Abraham 仅明示集群，与 15512–15597 同构。区别 15825 的 KG Abraham。（专项表 15478，德5）"}
+{"n": 15479, "text": "阿尔门丁格尔集群", "note": "Gr. Allmendinger 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15479，德5）"}
+{"n": 15480, "text": "阿梅瑟集群", "note": "Gr. Ameiser 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15480，德5）"}
+{"n": 15481, "text": "奥勒布集群", "note": "Gr. Auleb 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15481，德5）"}
+{"n": 15482, "text": "艾克斯集群", "note": "Gr. Ax 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15482，德5）"}
+{"n": 15483, "text": "伯赫梅集群", "note": "Gr. Böhme 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15483，德5）"}
+{"n": 15484, "text": "伯特歇尔集群", "note": "Gr. Böttcher 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15484，德5）"}
+{"n": 15485, "text": "巴贝尔集群", "note": "Gr. Babel 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15485，德5）"}
+{"n": 15486, "text": "巴瓦尔德集群", "note": "Gr. Barwalde 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15486，德5）"}
+{"n": 15487, "text": "贝克尔集群", "note": "Gr. Becker 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15487，德5）"}
+{"n": 15488, "text": "卑尔根集群", "note": "Gr. Bergen 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15488，德5）"}
+{"n": 15489, "text": "伯格尔集群", "note": "Gr. Berger 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15489，德5）"}
+{"n": 15490, "text": "柏林集群", "note": "Gr. Berlin 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15490，德5）"}
+{"n": 15491, "text": "鲍曼集群", "note": "Gr. Bormann 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15491，德5）"}
+{"n": 15492, "text": "布劳恩集群", "note": "Gr. Braun 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15492，德5）"}
+{"n": 15493, "text": "布莱特集群", "note": "Gr. Breit 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15493，德5）"}
+{"n": 15495, "text": "道纳尔集群", "note": "Gr. Dauner 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15495，德5）"}
+{"n": 15496, "text": "德克尔集群", "note": "Gr. Decker 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15496，德5）"}
+{"n": 15497, "text": "德内克集群", "note": "Gr. Denecke 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15497，德5）"}
+{"n": 15498, "text": "丹尼克集群", "note": "Gr. Denicke 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15498，德5）"}
+{"n": 15499, "text": "菲舍尔集群", "note": "Gr. Fischer 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15499，德5）"}
+{"n": 15500, "text": "弗洛尔克集群", "note": "Gr. Flörke 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15500，德5）"}
+{"n": 15501, "text": "弗雷德里希集群", "note": "Gr. Friedrich 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15501，德5）"}
+{"n": 15502, "text": "古姆贝集群", "note": "Gr. Gümbe 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15502，德5）"}
+{"n": 15503, "text": "高德克集群", "note": "Gr. Gaudecker 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15503，德5）"}
+{"n": 15504, "text": "格勒克集群", "note": "Gr. Gerecke 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15504，德5）"}
+{"n": 15505, "text": "戈内尔集群", "note": "Gr. Gonell 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15505，德5）"}
+{"n": 15506, "text": "格罗利格集群", "note": "Gr. Grolig 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15506，德5）"}
+{"n": 15507, "text": "古姆贝集群", "note": "Gr. Gumbe 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15507，德5）"}
+{"n": 15508, "text": "汉尼拔集群", "note": "Gr. Hannibal 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15508，德5）"}
+{"n": 15509, "text": "哈特内克集群", "note": "Gr. Harteneck 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15509，德5）"}
+{"n": 15510, "text": "凯瑟尔集群", "note": "Gr. Kessel 仅明示集群，与 15512–15597 同构。区别 15846、15847 的 KG Kessel。（专项表 15510，德5）"}
+{"n": 15511, "text": "基尔集群", "note": "荷军名册 437，Groep Kil 与 15567 Groep Spui 同为集群。（专项表 15511，荷1）"}
 {"n": 15648, "text": "加的夫本土防卫队", "note": "HG与已审15686–15690 Home Guard同英本土防卫模型及同地名；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 uk_inf_39。"}
 {"n": 15657, "text": "利兹本土防卫队", "note": "HG与已审15686–15690 Home Guard同英本土防卫模型及同地名；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 uk_inf_39。"}
 {"n": 15671, "text": "诺里奇本土防卫队", "note": "HG与已审15686–15690 Home Guard同英本土防卫模型及同地名；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 uk_inf_39。"}
@@ -305,7 +305,7 @@
 {"n": 15723, "text": "第2伞兵军", "note": "FK与德国伞兵模型，罗马数字II番号，Fallschirmkorps；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_fsjg_42。"}
 {"n": 15724, "text": "中央骑兵团第2部队", "note": "KR骑兵团，Mitte中央，II层级未给，保留次序；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 ger_cav_dlc8。"}
 {"n": 15820, "text": "第7猎兵突击队", "note": "Jagd Kdo.及德猎兵模型，统一猎兵术语；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 ger_jag_dlc4。"}
-{"n": 16281, "text": "第10自行车猎兵部队", "note": "三处源第10番号，Rdf. Jg.明确自行车猎兵；KG明示战斗群，未给师级；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_wjag_dlc9。"}
+{"n": 16281, "text": "第10自行车猎兵旅", "note": "Rdf. Jg. 10 的兵种、东普鲁士和 1945 年1月同时与第10自行车猎兵旅相符。（专项表 16281，德2）"}
 {"n": 15929, "text": "霍尔津格战斗群", "note": "KG及原姓氏Holzinger，德步兵模型支持；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_inf_42；俄文 KG. «Holzinger»。"}
 {"n": 15936, "text": "比塞大KV部队", "note": "KV缩写保留，地名明确，未擅解类别；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_inf_42；俄文 KV «Bizerte»。"}
 {"n": 15950, "text": "GL沿海防区", "note": "Küstenabschnitt沿海防区，GL保留原标记；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_inf_42。"}
@@ -317,7 +317,7 @@
 {"n": 15975, "text": "克拉斯诺达尔民兵", "note": "俄文НО与英文NO、苏民兵模型，民兵术语明确；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 sov_mil_dlc4；俄文 НО Краснодар。"}
 {"n": 15984, "text": "党卫军“阿道夫·希特勒警卫旗队”", "note": "v1.5.2 1940-08-07至1941-04-14，蓝字4125。1940年至1941年4月尚未成师，LSSAH 本身为完整专名。见专项表 15984。"}
 {"n": 15987, "text": "德国“意大利”空军野战师", "note": "v1.5.2 1944-09-01，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 15987。"}
-{"n": 16000, "text": "第50“帝国”旅", "note": "L罗马数字50，Brigata旅，Imperiali称号，和13683一致；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ita_inf_dlc7。"}
+{"n": 16000, "text": "第50“Imperiali”旅", "note": "1943 年突尼斯第50旅，称号指旅长 Giovanni Imperiali。按 16000 与美军战史校正异拼，不按帝国释义。（专项表 16000，意7）"}
 {"n": 16002, "text": "勒岑", "note": "Lötzen德语历史地名，源未用现代波兰名；按音译保留原名；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 ger_grz_39。"}
 {"n": 16009, "text": "拉脱维亚党卫军志愿旅", "note": "Lettische拉脱维亚，SS-FB为志愿旅缩写，游戏SS军团模型；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 ss_leg_dlc8。"}
 {"n": 16011, "text": "荷兰轻型师", "note": "v1.5.2 1940-04-10至1940-05-10，蓝字4118。Lichte Div. 明示轻型师，不凭摩托化模型补装甲。见专项表 16011。"}
@@ -325,8 +325,8 @@
 {"n": 16015, "text": "“纳尔瓦”摩托化营", "note": "MB和摩托化模型与营级译法一致；实际资源 dlc8/data/campaigns/zitadelle.usc/units.yml，模型 ss_mot_dlc8；俄文 MB «Narva»。"}
 {"n": 16024, "text": "“马特内”行军师", "note": "March Division是临时行军编组，Mathenet姓名保留音译，非突进动词；实际资源 base/data/campaigns/france.usc/units.yml，模型 ff_inf_42；俄文 March Division «Mathenet»。"}
 {"n": 16036, "text": "森林兄弟（2）", "note": "俄文直接确认Лесные братья (2)，保留组号；实际资源 dlc2/data/campaigns/barbarossa.usc/units.yml，模型 est_mil_41；俄文 Лесные братья (2)。"}
-{"n": 16060, "text": "乔尼丝OW部队", "note": "波兰步兵模型，OW简称保留，后为地名，避免无证据的层级；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 pol_inf_39。"}
-{"n": 16061, "text": "科希切日纳OW部队", "note": "波兰步兵模型，OW简称保留，后为地名，避免无证据的层级；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 pol_inf_39。"}
+{"n": 16060, "text": "乔尼丝支队", "note": "OW 为 Oddział Wydzielony，1939 年乔尼丝防御部队。地名与 1164、5602 一致。（专项表 16060，波1）"}
+{"n": 16061, "text": "科希切日纳支队", "note": "OW 为 Oddział Wydzielony，校核波莫瑞集团军掩护编组，保留现有地名。（专项表 16061，波1）"}
 {"n": 16062, "text": "顿涅茨高级野战司令部", "note": "O.F.K.高级野战司令部，顿涅茨称谓；实际资源 dlc5/data/campaigns/don.usc/units.yml，模型 ger_winf_dlc5。"}
 {"n": 16072, "text": "捷克斯洛伐克奥拉瓦集群", "note": "v1.5.2 1944-08-29，蓝字2936。Oravská Skupina 为奥拉瓦集群，补回捷克斯洛伐克国别。见专项表 16072。"}
 {"n": 16079, "text": "第595东部部队", "note": "Ost.为东方部队，编号保留，源未明示层级；实际资源 base/data/campaigns/france.usc/units.yml，模型 ger_bod_44。"}
@@ -346,8 +346,8 @@
 {"n": 16121, "text": "警察部队（1）", "note": "原文Pol.及编号，游戏警察模型；实际资源 dlc3/data/campaigns/moscow.usc/units.yml，模型 ger_pol_dlc3。"}
 {"n": 16186, "text": "E装甲掷弹兵部队", "note": "Pz.Gr.与装甲掷弹兵模型相符，E保留，原源未明师级；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ss_pzgr_dlc9。"}
 {"n": 16225, "text": "法属赤道非洲-索马里部队", "note": "RAEF-Somalie包含地理名称，法军山地模型，避免未经确认团级；实际资源 dlc10/data/campaigns/ardennes.usc/units.yml，模型 ff_mtn_dlc10。"}
-{"n": 16231, "text": "第8轻步兵团（阿里亚特）", "note": "意大利RB与Bersaglieri团名、已审10464轻步兵团术语相同；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 ita_mot_dlc6。"}
-{"n": 16232, "text": "第32坦克团（阿里亚特）", "note": "意大利RC与坦克模型对应，和第8团的阿里亚特标记一致；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 ita_arm_late_dlc6。"}
+{"n": 16231, "text": "“阿里亚特”装甲师第8轻步兵团", "note": "1941 年4月 Ariete 是第8轻步兵团的上级师（10807），不加原文未写的师号。（专项表 16231，意6）"}
+{"n": 16232, "text": "“阿里亚特”装甲师第32坦克团", "note": "1941 年4月 Ariete 是第32坦克团的上级师（10807），不加原文未写的师号。（专项表 16232，意6）"}
 {"n": 16233, "text": "机动军侦察集群", "note": "RECAM保留已译含义，corps军，reconnaissance侦察；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 ita_arm_dlc6。"}
 {"n": 16265, "text": "第1骑兵团", "note": "v1.5.2 1939-09-01至1940-05-10，蓝字4108。RR 对应德军第1骑兵旅及扩师后的 Reiter-Regiment，保留本团番号。见专项表 16265。"}
 {"n": 16266, "text": "第2骑兵团", "note": "v1.5.2 1939-09-01至1940-05-10，蓝字4108。RR 对应德军第1骑兵旅及扩师后的 Reiter-Regiment，保留本团番号。见专项表 16266。"}
@@ -374,10 +374,10 @@
 {"n": 16536, "text": "“党卫军全国领袖”突击旅", "note": "v1.5.2 1944-01-17，蓝字4125。Sturmbrigade RF SS 的职衔与11171相同，按旅级剧本名，16536属假想分支。见专项表 16536。"}
 {"n": 16544, "text": "“圣拉斯洛”步兵师", "note": "匈牙利H师及Szent László称号，匈牙利步兵模型；实际资源 dlc9/data/campaigns/balaton.usc/units.yml，模型 hun_inf_dlc9。"}
 {"n": 16594, "text": "突厥部队营", "note": "Turk源仅族称，Btl营，避免未经确认土库曼斯坦国家；实际资源 dlc5/data/campaigns/don.usc/units.yml，模型 ger_winf_dlc5。"}
-{"n": 16642, "text": "党卫军第1意大利武装掷弹兵旅", "note": "WGB旅，ital.Nr.1清楚写明意大利第1；实际资源 base/data/campaigns/france.usc/units.yml，模型 rsi_inf_43。"}
+{"n": 16642, "text": "党卫军“意大利第1”武装掷弹兵旅", "note": "ital. Nr. 1 与 12422、16421 的地区序号同类。WGB 明示旅，并非党卫军全军旅号。（专项表 16642，词典互证）"}
 {"n": 16643, "text": "党卫军“斯坎德培”团级战斗群", "note": "v1.5.2 1944-12-01，蓝字3969。1944年12月的 Wacht am Donau。11至12月编制仅余 Regimentsgruppe，区别9月师级的16436。见专项表 16643。"}
 {"n": 16644, "text": "第705警卫营及地方警备营", "note": "Wa-Btl与LS Btl，警备模型；保留705及并列单位；实际资源 dlc4/data/scenarios/seydlitz.usc/units.yml，模型 ger_sich_dlc4。"}
-{"n": 16645, "text": "“卡马”武装山地部队", "note": "Waffen-Geb.山地部队，SS山地模型，Kama称号，消除武器库误译；实际资源 base/data/campaigns/france.usc/units.yml，模型 ss_geb_42；俄文 Waffen-Geb. «Kama»。"}
+{"n": 16645, "text": "党卫军第23“卡马”武装山地师", "note": "Kama 为 1944 年6月起第23武装山地师的专名，参照 16423、16436。假想路线保留其出场，不加国别序号。（专项表 16645，德1）"}
 {"n": 16709, "text": "意大利第30军", "note": "v1.5.2 1943-04-06，蓝字3857。XXX CA 指意大利第30军。保留军级，区别同番号英军。见专项表 16709。"}
 {"n": 16723, "text": "柳巴斯分遣队", "note": "希腊语Απόσπασμα为分遣队，Λιούμπας专名音译，游戏希腊步兵模型；实际资源 dlc6/data/scenarios/compass.usc/units.yml，模型 gr_inf_dlc6。"}
 {"n": 16724, "text": "查普利纳部队", "note": "Čapljinski为Čapljina地名形容词，南斯拉夫步兵模型；实际资源 dlc1/data/campaigns/blitzkrieg.usc/units.yml，模型 yug_inf_41。"}

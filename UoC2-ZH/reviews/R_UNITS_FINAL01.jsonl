@@ -46,7 +46,7 @@
 {"n": 15615, "note": "v1.5.2 仅名册，蓝字3756。仅见库尔斯克名册350，按同战役同名部队使用的1943年5月后师名。见专项表 15615。", "text": "“大德意志”装甲掷弹兵师"}
 {"n": 15628, "note": "Gruppe 'Medem'：具名部队或集群的专名及编组描述对应；现采用““梅德姆”集群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ger_inf_39）；俄文 Gruppe Medem"}
 {"n": 15803, "note": "刻赤登陆战 1941-12-26 的 I/42 Inf Bat. 明示步兵，按 15731 同团第2营保留团、营两级及编号。", "text": "第42步兵团第1营"}
-{"n": 15804, "note": "I/FJR 2：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“第2空降猎兵团1营”；dlc8/data/campaigns/zitadelle.usc/units.yml（ger_fsjg_dlc8）；俄文 I/FJR 2"}
+{"n": 15804, "text": "第2空降猎兵团第1营", "note": "FjR 2 与 15394 同为空降猎兵团，斜线前罗马数字为第1营。联查 11557、15800、15804。（专项表 15804，德3）"}
 {"n": 15705, "note": "ID 'Ferdinand von Schill'：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““费迪南德·冯·席尔”步兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 ID 'Ferdinand von Schill'"}
 {"n": 15706, "note": "ID 'Scharnhorst'：师级称号/步兵师缩写与编号、语种及单位资源一致；现采用““沙恩霍斯特”步兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 ID 'Scharnhorst'"}
 {"n": 15707, "note": "ID 'Ulrich von Hunten'：源 Hunten 与同师15704 Hutten 存拼写差异，现译统一胡腾，保留；现采用““乌尔里希·冯·胡腾”步兵师”；dlc10/data/campaigns/ardennes.usc/units.yml（ger_wvg_dlc10）；俄文 ID 'Ulrich von Hunten'"}
@@ -239,8 +239,8 @@
 {"n": 16330, "note": "Reste ung.：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“匈牙利部队残部”；dlc5/data/campaigns/don.usc/units.yml（hun_inf_dlc5）；俄文 Reste ung."}
 {"n": 15032, "note": "Briggs Force：具名部队或集群的专名及编组描述对应；现采用“布里格斯部队”；dlc6/data/campaigns/desert.usc/units.yml（ind_inf_dlc6）；俄文 Briggs Force"}
 {"n": 15068, "note": "Coast Force：具名部队或集群的专名及编组描述对应；现采用“海岸部队”；dlc7/data/campaigns/fox.usc/units.yml（ind_inf_dlc7）；俄文 Coast Force"}
-{"n": 16726, "note": "\"3 Gennaio\" CCNN：CC.NN. 为意大利黑衫部队，日期称号和番号保留；现采用““1月3日”黑衫师”；dlc5/data/campaigns/don.usc/units.yml（ita_inf_dlc5）；俄文 CCNN «3 Gennaio»"}
-{"n": 16725, "note": "\"23 Marzo\" CCNN：CC.NN. 为意大利黑衫部队，日期称号和番号保留；现采用““3月23日”黑衫师”；dlc5/data/campaigns/don.usc/units.yml（ita_inf_dlc5）；俄文 CCNN «23 Marzo»"}
+{"n": 16726, "text": "“1月3日”黑衫集群", "note": "1942 年12月小土星行动的 1月3日 为 Raggruppamento，不是 1940 年罗盘行动的同名师。对照 11401、13547。（专项表 16726，意5）"}
+{"n": 16725, "text": "“3月23日”黑衫集群", "note": "1942 年12月小土星行动的 3月23日 为 Raggruppamento，不是 1940 年罗盘行动的同名师。对照 11401、13547。（专项表 16725，意5）"}
 {"n": 13547, "note": "4ª CC.NN. \"3 Gennaio\"：CC.NN. 为意大利黑衫部队，日期称号和番号保留；现采用“第4“1月3日”黑衫师”；dlc6/data/campaigns/desert.usc/units.yml（ita_ccnn_dlc6）；俄文 4ª CC.NN. «3 Gennaio»"}
 {"n": 11401, "note": "1ª CC.NN. \"23 Marzo\"：CC.NN. 为意大利黑衫部队，日期称号和番号保留；现采用“第1“3月23日”黑衫师”；dlc6/data/campaigns/desert.usc/units.yml（ita_ccnn_dlc6）；俄文 1ª CC.NN. «23 Marzo»"}
 {"n": 12425, "note": "2ª CC.NN. \"28 Ottobre\"：CC.NN. 为意大利黑衫部队，日期称号和番号保留；现采用“第2“10月28日”黑衫师”；dlc6/data/campaigns/desert.usc/units.yml（ita_ccnn_dlc6）；俄文 2ª CC.NN. «28 Ottobre»"}
@@ -269,8 +269,8 @@
 {"n": 15794, "note": "IX. Brigate coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第9殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 IX. Brigate coloniale"}
 {"n": 15815, "note": "Italian Elements：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“意大利部队的一部”；base/data/campaigns/france.usc/units.yml（ita_inf_42）；俄文 Итальянские соединения"}
 {"n": 15900, "note": "KG 'Hecker'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“赫克尔战斗群”；dlc7/data/campaigns/fox.usc/units.yml（ita_ab_dlc7）；俄文 KG «Hecker»"}
-{"n": 15912, "note": "KG 'Regina'：KG 指 Kampfgruppe（战斗群），先确认专名及编号；现采用“里贾纳战斗群”；dlc1/data/campaigns/blitzkrieg.usc/units.yml（ita_inf_39）；俄文 KG «Regina»"}
-{"n": 15997, "note": "L Brig. Speciale：旅级称号与序号、国别和单位资源一致；现采用“第50特种旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_arm_late_dlc6）；俄文 L Brig. Speciale"}
+{"n": 15912, "text": "王后战斗群", "note": "意军名册 KG Regina 与 11658 的 Regina 称号同译。无团、师番号，不据此认定同一实体。（专项表 15912，意8）"}
+{"n": 15997, "text": "第50特别旅", "note": "突尼斯第50特别旅是混编旅。Speciale 不是特种作战兵种，原文没有 16000 的姓氏。（专项表 15997，意7）"}
 {"n": 15996, "note": "LXX. Brigata coloniale：意大利 Brigata/Brigate coloniale 为殖民地旅，罗马数字换算保持番号；现采用“第70殖民地旅”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 LXX. Brigata coloniale"}
 {"n": 15992, "note": "LXXV. Btl coloniale：Btl 表示营，coloniale 指殖民地部队；现采用“第75殖民地营”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 LXXV. Btl coloniale"}
 {"n": 16026, "note": "Massaua Garrison：驻军名称保留对应地点，未增加编制级别；现采用“马萨瓦驻军”；dlc6/data/campaigns/desert.usc/units.yml（ita_col_dlc6）；俄文 Гарнизон Массауа"}

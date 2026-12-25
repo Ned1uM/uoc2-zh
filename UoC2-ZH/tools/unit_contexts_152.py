@@ -94,7 +94,7 @@ def _appearance_date(start, length, turns, kind, on_turn):
     return None
 
 
-def collect(game=DEFAULT_GAME):
+def collect(game=DEFAULT_GAME, *, entries=None):
     """Return units by integer translation n, parent types, and the shared blue labels."""
     package_root = Path(game).resolve() / "_packages"
     if not (package_root / "base/data/entity_types/unit_types").is_dir():
@@ -112,7 +112,8 @@ def collect(game=DEFAULT_GAME):
     def day(value):
         return value.isoformat() if isinstance(value, date) else None
 
-    entries = json.loads((WORKSPACE / "translation_status.json").read_bytes())["entries"]
+    if entries is None:
+        entries = json.loads((WORKSPACE / "translation_status.json").read_bytes())["entries"]
     values = {row["k"]: row for row in entries if not row.get("branch")}
     units = {row["n"]: dict(key=row["k"], english=row.get("en"), chinese=row.get("text"),
                             occurrences=[], catalogue=[], status=None)

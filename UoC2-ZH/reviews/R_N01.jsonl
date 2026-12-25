@@ -117,7 +117,7 @@
 {"n": 10367, "note": "主代理全查 100. Jg：德军 Jäger，猎兵师，类型 ger_jag/ger_wjag；实际定义类型 ger_jag_dlc9，番号 100。 当前译文保留。"}
 {"n": 10382, "note": "主代理全查 101. Jg：德军 Jäger，猎兵师，类型 ger_jag/ger_wjag；实际定义类型 ger_jag_dlc8, ger_wjag_dlc9，番号 101。 当前译文保留。"}
 {"n": 10416, "note": "主代理全查 104. Jg：德军 Jäger，猎兵师，类型 ger_jag/ger_wjag；实际定义类型 ger_jag_dlc9，番号 104。 当前译文保留。"}
-{"n": 10499, "note": "主代理全查 10. Jg：德军 Jäger，猎兵师，类型 ger_jag/ger_wjag；实际定义类型 ger_jag_dlc8, ger_wjag_dlc9，番号 10。 当前译文保留。"}
+{"n": 10499, "text": "第10猎兵营", "note": "1943 年11月戈梅利第2回合增援与第10猎兵营驻地、日期相合。该营12月解散，不套用 1945 年自行车旅。（专项表 10499，德2）"}
 {"n": 10589, "note": "主代理全查 117. Jg：德军 Jäger，猎兵师，类型 ger_jag/ger_wjag；实际定义类型 ger_jag_dlc9，番号 117。 当前译文保留。"}
 {"n": 10601, "note": "主代理全查 118. Jg：德军 Jäger，猎兵师，类型 ger_jag/ger_wjag；实际定义类型 ger_jag_dlc9，番号 118。 当前译文保留。"}
 {"n": 10887, "note": "主代理全查 13. Jg：德军 Jäger，猎兵师，类型 ger_jag/ger_wjag；实际定义类型 ger_jag_dlc8，番号 13。 当前译文保留。"}
@@ -144,18 +144,18 @@
 {"n": 4267, "note": "主代理全查 AOK 6：德军 Armeeoberkommando，集团军司令部短名，与 Armee 同号码；实际定义类型 german，番号 6。 当前译文保留。"}
 {"n": 4269, "note": "主代理全查 AOK 7：德军 Armeeoberkommando，集团军司令部短名，与 Armee 同号码；实际定义类型 german，番号 7。 当前译文保留。"}
 {"n": 4270, "note": "主代理全查 AOK 9：德军 Armeeoberkommando，集团军司令部短名，与 Armee 同号码；实际定义类型 german，番号 9。 当前译文保留。"}
-{"n": 15406, "note": "主代理全查 Fjg-Reg. 10：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_fsjg_dlc10，番号 10。 当前译文保留。"}
-{"n": 15407, "note": "主代理全查 Fjg-Reg. 11：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_fsjg_dlc10，番号 11。 当前译文保留。"}
-{"n": 15408, "note": "主代理全查 Fjg-Reg. 12：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_fsjg_dlc10，番号 12。 当前译文保留。"}
-{"n": 15409, "note": "主代理全查 Fjg-Reg. 13：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_fsjg_dlc10，番号 13。 当前译文保留。"}
-{"n": 15410, "note": "主代理全查 Fjg-Reg. 14：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_fsjg_dlc10，番号 14。 当前译文保留。"}
-{"n": 15411, "note": "主代理全查 Fjg-Reg. 15：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_wfsjg_dlc10，番号 15。 当前译文保留。"}
-{"n": 15412, "note": "主代理全查 Fjg-Reg. 19：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_wfsjg_dlc10，番号 19。 当前译文保留。"}
-{"n": 15413, "note": "主代理全查 Fjg-Reg. 20：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_wfsjg_dlc10，番号 20。 当前译文保留。"}
-{"n": 15414, "note": "主代理全查 Fjg-Reg. 21：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_wfsjg_dlc10，番号 21。 当前译文保留。"}
-{"n": 15415, "note": "主代理全查 Fjg-Reg. 5：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_fsjg_dlc10，番号 5。 当前译文保留。"}
-{"n": 15416, "note": "主代理全查 Fjg-Reg. 8：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_fsjg_dlc10，番号 8。 当前译文保留。"}
-{"n": 15417, "note": "主代理全查 Fjg-Reg. 9：德军 Fallschirmjäger-Regiment，伞兵团；实际定义类型 ger_fsjg_dlc10，番号 9。 当前译文保留。"}
+{"n": 15406, "text": "第10空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15406，德3）"}
+{"n": 15407, "text": "第11空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15407，德3）"}
+{"n": 15408, "text": "第12空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15408，德3）"}
+{"n": 15409, "text": "第13空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15409，德3）"}
+{"n": 15410, "text": "第14空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15410，德3）"}
+{"n": 15411, "text": "第15空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15411，德3）"}
+{"n": 15412, "text": "第19空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15412，德3）"}
+{"n": 15413, "text": "第20空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15413，德3）"}
+{"n": 15414, "text": "第21空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15414，德3）"}
+{"n": 15415, "text": "第5空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15415，德3）"}
+{"n": 15416, "text": "第8空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15416，德3）"}
+{"n": 15417, "text": "第9空降猎兵团", "note": "Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15417，德3）"}
 {"n": 10530, "note": "主代理全查 10a División：西班牙 División，师；实际定义类型 spa_inf_dlc10，番号 10。 当前译文保留。"}
 {"n": 10668, "note": "主代理全查 11a División：西班牙 División，师；实际定义类型 spa_inf_dlc10，番号 11。 当前译文保留。"}
 {"n": 10789, "note": "主代理全查 12a División：西班牙 División，师；实际定义类型 spa_inf_dlc10，番号 12。 当前译文保留。"}

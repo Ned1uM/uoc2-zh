@@ -132,6 +132,57 @@ class CycleTests(unittest.TestCase):
 
 
 class MaintenanceTests(unittest.TestCase):
+    def test_historical_status_uses_the_tag_after_the_working_status_changes(self):
+        from subprocess import check_output
+
+        version = "v1.5.2"
+        manifest = read(W / "release" / version / "manifest.json")
+        historical = check_output(["git", "show", f"{version}:UoC2-ZH/translation_status.json"], cwd=W)
+        actual_read = Path.read_bytes
+
+        def changed_working_status(path):
+            return b"{}" if path == W / "translation_status.json" else actual_read(path)
+
+        with patch.object(Path, "read_bytes", changed_working_status):
+            frozen = build.release_status(version)
+            self.assertEqual(frozen["reviewed"], manifest["english"])
+            self.assertEqual(frozen["entries"][9892]["text"], "在第 {} 回合前消灭单位")
+            self.assertEqual(build.digest(historical), manifest["status_sha256"])
+
+    def test_candidate_adds_only_frozen_supplements(self):
+        from check_scenario_refs import reviewed_supplements, SUPPLEMENT_SHA256
+        from review_cycle import edit_digest
+
+        tag = "tag:yaml.org,2002:str"
+        key = ("id_keep",)
+        extra = ("id_ff_spec_dlc10_full",)
+        row = dict(n=1, k=key[0], en="Old", zh="旧译", text="新译", state="改译",
+                   module="units", note="初审", review_note="独立复核", batch="B01")
+        baseline = {key: ("旧译", 1, tag)}
+        expected = {key: ("新译", tag), **{(k,): (v, tag) for k, v in reviewed_supplements().items()}}
+        scope = dict(supplements_sha256=SUPPLEMENT_SHA256,
+                     edits_sha256=edit_digest([(1, "旧译", "新译")]))
+        status = dict(supplements_sha256=SUPPLEMENT_SHA256)
+        info = dict(english=1, entries=1, zip_sha256="zip", yaml_sha256="yaml")
+        with patch.object(build, "base", return_value=({1: row}, {}, [])), \
+                patch.object(build, "baseline", return_value=(info, baseline)), \
+                patch.object(build, "read", return_value=status), \
+                patch.object(build, "render", return_value=([row], b"dictionary", expected, [])) as render:
+            *_, result, _ = build.candidate_data("v1.5.2", 25892462, {"names": [1]}, scope=scope)
+            self.assertEqual((result["entries"], result["dictionary_entries"], result["added_since_stable"]),
+                             (1, 11, 10))
+            for wrong in ({}, dict(scope, supplements_sha256="elsewhere"), dict(scope, edits_sha256="other")):
+                with self.subTest(scope=wrong), self.assertRaises(ValueError):
+                    build.candidate_data("v1.5.2", 25892462, {"names": [1]}, scope=wrong)
+            for wrong in ({k: v for k, v in expected.items() if k not in {extra, key}},
+                          {**expected, extra: ("错误覆盖", tag)},
+                          {**expected, extra: ("西班牙民族联盟", "tag:yaml.org,2002:int")},
+                          {**expected, key: ("新译", "tag:yaml.org,2002:int")},
+                          {**expected, ("id_extra",): ("越界新增", tag)}):
+                with self.subTest(keys=wrong.keys()), self.assertRaises(ValueError):
+                    render.return_value = ([row], b"dictionary", wrong, [])
+                    build.candidate_data("v1.5.2", 25892462, {"names": [1]}, scope=scope)
+
     def test_backlog_keeps_reviewed_temporary_names(self):
         states = [
             ("存疑", "旧待裁决"),
@@ -150,6 +201,7 @@ class MaintenanceTests(unittest.TestCase):
         old_info = dict(english=4, entries=4, zip_sha256="zip", yaml_sha256="yaml")
         with patch.object(build, "base", return_value=(frozen, {}, [])), \
                 patch.object(build, "baseline", return_value=(old_info, old)), \
+                patch.object(build, "read", return_value={}), \
                 patch.object(build, "render", return_value=(rows, b"candidate", expected, [])):
             _, _, backlog, _, info, _ = build.candidate_data(
                 "v1.5.0", 25892462, {"names": [1, 2, 4]})
@@ -201,7 +253,7 @@ class MaintenanceTests(unittest.TestCase):
                 scope_baseline({**cfg, "candidate": "v0.0.0-rc.1"})
 
     def test_order_and_links(self):
-        text = {r["n"]: r["text"] for r in read(W / "translation_status.json")["entries"]}
+        text = {r["n"]: r["text"] for r in build.release_status("v1.5.2")["entries"]}
         regression(text)
         for n, wrong in [(9906, "最迟第{1}回合占领，守至第{0}回合"),
                          (9893, "最迟第 {} 回合消灭单位"), (9148, "丢失目标"), (7877, "全部登陆"),
@@ -228,7 +280,40 @@ class MaintenanceTests(unittest.TestCase):
             with self.subTest(n=n), self.assertRaisesRegex(ValueError, str(n)):
                 regression({**text, n: wrong}, revised_objectives=True)
 
-    def test_supplements_are_review_only(self):
+    def test_future_scope_cannot_reapply_or_forget_supplements(self):
+        from supplements import SUPPLEMENT_SHA256 as pin, supplement_fingerprint, reviewed_supplements
+        self.assertIsNone(supplement_fingerprint("v1.5.2-rc.1", None, None))
+        self.assertEqual(supplement_fingerprint("v1.5.3-rc.1", None, pin), pin)
+        self.assertEqual(supplement_fingerprint("v1.5.4-rc.1", pin, None), pin)
+        with self.assertRaises(ValueError):
+            supplement_fingerprint("v1.5.3-rc.1", None, None)
+        with self.assertRaises(ValueError):
+            supplement_fingerprint("v1.5.4-rc.1", pin, pin)
+        with self.assertRaises(ValueError):
+            reviewed_supplements(25892463, pin)
+        with patch("supplements.SUPPLEMENT_TABLE") as src:
+            src.read_bytes.return_value = b"changed"
+            with self.assertRaisesRegex(ValueError, "清单"):
+                reviewed_supplements(25892462, pin)
+
+    def test_approved_additions_do_not_relax_original_key_types(self):
+        from check_scenario_refs import check_keys, reviewed_supplements
+        from delta import parse, yaml
+        support = reviewed_supplements()
+        source = {"eng": {}, "chi": {("id_retained",): ("原值", None, None, "tag:yaml.org,2002:str")}}
+        valid = parse(yaml.safe_dump({"id_retained": "新译", **support}).encode(), "positive")
+        check_keys(valid, source, additions=support)
+        for key in [("id_retained",), (next(iter(support)),)]:
+            changed = dict(valid)
+            text, line, _ = changed[key]
+            changed[key] = text, line, "tag:yaml.org,2002:int"
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                check_keys(changed, source, additions=support)
+            del changed[key]
+            with self.subTest(deleted=key), self.assertRaises(ValueError):
+                check_keys(changed, source, additions=support)
+
+    def test_supplements_require_an_explicit_preview_or_frozen_approval(self):
         from check_scenario_refs import check_keys
         from delta import parse, yaml
         translations = {

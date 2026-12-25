@@ -3866,6 +3866,7 @@
       "main_2_2"
     ]
   ],
+  "candidate_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
   "source": {
     "build": "25892462",
     "production_in_library_zip": false,
@@ -3939,7 +3940,7 @@
     "dynamic_locations": 854,
     "keys_with_references": 15643,
     "unlocated": 1153,
-    "pending_edits": 118,
+    "candidate_edits": 297,
     "manual_calls": 5,
     "top_level": 16786,
     "branches": 16841,
@@ -5738,6 +5739,175 @@
       ],
       "call": null
     },
+    "id_unit_name_brief_10_dot__Jg": {
+      "n": [
+        [
+          10499,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          2430
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3170
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_10_dot__Jg__lparenthesis_KG_rparenthesis_": {
+      "n": [
+        [
+          10500,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3174
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_131_dot__DC__singlequote_Centauro_singlequote_": {
+      "n": [
+        [
+          10799,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          242
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/tunis/units.yml",
+          153
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/wadi_akarit/units.yml",
+          125
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          242
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2130
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/catalyst/units.yml",
+          5
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/catalyst/variants/wadi_akarit/units.yml",
+          5
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/units.yml",
+          157
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/tripoli/units.yml",
+          5
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/tripoli/variants/socna/units.yml",
+          5
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          190
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          190
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_13_dot__DF__singlequote_Re_singlequote_": {
+      "n": [
+        [
+          10870,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_25/units.yml",
+          167
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2098
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_142_dot__Naval_Inf_dot__Bat_dot_": {
+      "n": [
+        [
+          10910,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          2918
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_15_dot__Sch_tzen_minus_Brigade": {
+      "n": [
+        [
+          11059,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/gazala/units.yml",
+          759
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/theseus/units.yml",
+          289
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1246
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_15th_Punjab": {
+      "n": [
+        [
+          11070,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/emergenza_a/units.yml",
+          461
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1506
+        ]
+      ],
+      "call": null
+    },
     "id_unit_name_brief_166_dot__GRR": {
       "n": [
         [
@@ -5749,6 +5919,71 @@
         [
           "dlc8/data/campaigns/kursk.usc/units.yml",
           2014
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_168_dot__US_RCT": {
+      "n": [
+        [
+          11122,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          2054
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/wadi_akarit/units.yml",
+          561
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          2054
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_16_dot__Tunisien": {
+      "n": [
+        [
+          11176,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml",
+          195
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          926
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_17_dot__Senegalaise": {
+      "n": [
+        [
+          11237,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml",
+          279
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/suez/units.yml",
+          995
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          958
         ]
       ],
       "call": null
@@ -5768,6 +6003,243 @@
         [
           "dlc9/data/campaigns/balaton.usc/units.yml",
           1058
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_18A_rem_a": {
+      "n": [
+        [
+          11283,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+          685
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          3033
+        ],
+        [
+          "dlc4/data/scenarios/seydlitz.usc/units.yml",
+          3033
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_18A_rem_b": {
+      "n": [
+        [
+          11284,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+          695
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          3037
+        ],
+        [
+          "dlc4/data/scenarios/seydlitz.usc/units.yml",
+          3037
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_18A_rem_c": {
+      "n": [
+        [
+          11285,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+          705
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          3041
+        ],
+        [
+          "dlc4/data/scenarios/seydlitz.usc/units.yml",
+          3041
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_18A_rem_d": {
+      "n": [
+        [
+          11286,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+          715
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          3045
+        ],
+        [
+          "dlc4/data/scenarios/seydlitz.usc/units.yml",
+          3045
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__Btl_dot__4e_Tunisiens": {
+      "n": [
+        [
+          11439,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tunisia/units.yml",
+          181
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1742
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__Btl_dot__Cheshire_Reg_dot_": {
+      "n": [
+        [
+          11441,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+          67
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules_2/units.yml",
+          179
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          506
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__Btl_dot__Dorsetshire_Reg_dot_": {
+      "n": [
+        [
+          11442,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+          201
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          558
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__Btl_dot__Hampshire_Reg_dot_": {
+      "n": [
+        [
+          11444,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+          191
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          554
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__Cavalry": {
+      "n": [
+        [
+          11453,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/donbas/units.yml",
+          329
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/ukraine/units.yml",
+          1353
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/units.yml",
+          1362
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          1362
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__DC__singlequote_EdS_singlequote_": {
+      "n": [
+        [
+          11457,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2106
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__FJg": {
+      "n": [
+        [
+          11482,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/koenigsberg/units.yml",
+          705
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/koenigsberg/variants/memelraid/units.yml",
+          145
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          2890
         ]
       ],
       "call": null
@@ -5852,6 +6324,331 @@
       ],
       "call": null
     },
+    "id_unit_name_brief_1_dot__MTN": {
+      "n": [
+        [
+          11577,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/ukraine/units.yml",
+          1343
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/units.yml",
+          1358
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          1358
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__PL_Mtn": {
+      "n": [
+        [
+          11588,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          354
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_dot__Spahi_Mar_dot_": {
+      "n": [
+        [
+          11618,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml",
+          249
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/mesopotamian_blitz/units.yml",
+          271
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/suez/units.yml",
+          981
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/wustensturm/units.yml",
+          477
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          946
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1_slash_10__Regina_RF": {
+      "n": [
+        [
+          11658,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/zitadelle.usc/scenarios/unternehmen_taifun/units.yml",
+          91
+        ],
+        [
+          "dlc8/data/campaigns/zitadelle.usc/units.yml",
+          2074
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1st_Punjab": {
+      "n": [
+        [
+          11677,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/emergenza_a/units.yml",
+          437
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1498
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_1st_Tower_Hamlets": {
+      "n": [
+        [
+          11678,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/sonnenblume/units.yml",
+          131
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          58
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_20_dot__Estn_dot__SS": {
+      "n": [
+        [
+          11737,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/units.yml",
+          807
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/sandomierz_silesia/units.yml",
+          719
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/units.yml",
+          1289
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/variants/madonanarva/units.yml",
+          19
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          2374
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_211_V_dot_Gr_dot_": {
+      "n": [
+        [
+          11775,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/unternehmen_konrad/units.yml",
+          777
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/units.yml",
+          850
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_22_dot__Algerien": {
+      "n": [
+        [
+          11912,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml",
+          175
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/suez/units.yml",
+          901
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          918
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_22_dot__DF__singlequote_C_dot_d_dot__Alpi_singlequote_": {
+      "n": [
+        [
+          11914,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/marita/units.yml",
+          631
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2218
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_22_dot__ID_Luftlande": {
+      "n": [
+        [
+          11924,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/ploiesti/units.yml",
+          903
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/wacht_am_donau/units.yml",
+          531
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/units.yml",
+          586
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_22_dot__LLD": {
+      "n": [
+        [
+          11927,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/battle_for_london/units.yml",
+          127
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/rule_britannia/units.yml",
+          265
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/seelowe/units.yml",
+          5
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          1106
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_24_dot__Mixte": {
+      "n": [
+        [
+          12071,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml",
+          289
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          962
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_26_dot__RCT_comma__1_dot__US_ID": {
+      "n": [
+        [
+          12218,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          230
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          230
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_271_dot__V_dot_Gr_dot_": {
+      "n": [
+        [
+          12233,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/unternehmen_konrad/units.yml",
+          189
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/units.yml",
+          338
+        ]
+      ],
+      "call": null
+    },
     "id_unit_name_brief_28_dot__US_ID__lparenthesis_elms_rparenthesis_": {
       "n": [
         [
@@ -5867,6 +6664,457 @@
         [
           "dlc10/data/campaigns/ardennes.usc/units.yml",
           390
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_29_dot__Algerien": {
+      "n": [
+        [
+          12397,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml",
+          185
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/suez/units.yml",
+          915
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          922
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_dot__Btl_dot__15_dot__Seneg_dot_": {
+      "n": [
+        [
+          12440,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tunisia/units.yml",
+          141
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1722
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_dot__Btl_dot__KO_Malta_Reg_dot_": {
+      "n": [
+        [
+          12442,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+          127
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules_2/units.yml",
+          193
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          530
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_dot__Btl_dot__Lancashire_Fus_dot_": {
+      "n": [
+        [
+          12443,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tunisia/units.yml",
+          151
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1730
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_dot__Btl_dot__Queens_RWK": {
+      "n": [
+        [
+          12444,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+          77
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          510
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_dot__Btl_dot__Royal_Irish_Fus_dot_": {
+      "n": [
+        [
+          12445,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+          147
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules_2/units.yml",
+          221
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          538
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_dot__DC__singlequote_EFTdF_singlequote_": {
+      "n": [
+        [
+          12455,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_25/units.yml",
+          187
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2110
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_dot__FJg": {
+      "n": [
+        [
+          12478,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/koenigsberg/units.yml",
+          37
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/koenigsberg/variants/memelraid/units.yml",
+          5
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/uman_odessa/units.yml",
+          617
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          326
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_dot__Fjg__lparenthesis_KG_rparenthesis_": {
+      "n": [
+        [
+          12482,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          2266
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_dot__PL_Mtn": {
+      "n": [
+        [
+          12531,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          350
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_slash_3rd_Btl_dot__25_dot__EAB": {
+      "n": [
+        [
+          12576,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/canvas/units.yml",
+          19
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          214
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          214
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_slash_4th_Btl_dot__25_dot__EAB": {
+      "n": [
+        [
+          12577,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/canvas/units.yml",
+          217
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          1110
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          1114
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2_slash_RWKR__doublequote_Queen_singlequote_s_own_doublequote_": {
+      "n": [
+        [
+          12579,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/zitadelle.usc/scenarios/unternehmen_taifun/units.yml",
+          81
+        ],
+        [
+          "dlc8/data/campaigns/zitadelle.usc/units.yml",
+          2066
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2nd_Chesire": {
+      "n": [
+        [
+          12594,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/cicero/units.yml",
+          67
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          610
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_2nd_Punjab": {
+      "n": [
+        [
+          12597,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/emergenza_a/units.yml",
+          451
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1502
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_30__DF__doublequote_Sabauda_doublequote_": {
+      "n": [
+        [
+          12623,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/zitadelle.usc/units.yml",
+          1630
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_30__DF__singlequote_Sabauda_singlequote_": {
+      "n": [
+        [
+          12624,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          1078
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          1082
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_30_dot__Urals_Volunteer_Corps": {
+      "n": [
+        [
+          12648,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/bryansk/units.yml",
+          339
+        ],
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/kiev/units.yml",
+          279
+        ],
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          1722
+        ],
+        [
+          "dlc8/data/campaigns/zitadelle.usc/units.yml",
+          2534
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_30_dot__WGD_der_SS": {
+      "n": [
+        [
+          12649,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/scenarios/alsace_lorraine/units.yml",
+          401
+        ],
+        [
+          "base/data/campaigns/france.usc/scenarios/belfort_gap/units.yml",
+          113
+        ],
+        [
+          "base/data/campaigns/france.usc/scenarios/race_across_france/units.yml",
+          331
+        ],
+        [
+          "base/data/campaigns/france.usc/scenarios/southern_germany/units.yml",
+          109
+        ],
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          1170
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/alsace_lorraine/units.yml",
+          401
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/belfort_gap/units.yml",
+          113
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/race_across_france/units.yml",
+          331
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/southern_germany/units.yml",
+          109
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          1170
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_32_dot__DF__singlequote_Marche_singlequote_": {
+      "n": [
+        [
+          12746,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2226
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_32_dot__SS_minus_GrD": {
+      "n": [
+        [
+          12762,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/berlin/units.yml",
+          1351
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3338
         ]
       ],
       "call": null
@@ -5894,6 +7142,193 @@
       ],
       "call": null
     },
+    "id_unit_name_brief_38_dot__DF__singlequote_Puglie_singlequote_": {
+      "n": [
+        [
+          13074,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/marita/units.yml",
+          405
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2126
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_3_dot__Btl_dot__KO_Malta_Reg_dot_": {
+      "n": [
+        [
+          13157,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+          137
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules_2/units.yml",
+          211
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          534
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_3_dot__DC__singlequote_PADA_singlequote_": {
+      "n": [
+        [
+          13165,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2114
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_3_dot__Indian_Motor_Bde_dot_": {
+      "n": [
+        [
+          13214,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/aida/units.yml",
+          301
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          386
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_46A_rem_a": {
+      "n": [
+        [
+          13457,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+          729
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          3049
+        ],
+        [
+          "dlc4/data/scenarios/seydlitz.usc/units.yml",
+          3049
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_46A_rem_b": {
+      "n": [
+        [
+          13458,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+          739
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          3053
+        ],
+        [
+          "dlc4/data/scenarios/seydlitz.usc/units.yml",
+          3053
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_46A_rem_c": {
+      "n": [
+        [
+          13459,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+          749
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          3057
+        ],
+        [
+          "dlc4/data/scenarios/seydlitz.usc/units.yml",
+          3057
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_46A_rem_d": {
+      "n": [
+        [
+          13460,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc4/data/campaigns/stalingrad.usc/scenarios/yerevan/units.yml",
+          759
+        ],
+        [
+          "dlc4/data/campaigns/stalingrad.usc/units.yml",
+          3061
+        ],
+        [
+          "dlc4/data/scenarios/seydlitz.usc/units.yml",
+          3061
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_4_dot__Btl_dot__Buffs_comma___lparenthesis_REK_Reg_dot__rparenthesis_": {
+      "n": [
+        [
+          13556,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+          97
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          518
+        ]
+      ],
+      "call": null
+    },
     "id_unit_name_brief_4_dot__Guards_Cav_dot__Corps": {
       "n": [
         [
@@ -5913,6 +7348,52 @@
         [
           "dlc9/data/campaigns/berlin.usc/units.yml",
           286
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_50_dot__Brg_dot___singlequote_Imperiale_singlequote_": {
+      "n": [
+        [
+          13683,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          406
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/tunis/units.yml",
+          461
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/wadi_akarit/units.yml",
+          465
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          406
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_57_dot__DF__singlequote_Lombardia_singlequote_": {
+      "n": [
+        [
+          13857,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_25/units.yml",
+          119
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2082
         ]
       ],
       "call": null
@@ -6069,6 +7550,25 @@
       ],
       "call": null
     },
+    "id_unit_name_brief_6__dot_Btl_dot__Queen_singlequote_s_RWK": {
+      "n": [
+        [
+          14166,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tunisia/units.yml",
+          99
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1710
+        ]
+      ],
+      "call": null
+    },
     "id_unit_name_brief_6_dot_GRC": {
       "n": [
         [
@@ -6115,6 +7615,102 @@
       ],
       "call": null
     },
+    "id_unit_name_brief_6_dot__Leg_dot__Etrangere": {
+      "n": [
+        [
+          14227,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml",
+          215
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/suez/units.yml",
+          939
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/wustensturm/units.yml",
+          463
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          934
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_6_minus_7_Chassuers_d_singlequote_Afrique": {
+      "n": [
+        [
+          14263,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml",
+          239
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/mesopotamian_blitz/variants/limit_vf_losses_importer/units.yml",
+          5
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/suez/units.yml",
+          967
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          942
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_72_dot__MTN": {
+      "n": [
+        [
+          14330,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/hgs/units.yml",
+          711
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/ukraine/units.yml",
+          1175
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/units.yml",
+          1254
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          1254
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_7__CC_dot_NN_dot___singlequote_F_dot__Battisti_singlequote_": {
+      "n": [
+        [
+          14420,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1122
+        ]
+      ],
+      "call": null
+    },
     "id_unit_name_brief_7e_DBIM": {
       "n": [
         [
@@ -6130,6 +7726,78 @@
         [
           "dlc10/data/campaigns/ardennes.usc/units.yml",
           2082
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_83_dot__Naval_Bde_dot___lparenthesis_1_rparenthesis_": {
+      "n": [
+        [
+          14572,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          4430
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_83_dot__Naval_Bde_dot___lparenthesis_2_rparenthesis_": {
+      "n": [
+        [
+          14573,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          4434
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_8_dot__Btl_dot__KORR__lparenthesis_Lancaster_rparenthesis_": {
+      "n": [
+        [
+          14647,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+          157
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules_2/units.yml",
+          231
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          542
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_8_dot__Btl_dot__KO__lparenthesis_Lancaster_rparenthesis_": {
+      "n": [
+        [
+          14648,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/herkules/units.yml",
+          107
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          522
         ]
       ],
       "call": null
@@ -6157,6 +7825,29 @@
       ],
       "call": null
     },
+    "id_unit_name_brief_8_dot__SpahiAlg_dot_": {
+      "n": [
+        [
+          14700,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml",
+          269
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/wustensturm/units.yml",
+          491
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          954
+        ]
+      ],
+      "call": null
+    },
     "id_unit_name_brief_8_dot__T_bori_H__lparenthesis_Tle_rparenthesis_": {
       "n": [
         [
@@ -6172,6 +7863,399 @@
         [
           "dlc9/data/campaigns/berlin.usc/units.yml",
           4524
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_8th_Durham_Light": {
+      "n": [
+        [
+          14714,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/cicero/units.yml",
+          57
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          606
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_91_dot__ID__lparenthesis_LL_rparenthesis_": {
+      "n": [
+        [
+          14734,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/scenarios/bocage/units.yml",
+          217
+        ],
+        [
+          "base/data/campaigns/france.usc/scenarios/bocage/variants/st_lo_pegasus_lost/units.yml",
+          41
+        ],
+        [
+          "base/data/campaigns/france.usc/scenarios/normandy_breakout/units.yml",
+          195
+        ],
+        [
+          "base/data/campaigns/france.usc/scenarios/normandy_breakout/variants/breakout/units.yml",
+          77
+        ],
+        [
+          "base/data/campaigns/france.usc/scenarios/overlord/units.yml",
+          19
+        ],
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          730
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/bocage/units.yml",
+          217
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/bocage/variants/st_lo_pegasus_lost/units.yml",
+          41
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/normandy_breakout/units.yml",
+          195
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/normandy_breakout/variants/breakout/units.yml",
+          77
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/overlord/units.yml",
+          19
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          730
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_9_dot__FJg": {
+      "n": [
+        [
+          14823,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/berlin/units.yml",
+          1147
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3278
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_9_dot__Fjg": {
+      "n": [
+        [
+          14825,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3490
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Alarmeinh_dot__Rostow": {
+      "n": [
+        [
+          14919,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc5/data/campaigns/don.usc/units.yml",
+          1594
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Banda_I": {
+      "n": [
+        [
+          14948,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/canvas/units.yml",
+          123
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/roads_to_keren/units.yml",
+          159
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          338
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          338
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Banda_II": {
+      "n": [
+        [
+          14949,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/canvas/units.yml",
+          133
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          346
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          346
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Banda_III": {
+      "n": [
+        [
+          14950,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/canvas/units.yml",
+          183
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          374
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          374
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Bersaglieri_Reg_dot__7": {
+      "n": [
+        [
+          14966,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/el_alamein_2/units.yml",
+          565
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          1486
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          1490
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Bersaglieri_Reg_dot__9": {
+      "n": [
+        [
+          14967,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/el_alamein_2/units.yml",
+          547
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          1482
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          1486
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_CAA_minus_Sahariane": {
+      "n": [
+        [
+          15036,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/el_agheila/units.yml",
+          245
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/lancer/units.yml",
+          323
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          1142
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          1146
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Divizia_1_Gard_": {
+      "n": [
+        [
+          15190,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/units.yml",
+          493
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/ploiesti/units.yml",
+          659
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/units.yml",
+          410
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Divizia_1_Garda": {
+      "n": [
+        [
+          15191,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/donbas/variants/romanians/units.yml",
+          43
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/munchen/units.yml",
+          211
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/ukraine/variants/tiraspol/units.yml",
+          101
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/units.yml",
+          718
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          718
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/iasi_kishinev/units.yml",
+          805
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          1514
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Divizia_1_Graniceri": {
+      "n": [
+        [
+          15192,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/munchen/units.yml",
+          201
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/scenarios/ukraine/variants/tiraspol/units.yml",
+          91
+        ],
+        [
+          "dlc2/data/campaigns/barbarossa.usc/units.yml",
+          714
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          714
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Divizia_T_dot__Vladimirescu": {
+      "n": [
+        [
+          15253,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/banat_crisis/units.yml",
+          451
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/battle_for_hungary/units.yml",
+          467
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/ploiesti/units.yml",
+          621
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/scenarios/wacht_am_donau/units.yml",
+          185
+        ],
+        [
+          "dlc9/data/campaigns/balaton.usc/units.yml",
+          398
         ]
       ],
       "call": null
@@ -6245,6 +8329,1069 @@
       ],
       "call": null
     },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__10": {
+      "n": [
+        [
+          15406,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          3218
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__11": {
+      "n": [
+        [
+          15407,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          3222
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__12": {
+      "n": [
+        [
+          15408,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          3226
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__13": {
+      "n": [
+        [
+          15409,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          3230
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__14": {
+      "n": [
+        [
+          15410,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          3234
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__15": {
+      "n": [
+        [
+          15411,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/scenarios/st_vith/units.yml",
+          579
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          2970
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__19": {
+      "n": [
+        [
+          15412,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/scenarios/portugal/units.yml",
+          585
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          2918
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__20": {
+      "n": [
+        [
+          15413,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/scenarios/portugal/units.yml",
+          595
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          2922
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__21": {
+      "n": [
+        [
+          15414,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/scenarios/portugal/units.yml",
+          605
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          2926
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__5": {
+      "n": [
+        [
+          15415,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          3206
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__8": {
+      "n": [
+        [
+          15416,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          3210
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Fjg_minus_Reg_dot__9": {
+      "n": [
+        [
+          15417,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          3214
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Abraham": {
+      "n": [
+        [
+          15478,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/carpathian_campaign/units.yml",
+          1026
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3939
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Allmendinger": {
+      "n": [
+        [
+          15479,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          4251
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Ameiser": {
+      "n": [
+        [
+          15480,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/balaton/units.yml",
+          1193
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          4576
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Auleb": {
+      "n": [
+        [
+          15481,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/uman_odessa/units.yml",
+          1455
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          1510
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Ax": {
+      "n": [
+        [
+          15482,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/units.yml",
+          815
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          1530
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/east_pommern/units.yml",
+          1259
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3410
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__B_hme": {
+      "n": [
+        [
+          15483,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          1990
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__B_ttcher": {
+      "n": [
+        [
+          15484,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/balaton/units.yml",
+          1179
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          4572
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Babel": {
+      "n": [
+        [
+          15485,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/taman/units.yml",
+          321
+        ],
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          1994
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Barwalde": {
+      "n": [
+        [
+          15486,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/east_pommern/units.yml",
+          1145
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3274
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Becker": {
+      "n": [
+        [
+          15487,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          2506
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Bergen": {
+      "n": [
+        [
+          15488,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/vilnius/units.yml",
+          597
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          2246
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Berger": {
+      "n": [
+        [
+          15489,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/sandomierz_silesia/units.yml",
+          1169
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          5008
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Berlin": {
+      "n": [
+        [
+          15490,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          1514
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Bormann": {
+      "n": [
+        [
+          15491,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/carpathian_campaign/units.yml",
+          1036
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3943
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Braun": {
+      "n": [
+        [
+          15492,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          1998
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Breit": {
+      "n": [
+        [
+          15493,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/carpathian_campaign/units.yml",
+          1016
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3935
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Dauner": {
+      "n": [
+        [
+          15495,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/into_yugoslavia/units.yml",
+          636
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          4456
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Decker": {
+      "n": [
+        [
+          15496,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          2510
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Denecke": {
+      "n": [
+        [
+          15497,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/east_pommern/units.yml",
+          887
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3178
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Denicke": {
+      "n": [
+        [
+          15498,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/units.yml",
+          1073
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          1650
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Fischer": {
+      "n": [
+        [
+          15499,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/budapest/units.yml",
+          1428
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/into_yugoslavia/units.yml",
+          626
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          4448
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Fl_rke": {
+      "n": [
+        [
+          15500,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/vilnius/units.yml",
+          631
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          2398
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Friedrich": {
+      "n": [
+        [
+          15501,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          4538
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__G_mbe": {
+      "n": [
+        [
+          15502,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/units.yml",
+          865
+        ],
+        [
+          "dlc10/data/campaigns/ardennes.usc/units.yml",
+          1550
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Gaudecker": {
+      "n": [
+        [
+          15503,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/units.yml",
+          1395
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          2626
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Gerecke": {
+      "n": [
+        [
+          15504,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3947
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Gonell": {
+      "n": [
+        [
+          15505,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/vistula_oder/units.yml",
+          1487
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3082
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Grolig": {
+      "n": [
+        [
+          15506,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc3/data/campaigns/moscow.usc/scenarios/kursk_orel_offensive/units.yml",
+          841
+        ],
+        [
+          "dlc3/data/campaigns/moscow.usc/units.yml",
+          4526
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Gumbe": {
+      "n": [
+        [
+          15507,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3238
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Hannibal": {
+      "n": [
+        [
+          15508,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/vistula_oder/units.yml",
+          1555
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3150
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Harteneck": {
+      "n": [
+        [
+          15509,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/lublin_brest/units.yml",
+          805
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/vilnius/units.yml",
+          401
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          1686
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Kessel": {
+      "n": [
+        [
+          15510,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3750
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Kil": {
+      "n": [
+        [
+          15511,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          1674
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gr_dot__Lenzer": {
+      "n": [
+        [
+          15525,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/vistula_oder/units.yml",
+          1501
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3086
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Gruppo_Partheni": {
+      "n": [
+        [
+          15630,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/zitadelle.usc/scenarios/unternehmen_taifun/units.yml",
+          105
+        ],
+        [
+          "dlc8/data/campaigns/zitadelle.usc/units.yml",
+          2082
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Halfaya_Group": {
+      "n": [
+        [
+          15679,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/battleaxe/units.yml",
+          277
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          934
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          938
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tobruk_disaster/units.yml",
+          701
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1174
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_III_dot__slash_FjR_1": {
+      "n": [
+        [
+          15714,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2866
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_III_dot__slash_FjR_2": {
+      "n": [
+        [
+          15715,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2842
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_III_dot__slash_FjR_3": {
+      "n": [
+        [
+          15716,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2858
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_III_dot__slash_LLStR": {
+      "n": [
+        [
+          15717,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2826
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_II_dot__slash_FjR2": {
+      "n": [
+        [
+          15727,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2870
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_II_dot__slash_FjR_1": {
+      "n": [
+        [
+          15728,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2862
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_II_dot__slash_FjR_3": {
+      "n": [
+        [
+          15729,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2850
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_II_dot__slash_LLStR": {
+      "n": [
+        [
+          15730,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2834
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_IV_dot__slash_LLStR": {
+      "n": [
+        [
+          15791,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2830
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_I_dot__slash_FjR_1": {
+      "n": [
+        [
+          15799,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2838
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_I_dot__slash_FjR_2": {
+      "n": [
+        [
+          15800,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2846
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_I_dot__slash_FjR_3": {
+      "n": [
+        [
+          15801,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2854
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_I_dot__slash_LLStR": {
+      "n": [
+        [
+          15802,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/merkur/units.yml",
+          141
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          1970
+        ]
+      ],
+      "call": null
+    },
     "id_unit_name_brief_I_slash_42_Inf_Bat_dot_": {
       "n": [
         [
@@ -6260,6 +9407,337 @@
         [
           "dlc3/data/campaigns/moscow.usc/units.yml",
           4490
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_I_slash_FJR_2": {
+      "n": [
+        [
+          15804,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/zitadelle.usc/units.yml",
+          1762
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Jg_dot__10": {
+      "n": [
+        [
+          15821,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3158
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Jg_dot__10__lparenthesis_KG_rparenthesis_": {
+      "n": [
+        [
+          15822,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3162
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_KG_Kessel__lparenthesis_20_dot__PzD_rparenthesis_": {
+      "n": [
+        [
+          15847,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/carpathian_campaign/units.yml",
+          1154
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3991
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_KG__singlequote_Regina_singlequote_": {
+      "n": [
+        [
+          15912,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          2794
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Korps_Abt_dot__E": {
+      "n": [
+        [
+          15968,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/scenarios/gomel/units.yml",
+          647
+        ],
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          2438
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Korps_dot__Abt_dot__C": {
+      "n": [
+        [
+          15969,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc8/data/campaigns/kursk.usc/units.yml",
+          2662
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_L_Brig_dot__Speciale": {
+      "n": [
+        [
+          15997,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/catalyst/units.yml",
+          825
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/catalyst/variants/wadi_akarit/units.yml",
+          391
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          1290
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          1294
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_L_dot__Brigata__singlequote_Imperiali_singlequote_": {
+      "n": [
+        [
+          16000,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/lichtschalter/units.yml",
+          613
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1826
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_OW_Chojnice": {
+      "n": [
+        [
+          16060,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/danzig_corridor/units.yml",
+          247
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          130
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_OW_Ko_cierzyna": {
+      "n": [
+        [
+          16061,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/scenarios/danzig_corridor/units.yml",
+          237
+        ],
+        [
+          "dlc1/data/campaigns/blitzkrieg.usc/units.yml",
+          126
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Panzer_minus_Abt_dot__190": {
+      "n": [
+        [
+          16087,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/scenarios/tunisia/units.yml",
+          79
+        ],
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          874
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_RB_8__lparenthesis_Ariete_rparenthesis_": {
+      "n": [
+        [
+          16231,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/defence_of_tobruk/units.yml",
+          205
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          1298
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          1302
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_RC_32__lparenthesis_Ariete_rparenthesis_": {
+      "n": [
+        [
+          16232,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/defence_of_tobruk/units.yml",
+          219
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          1302
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          1306
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_RGP_Bardia": {
+      "n": [
+        [
+          16247,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/battleaxe/units.yml",
+          469
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          1198
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          1202
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_RGP__singlequote_Bardia_singlequote_": {
+      "n": [
+        [
+          16252,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/crusader/units.yml",
+          413
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/scenarios/crusader/variants/halfaya/units.yml",
+          219
+        ],
+        [
+          "dlc6/data/campaigns/desert.usc/units.yml",
+          594
+        ],
+        [
+          "dlc6/data/scenarios/compass.usc/units.yml",
+          598
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Rdf_dot__Jg_dot__10": {
+      "n": [
+        [
+          16281,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/koenigsberg/units.yml",
+          725
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          2902
         ]
       ],
       "call": null
@@ -6283,6 +9761,36 @@
       ],
       "call": null
     },
+    "id_unit_name_brief_St_tzpunkt_Halfaya_I": {
+      "n": [
+        [
+          16523,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1138
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_St_tzpunkt_Halfaya_II": {
+      "n": [
+        [
+          16524,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc7/data/campaigns/fox.usc/units.yml",
+          1142
+        ]
+      ],
+      "call": null
+    },
     "id_unit_name_brief_St_tzpunkt_Sollum": {
       "n": [
         [
@@ -6294,6 +9802,136 @@
         [
           "dlc7/data/campaigns/fox.usc/units.yml",
           1146
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Sturm_minus_Rgt_dot__Pz_dot__AOK_1": {
+      "n": [
+        [
+          16535,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/budapest/variants/banska_bystrica1/units.yml",
+          153
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/scenarios/carpathian_campaign/units.yml",
+          879
+        ],
+        [
+          "dlc9/data/campaigns/berlin.usc/units.yml",
+          3882
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_WGB_der_SS__lparenthesis_ital_dot__Nr_dot__1_rparenthesis_": {
+      "n": [
+        [
+          16642,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          2646
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/lombardy_liguria/units.yml",
+          247
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          2646
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief_Waffen_minus_Geb_dot___singlequote_Kama_singlequote_": {
+      "n": [
+        [
+          16645,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          2474
+        ],
+        [
+          "base/data/campaigns/west.usc/scenarios/ljubljana_gap/units.yml",
+          369
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          2474
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief__doublequote_23_Marzo_doublequote__CCNN": {
+      "n": [
+        [
+          16725,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc5/data/campaigns/don.usc/scenarios/little_saturn/units.yml",
+          207
+        ],
+        [
+          "dlc5/data/campaigns/don.usc/units.yml",
+          270
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_brief__doublequote_3_Gennaio_doublequote__CCNN": {
+      "n": [
+        [
+          16726,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "dlc5/data/campaigns/don.usc/scenarios/little_saturn/units.yml",
+          221
+        ],
+        [
+          "dlc5/data/campaigns/don.usc/units.yml",
+          274
+        ]
+      ],
+      "call": null
+    },
+    "id_unit_name_full_2nd_US_Armored_Division__singlequote_Hell_on_Wheels_singlequote_": {
+      "n": [
+        [
+          16789,
+          ""
+        ]
+      ],
+      "refs": [
+        [
+          "base/data/campaigns/france.usc/units.yml",
+          19
+        ],
+        [
+          "base/data/campaigns/tutorial.usc/units.yml",
+          19
+        ],
+        [
+          "base/data/campaigns/west.usc/units.yml",
+          19
         ]
       ],
       "call": null

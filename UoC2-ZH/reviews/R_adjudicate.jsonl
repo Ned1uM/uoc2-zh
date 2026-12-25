@@ -24,12 +24,12 @@
 {"n": 16375, "text": "阿尔特基什设防区", "note": "SF d'Altkirch ｜ 法国 SF 与地名组合，指设防区。关联类型 fr_for_40"}
 {"n": 16376, "text": "埃尔施泰因设防区", "note": "SF d'Erstein ｜ 法国 SF 与地名组合，指设防区。关联类型 fr_for_40"}
 {"n": 16246, "text": "巴比尼集群", "note": "RGP Babini ｜ 意军 RGP 表示集群，保留名称。关联类型 ita_arm_late_dlc6, ita_armx_39"}
-{"n": 16247, "text": "巴尔迪亚集群", "note": "RGP Bardia ｜ 意军 RGP 表示集群，保留名称。关联类型 ita_arty_towed_dlc6, ita_inf_dlc6"}
+{"n": 16247, "text": "巴迪亚集群", "note": "Bardia 与 14952、地图 948、目标 5459 同地，保留 RGP 集群。（专项表 16247，词典互证）"}
 {"n": 16248, "text": "比尼亚米集群", "note": "RGP Bignami ｜ 意军 RGP 表示集群，保留名称。关联类型 ita_armx_dlc6, ita_mot_dlc6"}
 {"n": 16249, "text": "埃尔巴桑集群", "note": "RGP Elbasan ｜ 意军 RGP 表示集群，保留名称。关联类型 ita_inf_dlc6"}
 {"n": 16250, "text": "马莱蒂集群", "note": "RGP Malletti ｜ 意军 RGP 表示集群，保留名称。关联类型 ita_arm_dlc6, ita_towed_at_41"}
 {"n": 16251, "text": "皮亚纳集群", "note": "RGP Piana ｜ 意军 RGP 表示集群，保留名称。关联类型 ita_arty_towed_dlc6, ita_mot_dlc6"}
-{"n": 16252, "text": "巴尔迪亚集群", "note": "RGP 'Bardia' ｜ 意军 RGP 表示集群，保留名称。关联类型 ita_arty_towed_39, ita_inf_dlc6"}
+{"n": 16252, "text": "巴迪亚集群", "note": "Bardia 与 14952、地图 948、目标 5459 同地，保留 RGP 集群。（专项表 16252，词典互证）"}
 {"n": 16253, "text": "贝基集群", "note": "RGP 'Bechi' ｜ 意军 RGP 表示集群，保留名称。关联类型 ita_ab_dlc7"}
 {"n": 16254, "text": "卡莫索集群", "note": "RGP 'Camosso' ｜ 意军 RGP 表示集群，保留名称。关联类型 ita_ab_dlc7"}
 {"n": 16255, "text": "戈内拉集群", "note": "RGP 'Gonella' ｜ 意军 RGP 表示集群，保留名称。关联类型 ita_col_dlc7"}
@@ -186,8 +186,8 @@
 {"n": 16516, "text": "“博德”阻击部队", "note": "Sperrvbd. 'Bode' ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_inf_42"}
 {"n": 16521, "text": "206号据点", "note": "Stützpunkt 206 ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_inf_dlc7"}
 {"n": 16522, "text": "208号据点", "note": "Stützpunkt 208 ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_inf_dlc7"}
-{"n": 16523, "text": "哈勒法亚第I据点", "note": "Stützpunkt Halfaya I ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_mot_dlc7"}
-{"n": 16524, "text": "哈勒法亚第II据点", "note": "Stützpunkt Halfaya II ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ita_mot_dlc7"}
+{"n": 16523, "text": "哈法雅第I据点", "note": "Halfaya 地名对照 5812、5813、9036、9037。保留原文集群或据点及编号，不补山口。（专项表 16523，词典互证）"}
+{"n": 16524, "text": "哈法雅第II据点", "note": "Halfaya 地名对照 5812、5813、9036、9037。保留原文集群或据点及编号，不补山口。（专项表 16524，词典互证）"}
 {"n": 16525, "text": "索鲁姆据点", "note": "Stützpunkt Sollum 与地图 2397、目标 6470 和 16504–16505 同地，保留据点含义。"}
 {"n": 16526, "text": "“汉堡”指挥部", "note": "Stab \"Hamburg\" ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 ger_at_42, ger_bod_44"}
 {"n": 16527, "text": "巴塞尔城防司令部", "note": "Stadtkommando Basel ｜ 逐项核对编制、番号与别称，保留分队标记。关联类型 sws_inf_40"}

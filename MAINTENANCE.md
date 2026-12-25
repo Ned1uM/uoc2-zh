@@ -20,6 +20,12 @@
 
 新范围按[示例](UoC2-ZH/reports/v1.5.2-rc.1-scope.json)填写 version、base_tag、build 与互斥分组，覆盖累计差异和关联键。仅修正旧项时，另按复核规则冻结 edits_sha256。录入经确认的文件名与小写 SHA-256 至 scope、scope_sha256，不得为绕过失败自动扩围。旧制品固定，非 planning 阶段当前候选只读验证用 `python -B -X utf8 tools/build_candidate.py --verify`。仅 building 阶段按[清单](RELEASE_CHECKLIST.md)执行构建。
 
+### 按清单加入缺键
+
+v1.5.3-rc.1 的[范围](UoC2-ZH/reports/v1.5.3-rc.1-scope.json)分别冻结旧译三元组与 `supplements_sha256`。后者仅允许 Build 25892462 的[十键清单](UoC2-ZH/reports/recheck-152/supplements.csv)。合并时先查全部原生键，再将许可指纹记入工作状态。渲染时把获准键独立加入 YAML。构建要逐叶核对键集、键型、原有序号、补入文本及完整改译，拒绝未授权增删和覆盖。以后以已含补缺的正式版为基线时继承许可，不重复添加。官方改版须按下文重新核实。
+
+在 UoC2-ZH 下用 `tools/check_release_153.py` 核对候选与稳定包。旧 512 条用 `tools/check_unit_review_152.py`，原始 118 条用 `tools/check_revisions_152.py --historical`。这两个历史检查需要相应 Git 标签及 aabdb31 的本地对象。旧版本构建过程仍可在旧标签复现。
+
 ## 两包配套与兼容性
 
 基础包和统一增强包按[独立版本规则](VERSION.md#版本规则)配套测试。基础包维护词典及获准的正文断行。增强包维护字体、中文专用 CSS 和面板 YAML。先对照[当前组合](README.md#版本兼容表)及[验收清单](RELEASE_CHECKLIST.md#增强包与配套验收)，按下表决定复验范围。
@@ -36,7 +42,7 @@
 
 ## 从反馈定位到控件
 
-1. 用 `tools/review_risk.py --ids 序号` 查实时复核稿，用[离线索引](UoC2-ZH/reports/localization-trace/)查 v1.5.2 来源和引用。核对英中原文、活动语言、包顺序与加载日志。用户包之间没有可靠的字母顺序保证。
+1. 用 `tools/review_risk.py --ids 序号` 查实时复核稿，用[离线索引](UoC2-ZH/reports/localization-trace/)查 v1.5.2 来源、v1.5.3-rc.1 译文和共用引用。核对英中原文、活动语言、包顺序与加载日志。用户包之间没有可靠的字母顺序保证。
 2. 追到读值、参数、覆盖及最终绘制位置。普通窗口先看语言 CSS，直接绘制的面板查各自的 YAML 和字体。区分固定英文、动态参数、缺键、被截断和实际误译。引用数量不能证明玩家见过该文本，未命中时检查动态拼键和后续赋值。
 3. 同一路径的完整 YAML 会终止向下查找。先找到底本，再从低到高应用已收集的补丁。列表整体替换，语言 CSS 按路径只取首份再追加到通用样式。每个增强专项均要检查共享字段、对已纳入功能的影响和整包撤回效果。详见[加载和界面路径](UoC2-ZH/reports/localization-trace/汉化逆向笔记.md)。
 

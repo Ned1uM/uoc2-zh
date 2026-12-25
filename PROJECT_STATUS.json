@@ -1,15 +1,15 @@
 {
   "stable": "v1.5.2",
-  "candidate": "v1.5.2-rc.1",
+  "candidate": "v1.5.3-rc.1",
   "build": 25892462,
-  "stage": "stable",
+  "stage": "awaiting_game_test",
   "stable_game_tested": true,
-  "candidate_game_tested": true,
-  "scope": "v1.5.2-rc.1-scope.json",
-  "scope_sha256": "c51b85c55e24cee74799f88c2d993aa3c40b86f0a3ce2d090b89579cea5ebf42",
+  "candidate_game_tested": false,
+  "scope": "v1.5.3-rc.1-scope.json",
+  "scope_sha256": "6ca690902c423a499494636843772ee6b6d427e4916beb327fdaa61966a2299e",
   "completed_groups": [
-    "unit_titles",
-    "unit_types"
+    "recheck_152",
+    "military_names"
   ],
   "paused": [
     "22 条暂译待补证，详见 UoC2-ZH/release/v1.5.2/后续版本待校对.csv",
@@ -17,6 +17,6 @@
     "v1.6.0 至 v1.9.0 尚未启动，v2.0.0 为长期目标",
     "R1 仅规划独立可行性研究，不开发运行时补丁，不阻塞两包发版"
   ],
-  "next_action": "已交付基础包 v1.5.2，D1 Alpha 6 联装初验。下一步待授权启动 v1.5.3 同类军事专名复核，已有 118 条修订与 10 条补缺未合并，最终数量待复核。按 UoC2-ZH/REVIEW_PLAN.md 处理称号、缩写、营团隶属及同部异译，单独验证新增键。用 v1.5.3-rc.1 定稿重算 D1 Alpha 7 配套标题，按 UI 150% 复测。两包配套测试、独立发版。D1 完整验收并获授权后即可推出统一增强包 v1.0.0。计划与边界见 ROADMAP.md。",
-  "evidence": "v1.5.2-stable-acceptance.md"
+  "next_action": "v1.5.3-rc.1 已离线验收，含 297 条修订和 10 个补缺键。与 D1 Alpha 7 以冻结词典配套。等待授权后按验收记录在 UI 150% 依次检查基础单装、联装、增援窗与独立撤回。两包分别验收，均未转正。",
+  "evidence": "v1.5.3-rc.1-acceptance.md"
 }

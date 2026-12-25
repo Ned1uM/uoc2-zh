@@ -32,8 +32,11 @@ class TraceTest(unittest.TestCase):
         self.assertEqual(len(source), 16841)
         self.assertEqual(len(set(n for n, _ in entries)), 16841)
 
-    def test_draft_does_not_replace_released_text(self):
+    def test_candidate_does_not_replace_released_text(self):
         changes = rows(REPORTS / "recheck-152/changes.csv")
+        military = rows(REPORTS / "v1.5.3-military.csv")
+        self.assertEqual((len(changes), len(military)), (118, 179))
+        changes += [{**r, "复查译文": r["v1.5.3-rc.1"]} for r in military]
         self.assertEqual(sum("draft" in r for r in self.keys.values()), len(changes))
         for edit in changes:
             item = self.keys[edit["键路径"]]
@@ -43,6 +46,21 @@ class TraceTest(unittest.TestCase):
         extra = {k: r["preview"] for k, r in self.keys.items() if not r["n"]}
         self.assertEqual(extra, {r["补缺键"]: r["补入文本"] for r in rows(REPORTS / "recheck-152/supplements.csv")})
         self.assertEqual(len(extra), 10)
+
+    def test_shipped_candidate_matches_every_change_and_addition(self):
+        folder = REPORTS.parent / "release/v1.5.3-rc.1"
+        package = folder / "UoC2_ZH_Proofread-v1.5.3-rc.1.zip"
+        import hashlib
+        with zipfile.ZipFile(package) as z:
+            member, = z.namelist()
+            payload = z.read(member)
+        self.assertEqual(hashlib.sha256(payload).hexdigest(), self.evidence["candidate_yaml_sha256"])
+        lines = payload.decode("utf-8-sig").splitlines()
+        changed = {k: item for k, item in self.keys.items() if "draft" in item or not item["n"]}
+        self.assertEqual(len(changed), 307)
+        for key, item in changed.items():
+            text = item.get("draft", item["preview"])
+            self.assertEqual(json.loads("{" + lines[item["candidate_line"] - 1] + "}"), {key: text})
 
     def test_dynamic_evidence_is_separate_from_literal_and_tutorial_hits(self):
         dynamic = Counter()

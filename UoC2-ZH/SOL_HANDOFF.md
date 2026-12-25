@@ -15,11 +15,10 @@ python -B -X utf8 tools/project_status.py
 
 ## 当前工作与下一步
 
-- **已交付**　16,805 个英文对应分支已复核。[基础包 v1.5.2](reports/v1.5.2-stable-acceptance.md)原样沿用受测候选，含 [512 项名称与兵种修订](reports/v1.5.2-unit-review.md)，保留 22 条暂译。增强包 D1 Alpha 6 仅为联装初验。查[当前配套](../README.md#版本兼容表)和[反馈状态](../FEEDBACK.md)。旧工具 `adjudicate.py`、`check_units.py` 会重写历史裁决，不用于再生成现有分片。
-- **下一步待授权**　v1.5.3 以 [118 条旧译修订](reports/recheck-152/changes.csv)和 [10 条独立补缺](reports/recheck-152/supplements.csv)为起点，专项核查同类称号、缩写、营团隶属和同部异译。按[已定原则](REVIEW_PLAN.md#部队名称与兵种)和[四例](reports/recheck-152/README.md#v153-专项范围与拟译)执行。规划尚未写入正式译文，不要预填最终改动数。
-- **核验复查稿**　`python -B -X utf8 tools/check_revisions_152.py` 校验当前内存稿。附加 `--d1` 路径只检查字体覆盖。旧项和补缺分开验收，现有构建器要求键集一致，须先支持获准的新增清单，再验 9893、9896 等联动断言。正式版继续用 `check_unit_review_152.py` 与 `build_candidate.py --verify` 核验。
-- **增强配套**　[初始试排](reports/recheck-152/fit.md)涉及 24 个名称键，16 个短名键对应 15 个未命中标题。按 v1.5.3-rc.1 定稿重算 D1 Alpha 7 的受影响标题和兵种配对。遵循[统一基准](../ROADMAP.md#界面适配与实测)，开启忽略系统 UI 缩放，只用 150% 设计和常规实测，其他比例离线回归，增援窗另验。独立的[研究分支](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/ROADMAP.md)维护一个增强包。
-- **后续规划**　D1 完整验收即可按授权独立转正。D2、D3 与 v1.6.0 的 E1–E4 依[路线图](../ROADMAP.md)推进。日常改译只查受影响的[显示位置](../MAINTENANCE.md#改译时的长度检查)。[R1](../ROADMAP.md#r1-深层汉化可行性研究)仅列评估方向，未启动运行时补丁开发。
+- **当前候选**　基础稳定版仍为 v1.5.2，Alpha 6 联装初验仅适用于旧组合。主线已交付 [v1.5.3-rc.1](reports/v1.5.3-rc.1-acceptance.md)，研究分支交付 [D1 Alpha 7](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)。新组合仅离线验收，未安装、未实测。候选修订 297 条，另补 10 个无序号键。16,805 个英文分支已复核，保留 36 个中文独有形式和 22 条暂译。
+- **下一步**　等待用户授权安装和实机测试。按[关卡与文本](reports/v1.5.3-rc.1-acceptance.md#实机复测顺序)和[增强检查](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md)记录基础单装、联装、增援最终显示和只撤回增强包后的结果。开启忽略系统 UI 缩放，以 UI 150% 为准。两包转正各须独立授权。
+- **复验**　按[复验命令](reports/v1.5.3-rc.1-acceptance.md#复验)及[补缺规则](../MAINTENANCE.md#按清单加入缺键)操作。历史 118 条通过 `check_revisions_152.py --historical` 重放，当前候选用 `check_release_153.py`。新改译见[专项表](reports/v1.5.3-military.csv)。不要用旧版 adjudicate.py 或 check_units.py 重写分片。
+- **边界**　UI-02 已关闭，UI-03、04、07 暂缓，UI-09 仅登记。D2、D3、v1.6.0 及后续版本均未启动，R1 仅规划。以[路线图](../ROADMAP.md)和[台账](../FEEDBACK.md)为准。
 
 ## 技能调用
 

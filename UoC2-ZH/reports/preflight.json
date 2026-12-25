@@ -4,10 +4,12 @@
   "invalid_samples_rejected": 8,
   "delta_cases": 4,
   "screening": {
-    "行宽增长": 617,
-    "数字差异": 1001,
+    "行宽增长": 642,
+    "数字差异": 1008,
     "拉丁字母": 252
   },
   "package_created": false,
-  "game_tested": false
+  "game_tested": false,
+  "dictionary_entries": 16851,
+  "supplements": 10
 }

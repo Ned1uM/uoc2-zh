@@ -1,6 +1,7 @@
 """In-memory YAML round trip of the working draft. No package or installation."""
 from delta import *
 from merge import parts,controls,csvfile
+from supplements import STRING_TAG, check_stock_keys, reviewed_supplements
 import re,unicodedata
 def check(data,expected):
  d=parse(data,'preview')
@@ -22,9 +23,9 @@ def tests():
   else:raise AssertionError(cause)
  x=list(compare({('a',):1,('b',):1,('c',):1},{('a',):1,('b',):2,('d',):3}))
  assert [i['change'] for i in x]==['未变','变更','删除','新增']
-def render():
+def render(*, status=None):
  tests()
- d=scan();s=read(W/'translation_status.json')
+ d=scan();s=read(W/'translation_status.json') if status is None else status
  rows=s['entries'];data={};expected={};risks=[]
  assert len(rows)==len(d['chi'])==len(set(r['k'] for r in rows))
  for r in rows:
@@ -40,6 +41,11 @@ def render():
   if re.search('[a-zA-Z]{3,}',re.sub(r'\{[^}]*\}','',t)):flags.append('拉丁字母')
   if r['en'] and re.findall('[0-9]+',t)!=re.findall('[0-9]+',r['en']):flags.append('数字差异')
   if flags:risks.append([r['n'],r['k'],'/'.join(flags),r['en'],t])
+ additions=reviewed_supplements(s['build'],s['supplements_sha256']) if 'supplements_sha256' in s else {}
+ if additions:
+  check_stock_keys(d,additions)
+  data.update(additions)
+  expected.update({(key,):(text,STRING_TAG) for key,text in additions.items()})
  buf=yaml.dump(data,Dumper=yaml.CSafeDumper,encoding='utf-8',allow_unicode=True,sort_keys=False,default_style='"',width=100000)
  check(buf,expected)
  return rows,buf,expected,risks
@@ -47,6 +53,8 @@ def run():
  rows,buf,expected,risks=render()
  csvfile('screening.csv',['序号','键','线索','原文','候选'],risks)
  result=dict(entries=len(rows),yaml_roundtrip=True,invalid_samples_rejected=8,delta_cases=4,screening=collections.Counter(f for r in risks for f in r[2].split('/')),package_created=False,game_tested=False)
+ if len(expected)!=len(rows):
+  result.update(dictionary_entries=len(expected),supplements=len(expected)-len(rows))
  (W/'reports/preflight.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),'utf8')
  print(result)
 if __name__=='__main__':run()

@@ -1,10 +1,14 @@
 """Read-only regression of the post-v1.5.2 corrections before a release is planned."""
 import argparse
 import csv
+from io import BytesIO, StringIO
+import json
 from pathlib import Path
 import re
+import subprocess
+import tarfile
 
-from build_candidate import archive_yaml, digest
+from build_candidate import archive_yaml, digest, release_status
 from candidate_checks import regression
 from check_scenario_refs import check_data, reviewed_supplements
 from check_terms import scan as terms
@@ -12,12 +16,36 @@ from merge import controls, parts
 from preflight import check, render, yaml
 from prepare import W, read, sha
 from project_status import require
-from review_cycle import edit_digest, snapshot
+from review_cycle import edit_digest, overlay, snapshot
+
+
+RECHECK_COMMIT = "aabdb3159da54cc3a93cf8b1c77a0e0f2fa83a00"
+RECHECK_CSV = "UoC2-ZH/reports/recheck-152/changes.csv"
 
 
 def table(path):
     with path.open(encoding="utf-8-sig", newline="") as stream:
         return list(csv.DictReader(stream))
+
+
+def historical_review(status):
+    paths = ("UoC2-ZH/reviews", "UoC2-ZH/review_queue", RECHECK_CSV)
+    content = subprocess.check_output(["git", "archive", RECHECK_COMMIT, "--", *paths], cwd=W.parent)
+    decisions, held = [], []
+    with tarfile.open(fileobj=BytesIO(content)) as archive:
+        review_table = archive.extractfile(RECHECK_CSV).read().decode("utf-8-sig")
+        for item in archive.getmembers():
+            path = Path(item.name)
+            if not item.isfile() or path.suffix != ".jsonl":
+                continue
+            if path.parent.name == "reviews" or path.name.endswith(".pending.jsonl"):
+                rows = [json.loads(line) for line in archive.extractfile(item).read().splitlines() if line]
+                if path.parent.name == "reviews":
+                    decisions.extend((path.stem, row) for row in rows)
+                else:
+                    held.extend(rows)
+    rows, added = overlay(status["entries"], status["reviewed"], decisions, held)
+    return rows, status["reviewed"], added, list(csv.DictReader(StringIO(review_table, newline="")))
 
 
 def check_revision(n, old, text):
@@ -83,23 +111,29 @@ def check_fonts(research_root, prior, texts):
     print("简中字体", len(fonts), "发布版字符", len(original), "复查稿字符", len(revised), "修订后缺字 0")
 
 
-def run(d1=None):
+def run(d1=None, *, historical=False):
     if not __debug__:
         raise RuntimeError("预检需要启用断言")
     folder = W / "release/v1.5.2"
     manifest = read(folder / "manifest.json")
-    require(sha(W / "translation_status.json") == manifest["status_sha256"], "须以 v1.5.2 为合并快照")
+    if historical:
+        status = release_status("v1.5.2")
+        rows, merged, added, records = historical_review(status)
+    else:
+        path = W / "translation_status.json"
+        require(sha(path) == manifest["status_sha256"], "须以 v1.5.2 为合并快照，历史复验请加 --historical")
+        status = read(path)
+        rows, merged, added = snapshot()
+        records = table(W.parent / RECHECK_CSV)
     require(sha(folder / manifest["archive"]) == manifest["zip_sha256"], "稳定版归档变化")
-    original, buf, expected, _ = render()
+    original, buf, expected, _ = render(status=status)
     require(buf == archive_yaml(folder / manifest["archive"]), "词典与稳定版不一致")
-    rows, merged, added = snapshot()
     prior = {row["n"]: row for row in original}
     require(len(prior) == 16841 and merged == 16805 and not added and rows.keys() == prior.keys(),
             "范围变化")
     texts = {n: r["text"] for n, r in rows.items()}
     changed = {n for n in prior if texts[n] != prior[n]["text"]}
     pending = {n for n in rows if rows[n]["review"].startswith("待合并复核 ")}
-    records = table(W / "reports/recheck-152/changes.csv")
     require(len(records) == 118 and [int(i["序号"]) for i in records] == sorted(changed) and pending == changed,
             "复查表、待合并分片和实际改译不一致")
     protected = {n for n in prior if prior[n]["batch"] == "A00" or prior[n]["en"] is None}
@@ -163,4 +197,6 @@ def run(d1=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--d1", type=Path, help="传入 D1 工作树根目录，另验六款游戏简中字体")
-    run(parser.parse_args().d1)
+    parser.add_argument("--historical", action="store_true", help="从冻结提交复验 v1.5.2 后的 118 条复查稿")
+    args = parser.parse_args()
+    run(args.d1, historical=args.historical)

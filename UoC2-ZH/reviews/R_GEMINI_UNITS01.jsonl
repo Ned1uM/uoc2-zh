@@ -85,14 +85,14 @@
 {"n": 14314, "note": "俄作морская бригада德作Marinebrigade，refs为sov_nvl2_dlc9，译名“海军旅”准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 11584, "note": "Navy Div.为海军师，德作Marinediv.，refs为sov_nvl_41/dlc3，译名准确保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
 {"n": 13623, "note": "Navy Div.为海军师，德作Marinediv.，refs为sov_nvl_41/dlc3，译名准确保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
-{"n": 11283, "note": "18A rem a，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及a队标记。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
-{"n": 13457, "note": "46A rem a，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及a队标记。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
-{"n": 11284, "note": "18A rem b，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及b队标记。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
-{"n": 13458, "note": "46A rem b，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及b队标记。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
-{"n": 11285, "note": "18A rem c，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及c队标记。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
-{"n": 13459, "note": "46A rem c，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及c队标记。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
-{"n": 11286, "note": "18A rem d，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及d队标记。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
-{"n": 13460, "note": "46A rem d，德作Reste俄作ост.（残部），refs为sov_a_inf_dlc4，保留番号及d队标记。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
+{"n": 11283, "text": "第18集团军残部（a）", "note": "埃里温架空线苏军，A 与同战役第18集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 a。（专项表 11283，词典互证）"}
+{"n": 13457, "text": "第46集团军残部（a）", "note": "埃里温架空线苏军，A 与同战役第46集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 a。（专项表 13457，词典互证）"}
+{"n": 11284, "text": "第18集团军残部（b）", "note": "埃里温架空线苏军，A 与同战役第18集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 b。（专项表 11284，词典互证）"}
+{"n": 13458, "text": "第46集团军残部（b）", "note": "埃里温架空线苏军，A 与同战役第46集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 b。（专项表 13458，词典互证）"}
+{"n": 11285, "text": "第18集团军残部（c）", "note": "埃里温架空线苏军，A 与同战役第18集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 c。（专项表 11285，词典互证）"}
+{"n": 13459, "text": "第46集团军残部（c）", "note": "埃里温架空线苏军，A 与同战役第46集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 c。（专项表 13459，词典互证）"}
+{"n": 11286, "text": "第18集团军残部（d）", "note": "埃里温架空线苏军，A 与同战役第18集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 d。（专项表 11286，词典互证）"}
+{"n": 13460, "text": "第46集团军残部（d）", "note": "埃里温架空线苏军，A 与同战役第46集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 d。（专项表 13460，词典互证）"}
 {"n": 13385, "note": "西语División de Montaña为山地师，refs为spa_inf_dlc10，德俄保留原文，译名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 14068, "note": "西语División de Montaña为山地师，refs为spa_inf_dlc10，德俄保留原文，译名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 12926, "note": "SS-Pol-GrD为党卫军警察掷弹兵师，refs为ss_inf_dlc9，德俄一致，术语准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
@@ -111,8 +111,8 @@
 {"n": 14657, "note": "Geb为Gebirge（山地），refs为sws_a_mtn_dlc10，德俄保留原文，括号结构准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 11429, "note": "BR Abn对应英国空降师，refs为uk_ab_42/dlc10，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 14175, "note": "BR Abn对应英国空降师，refs为uk_ab_42/dlc10，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 12442, "note": "KO Malta Reg.为国王的马耳他团，refs为uk_inf_dlc7，德俄一致，Btl.译营准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 13157, "note": "KO Malta Reg.为国王的马耳他团，refs为uk_inf_dlc7，德俄一致，Btl.译营准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 12442, "text": "国王直属马耳他团第2营", "note": "KO Malta 同 10470、13157，营号按剧本。Btl. 是第2营，隶属顺序对照 11443、12441。（专项表 12442，英2）"}
+{"n": 13157, "text": "国王直属马耳他团第3营", "note": "KO Malta 同 10470、12442，营号按剧本。Btl. 是第3营，隶属顺序对照 11443、12441。（专项表 13157，英2）"}
 {"n": 13692, "note": "Indian Para Bde.为印度伞兵旅，refs为uk_ab_dlc10（英属印度伞兵旅），德俄一致保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 14385, "note": "Indian Para Bde.为印度伞兵旅，refs为uk_ab_dlc10，德俄一致，译名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 11575, "note": "MNBDO为机动海军基地防御组织/部队，refs为uk_inf_dlc7，德俄一致，译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
@@ -137,8 +137,8 @@
 {"n": 13909, "note": "CN AD为加拿大装甲师，德作CN AD俄作AD，refs为can_arm_dlc8，译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 11452, "note": "CN ID为加拿大步兵师，refs为can_inf_dlc8，德俄一致，译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 12534, "note": "Para Brigáda为伞兵旅，nations为cz、refs为cz_s_inf2_dlc9，译为捷克斯洛伐克准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 12440, "note": "RTS为塞内加尔散兵团，k与俄均作RTS（德误作RTT），refs为ff_inf_dlc7，译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 11439, "note": "RTT为突尼斯散兵/步兵团，德俄一致，refs为ff_inf_dlc7，译名与编制准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 12440, "text": "塞内加尔第15散兵团第2营", "note": "15e RTS 为塞内加尔散兵团，15 属团。Btl. 是第2营，隶属顺序对照 11443、12441。（专项表 12440，词典互证）"}
+{"n": 11439, "text": "第4突尼斯步兵团第1营", "note": "同关 557（13663）明写 4e RTT，558 为该团第1营，保留团号与营号。（专项表 11439，词典互证）"}
 {"n": 11460, "note": "DFL为Division française libre，refs为ff_inf_42/dlc8，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 13170, "note": "DIA为Division d'infanterie algérienne，refs为ff_inf_42/dlc8，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 14816, "note": "DIC为Division d'infanterie coloniale，refs为ff_inf_42，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
@@ -169,28 +169,28 @@
 {"n": 11945, "note": "DBAF为法语高山要塞半旅，refs为fr_inf_40，德俄一致，译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 11465, "note": "DIM为摩洛哥步兵师，refs为fr_na_40，德俄一致，译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 13917, "note": "法语Demi-Brig.为半旅，refs为fr_alp_40，未擅补高山/山地，准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 11775, "note": "V.Gr.为德语Volksgrenadier（人民掷弹兵），refs为ger_inf2_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
+{"n": 11775, "text": "第211国民掷弹兵师", "note": "康拉德行动 V.Gr. 与 11781、12232 对应同番号 VGrD，称谓与 3778 一致。实际蓝字仍取 3741。（专项表 11775，词典互证）"}
 {"n": 13483, "note": "z.b.V.为德语特遣/特别用途，refs为ger_bod_44，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 11211, "note": "Rst为德语Reste（残部），Armee为集团军，refs为ger_inf2_dlc9，德俄一致保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 11291, "note": "Art. Div.为炮兵师，refs为ger_winf2_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 12480, "note": "FPzD为Fallschirm-Panzer-Division，HG为赫尔曼·戈林，refs为ger_pz_dlc10，准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 11483, "note": "Festungs-Rgt.为要塞团，refs为ger_inf3_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 14825, "note": "Fjg为Fallschirmjäger，refs为ger_fsjg_dlc9，指向第9伞兵师，德俄一致保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 12482, "note": "Fjg (KG)为第2伞兵师战斗群，refs为ger_fsjg_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
+{"n": 14825, "text": "第9空降猎兵师", "note": "FJg / Fjg 与 14824 的 FjD 同一师名用法。按原文保留战斗群标记及番号，不改变单位类型。（专项表 14825，德3）"}
+{"n": 12482, "text": "第2空降猎兵师（战斗群）", "note": "FJg / Fjg 与 12481 的 FjD 同一师名用法。按原文保留战斗群标记及番号，不改变单位类型。（专项表 12482，德3）"}
 {"n": 11488, "note": "Fjg. Rgt.为空降猎兵团，refs为ger_wfsjg_dlc9；候选修正zh误译“要塞团”，准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 11498, "note": "严重误译修正：refs为ger_geb_dlc8（德军第1山地师），俄误作1-я ГД致使原候选误译“近卫第1师”。；dlc8/data/campaigns/zitadelle.usc/units.yml", "text": "第1山地师"}
 {"n": 14726, "note": "Gr.Reg.为掷弹兵团，refs为ger_bod_44，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 12718, "note": "ID为步兵师，Jütland即丹麦日德兰半岛，refs为ger_inf_42，德俄一致保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 12733, "note": "ID为步兵师，Seeland即西兰岛，refs为ger_inf_42，德俄一致保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 14734, "note": "LL为Luftlande（空降），refs为ger_inf_42，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
+{"n": 14734, "text": "第91步兵师（机降）", "note": "LL、LLD 的 Luftlande 与 4109、15734 同为机降，按剧本保留 ID 或师级，不误作伞降。（专项表 14734，德3）"}
 {"n": 13691, "note": "det.为detachment（分队），refs为ger_inf_41/winf_dlc3，德俄一致保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
 {"n": 14019, "note": "mot为摩托化，俄作мот.，refs为ger_mot_dlc4，括号格式准确保留。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
 {"n": 14761, "note": "weakened德作geschwächt（已削弱），refs为ger_inf_dlc4，俄简作94-я СД，准确保留。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
-{"n": 11924, "note": "ID Luftlande为空降步兵师，refs为ger_inf_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
+{"n": 11924, "text": "第22机降步兵师", "note": "LL、LLD 的 Luftlande 与 4109、15734 同为机降，按剧本保留 ID 或师级，不误作伞降。（专项表 11924，德3）"}
 {"n": 11560, "note": "Kosaken Div.为哥萨克师，refs为ger_cav_dlc9（骑兵），德俄一致，译名准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 14717, "note": "L. Afr. Div.为轻型非洲师，refs为ger_pzgr_42，德俄一致，保留候选（可与n=14716统筹）。；base/data/campaigns/france.usc/units.yml"}
 {"n": 14716, "note": "LAD为轻型/轻装非洲师，refs为ger_mot_dlc6，德俄一致，保留候选（可与n=14717统筹）。；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 11927, "note": "LLD为Luftlande-Division（空降师），refs为ger_lft_40，德俄一致，国别准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 11927, "text": "德国第22机降师", "note": "LL、LLD 的 Luftlande 与 4109、15734 同为机降，按剧本保留 ID 或师级，不误作伞降。（专项表 11927，德3）"}
 {"n": 11749, "note": "v1.5.2 1944-06-05，蓝字3754。LWF 与 LwFD 均为空军野战师。与10642同例，德国为国别，“意大利”为专名。见专项表 11749。", "text": "德国第20空军野战师"}
 {"n": 11380, "note": "LwSD为Luftwaffen-Sturm-Division（空军风暴师），refs为ger_lwf_42，德俄一致保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 16782, "note": "Panzer-Division为装甲师，关联n=10508“第10装甲师”，refs为ger_pz_42，译名统一保留。；base/data/campaigns/france.usc/units.yml"}
@@ -211,7 +211,7 @@
 {"n": 14405, "note": "Rst为残部，第78风暴师残部，refs为ger_inf2_dlc9，德俄一致保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 11635, "note": "教学关 tutorial.usc 使用德国游戏模型模拟美军单位；英德俄短名均明确 US CD，按显示原名保留美国骑兵师。；base/data/campaigns/tutorial.usc/units.yml"}
 {"n": 13849, "note": "教学关 tutorial.usc 使用德国游戏模型模拟美军单位；英德俄短名均明确 US Cav Bde，按原名保留第56美国骑兵旅。；base/data/campaigns/tutorial.usc/units.yml"}
-{"n": 12649, "note": "WGD der SS为武装掷弹兵师，补齐编制术语中的兵字；base/data/campaigns/france.usc/units.yml", "text": "武装党卫军第30掷弹兵师"}
+{"n": 12649, "text": "党卫军第30武装掷弹兵师", "note": "WGD der SS 中 Waffen 修饰掷弹兵师，联查 11065、12987、12988。共用键不加国别。（专项表 12649，德1）"}
 {"n": 14978, "note": "Brig.为旅，编号1005，refs为ger_inf_42，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 15153, "note": "z.b.V.为特遣，第606特遣师，refs为ger_wvg_dlc10，德俄一致，译名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 15388, "note": "Festungs-Brig.为要塞旅，refs为ger_bod_44，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
@@ -225,11 +225,11 @@
 {"n": 15606, "note": "Gren. Brig. (mot.)为摩托化掷弹兵旅，refs为ger_mot_dlc9，与n=15494统一保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 15735, "note": "IR为Infantry/Infanterie-Regiment，refs为ger_mot_dlc6，德俄一致，译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 15773, "note": "IR. (KG)为步兵团战斗群，refs为ger_inf_dlc4，德俄一致，译名准确保留。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
-{"n": 15847, "note": "KG为Kampfgruppe（战斗群），refs为ger_pz_dlc9，德俄一致，人名与师号准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
+{"n": 15847, "text": "第20装甲师凯瑟尔战斗群", "note": "本键 KG Kessel 后明写第20装甲师，按师到群排列。15846 未标师号，不补。（专项表 15847，词典互证）"}
 {"n": 16006, "note": "Lehr Br.为教导旅，refs为ger_lehr_41/pzgr_dlc3，德俄一致，译名准确保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
 {"n": 16007, "note": "Lehr-Regiment (mot.)为摩托化教导团，refs为ger_wmot_dlc5，德俄一致，译名准确保留。；dlc5/data/campaigns/don.usc/units.yml"}
 {"n": 16080, "note": "Ost reg.为东方/东部团，德作Ost-Reg.，refs为ger_bod_44，语义准确保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 16087, "note": "Abt.为Abteilung（营），refs为ger_pz_dlc7；候选修正zh“坦克部”为“坦克营”，准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 16087, "text": "第190装甲营", "note": "Panzer-Abt. 与 11335 的 PzAbt 为同年11月突尼斯同番号，保留营级，不推定车型。（专项表 16087，词典互证）"}
 {"n": 16196, "note": "Pz-Aufklärungs-Abt.为装甲侦察营，refs为ger_mot_dlc6，德俄一致，译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 16199, "note": "Pz-Br.为装甲旅，refs为ger_pz_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 16193, "note": "Pz. Jgd. Br.为Panzerjagd-Brigade（坦克歼击旅），refs为ger_pzgr_dlc9，德俄一致保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
@@ -246,14 +246,14 @@
 {"n": 16336, "note": "Rgt. (mot.)为摩托化团，refs为ger_wmot_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 16452, "note": "SS-FsJg Bat.为党卫军空降猎兵营，refs为ger_fsjg_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 16490, "note": "Sich.Abt.为Sicherungs-Abteilung（警备营），refs为ger_inf_42；候选修正zh误译“突进师”保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 16535, "note": "Sturm-Rgt. Pz. AOK 1为第1装甲集团军风暴团，refs为ger_mot_dlc9，德俄一致保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
+{"n": 16535, "text": "第1装甲集团军突击团", "note": "Sturm-Rgt. 对照 16534、16536、16537，Pz. AOK 1 对照 4416，明确团属。（专项表 16535，词典互证）"}
 {"n": 16581, "note": "Tartaren btl.为塔塔尔/鞑靼营，refs为ger_bod_44，德俄一致，译名清晰保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 16777, "note": "zbV德作z.b.V.（特遣队），refs为ger_grz_39，语义准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 11489, "note": "Free Greek Bde.为自由希腊旅，refs为gr_inf_free_dlc7，德俄一致，译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 12490, "note": "GRE Rgt.为希腊团，refs为gr_inf_40，德俄一致，译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 11517, "note": "Greek Bde.德作Griechische Brigade，refs为gr_inf_free_dlc6，译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 12253, "note": "匈牙利语Könnyűhadosztály为轻装师（沿用轻装步兵师），refs为hun_inf_dlc9，与n=12270一致保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 11453, "note": "德作Kavallerie俄作Кав.，refs为hun_cav_41/dlc3；候选修正zh误译“装甲”为“骑兵”保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
+{"n": 11453, "text": "匈牙利第1骑兵旅", "note": "1941 年匈牙利快速军的第1骑兵旅。对照 11556，不套用后期骑兵师。（专项表 11453，匈1）"}
 {"n": 11543, "note": "匈牙利语Hadtest为军，refs为hun_inf2_dlc9/balaton，德俄一致，国别准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 14135, "note": "匈牙利语Határvadász为边防/国境猎兵，refs为hun_mtn_dlc9，德俄一致，暂留待统筹。；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 12270, "note": "匈牙利语Könnyűhadosztály为轻装师，refs为hun_inf_dlc9，与n=12253统一保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
@@ -267,7 +267,7 @@
 {"n": 13607, "note": "Indian Div.为印度师，refs为ind_inf_div_dlc6，德俄一致，译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 13213, "note": "Indian Mot. Bde.为印度摩托化旅，refs为ind_mot_dlc6/dlc7，德俄一致保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 11078, "note": "Indian Mot. Bde.为印度摩托化旅，refs为ind_mot_dlc7，德俄一致保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 13214, "note": "Indian Motor Bde.为印度摩托化旅，refs为ind_mot_dlc7，与n=13213语序略异暂留。；dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 13214, "text": "印度第3摩托化旅", "note": "与 13213 同属英印军 ind_mot_dlc7，Motor 和 Mot. 同义，3 为旅番号。（专项表 13214，词典互证）"}
 {"n": 13111, "note": "意语Btg cos.（costiero）为海岸营，refs为ita_inf_dlc6，德俄一致，复数番号准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 13156, "note": "Batt. San Marco为圣马可营，refs为ita_ab_dlc7，德俄一致，译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 14728, "note": "意语Btg cos.为海岸营，refs为ita_inf_dlc6，德俄一致，译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
@@ -277,9 +277,9 @@
 {"n": 13910, "note": "DA为意语山地师，refs为ita_alp_39，德俄一致，普斯泰里亚译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 12451, "note": "DA为意语山地师，refs为ita_alp_39/dlc4/dlc5，特伦特（亦作特伦蒂纳）沿用保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 13164, "note": "严重误译修正：refs为ita_cav_41/dlc3/4/5，DC实为Divisione celere（快速师），非装甲师。；dlc2/data/campaigns/barbarossa.usc/units.yml", "text": "第3“奥斯塔公爵”快速师"}
-{"n": 11457, "note": "EdS为Eugenio di Savoia，refs为ita_cav_39，DC为快速师（骑兵师），译名准确暂留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 11457, "text": "第1“萨伏伊的欧根”快速师", "note": "1941 年对南战序第1快速师称号为 Eugenio di Savoia。骑兵蓝字 4114 不代替师名，13164 只写公爵。（专项表 11457，意2）"}
 {"n": 11458, "note": "refs为ita_col_dlc6，DC在此为Divisione coloniale（殖民地师），厄立特里亚译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 13165, "note": "误译修正：refs为ita_cav_39，DC实为Divisione celere（快速师）非装甲师；保留PADA缩写不擅补。；dlc1/data/campaigns/blitzkrieg.usc/units.yml", "text": "第3“PADA”快速师"}
+{"n": 13165, "text": "第3“奥斯塔公爵阿梅迪奥亲王”快速师", "note": "1941 年对南战序第3快速师称号为 Principe Amedeo Duca d’Aosta。骑兵蓝字 4114 不代替师名，13164 只写公爵。（专项表 13165，意2）"}
 {"n": 14092, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，卡坦扎罗译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 14107, "note": "DF为意语步兵师，Gr. di Savoia为萨伏伊掷弹兵，refs为ita_inf_dlc6，德俄一致保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 14053, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，马尔马里卡译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
@@ -289,7 +289,7 @@
 {"n": 13743, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，阿雷佐译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 13491, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，巴里译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 11023, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，贝加莫译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 11914, "note": "DF为意语步兵师，C.d. Alpi为阿尔卑斯猎兵，refs为ita_inf_39，沿用缩写暂留待统筹。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 11914, "text": "第22“阿尔卑斯猎兵”步兵师", "note": "C.d. Alpi 全称 Cacciatori delle Alpi。DF 为步兵师，猎兵属称号。（专项表 11914，意1）"}
 {"n": 13891, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，卡利亚里译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 13840, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，卡萨莱译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 14076, "note": "DF为意语步兵师，Cirene即昔兰尼，refs为ita_semi_dlc6，德俄一致保留。；dlc6/data/campaigns/desert.usc/units.yml"}
@@ -300,9 +300,9 @@
 {"n": 12962, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，弗利译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 11734, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，弗留利译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 13566, "note": "DF为意语步兵师，refs为ita_inf_42，德俄一致，里窝那译名准确保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 13857, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，伦巴蒂（亦作伦巴第）暂留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 13857, "text": "第57“伦巴第”步兵师", "note": "师号与意军战序相符。以意大利伦巴第大区命名，不套用比利时地名 1844。（专项表 13857，意3）"}
 {"n": 14435, "note": "DF为意语步兵师，Lupi di Toscana即托斯卡纳狼群，refs为ita_inf_39，准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 12746, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，马尔什（亦作马尔凯）暂留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 12746, "text": "第32“马尔凯”步兵师", "note": "师号与意军战序相符。以意大利马尔凯大区命名，不套用比利时地名 1844。（专项表 12746，意3）"}
 {"n": 13023, "note": "Modena 是已审地图1909摩德纳，称号统一；dlc1/data/campaigns/blitzkrieg.usc/units.yml", "text": "第37“摩德纳”步兵师"}
 {"n": 13781, "note": "DF为意语步兵师，refs为ita_inf_42，德俄一致，那不勒斯译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 13534, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，帕尔马译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
@@ -310,9 +310,9 @@
 {"n": 12401, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，皮埃蒙特译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 12055, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，皮内罗洛译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 11132, "note": "DF为意语步兵师，refs为ita_inf_42，德俄一致，皮斯托亚译名准确保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 13074, "note": "DF为意语步兵师，refs为ita_inf_39，德俄一致，普列（亦作普利亚）暂留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 13074, "text": "第38“普利亚”步兵师", "note": "师号与意军战序相符。以意大利普利亚大区命名，不套用比利时地名 1844。（专项表 13074，意3）"}
 {"n": 13167, "note": "DF为意语步兵师，refs为ita_inf_39/dlc4/dlc5，德俄一致，拉文纳译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 10870, "note": "DF为意语步兵师，Re意为“国王”，保留原文缩写“RE”，refs为ita_inf_39，暂留待统筹。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 10870, "text": "第13“国王”步兵师", "note": "Re 承袭 Brigata del Re 的称号。按王国陆军年鉴及第1、2步兵团沿革展开，不作首字母缩写。（专项表 10870，意8）"}
 {"n": 14012, "note": "术语统一：Sabratha（德俄误拼Sabrathe）规范译作“塞卜拉泰”，与n=14591/14601统一。；dlc6/data/campaigns/desert.usc/units.yml", "text": "第60“塞卜拉泰”步兵师"}
 {"n": 12457, "note": "DF为意语步兵师，refs为ita_inf_39/dlc4/dlc5，德俄一致，斯福热斯卡暂留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 13712, "note": "DF为意语步兵师，refs为ita_inf_39/dlc6，德俄一致，锡耶纳译名准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
@@ -338,7 +338,7 @@
 {"n": 13402, "note": "DF为意语步兵师，refs为ita_allied_dlc8，德俄一致，克雷莫纳译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 13778, "note": "DF为意语步兵师，refs为ita_allied_dlc8，德俄一致，那不勒斯译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 10975, "note": "DF为意语步兵师，refs为ita_allied_dlc8，德俄一致，皮切诺译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
-{"n": 12623, "note": "DF为意语步兵师，refs为ita_allied_dlc8；候选已修复zh错乱引号，塞巴达暂留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
+{"n": 12623, "text": "第30“萨伏伊”步兵师", "note": "Sabauda 指萨伏伊王室，两个第30步兵师键同译，沿用 14107 的萨伏伊。（专项表 12623，意8）"}
 {"n": 12811, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=12814统一保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 12134, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，博洛尼亚译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 12255, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，与n=12254统一保留。；dlc6/data/campaigns/desert.usc/units.yml"}
@@ -347,7 +347,7 @@
 {"n": 13403, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=13402译名一致保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 13531, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=13534统一保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 11209, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，帕维亚译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 12624, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=12623译名一致保留。；dlc6/data/campaigns/desert.usc/units.yml"}
+{"n": 12624, "text": "第30“萨伏伊”步兵师", "note": "Sabauda 指萨伏伊王室，两个第30步兵师键同译，沿用 14107 的萨伏伊。（专项表 12624，意8）"}
 {"n": 13807, "note": "DF为意语步兵师，refs为ita_semi_dlc6，德俄一致，萨沃纳译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 11404, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=16784/11462统一保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 13513, "note": "DF为意语步兵师，refs为ita_inf_dlc6，德俄一致，与n=13516统一保留。；dlc6/data/campaigns/desert.usc/units.yml"}
@@ -373,9 +373,9 @@
 {"n": 15186, "note": "罗语Divizia Blindata为装甲师，refs跨rom_arm多剧本，德俄一致，国别准确保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
 {"n": 15187, "note": "罗语Ca. Instructie为骑兵训练师，refs为rom_s_cav_dlc9，德俄一致，国别准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
 {"n": 15238, "note": "罗语Cavalerie Mot.为摩托化骑兵师，refs为rom_s_mot_dlc9，德俄一致，国别准确保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
-{"n": 15191, "note": "罗语Divizia Garda为护卫/近卫师，refs为rom_inf_41/dlc3/dlc9，德俄一致保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
-{"n": 15190, "note": "罗语Divizia Gardă（带音符变体），refs为rom_s_inf_dlc9，与n=15191一致保留。；dlc9/data/campaigns/balaton.usc/units.yml"}
-{"n": 15192, "note": "罗语Divizia Graniceri为边境护卫师，refs为rom_inf_41/dlc3，德俄一致，国别准确保留。；dlc2/data/campaigns/barbarossa.usc/units.yml"}
+{"n": 15191, "text": "罗马尼亚第1近卫师", "note": "Gardă / Garda 与 15091、15249、15250 为同一近卫称谓。保留第1师番号，不改为分队标记。（专项表 15191，词典互证）"}
+{"n": 15190, "text": "罗马尼亚第1近卫师", "note": "Gardă / Garda 与 15091、15249、15250 为同一近卫称谓。保留第1师番号，不改为分队标记。（专项表 15190，词典互证）"}
+{"n": 15192, "text": "罗马尼亚第1边防师", "note": "Graniceri 与 15251、15252 同为边防，1 在本键为师号。（专项表 15192，词典互证）"}
 {"n": 15246, "note": "en/俄作Kavalerie疑似Cavalerie拼写笔误，德已修正，refs为rom_cav_dlc4，译名准确保留。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
 {"n": 15219, "note": "VM为Vânători de Munte（山地猎兵/山地师），refs为rom_mtn_dlc8，德俄一致保留。；dlc8/data/campaigns/kursk.usc/units.yml"}
 {"n": 15195, "note": "罗语Ca. Instructie为骑兵训练师，refs为rom_s_cav_dlc9，与n=15187统一保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
@@ -407,13 +407,13 @@
 {"n": 13232, "note": "俄作СК (горн.)德作Gebirgsschützenkorps，refs为sov_mtn_dlc9，与n=13231统一保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 14312, "note": "俄作бргд. НКВД德作NKWD-Brig.，refs为sov_winf_dlc3，译名准确保留。；dlc3/data/campaigns/moscow.usc/units.yml"}
 {"n": 14574, "note": "同类型sov_nvl_dlc8中14575为完整Naval Infantry Bde，统一短全名；dlc8/data/campaigns/kursk.usc/units.yml", "text": "第83海军步兵旅"}
-{"n": 10910, "note": "Naval Inf. Bat.德作Marineinfanteriebataillon，refs为sov_nvl_dlc8，译名准确保留。；dlc8/data/campaigns/kursk.usc/units.yml"}
+{"n": 10910, "text": "第142海军步兵营", "note": "Naval Inf. 是海军步兵，番号修饰营。对照 13105 和共用兵种 3921。（专项表 10910，词典互证）"}
 {"n": 13105, "note": "Naval Inf. Bat.德作Marineinfanteriebataillon，refs为sov_nvl_dlc8，译名准确保留。；dlc8/data/campaigns/kursk.usc/units.yml"}
 {"n": 14575, "note": "Naval Infantry Bde德作Marineinfanteriebrigade，refs为sov_nvl_dlc8，译名准确保留。；dlc8/data/campaigns/kursk.usc/units.yml"}
 {"n": 15288, "note": "East Bank Artillery 2，德作Ostufer俄作Левобережная（左岸/东岸），refs为sov_inf_dlc4，准确保留。；dlc4/data/campaigns/stalingrad.usc/units.yml"}
 {"n": 11525, "note": "俄作гвардейская бргд.德作Gardebrigade，refs跨sov与uk，译名准确保留。；dlc3/data/campaigns/moscow.usc/units.yml"}
 {"n": 15141, "note": "西语División Acorazada为装甲师，refs为spa_arm_dlc10，德俄一致，国别准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
-{"n": 11737, "note": "Estn. SS为党卫军爱沙尼亚师，refs为ss_leg_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
+{"n": 11737, "text": "党卫军第20爱沙尼亚武装掷弹兵师", "note": "1944 年秋起各关均在更名后，Estn. 同 11041 的地域修饰。蓝字 2988 共用，不加地区序号。（专项表 11737，德1）"}
 {"n": 11554, "note": "KKD为Kosaken-Kavallerie-Division（哥萨克骑兵师），refs为ss_wcav_dlc8，准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 11042, "note": "Lett. 指拉脱维亚，原候选遗漏国籍；Rst 为残部；dlc9/data/campaigns/berlin.usc/units.yml", "text": "党卫军第15拉脱维亚武装掷弹兵师（残部）"}
 {"n": 12518, "note": "Lettische SS-Fw-Br.为拉脱维亚志愿旅，refs为ss_leg_dlc9，德俄一致保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
@@ -437,7 +437,7 @@
 {"n": 10897, "text": "党卫军第13“弯刀”武装山地师", "note": "v1.5.2 1944-04-01至1944-08-10，蓝字3969。Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。见专项表 10897。 Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。原键未给出国别序号，去掉补入的括注，原番号及部队称号保留。"}
 {"n": 14248, "note": "术语统一：依试点将“党卫队”统一改为“党卫军”，refs为ss_geb_42/dlc10，Nord准确。；base/data/campaigns/france.usc/units.yml", "text": "党卫军第6“北方”山地师"}
 {"n": 14501, "note": "术语统一：依试点将“党卫队”统一改为“党卫军”，PE为欧根亲王，refs为ss_geb_42。；base/data/campaigns/france.usc/units.yml", "text": "党卫军第7“欧根亲王”志愿山地师"}
-{"n": 12762, "note": "SS-GrD为党卫军掷弹兵师，refs为ss_inf_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
+{"n": 12762, "text": "党卫军第32志愿掷弹兵师", "note": "柏林关对应 1945 年第32志愿掷弹兵师，与 12761 的 Fwg 一致。两键均未写荣誉名。（专项表 12762，德1）"}
 {"n": 11610, "note": "SS-Gren. Rgt.为党卫军掷弹兵团，refs为ss_inf_dlc9，德俄一致，译名准确保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 10898, "text": "党卫军第13“弯刀”武装山地师", "note": "v1.5.2 1944-10-03至1945-03-06，蓝字3969。Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。见专项表 10898。 Handschar 对应第13师。1944年6月统一武装山地师称号，10897早期出场沿用通称。原键未给出国别序号，去掉补入的括注，原番号及部队称号保留。"}
 {"n": 14866, "note": "v1.5.2 1945-03-06，蓝字3970。H 即 Hohenstaufen。统一与16393的中文专名。见专项表 14866。", "text": "党卫军第9“霍亨施陶芬”装甲师"}
@@ -487,18 +487,18 @@
 {"n": 14033, "note": "BR Inf Bde为英国步兵旅，refs为uk_inf_dlc10，德俄一致，译名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 12439, "note": "BR Parachute Bde为英国伞兵旅，refs为uk_ab_dlc10，德俄一致，译名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 11130, "note": "Brigade Group为旅战斗群，refs为uk_inf_dlc7，与n=12961一致保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 13556, "note": "REK Reg.为皇家东方肯特团（昵称Buffs），refs为uk_inf_dlc7，德俄一致，暂留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 11441, "note": "Btl. Cheshire Reg.为柴郡团第1营，refs为uk_inf_dlc7，德俄一致，体例暂留。；dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 13556, "text": "皇家东肯特团（Buffs）第4营", "note": "Buffs 随团名，REK Reg. 为皇家东肯特团。13654 未写称号，不能随此键补入。（专项表 13556，英1）"}
+{"n": 11441, "text": "柴郡团第1营", "note": "Cheshire Reg. 是团名。Btl. 是第1营，隶属顺序对照 11443、12441。（专项表 11441，词典互证）"}
 {"n": 12441, "note": "refs为uk_inf_dlc7；候选已修正zh误译“旅”为“德文郡团第2营”，准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 11442, "note": "Btl. Dorsetshire Reg.为多塞特郡团第1营，refs为uk_inf_dlc7，德俄一致保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 11444, "note": "Btl. Hampshire Reg.为汉普郡团第1营，refs为uk_inf_dlc7，德俄一致保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 14648, "note": "KO (Lancaster)指国王兰开斯特团，refs为uk_inf_dlc7，与n=14647区分保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 14647, "note": "KORR为King's Own Royal Regiment（Lancaster），refs为uk_inf_dlc7，准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 12443, "note": "Lancashire Fus.为兰开夏燧发枪团，refs为uk_inf_dlc7，德俄一致保留。；dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 11442, "text": "多塞特郡团第1营", "note": "Dorsetshire Reg. 是团名。Btl. 是第1营，隶属顺序对照 11443、12441。（专项表 11442，词典互证）"}
+{"n": 11444, "text": "汉普郡团第1营", "note": "Hampshire Reg. 沿用剧本时期团名。Btl. 是第1营，隶属顺序对照 11443、12441。（专项表 11444，词典互证）"}
+{"n": 14648, "text": "国王直属皇家兰开斯特团第8营", "note": "KORR 与 KO (Lancaster) 均指 King’s Own Royal Regiment (Lancaster)。保留本键团名地域和第8营，11662 无地域。（专项表 14648，英4）"}
+{"n": 14647, "text": "国王直属皇家兰开斯特团第8营", "note": "KORR 与 KO (Lancaster) 均指 King’s Own Royal Regiment (Lancaster)。保留本键团名地域和第8营，11662 无地域。（专项表 14647，英4）"}
+{"n": 12443, "text": "兰开夏燧发枪团第2营", "note": "Lancashire Fus. 同 10617，不混入其第11营。Btl. 是第2营，隶属顺序对照 11443、12441。（专项表 12443，词典互证）"}
 {"n": 14649, "note": "refs为uk_inf_dlc7；候选已修正zh误译“旅”为“曼彻斯特团第8营”，准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 14166, "note": "Queen's RWK为王后私人皇家西肯特团，refs为uk_inf_dlc7，德俄一致保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 12444, "note": "Queens RWK为王后私人皇家西肯特团，refs为uk_inf_dlc7，与n=14166一致保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 12445, "note": "Royal Irish Fus.为皇家爱尔兰燧发枪团，refs为uk_inf_dlc7，德俄一致保留。；dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 14166, "text": "王后直属皇家西肯特团第6营", "note": "Queens / Queen’s RWK 与 12579 的 Queen’s Own 指同一团称号，纪念威廉四世王后。仅写 RWKR 的 11663 不补。（专项表 14166，英3）"}
+{"n": 12444, "text": "王后直属皇家西肯特团第2营", "note": "Queens / Queen’s RWK 与 12579 的 Queen’s Own 指同一团称号，纪念威廉四世王后。仅写 RWKR 的 11663 不补。（专项表 12444，英3）"}
+{"n": 12445, "text": "皇家爱尔兰燧发枪团第2营", "note": "Royal Irish Fus. 与 12578 的 RIF 一致。Btl. 是第2营，隶属顺序对照 11443、12441。（专项表 12445，词典互证）"}
 {"n": 11513, "note": "术语统一：Gds. Bde.为英军近卫旅，refs为uk_inf_39，将“禁卫”统一为“近卫”对齐n=11434/11645。；dlc1/data/campaigns/blitzkrieg.usc/units.yml", "text": "第1近卫旅"}
 {"n": 11684, "note": "Gds. Mot. Bde.为近卫摩托化旅，refs为uk_inf_42，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 12058, "note": "Gold Coast Bde.为黄金海岸旅，refs为uk_col_dlc6/dlc7，德俄一致保留。；dlc6/data/campaigns/desert.usc/units.yml"}
@@ -523,16 +523,16 @@
 {"n": 11548, "note": "ID 168. RCT即第1步兵师第168团战斗队，refs为us_inf_42，德俄一致保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 14474, "note": "Infantry-Reg.德作Infanterieregiment，refs为us_inf_dlc6，译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 13676, "note": "PRCT为伞兵团战斗队，refs为us_abn_land_43，德俄一致，译名准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 12218, "note": "RCT为团战斗队，1. US ID为美国第1步兵师，refs为us_inf_42，逗号结构保留。；base/data/campaigns/france.usc/units.yml"}
+{"n": 12218, "text": "美军第1步兵师第26团战斗队", "note": "两个番号分别属于第1步兵师和第26团战斗队。参照 11548 从师到团排列。（专项表 12218，美1）"}
 {"n": 14559, "note": "US AB为美国空降师，refs为us_ab_dlc8，德俄一致，译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 13674, "note": "US Abn Reg为美国空降团，refs为us_abn_land_43，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 16785, "note": "美军第1装甲师全称，关联n=11630，refs为us_arm_42，德俄一致，准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 11637, "note": "Big Red One即“大红一师”，refs为us_inf_dlc8，德俄一致，译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 12348, "note": "28. US ID (elms) 同 12347，圣维特与赶往默兹河的 101 号单位。尾注 elms 不分大小写，保留番号和一部。", "text": "美军第28步兵师（一部）"}
 {"n": 16792, "note": "美军第45步兵师全称，关联n=13448，refs为us_inf_42，德俄一致，准确保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 11122, "note": "US RCT为美国团级作战队，refs为us_inf_42，德俄一致，与n=11548语义一致暂留。；base/data/campaigns/france.usc/units.yml"}
+{"n": 11122, "text": "美军第168团战斗队", "note": "RCT 与 11119、11548 为同一团级术语。US 保留，不套入 11548 的师。（专项表 11122，词典互证）"}
 {"n": 12564, "note": "US Ranger Btl.为美国游骑兵营，refs为us_inf_42，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 16789, "note": "Hell on Wheels即“轮胎上的地狱”，关联n=12561，refs为us_arm_cc_42，准确保留。；base/data/campaigns/france.usc/units.yml"}
+{"n": 16789, "text": "美国第2装甲师“地狱之轮”", "note": "Hell on Wheels 是整师绰号，采用已有中译，Wheels 不是轮胎。12561 只写 A 战斗群。（专项表 16789，美2）"}
 {"n": 16791, "note": "美军第3步兵师“马恩”全称，关联n=13270，refs为us_inf_42，德俄一致，准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 13705, "note": "PRCT为伞兵团战斗队，refs为us_abn_land_43，与n=13676一致保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 16005, "note": "Lead elms. 101 Abn即第101空降师先头部队，refs为us_ab_dlc10，德俄一致保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
@@ -541,7 +541,7 @@
 {"n": 13632, "note": "术语统一：RMZT为Zouaves et Tirailleurs混合团，refs为vf_inf_dlc6，“佐阿夫”统一为“朱阿夫”对齐n=13662。；dlc6/data/campaigns/desert.usc/units.yml", "text": "第4朱阿夫兵和步兵混合团"}
 {"n": 13634, "note": "RTT为突尼斯散兵/步兵团，refs为vf_inf_dlc6，与n=11439统一保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 13642, "note": "Spahi Tun.为突尼斯斯帕希团，refs为vf_cav_dlc7，德俄一致，译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 14700, "note": "SpahiAlg.为阿尔及利亚斯帕希团，refs为vf_cav_dlc7，德俄一致，译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 14700, "text": "第8阿尔及利亚斯帕希团", "note": "SpahiAlg. 的 Alg. 为地域，斯帕希为兵种。参照 13642，不用同关具体分队改掉团号。（专项表 14700，法1）"}
 {"n": 14266, "note": "REI为Régiment étranger d'infanterie（外籍步兵团），refs为vf_inf_dlc6，准确保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 12088, "note": "RIC为殖民地步兵团，refs为vf_inf_dlc6，与n=13392一致保留。；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 11731, "note": "南斯拉夫Bregalnička师，refs为yug_inf_41，德作Div. Bregalnička，音译暂留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
@@ -625,7 +625,7 @@
 {"n": 16728, "note": "v1.5.2 1943-07-05至1944-01-22，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16728。", "text": "“大德意志”装甲掷弹兵师"}
 {"n": 16731, "note": "v1.5.2 1943-02-02至1943-02-20，蓝字3755。1942年6月至1943年2月处于团扩师后、改称装甲掷弹兵师前。见专项表 16731。", "text": "“大德意志”摩托化步兵师"}
 {"n": 16732, "note": "v1.5.2 1945-03-23至1945-06-16，蓝字2987。1943年5月19日改称装甲掷弹兵师。区分战斗群、一部及蓝字2987。见专项表 16732。", "text": "“大德意志”装甲掷弹兵师"}
-{"n": 14919, "note": "Alarmeinh.为Alarm-Einheit（警报部队），Rostow为罗斯托夫，refs为ger_winf_dlc5，准确保留。；dlc5/data/campaigns/don.usc/units.yml"}
+{"n": 14919, "text": "罗斯托夫应急部队", "note": "Alarmeinh. 同 14917、14918、14920，表示临时应急编组，非防空警报。（专项表 14919，词典互证）"}
 {"n": 14963, "note": "Befh.d.Waff.SS为Befehlshaber der Waffen-SS（武装党卫军司令部），refs为ger_bod_44，保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 15015, "note": "Brig. 'Baur'即鲍尔旅，refs为ger_inf_42，德俄一致，人名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 15016, "note": "Brig. 'Ramcke'即拉姆克旅，refs为ger_fsjg_dlc6，德俄一致，与n=15029一致保留。；dlc6/data/campaigns/desert.usc/units.yml"}
@@ -645,6 +645,6 @@
 {"n": 14045, "text": "第62“特伦托”摩托化步兵团", "note": "源英德俄称号不一致，按英文游戏主文本Trento/Trieste保留；RFM型号与意大利摩托化模型一致；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 ita_mot_dlc7；俄文 62º RFM «Sicilia»。"}
 {"n": 14101, "text": "第65“的里雅斯特”摩托化步兵团", "note": "英文 Trieste 与 16261、16262 各团专名相同，统一中文地名，保留团号与摩托化步兵建制。"}
 {"n": 14115, "text": "第66“的里雅斯特”摩托化步兵团", "note": "英文 Trieste 与 16261、16262 各团专名相同，统一中文地名，保留团号与摩托化步兵建制。"}
-{"n": 14714, "text": "第8达拉谟轻步兵部队", "note": "同11443团名，源未明示具体营团层级；实际资源 dlc7/data/campaigns/fox.usc/units.yml，模型 uk_inf_dlc7。"}
-{"n": 15822, "text": "第10自行车猎兵战斗群", "note": "三处源第10番号，Rdf. Jg.明确自行车猎兵；KG明示战斗群，未给师级；实际资源 dlc9/data/campaigns/berlin.usc/units.yml，模型 ger_wjag_dlc9。"}
+{"n": 14714, "text": "达拉谟轻步兵团第8营", "note": "西塞罗简报 7624 明示第50师部署塞浦路斯。Durham Light 同 11443，第8营另有团旗档案。（专项表 14714，英5）"}
+{"n": 15822, "text": "第10猎兵战斗群", "note": "只明示 Jg. 与 KG。柏林名册 835、838 均非 16281 的 770，缺乏直接改名链。保留战斗群，不补自行车。（专项表 15822，德2）"}
 {"n": 13145, "text": "意大利第3“圣马可”海军步兵师", "note": "v1.5.2 1945-02-21至1945-03-23，蓝字3898。San Marco 海军步兵师，保留已核定专名和师级。见专项表 13145。"}

@@ -1,0 +1,1189 @@
+﻿序号,模块,键路径,英文,稳定版译文,候选译文,复核依据
+28,army_text,id_hq_army_text_ardennes_7_2,"Felix Steiner held command positions throughout the entirety of World War Two, from the Invasions of 
+Poland and France to the Battle of Berlin, with innovative ideas and combat successes making him the 
+commander of the III SS Panzer Corps that fought in the north of the Soviet Union, and that ultimately 
+became the core of the ill-fated 11th SS Panzer Army.
+","从入侵波兰、法国，一直到柏林战役，菲利克斯·施坦因纳
+在整个二战期间都一直在担任指挥级的职务。创新的思维以及作战上的成功，
+让他晋升为了党卫军第3装甲军的司令。这支部队曾参与过苏联北部的战斗，
+并最终成为了命运多舛的党卫军第11装甲集团军的核心。
+","从入侵波兰、法国，一直到柏林战役，费利克斯·施泰纳
+在整个二战期间都一直在担任指挥级的职务。创新的思维以及作战上的成功，
+让他晋升为了党卫军第3装甲军的司令。这支部队曾参与过苏联北部的战斗，
+并最终成为了命运多舛的党卫军第11装甲集团军的核心。
+",Felix Steiner 与 249、2790–2791 同一人，正文采用人物键的名字、姓氏，不增补原文未写的中间名。
+42,army_text,id_hq_army_text_balaton_2_2,"In 1944, the 6th Army was commanded by Maximilian Fretter-Pico. An artillery officer and a WW1 veteran, 
+he would hold the army group together during a critical period in autumn 1944. In December, he would be 
+replaced by none other than Hermann Balck. As a former commander of the Großdeutschland Division and 
+XLVIII Panzer Corps, he was more than ready for war in Hungary.
+","1944年，指挥第6集团军的是马克西米利安·弗里特尔-皮科。
+作为一名炮兵军官和一战老兵，他在1944年秋天的关键时期让集团军群集结在一起。
+12月，接替他的不是别人，正是赫尔曼·巴尔克。作为大德意志师
+和第48装甲军的前指挥官，巴尔克已经为匈牙利战争做好了充分准备。
+","1944年，指挥第6集团军的是马克西米利安·弗雷特-皮科。
+作为一名炮兵军官和一战老兵，他在1944年秋季的危急关头稳住了集团军群。
+12月，接替他的不是别人，正是赫尔曼·巴尔克。作为大德意志师
+和第48装甲军的前指挥官，巴尔克已经为匈牙利战争做好了充分准备。
+",Fretter-Pico 统一 2837–2838。hold the army group together 指维系集团军群，避免误写为下令集结。
+44,army_text,id_hq_army_text_balaton_1_2,"In 1944 the Army was led by general Lajos Veress, a veteran of the 1st Armored Division and the Battle
+of Stalingrad. He successfully commanded the army through defensive battles until Axis authorities arrested
+him in October, for suspected anti-German activities. He was replaced by Jenő Major who commanded the army 
+until its dissolution.
+","1944年，该部队由韦莱斯·拉约什将军率领，他是第1装甲师的老兵，
+曾经参加过斯大林格勒战役。他成功指挥军队打了几场保卫战，
+直到10月轴心国当局以涉嫌反德活动为由逮捕了他。
+他的位置被梅杰·耶诺所取代，后者一直指挥该军队直到其解散。
+","1944年，该部队由韦莱斯·拉约什将军率领，他是第1装甲师的老兵，
+曾经参加过斯大林格勒战役。他成功指挥军队打了几场保卫战，
+直到10月轴心国当局以涉嫌反德活动为由逮捕了他。
+马约尔·耶诺接替了他，一直指挥该集团军直至解散。
+",Jenő Major 对照 2872–2873，按项目匈牙利姓名次序。第二句的 Army 指同一个集团军。
+53,army_text,id_hq_army_text_kursk_15_1,"The current version of the Central Front is the renamed Don Front, which handled the 
+difficult defense north of Stalingrad and then successfully crushed the Stalingrad pocket. 
+Due to this delay, it took only some part in the failed spring 1943 offensives, and is 
+now tasked with defending and ultimately breaking out of the north face of the Kursk salient.
+","当前版本的中央方面军实则为更名后的顿河方面军，
+曾负责斯大林格勒北部的艰难防御，之后成功歼灭了斯大林格勒口袋的敌军。
+由于这一耽搁，它只参与了1943春季一部分失败的进攻行动，
+现在的任务则是防守并最终突破库尔斯克突出部的北面。
+","这时的中央方面军由顿河方面军改称而来，
+曾负责斯大林格勒北部的艰难防御，之后成功歼灭了斯大林格勒口袋的敌军。
+受此耽搁，它在1943年春季几次失利的攻势中仅参加了部分战斗。
+现在，它要守住库尔斯克突出部北面，最终从这里突围。
+",current version 指当时的方面军。failed spring 1943 offensives 指春季数次失利的进攻，不能把失利当成参战时间。
+81,army_text,id_hq_army_text_don_5_2,"Andrey Ivanovich Yeremenko held high ranking positions from the early days 
+of the war, commanding both defensive and offensive operations. While doing so
+he was wounded on several occasions and gained the confidence of his superiors. 
+Determined and with a steady hand he was handed the pivotal task of holding 
+Stalingrad. Later he would command a large part of the forces that shut the 
+trap around Paulus’ 6th Army. He was succeeded by Rodion Malinovsky due to
+illness.
+","安德烈·伊万诺维奇·叶廖缅科从战争初期开始就一直担任要职，
+无论是防御还是进攻行动他都指挥过。在此期间，
+他数次负伤，并获得了上级的信任。他的坚定和稳健
+让上级将守住斯大林格勒这一关键重任交给了他。
+之后，完成对保罗斯第6集团军合围的一大部分部队都
+将由他指挥。后来因为生病的原因，
+罗季翁·雅科夫列维奇·马利诺夫斯基接替了他的职位。
+","安德烈·伊万诺维奇·叶廖缅科从战争初期开始就一直担任要职，
+无论是防御还是进攻行动他都指挥过。在此期间，
+他数次负伤，并获得了上级的信任。他的坚定和稳健
+让上级将守住斯大林格勒这一关键重任交给了他。
+之后，完成对保卢斯第6集团军合围的一大部分部队都
+将由他指挥。后来因为生病的原因，
+罗季翁·雅科夫列维奇·马利诺夫斯基接替了他的职位。
+",Paulus 与 3356–3357 的人物键、7889 和 7901 的同一位第6集团军司令统一。
+83,army_text,id_hq_army_text_don_2_2,"The Front was led by Filipp Golikov, an enigmatic figure who managed to prosper 
+during the purges that saw so many of his peers imprisoned, exiled or executed. 
+During his career he switched roles between being a military commander and an 
+intelligence officer. His performance was acceptable in both fields but far 
+from flawless, and although he had the honor of liberating Kharkov he lost it 
+again not long after. This debacle would see him removed from command of the 
+Voronezh Front.
+","领导该方面军的是菲利普·格里科夫，他是一个神秘莫测的人，
+大清洗期间，在那么多同僚纷纷被囚禁、流放或是处决之际，
+他却成功做到了全身而退，甚至还步步高升。
+在他的职业生涯中，他在军队指挥官和情报官之间切换着角色。
+他在这两方面的表现都算可以接受，但远不能称得上完美无瑕，
+而且虽然他有幸解放了哈尔科夫，但没过多久便又丢掉了它。
+这一惨败将导致他被撤去沃罗涅日方面军司令一职。
+","领导该方面军的是菲利普·戈利科夫，他是一个神秘莫测的人，
+大清洗期间，在那么多同僚纷纷被囚禁、流放或是处决之际，
+他却成功做到了全身而退，甚至还步步高升。
+在他的职业生涯中，他在军队指挥官和情报官之间切换着角色。
+他在这两方面的表现都算可以接受，但远不能称得上完美无瑕，
+而且虽然他有幸解放了哈尔科夫，但没过多久便又丢掉了它。
+这一惨败将导致他被撤去沃罗涅日方面军司令一职。
+",Filipp Golikov 采用 3326–3327 的姓氏，与面板同一人。
+84,army_text,id_hq_army_text_fox_1_1,"The Deutsches Afrikakorps, or DAK, is the German expeditionary force sent 
+to prop up Italy’s failing defences in Libya. Not content to sit on defence, its 
+commander Gen. Erwin Rommel brought blitzkrieg to the desert with a 
+mastery of combined arms and operational improvisation. DAK will 
+spearhead all offensive action in the desert campaign, and may even have a
+chance to cross the Suez Canal and push on to Iraq.
+","德国非洲军团（DAK）是德国派往利比亚的远征军部队，
+负责前去支援即将溃败的意大利守军。
+其指挥官埃尔温·隆美尔将军精通混合兵力和即兴战术的使用，
+他并不满足于坐地防守，而是将闪电战带到了沙漠。
+德国非洲军团将在沙漠战役中率先发起所有进攻行动，
+甚至有机会渡过苏伊士运河，向着伊拉克推进。
+","德国非洲军（DAK）是德国派往利比亚的远征军，
+负责前去支援即将溃败的意大利守军。
+其指挥官埃尔温·隆美尔将军精于诸兵种协同，善于临机应变，
+他不甘于一味防守，而是将闪电战带到了沙漠。
+德国非洲军将在沙漠战役中率先发起所有进攻行动，
+甚至有机会渡过苏伊士运河，向着伊拉克推进。
+",Afrikakorps 按术语表 DAK 与第85、92条写作德国非洲军，保留相关编制、人物和战役条件。combined arms 指诸兵种协同，operational improvisation 为作战中临机应变。
+86,army_text,id_hq_army_text_fox_3_1,"After being completely destroyed in Operation Compass in 1940, XXI Corps 
+was reconstituted in 1941 to command Italian infantry at the siege of 
+Tobruk. During 1941-42, it will operate alongside the Afrikakorps, often 
+holding the line or pinning down enemy forces. Like most Italian formations 
+in the desert, XXI Corps suffers from poor equipment, poor supplies, and 
+limited mobility.
+","意大利第21军在1940年于罗盘行动中遭到完全歼灭，
+后又于1941年重组，指挥托布鲁克包围战中的意大利步兵。
+在1941年到1942年这段时间里，
+第21军将与德国非洲军团并肩作战，通常负责据守战线
+或是压制敌方部队。和沙漠里的大部分意大利部队一样，
+第21军也饱受低劣装备、糟糕补给以及有限机动性的困扰。
+","意大利第21军在1940年于罗盘行动中遭到完全歼灭，
+后又于1941年重组，指挥托布鲁克包围战中的意大利步兵。
+在1941年到1942年这段时间里，
+第21军将与德国非洲军并肩作战，通常负责据守战线
+或是牵制敌军。和沙漠里的大部分意大利部队一样，
+第21军也饱受低劣装备、糟糕补给以及有限机动性的困扰。
+",Afrikakorps 按术语表 DAK 与第85、92条写作德国非洲军，保留相关编制、人物和战役条件。pinning down 在军级任务中表示牵制，避免与兵力点受压制混同。
+95,army_text,id_hq_army_text_desert_8_2,"General Sir William Platt commanded the SDF throughout the East African campaign. His skilled 
+and determined leadership was instrumental during the invasion of Italian Eritrea, particularly 
+the hard-fought battles of attrition in the mountains near Keren.
+","威廉·普拉特爵士将军在东非战役全程负责指挥苏丹国防军。
+他娴熟和坚毅的指挥风格在进军意属厄立特里亚期间发挥了重要作用，
+尤其是在克伦附近山脉展开的高强度消耗战。
+","整个东非战役期间，苏丹防卫军都由威廉·普拉特将军（爵士）指挥。
+他娴熟和坚毅的指挥风格在进军意属厄立特里亚期间发挥了重要作用，
+尤其是在克伦附近山脉展开的高强度消耗战。
+",SDF 对照 94、463 和该司令部 4670 的 Sudan Def. Force。
+96,army_text,id_hq_army_text_desert_6_1,"The East Africa Force drew recruits mainly from Kenya, Tanganyika, Nyasaland and Northern and 
+Southern Rhodesia. Later it would add South African Army units and troops from the Royal West 
+African Frontier Force. During the East African campaign, the EAF would cover extreme distances 
+with lightning speed. Prioritize this HQ's range and level 2 logistics branch to ensure you 
+can keep the pace.
+","东非部队主要从肯尼亚、坦噶尼喀、尼亚萨兰
+以及北罗得西亚和南罗得西亚招募人员，
+后来又加入了南非陆军和皇家西非边防军部队。东非战役中，
+这支部队以闪电般的速度跨越了极远的距离。优先提升
+该司令部的指挥范围和后勤分支至2级，确保能跟上推进速度。
+","东非部队主要从肯尼亚、坦噶尼喀、尼亚萨兰
+以及北罗得西亚和南罗得西亚招募人员，
+后来又加入了南非陆军和皇家西非边防军部队。东非战役中，
+这支部队以闪电般的速度跨越了极远的距离。优先扩大
+该司令部的指挥范围，并将后勤升至2级，以跟上推进速度。
+",range and level 2 logistics branch 只限定后勤升至2级，未给指挥范围指定等级。
+105,army_text,id_hq_army_text_stalingrad_14_2,"Gen. Ewald von Kleist commands this army through most of the campaign. His
+leadership is reliable, but constant changes in operational priorities and supply
+difficulties will stymie progress at key moments. Von Kleist is destined to
+perish in a Soviet prison after the war.
+","在这场战役中，这支军队很多时候都由埃瓦尔德 冯·克莱斯特
+将军指挥。他是个可靠的将领，但不断变更的行动重心
+和补给困难会阻碍他在关键时刻取得进展。
+冯·克莱斯特注定会在战争结束后死在苏联监狱。
+","在这场战役中，这支军队很多时候都由埃瓦尔德·冯·克莱斯特
+将军指挥。他是个可靠的将领，但不断变更的行动重心
+和补给困难会阻碍他在关键时刻取得进展。
+冯·克莱斯特注定会在战争结束后死在苏联监狱。
+",Ewald von Kleist 的分隔符与 151、165、3569 一致。
+110,army_text,id_hq_army_text_stalingrad_2_1,"Gen. Friedrich Paulus leads Sixth Army, as it advances on a broad front across
+the great bend of the Don River and on to the Volga. It must then assault
+Stalingrad, into which the Red Army is pouring reserves. What could go wrong…
+","弗里德里希·保罗斯将军率领第6集团军，以宽阔的正面穿越顿河大拐弯，
+向伏尔加河推进。随后它必须攻打斯大林格勒，
+而红军正源源不断地向城内投入预备队。这能出什么差错呢……
+","弗里德里希·保卢斯将军率领第6集团军，以宽阔的正面穿越顿河大拐弯，
+向伏尔加河推进。随后它必须攻打斯大林格勒，
+而红军正源源不断地向城内投入预备队。这能出什么差错呢……
+",Paulus 与 3356–3357 的人物键、7889 和 7901 的同一位第6集团军司令统一。
+111,army_text,id_hq_army_text_stalingrad_2_2,"Paulus is a talented staff officer, but has little command experience. He is way
+out of his depth in the urban quagmire of Stalingrad – and even more so during
+the subsequent Soviet counterattack. After capitulating, he will eventually
+cooperate closely with the Soviets, urging German surrender from 1944.
+","保罗斯是一位有才能的参谋，却缺乏指挥经验。
+他完全应付不了斯大林格勒的城市战泥潭，
+在随后的苏军反攻中更是如此。投降后，
+他最终与苏方密切合作，从1944年起呼吁德国投降。
+","保卢斯是一位有才能的参谋，却缺乏指挥经验。
+他完全应付不了斯大林格勒的城市战泥潭，
+在随后的苏军反攻中更是如此。投降后，
+他最终与苏方密切合作，从1944年起呼吁德国投降。
+",Paulus 与 3356–3357 的人物键、7889 和 7901 的同一位第6集团军司令统一。
+115,army_text,id_hq_army_text_stalingrad_18_2,"In practice, the “Armata Italiana in Russia” is extremely vulnerable.
+Ill-equipped and lacking effective AT guns or tanks, it will be totally overrun
+in the Soviet “Little Saturn” offensive in December 1942. About half of the
+250,000 men Italy committed to the Eastern front will be killed, wounded or
+captured. Gen. Italo Gariboldi will preside over this disaster.
+","事实上，“意大利征俄军团”非常脆弱。
+由于缺乏精良装备，没有强力反坦克炮和坦克，
+它会在1942年12月苏联发起的“小土星”行动中彻底溃败。
+意大利向东线调集的这25万名士兵中，有大约一半的人会牺牲、
+负伤或被俘。伊塔洛·加里博尔迪将军会主导这场浩劫。
+","事实上，“意大利驻俄集团军”非常脆弱。
+由于缺乏精良装备，没有强力反坦克炮和坦克，
+它会在1942年12月苏联发起的“小土星”行动中彻底溃败。
+意大利向东线调集的这25万名士兵中，有大约一半的人会牺牲、
+负伤或被俘。伊塔洛·加里博尔迪将军会主导这场浩劫。
+",Armata Italiana in Russia 为 114 扩编后的集团军，与 stalingrad.usc 的 ARMIR 全名键 4586 一致。
+118,army_text,id_hq_army_text_stalingrad_16_1,"After covering the advance into the Caucasus, Gen. Petre Dumitrescu’s Third
+Romanian Army will tranfer north to cover the left flank at Stalingrad. It will
+bear the full brunt of the northern Soviet attack during Operation Uranus, with
+few reserves and no effective counter to the now-ubiquitous Soviet T-34 tank.
+Over the course of a fortnight, the Army will be pocketed and largely destroyed.
+Dumitrescu is a dynamic leader, able to get the best out of his increasingly
+experienced Romanian divisions, and with a string of successes under his belt.
+But no leadership qualities can save his army from its fate at Stalingrad.
+","在掩护了向高加索进军的行动后，彼得·杜米迪斯古
+将军的罗马尼亚第3集团军会转移到北部，
+掩护位于斯大林格勒的左翼。由于第3集团军缺少后备军，
+也无法有效对抗如今无处不在的苏联T-34坦克，
+它会在天王星行动中成为苏联北部军队的主要打击对象。苏军会在两周内包围
+这支军队并消灭大部分士兵。杜米迪斯古是一位干劲十足的领导者，
+能够鼓舞他日趋老练的罗马尼亚部队全力以赴，并因此打了许多胜仗。
+但无论他有多么出色的领导才能，都无法逆转他的军队葬身斯大林格勒的宿命。
+","在掩护了向高加索进军的行动后，彼得·杜米迪斯古
+将军的罗马尼亚第3集团军会转移到北部，
+掩护位于斯大林格勒的左翼。由于第3集团军缺少后备军，
+也无法有效对抗如今无处不在的苏联T-34坦克，
+它会在天王星行动中成为苏军从北面进攻的主要目标。苏军会在两周内包围
+这支军队并消灭大部分士兵。杜米迪斯古是一位干劲十足的领导者，
+能够鼓舞他日趋老练的罗马尼亚部队全力以赴，并因此打了许多胜仗。
+但无论他有多么出色的领导才能，都无法逆转他的军队葬身斯大林格勒的宿命。
+",northern Soviet attack 限定进攻方向，原文未说部队来自苏联北部。
+126,army_text,id_hq_army_text_moscow_28_2,"It is led by Gen. Ivan Konev, a favorite of Stalin’s and a leader characterized
+by ruthlessness and brilliance in equal measure.
+","其领导者是伊凡·科涅夫，斯大林最钟爱的将领之一，
+同时也是一位冷酷与才华不相上下的领导者。
+","其领导者是伊万·科涅夫，斯大林最钟爱的将领之一，
+同时也是一位冷酷与才华不相上下的领导者。
+",Ivan Konev 与 3928–3929 同人，正文按人物键写名字和姓。
+138,army_text,id_hq_army_text_barbarossa_2_1,"Gen. Erich Hoepner will lead Panzergruppe 4 in a lightning-fast drive to isolate
+Leningrad, after which it will shift south to the attack on Moscow.
+","艾里希·霍普纳将军领导的第4装甲集群将以闪电般的速度切断列宁格勒
+与外界的联系，在那之后它将转移至南方进攻莫斯科。
+","埃里希·霍普纳将军领导的第4装甲集群将以闪电般的速度切断列宁格勒
+与外界的联系，在那之后它将转移至南方进攻莫斯科。
+",Erich Hoepner 将军按 3503 的人物全名。
+142,army_text,id_hq_army_text_barbarossa_4_2,"In command is Gen. Fedor von Bock, an opinionated and forceful leader who
+clashes often with superiors and subordinates.
+","费多尔·冯·博克将军负责指挥这支军队。
+他是一名固执已见而又强有力的领导，经常和上下级发生冲突。
+","费多尔·冯·博克将军负责指挥这支军队。
+他固执己见，作风强硬，经常和上下级发生冲突。
+",opinionated 对应固执己见，纠正同形错字。
+229,campaign,id_plan_fox_launch_herkules,Launch Herkules,发动“赫拉克勒斯”行动,发动“海格力斯”行动,Herkules 同一行动的名称采用 7224、7225 关名和 7637、7638 简报的译法。
+251,campaign,id_milestone_saving_private_student,Saving Private Student,拯救大兵斯徒登特,拯救大兵施图登特,Saving Private Student 保留电影标题双关，姓按 3768–3769 及 7916 的施图登特。
+432,campaign,id_card_persistent,PERSISTENT,持续生效,可复用,Persistent 的卡牌使用后留在牌组，下次战役会议才可再用，同 8730–8732。标题避免暗示效果持续。
+2881,entities,id_rom_towed_gun_dlc9_brief,75mm Reşiţa,75毫米Reşiţa反坦克炮,75毫米雷希察反坦克炮,Reşiţa 的 ş、ţ 在游戏简中字体中显示为缺字。按同地名 2232 及罗马尼亚军史资料译作雷希察。与 2882 同步，保留 75 毫米及反坦克炮类别。
+2882,entities,id_rom_towed_gun_dlc9_full,75mm Reşiţa,75毫米Reşiţa反坦克炮,75毫米雷希察反坦克炮,同 2881 和地图 2232。简中字体缺 ş、ţ，长短名同用雷希察，保留口径和装备类型，不补原文未写的年份。
+4456,hqs,id_hq_name_brief_Sonderk_dot__Syrien,Sonderk. Syrien,叙利亚特遣队,叙利亚特遣军,fox.usc 司令部 21 的短名和全名共指 Sonderkorps Syrien，三级标记，与 92、93、7653 的军级称呼一致。
+4663,hqs,id_hq_name_full_Sonderk_dot__Syrien,Sonderk. Syrien,叙利亚特遣队,叙利亚特遣军,fox.usc 司令部 21 的短名和全名共指 Sonderkorps Syrien，三级标记，与 92、93、7653 的军级称呼一致。
+6297,objectives,id_objective_name_brief_Proskurow,Proskurow,普罗斯库洛夫,普罗斯库罗夫,"hgs 目标与 proskurov_chernovtsi 均为 [282,190]。同一地名的两种拉丁文拼写按 2181、6296、6787 统一。"
+6788,objectives,id_objective_name_full_Proskurow,Proskurow,普罗斯库洛夫,普罗斯库罗夫,"hgs 目标与 proskurov_chernovtsi 均为 [282,190]。同一地名的两种拉丁文拼写按 2181、6296、6787 统一。"
+7138,scenario_data,id_scenario_name_s_baku_coup_c_stalingrad_p_base,Baku Coup,巴库政变,奇袭巴库,Baku Coup 在 7916–7917 指伞兵奇袭并夺取油田，9027 也讨论占领巴库。关名与胜利条件一并修订。
+7517,scenarios,id_scenario_situation_s_odessa_c_barbarossa_p_base,"The Russians have been crushed at Uman, and are falling back in disorder to the Dnieper River, leaving the vital Black Sea naval base of Odessa surrounded. As German forces push further east, the storming of the vital Black Sea base falls to the Romanians, already depleted from tough battles in Bessarabia. The Russians ship in supplies and reinforcements, determined to make a stand.",俄军在乌曼大败，狼狈不堪地撤退至第聂伯河，让重要的敖德萨黑海海军基地陷入了被包围状态。由于德军需要继续向东推进，猛攻黑海重要海军基地的任务就落到了已在比萨拉比亚战役中累得精疲力尽的罗马尼亚军身上。俄军用船运来了补给和援军，决定进行殊死抵抗。,俄军在乌曼大败，狼狈不堪地撤退至第聂伯河，让重要的敖德萨黑海海军基地陷入了被包围状态。由于德军需要继续向东推进，猛攻黑海重要海军基地的任务就落到了已在比萨拉比亚苦战中损兵折将的罗马尼亚军身上。俄军用船运来了补给和援军，决定进行殊死抵抗。,depleted 描述战斗消耗后的兵力，单写疲劳会使人误解部队状态。
+7531,scenarios,id_situation_c_west_p_base,"After 3 dark years of countless disasters at the hands of the Axis powers, the fortunes of war seem to have turned. In North Africa, Commonwealth forces have advanced 2000 kilometers since the battles of El Alamein. Meanwhile green American troops have recovered from their ordeals at Kasserine Pass. And so, the long march to Berlin begins.",在轴心国的打击下，我们经历了3年黑暗岁月和无数灾难。如今，战局似乎迎来了转机。在北非，自阿拉曼战役以来，英联邦部队已推进2000公里。初上战场的美军也已从凯赛林隘口的苦战中恢复元气。通往柏林的漫长征程就此开始。,在轴心国的打击下，我们经历了3年黑暗岁月和无数灾难。如今，战局似乎迎来了转机。在北非，自阿拉曼战役以来，英联邦部队已推进2000公里。初上战场的美军也已从卡塞林隘口的苦战中恢复元气。通往柏林的漫长征程就此开始。,Kasserine Pass 地名按 7238、7239。此处为地点，保留隘口，勿增战役二字。
+7551,scenarios,id_situation_s_feint_to_antwerp_c_blitzkrieg_p_base,"The French built the Maginot Line on the assumption that it would force Germany to attack through Belgium. French and British plans were therefore based on committing their best formations to propping up the Belgian defences along the “Dyle Line”. But without any offensive plans of their own, the Allied dispositions leave them vulnerable to an attack away from where they expect it. ",法国人建立了马其诺防线的原因是认为它能迫使德军经由比利时发动进攻。因此，法军和英军的计划的重点是将他们最好的兵力用于支援“代尔防线”沿途的比利时守军。但盟军没有任何进攻计划，如果有敌军进攻他们预期之外的地点，他们就会束手无策。,法国人修筑马其诺防线，认为这样就能迫使德军经比利时进攻。因此，英法两军计划将精锐部队投入“代尔防线”，支援沿线的比利时守军。盟军自己没有进攻计划，一旦德军从意料之外的方向进攻，这样的部署就会让盟军处于不利地位。,vulnerable 指既有部署容易遭到意料之外的攻击，未断言盟军必定无法应对。
+7596,scenarios,id_situation_s_tunis_c_west_p_base,"Axis forces in Africa have been forced back into
+an ever-shrinking bridgehead in northern Tunisia. With nowhere left to retreat,
+few supplies and even fewer reserves, the Afrika Korps makes a last stand as
+the Allies launch their final offensive on the continent...
+","非洲的轴心国部队被迫退入突尼斯北部不断缩小的桥头堡。
+无路可退，补给匮乏，预备队更少；
+面对盟军在非洲大陆的最后进攻，
+非洲军团作最后抵抗……
+","非洲的轴心国部队被迫退入突尼斯北部不断缩小的桥头堡。
+无路可退，补给匮乏，预备队更少；
+面对盟军在非洲大陆的最后进攻，
+德国非洲军作最后抵抗……
+",Afrika Korps 和 Afrikakorps 均指 DAK，按 85、92 及术语表使用德国非洲军。
+7627,scenarios_africa,id_dispatch_s_disaster_alamein_c_fox_p_base,"The situation is dire: our armies are at the end of their tether, while the Allies are reinforced 
+daily with US armaments and supplies. We are outnumbered 2-1 or 3-1 in every category. Our 
+supply problems have only worsened and there are no prospects of reinforcements. Finally: the 
+Führer demands we stand our ground and fight to the last man. This is out of the question! 
+You will counter any Allied breakthroughs for as long as you can, but if the situation calls 
+for it, withdraw and save what can be saved of our forces.
+","形势非常严峻：我们的军队已到了山穷水尽的地步，
+而美国每天都在向盟军提供武器和补给上的增援。无论在哪个方面，
+我们都得以一敌二甚至三。补给问题只会越来越糟糕，
+而且没有任何获得增援的希望。最后：元首要求我们坚守阵地，
+战斗至只剩最后一人。这可万万不行！你需要尽可能对盟军取得的任何突破予
+以回击，但如果情况需要，果断撤退，尽量保住我们部队的力量。
+","形势非常严峻：我们的军队已到了山穷水尽的地步，
+而美国每天都在向盟军提供武器和补给上的增援。无论在哪个方面，
+我们都得以一敌二甚至三。补给问题只会越来越糟糕，
+而且没有任何获得增援的希望。最后：元首要求我们坚守阵地，
+战斗到最后一人。这可万万不行！你需要尽可能对盟军取得的任何突破予
+以回击，但如果情况需要，果断撤退，尽量保住我们部队的力量。
+",fight to the last man 是战至最后一人，未说只剩一人时就停止。
+7634,scenarios_africa,id_situation_s_gazala_c_fox_p_base,"In January 1942 both sides halted major operations to lick their wounds after many months 
+of intense battles. In the same month, the Luftwaffe deployed Fligerkorps II to Sicily, largely 
+neutralizing Malta’s ability to interdict Axis supply convoys. Rommel's forces increased in 
+size and for the first time had adequate fuel and ammunition for a sustained fight. By May 
+both sides were fully reconstituted. Rommel would strike first, hoping to exploit the desert 
+flank of the Gazala Line.
+","1942年1月，在经历了许多个月的激战之后，双方都暂停了主要行动，
+以便休整自己的部队。同月，德国空军将第2航空军部署到了西西里岛，
+很大程度上削弱了马耳他封锁轴心国补给车队的能力。
+隆美尔的部队规模继续扩大，并且首次拥有了数量足以应
+对持久战的燃料和弹药。到了5月，双方均已完全重组。
+隆美尔将率先发起进攻，以期充分利用加扎拉防线的沙漠侧翼。
+","1942年1月，在经历了许多个月的激战之后，双方都暂停了主要行动，
+以便休整自己的部队。同月，德国空军将第2航空军部署到了西西里岛，
+很大程度上削弱了马耳他拦截轴心国补给船队的能力。
+隆美尔的部队规模继续扩大，并且首次拥有了数量足以应
+对持久战的燃料和弹药。到了5月，双方均已完全重组。
+隆美尔将率先发起进攻，以期充分利用加扎拉防线的沙漠侧翼。
+",马耳他对轴心国赴北非补给线的拦截发生在海上。联查 7637–7638 的马耳他行动。
+7647,scenarios_africa,id_dispatch_s_mesopotamian_blitz_c_fox_p_base,"Our forces have not had time to regroup and replenish following victory in Palestine, but we must press 
+on to those oil fields regardless! Your forces will trickle in as they become available. Iraq is vast, 
+and you cannot expect to hold a continuous front line as in previous battles. Push fast, ignore your 
+flanks, keep the British off balance and we may just be able to bluff our way to Baghdad and Basra.
+","在巴勒斯坦取得胜利后，我们的部队还未来得及重组和休整，但我们必
+须不顾一切地向那些油田推进！你的部队会一点点地慢慢加入。伊拉克地域辽阔，
+你不能指望像在之前的战斗中那样守住连续的战线。快速推进，无视你的侧翼，
+持续打乱英军的阵脚，我们也许就能靠虚张声势一路打到巴格达和巴士拉。
+","在巴勒斯坦取得胜利后，我们的部队还未来得及重组和补充，但我们必
+须不顾一切地向那些油田推进！你的部队会一点点地慢慢加入。伊拉克地域辽阔，
+你不能指望像在之前的战斗中那样守住连续的战线。快速推进，无视你的侧翼，
+持续打乱英军的阵脚，我们也许就能靠虚张声势一路打到巴格达和巴士拉。
+",regroup and replenish 包含补充消耗，保留后续部队陆续抵达的说明。
+7656,scenarios_africa,id_situation_s_theseus_c_fox_p_base,"The armies in North Africa are back at the same positions they occupied one year earlier. However, 
+in an attempt to define insanity, the Allies have once again overextended. The stage is set for 
+Rommel to repeat history with Operation ""Theseus"". His goal is yet again to destroy the force 
+in front of him, re-take Benghazi and make another bid for Tobruk. He must rely mainly on his 
+own Afrikakorps as most Italian forces are unwilling to disobey orders from Comando Supremo. 
+Orders that very clearly state that NO major offensive actions are to be undertaken...
+","北非的军队退回到了一年前他们所占据的位置，不过盟军再一次疯狂地
+将自己的战线拉得过长。隆美尔已经准备好通过“忒修斯”
+行动让历史重演，他这次的目标依然是消灭面前的部队，重新占领班加西，
+并再次争夺托布鲁克。他必须主要依靠自己的德国非洲军团，
+因为大部分意大利部队都不愿意违抗意大利最高统帅部的命令，
+而这些命令明确要求，不要发动任何主要进攻行动……
+","北非的军队退回到了一年前他们所占据的位置，不过盟军再一次疯狂地
+将自己的战线拉得过长。隆美尔已经准备好通过“忒修斯”
+行动让历史重演，他这次的目标依然是消灭面前的部队，重新占领班加西，
+并再次争夺托布鲁克。他必须主要依靠自己的德国非洲军，
+因为大部分意大利部队都不愿意违抗意大利最高统帅部的命令，
+而这些命令明确要求，不要发动任何主要进攻行动……
+",Afrikakorps 按术语表 DAK 与第85、92条写作德国非洲军，保留相关编制、人物和战役条件。
+7657,scenarios_africa,id_dispatch_s_tobruk_assault_c_fox_p_base,"Our advance into Egypt cannot continue unless you neutralize the Allied force in Tobruk and 
+capture the port. Failing this, you must at least form a ring around the city and hold it under 
+siege. The enemy occupies strong fortifications along the entire perimeter, with substantial 
+reserves ready to strike at any incursions. One piece of advice: if you can neutralize the main 
+Allied fighter airfield, our Stukas will be able to paralyze the enemy's logistics. 
+","我们无法继续向埃及内部推进，除非你能消灭驻扎在托布鲁克的盟军部队，
+并占领这座港口。就算做不到这一点，也起码要在城市四周形成一个包围圈，
+令其陷入围困。敌人占据了整个外围的坚固防御工事，
+并且拥有大量预备队，随时准备打击任何入侵活动。给你一条建议：
+只要能压制主要的盟军战斗机机场，我们的斯图卡就可以瘫痪敌人的后勤。
+","我们无法继续向埃及内部推进，除非你能使驻守托布鲁克的盟军丧失战斗力，
+并占领这座港口。就算做不到这一点，也起码要在城市四周形成一个包围圈，
+令其陷入围困。敌人占据了整个外围的坚固防御工事，
+并且拥有大量预备队，随时准备打击任何入侵活动。给你一条建议：
+只要能压制主要的盟军战斗机机场，我们的斯图卡就可以瘫痪敌人的后勤。
+",neutralize 要求解除守军威胁，未指定全歼。保留占领港口和退而求其次的围城指令。
+7658,scenarios_africa,id_situation_s_tobruk_assault_c_fox_p_base,"Despite facing little meaningful resistance, Rommel's drive to Tobruk was a daring feat indeed. But
+the Afrikakorps could not go much further without capturing the port itself. This meant breaching
+its fortifications while under constant attack by the RAF. To make matters worse,
+lack of dust filters for the panzers meant that operational tanks were few and far between. Not that
+the Axis logistics could support many additional tanks...
+","尽管几乎没遇到什么有意义的抵抗，但隆美尔向托布鲁克进军确实堪称一项大胆的壮举。
+不过倘若无法占领这座港口本身，那么德国非洲军团也就没法再走得更远了。
+这就意味着，既要顶着英国皇家空军持续不断的轰炸，又要攻破其防御工事。
+更糟糕的是，由于装甲部队缺少防尘过滤器，能正常使用的坦克数量非常稀少。
+不过轴心国后勤也容不下太多额外的坦克就是了……
+","尽管几乎没遇到什么有意义的抵抗，但隆美尔向托布鲁克进军确实堪称一项大胆的壮举。
+不过倘若无法占领这座港口本身，那么德国非洲军也就没法再走得更远了。
+这就意味着，既要顶着英国皇家空军持续不断的轰炸，又要攻破其防御工事。
+更糟糕的是，由于装甲部队缺少防尘过滤器，能正常使用的坦克数量非常稀少。
+不过轴心国后勤也容不下太多额外的坦克就是了……
+",Afrikakorps 按术语表 DAK 与第85、92条写作德国非洲军，保留相关编制、人物和战役条件。
+7664,scenarios_africa,id_situation_s_tunisia_c_fox_p_base,"After the launch of Operation Torch, the Germans decided to put what was left of France under its direct 
+control by force. This included a hasty deployment of troops to Vichy French Tunisia. This in turn meant 
+that, while the Allies would gain control of Morocco and Algeria, Tunisia would be contested. Both sides 
+rushed all available units to the area, however the Axis were closer to their main supply centers and air 
+bases which resulted in a more rapid build-up of forces on their part.
+","火炬行动发动后，德军决定靠武力直接掌控法国的余部；
+这一举措就包括在维希法国突尼斯匆忙部署军队。这也就意味着，
+虽然盟军能够控制摩洛哥和阿尔及利亚，但突尼斯依然面临激烈的争夺。
+双方都在派所有可用的单位赶往该地区，不过轴心国距离主要补给中心
+和空军基地更近，因此他们更迅速集结起了自己的部队。
+","火炬行动开始后，德军决定以武力直接控制法国其余领土。
+这一举措就包括在维希法国突尼斯匆忙部署军队。这也就意味着，
+虽然盟军能够控制摩洛哥和阿尔及利亚，但突尼斯依然面临激烈的争夺。
+双方都在派所有可用的单位赶往该地区，不过轴心国距离主要补给中心
+和空军基地更近，因此他们更迅速集结起了自己的部队。
+",what was left of France 指剩余领土，下句举维希法国控制的突尼斯为例，余部会误指部队。
+7733,scenarios_berlin,id_dispatch_s_sandomierz_silesia_c_berlin_p_base,"Break out of the Sandomierz bridgehead and head west. Liberate Krakow and the Katowice industrial area. 
+The Germans will likely anchor their next defensive efforts on the Oder River. Cross it and crush any 
+resistance there. The cities of Breslau in Silesia and Ostrava in Czechoslovakia are likely to be heavily 
+fortified: leave your infantry behind to deal with them and let your tanks handle the advance.
+","从桑多梅日桥头堡突围出去，然后向西进军。解放克拉科夫和卡托维兹的工业区。
+德军很可能会在奥得河上构筑他们的下一道防线。渡过奥得河，
+粉碎在那里遇到的任何抵抗。西里西亚的布雷斯劳和捷克斯洛伐克的俄斯特拉发
+这两座城市可能会有重兵把守。把步兵留下来对付他们，推进的事交给你的坦克。
+","从桑多梅日桥头堡突围出去，然后向西进军。解放克拉科夫和卡托维兹的工业区。
+德军很可能会在奥得河上构筑他们的下一道防线。渡过奥得河，
+粉碎在那里遇到的任何抵抗。西里西亚的布雷斯劳和捷克斯洛伐克的俄斯特拉发
+这两座城市很可能筑有坚固工事。留下步兵攻坚，推进的事交给你的坦克。
+",heavily fortified 指工事坚固，不能据此断定驻军强度。保留步兵和坦克的不同任务。
+7747,scenarios_berlin,id_situation_s_kurland_pocket_c_berlin_p_base,"The relatively intact condition of Army Group North in 1944 and often difficult terrain spelled more trouble 
+for the Red Army in the Baltics than anywhere else. While most of Belarus was liberated between late June and 
+August, it took four months of attacks, counterattacks, and positional warfare to do the same in the Baltics,
+ultimately leading to a stalemate in a pocket in Courland that tied up large forces on both sides.
+","1944年的北方集团军群状态相对完好，同时还据守着险要的地形，
+这让红军在波罗的海沿岸地区遇到了比其他地方更多的麻烦。白俄罗斯的大部分地区在6月下旬
+到8月初就得到了解放，但同样的事情到了波罗的海沿岸地区却额外历经了四个月的进攻、
+反击和阵地战，最终导致双方的大量兵力都僵持在了库尔兰的包围圈。
+","1944年的北方集团军群状态相对完好，同时还据守着险要的地形，
+这让红军在波罗的海沿岸地区遇到了比其他地方更多的麻烦。白俄罗斯的大部分地区在6月下旬
+至8月间得到解放，而在波罗的海沿岸，红军为此经历了四个月的进攻、
+反击和阵地战，最终在库尔兰包围圈一带形成僵局，牵制了双方大量兵力。
+",between late June and August 未指明八月初。four months 为当地作战历时，tied up 指牵制双方兵力。
+7776,scenarios_desert_rats,id_dispatch_s_defence_of_tobruk_c_desert_p_base,"Things are not looking good. Our best forces have been siphoned off to Greece, and there are simply not enough 
+reserves to form a coherent defence line. But Middle East Command has hatched a plan: you are to delay the 
+enemy while fortifying a perimeter around Tobruk. This will not be an easy task and you should not expect to 
+hold the entire perimeter. But you MUST hold the port itself. Without it, Rommel will not be able to resupply 
+his panzers. But should Tobruk fall there will be nothing to stop an Axis drive into Egypt.
+","情势看起来不妙。我们最好的部队已被抽调到希腊，所以没有足够多的
+后备军来构筑严密的防线。不过中东司令部制定了一个计划：你要拖住敌人，
+同时在托布鲁克四周筑起一个防御圈。这个任务可不轻松，你不用守住整个防御圈，
+不过务必要守住港口。没有了港口，隆美尔就不能给他的装甲部队再次提供补给。
+一旦托布鲁克沦陷，我们就无法阻止轴心国部队进军埃及。
+","情势看起来不妙。我们最好的部队已被抽调到希腊，所以没有足够多的
+后备军来构筑严密的防线。不过中东司令部制定了一个计划：你要拖住敌人，
+同时在托布鲁克四周筑起一个防御圈。这个任务可不轻松，你很难守住整个防御圈，
+不过务必要守住港口。没有了港口，隆美尔就不能给他的装甲部队再次提供补给。
+一旦托布鲁克沦陷，我们就无法阻止轴心国部队进军埃及。
+",should not expect to hold 是对防线难守的预警，保留下一句必须守住港口的命令。
+7777,scenarios_desert_rats,id_situation_s_defence_of_tobruk_c_desert_p_base,"Panic was only narrowly avoided as the forces of Cyrenaica Command fled eastward with panzers of the Afrika 
+Korps hot on their heels. Middle East Command had no significant forces it could deploy to stem the tide. And 
+so it was decided that a large garrison be left at the vital port of Tobruk. It was correctly believed that 
+if the port could be kept out of Rommel's hands, his troops would be forced to a halt due to lack of supplies, 
+thus preventing an advance into Egypt.
+","在德国非洲军团的装甲部队穷追不舍下，昔兰尼加指挥部的部队逃到了东部，
+才勉强避免了恐慌。中东司令部手头没那么多部队来扭转战局。
+于是他们决定在托布鲁克的重要港口留下一支大型驻军。
+他们认为如果隆美尔无法染指这个港口，他的部队就会因为缺少补给
+而被迫停止推进，这样就能阻止他们进军埃及，这个想法是正确的。
+","在德国非洲军的装甲部队穷追不舍下，昔兰尼加指挥部的部队逃到了东部，
+才勉强避免了恐慌。中东司令部手头没那么多部队来扭转战局。
+于是他们决定在托布鲁克的重要港口留下一支大型驻军。
+他们认为如果隆美尔无法染指这个港口，他的部队就会因为缺少补给
+而被迫停止推进，这样就能阻止他们进军埃及，这个想法是正确的。
+",Afrikakorps 按术语表 DAK 与第85、92条写作德国非洲军，保留相关编制、人物和战役条件。
+7781,scenarios_desert_rats,id_situation_s_el_agheila_c_desert_p_base,"After his defeat near El Alamein, the Torch landings in Morocco and Algeria forced Rommel to give up any 
+ideas of serious delaying actions in Cyrenaica. Instead, the tattered remnants of the Afrika Korps conducted 
+a month-long retreat that did not stop until they reached positions near El Agheila. Here the landscape 
+offered only a narrow avenue of advance near the coast. But as is often the case in North Africa, the 
+desert flank was open and provided Montgomery's 8th Army with an ideal opportunity for an end-run.
+","隆美尔在阿拉曼一带落败后，我们在摩洛哥和阿尔及利亚展开的火炬登陆行动迫
+使他放弃对昔兰尼加发起任何激烈的拖延行动。相反，德国非洲军团的残兵败
+将持续撤退了一个月，直到他们抵达阿盖拉附近的阵地才停下。
+这里仅有一条沿海的狭窄推进通道。不过在北非，
+沙漠的侧翼往往很开阔，这使蒙哥马利的第8集团军能顺利施行迂回战术。
+","隆美尔在阿拉曼一带落败后，我们在摩洛哥和阿尔及利亚展开的火炬登陆行动迫
+使他放弃对昔兰尼加发起任何激烈的拖延行动。相反，德国非洲军的残部
+连续撤退了一个月，直到他们抵达阿盖拉附近的阵地才停下。
+这里仅有一条沿海的狭窄推进通道。不过在北非，
+沙漠的侧翼往往很开阔，这使蒙哥马利的第8集团军能顺利施行迂回战术。
+",Afrikakorps 按术语表 DAK 与第85、92条写作德国非洲军，保留相关编制、人物和战役条件。tattered remnants 为残部，避免在残兵败将中间断行。
+7784,scenarios_desert_rats,id_dispatch_s_ethiopian_blitz_c_desert_p_base,"Italian indigenous troops are deserting en masse! You are to aggressively pursue what remains of the enemy's 
+colonial units. Your main force must charge up the ""Strada Imperiale"" towards the crucial road junction at 
+Jijiga, at which point the naval landings of Operation Appearance will commence near Berbera. Simultaneously, 
+the Gold Coast Brigade will undertake a diversionary advance towards Negheli. Waste not one second - Addis 
+Ababa awaits! NOTE: Due to the distances involved in this operation, MEC advises you to motorize 
+East Africa Force by using a truck card.
+","意大利的本土征募部队大批逃亡！你需要大力追击敌方殖民地部队的残余兵力。
+你的主要兵力必须从“帝国公路”冲向吉吉加至关重要的道路交叉口，
+这时“出场”行动的海上登陆会在柏培拉附近开始登陆。
+与此同时，黄金海岸旅将向奈弗利实施牵制性进攻。
+请抓紧每一秒——亚的斯亚贝巴在等着你！注意：考虑到
+这次行动的路途遥远，中东司令部建议你使用卡车卡牌机动化东非部队。
+","意军在当地征募的士兵大批逃亡！你需要大力追击敌方殖民地部队的残余兵力。
+你的主要兵力必须从“帝国公路”冲向吉吉加至关重要的道路交叉口，
+此时，“出场”行动的部队将在柏培拉附近由海上登陆。
+与此同时，黄金海岸旅将向奈弗利实施牵制性进攻。
+请抓紧每一秒——亚的斯亚贝巴在等着你！注意：考虑到
+这次行动的路途遥远，中东司令部建议你使用卡车卡牌机动化东非部队。
+",Italian indigenous troops 在东非，结合后句 colonial units，避免误指在意大利本土征募。保留海上登陆的地点和行动名，去掉重复动词。
+7796,scenarios_desert_rats,id_dispatch_s_lancer_c_desert_p_base,"Your first order of business is to crush what remains of the Afrika Korps. Once completed, it's time to go for 
+broke! You will be operating beyond the capacity and range of our current supply lines. To mitigate this issue, 
+the Royal Navy and RAF have been charged with assisting your efforts at key ports and airfields. Note we have
+detected a large Axis dump at Sirte that you will be able to draw supply from. Then again, so can the enemy.
+","你的首要任务是消灭德国非洲军团的残余兵力。完成这个任务后，就该放手一搏了！
+届时我们当前补给线的供应能力和范围会无法满足你的需求。为了缓解这个问题，
+我们已安排英国皇家海军和空军在关键港口和机场协助你进军。请注意，
+我们已在苏尔特发现一个大型轴心国补给点，你可以在那里获得补给。不过，敌人也能这么做。
+","你的首要任务是消灭德国非洲军的残余兵力。完成这个任务后，就该放手一搏了！
+届时我们当前补给线的供应能力和范围会无法满足你的需求。为了缓解这个问题，
+我们已安排英国皇家海军和空军在关键港口和机场协助你进军。请注意，
+我们已在苏尔特发现一个大型轴心国补给点，你可以在那里获得补给。不过，敌人也能这么做。
+",Afrikakorps 按术语表 DAK 与第85、92条写作德国非洲军，保留相关编制、人物和战役条件。
+7804,scenarios_don,id_dispatch_s_dnieper_c_don_p_base,"With the rasputitsa fast approaching there is not a moment to lose commander! Utilize the 
+Voronezh Front to protect your right flank while Southwestern Front races to seal off crossing 
+points on the Dnieper River. Meanwhile, Southern Front should regroup its forces for an assault 
+on the Mius River. Be warned that despite what our intel says, rumors abound of powerful enemy 
+Armor elements arriving in theater.
+","泥泞季节即将来临，指挥官，现在一刻也不能浪费了！
+利用沃罗涅日方面军保护你的右翼，
+同时让西南方面军赶去封锁第聂伯河上的渡口。与此同时，
+南方面军应当重新集结部队向米乌斯河发起进攻。请注意，
+尽管我们的情报没有提及，但到处有传言称有强大的敌方装甲部队即将抵达战区。
+","泥泞季节即将来临，指挥官，现在一刻也不能浪费了！
+利用沃罗涅日方面军保护你的右翼，
+同时让西南方面军赶去封锁第聂伯河上的渡口。与此同时，
+南方面军应当重新集结部队向米乌斯河发起进攻。请注意，
+尽管与我方情报判断不符，仍盛传敌军强大的装甲部队即将抵达战区。
+",despite what our intel says 表示传言与情报相悖，未说情报没有提及。
+7831,scenarios_kursk,id_situation_s_donbass43_c_kursk_p_base,"Somewhat rushed and discovered by the enemy, the late-July Mius Offensive yielded 
+mixed results. Despite some gains around Saur-Mogila and significant losses inflicted 
+on German mechanized troops, the situation was dangerous, and with an encirclement 
+of some of South Front’s forces, a retreat to the Mius was ordered. Two 
+weeks of rest, repairs, and replenishment later, the changing situation on the 
+frontline calls for another attack in the Donbass.
+","7月下旬的米乌斯河进攻行动由于稍显仓促，加上被敌人察觉，
+战果好坏参半。尽管苏军在绍尔-莫吉拉一带取得了一些战果，
+让德军机械化部队遭受了严重损失，
+但形势依然危险。由于南方面军的部分部队被包围，
+上级下令撤退至米乌斯河沿岸。经过两周的休整和补充，
+前线形势有所转变，现在应当再次进攻顿巴斯。
+","7月下旬的米乌斯河进攻行动由于稍显仓促，加上被敌人察觉，
+战果好坏参半。尽管苏军在绍尔-莫吉拉一带取得了一些战果，
+让德军机械化部队遭受了严重损失，
+但形势依然危险。由于南方面军的部分部队被包围，
+上级下令撤回米乌斯河一线。经过两周的休整、装备维修和补充，
+前线形势有所转变，现在应当再次进攻顿巴斯。
+","rest, repairs, and replenishment 三项并列，补回装备修理，保留两周。"
+7844,scenarios_kursk,id_dispatch_s_rumyantsev_c_kursk_p_base,"The Germans have retreated in order and had time to entrench, but the Voronezh Front 
+should have enough mobile forces to break through at Tomarovka and advance deep 
+enough to block the vital railway supplying Kharkov at Bogodukhov. The Steppe Front 
+is to play support, crossing the Donets and handling the task of taking Belgorod and 
+Kharkov as necessary.
+","德军已有序完成撤退并掘壕固守，但沃罗涅日方面军应
+该有足够的机动部队在托马罗夫卡实现突破，
+深入足够远的地方封锁博戈杜霍夫切断向哈尔科夫输送补给的关键铁路。
+草原方面军将发挥支援作用，渡过顿涅茨河，
+并在必要时拿下别尔哥罗德和哈尔科夫。
+","德军已有序撤退并掘壕固守，但沃罗涅日方面军
+应有足够的机动部队在托马罗夫卡突破，继续向纵深推进，
+在博戈杜霍夫切断向哈尔科夫输送补给的关键铁路。
+草原方面军将发挥支援作用，渡过顿涅茨河，
+并在必要时拿下别尔哥罗德和哈尔科夫。
+",block 的宾语为通往哈尔科夫的补给铁路，博戈杜霍夫是截断地点。消除封锁城市的误读。
+7855,scenarios_kursk,id_situation_s_krivoy_rog_c_kursk_p_base,"The Steppe (now 2nd Ukrainian) Front under General Konev has had the most success in
+crossing the Dnieper, and appears to be in a perfect position to strike deep into 
+right-bank Ukraine, with Krivoy Rog a critical logistics center and a worthy prize. 
+However, months of fighting and hundreds of kilometers of ground covered are taking 
+their toll, while mud and reinforcing Germans can turn this precarious situation 
+into a disaster.","科涅夫将军指挥的草原方面军（现乌克兰第2方面军）
+成功渡过了第聂伯河，而且似乎非常适合深入进攻乌克兰右岸，
+一举拿下克里沃罗格这个关键的后勤枢纽。不过，
+数月的战斗和数百公里的行军正在对他们产生影响，
+泥泞的道路和不断获得增援的德军有
+可能会将这个不牢靠的局面变为一场灾难。","科涅夫将军指挥的草原方面军（现乌克兰第2方面军）
+在第聂伯河渡河作战中战果最大，看来正可向右岸乌克兰纵深进攻，
+一举拿下克里沃罗格这个关键的后勤枢纽。不过，
+数月的战斗和数百公里的行军正在对他们产生影响，
+泥泞的道路和不断获得增援的德军有
+可能会将这个不牢靠的局面变为一场灾难。",has had the most success 包含与其他部队比较的最高级。保留此处明写的乌克兰第2方面军。
+7884,scenarios_stalingrad,id_dispatch_s_voronezh_c_stalingrad_p_base,"Your forces are assembled for the drive on Voronezh and the upper Don. If you reach the 
+city quickly it should be lightly held and ripe for bridging or assault crossings 
+(turn 5 at the latest). Be warned that the recently arrived Hungarian troops appear woefully short of 
+transport, training and equipment. Furthermore, the new Soviet tank corps should not 
+be underestimated. They are relatively green and short of organic support troops, but 
+the Reds are learning... and fielding ever more T-34s.
+","你已集结部队，准备向沃罗涅日与顿河上游推进。若能快速抵达城市，
+守军应尚未完成防御部署，可以架桥
+或强渡（最晚第5回合）。要注意最近抵达的匈牙利部队，
+他们严重缺乏运输工具、训练和装备。新编苏军坦克军
+也不可小觑。它们虽经验尚浅，缺少建制内支援部队，
+但红军正在学习……并投入越来越多T-34坦克。
+","你已集结部队，准备向沃罗涅日与顿河上游推进。若能快速抵达城市，
+城内守军应该还很薄弱，适宜架桥渡河
+或强渡（最晚第5回合）。要注意最近抵达的匈牙利部队，
+他们严重缺乏运输工具、训练和装备。新编苏军坦克军
+也不可小觑。它们虽经验尚浅，缺少建制内支援部队，
+但红军正在学习……并投入越来越多T-34坦克。
+",lightly held 预期守军薄弱，未说明防御部署完成程度。保留最晚第5回合。
+7886,scenarios_stalingrad,id_dispatch_s_fall_blau_2_c_stalingrad_p_base,"Phase II of Fall Blau is ready to commence. 4th Panzer Army should continue its drive southward while 
+simultaneously securing the Don River. Delays caused by the fighting near Voronezh 
+will stretch 4th Panzer to its limits during this operation. Meanwhile, 1st Panzer Army 
+is ordered to drive on Starobelsk and subsequently attempt a link-up with 4th - thus 
+trapping several Soviet Armies. The rest of your forces should keep a steady pace and 
+mop up any Red Army pockets left behind before finally moving in on Rostov. Note that an initial
+advance through Voroshilovgrad is not advised.
+","蓝色行动的第二阶段即将开始。第4装甲集团军应继续往南推进，
+并同时守住顿河。他们因在沃罗涅日附近作战而停滞不前，
+这会让他们在此次行动中耗尽兵力。与此同时，
+第1装甲集团军奉命向斯塔罗别尔斯克进发，
+随后将尝试与第4装甲集团军会合来包围数个苏军集团军。
+你应该调遣剩下的兵力稳步前行，肃清任何残余的红军部队，
+最后挺进罗斯托夫。请注意：不建议首先进军伏罗希洛夫格勒。
+","蓝色行动的第二阶段即将开始。第4装甲集团军应继续往南推进，
+并同时守住顿河。他们因在沃罗涅日附近作战而停滞不前，
+这将使他们在此次行动中承受极大压力。与此同时，
+第1装甲集团军奉命向斯塔罗别尔斯克进发，
+随后将尝试与第4装甲集团军会合来包围数个苏军集团军。
+你应该调遣剩下的兵力稳步前行，肃清任何残余的红军部队，
+最后挺进罗斯托夫。请注意：不建议首先进军伏罗希洛夫格勒。
+",stretch to its limits 指能力接近极限，未说部队必定耗尽兵力。
+7891,scenarios_stalingrad,id_situation_s_crimea_1942_c_stalingrad_p_base,"By late spring 1942, a successful conclusion to the siege of Sevastopol had become a primary 
+objective for the Wehrmacht. Before assaulting the city and its surrounding fortifications, 
+von Manstein's 11th Army must first secure its flank by expelling the Soviets from the Kerch 
+Peninsula. Once this is completed, Operation ""Störfang"" can commence: the assault 
+on Sevastopol itself. Both operations will benefit from massive artillery and air support.
+","截至1942年春末，顺利结束对塞瓦斯托波尔的围攻
+已经成了德国国防军的主要目标。在袭击这座城市和它周围的防御工事之前，
+冯·曼施坦因的第11集团军一定得先保护好它的侧翼，
+将苏军从刻赤半岛赶出去。只要驱逐了苏军，就能展开“捕鲟”行动：
+袭击塞瓦斯托波尔。这两次行动都会得到大型火炮和空军的协助。
+","截至1942年春末，顺利结束对塞瓦斯托波尔的围攻
+已经成了德国国防军的主要目标。在袭击这座城市和它周围的防御工事之前，
+冯·曼施坦因的第11集团军一定得先保护好它的侧翼，
+将苏军从刻赤半岛赶出去。只要驱逐了苏军，就能展开“捕鲟”行动：
+袭击塞瓦斯托波尔。两次行动都将得到强大的炮火和空中支援。
+",massive 修饰支援规模，不能据此推定火炮口径。
+7916,scenarios_stalingrad,id_situation_s_baku_coup_c_stalingrad_p_base,"With winter rapidly closing in, the Wehrmacht pushes towards Baku without pause.
+Gen. Kurt Student has developed a plan to seize the Baku oilfields intact by
+surprise parachute attack, using the First Parachute Division (rebuilt after
+Crete) and an elite brigade headed by Gen. Ramcke. The Soviets scramble to defend
+Baku, while amassing a full Tank Army to counterattack the German northern flank.
+","由于冬天即将到来，德国国防军马不停蹄地朝巴库前进。
+库尔特·施图登特将军制定了占领巴库油田且不破坏它的计划：
+派第1伞兵师（在克里特岛战役后重组）和拉姆克
+将军率领的精英旅发动伞兵奇袭。苏军匆忙赶去守卫巴库，
+同时集结一个坦克集团军对抗德军北翼。
+","由于冬天即将到来，德国国防军马不停蹄地朝巴库前进。
+库尔特·施图登特将军制定了占领巴库油田且不破坏它的计划：
+派第1伞兵师（在克里特岛战役后重组）和拉姆克
+将军率领的精英旅发动伞兵奇袭。苏军匆忙赶去守卫巴库，
+同时集结一个坦克集团军，准备反击德军北翼。
+",counterattack 是反击，保留坦克集团军和德军北翼，联查 7138、9026。
+7921,scenarios_stalingrad,id_dispatch_s_christmas_chir_c_stalingrad_p_base,"The Second Hungarian and Third Romanian Armies are comparatively unscathed by
+the previous months’ fighting. Their attack will probably not get very far, and
+you may expect heavy losses. Focus on destroying enemy formations, rather than
+gaining ground, and the Red Army will be forced to dedicate reserves otherwise
+intended for their next attack.
+","与前几个月的战斗相比，匈牙利第2集团军
+和罗马尼亚第3集团军所受损失相对较轻。
+他们的进攻可能无法推进太远，预计你会遭受重大损失。
+应集中消灭敌军部队，而非争夺地盘，
+迫使红军投入原本准备留给下一次进攻的预备队。
+","匈牙利第2集团军和罗马尼亚第3集团军
+在过去几个月的战斗中损失相对较轻。
+他们的进攻可能无法推进太远，预计你会遭受重大损失。
+应集中消灭敌军部队，而非争夺地盘，
+迫使红军投入原本准备留给下一次进攻的预备队。
+",previous months’ fighting 是损耗发生的时段，不能用作损失的比较基准。
+7924,scenarios_stalingrad,id_situation_s_yerevan_c_stalingrad_p_base,"Baku has fallen, and a trickle of oil is already starting to flow to the Axis
+war machine. But the oil facilities remain dangerously close to the front, and
+Allied heavy bombers from Iraq have begun a bombing campaign to destroy them for
+good. German High Command plans another push, to secure forward fighter bases and
+push the newly-constituted British 10th Army in Persia off balance.
+","巴库已经沦陷，一小股石油已经开始流向轴心国这一战争机器。
+不过石油设施还是面临危机——它们离前线太近，
+而盟军从伊拉克派出的重型轰炸机已发动空袭来彻底摧毁它们。
+国防军最高统帅部计划再次发起进攻来占领前进战斗机基地，
+并先发制人打击在波斯新组建的英国第10集团军。
+","巴库已经沦陷，一小股石油已经开始流向轴心国这一战争机器。
+不过石油设施还是面临危机——它们离前线太近，
+而盟军从伊拉克派出的重型轰炸机已发动空袭来彻底摧毁它们。
+国防军最高统帅部计划再次发起进攻来占领前进战斗机基地，
+并打乱在波斯新组建的英国第10集团军的部署。
+",push off balance 指使敌方失去平衡，未规定必须抢先出击。
+7925,scenarios_stalingrad,id_dispatch_s_yerevan_c_stalingrad_p_base,"The Red Army continues to be supplied through Persia, and has established
+stubborn fortifications along the Caspian Sea. Armenia is less well guarded, but
+intelligence reports Indian, Polish and British divisions assembling north of
+Tabriz. Your forces are few but very experienced, and replenished somewhat after
+the winter’s fighting. Success here could lead to a link-up with Gen.
+Rommel’s Afrika Korps later this year!
+","红军继续从波斯获取补给，并在里海沿岸建立了很难攻破的防御工事。
+亚美尼亚的防线较为薄弱，但情报部门报告称印度、
+波兰和英国部队正在大不里士北部集结。
+你的部队虽然人数不多，但经验丰富，
+而且在冬季战役后恢复了元气。如果你能在这里取胜，
+就能在今年晚些时候与隆美尔将军的非洲军团会合！
+","红军继续经波斯获得补给，并在里海沿岸建立了很难攻破的防御工事。
+亚美尼亚的防线较为薄弱，但情报部门报告称印度、
+波兰和英国部队正在大不里士北部集结。
+你的部队虽然人数不多，但经验丰富，
+冬季作战后也得到了一些补充。如果你能在这里取胜，
+就有望在今年晚些时候与隆美尔将军的德国非洲军会合！
+",through Persia 表明补给途经波斯。could lead to 表示可能会合，Afrika Korps 按术语表与 85、92 的德国非洲军统一。
+7927,scenarios_zitadelle,id_situation_s_4th_kharkov_c_zitadelle_p_base,"Having failed in destroying the Red Army forces located south of Kursk, the
+4th Panzer Army now finds itself under the pressure of a vicious Soviet
+counteroffensive. The Soviets have thrown in large amounts of reserves and are now rolling south
+towards Kharkov. With the German forces completely exhausted, the city seems about to
+change hands again.
+","由于没能消灭库尔斯克南部的红军部队，
+第4装甲集团军现在面临被苏军猛烈反扑的威胁。
+苏军投入了大量预备队，此刻正向南推进，
+直逼哈尔科夫。鉴于德军部队已完全精疲力尽，
+看样子这座城市要再度易手了。
+","由于没能消灭库尔斯克南部的红军部队，
+第4装甲集团军正承受苏军猛烈反攻的压力。
+苏军投入了大量预备队，此刻正向南推进，
+直逼哈尔科夫。鉴于德军部队已完全精疲力尽，
+看样子这座城市要再度易手了。
+",finds itself under the pressure 指当前已发生反攻，后文苏军正南下。
+7931,scenarios_zitadelle,id_situation_s_bobruisk_gap_c_zitadelle_p_base,"The Red Army has been pressing forward since August and now the Soviets aim to
+reach the Pripyat marches and capture Bobruisk. In their pursuit of this objective,
+they have driven a wedge between the 9th and 2nd Army. The Soviets seem to be
+running out of steam though. We can now execute a well-timed counterattack to close
+the gap and push the Red Army back from their forward positions.
+","红军自8月以来就一直在向前推进，苏联人现
+在打算抵达普里皮特沼泽并占领博布鲁伊斯克。为达成这一目标，
+他们已在第9和第2集团军之间凿出了一个缺口。不过苏军似乎
+已经显露出了疲态。我们现在可以抓准时机发动一次反攻，
+合上这一缺口并将红军赶回他们原来的位置。
+","红军自8月以来就一直在向前推进，苏联人现
+在打算抵达普里皮特沼泽并占领博布鲁伊斯克。为达成这一目标，
+他们已在第9和第2集团军之间凿出了一个缺口。不过苏军似乎
+已经显露出了疲态。我们现在可以抓准时机发动一次反攻，
+封住缺口，将红军逐出其前沿阵地。
+",back from their forward positions 明示逐离前沿阵地，未规定必须退回出发地。
+7934,scenarios_zitadelle,id_dispatch_s_kiev_zhitomir_c_zitadelle_p_base,"New reinforcements have arrived from France and Germany and we can finally put
+a stop to the Soviet advance west of Kiev. We are to launch multiple
+counterattacks to inflict losses on the Red Army in the Kiev area and take back a number of
+previously lost settlements. We have access to a large number of veteran armored
+formations, and we should make best use of them. Launch these attacks now!
+","从法国和德国赶来的新援军已经抵达，
+我们终于可以阻止苏军在基辅西边的推进了。
+我们准备发动多次反攻，让基辅地区的红军承受巨大损失，
+并夺回若干先前丢掉的地盘。我们手上有大量的老兵装甲部队，
+应该充分利用。立刻发起反攻！
+","从法国和德国赶来的新援军已经抵达，
+我们终于可以阻止苏军在基辅西边的推进了。
+我们准备发动多次反攻，使基辅地区的红军遭受损失，
+并夺回若干先前丢掉的地盘。我们手上有大量的老兵装甲部队，
+应该充分利用。立刻发起反攻！
+",inflict losses 未量化损失程度，保留地点和反攻任务。
+8395,tooltips,id_super_tooltip_sheet_items_shift_naval_guns,"Battleships and other naval assets are protecting units
+on the beach from enemy attack.
+","战列舰和其他海军力量正在掩护海滩上的单位，
+使其免受敌军攻击。
+","战列舰和其他海军力量正掩护海滩上的单位，
+帮助它们抵御敌军攻击。
+",protecting 属于战斗修正说明，8397 仍有海滩攻防计算，避免让玩家以为免疫攻击。
+8730,tooltips,id_super_tooltip_card_persistent,"Persistent: card stays face down in deck after use, can be
+used again at next conference.
+","持续生效：卡牌使用后背面朝上留在牌组中，
+下次战役会议时可再次使用。
+","可复用：卡牌使用后背面朝上留在牌组中，
+下次战役会议时可再次使用。
+",Persistent 的卡牌使用后留在牌组，下次战役会议才可再用，同 8730–8732。标题避免暗示效果持续。
+8731,tooltips,id_super_tooltip_card_persistent_face_down_free,"This persistent card has been used, and will stay face
+down until next conference. Dropping it in the recoup
+bin empties its slot, but there is no recoup.
+","这张持续卡牌已使用，
+在下次战役会议前保持背面朝上。
+将其拖入回收栏可腾出槽位，但无法回收声望。
+","这张可复用卡牌已使用，
+在下次战役会议前保持背面朝上。
+将其拖入回收栏可腾出槽位，但无法回收声望。
+",同 432、8730，指卡牌下次会议可再用。保留背面朝上、腾出槽位和无声望返还的条件。
+8732,tooltips,id_super_tooltip_card_persistent_face_down,"This persistent card has been used, and will stay face
+down until next conference. Dropping it in the recoup
+bin empties its slot, but does not recoup prestige value.
+","这张持续卡牌已使用，
+在下次战役会议前保持背面朝上。
+将其拖入回收栏可腾出槽位，但无法回收声望。
+","这张可复用卡牌已使用，
+在下次战役会议前保持背面朝上。
+将其拖入回收栏可腾出槽位，但无法回收声望。
+",同 432、8730，指卡牌下次会议可再用。保留背面朝上、腾出槽位和无声望返还的条件。
+8773,tooltips,id_super_tooltip_hq_bar_bridge_repair,"Repair a damaged permanent bridge. The bridge becomes passable on the following
+enemy turn.
+","修复一座受损的永久桥梁。
+桥梁在接下来的敌方回合恢复通行。
+","修复一座受损的固定桥梁。
+桥梁在接下来的敌方回合恢复通行。
+",permanent bridge 与 8772 及 8594 的固定桥梁对应。保留敌方下一回合恢复通行的时点。
+8774,tooltips,id_super_tooltip_hq_bar_bridge_create,"Create a pontoon bridge. The bridge becomes passable on the following
+enemy turn. Pontoon bridges introduce some supply disruption, but are otherwise
+equal to permanent bridges.
+","架设一座浮桥，敌方下一回合起即可通行。
+浮桥会增加补给受阻的概率，
+其他方面与永久桥梁相同。
+","架设一座浮桥，敌方下一回合起即可通行。
+浮桥会增加补给受阻的概率，
+其他方面与固定桥梁相同。
+",permanent bridge 与 8772 及 8594 的固定桥梁对应。保留敌方下一回合恢复通行的时点。
+8907,tooltips,id_super_tooltip_milestone_west_according_to_plan_details,"Caen was historically a D-Day objective. But stiff German opposition
+meant that it would take more than two months for the Allies to fully secure the City.
+","卡昂原本是诺曼底登陆日的目标。但德军抵抗顽强，
+盟军花了两个多月才完全控制这座城市。
+","盟军原计划在诺曼底登陆当天就攻占卡昂。
+德军抵抗顽强，盟军花了六个多星期才控制全城。
+",原文将控制卡昂全城写成两个多月。按卡昂市解放纪念资料，从1944年6月6日登陆到7月19日控制全城相隔43天，改为六个多星期。
+9003,tooltips,id_super_tooltip_milestone_stalingrad_storming_the_heavens_details,"When Paulus was given command of 6th Army, Hitler stated that with this force he
+could ""storm the heavens"". Indeed 6th Army was the largest army the Germans
+fielded during the war. However during the advance towards the Volga even this
+force, which consisted mainly of infantry, was stretched beyond its limits. In
+the end Paulus' troops would be forced to a halt and pause before crossing the
+Don - let alone reaching the Volga.
+","保罗斯获任第6集团军司令时，
+希特勒说他凭这支部队可以“攻上天堂”。
+第6集团军确实是德军在战争中投入的最大集团军。
+然而，在向伏尔加河推进时，这支以步兵为主的部队
+也因战线过长而超出极限。最终，保罗斯的部队尚未渡过顿河
+就被迫停下来，更不用说抵达伏尔加河了。
+","保卢斯获任第6集团军司令时，
+希特勒说他凭这支部队可以“攻上天堂”。
+第6集团军确实是德军在战争中投入的最大集团军。
+然而，在向伏尔加河推进时，这支以步兵为主的部队
+也因战线过长而超出极限。最终，保卢斯的部队尚未渡过顿河
+就被迫停下来，更不用说抵达伏尔加河了。
+",Paulus 与 3356–3357 的人物键、7889 和 7901 的同一位第6集团军司令统一。
+9005,tooltips,id_super_tooltip_milestone_stalingrad_rattenkrieg_details,"For large parts of World War 2 the German Army reigned supreme when it came to
+operational level maneuver warfare. But once Paulus' 6th Army reached Stalingrad,
+the mostly sweeping moves of the summer were replaced by merciless close quarter
+combat: street to street, house to house, floor to floor and finally room to
+room. Daily advances were now measured in meters rather than kilometers and soon
+German soldiers would refer to the fighting in the city as ""rat warfare""... An
+apt description considering that the fighting in Stalingrad encompassed every
+part of the city - even the sewers.
+","二战的大部分时间里，
+德军在战役级机动战方面占据优势。
+但保罗斯的第6集团军抵达斯大林格勒后，
+夏季的大范围机动被无情的近距离战斗取代：
+逐街、逐屋、逐层，最后逐个房间争夺。
+每日推进距离由公里变成米，德军很快
+将城内战斗称为“老鼠战”……这一名称很贴切，
+战斗波及城市每个角落，甚至包括下水道。
+","二战的大部分时间里，
+德军在战役级机动战方面占据优势。
+但保卢斯的第6集团军抵达斯大林格勒后，
+夏季的大范围机动被无情的近距离战斗取代：
+逐街、逐屋、逐层，最后逐个房间争夺。
+每日推进距离由公里变成米，德军很快
+将城内战斗称为“老鼠战”……这一名称很贴切，
+战斗波及城市每个角落，甚至包括下水道。
+",Paulus 与 3356–3357 的人物键、7889 和 7901 的同一位第6集团军司令统一。
+9026,tooltips,id_super_tooltip_milestone_stalingrad_beaucoup_baku_buckaroo_BBQ,"Win Baku Coup scenario
+","在巴库政变关卡中获胜
+","在奇袭巴库关卡中获胜
+",Baku Coup 在 7916–7917 指伞兵奇袭并夺取油田，9027 也讨论占领巴库。关名与胜利条件一并修订。
+9065,tooltips,id_super_tooltip_milestone_fox_heia_safari_details,"A song that paid homage to the troops of von Lettow-Vorbeck's African campaign 
+in East Africa during World War I. It was quickly adopted by the troops of Rommel's 
+Afrikakorps as a marching tune. And its title ostensibly as a battlecry.
+","这首歌曲向一战期间冯·莱托－福尔贝克
+在东非作战的部队致敬。隆美尔的非洲军团很快
+将其作为进行曲，歌名显然也成了战斗口号。
+","这首歌曲向一战期间冯·莱托－福尔贝克
+在东非作战的部队致敬。隆美尔的德国非洲军
+很快把它用作进行曲，据说还用歌名作战斗口号。
+",Afrika Korps 和 Afrikakorps 均指 DAK，按 85、92 及术语表使用德国非洲军。ostensibly 带有保留，避免译为显然。
+9079,tooltips,id_super_tooltip_milestone_fox_uno_duce_una_voce_details,"So promising seemed the victory at Gazala and subsequent lightning advance into 
+Egypt, that Mussolini himself flew to North Africa expecting an imminent conquest 
+of Egypt. He brought along a white horse that he could ride in the victory parade 
+in Cairo... The Axis never made it to Cairo. Mussolini would suffer an ignominious 
+fate at wars end: beaten to death and strung up by his feet by an angry crowd of 
+his own countrymen.
+","加扎拉的胜利和随后向埃及的闪电推进看似前景大好，
+墨索里尼亲自飞往北非，期待迅速征服埃及。
+他还带来一匹白马，准备骑着它参加开罗的胜利游行……
+轴心国始终没有抵达开罗。战争结束时，
+墨索里尼遭遇了不光彩的命运：
+愤怒的同胞将他殴打致死，并倒吊起来。
+","加扎拉的胜利和随后向埃及的闪电推进看似前景大好，
+墨索里尼亲自飞往北非，期待迅速征服埃及。
+他还带来一匹白马，准备骑着它参加开罗的胜利游行……
+然而，轴心国始终没能抵达开罗。
+墨索里尼的下场也不光彩。战争末期，
+他被意大利游击队枪决，遗体随后运往米兰，倒吊示众。
+",原文混淆死因与死后示众。按美国国家二战博物馆及意大利全国游击队员协会记载，墨索里尼被游击队枪决，遗体随后运至米兰倒吊。保留白马与开罗的反讽。
+9129,tooltips,id_super_tooltip_milestone_berlin_zacnete_s_vystehovanim_details,"The Slovak National Uprising began when a prearranged secret signal was transmitted to all army units. 
+It said “Začněte s vystěhováním!”, or “Begin the eviction!”. The following campaign was plagued by 
+setbacks and problems which ultimately doomed it to failure. But the uprising may have turned out 
+much differently, opening up the way for Soviet forces to cross the Carpathians early and perhaps 
+spell an early fall of Hungary.
+","斯洛伐克民族起义始于向所有部队发送预定的秘密信号：
+“Začněte s vystěhováním!”
+（开始驱逐！）。随后的战役屡遭挫折，问题重重，
+最终注定失败。但起义也可能有截然不同的结果：
+为苏军提前越过喀尔巴阡山开路，或许还会使匈牙利更早陷落。
+","斯洛伐克民族起义始于向所有部队发送预定的秘密信号：
+“Zacnete s vystehovanim!”
+即“开始疏散！”随后的战役屡遭挫折，问题重重，
+最终注定失败。但起义也可能有截然不同的结果：
+为苏军提前越过喀尔巴阡山开路，或许还会使匈牙利更早陷落。
+",简中字体不能绘制 č。暗号保留全词，用不带附标的拉丁转写，原拼见复查表。根据斯洛伐克国防部对该信号的英译，与同名里程碑 263 统一为开始疏散。
+9141,tooltips,id_super_tooltip_milestone_kursk_too_many_fires_details,"Once Operation Zitadelle fell apart, the well-equipped II SS Panzer Corps became a fire 
+brigade trying to stop new offensives flashing up all over the front. Complete loss of 
+even one of its divisions would have drastically sped up the ultimate failure of its 
+efforts.
+","“堡垒行动”失败后，
+装备精良的党卫军第2装甲军成了救火队，
+试图阻止前线各处出现的新攻势。即使该军
+只有一个师全军覆没，也会大大加快其努力的最终失败。
+","“堡垒行动”失败后，
+装备精良的党卫军第2装甲军成了救火队，
+力图遏制前线各处的新攻势。哪怕只有一个师全军覆没，
+该军的阻击行动也会早早宣告失败。
+",complete loss of even one of its divisions 为假设，说明损失一整个师会使阻击行动更早失败。
+9151,tooltips,id_super_tooltip_milestone_kursk_pasta_manganese_details,"A vital industrial centre in its own right, Krivoy Rog also stood on the railway feeding the 
+Nikopol salient valuable for its manganese, used in making armour. Knowing the significance 
+of the city, the Germans threw all they could into counterattacks against Konev’s 1st 
+Ukrainian Front, and Krivoy Rog would only be liberated in 1944.
+","克里沃罗格本身是重要工业中心，还位于通往尼科波尔突出部的补给铁路上，
+后者出产制造装甲所需的宝贵锰矿。德军了解该城的重要性，
+投入一切可用兵力反击科涅夫的乌克兰第1方面军。
+克里沃罗格直到 1944 年才获解放。
+","克里沃罗格本身是重要工业中心，还位于通往尼科波尔突出部的补给铁路上，
+后者出产制造装甲所需的宝贵锰矿。德军了解该城的重要性，
+投入一切可用兵力反击科涅夫的乌克兰第2方面军。
+克里沃罗格直到 1944 年才获解放。
+",原文误写第1方面军。按美军战史《从斯大林格勒到柏林》第181–182页及同关7855，1943年10月科涅夫在克里沃罗格方向指挥乌克兰第2方面军，保留城市解放年份。
+9153,tooltips,id_super_tooltip_milestone_kursk_no_cats_in_our_neighborhood_details,"After some difficulty breaking out of the Lyutezh and Bukrin Bend bridgeheads on the Dnieper, 
+the rapid and relatively unopposed liberation of Kiev and the speedy collapse of the vaunted 
+Panther Line marked the end of a tough, but ultimately massively successful 1943 campaign. These 
+events also opened a new promising chapter of the Red Army becoming a force no one had believed it 
+could ever be.
+","红军从第聂伯河柳捷日和布克林弯曲部桥头堡突围时遇
+到一些困难，但随后迅速且相对顺利地解放基辅，
+德军引以为傲的黑豹防线也迅速崩溃。
+这标志着艰难但最终大获成功的 1943 年战役结束，
+也为红军开启了一个崭新篇章，成长为昔日无人料想的强大力量。
+","红军从第聂伯河柳季日和布克林弯曲部桥头堡突围时遇
+到一些困难，但随后迅速且相对顺利地解放基辅，
+德军引以为傲的黑豹防线也迅速崩溃。
+这标志着艰难但最终大获成功的 1943 年战役结束，
+也为红军开启了一个崭新篇章，成长为昔日无人料想的强大力量。
+",Lyutezh 桥头堡与目标 6033、简报 7852 和 9166 同地，沿用地图目标译名。
+9247,tooltips,id_footer_use_card_face_down,"Tip: while face down, card can't be used or moved to recoup bin.
+","提示：卡牌背面朝上时，不能使用，也不能移入回收栏。
+","提示：卡牌背面朝上时暂时无法使用。拖入回收栏将弃掉此牌，不返还声望。
+",Build 25892462 的行动阶段允许回收已翻面的卡牌。按拖放与结算逻辑及 8731、8732，已使用的牌暂不可再用，拖入回收栏会弃牌腾槽，不返还声望。
+9256,tooltips,id_footer_unit_sheet_hold,"Tip: for combat sheet, hold {} while hovering over enemy unit.
+","提示：将鼠标悬停在敌方单位上时按住 {}，查看作战页。
+","提示：鼠标悬停在敌方单位上时，按住 {} 固定作战页。
+",9612、9623 的同操作明确按住键固定作战页，保留按键占位符。
+9265,tooltips,id_footer_hide_show_sidebar,"Tip: you can also press CTRL-1 to select scenarios on the map.
+","提示：也可按 Ctrl+1 选择地图上的关卡。
+","提示：按 Ctrl+1 切换侧栏，在地图上选关。
+",hide_show_sidebar 与 8688 说明遮挡时切换侧栏。避免让人以为快捷键直接选关。
+9329,tooltips,id_super_tooltip_entity_edit_menu_loss_max_step,"The player can't lose more than NUM specified steps.
+","指定类型的兵力点损失不得超过 NUM 个。
+","指定类型的兵力点损失须少于 NUM 个。
+",编辑器直接传入 NUM，Build 25892462 达到该数即判失败。对照 9894、9895、9897 的严格小于，保留 NUM 和各自计量单位。
+9330,tooltips,id_super_tooltip_entity_edit_menu_loss_max_spec,"The player can't lose more than NUM specified specialsts.
+","指定类型的配属分队损失不得超过 NUM 支。
+","指定类型的配属分队损失须少于 NUM 支。
+",编辑器直接传入 NUM，Build 25892462 达到该数即判失败。对照 9894、9895、9897 的严格小于，保留 NUM 和各自计量单位。
+9331,tooltips,id_super_tooltip_entity_edit_menu_destroy_max,"No more than NUM cities and bridges can be destroyed.
+","被摧毁的城市和桥梁合计不得超过 NUM 个。
+","被摧毁的城市和桥梁合计须少于 NUM 个。
+",编辑器直接传入 NUM，Build 25892462 达到该数即判失败。对照 9894、9895、9897 的严格小于，保留 NUM 和各自计量单位。
+9333,tooltips,id_super_tooltip_entity_edit_menu_prisoners,"Capture NUM prisoners.
+","俘获 NUM 人。
+","战俘数须达 NUM。
+",俘获按失散官兵兵力点累计，达到目标即完成。对照 8204、9896，不把计数换算成人数。
+9336,tooltips,id_super_tooltip_entity_edit_menu_hq_upgrade,"Free upgrade for the capturing unit's HQ.
+","占领目标的单位所属的司令部可免费升级一次。
+","达成目标的单位所属司令部获得一次升级机会。
+",colmar_pocket 目标 5、6 分别为占领与俘获。HQUpgrade 授予升级机会，不保证所有可选升级均免费。
+9337,tooltips,id_super_tooltip_entity_edit_menu_specialist,"The specified specialist is awarded to the capturing unit's HQ.
+","占领目标的单位所属的司令部将获得指定配属分队。
+","达成目标的单位所属司令部将获得指定配属分队。
+",colmar_pocket 目标 4 为消灭单位。Specialist 按行动的司令部将奖励加入兵力池，不限定占领城市。
+9541,tutorial,id_t_tutorial_8_turn_1_main_10_1,The way should now be open for your remaining armored unit to bypass the enemy and break into their rear.,现在道路已经打通，你的其余装甲单位可以绕过敌人，攻入他们的大后方了。,道路已经打通，你剩下的那个装甲单位可以绕过敌人，直插敌后了。,remaining armored unit 是单数，绕到敌后只需余下的那一个装甲单位。
+9588,tutorial,id_t_tutorial_91_turn_1_main_12,"The 35. US ID is a powerful one: it's a veteran unit, with one artillery and one armor specialist. A true combined arms formation!",美军第35步兵师实力强大：这是老兵单位，配有火炮和装甲分队，是真正的合成兵种编制！,美军第35步兵师由老兵组成，配有火炮和装甲分队各一支，是实力强大的合成兵种部队！,one artillery and one armor specialist 各一支，保留老兵与合成兵种编制。
+9636,tutorial,id_t_tutorial_92_turn_1_main_4_2,The three additional counters show how many trucks will become available on each of the following 3 turns.,另外三个计数器分别显示接下来 3 个回合中，每回合有多少辆卡车恢复可用。,另外三个计数器分别显示随后 3 个回合各有多少辆卡车转为可用。,get_available_trucks 按延迟回合读取各自数量，move_available_trucks_queue 到时才并入可用总数。此处显示各回合转为可用的数量。
+9826,ui,id_equipment_armor,{} armor ({}),{}装甲兵（{}）,{}装甲装备（{}）,equipment 的 armor 类别按 9267 装甲装备，区别于兵种和 9824 的装甲兵力点。保留参数和括注。
+9840,ui,id_equipment_type_armor,armor,装甲兵,装甲装备,equipment 的 armor 类别按 9267 装甲装备，区别于兵种和 9824 的装甲兵力点。保留参数和括注。
+9893,ui,id_sheet_unit_kill_turn,Destroy Unit Before Turn {},在第 {} 回合前消灭单位,最迟第 {} 回合消灭单位,Build 25892462 的 unit_kill 按 turns 原值显示，目标仍在时仅在当前回合大于期限才判失败。含指定回合，参见 9332 与 reports/recheck-152/runtime.md。
+9896,ui,id_sheet_prisoners,Take {} Prisoners (Current: {}),俘获 {} 人（当前：{}）,战俘数至少 {}（当前：{}）,与 8204、9333 对齐。累计战俘数达到目标即完成，原顺序为目标值、当前值。
+10024,ui,id_combat_sheet_no_hq_attacks_while_hq_is_disbanded,No HQ attacks while HQ disbanded,司令部解散时无法发动攻击,司令部解散，其攻击行动停用,No HQ attacks 限于司令部攻击行动，同 9491，避免读成禁止一切普通攻击。
+10031,ui,id_combat_sheet_no_attacks_across_impassable,No attacks across impassable,不可跨无法通行的地形攻击,不可跨无法通行的格边攻击,对照 8568。combat._gen_combat_conditions 110–114 和 pindown_set_info 1018–1019 检查两格之间的通行条件，不能误读为整格地形。
+10499,units,id_unit_name_brief_10_dot__Jg,10. Jg,第10猎兵师,第10猎兵营,1943 年11月戈梅利第2回合增援与第10猎兵营驻地、日期相合。该营12月解散，不套用 1945 年自行车旅。（专项表 10499，德2）
+10500,units,id_unit_name_brief_10_dot__Jg__lparenthesis_KG_rparenthesis_,10. Jg (KG),第10自行车猎兵战斗群,第10猎兵战斗群,只明示 Jg. 与 KG。柏林名册 835、838 均非 16281 的 770，缺乏直接改名链。保留战斗群，不补自行车。（专项表 10500，德2）
+10799,units,id_unit_name_brief_131_dot__DC__singlequote_Centauro_singlequote_,131. DC 'Centauro',第131“半人马座”装甲师,第131“半人马”装甲师,Centauro 同 10798、15062、15063，保留本键完整编制，不增缺编尾注。（专项表 10799，词典互证）
+10870,units,id_unit_name_brief_13_dot__DF__singlequote_Re_singlequote_,13. DF 'Re',第13“RE”步兵师,第13“国王”步兵师,Re 承袭 Brigata del Re 的称号。按王国陆军年鉴及第1、2步兵团沿革展开，不作首字母缩写。（专项表 10870，意8）
+10910,units,id_unit_name_brief_142_dot__Naval_Inf_dot__Bat_dot_,142. Naval Inf. Bat.,海军第142步兵营,第142海军步兵营,Naval Inf. 是海军步兵，番号修饰营。对照 13105 和共用兵种 3921。（专项表 10910，词典互证）
+11059,units,id_unit_name_brief_15_dot__Sch_tzen_minus_Brigade,15. Schützen-Brigade,第15步枪旅,第15步兵旅,与 16470 的第15旅同为 Schützen-Brigade。另参 10661、16471、16473。（专项表 11059，词典互证）
+11070,units,id_unit_name_brief_15th_Punjab,15th Punjab,第15旁遮普部队,第15旁遮普团,紧急救援A 中单位 497–499 并列，英印军第15旁遮普团有档案可查。对照 11661、13278，未写营号则不补。（专项表 11070，英6）
+11097,units,id_unit_name_brief_166_dot__GRR,166. GRR,第166近卫步枪团,近卫第166步兵团,166. GRR 在 taman 为苏军近卫步兵团，同 11098 的全写统一称号位置和 Rifle 译法。
+11122,units,id_unit_name_brief_168_dot__US_RCT,168. US RCT,美国第168团级作战队,美军第168团战斗队,RCT 与 11119、11548 为同一团级术语。US 保留，不套入 11548 的师。（专项表 11122，词典互证）
+11176,units,id_unit_name_brief_16_dot__Tunisien,16. Tunisien,第16突尼斯部队,第16突尼斯步兵团,16e RTT 对照同军制 13663。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 11176，法1）
+11237,units,id_unit_name_brief_17_dot__Senegalaise,17. Senegalaise,第17塞内加尔部队,塞内加尔第17散兵团,17e RTS 对照 12440 的 15e RTS。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 11237，法1）
+11258,units,id_unit_name_brief_183_dot__GRR,183. GRR,第183近卫步枪团,近卫第183步兵团,183. GRR 在 banat_crisis 为苏军。按 11090、11098 的 Guards Rifle Reg. 统一称号位置和兵种。
+11283,units,id_unit_name_brief_18A_rem_a,18A rem a,第18A残余部队a队,第18集团军残部（a）,埃里温架空线苏军，A 与同战役第18集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 a。（专项表 11283，词典互证）
+11284,units,id_unit_name_brief_18A_rem_b,18A rem b,第18A残余部队b队,第18集团军残部（b）,埃里温架空线苏军，A 与同战役第18集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 b。（专项表 11284，词典互证）
+11285,units,id_unit_name_brief_18A_rem_c,18A rem c,第18A残余部队c队,第18集团军残部（c）,埃里温架空线苏军，A 与同战役第18集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 c。（专项表 11285，词典互证）
+11286,units,id_unit_name_brief_18A_rem_d,18A rem d,第18A残余部队d队,第18集团军残部（d）,埃里温架空线苏军，A 与同战役第18集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 d。（专项表 11286，词典互证）
+11439,units,id_unit_name_brief_1_dot__Btl_dot__4e_Tunisiens,1. Btl. 4e RTT,第1营第4突尼斯步兵团,第4突尼斯步兵团第1营,同关 557（13663）明写 4e RTT，558 为该团第1营，保留团号与营号。（专项表 11439，词典互证）
+11441,units,id_unit_name_brief_1_dot__Btl_dot__Cheshire_Reg_dot_,1. Btl. Cheshire Reg.,第1营柴郡团,柴郡团第1营,Cheshire Reg. 是团名。Btl. 是第1营，隶属顺序对照 11443、12441。（专项表 11441，词典互证）
+11442,units,id_unit_name_brief_1_dot__Btl_dot__Dorsetshire_Reg_dot_,1. Btl. Dorsetshire Reg.,第1营多塞特郡团,多塞特郡团第1营,Dorsetshire Reg. 是团名。Btl. 是第1营，隶属顺序对照 11443、12441。（专项表 11442，词典互证）
+11444,units,id_unit_name_brief_1_dot__Btl_dot__Hampshire_Reg_dot_,1. Btl. Hampshire Reg.,第1营汉普郡团,汉普郡团第1营,Hampshire Reg. 沿用剧本时期团名。Btl. 是第1营，隶属顺序对照 11443、12441。（专项表 11444，词典互证）
+11453,units,id_unit_name_brief_1_dot__Cavalry,1. Cavalry,第1骑兵部队,匈牙利第1骑兵旅,1941 年匈牙利快速军的第1骑兵旅。对照 11556，不套用后期骑兵师。（专项表 11453，匈1）
+11457,units,id_unit_name_brief_1_dot__DC__singlequote_EdS_singlequote_,1. DC 'EdS',第1萨沃亚尤金尼奥骑兵师,第1“萨伏伊的欧根”快速师,1941 年对南战序第1快速师称号为 Eugenio di Savoia。骑兵蓝字 4114 不代替师名，13164 只写公爵。（专项表 11457，意2）
+11482,units,id_unit_name_brief_1_dot__FJg,1. FJg,第1伞兵猎兵师,第1空降猎兵师,FJg 对照 11484 的 FjD，消除伞兵猎兵两次释义。兵种 3727 仍显示德国伞兵。（专项表 11482，德3）
+11508,units,id_unit_name_brief_1_dot__GUR,1. GUR,第1近卫筑垒地域,近卫第1筑垒地域,GUR 与 Guards Fortified Reg. 对照 11507，国别和筑垒地域见既有德俄对读，统一苏军近卫称号在番号前。
+11530,units,id_unit_name_brief_1_dot__Guards_Fortified_Reg_dot_,1. Guards Fortified Reg.,第1近卫筑垒地域,近卫第1筑垒地域,GUR 与 Guards Fortified Reg. 对照 11507，国别和筑垒地域见既有德俄对读，统一苏军近卫称号在番号前。
+11537,units,id_unit_name_brief_1_dot__Guards_Tank_Bde,1. Guards Tank Bde,第1近卫坦克旅,近卫第1坦克旅,Guards Tank Bde 与带句点写法均属苏军，按 13944 近卫、番号、坦克旅排序。
+11538,units,id_unit_name_brief_1_dot__Guards_Tank_Bde_dot_,1. Guards Tank Bde.,第1近卫坦克旅,近卫第1坦克旅,Guards Tank Bde 与带句点写法均属苏军，按 13944 近卫、番号、坦克旅排序。
+11577,units,id_unit_name_brief_1_dot__MTN,1. MTN,匈牙利第1山地部队,匈牙利第1山地旅,喀尔巴阡集群 1941 年第1山地旅，对照 11544，区别后期师级 11545。（专项表 11577，匈1）
+11588,units,id_unit_name_brief_1_dot__PL_Mtn,1. PL Mtn,波兰第1山地部队,波兰第1山地旅,1939 年波兰山地旅战序与同包 11427 的 BG 相合。仅名册可查，不认定关卡部署。（专项表 11588，波2）
+11618,units,id_unit_name_brief_1_dot__Spahi_Mar_dot_,1. Spahi Mar.,第1摩洛哥斯帕希骑兵部队,第1摩洛哥斯帕希骑兵团,1er RSM 与 13642 的斯帕希团对照。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 11618，法1）
+11658,units,id_unit_name_brief_1_slash_10__Regina_RF,1/10ª Regina RF,“里贾纳”第10步兵团第1营,第10“王后”步兵团第1营,Regina 为步兵团称号。原作 1/10 与勒罗斯军邮第1营营部相符，10 是团号。（专项表 11658，意8）
+11677,units,id_unit_name_brief_1st_Punjab,1st Punjab,第1旁遮普部队,第1旁遮普团,紧急救援A 中单位 497–499 并列，英印军第1旁遮普团有档案可查。对照 11661、13278，未写营号则不补。（专项表 11677，英6）
+11678,units,id_unit_name_brief_1st_Tower_Hamlets,1st Tower Hamlets,第1陶尔哈姆雷茨部队,陶尔哈姆雷茨步枪团第1营,"1941 年北非英军第2装甲师支援群，澳军官史称 1st Battalion, Tower Hamlets Rifles，不把 1st 作团号。（专项表 11678，英5）"
+11737,units,id_unit_name_brief_20_dot__Estn_dot__SS,20. Estn. SS,党卫军第20“爱沙尼亚”掷弹兵师,党卫军第20爱沙尼亚武装掷弹兵师,1944 年秋起各关均在更名后，Estn. 同 11041 的地域修饰。蓝字 2988 共用，不加地区序号。（专项表 11737，德1）
+11775,units,id_unit_name_brief_211_V_dot_Gr_dot_,211 V.Gr.,第211人民掷弹兵师,第211国民掷弹兵师,康拉德行动 V.Gr. 与 11781、12232 对应同番号 VGrD，称谓与 3778 一致。实际蓝字仍取 3741。（专项表 11775，词典互证）
+11912,units,id_unit_name_brief_22_dot__Algerien,22. Algerien,第22阿尔及利亚部队,阿尔及利亚第22散兵团,22e RTA 对照 11670。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 11912，法1）
+11914,units,id_unit_name_brief_22_dot__DF__singlequote_C_dot_d_dot__Alpi_singlequote_,22. DF 'C.d. Alpi',第22“C.d Alpi”步兵师,第22“阿尔卑斯猎兵”步兵师,C.d. Alpi 全称 Cacciatori delle Alpi。DF 为步兵师，猎兵属称号。（专项表 11914，意1）
+11924,units,id_unit_name_brief_22_dot__ID_Luftlande,22. ID Luftlande,第22空降步兵师,第22机降步兵师,LL、LLD 的 Luftlande 与 4109、15734 同为机降，按剧本保留 ID 或师级，不误作伞降。（专项表 11924，德3）
+11927,units,id_unit_name_brief_22_dot__LLD,22. LLD,德国第22空降师,德国第22机降师,LL、LLD 的 Luftlande 与 4109、15734 同为机降，按剧本保留 ID 或师级，不误作伞降。（专项表 11927，德3）
+12071,units,id_unit_name_brief_24_dot__Mixte,24. Mixte,第24混合部队,第24殖民地混编团,24e RMC，区别 12070 的 Marocain，不能改写后者。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 12071，法1）
+12218,units,id_unit_name_brief_26_dot__RCT_comma__1_dot__US_ID,"26. RCT, 1. US ID",第26团战斗队，美国第1步兵师,美军第1步兵师第26团战斗队,两个番号分别属于第1步兵师和第26团战斗队。参照 11548 从师到团排列。（专项表 12218，美1）
+12233,units,id_unit_name_brief_271_dot__V_dot_Gr_dot_,271. V.Gr.,第271人民掷弹兵师,第271国民掷弹兵师,康拉德行动 V.Gr. 与 11781、12232 对应同番号 VGrD，称谓与 3778 一致。实际蓝字仍取 3741。（专项表 12233，词典互证）
+12348,units,id_unit_name_brief_28_dot__US_ID__lparenthesis_elms_rparenthesis_,28. US ID (elms),美国第28步兵师（部分）,美军第28步兵师（一部）,28. US ID (elms) 同 12347，圣维特与赶往默兹河的 101 号单位。尾注 elms 不分大小写，保留番号和一部。
+12397,units,id_unit_name_brief_29_dot__Algerien,29. Algerien,第29阿尔及利亚部队,阿尔及利亚第29散兵团,29e RTA 对照 11670。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 12397，法1）
+12440,units,id_unit_name_brief_2_dot__Btl_dot__15_dot__Seneg_dot_,2. Btl. 15e RTS,第2营塞内加尔第15散兵团,塞内加尔第15散兵团第2营,15e RTS 为塞内加尔散兵团，15 属团。Btl. 是第2营，隶属顺序对照 11443、12441。（专项表 12440，词典互证）
+12442,units,id_unit_name_brief_2_dot__Btl_dot__KO_Malta_Reg_dot_,2. Btl. KO Malta Reg.,第2营国王的马耳他团,国王直属马耳他团第2营,KO Malta 同 10470、13157，营号按剧本。Btl. 是第2营，隶属顺序对照 11443、12441。（专项表 12442，英2）
+12443,units,id_unit_name_brief_2_dot__Btl_dot__Lancashire_Fus_dot_,2. Btl. Lancashire Fus.,第2营兰开夏燧发枪团,兰开夏燧发枪团第2营,Lancashire Fus. 同 10617，不混入其第11营。Btl. 是第2营，隶属顺序对照 11443、12441。（专项表 12443，词典互证）
+12444,units,id_unit_name_brief_2_dot__Btl_dot__Queens_RWK,2. Btl. Queens RWK,第2营王后私人皇家西肯特团,王后直属皇家西肯特团第2营,Queens / Queen’s RWK 与 12579 的 Queen’s Own 指同一团称号，纪念威廉四世王后。仅写 RWKR 的 11663 不补。（专项表 12444，英3）
+12445,units,id_unit_name_brief_2_dot__Btl_dot__Royal_Irish_Fus_dot_,2. Btl. Royal Irish Fus.,第2营皇家爱尔兰燧发枪团,皇家爱尔兰燧发枪团第2营,Royal Irish Fus. 与 12578 的 RIF 一致。Btl. 是第2营，隶属顺序对照 11443、12441。（专项表 12445，词典互证）
+12455,units,id_unit_name_brief_2_dot__DC__singlequote_EFTdF_singlequote_,2. DC 'EFTdF',第2“EFTdF”快速师,第2“铁头埃马努埃莱·菲利贝托”快速师,1941 年对南战序第2快速师称号为 Emanuele Filiberto Testa di Ferro。骑兵蓝字 4114 不代替师名，13164 只写公爵。（专项表 12455，意2）
+12478,units,id_unit_name_brief_2_dot__FJg,2. FJg,第2伞兵师,第2空降猎兵师,FJg / Fjg 与 12481 的 FjD 同一师名用法。按原文保留战斗群标记及番号，不改变单位类型。（专项表 12478，德3）
+12482,units,id_unit_name_brief_2_dot__Fjg__lparenthesis_KG_rparenthesis_,2. Fjg (KG),第2伞兵师（战斗群）,第2空降猎兵师（战斗群）,FJg / Fjg 与 12481 的 FjD 同一师名用法。按原文保留战斗群标记及番号，不改变单位类型。（专项表 12482，德3）
+12531,units,id_unit_name_brief_2_dot__PL_Mtn,2. PL Mtn,波兰第2山地部队,波兰第2山地旅,1939 年波兰山地旅战序与同包 12434 的 BG 相合。仅名册可查，不认定关卡部署。（专项表 12531，波2）
+12576,units,id_unit_name_brief_2_slash_3rd_Btl_dot__25_dot__EAB,2/3rd Btl. 25. EAB,第2/3营（第25东非旅）,第25东非旅第2/3营,25. EAB 是所属旅。按原文保留斜线营号，不拆作两个营。对照 11440。（专项表 12576，词典互证）
+12577,units,id_unit_name_brief_2_slash_4th_Btl_dot__25_dot__EAB,2/4th Btl. 25. EAB,第2/4营（第25东非旅）,第25东非旅第2/4营,25. EAB 是所属旅。按原文保留斜线营号，不拆作两个营。对照 11440。（专项表 12577，词典互证）
+12579,units,id_unit_name_brief_2_slash_RWKR__doublequote_Queen_singlequote_s_own_doublequote_,"2/RWKR ""Queen's own""",女王直属皇家西肯特团第2营,王后直属皇家西肯特团第2营,Queens / Queen’s RWK 与 12579 的 Queen’s Own 指同一团称号，纪念威廉四世王后。仅写 RWKR 的 11663 不补。（专项表 12579，英3）
+12594,units,id_unit_name_brief_2nd_Chesire,2nd Chesire,第2柴郡部队,柴郡团第2营,Chesire 为 Cheshire 异拼。第2营在战时赴中东，和 11441 区分营号，保留西塞罗假想部署。（专项表 12594，英5）
+12597,units,id_unit_name_brief_2nd_Punjab,2nd Punjab,第2旁遮普部队,第2旁遮普团,紧急救援A 中单位 497–499 并列，英印军第2旁遮普团有档案可查。对照 11661、13278，未写营号则不补。（专项表 12597，英6）
+12623,units,id_unit_name_brief_30__DF__doublequote_Sabauda_doublequote_,"30ª DF ""Sabauda""",第30“塞巴达”步兵师,第30“萨伏伊”步兵师,Sabauda 指萨伏伊王室，两个第30步兵师键同译，沿用 14107 的萨伏伊。（专项表 12623，意8）
+12624,units,id_unit_name_brief_30__DF__singlequote_Sabauda_singlequote_,30ª DF 'Sabauda',第30“塞巴达”步兵师,第30“萨伏伊”步兵师,Sabauda 指萨伏伊王室，两个第30步兵师键同译，沿用 14107 的萨伏伊。（专项表 12624，意8）
+12648,units,id_unit_name_brief_30_dot__Urals_Volunteer_Corps,30. Urals Vol. Corps,第30乌拉尔志愿军,第30乌拉尔志愿坦克军,苏军第30乌拉尔志愿坦克军，蓝字 3935。1943-10-26 改番号，基辅与改编前共键，依原文明写的30号。（专项表 12648，苏2）
+12649,units,id_unit_name_brief_30_dot__WGD_der_SS,30. WGD der SS,武装党卫军第30掷弹兵师,党卫军第30武装掷弹兵师,WGD der SS 中 Waffen 修饰掷弹兵师，联查 11065、12987、12988。共用键不加国别。（专项表 12649，德1）
+12746,units,id_unit_name_brief_32_dot__DF__singlequote_Marche_singlequote_,32. DF 'Marche',第32马尔什步兵师,第32“马尔凯”步兵师,师号与意军战序相符。以意大利马尔凯大区命名，不套用比利时地名 1844。（专项表 12746，意3）
+12762,units,id_unit_name_brief_32_dot__SS_minus_GrD,32. SS-GrD,党卫军第32掷弹兵师,党卫军第32志愿掷弹兵师,柏林关对应 1945 年第32志愿掷弹兵师，与 12761 的 Fwg 一致。两键均未写荣誉名。（专项表 12762，德1）
+12869,units,id_unit_name_brief_34_dot__MR_Bde_dot_,34. MR Bde.,第34摩托化步枪旅,第34摩托化步兵旅,MR Bde. 的两支苏军单位均用 sov_wmrd_dlc3。与 10990、11576、14126 的 MR Bde 统一译法。
+13074,units,id_unit_name_brief_38_dot__DF__singlequote_Puglie_singlequote_,38. DF 'Puglie',第38“普列”步兵师,第38“普利亚”步兵师,师号与意军战序相符。以意大利普利亚大区命名，不套用比利时地名 1844。（专项表 13074，意3）
+13157,units,id_unit_name_brief_3_dot__Btl_dot__KO_Malta_Reg_dot_,3. Btl. KO Malta Reg.,第3营国王的马耳他团,国王直属马耳他团第3营,KO Malta 同 10470、12442，营号按剧本。Btl. 是第3营，隶属顺序对照 11443、12441。（专项表 13157，英2）
+13165,units,id_unit_name_brief_3_dot__DC__singlequote_PADA_singlequote_,3. DC 'PADA',第3“PADA”快速师,第3“奥斯塔公爵阿梅迪奥亲王”快速师,1941 年对南战序第3快速师称号为 Principe Amedeo Duca d’Aosta。骑兵蓝字 4114 不代替师名，13164 只写公爵。（专项表 13165，意2）
+13214,units,id_unit_name_brief_3_dot__Indian_Motor_Bde_dot_,3. Indian Motor Bde.,第3印度摩托化旅,印度第3摩托化旅,与 13213 同属英印军 ind_mot_dlc7，Motor 和 Mot. 同义，3 为旅番号。（专项表 13214，词典互证）
+13457,units,id_unit_name_brief_46A_rem_a,46A rem a,第46A残余部队a队,第46集团军残部（a）,埃里温架空线苏军，A 与同战役第46集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 a。（专项表 13457，词典互证）
+13458,units,id_unit_name_brief_46A_rem_b,46A rem b,第46A残余部队b队,第46集团军残部（b）,埃里温架空线苏军，A 与同战役第46集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 b。（专项表 13458，词典互证）
+13459,units,id_unit_name_brief_46A_rem_c,46A rem c,第46A残余部队c队,第46集团军残部（c）,埃里温架空线苏军，A 与同战役第46集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 c。（专项表 13459，词典互证）
+13460,units,id_unit_name_brief_46A_rem_d,46A rem d,第46A残余部队d队,第46集团军残部（d）,埃里温架空线苏军，A 与同战役第46集团军分组用法一致（11288–11290、13461–13465）。rem 对应德文 Reste，保留 d。（专项表 13460，词典互证）
+13556,units,id_unit_name_brief_4_dot__Btl_dot__Buffs_comma___lparenthesis_REK_Reg_dot__rparenthesis_,"4. Btl. Buffs, (REK Reg.)",第4营皇家东方肯特团,皇家东肯特团（Buffs）第4营,Buffs 随团名，REK Reg. 为皇家东肯特团。13654 未写称号，不能随此键补入。（专项表 13556，英1）
+13595,units,id_unit_name_brief_4_dot__Guards_Cav_dot__Corps,4. Guards Cav. Corps,近卫骑兵第4军,近卫第4骑兵军,4. Guards Cav. Corps 按 13581 的 4. GCC 统一近卫、番号与骑兵军的次序。
+13683,units,id_unit_name_brief_50_dot__Brg_dot___singlequote_Imperiale_singlequote_,50. Brg. 'Imperiale',第50“帝国”旅,第50“Imperiali”旅,1943 年突尼斯第50旅，称号指旅长 Giovanni Imperiali。按 16000 与美军战史校正异拼，不按帝国释义。（专项表 13683，意7）
+13857,units,id_unit_name_brief_57_dot__DF__singlequote_Lombardia_singlequote_,57. DF 'Lombardia',第57“伦巴蒂”步兵师,第57“伦巴第”步兵师,师号与意军战序相符。以意大利伦巴第大区命名，不套用比利时地名 1844。（专项表 13857，意3）
+13864,units,id_unit_name_brief_57_dot__MR_Bde_dot_,57. MR Bde.,第57摩托化步枪旅,第57摩托化步兵旅,MR Bde. 的两支苏军单位均用 sov_wmrd_dlc3。与 10990、11576、14126 的 MR Bde 统一译法。
+13928,units,id_unit_name_brief_5_dot__GMRB,5. GMRB,第5近卫摩托化步兵旅,近卫第5摩托化步兵旅,5. GMRB 在 wacht_am_donau 使用 sov_gwmech_dlc9，按苏军称号在前的体例，只移动近卫两字。
+14101,units,id_unit_name_brief_65__RFM__singlequote_Valtellina_singlequote_,65º RFM 'Trieste',第65“的里亚斯特”摩托化步兵团,第65“的里雅斯特”摩托化步兵团,英文 Trieste 与 16261、16262 各团专名相同，统一中文地名，保留团号与摩托化步兵建制。
+14115,units,id_unit_name_brief_66__RFM__singlequote_Valtellina_singlequote_,66º RFM 'Trieste',第66“的里亚斯特”摩托化步兵团,第66“的里雅斯特”摩托化步兵团,英文 Trieste 与 16261、16262 各团专名相同，统一中文地名，保留团号与摩托化步兵建制。
+14166,units,id_unit_name_brief_6__dot_Btl_dot__Queen_singlequote_s_RWK,6. Btl. Queen's RWK,第6营王后私人皇家西肯特团,王后直属皇家西肯特团第6营,Queens / Queen’s RWK 与 12579 的 Queen’s Own 指同一团称号，纪念威廉四世王后。仅写 RWKR 的 11663 不补。（专项表 14166，英3）
+14167,units,id_unit_name_brief_6_dot_GRC,6.GRC,第6近卫步兵军,近卫第6步兵军,6.GRC 与 14197 的 6. GRC 同义。按 10486 和术语表的苏军近卫步兵军格式。
+14216,units,id_unit_name_brief_6_dot__Guards_TB,6. Guards TB,第6近卫坦克旅,近卫第6坦克旅,6. Guards TB 为苏军 sov_gtank_dlc4，按 13944 近卫称号在前，保留第6旅。
+14227,units,id_unit_name_brief_6_dot__Leg_dot__Etrangere,6. Leg. Etrangere,法国外籍军团第6部队,第6外籍步兵团,6e REI 对照 14266。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 14227，法1）
+14263,units,id_unit_name_brief_6_minus_7_Chassuers_d_singlequote_Afrique,6-7 Chassuers d'Afrique,第6、7非洲猎骑兵部队,第6、7非洲猎骑兵团,6e、7e RCA 并列，保留两号。按黎凡特战序核名称，沿用剧本假想线，不代入历史解散或改编。（专项表 14263，法1）
+14330,units,id_unit_name_brief_72_dot__MTN,72. MTN,第72山地部队,第72山地步兵师,1941 年6月西南方面军第26集团军第8步兵军下辖第72山地步兵师。MTN 结合番号与时间判明。（专项表 14330，苏3）
+14420,units,id_unit_name_brief_7__CC_dot_NN_dot___singlequote_F_dot__Battisti_singlequote_,7ª CC.NN. 'F. Battisti',第7“F. 巴蒂斯蒂”黑衫军部队,第7“F. 巴蒂斯蒂”黑衫军团,东非名册与驻德西的第7黑衫军团相符。按生效拼写保留 F. 和 Battisti，不补人名全称。（专项表 14420，意4）
+14514,units,id_unit_name_brief_7e_DBIM,7e DBIM,第7山地半旅,第7山地步兵半旅,马赛同关 529、530 的 DBIM 为山地步兵半旅，类型 ff_mtn_dlc10。对照 13996，同样保留步兵。
+14572,units,id_unit_name_brief_83_dot__Naval_Bde_dot___lparenthesis_1_rparenthesis_,83. Naval Bde. (1),第83海军旅（1）,第83海军步兵旅（1）,刻赤登陆对应黑海舰队第83海军步兵旅，参照 14571、14574、14575 及 3921。保持分队序号。（专项表 14572，苏1）
+14573,units,id_unit_name_brief_83_dot__Naval_Bde_dot___lparenthesis_2_rparenthesis_,83. Naval Bde. (2),第83海军旅（2）,第83海军步兵旅（2）,刻赤登陆对应黑海舰队第83海军步兵旅，参照 14571、14574、14575 及 3921。保持分队序号。（专项表 14573，苏1）
+14647,units,id_unit_name_brief_8_dot__Btl_dot__KORR__lparenthesis_Lancaster_rparenthesis_,8. Btl. KORR (Lancaster),第8营国王私人皇家兰开斯特团,国王直属皇家兰开斯特团第8营,KORR 与 KO (Lancaster) 均指 King’s Own Royal Regiment (Lancaster)。保留本键团名地域和第8营，11662 无地域。（专项表 14647，英4）
+14648,units,id_unit_name_brief_8_dot__Btl_dot__KO__lparenthesis_Lancaster_rparenthesis_,8. Btl. KO (Lancaster),第8营国王的兰开斯特团,国王直属皇家兰开斯特团第8营,KORR 与 KO (Lancaster) 均指 King’s Own Royal Regiment (Lancaster)。保留本键团名地域和第8营，11662 无地域。（专项表 14648，英4）
+14672,units,id_unit_name_brief_8_dot__Guards_TB,8. Guards TB,第8近卫坦克旅,近卫第8坦克旅,8. Guards TB 为苏军 sov_gtank_dlc4，按 13944 近卫称号在前，保留第8旅。
+14700,units,id_unit_name_brief_8_dot__SpahiAlg_dot_,8. SpahiAlg.,第8斯帕希阿尔及利亚团,第8阿尔及利亚斯帕希团,SpahiAlg. 的 Alg. 为地域，斯帕希为兵种。参照 13642，不用同关具体分队改掉团号。（专项表 14700，法1）
+14706,units,id_unit_name_brief_8_dot__T_bori_H__lparenthesis_Tle_rparenthesis_,8. Tábori H (Tle),匈牙利第8骑兵团（一部）,匈牙利第8野战补充步兵师（一部）,布达佩斯 1944-10-29，1179 与 1054 同为 hun_inf2_dlc9。按 14705 的 8. Tábori H 保留师名，Tle 为一部。参见复查总表所列匈方战史。
+14714,units,id_unit_name_brief_8th_Durham_Light,8th Durham Light,第8达拉谟轻步兵部队,达拉谟轻步兵团第8营,西塞罗简报 7624 明示第50师部署塞浦路斯。Durham Light 同 11443，第8营另有团旗档案。（专项表 14714，英5）
+14734,units,id_unit_name_brief_91_dot__ID__lparenthesis_LL_rparenthesis_,91. ID (LL),第91步兵师（空降）,第91步兵师（机降）,LL、LLD 的 Luftlande 与 4109、15734 同为机降，按剧本保留 ID 或师级，不误作伞降。（专项表 14734，德3）
+14823,units,id_unit_name_brief_9_dot__FJg,9. FJg,第9伞兵师,第9空降猎兵师,FJg / Fjg 与 14824 的 FjD 同一师名用法。按原文保留战斗群标记及番号，不改变单位类型。（专项表 14823，德3）
+14825,units,id_unit_name_brief_9_dot__Fjg,9. Fjg,第9伞兵师,第9空降猎兵师,FJg / Fjg 与 14824 的 FjD 同一师名用法。按原文保留战斗群标记及番号，不改变单位类型。（专项表 14825，德3）
+14919,units,id_unit_name_brief_Alarmeinh_dot__Rostow,Alarmeinh. Rostow,罗斯托夫警报部队,罗斯托夫应急部队,Alarmeinh. 同 14917、14918、14920，表示临时应急编组，非防空警报。（专项表 14919，词典互证）
+14948,units,id_unit_name_brief_Banda_I,Banda I,第1班达部队,第1非正规队,意属东非 Banda 是当地非正规编组。保留罗马数字所指的队号，不视为人名。（专项表 14948，意9）
+14949,units,id_unit_name_brief_Banda_II,Banda II,第2班达部队,第2非正规队,意属东非 Banda 是当地非正规编组。保留罗马数字所指的队号，不视为人名。（专项表 14949，意9）
+14950,units,id_unit_name_brief_Banda_III,Banda III,第3班达部队,第3非正规队,意属东非 Banda 是当地非正规编组。保留罗马数字所指的队号，不视为人名。（专项表 14950，意9）
+14966,units,id_unit_name_brief_Bersaglieri_Reg_dot__7,Bersaglieri Reg. 7,第7贝尔萨列里团,第7轻步兵团,Bersaglieri 是意大利轻步兵兵种，与 14421、3106、3376、3862 一致，保留团号。（专项表 14966，意6）
+14967,units,id_unit_name_brief_Bersaglieri_Reg_dot__9,Bersaglieri Reg. 9,第9贝尔萨列里团,第9轻步兵团,Bersaglieri 是意大利轻步兵兵种，与 14802、3106、3376、3862 一致，保留团号。（专项表 14967，意6）
+15036,units,id_unit_name_brief_CAA_minus_Sahariane,CAA-Sahariane,撒哈拉车辆部队,撒哈拉汽车航空连队,CAA 为 Compagnie auto-avio-sahariane。保留汽车与航空两义，不能由称谓推断剧本实际装备。（专项表 15036，意9）
+15190,units,id_unit_name_brief_Divizia_1_Gard_,Divizia 1 Gardă,罗马尼亚第1护卫师,罗马尼亚第1近卫师,Gardă / Garda 与 15091、15249、15250 为同一近卫称谓。保留第1师番号，不改为分队标记。（专项表 15190，词典互证）
+15191,units,id_unit_name_brief_Divizia_1_Garda,Divizia 1 Garda,罗马尼亚第1护卫师,罗马尼亚第1近卫师,Gardă / Garda 与 15091、15249、15250 为同一近卫称谓。保留第1师番号，不改为分队标记。（专项表 15191，词典互证）
+15192,units,id_unit_name_brief_Divizia_1_Graniceri,Divizia 1 Graniceri,罗马尼亚第1边境护卫师,罗马尼亚第1边防师,Graniceri 与 15251、15252 同为边防，1 在本键为师号。（专项表 15192，词典互证）
+15253,units,id_unit_name_brief_Divizia_T_dot__Vladimirescu,Divizia T. Vladimirescu,“都铎·弗拉基米雷斯库”师,“图多尔·弗拉迪米雷斯库”师,T. Vladimirescu 与 15092 作同一人名，均用 rom_s_inf_dlc9。两处部队 ID 分列。（专项表 15253，罗1）
+15289,units,id_unit_name_brief_Eastern_Mobile_Group,Eastern Mobile Group,东部机动集群,东部机动群,Eastern Mobile Group 是单数，与 16649 Western Mobile Group 对应。保留方位，和 15290 复数区分。
+15290,units,id_unit_name_brief_Eastern_Mobile_Groups,Eastern Mobile Groups,东部机动集群,东部各机动群,Eastern Mobile Groups 明示复数，按 16650 的 Western Mobile Groups，保留方位，和 15289 区分。
+15406,units,id_unit_name_brief_Fjg_minus_Reg_dot__10,Fjg-Reg. 10,第10伞兵团,第10空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15406，德3）
+15407,units,id_unit_name_brief_Fjg_minus_Reg_dot__11,Fjg-Reg. 11,第11伞兵团,第11空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15407，德3）
+15408,units,id_unit_name_brief_Fjg_minus_Reg_dot__12,Fjg-Reg. 12,第12伞兵团,第12空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15408，德3）
+15409,units,id_unit_name_brief_Fjg_minus_Reg_dot__13,Fjg-Reg. 13,第13伞兵团,第13空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15409，德3）
+15410,units,id_unit_name_brief_Fjg_minus_Reg_dot__14,Fjg-Reg. 14,第14伞兵团,第14空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15410，德3）
+15411,units,id_unit_name_brief_Fjg_minus_Reg_dot__15,Fjg-Reg. 15,第15伞兵团,第15空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15411，德3）
+15412,units,id_unit_name_brief_Fjg_minus_Reg_dot__19,Fjg-Reg. 19,第19伞兵团,第19空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15412，德3）
+15413,units,id_unit_name_brief_Fjg_minus_Reg_dot__20,Fjg-Reg. 20,第20伞兵团,第20空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15413，德3）
+15414,units,id_unit_name_brief_Fjg_minus_Reg_dot__21,Fjg-Reg. 21,第21伞兵团,第21空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15414，德3）
+15415,units,id_unit_name_brief_Fjg_minus_Reg_dot__5,Fjg-Reg. 5,第5伞兵团,第5空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15415，德3）
+15416,units,id_unit_name_brief_Fjg_minus_Reg_dot__8,Fjg-Reg. 8,第8伞兵团,第8空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15416，德3）
+15417,units,id_unit_name_brief_Fjg_minus_Reg_dot__9,Fjg-Reg. 9,第9伞兵团,第9空降猎兵团,Fjg-Reg. 与 15366 的 Fallschirmjäger Rgt. 同义。对照 15400 的 Fj-Reg.，保留团级和番号。（专项表 15417，德3）
+15478,units,id_unit_name_brief_Gr_dot__Abraham,Gr. Abraham,亚伯拉罕战斗群,亚伯拉罕集群,Gr. Abraham 仅明示集群，与 15512–15597 同构。区别 15825 的 KG Abraham。（专项表 15478，德5）
+15479,units,id_unit_name_brief_Gr_dot__Allmendinger,Gr. Allmendinger,阿尔门丁格尔战斗群,阿尔门丁格尔集群,Gr. Allmendinger 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15479，德5）
+15480,units,id_unit_name_brief_Gr_dot__Ameiser,Gr. Ameiser,阿梅瑟战斗群,阿梅瑟集群,Gr. Ameiser 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15480，德5）
+15481,units,id_unit_name_brief_Gr_dot__Auleb,Gr. Auleb,奥勒布战斗群,奥勒布集群,Gr. Auleb 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15481，德5）
+15482,units,id_unit_name_brief_Gr_dot__Ax,Gr. Ax,艾克斯战斗群,艾克斯集群,Gr. Ax 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15482，德5）
+15483,units,id_unit_name_brief_Gr_dot__B_hme,Gr. Böhme,伯赫梅战斗群,伯赫梅集群,Gr. Böhme 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15483，德5）
+15484,units,id_unit_name_brief_Gr_dot__B_ttcher,Gr. Böttcher,伯特歇尔战斗群,伯特歇尔集群,Gr. Böttcher 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15484，德5）
+15485,units,id_unit_name_brief_Gr_dot__Babel,Gr. Babel,巴贝尔战斗群,巴贝尔集群,Gr. Babel 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15485，德5）
+15486,units,id_unit_name_brief_Gr_dot__Barwalde,Gr. Barwalde,巴瓦尔德战斗群,巴瓦尔德集群,Gr. Barwalde 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15486，德5）
+15487,units,id_unit_name_brief_Gr_dot__Becker,Gr. Becker,贝克尔战斗群,贝克尔集群,Gr. Becker 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15487，德5）
+15488,units,id_unit_name_brief_Gr_dot__Bergen,Gr. Bergen,卑尔根战斗群,卑尔根集群,Gr. Bergen 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15488，德5）
+15489,units,id_unit_name_brief_Gr_dot__Berger,Gr. Berger,伯格尔战斗群,伯格尔集群,Gr. Berger 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15489，德5）
+15490,units,id_unit_name_brief_Gr_dot__Berlin,Gr. Berlin,柏林战斗群,柏林集群,Gr. Berlin 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15490，德5）
+15491,units,id_unit_name_brief_Gr_dot__Bormann,Gr. Bormann,鲍曼战斗群,鲍曼集群,Gr. Bormann 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15491，德5）
+15492,units,id_unit_name_brief_Gr_dot__Braun,Gr. Braun,布劳恩战斗群,布劳恩集群,Gr. Braun 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15492，德5）
+15493,units,id_unit_name_brief_Gr_dot__Breit,Gr. Breit,布莱特战斗群,布莱特集群,Gr. Breit 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15493，德5）
+15495,units,id_unit_name_brief_Gr_dot__Dauner,Gr. Dauner,道纳尔战斗群,道纳尔集群,Gr. Dauner 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15495，德5）
+15496,units,id_unit_name_brief_Gr_dot__Decker,Gr. Decker,德克尔战斗群,德克尔集群,Gr. Decker 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15496，德5）
+15497,units,id_unit_name_brief_Gr_dot__Denecke,Gr. Denecke,德内克战斗群,德内克集群,Gr. Denecke 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15497，德5）
+15498,units,id_unit_name_brief_Gr_dot__Denicke,Gr. Denicke,丹尼克战斗群,丹尼克集群,Gr. Denicke 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15498，德5）
+15499,units,id_unit_name_brief_Gr_dot__Fischer,Gr. Fischer,菲舍尔战斗群,菲舍尔集群,Gr. Fischer 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15499，德5）
+15500,units,id_unit_name_brief_Gr_dot__Fl_rke,Gr. Flörke,弗洛尔克战斗群,弗洛尔克集群,Gr. Flörke 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15500，德5）
+15501,units,id_unit_name_brief_Gr_dot__Friedrich,Gr. Friedrich,弗雷德里希战斗群,弗雷德里希集群,Gr. Friedrich 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15501，德5）
+15502,units,id_unit_name_brief_Gr_dot__G_mbe,Gr. Gümbe,古姆贝战斗群,古姆贝集群,Gr. Gümbe 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15502，德5）
+15503,units,id_unit_name_brief_Gr_dot__Gaudecker,Gr. Gaudecker,高德克战斗群,高德克集群,Gr. Gaudecker 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15503，德5）
+15504,units,id_unit_name_brief_Gr_dot__Gerecke,Gr. Gerecke,格勒克战斗群,格勒克集群,Gr. Gerecke 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15504，德5）
+15505,units,id_unit_name_brief_Gr_dot__Gonell,Gr. Gonell,戈内尔战斗群,戈内尔集群,Gr. Gonell 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15505，德5）
+15506,units,id_unit_name_brief_Gr_dot__Grolig,Gr. Grolig,格罗利格战斗群,格罗利格集群,Gr. Grolig 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15506，德5）
+15507,units,id_unit_name_brief_Gr_dot__Gumbe,Gr. Gumbe,古姆贝战斗群,古姆贝集群,Gr. Gumbe 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15507，德5）
+15508,units,id_unit_name_brief_Gr_dot__Hannibal,Gr. Hannibal,汉尼拔战斗群,汉尼拔集群,Gr. Hannibal 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15508，德5）
+15509,units,id_unit_name_brief_Gr_dot__Harteneck,Gr. Harteneck,哈特内克战斗群,哈特内克集群,Gr. Harteneck 仅明示集群，与 15512–15597 同构。保留专名，不扩大为 KG。（专项表 15509，德5）
+15510,units,id_unit_name_brief_Gr_dot__Kessel,Gr. Kessel,凯瑟尔战斗群,凯瑟尔集群,Gr. Kessel 仅明示集群，与 15512–15597 同构。区别 15846、15847 的 KG Kessel。（专项表 15510，德5）
+15511,units,id_unit_name_brief_Gr_dot__Kil,Gr. Kil,基尔战斗群,基尔集群,荷军名册 437，Groep Kil 与 15567 Groep Spui 同为集群。（专项表 15511，荷1）
+15525,units,id_unit_name_brief_Gr_dot__Lenzer,Gr. Lenzer,伦茨集群,伦策尔集群,Lenzer 保留词尾音节，与另一战区的 15547 Renz 区分，不推断全名。（专项表 15525，词典互证）
+15630,units,id_unit_name_brief_Gruppo_Partheni,Gruppo Partheni,帕尔泰尼集群,帕赛尼集群,Partheni 与同关 14931 及地图 2096 同地。Gruppo 是集群，不改 14931 的待考 BA。（专项表 15630，词典互证）
+15679,units,id_unit_name_brief_Halfaya_Group,Halfaya Group,哈勒法亚集群,哈法雅集群,Halfaya 地名对照 5812、5813、9036、9037。保留原文集群或据点及编号，不补山口。（专项表 15679，词典互证）
+15714,units,id_unit_name_brief_III_dot__slash_FjR_1,III./FjR 1,第1伞兵团第3营,第1空降猎兵团第3营,FjR 1 与 15393 同为空降猎兵团，斜线前罗马数字为第3营。联查 11557、15800、15804。（专项表 15714，德3）
+15715,units,id_unit_name_brief_III_dot__slash_FjR_2,III./FjR 2,第2伞兵团第3营,第2空降猎兵团第3营,FjR 2 与 15394 同为空降猎兵团，斜线前罗马数字为第3营。联查 11557、15800、15804。（专项表 15715，德3）
+15716,units,id_unit_name_brief_III_dot__slash_FjR_3,III./FjR 3,第3伞兵团第3营,第3空降猎兵团第3营,FjR 3 与 15395 同为空降猎兵团，斜线前罗马数字为第3营。联查 11557、15800、15804。（专项表 15716，德3）
+15717,units,id_unit_name_brief_III_dot__slash_LLStR,III./LLStR,空降突击团第3营,机降突击团第3营,水星行动 LLStR 为 Luftlande-Sturm-Regiment，参照 15979、15980。罗马数字为营号。（专项表 15717，德3）
+15727,units,id_unit_name_brief_II_dot__slash_FjR2,II./FjR2,第2伞兵团第2营,第2空降猎兵团第2营,FjR 2 与 15394 同为空降猎兵团，斜线前罗马数字为第2营。联查 11557、15800、15804。（专项表 15727，德3）
+15728,units,id_unit_name_brief_II_dot__slash_FjR_1,II./FjR 1,第1伞兵团第2营,第1空降猎兵团第2营,FjR 1 与 15393 同为空降猎兵团，斜线前罗马数字为第2营。联查 11557、15800、15804。（专项表 15728，德3）
+15729,units,id_unit_name_brief_II_dot__slash_FjR_3,II./FjR 3,第3伞兵团第2营,第3空降猎兵团第2营,FjR 3 与 15395 同为空降猎兵团，斜线前罗马数字为第2营。联查 11557、15800、15804。（专项表 15729，德3）
+15730,units,id_unit_name_brief_II_dot__slash_LLStR,II./LLStR,空降突击团第2营,机降突击团第2营,水星行动 LLStR 为 Luftlande-Sturm-Regiment，参照 15979、15980。罗马数字为营号。（专项表 15730，德3）
+15791,units,id_unit_name_brief_IV_dot__slash_LLStR,IV./LLStR,空降突击团第4营,机降突击团第4营,水星行动 LLStR 为 Luftlande-Sturm-Regiment，参照 15979、15980。罗马数字为营号。（专项表 15791，德3）
+15799,units,id_unit_name_brief_I_dot__slash_FjR_1,I./FjR 1,第1伞兵团第1营,第1空降猎兵团第1营,FjR 1 与 15393 同为空降猎兵团，斜线前罗马数字为第1营。联查 11557、15800、15804。（专项表 15799，德3）
+15800,units,id_unit_name_brief_I_dot__slash_FjR_2,I./FjR 2,第2伞兵团第1营,第2空降猎兵团第1营,FjR 2 与 15394 同为空降猎兵团，斜线前罗马数字为第1营。联查 11557、15800、15804。（专项表 15800，德3）
+15801,units,id_unit_name_brief_I_dot__slash_FjR_3,I./FjR 3,第3伞兵团第1营,第3空降猎兵团第1营,FjR 3 与 15395 同为空降猎兵团，斜线前罗马数字为第1营。联查 11557、15800、15804。（专项表 15801，德3）
+15802,units,id_unit_name_brief_I_dot__slash_LLStR,I./LLStR,空降突击团第1营,机降突击团第1营,水星行动 LLStR 为 Luftlande-Sturm-Regiment，参照 15979、15980。罗马数字为营号。（专项表 15802，德3）
+15803,units,id_unit_name_brief_I_slash_42_Inf_Bat_dot_,I/42 Inf Bat.,第42团1营,第42步兵团第1营,刻赤登陆战 1941-12-26 的 I/42 Inf Bat. 明示步兵，按 15731 同团第2营保留团、营两级及编号。
+15804,units,id_unit_name_brief_I_slash_FJR_2,I/FJR 2,第2空降猎兵团1营,第2空降猎兵团第1营,FjR 2 与 15394 同为空降猎兵团，斜线前罗马数字为第1营。联查 11557、15800、15804。（专项表 15804，德3）
+15821,units,id_unit_name_brief_Jg_dot__10,Jg. 10,第10猎兵师,第10猎兵部队,柏林名册 834 与 835、837、838 同型，但未写师级。邻项 836 另属第28猎兵师，不能据模型定级。（专项表 15821，德2）
+15822,units,id_unit_name_brief_Jg_dot__10__lparenthesis_KG_rparenthesis_,Jg. 10 (KG),第10自行车猎兵战斗群,第10猎兵战斗群,只明示 Jg. 与 KG。柏林名册 835、838 均非 16281 的 770，缺乏直接改名链。保留战斗群，不补自行车。（专项表 15822，德2）
+15847,units,id_unit_name_brief_KG_Kessel__lparenthesis_20_dot__PzD_rparenthesis_,KG Kessel (20. PzD),凯瑟尔战斗群（第20装甲师）,第20装甲师凯瑟尔战斗群,本键 KG Kessel 后明写第20装甲师，按师到群排列。15846 未标师号，不补。（专项表 15847，词典互证）
+15912,units,id_unit_name_brief_KG__singlequote_Regina_singlequote_,KG 'Regina',里贾纳战斗群,王后战斗群,意军名册 KG Regina 与 11658 的 Regina 称号同译。无团、师番号，不据此认定同一实体。（专项表 15912，意8）
+15968,units,id_unit_name_brief_Korps_Abt_dot__E,Korps Abt. E,E军级支队,E军级集群,1943 年11月 Korps-Abteilung E 与 15944 的 K. Abt. 同一称法。对照 15970，不按军番号处理。（专项表 15968，德4）
+15969,units,id_unit_name_brief_Korps_dot__Abt_dot__C,Korps. Abt. C,C军级支队,C军级集群,1943 年11月 Korps-Abteilung C 与 15942 的 K. Abt. 同一称法。对照 15970，不按军番号处理。（专项表 15969，德4）
+15997,units,id_unit_name_brief_L_Brig_dot__Speciale,L Brig. Speciale,第50特种旅,第50特别旅,突尼斯第50特别旅是混编旅。Speciale 不是特种作战兵种，原文没有 16000 的姓氏。（专项表 15997，意7）
+16000,units,id_unit_name_brief_L_dot__Brigata__singlequote_Imperiali_singlequote_,L. Brigata 'Imperiali',第50“帝国”旅,第50“Imperiali”旅,1943 年突尼斯第50旅，称号指旅长 Giovanni Imperiali。按 16000 与美军战史校正异拼，不按帝国释义。（专项表 16000，意7）
+16060,units,id_unit_name_brief_OW_Chojnice,OW Chojnice,乔尼丝OW部队,乔尼丝支队,OW 为 Oddział Wydzielony，1939 年乔尼丝防御部队。地名与 1164、5602 一致。（专项表 16060，波1）
+16061,units,id_unit_name_brief_OW_Ko_cierzyna,OW Kościerzyna,科希切日纳OW部队,科希切日纳支队,OW 为 Oddział Wydzielony，校核波莫瑞集团军掩护编组，保留现有地名。（专项表 16061，波1）
+16087,units,id_unit_name_brief_Panzer_minus_Abt_dot__190,Panzer-Abt. 190,第190坦克营,第190装甲营,Panzer-Abt. 与 11335 的 PzAbt 为同年11月突尼斯同番号，保留营级，不推定车型。（专项表 16087，词典互证）
+16231,units,id_unit_name_brief_RB_8__lparenthesis_Ariete_rparenthesis_,RB 8 (Ariete),第8轻步兵团（阿里亚特）,“阿里亚特”装甲师第8轻步兵团,1941 年4月 Ariete 是第8轻步兵团的上级师（10807），不加原文未写的师号。（专项表 16231，意6）
+16232,units,id_unit_name_brief_RC_32__lparenthesis_Ariete_rparenthesis_,RC 32 (Ariete),第32坦克团（阿里亚特）,“阿里亚特”装甲师第32坦克团,1941 年4月 Ariete 是第32坦克团的上级师（10807），不加原文未写的师号。（专项表 16232，意6）
+16247,units,id_unit_name_brief_RGP_Bardia,RGP Bardia,巴尔迪亚集群,巴迪亚集群,Bardia 与 14952、地图 948、目标 5459 同地，保留 RGP 集群。（专项表 16247，词典互证）
+16252,units,id_unit_name_brief_RGP__singlequote_Bardia_singlequote_,RGP 'Bardia',巴尔迪亚集群,巴迪亚集群,Bardia 与 14952、地图 948、目标 5459 同地，保留 RGP 集群。（专项表 16252，词典互证）
+16281,units,id_unit_name_brief_Rdf_dot__Jg_dot__10,Rdf. Jg. 10,第10自行车猎兵部队,第10自行车猎兵旅,Rdf. Jg. 10 的兵种、东普鲁士和 1945 年1月同时与第10自行车猎兵旅相符。（专项表 16281，德2）
+16300,units,id_unit_name_brief_Reg_dot___singlequote_Barenthin_singlequote_,Reg. 'Barenthin',巴瑞信团,巴伦廷团,Barenthin 同姓，15397 与 16800 同指 tutorial_95 的 20 号单位，15330 亦用巴伦廷。16300 只译明示的团级。
+16523,units,id_unit_name_brief_St_tzpunkt_Halfaya_I,Stützpunkt Halfaya I,哈勒法亚第I据点,哈法雅第I据点,Halfaya 地名对照 5812、5813、9036、9037。保留原文集群或据点及编号，不补山口。（专项表 16523，词典互证）
+16524,units,id_unit_name_brief_St_tzpunkt_Halfaya_II,Stützpunkt Halfaya II,哈勒法亚第II据点,哈法雅第II据点,Halfaya 地名对照 5812、5813、9036、9037。保留原文集群或据点及编号，不补山口。（专项表 16524，词典互证）
+16525,units,id_unit_name_brief_St_tzpunkt_Sollum,Stützpunkt Sollum,塞卢姆据点,索鲁姆据点,Stützpunkt Sollum 与地图 2397、目标 6470 和 16504–16505 同地，保留据点含义。
+16535,units,id_unit_name_brief_Sturm_minus_Rgt_dot__Pz_dot__AOK_1,Sturm-Rgt. Pz. AOK 1,第1装甲集团军风暴团,第1装甲集团军突击团,Sturm-Rgt. 对照 16534、16536、16537，Pz. AOK 1 对照 4416，明确团属。（专项表 16535，词典互证）
+16642,units,id_unit_name_brief_WGB_der_SS__lparenthesis_ital_dot__Nr_dot__1_rparenthesis_,WGB der SS (ital. Nr. 1),党卫军第1意大利武装掷弹兵旅,党卫军“意大利第1”武装掷弹兵旅,ital. Nr. 1 与 12422、16421 的地区序号同类。WGB 明示旅，并非党卫军全军旅号。（专项表 16642，词典互证）
+16645,units,id_unit_name_brief_Waffen_minus_Geb_dot___singlequote_Kama_singlequote_,Waffen-Geb. 'Kama',“卡马”武装山地部队,党卫军第23“卡马”武装山地师,Kama 为 1944 年6月起第23武装山地师的专名，参照 16423、16436。假想路线保留其出场，不加国别序号。（专项表 16645，德1）
+16725,units,id_unit_name_brief__doublequote_23_Marzo_doublequote__CCNN,"""23 Marzo"" CCNN",“3月23日”黑衫师,“3月23日”黑衫集群,1942 年12月小土星行动的 3月23日 为 Raggruppamento，不是 1940 年罗盘行动的同名师。对照 11401、13547。（专项表 16725，意5）
+16726,units,id_unit_name_brief__doublequote_3_Gennaio_doublequote__CCNN,"""3 Gennaio"" CCNN",“1月3日”黑衫师,“1月3日”黑衫集群,1942 年12月小土星行动的 1月3日 为 Raggruppamento，不是 1940 年罗盘行动的同名师。对照 11401、13547。（专项表 16726，意5）
+16789,units,id_unit_name_full_2nd_US_Armored_Division__singlequote_Hell_on_Wheels_singlequote_,2nd US Armored Division 'Hell on Wheels',美国第2装甲师“轮胎上的地狱”,美国第2装甲师“地狱之轮”,Hell on Wheels 是整师绰号，采用已有中译，Wheels 不是轮胎。12561 只写 A 战斗群。（专项表 16789，美2）
+16800,units,id_unit_name_full_Fallschirmj_ger_minus_Regiment__singlequote_Barenthin_singlequote_,Fallschirmjäger-Regiment 'Barenthin',巴瑞信空降猎兵团,巴伦廷空降猎兵团,Barenthin 同姓，15397 与 16800 同指 tutorial_95 的 20 号单位，15330 亦用巴伦廷。16300 只译明示的团级。

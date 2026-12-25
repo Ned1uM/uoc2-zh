@@ -1,13 +1,14 @@
 """Read-only regression of scenario objective references and linked localization."""
 import argparse
-import csv
 import json
 from collections import defaultdict
 
 from prepare import P, W, read, sha
 from delta import parse, scan, yaml
-from build_candidate import archive_yaml
+from build_candidate import archive_yaml, digest
 from project_status import require
+from supplements import (SUPPLEMENT_SHA256, check_dictionary_keys, check_stock_keys,
+                         reviewed_supplements as load_supplements, supplement_fingerprint)
 
 
 TITLE_VARIANTS = {
@@ -20,40 +21,32 @@ TITLE_VARIANTS = {
 def run(version):
     folder = W / 'release' / version
     manifest = read(folder / 'manifest.json')
-    return check_data(archive_yaml(folder / manifest['archive']), version)
-
-
-SUPPLEMENT_TABLE = W / 'reports/recheck-152/supplements.csv'
-SUPPLEMENT_SHA256 = 'b538cbcb713794b18baed509e17b96e69e53fcd7a22d3916507d872d3e0d24ef'
+    archive = folder / manifest['archive']
+    require(manifest['version'] == version and sha(archive) == manifest['zip_sha256'], '版本或 ZIP 指纹不符')
+    data = archive_yaml(archive)
+    require(digest(data) == manifest['yaml_sha256'], '目标引用检查的 YAML 指纹不符')
+    fingerprint = supplement_fingerprint(version, manifest.get('supplements_sha256'), None)
+    additions = load_supplements(manifest['build'], fingerprint)
+    return check_data(data, version, additions=additions)
 
 
 def reviewed_supplements():
     """Only the separately reviewed, build-specific rows may extend a preview."""
-    require(read(W.parent / 'PROJECT_STATUS.json')['build'] == 25892462, '版本变化，须复查补缺范围')
-    require(sha(SUPPLEMENT_TABLE) == SUPPLEMENT_SHA256, '补缺清单已变，须重新核准')
-    with SUPPLEMENT_TABLE.open(encoding='utf-8-sig', newline='') as stream:
-        rows = list(csv.DictReader(stream))
-    values = {r['补缺键']: r['补入文本'] for r in rows}
-    require(len(values) == len(rows) and all(values.values()), '补缺键重复或缺少文本')
-    return values
+    return load_supplements(read(W.parent / 'PROJECT_STATUS.json')['build'], SUPPLEMENT_SHA256)
 
 
-def check_keys(candidate, source, *, reviewed=False):
-    extra = reviewed_supplements() if reviewed else {}
-    if extra:
-        official = {path[0] for lang in ('eng', 'chi') for path in source[lang]}
-        require(not official.intersection(extra), '原版已有补缺键，须重新核对')
-    require(set(candidate) == set(source['chi']) | {(k,) for k in extra}, '候选与核准的中文键集不同')
-    for key, text in extra.items():
-        value, _, tag = candidate[key,]
-        require(tag == 'tag:yaml.org,2002:str' and value == text, f'补缺类型或译文变化 {key}')
+def check_keys(candidate, source, *, reviewed=False, additions=None):
+    extra = reviewed_supplements() if reviewed else additions or {}
+    check_stock_keys(source, extra)
+    check_dictionary_keys(candidate, source['chi'], extra)
+    require(all(candidate[key][2] == item[-1] for key, item in source['chi'].items()), '候选键型变化')
 
 
-def check_data(data, version, *, reviewed=False):
+def check_data(data, version, *, reviewed=False, additions=None):
     """Count upstream gaps even when the review supplies the missing value."""
     candidate = parse(data, version)
     source = scan()
-    check_keys(candidate, source, reviewed=reviewed)
+    check_keys(candidate, source, reviewed=reviewed, additions=additions)
     english = source['eng']
     counts = defaultdict(lambda: dict(files=0, objectives=0, references=0, source_missing=0))
     source_missing = []

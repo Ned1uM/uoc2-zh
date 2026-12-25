@@ -94,6 +94,16 @@ def summary():
                 and (W / "reports" / cfg["evidence"]).is_file(), "候选状态漂移，请核对验收记录")
         print("已完成", ",".join(cfg["completed_groups"]), "范围", sum(map(len, groups.values())),
               "改译", rc["changed_since_stable"], "暂定", rc["deferred"])
+        if "supplements_sha256" in rc:
+            from supplements import reviewed_supplements
+            marker = rc["supplements_sha256"]
+            count = len(reviewed_supplements(cfg["build"], marker))
+            inherited = stable.get("supplements_sha256")
+            require(marker == (inherited or read(W / "reports" / cfg["scope"]).get("supplements_sha256"))
+                    and marker == read(W / "translation_status.json").get("supplements_sha256")
+                    and rc["dictionary_entries"] == rc["entries"] + count
+                    and rc["added_since_stable"] == (0 if inherited else count), "补缺状态漂移")
+            print("独立补缺", count, "本版新增", rc["added_since_stable"], "词典分支", rc["dictionary_entries"])
     print("暂停", "、".join(cfg["paused"]))
     print(cfg["next_action"])
 

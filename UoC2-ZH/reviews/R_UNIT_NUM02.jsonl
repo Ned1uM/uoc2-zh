@@ -536,8 +536,8 @@
 {"n": 13173, "note": "3. DIP：按 #. DIP 与 波兰第#步兵师 对照国籍、编制及部队编号 3，现译保留；fr_inf_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 12463, "note": "2. DIP：按 #. DIP 与 第#波兰步兵师 对照国籍、编制及部队编号 2，现译保留；fr_inf_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 13570, "note": "4. DIP：按 #. DIP 与 第#波兰步兵师 对照国籍、编制及部队编号 4，现译保留；fr_inf_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 12478, "note": "2. FJg：按 #. FJg 与 第#伞兵师 对照国籍、编制及部队编号 2，现译保留；ger_wfsjg_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 14823, "note": "9. FJg：按 #. FJg 与 第#伞兵师 对照国籍、编制及部队编号 9，现译保留；ger_wfsjg_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
+{"n": 12478, "text": "第2空降猎兵师", "note": "FJg / Fjg 与 12481 的 FjD 同一师名用法。按原文保留战斗群标记及番号，不改变单位类型。（专项表 12478，德3）"}
+{"n": 14823, "text": "第9空降猎兵师", "note": "FJg / Fjg 与 14824 的 FjD 同一师名用法。按原文保留战斗群标记及番号，不改变单位类型。（专项表 14823，德3）"}
 {"n": 10483, "note": "10. GrR 'Oberrhein'：按 #. GrR 'Oberrhein' 与 第#“上莱茵”掷弹兵团 对照国籍、编制及部队编号 10，现译保留；ger_res_dlc10；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 10942, "note": "14. GrR 'Oberrhein'：按 #. GrR 'Oberrhein' 与 第#“上莱茵”掷弹兵团 对照国籍、编制及部队编号 14，现译保留；ger_res_dlc10；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 12333, "note": "28. Jg (Ma)：按 #. Jg (Ma) 与 第#猎兵师（主力） 对照国籍、编制及部队编号 28，现译保留；ger_jag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
@@ -564,7 +564,7 @@
 {"n": 15600, "note": "v1.5.2 1942-12-23至1943-01-05，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15600。", "text": "第2“赫尔曼·戈林”掷弹兵团"}
 {"n": 15599, "note": "v1.5.2 1943-01-24，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15599。", "text": "第1“赫尔曼·戈林”掷弹兵团"}
 {"n": 15601, "note": "v1.5.2 1943-01-24，蓝字3727。德军 HG 军名与16094、16149联查，按各关明示的团、师及兵种翻译。见专项表 15601。", "text": "第2“赫尔曼·戈林”掷弹兵团"}
-{"n": 15821, "note": "Jg. 10：按 Jg. # 与 第#猎兵师 对照国籍、编制及部队编号 10，现译保留；ger_wjag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
+{"n": 15821, "text": "第10猎兵部队", "note": "柏林名册 834 与 835、837、838 同型，但未写师级。邻项 836 另属第28猎兵师，不能据模型定级。（专项表 15821，德2）"}
 {"n": 15823, "note": "Jg. 28：按 Jg. # 与 第#猎兵师 对照国籍、编制及部队编号 28，现译保留；ger_wjag_dlc9；dlc9/data/campaigns/berlin.usc/units.yml"}
 {"n": 16119, "note": "Pol. Rgt. 14：按 Pol. Rgt. # 与 第#警察团 对照国籍、编制及部队编号 14，现译保留；ger_pol_dlc5；dlc5/data/campaigns/don.usc/units.yml"}
 {"n": 16120, "note": "Pol. Rgt. 15：按 Pol. Rgt. # 与 第#警察团 对照国籍、编制及部队编号 15，现译保留；ger_pol_dlc5；dlc5/data/campaigns/don.usc/units.yml"}

@@ -2,12 +2,12 @@
 
 [接手](SOL_HANDOFF.md) · [复核规则](REVIEW_PLAN.md) · [进度](PROGRESS.md) · [版本与验收](../VERSION.md) · [安装](../README.md) · [排版基准](../ROADMAP.md#界面适配与实测) · [发布后复查](reports/recheck-152/README.md)
 
-[v1.5.3 军事专名复核](reports/recheck-152/README.md#v153-专项范围与拟译)为下一步计划。复查稿与正式包分开核对。配套版本和验收边界见[版本兼容表](../README.md#版本兼容表)与[两包发布清单](../RELEASE_CHECKLIST.md)。
+[v1.5.3 军事专名复核](reports/v1.5.3-military.md)已合入[基础候选](reports/v1.5.3-rc.1-acceptance.md)，稳定版仍为 v1.5.2。配套版本和验收边界见[版本兼容表](../README.md#版本兼容表)与[两包发布清单](../RELEASE_CHECKLIST.md)。
 
 ## 工作数据
 
 - `batches`、`reviews` 和 `review_queue` 保留初审、复核及交接证据。实时进度运行 `python -B -X utf8 tools/project_status.py`。按[集中合并规则](REVIEW_PLAN.md#集中合并)用 `merge.py --apply` 生成 translation_status.json、进度和[对照表](reports/comparison.csv)。常规复核按 20% 节点合并，全量完成后的授权旧项改译用 `--corrections`，复核计数不变。派生结果由对应脚本生成。report.py 生成[离线页](index.html)，其内容以最后导出时为准。
-- [汉化调用索引与复验](reports/localization-trace/)以 v1.5.2 为基线，另列待合入修订及补缺。按序号或键名定位资源、控件、动态参数与计分拼接。
+- [汉化调用索引与复验](reports/localization-trace/)以 v1.5.2 为基线，另列候选的 297 条修订及 10 条补缺。按序号或键名定位资源、控件、动态参数与计分拼接。
 - [术语表](GLOSSARY.md) · [文体](STYLE_GUIDE.md) · [风险线索与专名依据](ISSUES.md) · [待裁决](reports/questions.csv) · [早期记录](REVIEW_HISTORY.md)
 - [第一阶段调查](../UoC2-phase1/README.md)和[源指纹](../UoC2-phase1/inventory/files.json)只读。prepare.py 会重建任务及确认样本，仅用于隔离环境复现初始数据，日常禁止运行。
 
@@ -21,7 +21,7 @@
 | 术语或专名 | check_terms → [术语差异](reports/terms.csv)，未覆盖词组人工联查 |
 | 复数、标签、动态参数 | check_interface → [界面样例](reports/interface.json) |
 | 教程目标、按钮和说明 | check_tutorial → [教程引用](reports/tutorial.json) |
-| 发布后复查及[选择性补缺](REVIEW_PLAN.md#选择性补缺) | `check_revisions_152.py` 只在内存合成[修订](reports/recheck-152/changes.csv)与[补缺](reports/recheck-152/supplements.csv)，核验原版、复核稿和目标短名 |
+| 候选和[选择性补缺](REVIEW_PLAN.md#选择性补缺) | `check_release_153.py` 验证两版 ZIP 和受控新增，`check_revisions_152.py --historical` 重放旧稿，`check_unit_review_152.py` 核对 v1.5.2 |
 | 已构建版本的本体及 DLC 目标引用 | `check_scenario_refs.py <版本>`，默认只读，加 `--report` 才生成报告 |
 | 合并规则、键型、格式或发布 | preflight → [YAML 回读](reports/preflight.json)和[风险线索](reports/screening.csv)，只写验收报表 |
 

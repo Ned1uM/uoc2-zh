@@ -1,0 +1,23 @@
+{
+  "build": 25892462,
+  "entries": 16841,
+  "english": 16805,
+  "changed": 7132,
+  "deferred": 22,
+  "status_sha256": "d72858583427d3084881d4cac51cc380d4457db5fc13ffb741a1656f1798d12d",
+  "yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+  "source_version": "v1.5.2",
+  "source_zip_sha256": "10083ee7c801efbf455fd3fd1da929015cc058301f1e279254df233bf18358de",
+  "source_yaml_sha256": "78d3fb16abf996afb7d1dacb5b7d3e70dcd263709a3ac1ba59b7e35d8ae29979",
+  "changed_since_stable": 297,
+  "game_tested": false,
+  "supplements_sha256": "b538cbcb713794b18baed509e17b96e69e53fcd7a22d3916507d872d3e0d24ef",
+  "dictionary_entries": 16851,
+  "added_since_stable": 10,
+  "version": "v1.5.3-rc.1",
+  "channel": "candidate",
+  "archive": "UoC2_ZH_Proofread-v1.5.3-rc.1.zip",
+  "zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+  "deferred_sha256": "98abc8206aed444fac9702e26cd757f6f84bc1d51dfe2be11c73b819e5e1c347",
+  "delta_sha256": "836c2982ebc67dbdfe46626ce469acc9614a490b4031ba8714bbb972d4518634"
+}

@@ -19,8 +19,11 @@ def run(final_with_deferred=False, corrections=None):
   deferred=sum(n not in LEGACY and r['review']=='待裁决' for n,r in rows.items())
  fixes=sum(r['review'].startswith('待合并复核 ') for r in rows.values())-added
  cfg,_=load_project()
+ supplements_sha256=None
  if corrections:
   from review_cycle import check_corrections
+  from supplements import (check_dictionary_keys, check_stock_keys, reviewed_supplements,
+                           supplement_fingerprint)
   version,digest=corrections
   require(not final_with_deferred and re.fullmatch(r'v\d+\.\d+\.\d+-rc\.\d+',version),'旧项合并参数无效')
   file=W/'reports'/f'{version}-scope.json'
@@ -29,7 +32,19 @@ def run(final_with_deferred=False, corrections=None):
   source=W/'translation_status.json'
   stable=read(W/'release'/cfg['stable']/'manifest.json')
   require(scope['version']==version and sha(source)==stable['status_sha256'],'候选号或稳定版工作稿不符')
-  check_corrections(rows,merged,added,cfg,scope,{r['n']:r['text'] for r in read(source)['entries']})
+  status=read(source)
+  check_corrections(rows,merged,added,cfg,scope,{r['n']:r['text'] for r in status['entries']})
+  inherited=stable.get('supplements_sha256')
+  require(status.get('supplements_sha256')==inherited,'稳定版与工作稿的补缺指纹不符')
+  supplements_sha256=supplement_fingerprint(version,inherited,scope.get('supplements_sha256'))
+  if supplements_sha256 is not None:
+   from build_candidate import baseline
+   from delta import scan
+   additions=reviewed_supplements(cfg['build'],supplements_sha256)
+   original=scan()
+   check_stock_keys(original,additions)
+   _,stable_dictionary=baseline(cfg['stable'],cfg['build'])
+   check_dictionary_keys(stable_dictionary,original['chi'],reviewed_supplements(cfg['build'],inherited))
  else:
   gate(merged, merged+added, cfg['stage'], deferred, fixes)
  check(complete=True,quiet=True)
@@ -100,7 +115,10 @@ def run(final_with_deferred=False, corrections=None):
   if s['en'] is not None:
    require(all(s[k]==rows[n][k] for k in ('k','en','zh','text','state','review_note')),f'分片与预览不一致 {n}')
  stage.setdefault('存疑',0)  # 离线对照页也要能读取零待决的快照。
- write(W/'translation_status.json',dict(build='25892462',source_hash=sha(B/'inventory/files.json'),total=total,covered=len(seen),unread=total-len(seen),reviewed=len(rev)+50,states=stage,modules=bymodule,entries=list(src.values())))
+ status=dict(build='25892462',source_hash=sha(B/'inventory/files.json'),total=total,covered=len(seen),unread=total-len(seen),reviewed=len(rev)+50,states=stage,modules=bymodule,entries=list(src.values()))
+ if supplements_sha256 is not None:
+  status['supplements_sha256']=supplements_sha256
+ write(W/'translation_status.json',status)
  fields=['n','module','k','en','zh','text','state','review','batch','note','review_note','source','line','chi_line']
  heads=['序号','模块','键路径','英文原文','官方中文','精校候选','结论','复核','批次','依据','复核依据','英文来源','英文行','中文行']
  csvfile('comparison.csv',heads,([s[k] for k in fields] for s in src.values()))

@@ -72,7 +72,10 @@ def release_bytes():
 
 def release_strings():
     # 正式版归档是固定输入。无须安装、替换或撤回本机 Mod。
-    b = release_bytes()
+    return decode_strings(release_bytes())
+
+
+def decode_strings(b):
     result = {}
     for line in b.decode("utf-8-sig").splitlines():
         if line.endswith(":"):
@@ -112,7 +115,7 @@ def nominal_width(path):
         return total * size / units
     return width
 
-def experiment():
+def experiment(*, check_dictionary=None):
     require_build()
     selected = {}
     for module,digest in PIN.items():
@@ -200,6 +203,16 @@ def experiment():
     cls = NS(isascii=loc("isascii"),ESCAPES={})
     check("查词","两组等长全中文编辑器名字发生冲突",esc(cls,"甲乙丙","city")==esc(cls,"丁戊己","city"),True)
     check("查词","增加不同 ASCII 字母后区分",esc(cls,"甲乙丙A","city")!=esc(cls,"丁戊己B","city"),True)
+
+    if check_dictionary is not None:
+        # 独立调用方提供解包后的词典。用临时管理器检查单值键，保留既有 84 项重放输入。
+        def lookup(values, key, *args):
+            subject = NS(**vars(m))
+            subject._lang_strings = values
+            subject._strings = {"chi": values}
+            subject._default_lang_strings = {}
+            return get(subject, key, *args)
+        check_dictionary(lookup, lambda text: esc(cls, text, "city"))
 
     # 普通 CSS 窗口的路径选择。替身仅收集传给 CSS 的文件名，不执行排版。
     names = {"briefing.css","briefing_chi.css","options.css","options_chi.css","test.css"}
