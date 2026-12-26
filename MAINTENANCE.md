@@ -4,6 +4,7 @@
 
 ## 状态维护与复用
 
+- `enhancement` 保存当前正式组合，`enhancement_candidate` 单列 [D1 与 D2 候选组合](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md)。按[候选复现说明](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md#复现)检查十个成员、压缩归档、实际词典与整包撤回。不要用只识别四个文件的 D1 历史检查器验收合包。
 - [项目状态](PROJECT_STATUS.json)中的 `stable`、`candidate`、`scope` 和实测标记对应 v1.5.1 复现基线。[主线状态](https://github.com/Ned1uM/uoc2-zh/blob/main/PROJECT_STATUS.json)记录实际交付的基础包。历史构建过程见[原维护说明](https://github.com/Ned1uM/uoc2-zh/blob/5a6694178f09c8bde4a1e46b8b70709c0faa995b/MAINTENANCE.md)。
 - [增强正式清单](UoC2-ZH/release/enhanced-v1.0.0/manifest.json)记录精校 v1.5.3 的版本和指纹。基础清单仍指向来源候选。复验脚本先核对候选配对，再逐字节比对候选与正式 ZIP。按[当前配套复现](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md#复现)核验新目录、实际词典和归档证据。Alpha 7 的选档和标题并集留作[历史复现](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md#复现)。
 - [Alpha 6 清单](UoC2-ZH/release/d1-alpha6/manifest.json)记录打包时状态。[联装实机记录](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#alpha-6-离线验收与复测)对应 v1.5.2-rc.1，正式版沿用受测词典。保留归档的 ZIP、随包说明和清单。

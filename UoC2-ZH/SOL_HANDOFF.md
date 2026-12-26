@@ -17,6 +17,8 @@ python -B -X utf8 tools/project_status.py
 
 **排版与复测**　按[统一基准](../ROADMAP.md#界面适配与实测)开启“忽略系统 UI 缩放”。已在 150% 下完成[新根目录加载和《北风行动》的三项对照](reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收)。改部队名称须复验整名、兵种与条件配对。纯正文更新按[主线版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则)核对兼容范围。
 
+[增强候选 v1.1.0-rc.1](reports/dynamic-font-feasibility/rc11/README.md)与同一份精校 v1.5.3 配套。D1 与 D2 已通过整包离线验收，候选 ZIP 的实机对照仍待授权。保留 D1 正式版和原型各自的验收记录。
+
 方案 B 分工见[研究路线](../ROADMAP.md#方案-b-与推进顺序)。D1、D2、D3 逐项纳入同一增强包。D1 已随 v1.0.0 正式发布，后续专项及 [R1](../ROADMAP.md#r1-深层汉化可行性研究)分别按规划推进。全项目阶段以[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)为准，调用证据和复查工具在主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)维护。
 
 ## 技能调用

@@ -1,5 +1,10 @@
 # 修改记录
 
+## 界面增强 v1.1.0-rc.1 · 候选版 · 2026-12-26
+
+- 与精校 v1.5.3 配套。D1 正式版字体和面板补丁保持原样，加入 D2 Alpha 4 的四份字体与目标、计分两份补丁。共用 `UoC2-ZH-Enhanced` 目录，升级前先移出旧版。
+- [候选清单](release/enhanced-v1.1.0-rc.1/manifest.json)记录两包和全部成员的指纹。[实际 ZIP 离线验收](reports/dynamic-font-feasibility/rc11/README.md)已通过，实机验收尚未开始。
+
 ## 界面增强 v1.0.0 · 正式版 · 2026-12-26
 
 - [正式版清单](release/enhanced-v1.0.0/manifest.json)登记配套精校 v1.5.3。沿用完整的 v1.0.0-rc.1 ZIP，保留包内说明和许可。已装候选版无需重装。

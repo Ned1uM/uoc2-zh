@@ -1,0 +1,97 @@
+{
+  "version": "v1.1.0-rc.1",
+  "components": [
+    "D1",
+    "D2"
+  ],
+  "zip_bytes": 97571876,
+  "compression": "DEFLATE",
+  "files_sha256": {
+    "OFL.txt": "5fd1420c454b105caeb8a3773d2a636aca3101d12f3f04421930db81eb6867dd",
+    "README.txt": "204c02d150c3ffb08464bc666c11d1298f07e6252f97f204d7fafb91da401502",
+    "assets/fonts/UoC2D1Serif7-Bold.ttf": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+    "assets/fonts/UoC2D2Bonus4-Bold.ttf": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+    "assets/fonts/UoC2D2Info4-Regular.ttf": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+    "assets/fonts/UoC2D2Obj4-Bold.ttf": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+    "assets/fonts/UoC2D2Score4-Bold.ttf": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+    "config/ui/sheets/objective.patch.yml": "0087fb19d49d72aed2762f8ca792f894f7c42af2be42886ae8eb25ba9eebed55",
+    "config/ui/sheets/score.patch.yml": "8a2a93a307425f0ed467059c17c342a8bea23be01956986ac54bc968a3d2e628",
+    "config/ui/sheets/unit.patch.yml": "c011ca6a3ecdb480769722472d837f9044a218ce7fcdbc8dd53ec0fa4e275701"
+  },
+  "build": 25892462,
+  "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+  "candidate_zip_sha256": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
+  "a4_report_sha256": "eb76ef3ce05b50f6c495fb0956d4dca7bc6fbbe5ec4b3d44d575ed6acb47a7ea",
+  "wheel_sha256": "84f2d9610b216bd13d2b9a2a26f0e7d31791f4564a7d5a8bc3048919ec2b678a",
+  "members": 10,
+  "states": {
+    "base": {
+      "packages": [
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [],
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "controls_sha256": "fa00349e1d6a365483bbee406ba5a2cc81638442998836cf1ab0d6414dc93630",
+      "sheet_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "unchanged_styles": 31
+    },
+    "d1_d2": {
+      "packages": [
+        "UoC2-ZH-Enhanced",
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [
+        "config/ui/sheets/unit.patch.yml",
+        "config/ui/sheets/objective.patch.yml",
+        "config/ui/sheets/score.patch.yml"
+      ],
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "controls_sha256": "973bd37876c95612ace7b2441ace1e231752ef4d36ea85a0340ce9236a64d5f6",
+      "sheet_sha256": "7453d2ddc38fa2569e99e80edd67ee1ec55257ece9ca78b1607bfecaeebc425d",
+      "unchanged_styles": 22
+    },
+    "base_restored": {
+      "packages": [
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [],
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "controls_sha256": "fa00349e1d6a365483bbee406ba5a2cc81638442998836cf1ab0d6414dc93630",
+      "sheet_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "unchanged_styles": 31
+    }
+  },
+  "scales": {
+    "150": {
+      "titles": 5412,
+      "pairs": 10631,
+      "objective_headers": 269,
+      "score_headers": 269,
+      "objective_layouts": 45,
+      "score_layouts": 180,
+      "legend_highlights": 292
+    },
+    "100": {
+      "titles": 5412,
+      "pairs": 10631,
+      "objective_headers": 269,
+      "score_headers": 269,
+      "objective_layouts": 45,
+      "score_layouts": 180,
+      "legend_highlights": 292
+    },
+    "200": {
+      "titles": 5412,
+      "pairs": 10631,
+      "objective_headers": 269,
+      "score_headers": 269,
+      "objective_layouts": 45,
+      "score_layouts": 180,
+      "legend_highlights": 292
+    }
+  },
+  "styles_checked": 31,
+  "withdrawn": true,
+  "reinforcement_equal": true,
+  "live_game_tested": false
+}

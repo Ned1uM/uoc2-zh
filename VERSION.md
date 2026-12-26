@@ -15,6 +15,12 @@
 
 ## 当前配套
 
+**增强候选 v1.1.0-rc.1**　2026-12-26，与正式版共用精校 v1.5.3。沿用 D1 正式资源，加入 D2 Alpha 4 目标与计分排版。新 ZIP 已[离线验收](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md)，待实机对照。[候选 ZIP](UoC2-ZH/release/enhanced-v1.1.0-rc.1/UoC2-ZH-Enhanced-v1.1.0-rc.1.zip) · [清单](UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json) · [附注标签](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.1.0-rc.1)
+
+候选 ZIP SHA-256 为 `96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90`。
+
+### 正式组合
+
 界面增强 v1.0.0 使用 [enhanced-v1.0.0](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.0.0) 标签，配套基础精校 [v1.5.3](https://github.com/Ned1uM/uoc2-zh/tree/v1.5.3)。Build 25892462，简体中文。两个包分别编号、安装和撤回。增强正式版只收录 D1。2026-12-26 从 [v1.0.0-rc.1](UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json) 原样转正，包内说明保留候选标识，已装候选版无需重装。
 
 | 项目 | SHA-256 |

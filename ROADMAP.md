@@ -9,7 +9,7 @@
 | 增强版本规划 | 范围与交付条件 |
 |---|---|
 | v1.0.0 | 仅收录 D1，配套精校 v1.5.3。已通过[离线复验与《北风行动》三项实机对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)，从 v1.0.0-rc.1 原样转正 |
-| v1.1.0 | 在 D1 之上加入 D2 目标与计分面板 |
+| v1.1.0 | [v1.1.0-rc.1](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 已合并 D1 和 D2，实际 ZIP 离线验收通过。待 UI 150% 实机验证整体装入、增援操作与撤回 |
 | v1.2.0 | 在同包加入 D3 司令部及相关窗口 |
 | v1.3.0 | 配合基础包的正文排版，完善所需界面资源 |
 

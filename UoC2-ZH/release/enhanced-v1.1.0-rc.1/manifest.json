@@ -1,0 +1,56 @@
+{
+  "version": "v1.1.0-rc.1",
+  "channel": "candidate",
+  "tag": "enhanced-v1.1.0-rc.1",
+  "components": [
+    "D1",
+    "D2"
+  ],
+  "build": 25892462,
+  "language": "chi",
+  "package": "UoC2-ZH-Enhanced",
+  "archive": "UoC2-ZH-Enhanced-v1.1.0-rc.1.zip",
+  "zip_sha256": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
+  "zip_bytes": 97571876,
+  "files_sha256": {
+    "OFL.txt": "5fd1420c454b105caeb8a3773d2a636aca3101d12f3f04421930db81eb6867dd",
+    "README.txt": "204c02d150c3ffb08464bc666c11d1298f07e6252f97f204d7fafb91da401502",
+    "assets/fonts/UoC2D1Serif7-Bold.ttf": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+    "assets/fonts/UoC2D2Bonus4-Bold.ttf": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+    "assets/fonts/UoC2D2Info4-Regular.ttf": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+    "assets/fonts/UoC2D2Obj4-Bold.ttf": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+    "assets/fonts/UoC2D2Score4-Bold.ttf": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+    "config/ui/sheets/objective.patch.yml": "0087fb19d49d72aed2762f8ca792f894f7c42af2be42886ae8eb25ba9eebed55",
+    "config/ui/sheets/score.patch.yml": "8a2a93a307425f0ed467059c17c342a8bea23be01956986ac54bc968a3d2e628",
+    "config/ui/sheets/unit.patch.yml": "c011ca6a3ecdb480769722472d837f9044a218ce7fcdbc8dd53ec0fa4e275701"
+  },
+  "base_version": "v1.5.3",
+  "base_tag": "v1.5.3",
+  "base_archive": "UoC2_ZH_Proofread-v1.5.3.zip",
+  "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+  "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+  "sources": {
+    "D1": {
+      "version": "v1.0.0",
+      "tag": "enhanced-v1.0.0",
+      "zip_sha256": "7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19",
+      "manifest": "../enhanced-v1.0.0/manifest.json",
+      "manifest_sha256": "d543986d8aee5b564755bb8a2086d5b7e82f2dd17b53addb103f26a8e4ad42fe"
+    },
+    "D2": {
+      "version": "D2 Alpha 4",
+      "report": "../../reports/dynamic-font-feasibility/d2/a4/a4.json",
+      "report_sha256": "eb76ef3ce05b50f6c495fb0956d4dca7bc6fbbe5ec4b3d44d575ed6acb47a7ea",
+      "live_report": "../../reports/dynamic-font-feasibility/d2/a4/live-test.md",
+      "live_report_sha256": "5aecb0bb99f2e8ccd462f1754319f9b5facc644d060db6b42a5d9ae957200388"
+    }
+  },
+  "automatic_language_isolation": false,
+  "live_game_tested": false,
+  "source_resources_game_tested": true,
+  "reference_ui_scale": 150,
+  "test_scope": "D1 正式版和 D2 Alpha 4 的实测资源原样合包。候选 ZIP 通过离线联装及整体撤回验证，尚待实机单装、联装和整体撤回对照。",
+  "report": "../../reports/dynamic-font-feasibility/rc11/acceptance.json",
+  "report_sha256": "27e8823d4d833da714803fbda2887b336a589fba140bfc10583c7313f8c5f796",
+  "evidence": "../../reports/dynamic-font-feasibility/rc11/README.md"
+}
