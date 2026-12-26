@@ -1,6 +1,8 @@
 # 界面增强研究
 
-**[D2 Alpha 3 · 目标与计分面板](d2/a3/README.md)** 将六项样式合用的字体减至四份，逐项优化十个极窄标题。见[原尺寸对照](d2/a3/a3-comparison.png)与[逐项测宽](d2/a3/a3-widths.csv)。[Alpha 1](d2/README.md) 与 [Alpha 2](d2/a2/README.md) 各自保留原始证据。以上为 D2 离线研究记录，现行增强正式版 v1.0.0 只含 D1。
+**[D2 Alpha 4 · 战役页眉与计分长名称](d2/a4/README.md)** 保留四份字体，修正普罗斯库罗夫页眉的越框，扩大塔林“北欧”师计分行的汉字字面。已离线验证完成划线、图例与独立撤回。见[原尺寸对照](d2/a4/a4-comparison.png)、[三档测宽](d2/a4/a4-widths.csv)和[完整记录](d2/a4/a4.json)。本版待实机复核，当前增强正式版 v1.0.0 只含 D1。
+
+[Alpha 1](d2/README.md) 记录目标与计分分栏，[Alpha 2](d2/a2/README.md) 记录期限留白，[Alpha 3](d2/a3/README.md) 记录字体减重和十项极长名称。各版的离线证据保留原样。
 
 ## D1 · 部队名称显示
 

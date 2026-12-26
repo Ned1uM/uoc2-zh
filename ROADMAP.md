@@ -22,23 +22,25 @@
 | 专项 | 路径与验收重点 |
 |---|---|
 | D1 · UI-06 部队名称 | 正式组合已按实际词典回归 10,631 组标题与兵种配对。完整保留 Alpha 7 的字体与面板补丁，已[实测单装、联装及单独撤回](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收) |
-| D2 · UI-01 目标与计分 | [Alpha 1](UoC2-ZH/reports/dynamic-font-feasibility/d2/README.md)分开处理四类正文，[Alpha 2](UoC2-ZH/reports/dynamic-font-feasibility/d2/a2/README.md)收紧回合留白，[Alpha 3](UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/README.md)让六项样式共用四份字体，优化十个极窄标题。地图有目标时优先读 5947，改 5947 会影响地图，即使保留 1667。5947 现译、城市键 1667 和独立里程碑 8990 均保留 |
+| D2 · UI-01 目标与计分 | [Alpha 1](UoC2-ZH/reports/dynamic-font-feasibility/d2/README.md)分开处理四类正文，[Alpha 2](UoC2-ZH/reports/dynamic-font-feasibility/d2/a2/README.md)收紧回合留白，[Alpha 3](UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/README.md)让六项样式共用四份字体，优化十个极窄标题。[Alpha 4](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)把页眉纳入同一套字体，重点复核塔林“北欧”师、普罗斯库罗夫页眉、完成划线及地图图例。地图有目标时优先读 5947，改 5947 会影响地图，即使保留 1667。5947 现译、城市键 1667 和独立里程碑 8990 均保留 |
 | D3 · UI-03 司令部 | 有新证据时优先试 `hq_sheet_chi.css` 的 `#hq_name`，查 4197、4190 和同类方面军。详情、选择器及增援提示分别核实名称、指挥点和将领。UI-03 暂缓，保留现译 |
 
 ### D2 离线参考
 
 对期限为正且未设 `no_length_modification` 的 `take_by_turn`、`take_hold` 目标，`game.yml` 的难度修正为简单 +2、普通 +1，经典和困难均不加。列宁格勒-诺夫哥罗德的主目标 1 因此可显示第 **2、3、4** 回合，柳班进攻战的额外目标 4 为第 **12、13、14** 回合。列宁格勒资源值 2 与早期[实机记录](UoC2-ZH/reports/v1.5.1-game-test.md)所载第 4 回合相容。
 
-下表以同 Build 的 SDL_ttf 在 UI 150% 离线复现，单位为像素。数值包含当前显示的期限及分值栏。两关均保留“克拉斯诺格瓦尔杰伊斯克”全称。最窄字形的可读性和完成后同名仍收窄的效果待实机复核。
+下表以同 Build 的 SDL_ttf 在 UI 150% 离线复现，单位为像素。数值包含当前显示的期限及分值栏。两关均保留“克拉斯诺格瓦尔杰伊斯克”全称。Alpha 3 实机开局已覆盖九关十项长名称。Alpha 4 保持这两关的名称与期限字模，另给计分行增加 12 像素空间，仍需复测极长名完成后的实际显示。
 
-| 场景与显示路径 | v1.5.3 配 D1 | Alpha 1 | Alpha 2 | Alpha 3 | 可用宽度（上版 → 本版） |
-|---|---:|---:|---:|---:|---:|
-| 列宁格勒-诺夫哥罗德 · 主要目标与期限 | 378 | 245 | 249 | 263 | 255 → 267 |
-| 柳班进攻战 · 额外目标标题、说明各一行 | 231、232 | 231、232 | 231、232 | 231、232 | 各 255 → 267 |
-| 列宁格勒-诺夫哥罗德 · 未完成时追踪分数 | 418 | 311 | 311 | 316 | 337 → 337 |
-| 柳班进攻战 · 未完成时追踪分数 | 430 | 323 | 323 | 328 | 337 → 337 |
+| 场景与显示路径 | v1.5.3 配 D1 | Alpha 1 | Alpha 2 | Alpha 3 | Alpha 4 | 可用宽度（Alpha 3 → 4） |
+|---|---:|---:|---:|---:|---:|---:|
+| 列宁格勒-诺夫哥罗德 · 主要目标与期限 | 378 | 245 | 249 | 263 | 263 | 267 → 267 |
+| 柳班进攻战 · 额外目标标题、说明各一行 | 231、232 | 231、232 | 231、232 | 231、232 | 231、232 | 各 267 → 267 |
+| 列宁格勒-诺夫哥罗德 · 未完成时追踪分数 | 418 | 311 | 311 | 316 | 316 | 337 → 349 |
+| 柳班进攻战 · 未完成时追踪分数 | 430 | 323 | 323 | 328 | 328 | 337 → 349 |
 
 Alpha 2 收紧了期限留白。Alpha 3 沿用这套时限字形，仅将目标面板左右边距各减少 6 像素，计分栏和图例位置不变。上述地名在主要目标中从 166 增至 180 像素，计分中从 173 增至 178 像素。见[十个标题对照](UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/a3-comparison.png)。
+
+Alpha 4 扩大计分页可用宽度。塔林计分行的名称从 271 增至 282 像素，满分 20/20 前余 12 像素。普罗斯库罗夫页眉从超过内框 19 像素变为框内余 13 像素。地图图例也使用计分页的侧边距，后续实测需一起看高亮区域。[原尺寸对照](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/a4-comparison.png) · [离线证据与待测范围](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)
 
 追踪分数由 `score.yml` 的 `objective_font` 和 `objective_font_turns` 分别控制名称和期限，另查已完成状态及分值。UI-09 的 26 条记录由计分函数拼接 `Destroy` 或 `Keep … Alive`，纳入 [R1](#r1-深层汉化可行性研究)，保留共用短名。[目标、计分与地图调用依据](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
 

@@ -37,16 +37,16 @@
     "archive": "UoC2-ZH-Enhanced-v1.0.0.zip"
   },
   "d2_prototype": {
-    "version": "D2 Alpha 3",
+    "version": "D2 Alpha 4",
     "stage": "offline_prototype",
     "base_version": "v1.5.3",
-    "enhancement_version": "v1.0.0-rc.1",
+    "enhancement_version": "v1.0.0",
     "live_game_tested": false,
     "released": false,
-    "baseline": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a2/a2.json",
-    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/a3.json",
-    "report": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/README.md"
+    "baseline": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/a3.json",
+    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/a4.json",
+    "report": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md"
   },
-  "next_action": "现行正式组合为精校 v1.5.3 与界面增强 v1.0.0（D1）。《北风行动》单装、联装和独立撤回实测通过。改动部队名称须复验 D1。d2_prototype 保留 Alpha 3 的离线构建记录。另在来源候选上做了 UI 150% 的开局对照，九关十项重点名称均能显示，塔林计分行仍偏小，完成后划线未测。D2 未纳入本次正式包。任务目标判定和编辑器布局延期。顶层版本与证据字段对应 v1.5.1 复现基线。",
+  "next_action": "现行正式组合为精校 v1.5.3 与界面增强 v1.0.0（D1）。D2 Alpha 4 已完成离线验证，未打包、未发布。下轮获准实机后，在 UI 150% 核对普罗斯库罗夫两页页眉、塔林北欧师计分与完成划线、图例高亮和单独撤回。固定英文归 R1，任务目标判定和编辑器布局延期。顶层版本与证据字段对应 v1.5.1 复现基线。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }
