@@ -1,15 +1,17 @@
 # 《统一指挥 II》简体中文界面增强
 
-**界面增强 v1.0.0-rc.1 配套简体中文精校 v1.5.3。** 适用于 Windows Steam Build 25892462 的简体中文。两包配套发布，各自编号、安装和撤回。精校为正式版，增强为候选版，收录 D1 部队标题排版。新组合已通过[离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)，新安装目录的实机对照待验。
+**界面增强 v1.0.0 与简体中文精校 v1.5.3 均为正式版。** 适用于 Windows Steam Build 25892462 的简体中文。增强包收录 D1 部队标题排版，已通过[离线复验与《北风行动》实机对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)。两包可分别安装和撤回。
 
 | 版本 | 下载与验证 |
 |---|---|
-| 界面增强 v1.0.0-rc.1 · 候选 | [下载 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.0.0-rc.1/UoC2-ZH/release/enhanced-v1.0.0-rc.1/UoC2-ZH-Enhanced-v1.0.0-rc.1.zip) · [enhanced-v1.0.0-rc.1 标签](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.0.0-rc.1) · [清单](UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json) |
+| 界面增强 v1.0.0 · 正式 | [下载 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/UoC2-ZH-Enhanced-v1.0.0.zip) · [enhanced-v1.0.0 标签](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.0.0) · [清单](UoC2-ZH/release/enhanced-v1.0.0/manifest.json) |
 | 简体中文精校 v1.5.3 · 正式 | [下载 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3/UoC2-ZH/release/v1.5.3/UoC2_ZH_Proofread-v1.5.3.zip) · [v1.5.3 标签](https://github.com/Ned1uM/uoc2-zh/tree/v1.5.3) · [精校主页与兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md) |
+
+**已装 v1.0.0-rc.1 无需重装。** 正式版沿用完整的受测 ZIP，包内 `README.txt` 保留候选版标识。使用 D1 Alpha 7 的玩家请先移出原试装目录，再安装正式版。
 
 ## 部队标题
 
-[UI 150% 原尺寸对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-150.png) · [增援内部画布](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-reinforcement.png) · [实机清单](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#增强候选实机待验) · [安装与撤回](#基础汉化包的安装与卸载)
+[UI 150% 原尺寸对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-150.png) · [增援内部画布](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-reinforcement.png) · [实机清单](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收) · [安装与撤回](#基础汉化包的安装与卸载)
 
 配套词典的 6,399 个有来源的短名键对应 5,412 个标题和 10,631 个已知标题与兵种配对。整名匹配保留 Buffs 和完整人名，单行沿用统一高度，极长称号按语义分成两行。两张图沿用 Alpha 7 的原尺寸离线栅格。受测旧组合的画面及增援点击见[主线实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md)。
 
@@ -29,7 +31,7 @@
 
 ## 研究计划
 
-增强包以 D1 起步，D2、D3 及正文排版配套按版本纳入。D1 正式版需另行验收和授权。[阶段与交付条件](ROADMAP.md#阶段与交付条件) · [主线版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则) · [本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
+增强包以 D1 起步，D2、D3 及正文排版配套按版本纳入。[阶段与交付条件](ROADMAP.md#阶段与交付条件) · [主线版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则) · [本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
 
 ## 项目导航
 

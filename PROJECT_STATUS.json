@@ -18,18 +18,23 @@
     "长篇正文与全量排查分阶段进行，尚未启动"
   ],
   "enhancement": {
-    "version": "v1.0.0-rc.1",
-    "tag": "enhanced-v1.0.0-rc.1",
-    "stage": "awaiting_game_test",
-    "manifest": "UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json",
+    "version": "v1.0.0",
+    "tag": "enhanced-v1.0.0",
+    "stage": "stable",
+    "manifest": "UoC2-ZH/release/enhanced-v1.0.0/manifest.json",
     "base_version": "v1.5.3",
     "base_tag": "v1.5.3",
     "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
     "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
     "zip_sha256": "7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19",
-    "live_game_tested": false,
+    "live_game_tested": true,
     "source_resources_game_tested": true,
-    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md"
+    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md",
+    "source_candidate": "v1.0.0-rc.1",
+    "components": [
+      "D1"
+    ],
+    "archive": "UoC2-ZH-Enhanced-v1.0.0.zip"
   },
   "d2_prototype": {
     "version": "D2 Alpha 3",
@@ -42,6 +47,6 @@
     "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/a3.json",
     "report": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/README.md"
   },
-  "next_action": "现行配套为精校 v1.5.3 和仅含 D1 的增强候选 v1.0.0-rc.1。来源组合已实测名称、部队及司令部增援和卡牌。待授权验证新目录实机加载及北风行动单装、联装和只撤回增强包的对照。D2 Alpha 3 将六项样式合用的字体减至四份并优化十个极窄标题。仅完成离线验证，实机需另获授权，重点看列宁格勒和疾驰行动的长地名、柳班与开罗的期限、塔林的北欧师、完成划线、奖励与边框、地图及里程碑。任务目标判定和编辑器布局延期。D3、正文排版和 R1 依路线图。顶层版本与证据字段对应 v1.5.1 复现基线。",
+  "next_action": "现行正式组合为精校 v1.5.3 与界面增强 v1.0.0（D1）。《北风行动》单装、联装和独立撤回实测通过。改动部队名称须复验 D1。d2_prototype 保留 Alpha 3 的离线构建记录。另在来源候选上做了 UI 150% 的开局对照，九关十项重点名称均能显示，塔林计分行仍偏小，完成后划线未测。D2 未纳入本次正式包。任务目标判定和编辑器布局延期。顶层版本与证据字段对应 v1.5.1 复现基线。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }

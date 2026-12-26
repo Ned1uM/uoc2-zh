@@ -1,10 +1,10 @@
 # D1 · 研究依据与复现
 
-[增强候选配套验收](enhanced-v1.0.0-rc.1.md) · [Alpha 7 候选词典适配](d1-a7-report.md) · [Alpha 6 统一单行高度](d1-a6-report.md) · [Alpha 5 配旧复核稿 `888df9d`](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
+[正式版验收](enhanced-v1.0.0.md) · [来源候选](enhanced-v1.0.0-rc.1.md) · [Alpha 7 候选词典适配](d1-a7-report.md) · [Alpha 6 统一单行高度](d1-a6-report.md) · [Alpha 5 配旧复核稿 `888df9d`](d1-a5-report.md) · [Alpha 4 逐名定位](d1-a4-report.md) · [Alpha 3 全称版](d1-a3-report.md) · [Alpha 2 单行版](d1-serif-alpha-report.md) · [五例保真实验](d1-serif-report.md) · [实测与复测](TESTS.md) · [Alpha 1 验收](d1-alpha-report.md)
 
-现行组合为精校 v1.5.3 与增强 v1.0.0-rc.1。常规实机按[统一排版基准](../../../../ROADMAP.md#界面适配与实测)及 [150% 清单](TESTS.md#增强候选实机待验)执行。以下历史报告保留各阶段的脚本、输入和判据。
+现行组合为精校 v1.5.3 与增强 v1.0.0。常规实机按[统一排版基准](../../../../ROADMAP.md#界面适配与实测)及 [150% 清单](TESTS.md#增强正式版实机验收)执行。以下历史报告保留各阶段的脚本、输入和判据。
 
-增强候选沿用 Alpha 7 字体与排版，更新安装根目录和随包说明。按[现行复现命令](enhanced-v1.0.0-rc.1.md#复现)核验两个 ZIP 的实际词典、标题与兵种和隔离撤回。Alpha 7 的[试装包、原尺寸图与离线复现](d1-a7-report.md)及 Alpha 6 的[联装初验记录](TESTS.md#alpha-6-离线验收与复测)留作归档。跨控件调用链见主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)。
+增强正式版沿用候选 ZIP，保留 Alpha 7 字体与排版。按[现行复现命令](enhanced-v1.0.0.md#复现)核验两个 ZIP 的实际词典、标题与兵种和隔离撤回。Alpha 7 的[试装包、原尺寸图与离线复现](d1-a7-report.md)及 Alpha 6 的[联装初验记录](TESTS.md#alpha-6-离线验收与复测)留作归档。跨控件调用链见主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)。
 
 ## 按问题查证
 
@@ -21,7 +21,7 @@
 
 ## 复现
 
-当前配套按[验收复现](enhanced-v1.0.0-rc.1.md#复现)运行。历史试验可从本目录运行标准库检查，校验早期实验记录、离线字号算法及归档证据。全部操作可离线完成。
+当前配套按[验收复现](enhanced-v1.0.0.md#复现)运行。历史试验可从本目录运行标准库检查，校验早期实验记录、离线字号算法及归档证据。全部操作可离线完成。
 
 ```powershell
 python -B -X utf8 verify_evidence.py
