@@ -7,14 +7,15 @@
 | 编号 | 首次反馈版本 | 现象与证据 | 处理状态 |
 |---|---|---|---|
 | UI-06 · 部队长名 | v1.5.0-rc.2 | 原版已会越界。瓦迪阿卡利特的 10379、10848 应与其他场景的 10375、10845 联查，10379 不得与 10386 混淆。另见[缺编长名](#rc2-部队长名称补充反馈) | P2 · 增强正式版沿用 Alpha 7 的字体和补丁，新组合的 10,631 组配对在三种画布上均通过离线回归。旧组合已实测部队标题、增援与卡牌。新目录加载和《北风行动》的三项对照均[实测通过](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收)。详见[配套反馈](#现行配套反馈) |
-| UI-01 · 目标与时限 | v1.1.0-rc.1 | 列宁格勒-诺夫哥罗德战役第二个主目标（ID 1、50 声望）。5947 `id_objective_name_brief_Krasnogvardeysk` 与回合期限重叠。150% 下官方“克拉斯诺伐迪斯克”也重叠，精校“克拉斯诺格瓦尔杰伊斯克”加重 | P2 · [原版对照](UoC2-ZH/reports/v1.5.1-game-test.md)已复现。[D2 Alpha 3](UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/README.md)保留全称，150% 离线名称由 Alpha 2 的 166 增至 180 px，连期限共占 263 / 267 px。Alpha 3 实机开局已确认该目标与期限能分开显示，点击可定位。[Alpha 4](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)保留其字模，新增页眉及完成划线检查。计分长名实机可读性与图例高亮仍待复测，暂不关闭。柳班额外目标、追踪分数及难度期限见[离线参考](ROADMAP.md#d2-离线参考) |
+| UI-01 · 目标与时限 | v1.1.0-rc.1 | 列宁格勒-诺夫哥罗德战役第二个主目标（ID 1、50 声望）。5947 `id_objective_name_brief_Krasnogvardeysk` 与回合期限重叠。150% 下官方“克拉斯诺伐迪斯克”也重叠，精校“克拉斯诺格瓦尔杰伊斯克”加重 | P2 · [原版对照](UoC2-ZH/reports/v1.5.1-game-test.md)已复现。[D2 Alpha 3](UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/README.md)保留全称，150% 离线名称由 Alpha 2 的 166 增至 180 px，连期限共占 263 / 267 px。Alpha 3 实机开局已确认该目标与期限能分开显示，点击可定位。[Alpha 4](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)保留其字模，新增页眉及完成划线检查。计分长名与图例高亮已通过[原型实测](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md)，待增强候选包复验。柳班额外目标、追踪分数及难度期限见[离线参考](ROADMAP.md#d2-离线参考) |
 | UI-09 · 计分固定英文 | v1.5.2 | 追踪分数时，26 条目标在中文短名前后拼出 `Destroy` 或 `Keep … Alive` | P2 · [离线重放](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/localization-trace/计分面板英文拼接.csv)记录同类调用。原组合在塔曼实机确认 `Destroy` 与“消灭”并列。D2 单独检查计分布局，固定英文由 [R1](ROADMAP.md#r1-深层汉化可行性研究)评估 |
 | UI-08 · 简报换行 | v1.5.1-rc.2 | 冬季风暴行动形势 7895 在“不太可能实现”后出现大段留白，电报 7894 自动折行拆开“斯大林格勒”。两条均沿用英文 6 个换行（含末尾），官方中文为连续正文。`briefing.yml` 使用 `multiline`，正文字号 14、宽 444 | P2 · 已确认，纳入[长篇正文专项](ROADMAP.md#长篇文本换行与排版优化)。按空白分词复验战役电报、选关侧栏与可进入的独立剧本弹窗 |
 
 ### D2 目标与计分复测
 
 - Alpha 3 在 UI 150% 下实测 9 个关卡、10 项重点长名称的开局显示。塔林“北欧”师的计分行字小偏密。普罗斯库罗夫页眉末字越框，撤回 D2 后同一开局仍能复现。
-- [Alpha 4 离线对照](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/a4-comparison.png)保留完整标题。塔林计分名称拓宽 11 像素，普罗斯库罗夫页眉距右内框剩 13 像素。仅对齐原生布局与字模，尚未实测该版的鼠标命中、实际划线和战役页眉。[验证范围及复测入口](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)
+- [Alpha 4 离线对照](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/a4-comparison.png)保留完整标题。塔林计分名称拓宽 11 像素，普罗斯库罗夫页眉距右内框剩 13 像素。这些数值来自离线测量。
+- [Alpha 4 实机复测](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md)确认两页页眉入框。塔林独立副本在游戏中完成歼灭后，长名称仍偏紧凑，划线与 20/20 分开。柳班定位、地形与移动图例边缘命中正常。只撤回 D2 后原有越框和重叠复现，D1 部队卡不变。
 - UI-09 固定英文仍归 R1。编辑器和任务判定继续延期。
 
 ## 已处理与暂缓

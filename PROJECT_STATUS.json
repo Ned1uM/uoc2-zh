@@ -38,15 +38,16 @@
   },
   "d2_prototype": {
     "version": "D2 Alpha 4",
-    "stage": "offline_prototype",
+    "stage": "game_tested",
     "base_version": "v1.5.3",
     "enhancement_version": "v1.0.0",
-    "live_game_tested": false,
+    "live_game_tested": true,
     "released": false,
     "baseline": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/a3.json",
     "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/a4.json",
-    "report": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md"
+    "report": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md",
+    "live_evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md"
   },
-  "next_action": "现行正式组合为精校 v1.5.3 与界面增强 v1.0.0（D1）。D2 Alpha 4 已完成离线验证，未打包、未发布。下轮获准实机后，在 UI 150% 核对普罗斯库罗夫两页页眉、塔林北欧师计分与完成划线、图例高亮和单独撤回。固定英文归 R1，任务目标判定和编辑器布局延期。顶层版本与证据字段对应 v1.5.1 复现基线。",
+  "next_action": "现行正式组合为精校 v1.5.3 与界面增强 v1.0.0（D1）。D2 Alpha 4 已通过 UI 150% 原型实机验收和单独撤回对照，未打包、未发布。获准后可准备增强 v1.1.0-rc.1，按实际制品复验基础包单装、联装与整体撤回。固定英文归 R1，任务目标判定和编辑器布局延期。顶层版本与证据字段对应 v1.5.1 复现基线。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }
