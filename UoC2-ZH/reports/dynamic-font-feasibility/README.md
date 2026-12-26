@@ -1,6 +1,6 @@
 # 界面增强研究
 
-**[D2 Alpha 1 · 目标与计分面板](d2/README.md)** 已进入离线验证，见[原尺寸对照](d2/d2-comparison.png)与[逐项测宽](d2/d2-widths.csv)。现行增强候选只含 D1。
+**[D2 Alpha 2 · 目标与计分面板](d2/a2/README.md)** 在 [Alpha 1](d2/README.md) 的基础上调整回合间距和长标题字形。见[两版原尺寸对照](d2/a2/a2-comparison.png)与[逐项测宽](d2/a2/a2-widths.csv)。D2 仍处于离线验证阶段，现行增强候选只含 D1。
 
 ## D1 · 部队名称显示
 

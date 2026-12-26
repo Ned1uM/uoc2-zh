@@ -1,0 +1,2206 @@
+{
+  "artifacts_sha256": {
+    "a2-comparison.png": "f6fa4e4f6ad48e94271c89f83e2498ab7f06f65856742dd8d7007c9c617d3f04",
+    "a2-widths.csv": "358856096692df30df734fb9f8edea7100a7dd7cf4d1dfc71fdb4edfdaeae999"
+  },
+  "baseline": {
+    "artifacts_sha256": {
+      "d2-comparison.png": "ac750c98aacad3f78280dbefc212504d5bdd9cc41517b8ce0e028d9a2fb92191",
+      "d2-widths.csv": "71d686a385a33d04b2354abd231102676521b9ce9be652a16f2a944d1568e7de"
+    },
+    "bonus_overlap": {
+      "100": {
+        "a1": 54356,
+        "a2": 54356
+      },
+      "150": {
+        "a1": 0,
+        "a2": 0
+      },
+      "200": {
+        "a1": 2602,
+        "a2": 2602
+      }
+    },
+    "d1_unchanged": true,
+    "overflow_after": 0,
+    "report_sha256": "9b6d2e477c6ce456a9b05446ae4a1ba2ca85c200509e209016f6f73e557c95b3"
+  },
+  "controls": {
+    "ui01": {
+      "labels": {
+        "1667": {
+          "key": "id_cities_label_Krasnogvardeysk",
+          "sha256": "0bbdfef4cdcb4c7aeef389e0619ebb197c2113d666ad8b491dad83914b3978c3",
+          "text": "克拉斯诺格瓦尔杰伊斯克"
+        },
+        "5947": {
+          "key": "id_objective_name_brief_Krasnogvardeysk",
+          "sha256": "0bbdfef4cdcb4c7aeef389e0619ebb197c2113d666ad8b491dad83914b3978c3",
+          "text": "克拉斯诺格瓦尔杰伊斯克"
+        },
+        "8990": {
+          "key": "id_super_tooltip_milestone_moscow_we_bring_you_bread",
+          "sha256": "384c2e11aff50656509ed1caab6bda56d8ea43df2ff5fe43c7de7df97b5a7f65",
+          "text": "在柳班进攻战关卡中占领克拉斯诺格瓦尔杰伊斯克\n"
+        }
+      },
+      "map_and_milestone": "dictionary_only",
+      "scenes": {
+        "leningrad_novgorod": {
+          "deadlines": {
+            "classic": 2,
+            "easy": 4,
+            "normal": 3
+          },
+          "panel": "primary",
+          "samples": 14,
+          "score": 50,
+          "strike_levels": [
+            "classic"
+          ],
+          "strike_phases": [
+            "captured"
+          ]
+        },
+        "lyuban_offensive": {
+          "deadlines": {
+            "classic": 12,
+            "easy": 14,
+            "normal": 13
+          },
+          "panel": "bonus",
+          "samples": 16,
+          "score": 20,
+          "strike_levels": [
+            "classic"
+          ],
+          "strike_phases": [
+            "captured",
+            "failed"
+          ]
+        }
+      }
+    },
+    "ui09": {
+      "keys": 24,
+      "records": 26,
+      "sha256": "ec5b6aea020dacaa0e177be811125cc47e06026104685bf7e6e2f7aa365c48d9",
+      "tables": 20
+    }
+  },
+  "d1": {
+    "assets_checked": 1182,
+    "coverage": {
+      "conditional": 1300,
+      "direct": 9331,
+      "known_pairs": 10631,
+      "short_keys": 6399,
+      "titles": 5412
+    },
+    "live_game_tested": false,
+    "reinforcement": {
+      "build": 25892462,
+      "cases": [
+        {
+          "internal": {
+            "border": 2,
+            "content_rect": {
+              "height": 840,
+              "left": 70,
+              "top": 70,
+              "width": 500
+            },
+            "css_files": [
+              "$GAME/_packages/base/config/ui/css/tooltip_enroute_unit.css"
+            ],
+            "effective_scale_percent": 200,
+            "extra_width_css_px": 0,
+            "inner_width": 496,
+            "language": "chi",
+            "native_sheet_scaling_enabled": true,
+            "requested_scale_percent": 200,
+            "shadow": 70,
+            "subtitle_anchor_after_shadow": [
+              472,
+              96
+            ],
+            "subtitle_font_size_px": 32,
+            "title_anchor_after_shadow": [
+              472,
+              32
+            ],
+            "title_anchor_on_surface": [
+              542,
+              102
+            ],
+            "title_bar_bottom_on_surface": 210,
+            "title_font_family_yaml": "UoC2D1Serif7",
+            "title_font_size_px": 44,
+            "waist": 24,
+            "window_size": [
+              640,
+              980
+            ]
+          },
+          "menu": {
+            "css": "tooltip_enroute_unit.css",
+            "image": "tooltip_enroute/enroute_unit_7",
+            "spec_idx": 0,
+            "tooltip_scale": 2.0,
+            "window_size": [
+              640,
+              980
+            ],
+            "yml": "tooltip_enroute_unit.yml"
+          },
+          "outer": {
+            "image_rect": [
+              0,
+              0,
+              320,
+              490
+            ],
+            "image_visible_source_bounds": [
+              0,
+              0,
+              640,
+              910
+            ],
+            "requested_scale_percent": 100,
+            "title_strip_source_bounds": [
+              72,
+              72,
+              568,
+              210
+            ],
+            "viewport_covers_title_strip": true,
+            "window_rect": [
+              0,
+              0,
+              320,
+              455
+            ]
+          }
+        },
+        {
+          "internal": {
+            "border": 2,
+            "content_rect": {
+              "height": 840,
+              "left": 70,
+              "top": 70,
+              "width": 500
+            },
+            "css_files": [
+              "$GAME/_packages/base/config/ui/css/tooltip_enroute_unit.css"
+            ],
+            "effective_scale_percent": 200,
+            "extra_width_css_px": 0,
+            "inner_width": 496,
+            "language": "chi",
+            "native_sheet_scaling_enabled": true,
+            "requested_scale_percent": 200,
+            "shadow": 70,
+            "subtitle_anchor_after_shadow": [
+              472,
+              96
+            ],
+            "subtitle_font_size_px": 32,
+            "title_anchor_after_shadow": [
+              472,
+              32
+            ],
+            "title_anchor_on_surface": [
+              542,
+              102
+            ],
+            "title_bar_bottom_on_surface": 210,
+            "title_font_family_yaml": "UoC2D1Serif7",
+            "title_font_size_px": 44,
+            "waist": 24,
+            "window_size": [
+              640,
+              980
+            ]
+          },
+          "menu": {
+            "css": "tooltip_enroute_unit.css",
+            "image": "tooltip_enroute/enroute_unit_7",
+            "spec_idx": 0,
+            "tooltip_scale": 1.3333333333333333,
+            "window_size": [
+              640,
+              980
+            ],
+            "yml": "tooltip_enroute_unit.yml"
+          },
+          "outer": {
+            "image_rect": [
+              0,
+              0,
+              480,
+              735
+            ],
+            "image_visible_source_bounds": [
+              0,
+              0,
+              640,
+              909
+            ],
+            "requested_scale_percent": 150,
+            "title_strip_source_bounds": [
+              72,
+              72,
+              568,
+              210
+            ],
+            "viewport_covers_title_strip": true,
+            "window_rect": [
+              0,
+              0,
+              480,
+              682
+            ]
+          }
+        }
+      ],
+      "live_game_tested": false,
+      "screen_placement_tested": false
+    },
+    "scales": {
+      "100": {
+        "frame_gap": 2,
+        "line_gap": 2,
+        "marker_gap": 2,
+        "max_single_model": 0.03971281130805474,
+        "pairs": 10631,
+        "subtitle_gap": 2,
+        "titles": 5412
+      },
+      "150": {
+        "frame_gap": 4,
+        "line_gap": 3,
+        "marker_gap": 3,
+        "max_single_model": 0.03976784178847807,
+        "pairs": 10631,
+        "subtitle_gap": 5,
+        "titles": 5412
+      },
+      "200": {
+        "frame_gap": 5,
+        "line_gap": 4,
+        "marker_gap": 4,
+        "max_single_model": 0.03926345609065156,
+        "pairs": 10631,
+        "subtitle_gap": 6,
+        "titles": 5412
+      }
+    },
+    "unit_types": 589
+  },
+  "fonts": {
+    "bonus": {
+      "codepoints": 43029,
+      "file_bytes": 24001988,
+      "license_preserved": true,
+      "line_metrics_preserved": true,
+      "postscript": "UoC2D2Bonus2-Bold",
+      "retained_metrics": 63035,
+      "sha256": "fb57bebd9fd8cd83797af7cb2abf1f278cc97a67fc90d34ed703a98c8e2fc8b8",
+      "source_sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+      "uvs_entries": 9,
+      "variants": 33,
+      "weight": 700
+    },
+    "description": {
+      "codepoints": 43029,
+      "file_bytes": 23044544,
+      "license_preserved": true,
+      "line_metrics_preserved": true,
+      "postscript": "UoC2D2Desc1-Regular",
+      "retained_metrics": 63035,
+      "sha256": "2292005ce66f640ea43281b079364ead05e874972d24f72eeac149b485dcb244",
+      "source_sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+      "uvs_entries": 9,
+      "variants": 312,
+      "weight": 400
+    },
+    "primary": {
+      "codepoints": 43029,
+      "file_bytes": 24056136,
+      "license_preserved": true,
+      "line_metrics_preserved": true,
+      "postscript": "UoC2D2Obj2-Bold",
+      "retained_metrics": 63035,
+      "sha256": "4415933f5966dc6ab1cfb375a47cc31d38d3df2e9b271337ce7b7b327a4bb986",
+      "source_sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+      "uvs_entries": 9,
+      "variants": 236,
+      "weight": 700
+    },
+    "score": {
+      "codepoints": 43029,
+      "file_bytes": 24058672,
+      "license_preserved": true,
+      "line_metrics_preserved": true,
+      "postscript": "UoC2D2Score2-Bold",
+      "retained_metrics": 63035,
+      "sha256": "4892d7221adac8ce93b71a9252d9cf5aac2c669c89d9e32c4e2118d5e2bc9ad7",
+      "source_sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+      "uvs_entries": 9,
+      "variants": 264,
+      "weight": 700
+    },
+    "time": {
+      "codepoints": 43029,
+      "file_bytes": 22970020,
+      "license_preserved": true,
+      "line_metrics_preserved": true,
+      "postscript": "UoC2D2Time2-Regular",
+      "retained_metrics": 63035,
+      "sha256": "ae8a41d2ad6601245ee55bf2620477586517504f559305ae7c5ef479f380032e",
+      "source_sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+      "uvs_entries": 9,
+      "variants": 0,
+      "weight": 400
+    },
+    "turn": {
+      "codepoints": 43029,
+      "file_bytes": 23996956,
+      "license_preserved": true,
+      "line_metrics_preserved": true,
+      "postscript": "UoC2D2Turn2-Bold",
+      "retained_metrics": 63035,
+      "sha256": "fcef37cab3e36aa3181328b43599a72d8358638d3b7c9dd6a58017e39847f25a",
+      "source_sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+      "uvs_entries": 9,
+      "variants": 0,
+      "weight": 700
+    }
+  },
+  "ink_gaps": {
+    "100": {
+      "primary_name_turn": {
+        "example": {
+          "name": "卢瓦尔河桥头堡 II",
+          "strike": false,
+          "suffix": " （第 10 回合）",
+          "value": ""
+        },
+        "left_end": 104,
+        "minimum": 4,
+        "required": 1,
+        "right_start": 108,
+        "rows": 3037
+      },
+      "score_name_points": {
+        "example": {
+          "name": "安特卫普",
+          "strike": false,
+          "suffix": " (50)",
+          "value": "-/50"
+        },
+        "left_end": 60,
+        "minimum": 4,
+        "required": 1,
+        "right_start": 64,
+        "rows": 6585
+      },
+      "score_name_turn": {
+        "example": {
+          "name": "安特卫普",
+          "strike": false,
+          "suffix": " （第 6 回合）",
+          "value": "-/50"
+        },
+        "left_end": 60,
+        "minimum": 2,
+        "required": 1,
+        "right_start": 62,
+        "rows": 6146
+      },
+      "score_name_value": {
+        "example": {
+          "name": "Destroy 消灭近卫第12坦克军",
+          "strike": true,
+          "suffix": "",
+          "value": "20/20"
+        },
+        "left_end": 184,
+        "minimum": 3,
+        "required": 1,
+        "right_start": 187,
+        "rows": 3833
+      },
+      "score_points_value": {
+        "example": {
+          "name": "戈罗季谢-奥尔洛夫卡",
+          "strike": false,
+          "suffix": " (50)",
+          "value": "-/50"
+        },
+        "left_end": 170,
+        "minimum": 29,
+        "required": 1,
+        "right_start": 199,
+        "rows": 6585
+      },
+      "score_turn_value": {
+        "example": {
+          "name": "突破亚平宁山脉中段",
+          "strike": false,
+          "suffix": " （第 10 回合）",
+          "value": "-/20"
+        },
+        "left_end": 195,
+        "minimum": 4,
+        "required": 1,
+        "right_start": 199,
+        "rows": 6146
+      }
+    },
+    "150": {
+      "primary_name_turn": {
+        "example": {
+          "name": "加利格里阿诺河",
+          "strike": false,
+          "suffix": " （第 10 回合）",
+          "value": ""
+        },
+        "left_end": 156,
+        "minimum": 8,
+        "required": 1,
+        "right_start": 164,
+        "rows": 3037
+      },
+      "score_name_points": {
+        "example": {
+          "name": "安特卫普",
+          "strike": false,
+          "suffix": " (50)",
+          "value": "-/50"
+        },
+        "left_end": 88,
+        "minimum": 6,
+        "required": 1,
+        "right_start": 94,
+        "rows": 6585
+      },
+      "score_name_turn": {
+        "example": {
+          "name": "安特卫普",
+          "strike": false,
+          "suffix": " （第 6 回合）",
+          "value": "-/50"
+        },
+        "left_end": 88,
+        "minimum": 4,
+        "required": 2,
+        "right_start": 92,
+        "rows": 6146
+      },
+      "score_name_value": {
+        "example": {
+          "name": "Destroy 消灭近卫第12坦克军",
+          "strike": true,
+          "suffix": "",
+          "value": "20/20"
+        },
+        "left_end": 270,
+        "minimum": 13,
+        "required": 1,
+        "right_start": 283,
+        "rows": 3833
+      },
+      "score_points_value": {
+        "example": {
+          "name": "戈罗季谢-奥尔洛夫卡",
+          "strike": false,
+          "suffix": " (50)",
+          "value": "-/50"
+        },
+        "left_end": 249,
+        "minimum": 50,
+        "required": 1,
+        "right_start": 299,
+        "rows": 6585
+      },
+      "score_turn_value": {
+        "example": {
+          "name": "罗谢拉特-克林克尔特",
+          "strike": false,
+          "suffix": " （第 4 回合）",
+          "value": "-/20"
+        },
+        "left_end": 286,
+        "minimum": 13,
+        "required": 1,
+        "right_start": 299,
+        "rows": 6146
+      }
+    },
+    "200": {
+      "primary_name_turn": {
+        "example": {
+          "name": "加利格里阿诺河",
+          "strike": false,
+          "suffix": " （第 10 回合）",
+          "value": ""
+        },
+        "left_end": 207,
+        "minimum": 11,
+        "required": 1,
+        "right_start": 218,
+        "rows": 3037
+      },
+      "score_name_points": {
+        "example": {
+          "name": "卢森堡",
+          "strike": false,
+          "suffix": " (50)",
+          "value": "-/50"
+        },
+        "left_end": 90,
+        "minimum": 9,
+        "required": 1,
+        "right_start": 99,
+        "rows": 6585
+      },
+      "score_name_turn": {
+        "example": {
+          "name": "卢森堡",
+          "strike": false,
+          "suffix": " （第 10 回合）",
+          "value": "-/50"
+        },
+        "left_end": 90,
+        "minimum": 5,
+        "required": 1,
+        "right_start": 95,
+        "rows": 6146
+      },
+      "score_name_value": {
+        "example": {
+          "name": "Destroy 消灭近卫第12坦克军",
+          "strike": true,
+          "suffix": "",
+          "value": "20/20"
+        },
+        "left_end": 368,
+        "minimum": 6,
+        "required": 1,
+        "right_start": 374,
+        "rows": 3833
+      },
+      "score_points_value": {
+        "example": {
+          "name": "戈罗季谢-奥尔洛夫卡",
+          "strike": false,
+          "suffix": " (50)",
+          "value": "-/50"
+        },
+        "left_end": 339,
+        "minimum": 59,
+        "required": 1,
+        "right_start": 398,
+        "rows": 6585
+      },
+      "score_turn_value": {
+        "example": {
+          "name": "确保顿河控制权 III",
+          "strike": false,
+          "suffix": " （第 5 回合）",
+          "value": "-/20"
+        },
+        "left_end": 390,
+        "minimum": 8,
+        "required": 1,
+        "right_start": 398,
+        "rows": 6146
+      }
+    }
+  },
+  "inventory": {
+    "build": 25892462,
+    "counted_samples": 32000,
+    "english": {
+      "Destroy": 23,
+      "Keep ... Alive": 3,
+      "Rout Army Group North": 1
+    },
+    "inputs_sha256": "91c92b1eaff0fabb929294d1ff4428ae1044692d0fc28fcb7b01baca16f8a8f5",
+    "lines": 42331,
+    "missing": 0,
+    "objectives_sha256": "38b2d7cb768d1e2749e125c5cccf6327b3da8fef71dfa2e1bfb401ad58cf7a10",
+    "panels": {
+      "bonus": 9203,
+      "primary": 7361,
+      "score": 16564
+    },
+    "records": 2093,
+    "samples": 33128,
+    "tables": 337,
+    "template_keys": 18,
+    "template_samples": 53
+  },
+  "isolation": {
+    "added_sha256": {
+      "assets/fonts/UoC2D2Bonus2-Bold.ttf": "fb57bebd9fd8cd83797af7cb2abf1f278cc97a67fc90d34ed703a98c8e2fc8b8",
+      "assets/fonts/UoC2D2Desc1-Regular.ttf": "2292005ce66f640ea43281b079364ead05e874972d24f72eeac149b485dcb244",
+      "assets/fonts/UoC2D2Obj2-Bold.ttf": "4415933f5966dc6ab1cfb375a47cc31d38d3df2e9b271337ce7b7b327a4bb986",
+      "assets/fonts/UoC2D2Score2-Bold.ttf": "4892d7221adac8ce93b71a9252d9cf5aac2c669c89d9e32c4e2118d5e2bc9ad7",
+      "assets/fonts/UoC2D2Time2-Regular.ttf": "ae8a41d2ad6601245ee55bf2620477586517504f559305ae7c5ef479f380032e",
+      "assets/fonts/UoC2D2Turn2-Bold.ttf": "fcef37cab3e36aa3181328b43599a72d8358638d3b7c9dd6a58017e39847f25a",
+      "config/ui/sheets/objective.patch.yml": "3746bd3cc3d1d74f1a165cc424804b12c2104e96f1df110821a164b9b28ea44e",
+      "config/ui/sheets/score.patch.yml": "d3b8145441c494da1fff6746ab5c934c8f1e8e037eb0c5a5614bd63a1a975b74"
+    },
+    "automatic_language_isolation": false,
+    "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+    "build": 25892462,
+    "d1_unchanged": true,
+    "d1_zip_sha256": "7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19",
+    "live_game_tested": false,
+    "mounted_callback": true,
+    "resident_languages": [
+      "chi",
+      "eng",
+      "ger",
+      "rus",
+      "jpn",
+      "kor"
+    ],
+    "sheet_changes": [
+      "objective.objective_font.font_family",
+      "objective.bonus_name_font.font_family",
+      "objective.bonus_description_font.font_family",
+      "objective.subtitle_font.font_family",
+      "score.objective_font.font_family",
+      "score.objective_font_turns.font_family"
+    ],
+    "states": {
+      "base": {
+        "controls_sha256": "fa00349e1d6a365483bbee406ba5a2cc81638442998836cf1ab0d6414dc93630",
+        "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+        "opened": {
+          "objective.bonus_description_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+            "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+            "size": 14,
+            "style": "Regular"
+          },
+          "objective.bonus_name_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 14,
+            "style": "Bold"
+          },
+          "objective.objective_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 16,
+            "style": "Bold"
+          },
+          "objective.subtitle_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 12,
+            "style": "Bold"
+          },
+          "score.objective_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 15,
+            "style": "Bold"
+          },
+          "score.objective_font_turns": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+            "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+            "size": 15,
+            "style": "Regular"
+          },
+          "unit.unit_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 22,
+            "style": "Bold"
+          }
+        },
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "patches": [],
+        "sheet_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+        "unchanged_styles": 31
+      },
+      "base_restored": {
+        "controls_sha256": "fa00349e1d6a365483bbee406ba5a2cc81638442998836cf1ab0d6414dc93630",
+        "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+        "opened": {
+          "objective.bonus_description_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+            "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+            "size": 14,
+            "style": "Regular"
+          },
+          "objective.bonus_name_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 14,
+            "style": "Bold"
+          },
+          "objective.objective_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 16,
+            "style": "Bold"
+          },
+          "objective.subtitle_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 12,
+            "style": "Bold"
+          },
+          "score.objective_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 15,
+            "style": "Bold"
+          },
+          "score.objective_font_turns": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+            "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+            "size": 15,
+            "style": "Regular"
+          },
+          "unit.unit_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 22,
+            "style": "Bold"
+          }
+        },
+        "packages": [
+          "UoC2_ZH_Proofread"
+        ],
+        "patches": [],
+        "sheet_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+        "unchanged_styles": 31
+      },
+      "d1": {
+        "controls_sha256": "b9615ea7cc2d28677f42fe456181bc5a61cc25ae7bb34746d2d59ba0736adeb3",
+        "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+        "opened": {
+          "objective.bonus_description_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+            "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+            "size": 14,
+            "style": "Regular"
+          },
+          "objective.bonus_name_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 14,
+            "style": "Bold"
+          },
+          "objective.objective_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 16,
+            "style": "Bold"
+          },
+          "objective.subtitle_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 12,
+            "style": "Bold"
+          },
+          "score.objective_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 15,
+            "style": "Bold"
+          },
+          "score.objective_font_turns": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+            "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+            "size": 15,
+            "style": "Regular"
+          },
+          "unit.unit_font": {
+            "family": "UoC2D1Serif7",
+            "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D1Serif7-Bold.ttf",
+            "sha256": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+            "size": 22,
+            "style": "Bold"
+          }
+        },
+        "packages": [
+          "UoC2-ZH-Enhanced",
+          "UoC2_ZH_Proofread"
+        ],
+        "patches": [
+          "config/ui/sheets/unit.patch.yml"
+        ],
+        "sheet_sha256": "f52b960bd8e2aaa93e5fc9b9634f0b083c9d9eb6ea8a15240a77ee7ffcc6aa5e",
+        "unchanged_styles": 30
+      },
+      "d1_d2": {
+        "controls_sha256": "aba785f97b66fce5b21769346047910e4556a797e2bdc381dddc5f80f643358c",
+        "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+        "opened": {
+          "objective.bonus_description_font": {
+            "family": "UoC2D2Desc1",
+            "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Desc1-Regular.ttf",
+            "sha256": "2292005ce66f640ea43281b079364ead05e874972d24f72eeac149b485dcb244",
+            "size": 14,
+            "style": "Regular"
+          },
+          "objective.bonus_name_font": {
+            "family": "UoC2D2Bonus2",
+            "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Bonus2-Bold.ttf",
+            "sha256": "fb57bebd9fd8cd83797af7cb2abf1f278cc97a67fc90d34ed703a98c8e2fc8b8",
+            "size": 14,
+            "style": "Bold"
+          },
+          "objective.objective_font": {
+            "family": "UoC2D2Obj2",
+            "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj2-Bold.ttf",
+            "sha256": "4415933f5966dc6ab1cfb375a47cc31d38d3df2e9b271337ce7b7b327a4bb986",
+            "size": 16,
+            "style": "Bold"
+          },
+          "objective.subtitle_font": {
+            "family": "UoC2D2Turn2",
+            "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Turn2-Bold.ttf",
+            "sha256": "fcef37cab3e36aa3181328b43599a72d8358638d3b7c9dd6a58017e39847f25a",
+            "size": 12,
+            "style": "Bold"
+          },
+          "score.objective_font": {
+            "family": "UoC2D2Score2",
+            "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score2-Bold.ttf",
+            "sha256": "4892d7221adac8ce93b71a9252d9cf5aac2c669c89d9e32c4e2118d5e2bc9ad7",
+            "size": 15,
+            "style": "Bold"
+          },
+          "score.objective_font_turns": {
+            "family": "UoC2D2Time2",
+            "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Time2-Regular.ttf",
+            "sha256": "ae8a41d2ad6601245ee55bf2620477586517504f559305ae7c5ef479f380032e",
+            "size": 15,
+            "style": "Regular"
+          },
+          "unit.unit_font": {
+            "family": "UoC2D1Serif7",
+            "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D1Serif7-Bold.ttf",
+            "sha256": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+            "size": 22,
+            "style": "Bold"
+          }
+        },
+        "packages": [
+          "UoC2-ZH-Enhanced",
+          "UoC2_ZH_Proofread"
+        ],
+        "patches": [
+          "config/ui/sheets/unit.patch.yml",
+          "config/ui/sheets/objective.patch.yml",
+          "config/ui/sheets/score.patch.yml"
+        ],
+        "sheet_sha256": "81f883ba1fbce7131fb5b5cdeaf4bc931dd0dfc2d345364681280755f00cc158",
+        "unchanged_styles": 24
+      },
+      "d1_restored": {
+        "controls_sha256": "b9615ea7cc2d28677f42fe456181bc5a61cc25ae7bb34746d2d59ba0736adeb3",
+        "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+        "opened": {
+          "objective.bonus_description_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+            "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+            "size": 14,
+            "style": "Regular"
+          },
+          "objective.bonus_name_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 14,
+            "style": "Bold"
+          },
+          "objective.objective_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 16,
+            "style": "Bold"
+          },
+          "objective.subtitle_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 12,
+            "style": "Bold"
+          },
+          "score.objective_font": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+            "size": 15,
+            "style": "Bold"
+          },
+          "score.objective_font_turns": {
+            "family": "Noto Serif CJK SC",
+            "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+            "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+            "size": 15,
+            "style": "Regular"
+          },
+          "unit.unit_font": {
+            "family": "UoC2D1Serif7",
+            "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D1Serif7-Bold.ttf",
+            "sha256": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+            "size": 22,
+            "style": "Bold"
+          }
+        },
+        "packages": [
+          "UoC2-ZH-Enhanced",
+          "UoC2_ZH_Proofread"
+        ],
+        "patches": [
+          "config/ui/sheets/unit.patch.yml"
+        ],
+        "sheet_sha256": "f52b960bd8e2aaa93e5fc9b9634f0b083c9d9eb6ea8a15240a77ee7ffcc6aa5e",
+        "unchanged_styles": 30
+      }
+    },
+    "styles_checked": 31,
+    "withdrawn": true
+  },
+  "legend": {
+    "field": "score.objective_font",
+    "scales": {
+      "100": {
+        "label_mask_sha256": "0f51f24ef22947271bf090597ae4f3d009b1f8fa93544f2543b6a06fb16070bb",
+        "px": 15,
+        "unchanged": 40
+      },
+      "150": {
+        "label_mask_sha256": "2a87eb5918ef5554c8f79eee60700ee127d2bb944f86152e051458210cf2cc0a",
+        "px": 22,
+        "unchanged": 40
+      },
+      "200": {
+        "label_mask_sha256": "e5eb8b8050b36e46e88995c086d0b2ff5fea297a9588e8c67916a9c562d420d4",
+        "px": 30,
+        "unchanged": 40
+      }
+    },
+    "source_sha256": {
+      "_packages/base/config/terrain/terrain.yml": "97298ae3aa1cf279a3f637acf3a19e933aa8497953f728653b286dfb9eee44f3",
+      "_packages/base/config/ui/sheets/score.yml": "203a8bdc31e1b9d1606fdd37e2eb35bff0d747fb620c1180190491062f9ac455",
+      "lib/tools/map/terrain_types.pyc": "3ff365a57dfbfb6db5e73c231c3017be67962272433e4f7c5cd7029980b13550",
+      "lib/uoc2/common/sheets/legend_sheet.pyc": "acf8273e1ba91841804b313ecd74c5b52f413a4afe9308bd0d8b3f0d3c10f0b5"
+    },
+    "unique_keys": 40,
+    "view_rows": {
+      "deploy_supply": 13,
+      "edit_supply": 11,
+      "enemy_supply": 11,
+      "movement": 3,
+      "supply": 11,
+      "terrain": 21,
+      "weather": 3
+    }
+  },
+  "live_game_tested": false,
+  "native_paint": {
+    "bonus": {
+      "100": {
+        "draws": 12,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 14,
+        "selected": 2
+      },
+      "150": {
+        "draws": 12,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 21,
+        "selected": 2
+      },
+      "200": {
+        "draws": 12,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 28,
+        "selected": 2
+      }
+    },
+    "description": {
+      "100": {
+        "draws": 31648,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 14,
+        "selected": 31638
+      },
+      "150": {
+        "draws": 31648,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 21,
+        "selected": 31638
+      },
+      "200": {
+        "draws": 31648,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 28,
+        "selected": 31638
+      }
+    },
+    "primary": {
+      "100": {
+        "draws": 46,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 16,
+        "selected": 36
+      },
+      "150": {
+        "draws": 46,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 24,
+        "selected": 36
+      },
+      "200": {
+        "draws": 46,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 32,
+        "selected": 36
+      }
+    },
+    "score": {
+      "100": {
+        "draws": 40,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 15,
+        "selected": 27
+      },
+      "150": {
+        "draws": 40,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 22,
+        "selected": 27
+      },
+      "200": {
+        "draws": 40,
+        "max_abs_draw_delta": 0,
+        "max_abs_placement_delta": 0,
+        "prefix_cases": [],
+        "prefixed_space": 0,
+        "px": 30,
+        "selected": 27
+      }
+    }
+  },
+  "pixels": {
+    "bonus_100": {
+      "glyphs_checked": 549,
+      "missing": [],
+      "preserved_variants": 1733,
+      "selected_variants": 4
+    },
+    "bonus_150": {
+      "glyphs_checked": 549,
+      "missing": [],
+      "preserved_variants": 1733,
+      "selected_variants": 4
+    },
+    "bonus_200": {
+      "glyphs_checked": 549,
+      "missing": [],
+      "preserved_variants": 1733,
+      "selected_variants": 4
+    },
+    "description_100": {
+      "glyphs_checked": 57,
+      "missing": [],
+      "preserved_variants": 127103,
+      "selected_variants": 31697
+    },
+    "description_150": {
+      "glyphs_checked": 57,
+      "missing": [],
+      "preserved_variants": 127103,
+      "selected_variants": 31697
+    },
+    "description_200": {
+      "glyphs_checked": 57,
+      "missing": [],
+      "preserved_variants": 127103,
+      "selected_variants": 31697
+    },
+    "primary_100": {
+      "glyphs_checked": 392,
+      "missing": [],
+      "preserved_variants": 1423,
+      "selected_variants": 72
+    },
+    "primary_150": {
+      "glyphs_checked": 392,
+      "missing": [],
+      "preserved_variants": 1423,
+      "selected_variants": 72
+    },
+    "primary_200": {
+      "glyphs_checked": 392,
+      "missing": [],
+      "preserved_variants": 1423,
+      "selected_variants": 72
+    },
+    "score_100": {
+      "glyphs_checked": 637,
+      "missing": [],
+      "preserved_variants": 2719,
+      "selected_variants": 54
+    },
+    "score_150": {
+      "glyphs_checked": 637,
+      "missing": [],
+      "preserved_variants": 2719,
+      "selected_variants": 54
+    },
+    "score_200": {
+      "glyphs_checked": 637,
+      "missing": [],
+      "preserved_variants": 2719,
+      "selected_variants": 54
+    }
+  },
+  "prototype": "D2 Alpha 2",
+  "readability": {
+    "focus": {
+      "bonus": {
+        "克拉斯诺格瓦尔杰伊斯克": {
+          "a1": {
+            "identical_to_source": true,
+            "ink_height": 22,
+            "ink_pixels": 2580,
+            "missing": [],
+            "opaque_equivalent_px": 1609.93,
+            "width": 231,
+            "width_ratio": 1.0
+          },
+          "a2": {
+            "identical_to_source": true,
+            "ink_height": 22,
+            "ink_pixels": 2580,
+            "missing": [],
+            "opaque_equivalent_px": 1609.93,
+            "width": 231,
+            "width_ratio": 1.0
+          },
+          "source": {
+            "identical_to_source": true,
+            "ink_height": 22,
+            "ink_pixels": 2580,
+            "missing": [],
+            "opaque_equivalent_px": 1609.93,
+            "width": 231,
+            "width_ratio": 1.0
+          }
+        },
+        "肃清党卫军第11“北欧”志愿装甲掷弹兵师": {
+          "a1": {
+            "identical_to_source": false,
+            "ink_height": 17,
+            "ink_pixels": 2342,
+            "missing": [],
+            "opaque_equivalent_px": 1198.09,
+            "width": 248,
+            "width_ratio": 0.61692
+          },
+          "a2": {
+            "identical_to_source": false,
+            "ink_height": 17,
+            "ink_pixels": 2516,
+            "missing": [],
+            "opaque_equivalent_px": 1273.07,
+            "width": 251,
+            "width_ratio": 0.62438
+          },
+          "source": {
+            "identical_to_source": true,
+            "ink_height": 21,
+            "ink_pixels": 4072,
+            "missing": [],
+            "opaque_equivalent_px": 2509.0,
+            "width": 402,
+            "width_ratio": 1.0
+          }
+        }
+      },
+      "description": {
+        "兵力点损失少于 105 个（当前：104）": {
+          "a1": {
+            "identical_to_source": false,
+            "ink_height": 16,
+            "ink_pixels": 1348,
+            "missing": [],
+            "opaque_equivalent_px": 582.98,
+            "width": 249,
+            "width_ratio": 0.7094
+          },
+          "a2": {
+            "identical_to_source": false,
+            "ink_height": 16,
+            "ink_pixels": 1348,
+            "missing": [],
+            "opaque_equivalent_px": 582.98,
+            "width": 249,
+            "width_ratio": 0.7094
+          },
+          "source": {
+            "identical_to_source": true,
+            "ink_height": 21,
+            "ink_pixels": 2039,
+            "missing": [],
+            "opaque_equivalent_px": 1063.62,
+            "width": 351,
+            "width_ratio": 1.0
+          }
+        },
+        "战俘数至少 135（当前：134）": {
+          "a1": {
+            "identical_to_source": false,
+            "ink_height": 19,
+            "ink_pixels": 1708,
+            "missing": [],
+            "opaque_equivalent_px": 769.25,
+            "width": 246,
+            "width_ratio": 0.86926
+          },
+          "a2": {
+            "identical_to_source": false,
+            "ink_height": 19,
+            "ink_pixels": 1708,
+            "missing": [],
+            "opaque_equivalent_px": 769.25,
+            "width": 246,
+            "width_ratio": 0.86926
+          },
+          "source": {
+            "identical_to_source": true,
+            "ink_height": 21,
+            "ink_pixels": 1861,
+            "missing": [],
+            "opaque_equivalent_px": 950.63,
+            "width": 283,
+            "width_ratio": 1.0
+          }
+        }
+      },
+      "primary": {
+        "克拉斯诺格瓦尔杰伊斯克": {
+          "a1": {
+            "identical_to_source": false,
+            "ink_height": 18,
+            "ink_pixels": 1599,
+            "missing": [],
+            "opaque_equivalent_px": 805.7,
+            "width": 131,
+            "width_ratio": 0.49621
+          },
+          "a2": {
+            "identical_to_source": false,
+            "ink_height": 18,
+            "ink_pixels": 1926,
+            "missing": [],
+            "opaque_equivalent_px": 1005.04,
+            "width": 166,
+            "width_ratio": 0.62879
+          },
+          "source": {
+            "identical_to_source": true,
+            "ink_height": 24,
+            "ink_pixels": 3186,
+            "missing": [],
+            "opaque_equivalent_px": 2094.21,
+            "width": 264,
+            "width_ratio": 1.0
+          }
+        },
+        "克拉斯诺阿尔梅伊斯科耶": {
+          "a1": {
+            "identical_to_source": false,
+            "ink_height": 18,
+            "ink_pixels": 1672,
+            "missing": [],
+            "opaque_equivalent_px": 861.75,
+            "width": 131,
+            "width_ratio": 0.49621
+          },
+          "a2": {
+            "identical_to_source": false,
+            "ink_height": 18,
+            "ink_pixels": 1986,
+            "missing": [],
+            "opaque_equivalent_px": 1077.06,
+            "width": 166,
+            "width_ratio": 0.62879
+          },
+          "source": {
+            "identical_to_source": true,
+            "ink_height": 24,
+            "ink_pixels": 3461,
+            "missing": [],
+            "opaque_equivalent_px": 2240.73,
+            "width": 264,
+            "width_ratio": 1.0
+          }
+        },
+        "图兹拉沙嘴": {
+          "a1": {
+            "identical_to_source": true,
+            "ink_height": 24,
+            "ink_pixels": 1612,
+            "missing": [],
+            "opaque_equivalent_px": 1040.29,
+            "width": 120,
+            "width_ratio": 1.0
+          },
+          "a2": {
+            "identical_to_source": true,
+            "ink_height": 24,
+            "ink_pixels": 1612,
+            "missing": [],
+            "opaque_equivalent_px": 1040.29,
+            "width": 120,
+            "width_ratio": 1.0
+          },
+          "source": {
+            "identical_to_source": true,
+            "ink_height": 24,
+            "ink_pixels": 1612,
+            "missing": [],
+            "opaque_equivalent_px": 1040.29,
+            "width": 120,
+            "width_ratio": 1.0
+          }
+        },
+        "索日河桥头堡": {
+          "a1": {
+            "identical_to_source": false,
+            "ink_height": 24,
+            "ink_pixels": 1623,
+            "missing": [],
+            "opaque_equivalent_px": 964.74,
+            "width": 133,
+            "width_ratio": 0.91724
+          },
+          "a2": {
+            "identical_to_source": true,
+            "ink_height": 24,
+            "ink_pixels": 1698,
+            "missing": [],
+            "opaque_equivalent_px": 1088.14,
+            "width": 145,
+            "width_ratio": 1.0
+          },
+          "source": {
+            "identical_to_source": true,
+            "ink_height": 24,
+            "ink_pixels": 1698,
+            "missing": [],
+            "opaque_equivalent_px": 1088.14,
+            "width": 145,
+            "width_ratio": 1.0
+          }
+        }
+      },
+      "score": {
+        "Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师": {
+          "a1": {
+            "identical_to_source": false,
+            "ink_height": 20,
+            "ink_pixels": 2571,
+            "missing": [],
+            "opaque_equivalent_px": 1284.15,
+            "width": 262,
+            "width_ratio": 0.51072
+          },
+          "a2": {
+            "identical_to_source": false,
+            "ink_height": 20,
+            "ink_pixels": 2698,
+            "missing": [],
+            "opaque_equivalent_px": 1361.77,
+            "width": 267,
+            "width_ratio": 0.52047
+          },
+          "source": {
+            "identical_to_source": true,
+            "ink_height": 25,
+            "ink_pixels": 5065,
+            "missing": [],
+            "opaque_equivalent_px": 3204.92,
+            "width": 513,
+            "width_ratio": 1.0
+          }
+        },
+        "克拉斯诺格瓦尔杰伊斯克": {
+          "a1": {
+            "identical_to_source": false,
+            "ink_height": 18,
+            "ink_pixels": 1486,
+            "missing": [],
+            "opaque_equivalent_px": 756.07,
+            "width": 135,
+            "width_ratio": 0.55785
+          },
+          "a2": {
+            "identical_to_source": false,
+            "ink_height": 18,
+            "ink_pixels": 1774,
+            "missing": [],
+            "opaque_equivalent_px": 966.41,
+            "width": 173,
+            "width_ratio": 0.71488
+          },
+          "source": {
+            "identical_to_source": true,
+            "ink_height": 22,
+            "ink_pixels": 2747,
+            "missing": [],
+            "opaque_equivalent_px": 1754.83,
+            "width": 242,
+            "width_ratio": 1.0
+          }
+        }
+      }
+    },
+    "panels": {
+      "bonus": {
+        "a1": {
+          "below_75": 1,
+          "minimum_ink_height": 17,
+          "narrowest": {
+            "identical_to_source": false,
+            "ink_height": 17,
+            "name": "肃清党卫军第11“北欧”志愿装甲掷弹兵师",
+            "panel": "bonus",
+            "source_width": 402,
+            "width": 248,
+            "width_ratio": 0.61692
+          }
+        },
+        "a2": {
+          "below_75": 1,
+          "minimum_ink_height": 17,
+          "narrowest": {
+            "identical_to_source": false,
+            "ink_height": 17,
+            "name": "肃清党卫军第11“北欧”志愿装甲掷弹兵师",
+            "panel": "bonus",
+            "source_width": 402,
+            "width": 251,
+            "width_ratio": 0.62438
+          }
+        },
+        "ink_height": {
+          "same": 855,
+          "shorter": 0,
+          "taller": 0
+        },
+        "names": 855,
+        "original_pixels_restored": 0,
+        "original_width_restored": 0,
+        "row_width": {
+          "narrower": 0,
+          "same": 6788,
+          "wider": 3
+        },
+        "rows": 6791,
+        "width": {
+          "narrower": 0,
+          "same": 854,
+          "wider": 1
+        }
+      },
+      "description": {
+        "a1": {
+          "below_75": 2,
+          "minimum_ink_height": 16,
+          "narrowest": {
+            "identical_to_source": false,
+            "ink_height": 16,
+            "name": "兵力点损失少于 105 个（当前：104）",
+            "panel": "description",
+            "source_width": 351,
+            "width": 249,
+            "width_ratio": 0.7094
+          }
+        },
+        "a2": {
+          "below_75": 2,
+          "minimum_ink_height": 16,
+          "narrowest": {
+            "identical_to_source": false,
+            "ink_height": 16,
+            "name": "兵力点损失少于 105 个（当前：104）",
+            "panel": "description",
+            "source_width": 351,
+            "width": 249,
+            "width_ratio": 0.7094
+          }
+        },
+        "ink_height": {
+          "same": 140,
+          "shorter": 0,
+          "taller": 0
+        },
+        "names": 140,
+        "original_pixels_restored": 0,
+        "original_width_restored": 0,
+        "row_width": {
+          "narrower": 0,
+          "same": 6791,
+          "wider": 0
+        },
+        "rows": 6791,
+        "width": {
+          "narrower": 0,
+          "same": 140,
+          "wider": 0
+        }
+      },
+      "primary": {
+        "a1": {
+          "below_75": 26,
+          "minimum_ink_height": 18,
+          "narrowest": {
+            "identical_to_source": false,
+            "ink_height": 18,
+            "name": "克拉斯诺格瓦尔杰伊斯克",
+            "panel": "primary",
+            "source_width": 264,
+            "width": 131,
+            "width_ratio": 0.49621
+          }
+        },
+        "a2": {
+          "below_75": 6,
+          "minimum_ink_height": 18,
+          "narrowest": {
+            "identical_to_source": false,
+            "ink_height": 18,
+            "name": "克拉斯诺格瓦尔杰伊斯克",
+            "panel": "primary",
+            "source_width": 264,
+            "width": 166,
+            "width_ratio": 0.62879
+          }
+        },
+        "ink_height": {
+          "same": 620,
+          "shorter": 0,
+          "taller": 46
+        },
+        "names": 666,
+        "original_pixels_restored": 59,
+        "original_width_restored": 59,
+        "row_width": {
+          "narrower": 0,
+          "same": 5537,
+          "wider": 743
+        },
+        "rows": 6280,
+        "width": {
+          "narrower": 0,
+          "same": 571,
+          "wider": 95
+        }
+      },
+      "score": {
+        "a1": {
+          "below_75": 21,
+          "minimum_ink_height": 17,
+          "narrowest": {
+            "identical_to_source": false,
+            "ink_height": 20,
+            "name": "Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师",
+            "panel": "score",
+            "source_width": 513,
+            "width": 262,
+            "width_ratio": 0.51072
+          }
+        },
+        "a2": {
+          "below_75": 3,
+          "minimum_ink_height": 18,
+          "narrowest": {
+            "identical_to_source": false,
+            "ink_height": 20,
+            "name": "Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师",
+            "panel": "score",
+            "source_width": 513,
+            "width": 267,
+            "width_ratio": 0.52047
+          }
+        },
+        "ink_height": {
+          "same": 1263,
+          "shorter": 0,
+          "taller": 60
+        },
+        "names": 1323,
+        "original_pixels_restored": 80,
+        "original_width_restored": 80,
+        "row_width": {
+          "narrower": 0,
+          "same": 12212,
+          "wider": 859
+        },
+        "rows": 13071,
+        "width": {
+          "narrower": 0,
+          "same": 1217,
+          "wider": 106
+        }
+      }
+    },
+    "scale": 150,
+    "scope": "Body masks only, before placement. No deadline suffix, score value or live readability test.",
+    "stock_rows": 42331,
+    "strike_only": {
+      "a1": {
+        "below_75": 2,
+        "minimum_ink_height": 16,
+        "narrowest": {
+          "identical_to_source": false,
+          "ink_height": 16,
+          "name": "兵力点损失少于 105 个（当前：105）",
+          "panel": "description",
+          "source_width": 351,
+          "width": 249,
+          "width_ratio": 0.7094
+        }
+      },
+      "a2": {
+        "below_75": 2,
+        "minimum_ink_height": 16,
+        "narrowest": {
+          "identical_to_source": false,
+          "ink_height": 16,
+          "name": "兵力点损失少于 105 个（当前：105）",
+          "panel": "description",
+          "source_width": 351,
+          "width": 249,
+          "width_ratio": 0.7094
+        }
+      },
+      "ink_height": {
+        "same": 32,
+        "shorter": 0,
+        "taller": 0
+      },
+      "names": 32,
+      "original_pixels_restored": 0,
+      "original_width_restored": 0,
+      "row_width": {
+        "narrower": 0,
+        "same": 65,
+        "wider": 0
+      },
+      "rows": 65,
+      "width": {
+        "narrower": 0,
+        "same": 32,
+        "wider": 0
+      }
+    },
+    "titles": {
+      "a1": {
+        "below_75": 48,
+        "minimum_ink_height": 17,
+        "narrowest": {
+          "identical_to_source": false,
+          "ink_height": 18,
+          "name": "克拉斯诺格瓦尔杰伊斯克",
+          "panel": "primary",
+          "source_width": 264,
+          "width": 131,
+          "width_ratio": 0.49621
+        }
+      },
+      "a2": {
+        "below_75": 10,
+        "minimum_ink_height": 17,
+        "narrowest": {
+          "identical_to_source": false,
+          "ink_height": 20,
+          "name": "Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师",
+          "panel": "score",
+          "source_width": 513,
+          "width": 267,
+          "width_ratio": 0.52047
+        }
+      },
+      "ink_height": {
+        "same": 2738,
+        "shorter": 0,
+        "taller": 106
+      },
+      "names": 2844,
+      "original_pixels_restored": 139,
+      "original_width_restored": 139,
+      "row_width": {
+        "narrower": 0,
+        "same": 24537,
+        "wider": 1605
+      },
+      "rows": 26142,
+      "width": {
+        "narrower": 0,
+        "same": 2642,
+        "wider": 202
+      }
+    },
+    "unit": "One unstruck string per field. row_width counts repeated unstruck rows."
+  },
+  "reference_scale": 150,
+  "scratch_space_prefix": {
+    "bonus": [],
+    "description": [],
+    "primary": [],
+    "score": []
+  },
+  "shared": {
+    "controls": {
+      "campaign": {
+        "count": 3,
+        "style": "score.objective_font_turns"
+      },
+      "captured_reward": {
+        "count": 4,
+        "style": "objective.objective_font"
+      },
+      "extra_current": {
+        "count": 3,
+        "style": "score.objective_font_turns"
+      },
+      "extra_earned": {
+        "count": 3,
+        "style": "score.objective_font_turns"
+      },
+      "modifier": {
+        "count": 8,
+        "style": "score.objective_font"
+      },
+      "near_primary": {
+        "count": 68,
+        "style": "objective.subtitle_font"
+      },
+      "near_score": {
+        "count": 88,
+        "style": "score.objective_font_turns"
+      },
+      "objective_tab": {
+        "count": 1,
+        "style": "objective.subtitle_font"
+      },
+      "primary_turn": {
+        "count": 17,
+        "style": "objective.subtitle_font"
+      },
+      "result_counts": {
+        "count": 3,
+        "style": "score.objective_font_turns"
+      },
+      "result_losses": {
+        "count": 2,
+        "style": "score.objective_font_turns"
+      },
+      "result_names": {
+        "count": 4,
+        "style": "score.objective_font"
+      },
+      "reward": {
+        "count": 4,
+        "style": "objective.objective_font"
+      },
+      "score_current": {
+        "count": 2,
+        "style": "score.objective_font_turns"
+      },
+      "score_earned": {
+        "count": 5,
+        "style": "score.objective_font_turns"
+      },
+      "score_turn": {
+        "count": 22,
+        "style": "score.objective_font_turns"
+      }
+    },
+    "live_game_tested": false,
+    "scales": {
+      "100": {
+        "clipped_runs": 0,
+        "deadlines": 39,
+        "same_pixels": 198,
+        "spacing": {
+          "primary_turn": {
+            "count": 17,
+            "max_saved_px": 21,
+            "min_saved_px": 21
+          },
+          "score_turn": {
+            "count": 22,
+            "max_saved_px": 26,
+            "min_saved_px": 26
+          }
+        }
+      },
+      "150": {
+        "clipped_runs": 0,
+        "deadlines": 39,
+        "same_pixels": 198,
+        "spacing": {
+          "primary_turn": {
+            "count": 17,
+            "max_saved_px": 31,
+            "min_saved_px": 31
+          },
+          "score_turn": {
+            "count": 22,
+            "max_saved_px": 38,
+            "min_saved_px": 38
+          }
+        }
+      },
+      "200": {
+        "clipped_runs": 0,
+        "deadlines": 39,
+        "same_pixels": 198,
+        "spacing": {
+          "primary_turn": {
+            "count": 17,
+            "max_saved_px": 42,
+            "min_saved_px": 42
+          },
+          "score_turn": {
+            "count": 22,
+            "max_saved_px": 52,
+            "min_saved_px": 52
+          }
+        }
+      }
+    }
+  },
+  "vertical": {
+    "ink_alpha_min": 1,
+    "new_contact": "neither before, either after",
+    "overlap": "same pixel",
+    "panel_cropped": false,
+    "scales": {
+      "100": {
+        "after_overlap": 54356,
+        "after_touch_only": 47452,
+        "before_overlap": 103612,
+        "before_touch_only": 2000,
+        "cleared_overlap": 49256,
+        "examples": {
+          "before_overlap": {
+            "description": "保持单位存活",
+            "name": "拯救意大利！",
+            "shared_after": 13,
+            "shared_before": 13,
+            "strike": false,
+            "strike_description": false,
+            "vertical_neighbors_after": 38,
+            "vertical_neighbors_before": 38
+          }
+        },
+        "increased_existing_overlap": 0,
+        "max_shared_pixels_after": 32,
+        "max_shared_pixels_before": 38,
+        "new_contact": 0,
+        "new_overlap": 0
+      },
+      "150": {
+        "after_overlap": 0,
+        "after_touch_only": 4231,
+        "before_overlap": 4000,
+        "before_touch_only": 99245,
+        "cleared_overlap": 4000,
+        "examples": {
+          "before_overlap": {
+            "description": "兵力点损失少于 26 个（当前：0）",
+            "name": "解救施特默尔曼集群",
+            "shared_after": 0,
+            "shared_before": 1,
+            "strike": false,
+            "strike_description": false,
+            "vertical_neighbors_after": 0,
+            "vertical_neighbors_before": 13
+          }
+        },
+        "increased_existing_overlap": 0,
+        "max_shared_pixels_after": 0,
+        "max_shared_pixels_before": 1,
+        "new_contact": 0,
+        "new_overlap": 0
+      },
+      "200": {
+        "after_overlap": 2602,
+        "after_touch_only": 2127,
+        "before_overlap": 75632,
+        "before_touch_only": 27725,
+        "cleared_overlap": 73030,
+        "examples": {
+          "before_overlap": {
+            "description": "保持单位存活",
+            "name": "拯救意大利！",
+            "shared_after": 2,
+            "shared_before": 2,
+            "strike": false,
+            "strike_description": false,
+            "vertical_neighbors_after": 8,
+            "vertical_neighbors_before": 8
+          }
+        },
+        "increased_existing_overlap": 0,
+        "max_shared_pixels_after": 6,
+        "max_shared_pixels_before": 11,
+        "new_contact": 0,
+        "new_overlap": 0
+      }
+    },
+    "touch_only": "vertical neighbors without overlap",
+    "unique_pairs": 105612
+  },
+  "wheel_sha256": "84f2d9610b216bd13d2b9a2a26f0e7d31791f4564a7d5a8bc3048919ec2b678a",
+  "widths": {
+    "bonus": {
+      "scales": {
+        "100": {
+          "budget": 169,
+          "minimum_gap_a1": 1,
+          "minimum_gap_after": 1,
+          "minimum_gap_before": -99,
+          "overflow_after": 0,
+          "overflow_before": 11,
+          "rows": 9203
+        },
+        "150": {
+          "budget": 255,
+          "minimum_gap_a1": 3,
+          "minimum_gap_after": 3,
+          "minimum_gap_before": -147,
+          "overflow_after": 0,
+          "overflow_before": 5,
+          "rows": 9203
+        },
+        "200": {
+          "budget": 338,
+          "minimum_gap_a1": 2,
+          "minimum_gap_after": 2,
+          "minimum_gap_before": -198,
+          "overflow_after": 0,
+          "overflow_before": 11,
+          "rows": 9203
+        }
+      },
+      "selected_names": 2,
+      "selected_rows": 11,
+      "stock_rules": 2,
+      "wider_body_rows": 5
+    },
+    "description": {
+      "scales": {
+        "100": {
+          "budget": 169,
+          "minimum_gap_a1": 2,
+          "minimum_gap_after": 2,
+          "minimum_gap_before": -65,
+          "overflow_after": 0,
+          "overflow_before": 602,
+          "rows": 9203
+        },
+        "150": {
+          "budget": 255,
+          "minimum_gap_a1": 4,
+          "minimum_gap_after": 4,
+          "minimum_gap_before": -96,
+          "overflow_after": 0,
+          "overflow_before": 602,
+          "rows": 9203
+        },
+        "200": {
+          "budget": 338,
+          "minimum_gap_a1": 3,
+          "minimum_gap_after": 3,
+          "minimum_gap_before": -131,
+          "overflow_after": 0,
+          "overflow_before": 602,
+          "rows": 9203
+        }
+      },
+      "selected_names": 31638,
+      "selected_rows": 602,
+      "stock_rules": 96,
+      "supplement": {
+        "100": {
+          "budget": 169,
+          "minimum_gap_a1": 2,
+          "minimum_gap_after": 2,
+          "minimum_gap_before": -79,
+          "overflow_after": 0,
+          "overflow_before": 31621,
+          "rows": 32053
+        },
+        "150": {
+          "budget": 255,
+          "minimum_gap_a1": 4,
+          "minimum_gap_after": 4,
+          "minimum_gap_before": -117,
+          "overflow_after": 0,
+          "overflow_before": 31621,
+          "rows": 32053
+        },
+        "200": {
+          "budget": 338,
+          "minimum_gap_a1": 3,
+          "minimum_gap_after": 3,
+          "minimum_gap_before": -159,
+          "overflow_after": 0,
+          "overflow_before": 31621,
+          "rows": 32053
+        }
+      }
+    },
+    "primary": {
+      "scales": {
+        "100": {
+          "budget": 169,
+          "minimum_gap_a1": 3,
+          "minimum_gap_after": 3,
+          "minimum_gap_before": -83,
+          "overflow_after": 0,
+          "overflow_before": 364,
+          "rows": 7361
+        },
+        "150": {
+          "budget": 255,
+          "minimum_gap_a1": 7,
+          "minimum_gap_after": 6,
+          "minimum_gap_before": -123,
+          "overflow_after": 0,
+          "overflow_before": 364,
+          "rows": 7361
+        },
+        "200": {
+          "budget": 338,
+          "minimum_gap_a1": 6,
+          "minimum_gap_after": 7,
+          "minimum_gap_before": -166,
+          "overflow_after": 0,
+          "overflow_before": 364,
+          "rows": 7361
+        }
+      },
+      "selected_names": 36,
+      "selected_rows": 345,
+      "side_spacing_changed_rows": 3037,
+      "stock_rules": 36,
+      "wider_body_rows": 872
+    },
+    "score": {
+      "scales": {
+        "100": {
+          "budget": 224,
+          "minimum_gap_a1": 3,
+          "minimum_gap_after": 3,
+          "minimum_gap_before": -163,
+          "overflow_after": 0,
+          "overflow_before": 288,
+          "rows": 16564
+        },
+        "150": {
+          "budget": 337,
+          "minimum_gap_a1": 12,
+          "minimum_gap_after": 12,
+          "minimum_gap_before": -231,
+          "overflow_after": 0,
+          "overflow_before": 261,
+          "rows": 16564
+        },
+        "200": {
+          "budget": 448,
+          "minimum_gap_a1": 5,
+          "minimum_gap_after": 5,
+          "minimum_gap_before": -327,
+          "overflow_after": 0,
+          "overflow_before": 426,
+          "rows": 16564
+        }
+      },
+      "selected_names": 27,
+      "selected_rows": 280,
+      "side_spacing_changed_rows": 6146,
+      "stock_rules": 27,
+      "wider_body_rows": 1103
+    }
+  }
+}
