@@ -17,6 +17,8 @@
 - **基础包**　[正式版验收](UoC2-ZH/reports/v1.5.3-stable-acceptance.md)保留受测候选 ZIP 和两份 CSV 的全部字节。相对 v1.5.2 [修订 297 条](UoC2-ZH/release/v1.5.3/相比稳定版的改动.csv)，[补齐 10 键](UoC2-ZH/reports/recheck-152/supplements.csv)。16,805 个已复核英文分支、36 个中文独有形式和 10 个补缺合计 16,851 个词典分支。[22 条暂译](UoC2-ZH/release/v1.5.3/后续版本待校对.csv)继续保留。
 - **增强包**　2026-12-26，v1.0.0-rc.1 通过[正式版验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)并原样转正。保留受测 ZIP 和包内候选说明，已安装者无需重装。《北风行动》验证了单装、联装和只撤回 `UoC2-ZH-Enhanced` 后的显示。两类增援点击与部署见[原组合实测](UoC2-ZH/reports/v1.5.3-game-test.md)。
 
+专项进度另见[增强包版本计划](ROADMAP.md#增强包版本计划)。D1、D2 的基本目标已完成。增强 v1.1.0-rc.1 的实机验收暂停。D3 已确定[共享字体方案](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)，尚无安装包。
+
 ## 来源候选 v1.5.3-rc.1 与 D1 Alpha 7
 
 [基础候选](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3-rc.1/UoC2-ZH/release/v1.5.3-rc.1/manifest.json)已原样晋升。[D1 Alpha 7](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/release/d1-alpha7/manifest.json)保留原标签和[构建证据](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d1-alpha7/UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md)。试装版的目录名和说明只适用于该归档。
@@ -87,7 +89,7 @@
 | 简体中文界面增强 | `enhanced-vX.Y.Z`，候选加 `-rc.N` | 兼容性修复递增修订号，纳入已验收的新功能递增次版本 |
 
 1. 每次发布都给出明确的配套组合。主页并列展示两个下载链接、各自的正式或候选状态与验收范围。一个包转正不会改变另一个包的状态。
-2. 修改部队名、兵种或配对关系，必须用新词典复验 D1。新增名称、分行、徽章和副标题均须复核。出现不匹配时先更新增强资源，再推荐新组合。
+2. 修改部队名、兵种或配对关系，必须用新词典复验 D1。新增名称、分行、徽章和副标题均须复核。出现不匹配时先更新增强资源，再推荐新组合。改动目标、司令部名称或其共用字体时，按[配套检查](MAINTENANCE.md#两包配套与兼容性)复查所有使用位置。
 3. 仅修改与增强无关的正文，复核后可沿用现有增强包。只更新增强资源时同样可沿用已核验的基础包。未变化的一方保留原版本号和下载文件。
 4. 同批生成的两份清单互记对方的版本、标签和 ZIP SHA-256，增强清单另记基础词典指纹、Steam Build 和适用语言。复用历史制品时，在新清单和[兼容表](README.md#版本兼容表)登记新配对，保留旧清单原有记录。
 5. 每个新版本使用独立目录和附注标签。保留历史候选、Alpha、制品、清单和证据。紧急单包修复按[兼容性检查](MAINTENANCE.md#两包配套与兼容性)单列，未验证的组合不推荐。发版前按[发布清单](RELEASE_CHECKLIST.md)分别核验。

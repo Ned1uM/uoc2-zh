@@ -2,6 +2,11 @@
 
 各版本按交付当时的仓库状态和反馈范围记录。当前下载入口见[项目首页](../README.md)，新增问题见[反馈台账](../FEEDBACK.md)。
 
+## 配套与开发进度 · 2026-12-26
+
+- [增强 v1.1.0-rc.1](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 整合 D1、D2，沿用精校 v1.5.3。两项基本开发目标已完成。候选包已通过离线验收，实机对照暂缓，正式配套不变。
+- D3 完成[离线可行性研究](https://github.com/Ned1uM/uoc2-zh/blob/2d379b1bc35caa0ba8040c2a19775502c3ac8867/UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)，确定[复用 D2 额外目标粗体](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)。本次仅更新文档与研究记录。
+
 ## 界面增强 v1.0.0 · 2026-12-26
 
 - [D1 正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)配套精校 v1.5.3。基础包和原清单不变。增强 ZIP 原样沿用 v1.0.0-rc.1，已装候选版无需重装。

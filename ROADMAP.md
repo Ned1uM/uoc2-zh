@@ -4,7 +4,7 @@
 
 ## 阶段与交付条件
 
-两包按[版本规则](VERSION.md#版本规则)独立编号、配套发布。任何部队译名变化都须重新检查 D1。只改正文时按[兼容性流程](MAINTENANCE.md#两包配套与兼容性)判断能否沿用增强包。D1 已随增强 v1.0.0 正式发布。D2、D3 与 v1.6.0 按各自范围验收。[R1](#r1-深层汉化可行性研究) 独立规划，[H1 史实指挥官补全与考证](#h1-史实指挥官补全与考证)仅存档方案评估。实际阶段及暂停项见[项目状态](PROJECT_STATUS.json)。
+两包按[版本规则](VERSION.md#版本规则)独立编号、配套发布。任何部队译名变化都须重新检查 D1。只改正文时按[兼容性流程](MAINTENANCE.md#两包配套与兼容性)判断能否沿用增强包。D1、D2 已完成基本开发目标，后续以维护和回归为主。D1 已正式发布，D2 已进入增强候选。D3 已完成 Alpha 1 离线研究。[R1](#r1-深层汉化可行性研究) 独立规划，[H1 史实指挥官补全与考证](#h1-史实指挥官补全与考证)仅存档方案评估。实际阶段及暂停项见[项目状态](PROJECT_STATUS.json)。
 
 | 基础包 | 要解决的问题 | 验收依据 |
 |---|---|---|
@@ -21,14 +21,14 @@
 
 ### 增强包版本计划
 
-《统一指挥 II》简体中文界面增强按版本提供一个包。D1、D2、D3 各自试验、验收，通过后逐项纳入。历史 Alpha 和研究资料保留原标识。除已交付的试装和候选外，下表为规划。
+《统一指挥 II》简体中文界面增强按版本提供一个包。D1、D2、D3 各自试验、验收，通过后逐项纳入。历史 Alpha 和研究资料保留原标识。下表分别标明已发版本、候选状态和后续规划。
 
 | 增强包阶段 | 内容与条件 |
 |---|---|
 | D1 Alpha 7 | 已按 v1.5.3-rc.1 重算 201 个改动短名键，新增 163 个不同标题，试装标签为 `enhanced-d1-alpha7` |
 | v1.0.0 | 仅含 D1。配精校 v1.5.3 通过[离线与实机验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)，已从 v1.0.0-rc.1 原样转正 |
-| v1.1.0 | [增强 v1.1.0-rc.1](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 已配套精校 v1.5.3，合并 D1 和 D2。两包已通过离线验收，待候选实机对照 |
-| v1.2.0 | 加入 D3 司令部及长名称优化，复验已有功能 |
+| v1.1.0 | [增强 v1.1.0-rc.1](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 已配套精校 v1.5.3，合并 D1 和 D2。两份实际 ZIP 已通过离线验收，候选实机对照暂缓 |
+| v1.2.0 | 计划加入 D3 司令部。[Alpha 1](https://github.com/Ned1uM/uoc2-zh/blob/2d379b1bc35caa0ba8040c2a19775502c3ac8867/UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)完成离线研究，确定复用 D2 额外目标粗体。Alpha 2 尚未启动 |
 | v1.3.0 | 配合基础包长篇正文专项，纳入已验证的控件排版调整 |
 
 ## 反馈与专项分工
@@ -40,15 +40,15 @@
 
 ### 留作界面适配研究
 
-基础包只改词典，包含有依据的正文断行。增强包按控件选择资源。普通窗口优先使用中文专用 CSS，直接绘制的面板通过各自的 YAML 指定字体等字段，精确匹配整名时使用独立派生字体。先判定问题来源，再选最小改动。固定英文和程序传入的原始值单独登记。
+基础包只改词典，包含有依据的正文断行。增强包按控件选择资源。普通窗口优先使用中文专用 CSS，直接绘制的面板通过各自的 YAML 指定字体等字段，整名规则按控件和字体的实际共用关系维护。D1 字体独立，D3 在 D2 额外目标粗体的派生副本上追加规则。先判定问题来源，再选最小改动。固定英文和程序传入的原始值单独登记。
 
-三个专项共用[实测基准](#界面适配与实测)。[增强分支](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/ROADMAP.md)记录试验和回退条件。
+三个专项共用[实测基准](#界面适配与实测)。[增强分支](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/ROADMAP.md)记录试验和回退条件。字体分工、证据和验收口径见[增强开发规范](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md)。
 
 | 专项 | 当前证据 | 下一步验收 |
 |---|---|---|
 | D1（UI-06） | [正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)复验 5,412 个标题、10,631 个配对。《北风行动》单装、联装与独立撤回对照通过。原试装组合已实测代表性长名和两类增援的点击区 | 改动部队名称、兵种或控件时复验配对、分行、徽章与撤回 |
-| D2 目标与计分（UI-01） | 5947 会覆盖地图城市 1667 的显示，8990 为独立里程碑。保留全称。目标栏与计分栏分用两套面板配置 | 分开核对主要目标、额外目标和计分。列宁格勒－诺夫哥罗德第 2–4 回合，柳班第 12–14 回合。检查奖励、完成状态、地图和里程碑。UI-09 固定英文另记 |
-| D3 Alpha 1 司令部（UI-03 暂缓） | 波波夫、3/3 指挥点与司令部 27 指向 4197。详情有全名时优先读全名，另查同译 4190 | 获准研究时先试 `hq_sheet_chi.css` 的 `#hq_name`，保留译名。查将领、指挥点、选择器和增援提示 |
+| D2 目标与计分（UI-01） | [Alpha 4](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md)已实测页眉、完成划线与地图图例。保留 5947 全称。地图有目标时 5947 可覆盖城市键 1667，里程碑 8990 独立 | 候选实机恢复后，用实际 ZIP 对照目标、期限、分值、图例和整包撤回。共享字体变化须回归普通与划线状态。固定英文归 UI-09 |
+| D3 司令部（UI-03） | [离线对照](https://github.com/Ned1uM/uoc2-zh/blob/2d379b1bc35caa0ba8040c2a19775502c3ac8867/UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)在 288 种出场标题中找到 35 种超宽。保留名称，两个样本已验证整名缩放 | 获准后按[字体复用规范](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)适配全量。将领、指挥点、选择器和增援分别核对，复验 D1、D2 |
 
 ### 暂缓与仅登记项
 

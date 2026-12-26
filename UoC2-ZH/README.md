@@ -2,7 +2,7 @@
 
 [接手](SOL_HANDOFF.md) · [复核规则](REVIEW_PLAN.md) · [进度](PROGRESS.md) · [版本与验收](../VERSION.md) · [安装](../README.md) · [排版基准](../ROADMAP.md#界面适配与实测) · [发布后复查](reports/recheck-152/README.md)
 
-[v1.5.3 军事专名复核](reports/v1.5.3-military.md)已纳入[基础正式版 v1.5.3](reports/v1.5.3-stable-acceptance.md)，配界面增强 v1.0.0（D1）。配套版本和验收边界见[版本兼容表](../README.md#版本兼容表)与[两包发布清单](../RELEASE_CHECKLIST.md)。
+[v1.5.3 军事专名复核](reports/v1.5.3-military.md)已纳入[基础正式版 v1.5.3](reports/v1.5.3-stable-acceptance.md)。可配增强正式版 v1.0.0（D1）或候选版 v1.1.0-rc.1（D1、D2）。D3 已确定[复用 D2 字体](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)，仍在研究阶段。配套版本和验收边界见[版本兼容表](../README.md#版本兼容表)与[两包发布清单](../RELEASE_CHECKLIST.md)。
 
 ## 工作数据
 

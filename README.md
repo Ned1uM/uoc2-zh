@@ -37,6 +37,8 @@
 
 ## 发展方向
 
+D1 部队标题和 D2 目标与计分已完成基本开发目标。D1 已正式发布，D2 随增强候选版提供，候选包的实机对照暂缓。D3 司令部仅完成[离线研究](https://github.com/Ned1uM/uoc2-zh/blob/2d379b1bc35caa0ba8040c2a19775502c3ac8867/UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)，已确定[复用 D2 字体](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)，当前下载包均不含 D3。
+
 现有 16,805 个英文对应分支已完成首轮复核，另有 36 个中文独有形式。[22 条暂译](UoC2-ZH/release/v1.5.3/后续版本待校对.csv)保留待考。先按[译名规则](UoC2-ZH/REVIEW_PLAN.md#部队名称与兵种)核实文本，再单独检查控件能否完整显示。反馈见[问题台账](FEEDBACK.md)，后续计划见[路线图](ROADMAP.md)。
 
 本轮已将[发布后初稿](UoC2-ZH/reports/recheck-152/README.md)与[同类军事专名专项](UoC2-ZH/reports/v1.5.3-military.md)合入 v1.5.3。例子包括皇家东肯特团（Buffs）第4营和第22“阿尔卑斯猎兵”步兵师。五个编辑器目标全称改用中英双名，游戏短名保持原样。详见[全部改译](UoC2-ZH/release/v1.5.3/相比稳定版的改动.csv)和[独立补缺](UoC2-ZH/reports/recheck-152/supplements.csv)。
