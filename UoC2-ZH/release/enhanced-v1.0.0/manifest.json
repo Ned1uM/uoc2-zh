@@ -1,0 +1,37 @@
+{
+  "version": "v1.0.0",
+  "channel": "stable",
+  "tag": "enhanced-v1.0.0",
+  "components": [
+    "D1"
+  ],
+  "build": 25892462,
+  "language": "chi",
+  "package": "UoC2-ZH-Enhanced",
+  "archive": "UoC2-ZH-Enhanced-v1.0.0.zip",
+  "zip_sha256": "7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19",
+  "files_sha256": {
+    "OFL.txt": "5fd1420c454b105caeb8a3773d2a636aca3101d12f3f04421930db81eb6867dd",
+    "README.txt": "23e95c1ffdc91285bd6926050be57bef0749288efb19e91ceb8611958ccb4059",
+    "assets/fonts/UoC2D1Serif7-Bold.ttf": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+    "config/ui/sheets/unit.patch.yml": "c011ca6a3ecdb480769722472d837f9044a218ce7fcdbc8dd53ec0fa4e275701"
+  },
+  "base_version": "v1.5.3",
+  "base_tag": "v1.5.3",
+  "base_archive": "UoC2_ZH_Proofread-v1.5.3.zip",
+  "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+  "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+  "source_version": "D1 Alpha 7",
+  "source_tag": "enhanced-d1-alpha7",
+  "source_zip_sha256": "78a3d8855b3e68592f476bd6f967325bf163f3dc4d44d6092f90ac0684ace29b",
+  "report": "../../reports/dynamic-font-feasibility/stage2/d1-a7.json",
+  "report_sha256": "546eccb5ffbbe180927c7900e87cccfa6cd912a2e726bd0070c44fe29fb96230",
+  "automatic_language_isolation": false,
+  "live_game_tested": true,
+  "source_resources_game_tested": true,
+  "test_scope": "与 v1.0.0-rc.1 逐字节相同。精校 v1.5.3 与本包在 UI 150% 下完成《北风行动》单装、联装和独立撤回实测。两类增援的点击和部署沿用相同词典及排版资源的 Alpha 7 实测记录。任务目标判定和编辑器布局延期。",
+  "evidence": "../../reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md",
+  "source_candidate": "v1.0.0-rc.1",
+  "source_candidate_tag": "enhanced-v1.0.0-rc.1",
+  "source_candidate_zip_sha256": "7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19"
+}

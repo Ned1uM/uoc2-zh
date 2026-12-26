@@ -1,12 +1,12 @@
 # D1 · 部队名称显示
 
-**[增强候选 v1.0.0-rc.1](stage2/enhanced-v1.0.0-rc.1.md) 与精校 v1.5.3 配套。** Windows Steam Build 25892462，简体中文。按两份实际 ZIP 查词，5,412 个标题和 10,631 个配对完成离线验收，新目录实机待验。[增强候选 ZIP](../../release/enhanced-v1.0.0-rc.1/UoC2-ZH-Enhanced-v1.0.0-rc.1.zip) · [面板对照](stage2/d1-a7-150.png) · [增援对照](stage2/d1-a7-reinforcement.png)
+**[增强正式版 v1.0.0](stage2/enhanced-v1.0.0.md) 与精校 v1.5.3 配套。** Windows Steam Build 25892462，简体中文。按两份实际 ZIP 查词，5,412 个标题和 10,631 个配对完成离线验收，新目录的三项实机对照均通过。[增强正式版 ZIP](../../release/enhanced-v1.0.0/UoC2-ZH-Enhanced-v1.0.0.zip) · [面板对照](stage2/d1-a7-150.png) · [增援对照](stage2/d1-a7-reinforcement.png)
 
 新包沿用 Alpha 7 的字体、补丁和许可。源组合的实机范围保留在[主线实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md)，Alpha 6 初验另行归档。各版增强包互斥。D1 是统一增强包首项，D2 和 D3 后续纳入。主线[兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表)维护现行配套。
 
 ## 现行排版基准
 
-开启“忽略系统 UI 缩放”，只用 [UI 150%](../../../ROADMAP.md#界面适配与实测) 确定字号、位置、分行和模型遮挡。100% 等其他比例沿用相同排版，保留自动防裁切检查。轻微取整差异不单独阻止交付。增援窗按[现行实机清单](stage2/TESTS.md#增强候选实机待验)独立验收。
+开启“忽略系统 UI 缩放”，只用 [UI 150%](../../../ROADMAP.md#界面适配与实测) 确定字号、位置、分行和模型遮挡。100% 等其他比例沿用相同排版，保留自动防裁切检查。轻微取整差异不单独阻止交付。增援窗按[现行实机清单](stage2/TESTS.md#增强正式版实机验收)独立验收。
 
 ## Alpha 6 单行高度与译名规则
 

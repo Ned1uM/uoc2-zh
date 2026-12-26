@@ -15,7 +15,7 @@
 
 ## 当前配套
 
-界面增强 v1.0.0-rc.1 使用 [enhanced-v1.0.0-rc.1](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.0.0-rc.1) 标签，配套基础精校 [v1.5.3](https://github.com/Ned1uM/uoc2-zh/tree/v1.5.3)。Build 25892462，简体中文。两个包分别编号、安装和撤回。增强只收录 D1，保留候选状态。
+界面增强 v1.0.0 使用 [enhanced-v1.0.0](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.0.0) 标签，配套基础精校 [v1.5.3](https://github.com/Ned1uM/uoc2-zh/tree/v1.5.3)。Build 25892462，简体中文。两个包分别编号、安装和撤回。增强正式版只收录 D1。2026-12-26 从 [v1.0.0-rc.1](UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json) 原样转正，包内说明保留候选标识，已装候选版无需重装。
 
 | 项目 | SHA-256 |
 |---|---|
@@ -23,7 +23,7 @@
 | 精校 ZIP | `11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217` |
 | 精校词典 | `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e` |
 
-[界面增强主页与下载](README.md) · [精校主页与兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表) · [增强清单](UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json) · [新组合离线验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)
+[界面增强主页与下载](README.md) · [精校主页与兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表) · [增强清单](UoC2-ZH/release/enhanced-v1.0.0/manifest.json) · [离线与实机验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)
 
 ## 界面增强 D1 Alpha 7 归档
 

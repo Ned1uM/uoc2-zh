@@ -38,9 +38,26 @@ def check(main_release, enhanced, wheel):
             and base["archive"] == package.BASE_PACKAGE + "-" + base["version"] + ".zip",
             "Unexpected download name")
     pair = base["enhancement"]
-    require(pair["tag"] == meta["tag"] and pair["zip_sha256"] == meta["zip_sha256"]
-            and pair["components"] == meta["components"]
-            and pair["archive"] == meta["archive"] and pair["version"] == meta["version"],
+    paired = meta
+    if meta["channel"] == "stable":
+        # The frozen base manifest still names the candidate tested in game.
+        # Accept the new tag only for an exact promotion of that archive.
+        require(pair["tag"] == "enhanced-v1.0.0-rc.1" and meta["version"] == "v1.0.0"
+                and meta["live_game_tested"] is True, "Unexpected stable D1 release")
+        folder = enhanced.parent / pair["tag"]
+        paired = read_manifest(folder)
+        require(paired["channel"] == "candidate" and paired["tag"] == meta["source_candidate_tag"]
+                and paired["version"] == meta["source_candidate"]
+                and paired["archive"] == meta["package"] + "-" + paired["version"] + ".zip"
+                and paired["zip_sha256"] == meta["source_candidate_zip_sha256"] == meta["zip_sha256"]
+                and all(paired[k] == meta[k] for k in ("package", "build", "language", "components",
+                                                       "base_version", "base_tag", "base_archive",
+                                                       "base_zip_sha256", "base_yaml_sha256", "files_sha256"))
+                and (folder / paired["archive"]).read_bytes() == (enhanced / meta["archive"]).read_bytes(),
+                "Stable D1 differs from its paired candidate")
+    else:
+        require(meta["channel"] == "candidate", "Unknown D1 release channel")
+    require(all(pair[k] == paired[k] for k in ("tag", "zip_sha256", "components", "archive", "version")),
             "Base manifest points to another enhancement")
     actual = roster.read_dictionary(main_release / base["archive"], version=base["version"],
                                     zip_sha256=base["zip_sha256"], yaml_sha256=base["yaml_sha256"])
