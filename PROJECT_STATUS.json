@@ -31,6 +31,16 @@
     "source_resources_game_tested": true,
     "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md"
   },
-  "next_action": "主线正式版 v1.5.3 配界面增强候选 v1.0.0-rc.1。新组合通过离线验收与隔离撤回。来源组合已实测名称、部队及司令部增援和卡牌。待授权验证新目录实机加载及北风行动单装、联装和只撤回增强包的对照。任务目标判定和编辑器布局延期。D2、D3、正文排版和 R1 依路线图。顶层版本与证据字段对应 v1.5.1 复现基线。",
+  "d2_prototype": {
+    "version": "D2 Alpha 1",
+    "stage": "offline_prototype",
+    "base_version": "v1.5.3",
+    "enhancement_version": "v1.0.0-rc.1",
+    "live_game_tested": false,
+    "released": false,
+    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d2/d2-a1.json",
+    "report": "UoC2-ZH/reports/dynamic-font-feasibility/d2/README.md"
+  },
+  "next_action": "现行配套为精校 v1.5.3 和仅含 D1 的增强候选 v1.0.0-rc.1。来源组合已实测名称、部队及司令部增援和卡牌。待授权验证新目录实机加载及北风行动单装、联装和只撤回增强包的对照。D2 Alpha 1 独立保留离线证据，实机需另获授权，重点看列宁格勒长地名、计分完成状态、奖励、地图与里程碑。任务目标判定和编辑器布局延期。D3、正文排版和 R1 依路线图。顶层版本与证据字段对应 v1.5.1 复现基线。",
   "evidence": "v1.5.1-stable-acceptance.md"
 }

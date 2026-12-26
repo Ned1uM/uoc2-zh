@@ -1,4 +1,8 @@
-# D1 · 部队名称显示
+# 界面增强研究
+
+**[D2 Alpha 1 · 目标与计分面板](d2/README.md)** 已进入离线验证，见[原尺寸对照](d2/d2-comparison.png)与[逐项测宽](d2/d2-widths.csv)。现行增强候选只含 D1。
+
+## D1 · 部队名称显示
 
 **[增强候选 v1.0.0-rc.1](stage2/enhanced-v1.0.0-rc.1.md) 与精校 v1.5.3 配套。** Windows Steam Build 25892462，简体中文。按两份实际 ZIP 查词，5,412 个标题和 10,631 个配对完成离线验收，新目录实机待验。[增强候选 ZIP](../../release/enhanced-v1.0.0-rc.1/UoC2-ZH-Enhanced-v1.0.0-rc.1.zip) · [面板对照](stage2/d1-a7-150.png) · [增援对照](stage2/d1-a7-reinforcement.png)
 
