@@ -10,7 +10,7 @@
 |---|---|
 | v1.0.0 | 仅收录 D1，配套精校 v1.5.3。已通过[离线复验与《北风行动》三项实机对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)，从 v1.0.0-rc.1 原样转正 |
 | v1.1.0 | [v1.1.0-rc.1](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 已合并 D1 和 D2，实际 ZIP 离线验收通过。待 UI 150% 实机验证整体装入、增援操作与撤回 |
-| v1.2.0 | 在同包加入 D3 司令部及相关窗口 |
+| v1.2.0 | 计划加入 D3。已完成[Alpha 1 离线可行性研究](UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)，尚未纳入发行包 |
 | v1.3.0 | 配合基础包的正文排版，完善所需界面资源 |
 
 [当前下载与配套](README.md)由两包的版本标签定位。历史 Alpha 标签、制品、清单和测试记录原样归档。正文更新未影响增强项，可复核沿用已发增强版本。改部队名称须重新核验 D1。任务目标判定和编辑器布局延期，见[主线实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md)。
@@ -23,7 +23,7 @@
 |---|---|
 | D1 · UI-06 部队名称 | 正式组合已按实际词典回归 10,631 组标题与兵种配对。完整保留 Alpha 7 的字体与面板补丁，已[实测单装、联装及单独撤回](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收) |
 | D2 · UI-01 目标与计分 | [Alpha 1](UoC2-ZH/reports/dynamic-font-feasibility/d2/README.md)分开处理四类正文，[Alpha 2](UoC2-ZH/reports/dynamic-font-feasibility/d2/a2/README.md)收紧回合留白，[Alpha 3](UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/README.md)让六项样式共用四份字体，优化十个极窄标题。[Alpha 4](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)把页眉纳入同一套字体，重点复核塔林“北欧”师、普罗斯库罗夫页眉、完成划线及地图图例。地图有目标时优先读 5947，改 5947 会影响地图，即使保留 1667。5947 现译、城市键 1667 和独立里程碑 8990 均保留 |
-| D3 · UI-03 司令部 | 有新证据时优先试 `hq_sheet_chi.css` 的 `#hq_name`，查 4197、4190 和同类方面军。详情、选择器及增援提示分别核实名称、指挥点和将领。UI-03 暂缓，保留现译 |
+| D3 · UI-03 司令部 | [Alpha 1](UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md) 在 288 个出场标题中发现 35 个超宽。两条整名规则已在 D2 额外目标粗体的内存副本中验证，普通标题保持原样。建议后续按全量名单适配，独立复查将领、指挥点、选择器和增援提示。保留原译，仍待实机 |
 
 ### D2 离线参考
 
