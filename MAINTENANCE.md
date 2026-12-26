@@ -4,6 +4,8 @@
 
 ## 状态维护与复用
 
+[开发规范](DEVELOPMENT.md)集中维护字体分工与共享资源回归。`enhancement_work` 记录专项进展，`d2_prototype` 和 `d3_prototype` 分别追踪原型证据。D1、D2 的基本目标已完成，v1.1.0-rc.1 的实机对照暂停。
+
 - `enhancement` 保存当前正式组合，`enhancement_candidate` 单列 [D1 与 D2 候选组合](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md)。按[候选复现说明](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md#复现)检查十个成员、压缩归档、实际词典与整包撤回。不要用只识别四个文件的 D1 历史检查器验收合包。
 - [项目状态](PROJECT_STATUS.json)中的 `stable`、`candidate`、`scope` 和实测标记对应 v1.5.1 复现基线。[主线状态](https://github.com/Ned1uM/uoc2-zh/blob/main/PROJECT_STATUS.json)记录实际交付的基础包。历史构建过程见[原维护说明](https://github.com/Ned1uM/uoc2-zh/blob/5a6694178f09c8bde4a1e46b8b70709c0faa995b/MAINTENANCE.md)。
 - [增强正式清单](UoC2-ZH/release/enhanced-v1.0.0/manifest.json)记录精校 v1.5.3 的版本和指纹。基础清单仍指向来源候选。复验脚本先核对候选配对，再逐字节比对候选与正式 ZIP。按[当前配套复现](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md#复现)核验新目录、实际词典和归档证据。Alpha 7 的选档和标题并集留作[历史复现](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-report.md#复现)。
@@ -17,6 +19,12 @@
 按[主线改译检查](https://github.com/Ned1uM/uoc2-zh/blob/main/MAINTENANCE.md#改译时的长度检查)核对文本。改部队名称须复验 D1 的完整标题、兵种和模型配对，核实前导空格、标点、连字及动态名称。全名须查实际控件。改动单行后检查统一高度，双行检查人名、番号和建制断点。保留完整译名。
 
 开启“忽略系统 UI 缩放”时，按[150% 统一基准](ROADMAP.md#界面适配与实测)确定字号及位置。其他缩放沿用同一方案，保留离线防裁切检查。模型相交比例用于挑选边界样本，实际可读性看首字、面部、武器、徽章与兵种行。增援窗最终画面独立核对。
+
+## 共享字体维护
+
+D3 复用 D2 额外目标粗体。维护时按[使用位置](DEVELOPMENT.md#字体与控件)追踪原始名称、翻译及共同命中的完整字符串。D1 单位标题字体继续独立。动到共享粗体时，对照[回归与验收](DEVELOPMENT.md#回归与验收)检查 D2 与 D3，再按实际版本复验 D1。
+
+只撤回 D3 的研究改动时，一并恢复原有 D2 粗体及其引用。以[撤回与交付](DEVELOPMENT.md#撤回与交付)区分开发目录内的资源回退和玩家整包撤回。
 
 ## 官方更新
 

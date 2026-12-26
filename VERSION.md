@@ -15,7 +15,9 @@
 
 ## 当前配套
 
-**增强候选 v1.1.0-rc.1**　2026-12-26，与正式版共用精校 v1.5.3。沿用 D1 正式资源，加入 D2 Alpha 4 目标与计分排版。新 ZIP 已[离线验收](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md)，待实机对照。[候选 ZIP](UoC2-ZH/release/enhanced-v1.1.0-rc.1/UoC2-ZH-Enhanced-v1.1.0-rc.1.zip) · [清单](UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json) · [附注标签](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.1.0-rc.1)
+D1、D2 已完成基本开发目标。下表与链接保留各自的发行状态。D3 按[开发规范](DEVELOPMENT.md#d3-字体复用)复用 D2 额外目标粗体，尚未纳入任何发行版。
+
+**增强候选 v1.1.0-rc.1**　2026-12-26，与正式版共用精校 v1.5.3。沿用 D1 正式资源，加入 D2 Alpha 4 目标与计分排版。新 ZIP 已[离线验收](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md)，候选实机对照暂缓。[候选 ZIP](UoC2-ZH/release/enhanced-v1.1.0-rc.1/UoC2-ZH-Enhanced-v1.1.0-rc.1.zip) · [清单](UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json) · [附注标签](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.1.0-rc.1)
 
 候选 ZIP SHA-256 为 `96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90`。
 

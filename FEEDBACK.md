@@ -2,12 +2,14 @@
 
 当前组合为基础精校 [v1.5.3](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-stable-acceptance.md)与界面增强正式版 [v1.0.0](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)，Steam Build 25892462。研究归档保留 v1.5.1 复现基线。处理顺序见[研究路线](ROADMAP.md)，调用与复查依据见主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)。截图未确认的安装指纹、缩放或具体词条不作实测结论。
 
+D1、D2 已完成基本开发目标。D1 已随 v1.0.0 正式发布，D2 所在的 [v1.1.0-rc.1](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 实机对照暂停。D3 的[共享字体方案](DEVELOPMENT.md#d3-字体复用)已确定，目前只有离线证据。
+
 ## 界面与排版
 
 | 编号 | 首次反馈版本 | 现象与证据 | 处理状态 |
 |---|---|---|---|
 | UI-06 · 部队长名 | v1.5.0-rc.2 | 原版已会越界。瓦迪阿卡利特的 10379、10848 应与其他场景的 10375、10845 联查，10379 不得与 10386 混淆。另见[缺编长名](#rc2-部队长名称补充反馈) | P2 · 增强正式版沿用 Alpha 7 的字体和补丁，新组合的 10,631 组配对在三种画布上均通过离线回归。旧组合已实测部队标题、增援与卡牌。新目录加载和《北风行动》的三项对照均[实测通过](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收)。详见[配套反馈](#现行配套反馈) |
-| UI-01 · 目标与时限 | v1.1.0-rc.1 | 列宁格勒-诺夫哥罗德战役第二个主目标（ID 1、50 声望）。5947 `id_objective_name_brief_Krasnogvardeysk` 与回合期限重叠。150% 下官方“克拉斯诺伐迪斯克”也重叠，精校“克拉斯诺格瓦尔杰伊斯克”加重 | P2 · [原版对照](UoC2-ZH/reports/v1.5.1-game-test.md)已复现。[D2 Alpha 3](UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/README.md)保留全称，150% 离线名称由 Alpha 2 的 166 增至 180 px，连期限共占 263 / 267 px。Alpha 3 实机开局已确认该目标与期限能分开显示，点击可定位。[Alpha 4](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)保留其字模，新增页眉及完成划线检查。计分长名与图例高亮已通过[原型实测](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md)，[v1.1.0-rc.1](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 已通过离线复验，保留反馈至候选实机对照。柳班额外目标、追踪分数及难度期限见[离线参考](ROADMAP.md#d2-离线参考) |
+| UI-01 · 目标与时限 | 基础精校 v1.1.0-rc.1 | 列宁格勒-诺夫哥罗德战役第二个主目标（ID 1、50 声望）。5947 `id_objective_name_brief_Krasnogvardeysk` 与回合期限重叠。150% 下官方“克拉斯诺伐迪斯克”也重叠，精校“克拉斯诺格瓦尔杰伊斯克”加重 | P2 · [原版对照](UoC2-ZH/reports/v1.5.1-game-test.md)已复现。[D2 Alpha 3](UoC2-ZH/reports/dynamic-font-feasibility/d2/a3/README.md)保留全称，150% 离线名称由 Alpha 2 的 166 增至 180 px，连期限共占 263 / 267 px。Alpha 3 实机开局已确认该目标与期限能分开显示，点击可定位。[Alpha 4](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)保留其字模，新增页眉及完成划线检查。计分长名与图例高亮已通过[原型实测](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md)，[v1.1.0-rc.1](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 已通过离线复验，保留反馈至候选实机对照。柳班额外目标、追踪分数及难度期限见[离线参考](ROADMAP.md#d2-离线参考) |
 | UI-03 · 方面军 | 基础精校 v1.1.0-rc.1 | 波波夫 3/3，“波罗的海沿岸第2方面军”左侧截断。柏林战役的 4197 与反馈吻合，4190 同译，仅见于堡垒行动名册 | [D3 Alpha 1 离线研究](UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)在 150% 重现标题 317 px、可用 228 px。整名实验缩至 217 px。未改译、未实测，保留反馈 |
 | UI-09 · 计分固定英文 | v1.5.2 | 追踪分数时，26 条目标在中文短名前后拼出 `Destroy` 或 `Keep … Alive` | P2 · [离线重放](https://github.com/Ned1uM/uoc2-zh/blob/main/UoC2-ZH/reports/localization-trace/计分面板英文拼接.csv)记录同类调用。原组合在塔曼实机确认 `Destroy` 与“消灭”并列。D2 单独检查计分布局，固定英文由 [R1](ROADMAP.md#r1-深层汉化可行性研究)评估 |
 | UI-08 · 简报换行 | v1.5.1-rc.2 | 冬季风暴行动形势 7895 在“不太可能实现”后出现大段留白，电报 7894 自动折行拆开“斯大林格勒”。两条均沿用英文 6 个换行（含末尾），官方中文为连续正文。`briefing.yml` 使用 `multiline`，正文字号 14、宽 444 | P2 · 已确认，纳入[长篇正文专项](ROADMAP.md#长篇文本换行与排版优化)。按空白分词复验战役电报、选关侧栏与可进入的独立剧本弹窗 |
@@ -21,6 +23,7 @@
 
 ### D3 司令部离线观察
 
+- 已确定复用 `UoC2D2Bonus4`。35 种超宽名称中已有 2 种试做整名缩放，另有 33 种待适配。253 种正常名称应保持原样。新增规则后复查 D2 普通、划线和补空格状态。
 - 另见将领“康斯坦丁内斯库·克拉普斯”宽 238 px，超过右栏 10 px。姓名下沿与分隔线的关系仍需实机核对。UI-07 保持暂缓。
 - 三辆卡车的指挥范围提示在原版多行控件中把右括号单独排到下一行。选择器 NW 存在边缘风险，尚未实机确认。见[关联窗口](UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md#指挥点将领与其他窗口)。
 
@@ -40,7 +43,7 @@ v1.5.1-rc.2 截图中“步兵师（摩托化）（缺编）”左端番号被�
 
 原组合实机测试使用 v1.5.3-rc.1 与 Alpha 7。部队和司令部增援实测均可从列表左右边缘点击进入部署。卡牌翻面、已用卡回收及未用卡声望结算已按实机记录核对。新组合已通过离线加载及隔离撤回。《北风行动》新目录的单装、联装和独立撤回实测通过。[原组合实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md) · [正式版验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)
 
-部分目标名称与时限重叠、右下司令部详情长名裁切。任务目标判定和编辑器布局延期。
+使用增强正式版时仍可能看到目标与时限重叠。D2 原型已改善这些样本。当前两个增强版本的司令部详情仍沿用原排版。任务目标判定和编辑器布局延期。
 
 ## 如何记录
 

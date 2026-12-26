@@ -1,8 +1,12 @@
 # 界面增强研究
 
-**[D3 Alpha 1 · 司令部离线研究](d3/README.md)** 查明指挥点和名称在同一行分配宽度，比较统一改字号和两条整名匹配。已验证额外目标粗体的内存复用，未出试装包。[原尺寸对照](d3/d3-comparison.png) · [逐项测量](d3/d3-widths.csv) · [数据](d3/d3.json)
+[开发规范](../../../DEVELOPMENT.md) · [字体分工](../../../DEVELOPMENT.md#字体与控件) · [回归与验收](../../../DEVELOPMENT.md#回归与验收)
 
-**[界面增强 v1.1.0-rc.1](rc11/README.md)** 在同一增强目录合并 D1 和 D2，配套精校 v1.5.3。[实际 ZIP 离线验收](rc11/acceptance.json)已通过，待候选版本实机对照。
+D1、D2 已完成基本开发目标。D1 已正式发布，D2 随增强候选提供。下列试验按当时的输入和证据保存。
+
+**[D3 Alpha 1 · 司令部离线研究](d3/README.md)** 查明指挥点和名称在同一行分配宽度，比较统一改字号和两条整名匹配。已确定复用 D2 额外目标粗体，现有两条规则仅在内存中验证，未出试装包。[原尺寸对照](d3/d3-comparison.png) · [逐项测量](d3/d3-widths.csv) · [数据](d3/d3.json)
+
+**[界面增强 v1.1.0-rc.1](rc11/README.md)** 在同一增强目录合并 D1 和 D2，配套精校 v1.5.3。[实际 ZIP 离线验收](rc11/acceptance.json)已通过，候选版本实机对照暂停。
 
 **[D2 Alpha 4 · 战役页眉与计分长名称](d2/a4/README.md)** 保留四份字体，修正普罗斯库罗夫页眉的越框，扩大塔林“北欧”师计分行的汉字字面。已离线验证完成划线、图例与独立撤回。见[原尺寸对照](d2/a4/a4-comparison.png)、[三档测宽](d2/a4/a4-widths.csv)和[完整记录](d2/a4/a4.json)。原型已通过 [UI 150% 实机复核](d2/a4/live-test.md)，当前增强正式版 v1.0.0 只含 D1。
 
@@ -12,7 +16,7 @@
 
 **[增强正式版 v1.0.0](stage2/enhanced-v1.0.0.md) 与精校 v1.5.3 配套。** Windows Steam Build 25892462，简体中文。按两份实际 ZIP 查词，5,412 个标题和 10,631 个配对完成离线验收，新目录的三项实机对照均通过。[增强正式版 ZIP](../../release/enhanced-v1.0.0/UoC2-ZH-Enhanced-v1.0.0.zip) · [面板对照](stage2/d1-a7-150.png) · [增援对照](stage2/d1-a7-reinforcement.png)
 
-新包沿用 Alpha 7 的字体、补丁和许可。源组合的实机范围保留在[主线实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md)，Alpha 6 初验另行归档。各版增强包互斥。D1 是统一增强包首项，D2 和 D3 后续纳入。主线[兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表)维护现行配套。
+增强 v1.0.0 沿用 Alpha 7 的字体、补丁和许可。源组合的实机范围保留在[主线实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md)，Alpha 6 初验另行归档。各版增强包互斥。D3 尚未进入发行包。主线[兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表)维护现行配套。
 
 ## 现行排版基准
 

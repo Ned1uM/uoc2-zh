@@ -18,7 +18,7 @@
 
 ## 部队标题
 
-[UI 150% 原尺寸对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-150.png) · [增援内部画布](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-reinforcement.png) · [实机清单](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收) · [安装与撤回](#基础汉化包的安装与卸载)
+[UI 150% 原尺寸对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-150.png) · [增援内部画布](UoC2-ZH/reports/dynamic-font-feasibility/stage2/d1-a7-reinforcement.png) · [D1 正式版实机记录](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收) · [安装与撤回](#基础汉化包的安装与卸载)
 
 配套词典的 6,399 个有来源的短名键对应 5,412 个标题和 10,631 个已知标题与兵种配对。整名匹配保留 Buffs 和完整人名，单行沿用统一高度，极长称号按语义分成两行。两张图沿用 Alpha 7 的原尺寸离线栅格。受测旧组合的画面及增援点击见[主线实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md)。
 
@@ -38,7 +38,9 @@
 
 ## 研究计划
 
-增强包以 D1 起步，D2、D3 及正文排版配套按版本纳入。[阶段与交付条件](ROADMAP.md#阶段与交付条件) · [主线版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则) · [本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
+D1、D2 已完成基本开发目标，后续以维护和回归为主。增强 v1.1.0-rc.1 的实机验收暂缓。[D3 司令部研究](UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)已验证两个长名样本，确定复用 D2 额外目标粗体。现有安装包不含 D3。
+
+[开发规范](DEVELOPMENT.md) · [原尺寸离线对照](UoC2-ZH/reports/dynamic-font-feasibility/d3/d3-comparison.png) · [阶段与交付条件](ROADMAP.md#阶段与交付条件) · [主线版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则) · [本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
 
 ## 项目导航
 

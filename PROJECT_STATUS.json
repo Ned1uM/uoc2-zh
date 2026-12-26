@@ -14,7 +14,7 @@
   ],
   "paused": [
     "22条暂译待补证，详见 UoC2-ZH/release/v1.5.1/后续版本待校对.csv",
-    "UI-04、UI-07 暂缓，UI-03 仅恢复 D3 离线研究",
+    "UI-04、UI-07 暂缓，UI-09 固定英文归 R1。增强 v1.1.0-rc.1 实机对照暂停。",
     "长篇正文与全量排查分阶段进行，尚未启动"
   ],
   "enhancement": {
@@ -48,7 +48,7 @@
     "report": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md",
     "live_evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md"
   },
-  "next_action": "精校 v1.5.3 配增强正式版 v1.0.0（D1）或候选版 v1.1.0-rc.1（D1、D2）。候选实机对照按用户要求暂停。D3 Alpha 1 完成离线研究，未打包。建议获准后在 Alpha 2 复用额外目标粗体，逐项处理 35 个超宽司令部标题，复查将领行和 D2。任务判定和编辑器延期，计分固定英文归 R1。顶层字段对应 v1.5.1 复现基线。",
+  "next_action": "D1、D2 已完成基本开发目标，转入维护与回归。增强 v1.1.0-rc.1 实机验收暂停，正式增强版仍为 v1.0.0。D3 已确定复用 D2 额外目标粗体。Alpha 2 尚未启动，获准后再处理 35 个超宽标题，复查将领行、共享字模及撤回。任务判定和编辑器适配延期。顶层版本与词典字段对应 v1.5.1 复现基线。",
   "evidence": "v1.5.1-stable-acceptance.md",
   "enhancement_candidate": {
     "version": "v1.1.0-rc.1",
@@ -84,5 +84,29 @@
     "report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md",
     "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d3/d3.json",
     "evidence_sha256": "2acf3321f5c4615883ed30ee1531f225c9adbbab3748ccec81ffdef6965bc2c2"
+  },
+  "enhancement_work": {
+    "development_guide": "DEVELOPMENT.md",
+    "D1": {
+      "basic_goal_met": true,
+      "focus": "maintenance_and_regression",
+      "stable_since": "v1.0.0"
+    },
+    "D2": {
+      "basic_goal_met": true,
+      "focus": "maintenance_and_regression",
+      "candidate": "v1.1.0-rc.1",
+      "prototype_live_tested": true
+    },
+    "D3": {
+      "stage": "offline_feasibility",
+      "prototype": "D3 Alpha 1",
+      "font_reuse": "approved",
+      "shared_with": "D2",
+      "source_family": "UoC2D2Bonus4",
+      "source_member": "assets/fonts/UoC2D2Bonus4-Bold.ttf",
+      "implemented_in_release": false,
+      "report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md"
+    }
   }
 }
