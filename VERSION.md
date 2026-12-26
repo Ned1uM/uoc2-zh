@@ -7,7 +7,10 @@
 | 制品与状态 | 标签 | ZIP SHA-256 |
 |---|---|---|
 | [基础包 v1.5.3](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3/UoC2-ZH/release/v1.5.3/UoC2_ZH_Proofread-v1.5.3.zip) · 正式版 | `v1.5.3` | `11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217` |
+| [增强包 v1.1.0-rc.1](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.1.0-rc.1/UoC2-ZH/release/enhanced-v1.1.0-rc.1/UoC2-ZH-Enhanced-v1.1.0-rc.1.zip) · 候选版，含 D1 和 D2 | `enhanced-v1.1.0-rc.1` | `96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90` |
 | [增强包 v1.0.0](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/UoC2-ZH-Enhanced-v1.0.0.zip) · 正式版，仅含 D1 | `enhanced-v1.0.0` | `7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19` |
+
+2026-12-26，增强候选沿用精校 v1.5.3 和 D1 正式版资源，加入 D2 目标与计分排版。两包已通过[离线验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md)，候选 ZIP 尚未实机对照。新增配对登记在[候选清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json)和[版本兼容表](README.md#版本兼容表)，正式组合保持不变。
 
 [增强正式清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/manifest.json)和[版本兼容表](README.md#版本兼容表)登记当前组合。[基础清单](UoC2-ZH/release/v1.5.3/manifest.json)保留首发时配套的 v1.0.0-rc.1 记录。基础包的 `strings.yml` SHA-256 为 `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e`。
 

@@ -19,7 +19,7 @@
     "H1 史实指挥官补全与考证仅存档方案评估，暂不立项，未排期，见 ROADMAP.md",
     "编辑器布局与任务目标判定一起延期。后续核对塔曼截止回合、摩拉维亚-布拉格战役战俘数恰好达到 135 的结算。"
   ],
-  "next_action": "现行正式组合为精校 v1.5.3 与界面增强 v1.0.0（D1）。《北风行动》单装、联装和独立撤回实测通过。改动部队名称须复验 D1。后续增强按路线图分别验收，任务目标判定和编辑器布局延期。",
+  "next_action": "正式配套为精校 v1.5.3 与增强 v1.0.0（D1）。同一精校包配增强 v1.1.0-rc.1（D1、D2）已通过实际 ZIP 离线验收。获准后按 UI 150% 实测基础包单装、联装及整个增强包撤回，复查增援点击。任务判定和编辑器布局延期，计分固定英文归 R1。",
   "evidence": "v1.5.3-stable-acceptance.md",
   "enhancement": {
     "version": "v1.0.0",
@@ -38,5 +38,25 @@
     "base_tag": "v1.5.3",
     "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
     "evidence": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md"
+  },
+  "enhancement_candidate": {
+    "version": "v1.1.0-rc.1",
+    "tag": "enhanced-v1.1.0-rc.1",
+    "archive": "UoC2-ZH-Enhanced-v1.1.0-rc.1.zip",
+    "zip_sha256": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
+    "components": [
+      "D1",
+      "D2"
+    ],
+    "base_version": "v1.5.3",
+    "base_tag": "v1.5.3",
+    "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+    "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+    "live_game_tested": false,
+    "source_resources_game_tested": true,
+    "stage": "awaiting_game_test",
+    "offline_verified": true,
+    "manifest": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json",
+    "evidence": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md"
   }
 }
