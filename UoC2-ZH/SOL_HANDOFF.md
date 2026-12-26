@@ -15,8 +15,8 @@ python -B -X utf8 tools/project_status.py
 
 ## 当前工作与下一步
 
-- **当前配套**　[精校 v1.5.3 正式版](reports/v1.5.3-stable-acceptance.md)与[界面增强 v1.0.0-rc.1 候选版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)。基础包晋升自 v1.5.3-rc.1，修订 297 条，另补 10 个无序号键。增强候选沿用 D1 Alpha 7 字体和面板补丁，新根目录为 `UoC2-ZH-Enhanced`。16,805 个英文分支已复核，保留 36 个中文独有形式和 22 条暂译。
-- **下一步**　[联装实测](reports/v1.5.3-game-test.md)已核对代表名称、增援窗口两缘点击和实际部署、卡牌结算。获准实测时，以 UI 150% 和忽略系统 UI 缩放开启的设置，在独立剧本《北风行动》同一存档对照基础包单装、新目录联装、只撤回增强后的画面。确认无误再申请增强包转正。任务目标判定和编辑器布局一并延期。
+- **当前配套**　[精校 v1.5.3 正式版](reports/v1.5.3-stable-acceptance.md)与[界面增强 v1.0.0 正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)。基础包晋升自 v1.5.3-rc.1，修订 297 条，另补 10 个无序号键。增强正式版沿用 D1 Alpha 7 字体和面板补丁，新根目录为 `UoC2-ZH-Enhanced`。16,805 个英文分支已复核，保留 36 个中文独有形式和 22 条暂译。
+- **验收范围**　[原组合实测](reports/v1.5.3-game-test.md)覆盖代表名称、两类增援边缘点击与部署及卡牌结算。增强 v1.0.0-rc.1 在 UI 150% 下通过[《北风行动》三项实机对照](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)后原样转正。任务目标判定和编辑器布局一并延期。
 - **复验**　按[正式版验收](reports/v1.5.3-stable-acceptance.md)与[补缺规则](../MAINTENANCE.md#按清单加入缺键)操作。`check_release_153.py` 核验来源候选。另比对正式 ZIP 和两份 CSV 的实际指纹。历史 118 条通过 `check_revisions_152.py --historical` 重放。新改译见[专项表](reports/v1.5.3-military.csv)。不要用旧版 adjudicate.py 或 check_units.py 重写分片。
 - **边界**　UI-03、04、07 暂缓，UI-09 仅登记。D2、D3、v1.6.0 及后续版本均未启动，R1 仅规划。以[路线图](../ROADMAP.md)和[台账](../FEEDBACK.md)为准。
 

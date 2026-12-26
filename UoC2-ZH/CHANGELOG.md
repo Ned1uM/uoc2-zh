@@ -2,6 +2,11 @@
 
 各版本按交付当时的仓库状态和反馈范围记录。当前下载入口见[项目首页](../README.md)，新增问题见[反馈台账](../FEEDBACK.md)。
 
+## 界面增强 v1.0.0 · 2026-12-26
+
+- [D1 正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)配套精校 v1.5.3。基础包和原清单不变。增强 ZIP 原样沿用 v1.0.0-rc.1，已装候选版无需重装。
+- 《北风行动》同一开局验证了单装时的截断、联装后的完整双行标题及撤回后的原有显示。详见[版本兼容表](../README.md#版本兼容表)。
+
 ## v1.5.3 · 2026-12-25 · 基础包正式版
 
 - [精校 v1.5.3](release/v1.5.3/manifest.json)原样采用 v1.5.3-rc.1 的 ZIP 和两份 CSV。相比 v1.5.2 修订 297 条，补齐 10 个原版缺键。[验收与复验](reports/v1.5.3-stable-acceptance.md)。

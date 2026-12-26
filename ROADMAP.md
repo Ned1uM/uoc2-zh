@@ -1,10 +1,10 @@
 # 《统一指挥 II》简体中文精校与界面增强路线图
 
-[精校 v1.5.3 正式版](UoC2-ZH/reports/v1.5.3-stable-acceptance.md)与[界面增强 v1.0.0-rc.1 候选版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)配套发布，适用于 Windows Steam Build 25892462。版本、下载及实测范围见[版本兼容表](README.md#版本兼容表)。
+[精校 v1.5.3 正式版](UoC2-ZH/reports/v1.5.3-stable-acceptance.md)与[界面增强 v1.0.0 正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)配套发布，适用于 Windows Steam Build 25892462。版本、下载及实测范围见[版本兼容表](README.md#版本兼容表)。
 
 ## 阶段与交付条件
 
-两包按[版本规则](VERSION.md#版本规则)独立编号、配套发布。任何部队译名变化都须重新检查 D1。只改正文时按[兼容性流程](MAINTENANCE.md#两包配套与兼容性)判断能否沿用增强包。当前重点是增强候选的同场景实机对照。D2、D3 与 v1.6.0 后续推进。[R1](#r1-深层汉化可行性研究) 独立规划，[H1 史实指挥官补全与考证](#h1-史实指挥官补全与考证)仅存档方案评估。实际阶段及暂停项见[项目状态](PROJECT_STATUS.json)。
+两包按[版本规则](VERSION.md#版本规则)独立编号、配套发布。任何部队译名变化都须重新检查 D1。只改正文时按[兼容性流程](MAINTENANCE.md#两包配套与兼容性)判断能否沿用增强包。D1 已随增强 v1.0.0 正式发布。D2、D3 与 v1.6.0 按各自范围验收。[R1](#r1-深层汉化可行性研究) 独立规划，[H1 史实指挥官补全与考证](#h1-史实指挥官补全与考证)仅存档方案评估。实际阶段及暂停项见[项目状态](PROJECT_STATUS.json)。
 
 | 基础包 | 要解决的问题 | 验收依据 |
 |---|---|---|
@@ -26,7 +26,7 @@
 | 增强包阶段 | 内容与条件 |
 |---|---|
 | D1 Alpha 7 | 已按 v1.5.3-rc.1 重算 201 个改动短名键，新增 163 个不同标题，试装标签为 `enhanced-d1-alpha7` |
-| v1.0.0-rc.1 → v1.0.0 | 已交付首个统一候选，仅含 D1。与基础包 v1.5.3 完成[离线与实机验收](RELEASE_CHECKLIST.md#增强包与配套验收)后，另行申请转正 |
+| v1.0.0 | 仅含 D1。配精校 v1.5.3 通过[离线与实机验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)，已从 v1.0.0-rc.1 原样转正 |
 | v1.1.0 | 加入 D2 目标、期限与计分面板优化，复验 D1 |
 | v1.2.0 | 加入 D3 司令部及长名称优化，复验已有功能 |
 | v1.3.0 | 配合基础包长篇正文专项，纳入已验证的控件排版调整 |
@@ -46,7 +46,7 @@
 
 | 专项 | 当前证据 | 下一步验收 |
 |---|---|---|
-| D1（UI-06） | [增强候选](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)复验 5,412 个标题、10,631 个配对。原试装包已实测代表性长名和两类增援的点击区 | 在独立剧本《北风行动》选取同一存档、同一部队，对照基础包单装、增强候选联装和只移出增强包后的标题及兵种 |
+| D1（UI-06） | [正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)复验 5,412 个标题、10,631 个配对。《北风行动》单装、联装与独立撤回对照通过。原试装组合已实测代表性长名和两类增援的点击区 | 改动部队名称、兵种或控件时复验配对、分行、徽章与撤回 |
 | D2 Alpha 1 目标与计分（UI-01） | 5947 会覆盖地图城市 1667 的显示，8990 为独立里程碑。保留全称。目标栏与计分栏分用两套面板配置 | 分开核对主要目标、额外目标和计分。列宁格勒－诺夫哥罗德第 2–4 回合，柳班第 12–14 回合。检查奖励、完成状态、地图和里程碑。UI-09 固定英文另记 |
 | D3 Alpha 1 司令部（UI-03 暂缓） | 波波夫、3/3 指挥点与司令部 27 指向 4197。详情有全名时优先读全名，另查同译 4190 | 获准研究时先试 `hq_sheet_chi.css` 的 `#hq_name`，保留译名。查将领、指挥点、选择器和增援提示 |
 

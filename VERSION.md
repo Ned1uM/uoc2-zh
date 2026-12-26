@@ -7,12 +7,12 @@
 | 制品与状态 | 标签 | ZIP SHA-256 |
 |---|---|---|
 | [基础包 v1.5.3](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3/UoC2-ZH/release/v1.5.3/UoC2_ZH_Proofread-v1.5.3.zip) · 正式版 | `v1.5.3` | `11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217` |
-| [增强包 v1.0.0-rc.1](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.0.0-rc.1/UoC2-ZH/release/enhanced-v1.0.0-rc.1/UoC2-ZH-Enhanced-v1.0.0-rc.1.zip) · 候选版，仅含 D1 | `enhanced-v1.0.0-rc.1` | `7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19` |
+| [增强包 v1.0.0](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/UoC2-ZH-Enhanced-v1.0.0.zip) · 正式版，仅含 D1 | `enhanced-v1.0.0` | `7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19` |
 
-[基础清单](UoC2-ZH/release/v1.5.3/manifest.json)与[增强清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json)互记版本、标签和 ZIP 指纹。基础包的 `strings.yml` SHA-256 为 `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e`。
+[增强正式清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/manifest.json)和[版本兼容表](README.md#版本兼容表)登记当前组合。[基础清单](UoC2-ZH/release/v1.5.3/manifest.json)保留首发时配套的 v1.0.0-rc.1 记录。基础包的 `strings.yml` SHA-256 为 `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e`。
 
 - **基础包**　[正式版验收](UoC2-ZH/reports/v1.5.3-stable-acceptance.md)保留受测候选 ZIP 和两份 CSV 的全部字节。相对 v1.5.2 [修订 297 条](UoC2-ZH/release/v1.5.3/相比稳定版的改动.csv)，[补齐 10 键](UoC2-ZH/reports/recheck-152/supplements.csv)。16,805 个已复核英文分支、36 个中文独有形式和 10 个补缺合计 16,851 个词典分支。[22 条暂译](UoC2-ZH/release/v1.5.3/后续版本待校对.csv)继续保留。
-- **增强包**　[新版验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)复核字体、面板、许可、说明和隔离撤回。字体与面板补丁沿用 Alpha 7。安装目录改为 `UoC2-ZH-Enhanced`。联装实测见[原组合记录](UoC2-ZH/reports/v1.5.3-game-test.md)，新版目录的同场景实机对照尚未完成。
+- **增强包**　2026-12-26，v1.0.0-rc.1 通过[正式版验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)并原样转正。保留受测 ZIP 和包内候选说明，已安装者无需重装。《北风行动》验证了单装、联装和只撤回 `UoC2-ZH-Enhanced` 后的显示。两类增援点击与部署见[原组合实测](UoC2-ZH/reports/v1.5.3-game-test.md)。
 
 ## 来源候选 v1.5.3-rc.1 与 D1 Alpha 7
 

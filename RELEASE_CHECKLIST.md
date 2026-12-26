@@ -33,11 +33,11 @@ foreach ($script in 'check_queue','preflight','check_terms','check_interface','c
 
 - [ ] 按[兼容性检查](MAINTENANCE.md#两包配套与兼容性)核对基础版本、受测词典 SHA-256、增强包版本和所含专项。部队名、兵种或配对关系有变时必须复验 D1。单独改动正文或增强资源时，说明复用或重建依据。未验组合不得标为兼容。
 - [ ] 同批交付的两个新包在清单中互记版本、标签和 ZIP SHA-256。沿用旧包时在新清单中引用它，保留旧清单。主页并列提供两包的固定标签下载入口，明确正式或候选状态、升级旧目录的方法和撤回范围。
-- [ ] 对本次组合运行[双包复验](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0-rc.1.md)。从最终 ZIP 读取词典、字体、面板补丁、说明和许可，校验整名配对及隔离撤回。新词典若已变化，须使用对应语料与布局证据。
+- [ ] 对本次组合运行[双包复验](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)。从最终 ZIP 读取词典、字体、面板补丁、说明和许可，校验整名配对及隔离撤回。新词典若已变化，须使用对应语料与布局证据。
 - [ ] 每次增强包发版只交付一个资源包。回读 ZIP 的目录、字体、授权、中文样式、面板补丁及成员指纹，按实有内容检查。不得夹带基础词典、程序、存档或其他专项的未验资源。
 - [ ] D1 将字形覆盖、整名触发、字号与实际绘制分开核对。按定稿检查已知名称和兵种配对、普通名称外观、同高度单行、极长名双行、模型和徽章边界。无规则的标题核对默认显示。关注裁切、缺字及副标题遮挡。
 - [ ] D2、D3 等新增专项按[研究分支验收范围](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/ROADMAP.md)逐项检查，并回测既有功能。尚未纳入的专项不作为已交付功能的验收条件。
-- [ ] 首个统一增强候选 v1.0.0-rc.1 只含 D1。完成 D1 离线检查、代表场景实机对照、增援与独立撤回后，方可单独申请转为 v1.0.0。无需等待 D2 或 D3。Alpha 6 的联装初验不能代替候选验收。
+- [ ] 增强包按实际纳入的专项验收。首版 [v1.0.0](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md) 收录 D1，后续加入 D2 或 D3 时回归已有专项。记录所用制品，区分本轮实测和沿用证据。
 
 ## 实测与转正
 
