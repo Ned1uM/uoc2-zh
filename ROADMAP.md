@@ -9,7 +9,7 @@
 | 增强版本规划 | 范围与交付条件 |
 |---|---|
 | v1.0.0 | 仅收录 D1，配套精校 v1.5.3。已通过[离线复验与《北风行动》三项实机对照](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)，从 v1.0.0-rc.1 原样转正 |
-| v1.1.0 | [v1.1.0-rc.1](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 已合并 D1 和 D2，基本开发目标已完成。实际 ZIP 离线验收通过，UI 150% 下的候选实机对照暂停 |
+| v1.1.0 | [正式版](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)合并 D1 和 D2。实际 ZIP 通过三档离线验收、UI 150% 六关实测和三关整包撤回抽查，由 v1.1.0-rc.1 原样转正 |
 | v1.2.0 | 计划加入 D3。已完成[Alpha 1 离线可行性研究](UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)，确定复用 D2 额外目标粗体，尚未纳入发行包 |
 | v1.3.0 | 配合基础包的正文排版，完善所需界面资源 |
 
@@ -50,7 +50,7 @@ Alpha 4 扩大计分页可用宽度。塔林计分行的名称从 271 增至 282
 
 - **面板。** 同一 Build、场景和窗口下观察文字与模型的相对位置。记录实际窗口尺寸与 UI 设置，对照基础包单装、配套联装和实机独立撤回，必要时补官方中文对照。不要求玩家切换缩放或分辨率重复测试。
 - **离线。** 保留 100% 等其他比例的自动检查。取整引起的微小间距差异不单独阻止交付。出现实际裁切、缺字或遮挡关键信息时定位原因，有具体反馈再按原配置复现。Alpha 6 归档脚本的多画布检查保留用于复现。
-- **增援。** 44 px 为内部绘字字号。仍在 150% 下按已纳入的专项单独核对部队和司令部增援的最终显示、屏幕边缘裁切与点击区。见[现行实机清单](UoC2-ZH/reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收)及[反馈台账](FEEDBACK.md)。
+- **增援。** 44 px 为内部绘字字号。仍在 150% 下按已纳入的专项单独核对部队和司令部增援的最终显示、屏幕边缘裁切与点击区。见[两类增援实测](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md#联装实测)及[反馈台账](FEEDBACK.md)。
 
 ## 全量文本长度排查计划
 

@@ -13,11 +13,11 @@ python -B -X utf8 tools/project_status.py
 
 **交付终点为指定 GitHub 仓库。** 词条完成后给出提交链接，版本完成后给出对应包与验收记录链接。核实远端即停，不额外复制、解压到游戏目录、安装或启动游戏。无实测证据时标明未测，不据此转为稳定版。
 
-主线已将 v1.5.3-rc.1 原样晋升为 [v1.5.3 正式版](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-stable-acceptance.md)，保留 22 条暂译。研究分支的增强 v1.0.0 已按[验收与复现](reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)与该版本完成冷载、全配对回归、隔离撤回及三项实机对照，原样晋升正式版。来源 v1.5.3-rc.1 配 Alpha 7 的[实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md)覆盖部队标题、增援点击和卡牌。只启用一份增强包，适用于简体中文。
+主线已将 v1.5.3-rc.1 原样晋升为 [v1.5.3 正式版](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-stable-acceptance.md)，保留 22 条暂译。研究分支此前的增强 v1.0.0 已按[验收与复现](reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)与该版本完成冷载、全配对回归、隔离撤回及三项实机对照，原样晋升正式版。来源 v1.5.3-rc.1 配 Alpha 7 的[实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md)覆盖部队标题、增援点击和卡牌。只启用一份增强包，适用于简体中文。
 
-**排版与复测**　按[统一基准](../ROADMAP.md#界面适配与实测)开启“忽略系统 UI 缩放”。已在 150% 下完成[新根目录加载和《北风行动》的三项对照](reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收)。改部队名称须复验整名、兵种与条件配对。纯正文更新按[主线版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则)核对兼容范围。
+**排版与复测**　按[统一基准](../ROADMAP.md#界面适配与实测)开启“忽略系统 UI 缩放”。已在 150% 下完成[增强 v1.0.0 新根目录加载和《北风行动》的三项对照](reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收)。改部队名称须复验整名、兵种与条件配对。纯正文更新按[主线版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则)核对兼容范围。
 
-[增强候选 v1.1.0-rc.1](reports/dynamic-font-feasibility/rc11/README.md)与同一份精校 v1.5.3 配套。D1、D2 的基本开发目标已完成，后续以维护和回归为主。候选 ZIP 通过离线验收，实机对照按用户要求暂停。保留 D1 正式版和原型各自的验收记录。
+[增强 v1.1.0 正式版](reports/dynamic-font-feasibility/v110/README.md)与精校 v1.5.3 配套。六关实测、三关整包撤回和塔林完成态通过。来源候选 v1.1.0-rc.1 原样转正，已安装者无需重装。D1、D2 转入维护和回归。
 
 方案 B 分工见[研究路线](../ROADMAP.md#方案-b-与推进顺序)。D1、D2、D3 逐项纳入同一增强包。D3 Alpha 1 已完成[离线研究](reports/dynamic-font-feasibility/d3/README.md)。后续遵循[字体复用规范](../DEVELOPMENT.md#d3-字体复用)，在 D2 额外目标粗体副本中追加整名规则，保留 D1 字体和现有制品。Alpha 2 尚未启动，其他专项及 [R1](../ROADMAP.md#r1-深层汉化可行性研究)分别按规划推进。全项目阶段以[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)为准，调用证据和复查工具在主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)维护。
 
@@ -49,7 +49,7 @@ Superpowers 按任务选用，普通复核无需整套加载。
 ## 按请求选择流程
 
 - **研究与复现。** 按[研究索引](reports/dynamic-font-feasibility/stage2/README.md)选用检查。保留历史选档和测量值，默认只核验已有证据。未经授权不记录新制品、不改活动词典、不启动游戏。
-- **显示反馈。** 用[反馈台账](../FEEDBACK.md)定位版本、画面与文字。按[实机清单](reports/dynamic-font-feasibility/stage2/TESTS.md#增强正式版实机验收)区分单装、联装和撤回。仅提交脱敏摘要，保留必要的复现线索。不上传私人日志、游戏素材或存档。
+- **显示反馈。** 用[反馈台账](../FEEDBACK.md)定位版本、画面与文字。按[现行验收记录](reports/dynamic-font-feasibility/v110/README.md#联装实测)区分单装、联装和撤回。仅提交脱敏摘要，保留必要的复现线索。不上传私人日志、游戏素材或存档。
 - **交付。** 依[研究分支验收清单](../RELEASE_CHECKLIST.md)核对差异。仅同步获准的研究成果至 `D1/enhanced-dynamic-font`。文档维护不改变项目阶段、合并进度、发布包或标签。
 
 ## 日常收尾与合并

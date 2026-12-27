@@ -15,23 +15,24 @@
 
 ## 当前配套
 
-D1、D2 已完成基本开发目标。下表与链接保留各自的发行状态。D3 按[开发规范](DEVELOPMENT.md#d3-字体复用)复用 D2 额外目标粗体，尚未纳入任何发行版。
+精校 v1.5.3 与增强 v1.1.0 已正式配套，含 D1 和 D2。下表与链接保留各自的发行状态。D3 按[开发规范](DEVELOPMENT.md#d3-字体复用)复用 D2 额外目标粗体，尚未纳入任何发行版。
 
-**增强候选 v1.1.0-rc.1**　2026-12-26，与正式版共用精校 v1.5.3。沿用 D1 正式资源，加入 D2 Alpha 4 目标与计分排版。新 ZIP 已[离线验收](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md)，候选实机对照暂缓。[候选 ZIP](UoC2-ZH/release/enhanced-v1.1.0-rc.1/UoC2-ZH-Enhanced-v1.1.0-rc.1.zip) · [清单](UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json) · [附注标签](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.1.0-rc.1)
+**增强 v1.1.0 正式版**　2026-12-27，沿用 D1 正式资源，加入 D2 Alpha 4 目标与计分排版。通过[六关实测、撤回对照和塔林完成态复核](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)。[下载 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.1.0/UoC2-ZH/release/enhanced-v1.1.0/UoC2-ZH-Enhanced-v1.1.0.zip) · [正式清单](UoC2-ZH/release/enhanced-v1.1.0/manifest.json) · [附注标签](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.1.0)
 
-候选 ZIP SHA-256 为 `96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90`。
+2026-12-26 制作的[来源候选 v1.1.0-rc.1](UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json)及其[离线验收](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md)按原样保留。正式版只改 ZIP 外部文件名，包内说明保留候选标识。已装该候选版无需重装。
 
 ### 正式组合
 
-界面增强 v1.0.0 使用 [enhanced-v1.0.0](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.0.0) 标签，配套基础精校 [v1.5.3](https://github.com/Ned1uM/uoc2-zh/tree/v1.5.3)。Build 25892462，简体中文。两个包分别编号、安装和撤回。增强正式版只收录 D1。2026-12-26 从 [v1.0.0-rc.1](UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json) 原样转正，包内说明保留候选标识，已装候选版无需重装。
+Windows Steam Build 25892462，简体中文。基础包和增强包分别编号、安装和撤回。精校 [v1.5.3](https://github.com/Ned1uM/uoc2-zh/tree/v1.5.3) 也可配套[仅含 D1 的旧版 v1.0.0](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)。同一时间只启用一份增强包。
 
 | 项目 | SHA-256 |
 |---|---|
-| 增强 ZIP | `7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19` |
+| 增强 v1.1.0 ZIP | `96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90` |
+| 旧版增强 v1.0.0 ZIP | `7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19` |
 | 精校 ZIP | `11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217` |
 | 精校词典 | `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e` |
 
-[界面增强主页与下载](README.md) · [精校主页与兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表) · [增强清单](UoC2-ZH/release/enhanced-v1.0.0/manifest.json) · [离线与实机验收](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)
+[界面增强主页与下载](README.md) · [精校主页与兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表) · [增强清单](UoC2-ZH/release/enhanced-v1.1.0/manifest.json) · [离线与实机验收](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)
 
 ## 界面增强 D1 Alpha 7 归档
 

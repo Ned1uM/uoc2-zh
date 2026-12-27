@@ -8,8 +8,8 @@
 
 | 专项 | 已有成果 | 后续处理 |
 |---|---|---|
-| D1 部队标题 | [增强 v1.0.0 正式版](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)已完成单装、联装和撤回对照。保留完整部队名称、统一单行高度和长称号分行 | 保持字体与单位面板补丁。部队名、兵种或配对关系变化时重算配对，复核模型、徽章和副标题 |
-| D2 目标与计分 | [Alpha 4 原型](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md)通过指定场景实机验收，已与 D1 收入[增强 v1.1.0-rc.1](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) | **候选 ZIP 仅通过离线验收**。实机对照暂缓。恢复后用实际 ZIP 检查单装、联装、整包撤回及两类增援操作 |
+| D1 部队标题 | [增强 v1.0.0 正式版](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)已完成单装、联装和撤回对照。v1.1.0 沿用完整部队名称、统一单行高度和长称号分行 | 保持字体与单位面板补丁。部队名、兵种或配对关系变化时重算配对，复核模型、徽章和副标题 |
+| D2 目标与计分 | [Alpha 4 原型](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md)的已验资源与 D1 一同收入[增强 v1.1.0 正式版](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)。已实测完成态和整包撤回 | 修改字体时复查长名、页眉、计分与图例。交付前再核对两类增援和整体撤回 |
 | D3 司令部 | [Alpha 1](UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)完成离线可行性研究。只试做两条整名规则，未打包、未实机 | 后续获准开发时，按下文适配全量超宽标题。计划纳入增强 v1.2.0，Alpha 2 尚未启动 |
 
 [双包兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表)面向玩家。[项目状态](PROJECT_STATUS.json)分别保留正式版、候选版和研究阶段。[发布清单](RELEASE_CHECKLIST.md)按实际交付范围验收。
@@ -26,7 +26,7 @@
 | `UoC2D2Info4-Regular.ttf` | D2 额外目标说明、计分期限 | 动态说明、回合数、邻行间距 |
 | `UoC2D2Score4-Bold.ttf` | D2 计分名称、目标页和分数页的战役标题 | 长名称、页眉、分值和完成划线 |
 
-以[候选清单](UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json)中的文件名、来源和 SHA-256 为准。D1 为双行标题扩大了行高，三档各有 13 个司令部名称的墨迹发生变化。D2 三份粗体在相同字号下绘制 288 个原始司令部名称及占位名时，均与游戏原字体逐像素一致。在额外目标粗体副本上试做的两个司令部标题均达到预期宽度，D2 额外目标的原有字模保持不变，因此选用该字体。
+以[增强正式清单](UoC2-ZH/release/enhanced-v1.1.0/manifest.json)中的文件名、来源和 SHA-256 为准。D1 为双行标题扩大了行高，三档各有 13 个司令部名称的墨迹发生变化。D2 三份粗体在相同字号下绘制 288 个原始司令部名称及占位名时，均与游戏原字体逐像素一致。在额外目标粗体副本上试做的两个司令部标题均达到预期宽度，D2 额外目标的原有字模保持不变，因此选用该字体。
 
 ## D3 字体复用
 
@@ -48,7 +48,7 @@
 | 两个极端样本 | 名称栏宽 228 像素。波罗的海沿岸第2方面军从 317 缩至 217，南斯拉夫人民解放军第1集团军从 407 缩至 203。后者墨迹高仅 16 像素，仍需改善可读性。其余 33 种尚未适配 |
 | 将领与指挥点 | 270 个将领短名及无将领样本。单列宽 238 像素的“康斯坦丁内斯库·克拉普斯”。核对 3/3、9/9、0/-、压制提示、选中部队与选中司令部。几何交叠和实际遮挡分开记录 |
 | D2 共享粗体 | 按[原始与副本对照](UoC2-ZH/reports/dynamic-font-feasibility/d3/d3_carriers.py)比较 855 个额外目标名的普通和划线状态，三档共 5,130 组，另查每档 16 个补空格状态。任何整名规则增删都要重跑，检查同名、近似名和同一字符串在不同窗口的变化 |
-| D2 面板 | 复查页眉、主要与额外目标、说明、期限、分值、完成划线及图例高亮。用[原型证据](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)和[实际候选 ZIP 证据](UoC2-ZH/reports/dynamic-font-feasibility/rc11/acceptance.json)区分两种覆盖范围 |
+| D2 面板 | 复查页眉、主要与额外目标、说明、期限、分值、完成划线及图例高亮。用[原型证据](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)、[候选离线证据](UoC2-ZH/reports/dynamic-font-feasibility/rc11/acceptance.json)和[正式验收](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)区分覆盖范围 |
 | D1 维护 | 核对原字体与单位补丁指纹。按新组合回放 5,412 个部队标题和 10,631 组标题与兵种配对，另查增援窗最终显示、边缘裁切与点击区域 |
 | 跨窗口 | 选择器复查 NW，增援列表与提示复查德国非洲军、空全名和 10 MP 的右括号独占一行。保留现有 UI-04、UI-07、UI-09 处理决定 |
 
@@ -64,6 +64,6 @@
 
 | 需要核对的内容 | 入口 |
 |---|---|
-| D1 正式组合与旧版对照 | [v1.0.0 复现](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md#复现) |
-| D1、D2 候选 ZIP | [v1.1.0-rc.1 复现与待测清单](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md#复现) |
+| 旧版 D1 单项增强 | [v1.0.0 复现](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md#复现) |
+| D1、D2 正式组合 | [v1.1.0 复验](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md#复现) · [来源候选离线复现](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md#复现) |
 | D3 两条整名规则与各窗口测量 | [Alpha 1 复现](UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md#复现) · [逐名测量](UoC2-ZH/reports/dynamic-font-feasibility/d3/d3-widths.csv) · [离线对照](UoC2-ZH/reports/dynamic-font-feasibility/d3/d3-comparison.png) |
