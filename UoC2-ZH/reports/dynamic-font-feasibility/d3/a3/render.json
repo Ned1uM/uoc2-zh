@@ -1,0 +1,1410 @@
+{
+  "actual_zip_sha256": "eadb969eec15dbc59365dc36dcaa8a3d5948856c0db3a03c26d3da24639b829e",
+  "adjacent_views_match": true,
+  "archive_delta": 35206,
+  "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+  "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+  "build": 25892462,
+  "comparison_sha256": "5484545bf318a9b29030b866ea8f234a8abfede5c8651f1fa38d358ff1ca416f",
+  "cp_replays": {
+    "initial_replays": 2936,
+    "synthetic_replays": 287728
+  },
+  "css": {
+    "changed": {
+      "hq_name": [
+        "font-family"
+      ],
+      "hq_name/text": [
+        "font-family"
+      ]
+    },
+    "css_sha256": "35c67b519564da9c349e16088ddc21e10db6369d1328fe173d2f92d421bb222e",
+    "hits": [
+      "hq_name"
+    ],
+    "languages": [
+      "chi",
+      "eng",
+      "ger",
+      "rus",
+      "jpn",
+      "kor"
+    ],
+    "nodes": 38,
+    "properties": 98,
+    "routes": 83,
+    "scales": {
+      "100": {
+        "cp_remaining": 34,
+        "cp_total": 34,
+        "general_name": 14,
+        "hq_name": 20
+      },
+      "150": {
+        "cp_remaining": 51,
+        "cp_total": 51,
+        "general_name": 21,
+        "hq_name": 30
+      },
+      "200": {
+        "cp_remaining": 68,
+        "cp_total": 68,
+        "general_name": 28,
+        "hq_name": 40
+      }
+    },
+    "states": [
+      "default",
+      "brass",
+      "brass_suppressed",
+      "suppressed"
+    ],
+    "without_dictionary": [
+      "jpn",
+      "kor"
+    ]
+  },
+  "css_deflate": 44,
+  "css_headers": 170,
+  "font": {
+    "appended_lookups": 13,
+    "derived_glyphs": 63239,
+    "derived_sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd",
+    "family": "UoC2D2Bonus4",
+    "license_and_metrics_preserved": true,
+    "mapped": 43029,
+    "original_order_preserved": true,
+    "source_glyphs": 63068,
+    "source_lookups": 54,
+    "source_sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314"
+  },
+  "geometry": {
+    "deployments": 2028,
+    "empty_deployments": 139,
+    "generals": 270,
+    "inputs": {
+      "_packages/base/config/ui/custom/hq_sheet_ovr/default.yml": "ad5bad6fb601de6179409779f715a0d9d27c07bf67ae4d5d09c0ca4581e367ce",
+      "cairo": "3674d242044891315d6c52d00e77cebf993bb5929793c301adbbe43508039c57",
+      "engine/ui/backgrounds": "356a9fd47ebb8f8e58a6354aa777942a91dadfa33bd579670165fd2cf9fb5800",
+      "engine/ui/custom/hq_sheet_ovr": "5432d9b037fef5adce4d47116a49fdcc67185a11f071b38cde47c5f52e519082",
+      "engine/ui/system": "fc859bfe28a3fb01f5660a5543a97d7fd254b9abbdebb7cf2b69c7ad513d3bff",
+      "engine/ui/widgets/background": "0f58279d9416b54cd25cb931f8e14b25f55485eada0cbaeeb2bb8ccd6bbe4683",
+      "engine/ui/widgets/label": "afea5f3640cd22a8720599d712e6bd099586a5e7abe13646990ec460d1a31cb5",
+      "engine/ui/window": "e59b76dc0ff9579d62ec9d12212dc72598a5833f2710c47b50975edc5c04f402"
+    },
+    "live_game_tested": false,
+    "measures": "各矩形用 x、y、宽、高。各 y 区间右开。body_y 为任意非零主字，dark_y 为主字 alpha≥128，painted_y 含阴影。先裁切再统计被后画实线覆盖的主字和纯阴影，covered_255 只数全不透明主字。负间距表示纵向范围相交。",
+    "mouse_events_sent": false,
+    "nonempty_pairs": 432,
+    "scales": {
+      "100": {
+        "cp": {
+          "cropped_or_covered": 0,
+          "display_pairs": 55,
+          "examples": {
+            "0/-": [
+              "default",
+              "brass"
+            ],
+            "1/1": [
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "3/3": [
+              "default",
+              "brass",
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "9/9": [
+              "default",
+              "brass"
+            ]
+          },
+          "font_px": 34,
+          "horizontal_gap": 0,
+          "paint_styles": {
+            "cp_remaining": {
+              "rgb": "bcb4a0",
+              "shadow_offsets": []
+            },
+            "cp_total": {
+              "brass": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "brass_suppressed": {
+                "rgb": "690000",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "shadow_rgb": "a9a498"
+              },
+              "default": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "suppressed": {
+                "rgb": "915454",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              }
+            },
+            "general_name": {
+              "rgb": "969e4d",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            },
+            "hq_name": {
+              "rgb": "bcb4a0",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            }
+          },
+          "painted_variants": 66,
+          "rects": {
+            "cp_remaining": [
+              26,
+              107,
+              39,
+              38
+            ],
+            "cp_total": [
+              67,
+              102,
+              33,
+              49
+            ]
+          },
+          "state_triples": 170
+        },
+        "divider": {
+          "hq_rgb": [
+            "46402a",
+            "726b52"
+          ],
+          "opaque_pixels": 444,
+          "rect": [
+            28,
+            153,
+            222,
+            2
+          ],
+          "unit_rgb": [
+            "040504",
+            "323029"
+          ]
+        },
+        "general_px": 14,
+        "margin_minus_3_trial": {
+          "covered_deployments": 0,
+          "covered_names": 0,
+          "covered_names_128": 0,
+          "covered_names_255": 0,
+          "covered_pairs": 0,
+          "examples": {
+            "安德森": {
+              "body_pixels": 430,
+              "body_y": [
+                136,
+                152
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                137,
+                151
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                136,
+                152
+              ],
+              "width": 42
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 1341,
+              "body_y": [
+                136,
+                152
+              ],
+              "clipped_width": 6,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                137,
+                151
+              ],
+              "lost_painted": 68,
+              "lost_x": 58,
+              "lost_y": 0,
+              "painted_y": [
+                136,
+                152
+              ],
+              "width": 158
+            },
+            "波波夫": {
+              "body_pixels": 397,
+              "body_y": [
+                136,
+                152
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                137,
+                151
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                136,
+                152
+              ],
+              "width": 42
+            }
+          },
+          "general_rect": [
+            100,
+            135,
+            152,
+            17
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 2,
+              "divider": 1
+            },
+            "dark_y": {
+              "between": 4,
+              "divider": 2
+            },
+            "painted_y": {
+              "between": 1,
+              "divider": 1
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 1482,
+              "cp_total": 1617
+            },
+            "cp_points_with_rim": 3425,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 152
+          },
+          "shadow_without_body": 0,
+          "vertical_cut": 0
+        },
+        "title_clipped_or_covered": 0,
+        "title_px": 20,
+        "title_rect": [
+          100,
+          107,
+          152,
+          29
+        ],
+        "unchanged_spacing": {
+          "covered_deployments": 1889,
+          "covered_names": 270,
+          "covered_names_128": 268,
+          "covered_names_255": 12,
+          "covered_pairs": 432,
+          "examples": {
+            "安德森": {
+              "body_pixels": 430,
+              "body_y": [
+                139,
+                155
+              ],
+              "clipped_width": 0,
+              "covered": 27,
+              "covered_128": 6,
+              "covered_255": 0,
+              "covered_shadow_only": 36,
+              "dark_y": [
+                140,
+                154
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                139,
+                155
+              ],
+              "width": 42
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 1341,
+              "body_y": [
+                139,
+                155
+              ],
+              "clipped_width": 6,
+              "covered": 72,
+              "covered_128": 16,
+              "covered_255": 0,
+              "covered_shadow_only": 111,
+              "dark_y": [
+                140,
+                154
+              ],
+              "lost_painted": 68,
+              "lost_x": 58,
+              "lost_y": 0,
+              "painted_y": [
+                139,
+                155
+              ],
+              "width": 158
+            },
+            "波波夫": {
+              "body_pixels": 397,
+              "body_y": [
+                139,
+                155
+              ],
+              "clipped_width": 0,
+              "covered": 31,
+              "covered_128": 5,
+              "covered_255": 0,
+              "covered_shadow_only": 28,
+              "dark_y": [
+                140,
+                154
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                139,
+                155
+              ],
+              "width": 42
+            }
+          },
+          "general_rect": [
+            100,
+            138,
+            152,
+            17
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 5,
+              "divider": -2
+            },
+            "dark_y": {
+              "between": 7,
+              "divider": -1
+            },
+            "painted_y": {
+              "between": 4,
+              "divider": -2
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 1482,
+              "cp_total": 1617
+            },
+            "cp_points_with_rim": 3425,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 0
+          },
+          "shadow_without_body": 0,
+          "vertical_cut": 0
+        }
+      },
+      "150": {
+        "cp": {
+          "cropped_or_covered": 0,
+          "display_pairs": 55,
+          "examples": {
+            "0/-": [
+              "default",
+              "brass"
+            ],
+            "1/1": [
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "3/3": [
+              "default",
+              "brass",
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "9/9": [
+              "default",
+              "brass"
+            ]
+          },
+          "font_px": 51,
+          "horizontal_gap": 0,
+          "paint_styles": {
+            "cp_remaining": {
+              "rgb": "bcb4a0",
+              "shadow_offsets": []
+            },
+            "cp_total": {
+              "brass": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "brass_suppressed": {
+                "rgb": "690000",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "shadow_rgb": "a9a498"
+              },
+              "default": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "suppressed": {
+                "rgb": "915454",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              }
+            },
+            "general_name": {
+              "rgb": "969e4d",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            },
+            "hq_name": {
+              "rgb": "bcb4a0",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            }
+          },
+          "painted_variants": 66,
+          "rects": {
+            "cp_remaining": [
+              39,
+              160,
+              58,
+              57
+            ],
+            "cp_total": [
+              100,
+              152,
+              50,
+              74
+            ]
+          },
+          "state_triples": 170
+        },
+        "divider": {
+          "hq_rgb": [
+            "46402a",
+            "726b52"
+          ],
+          "opaque_pixels": 666,
+          "rect": [
+            42,
+            229,
+            333,
+            2
+          ],
+          "unit_rgb": [
+            "040504",
+            "323029"
+          ]
+        },
+        "general_px": 21,
+        "margin_minus_3_trial": {
+          "covered_deployments": 0,
+          "covered_names": 0,
+          "covered_names_128": 0,
+          "covered_names_255": 0,
+          "covered_pairs": 0,
+          "examples": {
+            "安德森": {
+              "body_pixels": 790,
+              "body_y": [
+                206,
+                227
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                206,
+                227
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                206,
+                228
+              ],
+              "width": 63
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 2420,
+              "body_y": [
+                205,
+                227
+              ],
+              "clipped_width": 10,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                206,
+                227
+              ],
+              "lost_painted": 147,
+              "lost_x": 116,
+              "lost_y": 0,
+              "painted_y": [
+                205,
+                228
+              ],
+              "width": 238
+            },
+            "波波夫": {
+              "body_pixels": 710,
+              "body_y": [
+                206,
+                227
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                206,
+                227
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                206,
+                228
+              ],
+              "width": 63
+            }
+          },
+          "general_rect": [
+            150,
+            203,
+            228,
+            26
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 6,
+              "divider": 1
+            },
+            "dark_y": {
+              "between": 7,
+              "divider": 2
+            },
+            "painted_y": {
+              "between": 5,
+              "divider": 0
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 3306,
+              "cp_total": 3700
+            },
+            "cp_points_with_rim": 7492,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 228
+          },
+          "shadow_without_body": 0,
+          "vertical_cut": 0
+        },
+        "title_clipped_or_covered": 0,
+        "title_px": 30,
+        "title_rect": [
+          150,
+          160,
+          228,
+          44
+        ],
+        "unchanged_spacing": {
+          "covered_deployments": 1889,
+          "covered_names": 270,
+          "covered_names_128": 270,
+          "covered_names_255": 270,
+          "covered_pairs": 432,
+          "examples": {
+            "安德森": {
+              "body_pixels": 790,
+              "body_y": [
+                210,
+                231
+              ],
+              "clipped_width": 0,
+              "covered": 52,
+              "covered_128": 30,
+              "covered_255": 7,
+              "covered_shadow_only": 39,
+              "dark_y": [
+                210,
+                231
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                210,
+                232
+              ],
+              "width": 63
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 2420,
+              "body_y": [
+                209,
+                231
+              ],
+              "clipped_width": 10,
+              "covered": 150,
+              "covered_128": 80,
+              "covered_255": 18,
+              "covered_shadow_only": 105,
+              "dark_y": [
+                210,
+                231
+              ],
+              "lost_painted": 147,
+              "lost_x": 116,
+              "lost_y": 0,
+              "painted_y": [
+                209,
+                232
+              ],
+              "width": 238
+            },
+            "波波夫": {
+              "body_pixels": 710,
+              "body_y": [
+                210,
+                231
+              ],
+              "clipped_width": 0,
+              "covered": 60,
+              "covered_128": 24,
+              "covered_255": 4,
+              "covered_shadow_only": 29,
+              "dark_y": [
+                210,
+                231
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                210,
+                232
+              ],
+              "width": 63
+            }
+          },
+          "general_rect": [
+            150,
+            207,
+            228,
+            26
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 10,
+              "divider": -3
+            },
+            "dark_y": {
+              "between": 11,
+              "divider": -2
+            },
+            "painted_y": {
+              "between": 9,
+              "divider": -4
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 3306,
+              "cp_total": 3700
+            },
+            "cp_points_with_rim": 7492,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 0
+          },
+          "shadow_without_body": 0,
+          "vertical_cut": 0
+        }
+      },
+      "200": {
+        "cp": {
+          "cropped_or_covered": 0,
+          "display_pairs": 55,
+          "examples": {
+            "0/-": [
+              "default",
+              "brass"
+            ],
+            "1/1": [
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "3/3": [
+              "default",
+              "brass",
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "9/9": [
+              "default",
+              "brass"
+            ]
+          },
+          "font_px": 68,
+          "horizontal_gap": 0,
+          "paint_styles": {
+            "cp_remaining": {
+              "rgb": "bcb4a0",
+              "shadow_offsets": []
+            },
+            "cp_total": {
+              "brass": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "brass_suppressed": {
+                "rgb": "690000",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "shadow_rgb": "a9a498"
+              },
+              "default": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "suppressed": {
+                "rgb": "915454",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              }
+            },
+            "general_name": {
+              "rgb": "969e4d",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            },
+            "hq_name": {
+              "rgb": "bcb4a0",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            }
+          },
+          "painted_variants": 66,
+          "rects": {
+            "cp_remaining": [
+              52,
+              214,
+              78,
+              76
+            ],
+            "cp_total": [
+              134,
+              203,
+              66,
+              98
+            ]
+          },
+          "state_triples": 170
+        },
+        "divider": {
+          "hq_rgb": [
+            "46402a",
+            "726b52"
+          ],
+          "opaque_pixels": 1776,
+          "rect": [
+            56,
+            306,
+            444,
+            4
+          ],
+          "unit_rgb": [
+            "040504",
+            "323029"
+          ]
+        },
+        "general_px": 28,
+        "margin_minus_3_trial": {
+          "covered_deployments": 0,
+          "covered_names": 0,
+          "covered_names_128": 0,
+          "covered_names_255": 0,
+          "covered_pairs": 0,
+          "examples": {
+            "安德森": {
+              "body_pixels": 1239,
+              "body_y": [
+                272,
+                300
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                273,
+                300
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                272,
+                301
+              ],
+              "width": 84
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 3879,
+              "body_y": [
+                272,
+                300
+              ],
+              "clipped_width": 13,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                272,
+                300
+              ],
+              "lost_painted": 225,
+              "lost_x": 177,
+              "lost_y": 0,
+              "painted_y": [
+                272,
+                301
+              ],
+              "width": 317
+            },
+            "波波夫": {
+              "body_pixels": 1123,
+              "body_y": [
+                272,
+                300
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                273,
+                300
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                272,
+                301
+              ],
+              "width": 84
+            }
+          },
+          "general_rect": [
+            200,
+            270,
+            304,
+            33
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 5,
+              "divider": 6
+            },
+            "dark_y": {
+              "between": 7,
+              "divider": 6
+            },
+            "painted_y": {
+              "between": 4,
+              "divider": 5
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 5928,
+              "cp_total": 6468
+            },
+            "cp_points_with_rim": 13040,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 608
+          },
+          "shadow_without_body": 0,
+          "vertical_cut": 0
+        },
+        "title_clipped_or_covered": 0,
+        "title_px": 40,
+        "title_rect": [
+          200,
+          214,
+          304,
+          58
+        ],
+        "unchanged_spacing": {
+          "covered_deployments": 0,
+          "covered_names": 0,
+          "covered_names_128": 0,
+          "covered_names_255": 0,
+          "covered_pairs": 0,
+          "examples": {
+            "安德森": {
+              "body_pixels": 1239,
+              "body_y": [
+                278,
+                306
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 19,
+              "dark_y": [
+                279,
+                306
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                278,
+                307
+              ],
+              "width": 84
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 3879,
+              "body_y": [
+                278,
+                306
+              ],
+              "clipped_width": 13,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 59,
+              "dark_y": [
+                278,
+                306
+              ],
+              "lost_painted": 225,
+              "lost_x": 177,
+              "lost_y": 0,
+              "painted_y": [
+                278,
+                307
+              ],
+              "width": 317
+            },
+            "波波夫": {
+              "body_pixels": 1123,
+              "body_y": [
+                278,
+                306
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 21,
+              "dark_y": [
+                279,
+                306
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                278,
+                307
+              ],
+              "width": 84
+            }
+          },
+          "general_rect": [
+            200,
+            276,
+            304,
+            33
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 11,
+              "divider": 0
+            },
+            "dark_y": {
+              "between": 13,
+              "divider": 0
+            },
+            "painted_y": {
+              "between": 10,
+              "divider": -1
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 5928,
+              "cp_total": 6468
+            },
+            "cp_points_with_rim": 13040,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 0
+          },
+          "shadow_without_body": 269,
+          "vertical_cut": 0
+        }
+      }
+    },
+    "scope": "默认透明前景，选中司令部或指挥范围内部队。原生 CPU 贴图及图层顺序离线推算，未模拟 OpenGL 采样、淡入淡出、超出指挥范围的前景、下半部内容或窗口间遮挡。",
+    "selected_margin": 0,
+    "titles": 288,
+    "trial_margin": -3,
+    "unique_pairs": 487
+  },
+  "ignore_system_ui_scaling": true,
+  "installed": false,
+  "instructions_deflate_delta": 100,
+  "language": "chi",
+  "live_game_tested": false,
+  "raster": {
+    "affected_rows": 164,
+    "bonus": {
+      "containing_target": [
+        [
+          "近卫第5坦克集团军",
+          "重创近卫第5坦克集团军"
+        ]
+      ],
+      "extra_padded": 48,
+      "name_states": 5130,
+      "names": 855,
+      "replay": {
+        "14": {
+          "extra_padded": 16,
+          "identical": true,
+          "name_states": 1710,
+          "ordered_mask_sha256": "9376cc677e42d0e31f8ed9771ce295666d0a52ad38f26acdbb936e3f71d0b5c3"
+        },
+        "21": {
+          "extra_padded": 16,
+          "identical": true,
+          "name_states": 1710,
+          "ordered_mask_sha256": "19b76cc25015edfeb4de3c356f9954d2f4844507efe752f20f549fd9e081a69b"
+        },
+        "28": {
+          "extra_padded": 16,
+          "identical": true,
+          "name_states": 1710,
+          "ordered_mask_sha256": "839a9983f553064b81c7ffa14d8861738e8abf50d0b86c6fe071b14d9c9c4788"
+        }
+      },
+      "same_normal_names": [
+        "华沙",
+        "莫德林"
+      ],
+      "same_target_names": []
+    },
+    "scales": {
+      "100": {
+        "controls_equal": 432,
+        "font_px": 20,
+        "max_width": 151,
+        "min_ink_height": 16,
+        "min_spare": 1,
+        "new_clips": 0,
+        "normal_and_placeholder_sha256": "cbeebafa7cea9fc64b9c42812700b83aa8ca5395a6cb117d6e00a6f831f9566b",
+        "normal_equal": 253,
+        "padded": [
+          "爱琴海司令部"
+        ],
+        "placeholder": "VII US",
+        "switch_draws": 140,
+        "title_width": 152
+      },
+      "150": {
+        "controls_equal": 432,
+        "font_px": 30,
+        "max_width": 226,
+        "min_ink_height": 22,
+        "min_spare": 2,
+        "new_clips": 0,
+        "normal_and_placeholder_sha256": "d58eae1159021cda5153673cd7633276c1428341efede2d1e56979eddbe90e99",
+        "normal_equal": 253,
+        "padded": [
+          "爱琴海司令部"
+        ],
+        "placeholder": "VII US",
+        "switch_draws": 140,
+        "title_width": 228
+      },
+      "200": {
+        "controls_equal": 432,
+        "font_px": 40,
+        "max_width": 301,
+        "min_ink_height": 30,
+        "min_spare": 3,
+        "new_clips": 0,
+        "normal_and_placeholder_sha256": "dd938a3fff203d5ab1ee515ce5f1ec194636172b10d83ceded5eaa8be3ec46be",
+        "normal_equal": 253,
+        "padded": [
+          "爱琴海司令部"
+        ],
+        "placeholder": "VII US",
+        "switch_draws": 140,
+        "title_width": 304
+      }
+    },
+    "targets": 35
+  },
+  "reference_ui_scale": 150,
+  "regenerated_artifacts": {
+    "all-titles.png": "696d8ac8ce861f8a8b8bf8f9bf66c545e5131b96e747002440ab38e2ff5bc706",
+    "comparison.png": "b1d556fd9d13c7d0c355dc324733ff3220a631dc5711d5a1b4089551060fb09c",
+    "proportions.png": "0f99ab02a047e3b2b327a50ee264af4bb3ea89e1cff293c595681efc94d23f34",
+    "titles.csv": "f2a014e95ffa4f70d5e6712523ea22978a3ba9820873a595357c72122d749e19"
+  },
+  "runtime_sections": {
+    "controller": "111c6c549cdfcc86fe661229d756c5a1ac418ef0c888bd7209475609691c8ba2",
+    "css": "c97eb698d1249776d2428f9cdb1e77ca1302f54754bfc016899896c4a02ccc72",
+    "designs": "d1e958ae747876c7f40f531598eb4f8b73b8c6eb0df4b22cafcb837b66a60103",
+    "font": "ece63b28f51cd705c0cbc1ec1f506a18dd380dfe432545dd824d9943209797e5",
+    "geometry": "dda06492fdba956383f800eacd1be50ef5ee34f4efd8410a1008dd1304c1ac5c",
+    "other_views": "42f68730d981da98cfd2db6bd32a1f754e8201d9aee6d37923dd02963a7e39a9",
+    "raster": "e78fcdc890bc6f77a61035c2cbe19288b82f187710ee7461f30508acf1445b7f",
+    "references": "9131e583ea2ecd884ce48ab6b984e3908b740d184451bb038ac7cda7e76282f7",
+    "roster": "28fbad232b5960935ef4986e6f6f308f1c4b0d92f08f3137aaac3e83167eeae6",
+    "trials": "7955e9d202b046e0a889cbf73a1d12dea27bd29e3c273c1419e17c9cb4e93496"
+  },
+  "shared_deflate_delta": 34892,
+  "shared_font_delta": 44712,
+  "stable_zip_bytes": 97571876,
+  "stable_zip_sha256": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
+  "version": "D3 Alpha 3",
+  "zip_bytes": 97607082
+}

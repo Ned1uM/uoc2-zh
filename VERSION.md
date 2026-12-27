@@ -15,7 +15,7 @@
 
 ## 当前配套
 
-精校 v1.5.3 与增强 v1.1.0 已正式配套，含 D1 和 D2。2026-12-27 完成 [D3 Alpha 2 离线原型](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md)，从增强正式 ZIP 的额外目标粗体派生 35 条整名规则。[v1.2.0](ROADMAP.md#阶段与交付条件)仍为规划，未制作候选或试装包，原型没有发行标签或实机结论。
+精校 v1.5.3 与增强 v1.1.0 已正式配套，含 D1 和 D2。D3 的小范围试装与正式版分开验收。[增强 v1.2.0](ROADMAP.md#阶段与交付条件)仍为规划，未制作候选版。
 
 **增强 v1.1.0 正式版**　2026-12-27，沿用 D1 正式资源，加入 D2 Alpha 4 目标与计分排版。通过[六关实测、撤回对照和塔林完成态复核](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)。[下载 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.1.0/UoC2-ZH/release/enhanced-v1.1.0/UoC2-ZH-Enhanced-v1.1.0.zip) · [正式清单](UoC2-ZH/release/enhanced-v1.1.0/manifest.json) · [附注标签](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.1.0)
 
@@ -33,6 +33,14 @@ Windows Steam Build 25892462，简体中文。基础包和增强包分别编号�
 | 精校词典 | `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e` |
 
 [界面增强主页与下载](README.md) · [精校主页与兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表) · [增强清单](UoC2-ZH/release/enhanced-v1.1.0/manifest.json) · [离线与实机验收](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)
+
+## D3 Alpha 3 小范围试装
+
+2026-12-27 · 配套精校 v1.5.3。附注标签 `enhanced-d3-alpha3`。从增强 v1.1.0 和 [Alpha 2 离线原型](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md)派生，包含 D1、D2、D3，与正式增强版本互斥。已完成三档离线验收，待确认后安装。尚无实机结果。
+
+[试装 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-d3-alpha3/UoC2-ZH/release/d3-alpha3/UoC2-ZH-Enhanced-D3-Alpha3.zip) · [清单](UoC2-ZH/release/d3-alpha3/manifest.json) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md) · [实机清单](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md)
+
+ZIP 为 97,607,082 字节，SHA-256 为 `eadb969eec15dbc59365dc36dcaa8a3d5948856c0db3a03c26d3da24639b829e`。
 
 ## 界面增强 D1 Alpha 7 归档
 

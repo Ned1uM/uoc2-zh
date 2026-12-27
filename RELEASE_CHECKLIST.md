@@ -10,8 +10,8 @@
 ## 按专项复核
 
 - [ ] D1、D2 已完成基本目标。按[开发规范](DEVELOPMENT.md#回归与验收)复查部队标题、兵种、增援、目标、图例和计分。保留正式版与候选版各自的验收状态。
-- [ ] 若纳入 D3，按 [Alpha 2 离线验收](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md)复验实际组合。核对 [D2 字体复用](DEVELOPMENT.md#d3-字体复用)的来源、派生字形、许可和实际引用。检查额外目标普通、划线和补空格字模，复查 35 个整名、253 个原样标题、占位符、切换和前后缀。原型离线证据不能替代实际交付 ZIP 的验收。
-- [ ] 对照将领、指挥点、分隔线及阴影。单列选择器与两类增援的最终显示、边缘裁切和点击。单独撤回 D3 要恢复原始共享字体，另查整个增强包撤回。增强 v1.1.0 不含 D3。
+- [ ] 若纳入 D3，按 [Alpha 2 离线验收](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md)及 [Alpha 3 试装包验收](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md)复验实际组合。核对 [D2 字体复用](DEVELOPMENT.md#d3-字体复用)的来源、派生字形、许可和实际引用。检查额外目标普通、划线和补空格字模，复查 35 个整名、253 个原样标题、占位符、切换和前后缀。原型离线证据不能替代实际交付 ZIP 的验收。
+- [ ] 按 [UI 150% 实机清单](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md)对照将领、指挥点、分隔线及阴影。单列选择器与两类增援的最终显示、边缘裁切和点击。单独撤回 D3 要恢复原始共享字体，另查整个增强包撤回。增强 v1.1.0 不含 D3。
 
 ## 包与验收
 

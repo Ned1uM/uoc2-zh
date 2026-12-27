@@ -1,5 +1,10 @@
 # 修改记录
 
+## D3 Alpha 3 小范围试装 · 2026-12-27
+
+- [完整试装包](reports/dynamic-font-feasibility/d3/a3/README.md)配套精校 v1.5.3。D1、D2 和 D3 共用一个增强目录，沿用 Alpha 2 的字形和 CSS。实际 ZIP 为 97,607,082 字节，较增强 v1.1.0 增加 35,206 字节。
+- 实际试装 ZIP 离线复验通过。按整目录切换复查单撤与整体撤回。附 [UI 150% 实机清单](reports/dynamic-font-feasibility/d3/a3/TESTS.md)。尚未安装、未实机，正式配套不变。
+
 ## D3 Alpha 2 离线原型 · 2026-12-27
 
 - [司令部详情](reports/dynamic-font-feasibility/d3/a2/README.md)使用增强 v1.1.0 的 D2 额外目标粗体副本和简中专用 CSS。只为 35 种超宽名称追加整名规则，保留全称与番号。253 种正常标题三档均与原版逐像素一致。

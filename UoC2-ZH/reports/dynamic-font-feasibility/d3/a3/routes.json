@@ -1,0 +1,383 @@
+{
+  "build": 25892462,
+  "dictionary_version": "v1.5.3",
+  "live_game_tested": false,
+  "menu": {
+    "id_campaign_name_c_berlin_p_dlc9": "东线大捷（柏林）",
+    "id_campaign_name_c_fox_p_dlc7": "沙漠之狐",
+    "id_campaign_name_c_moscow_p_dlc3": "莫斯科 1941",
+    "id_ignore_system_ui_scaling": "忽略系统用户界面缩放",
+    "id_new_scenario": "新关卡",
+    "id_opponent_computer": "电脑",
+    "id_opponent_hotseat": "同机轮流对战",
+    "id_subgroup_campaign_scenario": "战役关卡",
+    "id_subgroup_standalone_scenario": "独立剧本",
+    "id_subgroup_test_play": "试玩（{}）",
+    "id_track_objectives": "追踪目标",
+    "id_track_score": "追踪分数",
+    "id_ui_scaling": "用户界面缩放"
+  },
+  "scenarios": {
+    "balaton": {
+      "default_faction": "soviet",
+      "samples": {
+        "1AB": {
+          "brief": "保加利亚第1集团军",
+          "cp": 7,
+          "faction": "soviet",
+          "full": "",
+          "general": "斯托伊切夫",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 7,
+          "name": "保加利亚第1集团军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc9/data/campaigns/berlin.usc/scenarios/balaton/hqs.yml#44",
+          "uv": [
+            231,
+            215
+          ]
+        },
+        "1JA": {
+          "brief": "南斯拉夫人民解放军第1集团军",
+          "cp": 6,
+          "faction": "soviet",
+          "full": "",
+          "general": "达普切维奇",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 6,
+          "name": "南斯拉夫人民解放军第1集团军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc9/data/campaigns/berlin.usc/scenarios/balaton/hqs.yml#54",
+          "uv": [
+            240,
+            224
+          ]
+        },
+        "3Uk": {
+          "brief": "乌克兰第3方面军",
+          "cp": 8,
+          "faction": "soviet",
+          "full": "",
+          "general": "托尔布欣",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 8,
+          "name": "乌克兰第3方面军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc9/data/campaigns/berlin.usc/scenarios/balaton/hqs.yml#8",
+          "uv": [
+            235,
+            205
+          ]
+        },
+        "6SS": {
+          "brief": "党卫军第6装甲集团军",
+          "cp": 6,
+          "faction": "axis",
+          "full": "",
+          "general": "普里斯",
+          "initial_grid": {
+            "own": 1,
+            "playable": 1
+          },
+          "max_cp": 6,
+          "name": "党卫军第6装甲集团军",
+          "on_map": true,
+          "requires_other_side": true,
+          "source": "dlc9/data/campaigns/berlin.usc/scenarios/balaton/hqs.yml#50",
+          "uv": [
+            231,
+            207
+          ]
+        }
+      },
+      "scene": "巴拉顿湖战役"
+    },
+    "demyansk_offensive": {
+      "default_faction": "soviet",
+      "samples": {
+        "NW": {
+          "brief": "西北",
+          "cp": 7,
+          "faction": "soviet",
+          "full": "西北方面军",
+          "general": "库罗奇金",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 7,
+          "name": "西北方面军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc3/data/campaigns/moscow.usc/scenarios/demyansk_offensive/hqs.yml#3",
+          "uv": [
+            303,
+            123
+          ]
+        }
+      },
+      "scene": "杰米扬斯克进攻战"
+    },
+    "kasserine": {
+      "default_faction": "axis",
+      "samples": {
+        "DAK": {
+          "brief": "德国非洲军",
+          "cp": 9,
+          "faction": "axis",
+          "full": "非洲军",
+          "general": "克拉默",
+          "initial_grid": {},
+          "max_cp": 9,
+          "name": "非洲军",
+          "on_map": false,
+          "requires_other_side": false,
+          "source": "dlc7/data/campaigns/fox.usc/scenarios/kasserine/hqs.yml#1",
+          "uv": null
+        }
+      },
+      "scene": "卡塞林隘口战役"
+    },
+    "leningrad_novgorod": {
+      "default_faction": "soviet",
+      "samples": {
+        "2B": {
+          "brief": "波罗的海沿岸第2方面军",
+          "cp": 3,
+          "faction": "soviet",
+          "full": "",
+          "general": "波波夫",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 3,
+          "name": "波罗的海沿岸第2方面军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27",
+          "uv": [
+            299,
+            124
+          ]
+        },
+        "LF": {
+          "brief": "列宁格勒方面军",
+          "cp": 9,
+          "faction": "soviet",
+          "full": "",
+          "general": "戈沃罗夫",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 9,
+          "name": "列宁格勒方面军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31",
+          "uv": [
+            290,
+            111
+          ]
+        },
+        "VF": {
+          "brief": "沃尔霍夫方面军",
+          "cp": 8,
+          "faction": "soviet",
+          "full": "",
+          "general": "梅列茨科夫",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 8,
+          "name": "沃尔霍夫方面军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#32",
+          "uv": [
+            298,
+            118
+          ]
+        }
+      },
+      "scene": "列宁格勒-诺夫哥罗德战役"
+    },
+    "seydlitz": {
+      "default_faction": "axis",
+      "samples": {
+        "9": {
+          "brief": "第9集团军",
+          "cp": 9,
+          "faction": "axis",
+          "full": "第9集团军",
+          "general": "莫德尔",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 9,
+          "name": "第9集团军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/hqs.yml#40",
+          "uv": [
+            314,
+            137
+          ]
+        },
+        "LIX": {
+          "brief": "第59军",
+          "cp": 5,
+          "faction": "axis",
+          "full": "",
+          "general": "",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 5,
+          "name": "第59军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/hqs.yml#48",
+          "uv": [
+            296,
+            145
+          ]
+        }
+      },
+      "scene": "塞德利茨"
+    },
+    "tallinn_cesis": {
+      "default_faction": "soviet",
+      "samples": {
+        "1B": {
+          "brief": "波罗的海沿岸第1方面军",
+          "cp": 8,
+          "faction": "soviet",
+          "full": "",
+          "general": "巴格拉米扬",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 8,
+          "name": "波罗的海沿岸第1方面军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/hqs.yml#26",
+          "uv": [
+            266,
+            140
+          ]
+        },
+        "2B": {
+          "brief": "波罗的海沿岸第2方面军",
+          "cp": 9,
+          "faction": "soviet",
+          "full": "",
+          "general": "叶廖缅科",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 9,
+          "name": "波罗的海沿岸第2方面军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/hqs.yml#27",
+          "uv": [
+            274,
+            135
+          ]
+        },
+        "3B": {
+          "brief": "波罗的海沿岸第3方面军",
+          "cp": 9,
+          "faction": "soviet",
+          "full": "",
+          "general": "马斯连尼科夫",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 9,
+          "name": "波罗的海沿岸第3方面军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/hqs.yml#29",
+          "uv": [
+            275,
+            124
+          ]
+        }
+      },
+      "scene": "塔林-采西斯战役"
+    },
+    "tikhvin_offensive": {
+      "default_faction": "soviet",
+      "samples": {
+        "NW": {
+          "brief": "西北",
+          "cp": 4,
+          "faction": "soviet",
+          "full": "西北方面军",
+          "general": "库罗奇金",
+          "initial_grid": {
+            "own": 0,
+            "playable": 1
+          },
+          "max_cp": 4,
+          "name": "西北方面军",
+          "on_map": true,
+          "requires_other_side": false,
+          "source": "dlc3/data/campaigns/moscow.usc/scenarios/tikhvin_offensive/hqs.yml#3",
+          "uv": [
+            299,
+            121
+          ]
+        }
+      },
+      "scene": "季赫温进攻战"
+    }
+  },
+  "sources_sha256": {
+    "dlc3/data/campaigns/moscow.usc/main.yml": "235b9e2374beed62e196ffa15a3ca6aea55f128fbc46673e52317b4fee32e4ef",
+    "dlc3/data/campaigns/moscow.usc/scenarios/demyansk_offensive/hqs.yml": "ec5e2106ba508618688d7aac88b75ab9f69dea581241065f55fc63ecf8b2c139",
+    "dlc3/data/campaigns/moscow.usc/scenarios/demyansk_offensive/own.npz": "2f05eff068e856bf4b4094cbed6fe6eee764582df7a557dc46fa1ed35cd4c859",
+    "dlc3/data/campaigns/moscow.usc/scenarios/demyansk_offensive/playable.npz": "4aa178e3562f957e00f20a9f2bdd3d345fb13ac815a177fb0e6c6d8ff10f2358",
+    "dlc3/data/campaigns/moscow.usc/scenarios/tikhvin_offensive/hqs.yml": "f1073e8dcc05ea3219e610811f6cd34718f8068bd20c3c864fb07f2c6f0cebd3",
+    "dlc3/data/campaigns/moscow.usc/scenarios/tikhvin_offensive/own.npz": "35b7542e480cc88be49ee00416d050558274a6b944def686e2b1b762fd940db3",
+    "dlc3/data/campaigns/moscow.usc/scenarios/tikhvin_offensive/playable.npz": "2263d8b3ad4bd5a91c0a84528c095a7099c6c5891fdbdd8422eec1cc72718089",
+    "dlc4/data/scenarios/seydlitz.usc/main.yml": "cd08682f7e5dcd9fe40f37b6cbdd0b642d43da514e96ef7efd8920ad00c5c7d7",
+    "dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/hqs.yml": "6ffb4305978ccc8094da916cad749ef447d2bd07554c9916e27ea7156c5296d7",
+    "dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/own.npz": "314b137d7064cdd2dc0adcda6102159ecc7285b57d7c8c0dcc2204b575491054",
+    "dlc4/data/scenarios/seydlitz.usc/scenarios/seydlitz/playable.npz": "0e01083e458247575c2df7c3efbbb0006837a11f0c0f6064e06d1044e5fe1871",
+    "dlc7/data/campaigns/fox.usc/main.yml": "b3afd5016eb2e049f729c2600ade04664cb3086faf0eb75f50644c52ae9f0a1e",
+    "dlc7/data/campaigns/fox.usc/scenarios/kasserine/hqs.yml": "e9632fc854aa80d931b94a098452e4b6ba4084622c3a880f236d812272d7629a",
+    "dlc9/data/campaigns/berlin.usc/main.yml": "9949ff6d07642b4c263c20086f5c0c3d74dd8614a4d78cd556777c1d173a28df",
+    "dlc9/data/campaigns/berlin.usc/scenarios/balaton/hqs.yml": "36a25f3ff5da490f3d56619a4a25ecaa1ca0cfa572a575c7fa7f70b349e83283",
+    "dlc9/data/campaigns/berlin.usc/scenarios/balaton/own.npz": "71e5871f96b01b02fbb8d65f2dc01f72f5b8042853ca40bee6cfeb4db215ca68",
+    "dlc9/data/campaigns/berlin.usc/scenarios/balaton/playable.npz": "ddfdd3a0964e5f23a22cd2e6d1fefa32f68484bfeb7ba4aad0af566fbae2a277",
+    "dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml": "a335d83c8f58535e331425ec5cf3e590710aeba2cca53dc17822880ce1c2a16c",
+    "dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/own.npz": "6846140d27fa43c04f985a713c45855926397bd724b61a78b35d70663d8907eb",
+    "dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/playable.npz": "40b6a4d6cbf532baa3638b0489f47d3c5f15c4da6a78ae5eb239a7bd8a7bbc63",
+    "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/hqs.yml": "984d651d25686b1b81709ca8c089ac083b8bd17a34812acba56cd55ed4022bba",
+    "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/own.npz": "4372c3091c2b6bdeab09acbff2aa71e7330b057d19b2a9031e51e74e4ae00c5f",
+    "dlc9/data/campaigns/berlin.usc/scenarios/tallinn_cesis/playable.npz": "2630577df9e9117552b6a4f666b8777e958f9aba6830e2bb1e4219a39fcacfcf"
+  }
+}

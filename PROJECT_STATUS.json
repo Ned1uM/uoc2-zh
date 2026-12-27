@@ -50,7 +50,7 @@
     "report": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md",
     "live_evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md"
   },
-  "next_action": "D3 Alpha 2 离线原型完成，保留 35 种长名与 253 种正常标题的对照证据。D1、D2 和两种撤回已离线复验。原型未试装、未实机，等待用户决定是否进入下一阶段。增强 v1.2.0 仅为规划。UI-04、UI-07、任务判定及编辑器适配仍暂缓。正式配套为精校 v1.5.3 和增强 v1.1.0，顶层版本字段保留 v1.5.1 复现基线。",
+  "next_action": "D3 Alpha 3 试装包已完成三档离线验收。尚未安装、未实机，等待用户确认安装。游戏和桌面操作另需授权。正式配套保持精校 v1.5.3 与增强 v1.1.0。增强 v1.2.0 未制作候选。顶层版本字段保留 v1.5.1 复现基线。",
   "evidence": "v1.5.1-stable-acceptance.md",
   "enhancement_candidate": {
     "version": "v1.1.0-rc.1",
@@ -75,8 +75,8 @@
     "live_evidence": "UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md"
   },
   "d3_prototype": {
-    "version": "D3 Alpha 2",
-    "stage": "offline_prototype",
+    "version": "D3 Alpha 3",
+    "stage": "awaiting_installation",
     "base_version": "v1.5.3",
     "enhancement_version": "v1.1.0",
     "reference_ui_scale": 150,
@@ -85,7 +85,7 @@
     "live_game_tested": false,
     "installed": false,
     "released": false,
-    "archive_created": false,
+    "archive_created": true,
     "source_titles": 288,
     "overflow_titles": 35,
     "selective_samples": 35,
@@ -93,12 +93,21 @@
     "affected_deployments": 164,
     "shared_font_source_sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
     "shared_font_derived_sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd",
-    "report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md",
-    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/a2.json",
-    "evidence_sha256": "5484545bf318a9b29030b866ea8f234a8abfede5c8651f1fa38d358ff1ca416f",
-    "regression": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/regression.json",
-    "regression_sha256": "db94416fe0d99ade9befb23233cd1d0d041880ac6a724ee34229c9d07b6236a9",
-    "previous_report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md"
+    "report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md",
+    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/render.json",
+    "evidence_sha256": "b745b7ccfa6dcb3368145fc5ef6c1b2a36ba477e6d6f4f238a4812619edb3a2d",
+    "regression": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/cold-load.json",
+    "regression_sha256": "f0315e1f973f391206c3965783c6d074419a17393b4a4edaae7d6788566f57d6",
+    "previous_report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md",
+    "tag": "enhanced-d3-alpha3",
+    "channel": "alpha",
+    "archive": "UoC2-ZH-Enhanced-D3-Alpha3.zip",
+    "zip_bytes": 97607082,
+    "zip_sha256": "eadb969eec15dbc59365dc36dcaa8a3d5948856c0db3a03c26d3da24639b829e",
+    "manifest": "UoC2-ZH/release/d3-alpha3/manifest.json",
+    "manifest_sha256": "cac066a1c47e6410e6d2c9940142fbde30ba3b926f0c3f6c4bb4522a9c768381",
+    "checklist": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md",
+    "routes": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/routes.json"
   },
   "enhancement_work": {
     "development_guide": "DEVELOPMENT.md",
@@ -114,16 +123,18 @@
       "stable_since": "v1.1.0"
     },
     "D3": {
-      "stage": "offline_prototype",
-      "prototype": "D3 Alpha 2",
+      "stage": "awaiting_installation",
+      "prototype": "D3 Alpha 3",
       "font_reuse": "approved",
       "shared_with": "D2",
       "source_family": "UoC2D2Bonus4",
       "source_member": "assets/fonts/UoC2D2Bonus4-Bold.ttf",
       "implemented_in_release": false,
-      "report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md",
+      "report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md",
       "offline_verified": true,
-      "live_game_tested": false
+      "live_game_tested": false,
+      "checklist": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md",
+      "installed": false
     }
   }
 }

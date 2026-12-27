@@ -1,0 +1,1475 @@
+{
+  "alpha2_regression_sha256": "db94416fe0d99ade9befb23233cd1d0d041880ac6a724ee34229c9d07b6236a9",
+  "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+  "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+  "build": 25892462,
+  "files_sha256": {
+    "OFL.txt": "5fd1420c454b105caeb8a3773d2a636aca3101d12f3f04421930db81eb6867dd",
+    "README.txt": "68c25f413a8a1bfe5f4344e4f69aadf17caabfa43318fe9547e22eb0299afe37",
+    "assets/fonts/UoC2D1Serif7-Bold.ttf": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+    "assets/fonts/UoC2D2Bonus4-Bold.ttf": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd",
+    "assets/fonts/UoC2D2Info4-Regular.ttf": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+    "assets/fonts/UoC2D2Obj4-Bold.ttf": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+    "assets/fonts/UoC2D2Score4-Bold.ttf": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+    "config/ui/css/hq_sheet_chi.css": "35c67b519564da9c349e16088ddc21e10db6369d1328fe173d2f92d421bb222e",
+    "config/ui/sheets/objective.patch.yml": "0087fb19d49d72aed2762f8ca792f894f7c42af2be42886ae8eb25ba9eebed55",
+    "config/ui/sheets/score.patch.yml": "8a2a93a307425f0ed467059c17c342a8bea23be01956986ac54bc968a3d2e628",
+    "config/ui/sheets/unit.patch.yml": "c011ca6a3ecdb480769722472d837f9044a218ce7fcdbc8dd53ec0fa4e275701"
+  },
+  "live_game_tested": false,
+  "replays": {
+    "d1_d2_d3": {
+      "d1_sha256": "c851e2c9ae2239e51bfe63b4c365866fa4feda7eedc753ac4cb41a51af2f4a75",
+      "d2_body_draws": {
+        "bonus": {
+          "100": 12,
+          "150": 12,
+          "200": 12
+        },
+        "description": {
+          "100": 433,
+          "150": 433,
+          "200": 433
+        },
+        "primary": {
+          "100": 30,
+          "150": 30,
+          "200": 30
+        },
+        "score": {
+          "100": 40,
+          "150": 40,
+          "200": 40
+        }
+      },
+      "d2_deadline_draws": {
+        "100": 39,
+        "150": 39,
+        "200": 39
+      },
+      "d2_geometry_sha256": "33da6c93d020a13160f1d4fc3938aca671f1b9e1f875ae9975e96cb0152db098",
+      "d2_ink_gaps_sha256": "9767744b15d803df6753e1b503253dde8fb9026594de6475e6c3109fe499a0bd",
+      "d2_legend_masks": {
+        "100": 40,
+        "150": 40,
+        "200": 40
+      },
+      "d2_raster_sha256": "f0e651b53a7b1516bdf82cd7f43b7141a764c057784591c303e0572e75d0b866",
+      "d2_strike_coverage": {
+        "focus_rows": 82,
+        "focus_titles": 10,
+        "score_phases": {
+          "captured": 2287,
+          "deadline": 6146,
+          "failed": 1206,
+          "near_limit": 64,
+          "opening": 6861
+        },
+        "score_rows": 16564,
+        "score_titles": 1323
+      },
+      "reinforcement": {
+        "build": 25892462,
+        "cases": [
+          {
+            "internal": {
+              "border": 2,
+              "content_rect": {
+                "height": 840,
+                "left": 70,
+                "top": 70,
+                "width": 500
+              },
+              "css_files": [
+                "$GAME/_packages/base/config/ui/css/tooltip_enroute_unit.css"
+              ],
+              "effective_scale_percent": 200,
+              "extra_width_css_px": 0,
+              "inner_width": 496,
+              "language": "chi",
+              "native_sheet_scaling_enabled": true,
+              "requested_scale_percent": 200,
+              "shadow": 70,
+              "subtitle_anchor_after_shadow": [
+                472,
+                96
+              ],
+              "subtitle_font_size_px": 32,
+              "title_anchor_after_shadow": [
+                472,
+                32
+              ],
+              "title_anchor_on_surface": [
+                542,
+                102
+              ],
+              "title_bar_bottom_on_surface": 210,
+              "title_font_family_yaml": "UoC2D1Serif7",
+              "title_font_size_px": 44,
+              "waist": 24,
+              "window_size": [
+                640,
+                980
+              ]
+            },
+            "menu": {
+              "css": "tooltip_enroute_unit.css",
+              "image": "tooltip_enroute/enroute_unit_7",
+              "spec_idx": 0,
+              "tooltip_scale": 2.0,
+              "window_size": [
+                640,
+                980
+              ],
+              "yml": "tooltip_enroute_unit.yml"
+            },
+            "outer": {
+              "image_rect": [
+                0,
+                0,
+                320,
+                490
+              ],
+              "image_visible_source_bounds": [
+                0,
+                0,
+                640,
+                910
+              ],
+              "requested_scale_percent": 100,
+              "title_strip_source_bounds": [
+                72,
+                72,
+                568,
+                210
+              ],
+              "viewport_covers_title_strip": true,
+              "window_rect": [
+                0,
+                0,
+                320,
+                455
+              ]
+            }
+          },
+          {
+            "internal": {
+              "border": 2,
+              "content_rect": {
+                "height": 840,
+                "left": 70,
+                "top": 70,
+                "width": 500
+              },
+              "css_files": [
+                "$GAME/_packages/base/config/ui/css/tooltip_enroute_unit.css"
+              ],
+              "effective_scale_percent": 200,
+              "extra_width_css_px": 0,
+              "inner_width": 496,
+              "language": "chi",
+              "native_sheet_scaling_enabled": true,
+              "requested_scale_percent": 200,
+              "shadow": 70,
+              "subtitle_anchor_after_shadow": [
+                472,
+                96
+              ],
+              "subtitle_font_size_px": 32,
+              "title_anchor_after_shadow": [
+                472,
+                32
+              ],
+              "title_anchor_on_surface": [
+                542,
+                102
+              ],
+              "title_bar_bottom_on_surface": 210,
+              "title_font_family_yaml": "UoC2D1Serif7",
+              "title_font_size_px": 44,
+              "waist": 24,
+              "window_size": [
+                640,
+                980
+              ]
+            },
+            "menu": {
+              "css": "tooltip_enroute_unit.css",
+              "image": "tooltip_enroute/enroute_unit_7",
+              "spec_idx": 0,
+              "tooltip_scale": 1.3333333333333333,
+              "window_size": [
+                640,
+                980
+              ],
+              "yml": "tooltip_enroute_unit.yml"
+            },
+            "outer": {
+              "image_rect": [
+                0,
+                0,
+                480,
+                735
+              ],
+              "image_visible_source_bounds": [
+                0,
+                0,
+                640,
+                909
+              ],
+              "requested_scale_percent": 150,
+              "title_strip_source_bounds": [
+                72,
+                72,
+                568,
+                210
+              ],
+              "viewport_covers_title_strip": true,
+              "window_rect": [
+                0,
+                0,
+                480,
+                682
+              ]
+            }
+          }
+        ],
+        "live_game_tested": false,
+        "screen_placement_tested": false
+      },
+      "reinforcement_equal": true,
+      "scales": {
+        "100": {
+          "legend_highlights": 292,
+          "objective_click_rectangles": 240,
+          "objective_headers": 269,
+          "objective_layouts": 45,
+          "pairs": 10631,
+          "score_headers": 269,
+          "score_layouts": 180,
+          "score_row_click_rectangles": 0,
+          "titles": 5412
+        },
+        "150": {
+          "legend_highlights": 292,
+          "objective_click_rectangles": 240,
+          "objective_headers": 269,
+          "objective_layouts": 45,
+          "pairs": 10631,
+          "score_headers": 269,
+          "score_layouts": 180,
+          "score_row_click_rectangles": 0,
+          "titles": 5412
+        },
+        "200": {
+          "legend_highlights": 292,
+          "objective_click_rectangles": 240,
+          "objective_headers": 269,
+          "objective_layouts": 45,
+          "pairs": 10631,
+          "score_headers": 269,
+          "score_layouts": 180,
+          "score_row_click_rectangles": 0,
+          "titles": 5412
+        }
+      }
+    },
+    "d1_d2_restored": {
+      "d1_sha256": "c851e2c9ae2239e51bfe63b4c365866fa4feda7eedc753ac4cb41a51af2f4a75",
+      "d2_body_draws": {
+        "bonus": {
+          "100": 12,
+          "150": 12,
+          "200": 12
+        },
+        "description": {
+          "100": 433,
+          "150": 433,
+          "200": 433
+        },
+        "primary": {
+          "100": 30,
+          "150": 30,
+          "200": 30
+        },
+        "score": {
+          "100": 40,
+          "150": 40,
+          "200": 40
+        }
+      },
+      "d2_deadline_draws": {
+        "100": 39,
+        "150": 39,
+        "200": 39
+      },
+      "d2_geometry_sha256": "33da6c93d020a13160f1d4fc3938aca671f1b9e1f875ae9975e96cb0152db098",
+      "d2_ink_gaps_sha256": "9767744b15d803df6753e1b503253dde8fb9026594de6475e6c3109fe499a0bd",
+      "d2_legend_masks": {
+        "100": 40,
+        "150": 40,
+        "200": 40
+      },
+      "d2_raster_sha256": "f0e651b53a7b1516bdf82cd7f43b7141a764c057784591c303e0572e75d0b866",
+      "d2_strike_coverage": {
+        "focus_rows": 82,
+        "focus_titles": 10,
+        "score_phases": {
+          "captured": 2287,
+          "deadline": 6146,
+          "failed": 1206,
+          "near_limit": 64,
+          "opening": 6861
+        },
+        "score_rows": 16564,
+        "score_titles": 1323
+      },
+      "reinforcement": {
+        "build": 25892462,
+        "cases": [
+          {
+            "internal": {
+              "border": 2,
+              "content_rect": {
+                "height": 840,
+                "left": 70,
+                "top": 70,
+                "width": 500
+              },
+              "css_files": [
+                "$GAME/_packages/base/config/ui/css/tooltip_enroute_unit.css"
+              ],
+              "effective_scale_percent": 200,
+              "extra_width_css_px": 0,
+              "inner_width": 496,
+              "language": "chi",
+              "native_sheet_scaling_enabled": true,
+              "requested_scale_percent": 200,
+              "shadow": 70,
+              "subtitle_anchor_after_shadow": [
+                472,
+                96
+              ],
+              "subtitle_font_size_px": 32,
+              "title_anchor_after_shadow": [
+                472,
+                32
+              ],
+              "title_anchor_on_surface": [
+                542,
+                102
+              ],
+              "title_bar_bottom_on_surface": 210,
+              "title_font_family_yaml": "UoC2D1Serif7",
+              "title_font_size_px": 44,
+              "waist": 24,
+              "window_size": [
+                640,
+                980
+              ]
+            },
+            "menu": {
+              "css": "tooltip_enroute_unit.css",
+              "image": "tooltip_enroute/enroute_unit_7",
+              "spec_idx": 0,
+              "tooltip_scale": 2.0,
+              "window_size": [
+                640,
+                980
+              ],
+              "yml": "tooltip_enroute_unit.yml"
+            },
+            "outer": {
+              "image_rect": [
+                0,
+                0,
+                320,
+                490
+              ],
+              "image_visible_source_bounds": [
+                0,
+                0,
+                640,
+                910
+              ],
+              "requested_scale_percent": 100,
+              "title_strip_source_bounds": [
+                72,
+                72,
+                568,
+                210
+              ],
+              "viewport_covers_title_strip": true,
+              "window_rect": [
+                0,
+                0,
+                320,
+                455
+              ]
+            }
+          },
+          {
+            "internal": {
+              "border": 2,
+              "content_rect": {
+                "height": 840,
+                "left": 70,
+                "top": 70,
+                "width": 500
+              },
+              "css_files": [
+                "$GAME/_packages/base/config/ui/css/tooltip_enroute_unit.css"
+              ],
+              "effective_scale_percent": 200,
+              "extra_width_css_px": 0,
+              "inner_width": 496,
+              "language": "chi",
+              "native_sheet_scaling_enabled": true,
+              "requested_scale_percent": 200,
+              "shadow": 70,
+              "subtitle_anchor_after_shadow": [
+                472,
+                96
+              ],
+              "subtitle_font_size_px": 32,
+              "title_anchor_after_shadow": [
+                472,
+                32
+              ],
+              "title_anchor_on_surface": [
+                542,
+                102
+              ],
+              "title_bar_bottom_on_surface": 210,
+              "title_font_family_yaml": "UoC2D1Serif7",
+              "title_font_size_px": 44,
+              "waist": 24,
+              "window_size": [
+                640,
+                980
+              ]
+            },
+            "menu": {
+              "css": "tooltip_enroute_unit.css",
+              "image": "tooltip_enroute/enroute_unit_7",
+              "spec_idx": 0,
+              "tooltip_scale": 1.3333333333333333,
+              "window_size": [
+                640,
+                980
+              ],
+              "yml": "tooltip_enroute_unit.yml"
+            },
+            "outer": {
+              "image_rect": [
+                0,
+                0,
+                480,
+                735
+              ],
+              "image_visible_source_bounds": [
+                0,
+                0,
+                640,
+                909
+              ],
+              "requested_scale_percent": 150,
+              "title_strip_source_bounds": [
+                72,
+                72,
+                568,
+                210
+              ],
+              "viewport_covers_title_strip": true,
+              "window_rect": [
+                0,
+                0,
+                480,
+                682
+              ]
+            }
+          }
+        ],
+        "live_game_tested": false,
+        "screen_placement_tested": false
+      },
+      "reinforcement_equal": true,
+      "scales": {
+        "100": {
+          "legend_highlights": 292,
+          "objective_click_rectangles": 240,
+          "objective_headers": 269,
+          "objective_layouts": 45,
+          "pairs": 10631,
+          "score_headers": 269,
+          "score_layouts": 180,
+          "score_row_click_rectangles": 0,
+          "titles": 5412
+        },
+        "150": {
+          "legend_highlights": 292,
+          "objective_click_rectangles": 240,
+          "objective_headers": 269,
+          "objective_layouts": 45,
+          "pairs": 10631,
+          "score_headers": 269,
+          "score_layouts": 180,
+          "score_row_click_rectangles": 0,
+          "titles": 5412
+        },
+        "200": {
+          "legend_highlights": 292,
+          "objective_click_rectangles": 240,
+          "objective_headers": 269,
+          "objective_layouts": 45,
+          "pairs": 10631,
+          "score_headers": 269,
+          "score_layouts": 180,
+          "score_row_click_rectangles": 0,
+          "titles": 5412
+        }
+      }
+    }
+  },
+  "restored_base": true,
+  "restored_stable": true,
+  "scratch_removed": true,
+  "stable_zip_sha256": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
+  "states": {
+    "base": {
+      "controls_sha256": "fa00349e1d6a365483bbee406ba5a2cc81638442998836cf1ab0d6414dc93630",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "hq_fonts": {
+        "100": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 14,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 20,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        },
+        "150": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 21,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 30,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        },
+        "200": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 28,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 40,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        }
+      },
+      "hq_sheet_chi_sha256": null,
+      "hq_sheet_sha256": "7dee29b45a56109b2d4c63ffb344cfc2f24bce78565b2272cdd41ea1f2bb836f",
+      "members_sha256": "4247e588658b4eb043fc568bed89e45ab9a40d5b3ef442e8e7c83249b5948e7a",
+      "objective_side_padding": 12,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+          "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+          "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [],
+      "resolved_sha256": "fa00349e1d6a365483bbee406ba5a2cc81638442998836cf1ab0d6414dc93630",
+      "score_side_padding": 12,
+      "shared_font_sha256": null,
+      "sheet_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "stock_css_checked": 93,
+      "stock_css_sha256": "38fe13b7cf0723fd4b29f9e701900db318f9ec3ab2c5b6edcd79a1f05f58983b",
+      "unchanged_styles": 31
+    },
+    "base_restored": {
+      "controls_sha256": "fa00349e1d6a365483bbee406ba5a2cc81638442998836cf1ab0d6414dc93630",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "hq_fonts": {
+        "100": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 14,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 20,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        },
+        "150": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 21,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 30,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        },
+        "200": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 28,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 40,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        }
+      },
+      "hq_sheet_chi_sha256": null,
+      "hq_sheet_sha256": "7dee29b45a56109b2d4c63ffb344cfc2f24bce78565b2272cdd41ea1f2bb836f",
+      "members_sha256": "4247e588658b4eb043fc568bed89e45ab9a40d5b3ef442e8e7c83249b5948e7a",
+      "objective_side_padding": 12,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+          "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+          "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [],
+      "resolved_sha256": "fa00349e1d6a365483bbee406ba5a2cc81638442998836cf1ab0d6414dc93630",
+      "score_side_padding": 12,
+      "shared_font_sha256": null,
+      "sheet_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "stock_css_checked": 93,
+      "stock_css_sha256": "38fe13b7cf0723fd4b29f9e701900db318f9ec3ab2c5b6edcd79a1f05f58983b",
+      "unchanged_styles": 31
+    },
+    "d1_d2": {
+      "controls_sha256": "973bd37876c95612ace7b2441ace1e231752ef4d36ea85a0340ce9236a64d5f6",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "hq_fonts": {
+        "100": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 14,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 20,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        },
+        "150": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 21,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 30,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        },
+        "200": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 28,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 40,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        }
+      },
+      "hq_sheet_chi_sha256": null,
+      "hq_sheet_sha256": "7dee29b45a56109b2d4c63ffb344cfc2f24bce78565b2272cdd41ea1f2bb836f",
+      "members_sha256": "9557a3a2a5b19132e760ded9a258746ea72e3820de3798f81955cdde127fde47",
+      "objective_side_padding": 8,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "UoC2D2Bonus4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+          "sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "UoC2D1Serif7",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D1Serif7-Bold.ttf",
+          "sha256": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2-ZH-Enhanced",
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [
+        "config/ui/sheets/unit.patch.yml",
+        "config/ui/sheets/objective.patch.yml",
+        "config/ui/sheets/score.patch.yml"
+      ],
+      "resolved_sha256": "8cb2c187bb2dbc53258399edaf01f3eea94963f793d369a307d15811bf5376f4",
+      "score_side_padding": 8,
+      "shared_font_sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+      "sheet_sha256": "7453d2ddc38fa2569e99e80edd67ee1ec55257ece9ca78b1607bfecaeebc425d",
+      "stock_css_checked": 93,
+      "stock_css_sha256": "38fe13b7cf0723fd4b29f9e701900db318f9ec3ab2c5b6edcd79a1f05f58983b",
+      "unchanged_styles": 22
+    },
+    "d1_d2_d3": {
+      "controls_sha256": "973bd37876c95612ace7b2441ace1e231752ef4d36ea85a0340ce9236a64d5f6",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "hq_fonts": {
+        "100": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 14,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$ENHANCED/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+            "px": 20,
+            "sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd"
+          }
+        },
+        "150": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 21,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$ENHANCED/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+            "px": 30,
+            "sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd"
+          }
+        },
+        "200": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 28,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$ENHANCED/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+            "px": 40,
+            "sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd"
+          }
+        }
+      },
+      "hq_sheet_chi_sha256": "35c67b519564da9c349e16088ddc21e10db6369d1328fe173d2f92d421bb222e",
+      "hq_sheet_sha256": "7dee29b45a56109b2d4c63ffb344cfc2f24bce78565b2272cdd41ea1f2bb836f",
+      "members_sha256": "d8d15437e66789d3667c0cc5beaaacb460eb7e321fb1761413fd1bafd1e44f5c",
+      "objective_side_padding": 8,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "UoC2D2Bonus4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+          "sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "UoC2D1Serif7",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D1Serif7-Bold.ttf",
+          "sha256": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2-ZH-Enhanced",
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [
+        "config/ui/sheets/unit.patch.yml",
+        "config/ui/sheets/objective.patch.yml",
+        "config/ui/sheets/score.patch.yml"
+      ],
+      "resolved_sha256": "a797609eda0a77e866f8b2d97ee407dfc1fcd15cd5b730f5d75cc23c1a99ba93",
+      "score_side_padding": 8,
+      "shared_font_sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd",
+      "sheet_sha256": "7453d2ddc38fa2569e99e80edd67ee1ec55257ece9ca78b1607bfecaeebc425d",
+      "stock_css_checked": 93,
+      "stock_css_sha256": "38fe13b7cf0723fd4b29f9e701900db318f9ec3ab2c5b6edcd79a1f05f58983b",
+      "unchanged_styles": 22
+    },
+    "d1_d2_d3_remounted": {
+      "controls_sha256": "973bd37876c95612ace7b2441ace1e231752ef4d36ea85a0340ce9236a64d5f6",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "hq_fonts": {
+        "100": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 14,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$ENHANCED/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+            "px": 20,
+            "sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd"
+          }
+        },
+        "150": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 21,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$ENHANCED/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+            "px": 30,
+            "sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd"
+          }
+        },
+        "200": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 28,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$ENHANCED/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+            "px": 40,
+            "sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd"
+          }
+        }
+      },
+      "hq_sheet_chi_sha256": "35c67b519564da9c349e16088ddc21e10db6369d1328fe173d2f92d421bb222e",
+      "hq_sheet_sha256": "7dee29b45a56109b2d4c63ffb344cfc2f24bce78565b2272cdd41ea1f2bb836f",
+      "members_sha256": "d8d15437e66789d3667c0cc5beaaacb460eb7e321fb1761413fd1bafd1e44f5c",
+      "objective_side_padding": 8,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "UoC2D2Bonus4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+          "sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "UoC2D1Serif7",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D1Serif7-Bold.ttf",
+          "sha256": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2-ZH-Enhanced",
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [
+        "config/ui/sheets/unit.patch.yml",
+        "config/ui/sheets/objective.patch.yml",
+        "config/ui/sheets/score.patch.yml"
+      ],
+      "resolved_sha256": "a797609eda0a77e866f8b2d97ee407dfc1fcd15cd5b730f5d75cc23c1a99ba93",
+      "score_side_padding": 8,
+      "shared_font_sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd",
+      "sheet_sha256": "7453d2ddc38fa2569e99e80edd67ee1ec55257ece9ca78b1607bfecaeebc425d",
+      "stock_css_checked": 93,
+      "stock_css_sha256": "38fe13b7cf0723fd4b29f9e701900db318f9ec3ab2c5b6edcd79a1f05f58983b",
+      "unchanged_styles": 22
+    },
+    "d1_d2_restored": {
+      "controls_sha256": "973bd37876c95612ace7b2441ace1e231752ef4d36ea85a0340ce9236a64d5f6",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "hq_fonts": {
+        "100": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 34,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 14,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 20,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        },
+        "150": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 51,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 21,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 30,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        },
+        "200": {
+          "cp_remaining": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "cp_total": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 68,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "general_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 28,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          },
+          "hq_name": {
+            "path": "$BASE_GAME/assets/fonts/NotoSerifCJKsc-Bold.otf",
+            "px": 40,
+            "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b"
+          }
+        }
+      },
+      "hq_sheet_chi_sha256": null,
+      "hq_sheet_sha256": "7dee29b45a56109b2d4c63ffb344cfc2f24bce78565b2272cdd41ea1f2bb836f",
+      "members_sha256": "9557a3a2a5b19132e760ded9a258746ea72e3820de3798f81955cdde127fde47",
+      "objective_side_padding": 8,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "UoC2D2Bonus4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+          "sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "UoC2D1Serif7",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D1Serif7-Bold.ttf",
+          "sha256": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2-ZH-Enhanced",
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [
+        "config/ui/sheets/unit.patch.yml",
+        "config/ui/sheets/objective.patch.yml",
+        "config/ui/sheets/score.patch.yml"
+      ],
+      "resolved_sha256": "8cb2c187bb2dbc53258399edaf01f3eea94963f793d369a307d15811bf5376f4",
+      "score_side_padding": 8,
+      "shared_font_sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+      "sheet_sha256": "7453d2ddc38fa2569e99e80edd67ee1ec55257ece9ca78b1607bfecaeebc425d",
+      "stock_css_checked": 93,
+      "stock_css_sha256": "38fe13b7cf0723fd4b29f9e701900db318f9ec3ab2c5b6edcd79a1f05f58983b",
+      "unchanged_styles": 22
+    }
+  },
+  "trial_zip_sha256": "eadb969eec15dbc59365dc36dcaa8a3d5948856c0db3a03c26d3da24639b829e",
+  "version": "D3 Alpha 3",
+  "wheel_sha256": "84f2d9610b216bd13d2b9a2a26f0e7d31791f4564a7d5a8bc3048919ec2b678a"
+}

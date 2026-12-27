@@ -4,6 +4,8 @@
 
 D1、D2 已完成基本开发目标。两项均已随增强 v1.1.0 正式发布。下列试验按当时的输入和证据保存。
 
+**[D3 Alpha 3 · 司令部试装包](d3/a3/README.md)** 实际 ZIP 通过六态整目录切换、两轮 D1/D2 回归和三档渲染复核。未安装，待 [UI 150% 实机验收](d3/a3/TESTS.md)。[清单](../../release/d3-alpha3/manifest.json) · [实际回放](d3/a3/cold-load.json) · [字模复验](d3/a3/render.json)
+
 **[D3 Alpha 2 · 司令部详情离线原型](d3/a2/README.md)** 从增强 v1.1.0 的额外目标粗体派生。35 种超宽标题全部入栏，253 种正常标题逐像素不变。完成共享字体、D1、D2 与撤回回归，未实机、未打包。[详情对照](d3/a2/comparison.png) · [35 种标题](d3/a2/all-titles.png) · [字距试验](d3/a2/proportions.png) · [逐名测量](d3/a2/titles.csv) · [六态回放](d3/a2/regression.json)
 
 **[D3 Alpha 1 · 司令部离线研究](d3/README.md)** 查明指挥点和名称在同一行分配宽度，比较统一改字号和两条整名匹配。已确定复用 D2 额外目标粗体，当时的两条规则仅在内存中验证，未出试装包。[原尺寸对照](d3/d3-comparison.png) · [逐项测量](d3/d3-widths.csv) · [数据](d3/d3.json)

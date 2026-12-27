@@ -4,13 +4,13 @@
 
 ## 当前分工
 
-**D1、D2 转入维护与回归。[D3 Alpha 2](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md)完成离线原型。** 现行正式增强包只含 D1、D2。D3 未试装、未实机，发行计划与原型进度分开记录。
+**D1、D2 转入维护与回归。[D3 Alpha 3](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md)试装包已通过离线验收。** 当前正式增强包只含 D1、D2。试装包尚未安装和实机验证。
 
 | 专项 | 已有成果 | 后续处理 |
 |---|---|---|
 | D1 部队标题 | [增强 v1.0.0 正式版](UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)已完成单装、联装和撤回对照。v1.1.0 沿用完整部队名称、统一单行高度和长称号分行 | 保持字体与单位面板补丁。部队名、兵种或配对关系变化时重算配对，复核模型、徽章和副标题 |
 | D2 目标与计分 | [Alpha 4 原型](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md)的已验资源与 D1 一同收入[增强 v1.1.0 正式版](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)。已实测完成态和整包撤回 | 修改字体时复查长名、页眉、计分与图例。交付前再核对两类增援和整体撤回 |
-| D3 司令部 | 从增强 v1.1.0 的额外目标粗体派生，[35 种超宽标题](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/all-titles.png)三档均入栏，正常名保留原字模 | 计划纳入增强 v1.2.0。下一步建议在 UI 150% 做小范围试装对照，等待授权 |
+| D3 司令部 | 从增强 v1.1.0 的额外目标粗体派生，[35 种超宽标题](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/all-titles.png)三档均入栏，正常名保留原字模 | 等待安装确认。按 [UI 150% 清单](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md)实机对照。增强 v1.2.0 仍在规划 |
 
 [双包兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表)面向玩家。[项目状态](PROJECT_STATUS.json)分别保留正式版、候选版和研究阶段。[发布清单](RELEASE_CHECKLIST.md)按实际交付范围验收。
 
@@ -52,7 +52,7 @@
 | D1 维护 | 核对原字体与单位补丁指纹。按新组合回放 5,412 个部队标题和 10,631 组标题与兵种配对，另查增援窗最终显示、边缘裁切与点击区域 |
 | 跨窗口 | 选择器复查 NW，增援列表与提示复查德国非洲军、空全名和 10 MP 的右括号独占一行。保留现有 UI-04、UI-07、UI-09 处理决定 |
 
-**当前证据的边界。** [Alpha 2](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/a2.json)实测完整 35 条规则使共享字体增加 44,712 字节，DEFLATE 9 压缩后增加 34,892 字节。计入 CSS 和 ZIP 文件头，预估整包增加 35,106 字节。未制作新安装包。[六态隔离回放](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/regression.json)验证实际字体选择、共享字模与面板回归、独立和整体撤回。阴影与分隔线按原生 CPU 图层合成，不能替代游戏内的最终画面或鼠标操作。
+**当前证据的边界。** [Alpha 2](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/a2.json)实测 35 条规则使共享字体增加 44,712 字节，DEFLATE 9 压缩后增加 34,892 字节。Alpha 3 沿用其字体与样式，另更新试装说明。[实际 ZIP](UoC2-ZH/release/d3-alpha3/manifest.json)比增强 v1.1.0 增加 35,206 字节。[六态回放](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/cold-load.json)按整目录换包复验两种撤回。[渲染结果](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/render.json)与 Alpha 2 一致。屏幕效果、真实鼠标操作及游戏内撤回均待实测。
 
 ## 撤回与交付
 
@@ -68,3 +68,4 @@
 | D1、D2 正式组合 | [v1.1.0 复验](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md#复现) · [来源候选离线复现](UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md#复现) |
 | D3 两条整名规则与各窗口测量 | [Alpha 1 复现](UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md#复现) · [逐名测量](UoC2-ZH/reports/dynamic-font-feasibility/d3/d3-widths.csv) · [离线对照](UoC2-ZH/reports/dynamic-font-feasibility/d3/d3-comparison.png) |
 | D3 全量离线原型 | [Alpha 2 复现](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md#复现) · [逐名三档数据](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/titles.csv) · [详情对照](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/comparison.png) · [两种撤回](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/regression.json) |
+| D3 试装包 | [Alpha 3 实际 ZIP 验收](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md#复现) · [UI 150% 测试清单](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md) · [入口与阵营](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/routes.json) |

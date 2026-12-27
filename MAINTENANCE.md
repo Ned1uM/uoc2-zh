@@ -24,7 +24,7 @@
 
 D3 复用 D2 额外目标粗体。维护时按[使用位置](DEVELOPMENT.md#字体与控件)追踪原始名称、翻译及共同命中的完整字符串。D1 单位标题字体继续独立。动到共享粗体时，对照[回归与验收](DEVELOPMENT.md#回归与验收)检查 D2 与 D3，再按实际版本复验 D1。
 
-只撤回 D3 时，移出 `hq_sheet_chi.css`，从原基线恢复 D2 粗体及其引用。按 [Alpha 2 六态复现](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md#复现)核对两次回放、全部成员及标题实际打开的字体。只移走 CSS 会残留新规则，删除粗体会破坏 D2。玩家按[整包撤回流程](DEVELOPMENT.md#撤回与交付)操作。
+试装时只撤回 D3，须退出游戏并整体移出试装目录，恢复原来的增强 v1.1.0。按 [Alpha 3 六态复现](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md#复现)核对两次回放、全部成员及详情实际打开的字体。保留 D1、D2 时应恢复原粗体及其引用，只移走 CSS 会残留新规则。整体撤回只保留精校包。实际操作需单独获准。
 
 ## 官方更新
 

@@ -36,9 +36,11 @@
 
 完全退出游戏，将旧增强包目录完整移出 `_packages`，再把新 ZIP 中的 `UoC2-ZH-Enhanced` 与 `UoC2_ZH_Proofread` 并列放进 `_packages`。只撤回增强时，退出后移出整个 `UoC2-ZH-Enhanced`，保留基础包。v1.1.0 的 D1 和 D2 一起撤回。如要仅保留 D1，移出新版后再安装 v1.0.0。在加载目录内改名仍可能被扫描。异常见[维护流程](MAINTENANCE.md)。
 
-## 研究计划
+## 小范围试装
 
-D1、D2 已转入维护和回归。[D3 Alpha 2 离线原型](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md)在司令部详情中保留完整译名，35 种超宽标题全部入栏，253 种正常标题逐像素不变。尚未实机验证，现有安装包不含 D3。
+**D3 Alpha 3 试装包已通过离线验收，尚未实机。** 配套精校 v1.5.3。保留 D1、D2，在司令部详情中完整显示 35 种长名，253 种正常标题不变。只启用一份增强包，请勿覆盖安装。常规使用仍推荐上方正式版 v1.1.0。
+
+[试装 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-d3-alpha3/UoC2-ZH/release/d3-alpha3/UoC2-ZH-Enhanced-D3-Alpha3.zip) · [配套清单](UoC2-ZH/release/d3-alpha3/manifest.json) · [离线验收](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md) · **[UI 150% 实机测试清单](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md)**
 
 [开发规范](DEVELOPMENT.md) · [原尺寸离线对照](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/comparison.png) · [阶段与交付条件](ROADMAP.md#阶段与交付条件) · [主线版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则) · [本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
 
