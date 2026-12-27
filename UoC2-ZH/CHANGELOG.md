@@ -2,6 +2,11 @@
 
 各版本按交付当时的仓库状态和反馈范围记录。当前下载入口见[项目首页](../README.md)，新增问题见[反馈台账](../FEEDBACK.md)。
 
+## 界面增强 v1.1.0 正式版 · 2026-12-27
+
+- 精校 v1.5.3 保持原样。增强版合并 D1 部队标题与 D2 目标、时限和计分排版，沿用 v1.1.0-rc.1 的完整 ZIP。已安装该候选版无需重装，包内说明保留候选标识。
+- [正式验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)记录 UI 150% 六关实测、三关整包撤回抽查和塔林完成态复核。塔林的划线与 20/20 分开，计分行沿用原版的无高亮行为。D3 仍在研究阶段。
+
 ## 配套与开发进度 · 2026-12-26
 
 - [增强 v1.1.0-rc.1](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 整合 D1、D2，沿用精校 v1.5.3。两项基本开发目标已完成。候选包已通过离线验收，实机对照暂缓，正式配套不变。

@@ -7,17 +7,17 @@
 | 制品与状态 | 标签 | ZIP SHA-256 |
 |---|---|---|
 | [基础包 v1.5.3](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3/UoC2-ZH/release/v1.5.3/UoC2_ZH_Proofread-v1.5.3.zip) · 正式版 | `v1.5.3` | `11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217` |
-| [增强包 v1.1.0-rc.1](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.1.0-rc.1/UoC2-ZH/release/enhanced-v1.1.0-rc.1/UoC2-ZH-Enhanced-v1.1.0-rc.1.zip) · 候选版，含 D1 和 D2 | `enhanced-v1.1.0-rc.1` | `96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90` |
-| [增强包 v1.0.0](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/UoC2-ZH-Enhanced-v1.0.0.zip) · 正式版，仅含 D1 | `enhanced-v1.0.0` | `7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19` |
+| [增强包 v1.1.0](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.1.0/UoC2-ZH/release/enhanced-v1.1.0/UoC2-ZH-Enhanced-v1.1.0.zip) · 正式版，含 D1 和 D2 | `enhanced-v1.1.0` | `96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90` |
+| [增强包 v1.0.0](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/UoC2-ZH-Enhanced-v1.0.0.zip) · 旧版，仅含 D1 | `enhanced-v1.0.0` | `7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19` |
 
-2026-12-26，增强候选沿用精校 v1.5.3 和 D1 正式版资源，加入 D2 目标与计分排版。两包已通过[离线验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md)，候选 ZIP 尚未实机对照。新增配对登记在[候选清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json)和[版本兼容表](README.md#版本兼容表)，正式组合保持不变。
+2026-12-27，增强 v1.1.0 与精校 v1.5.3 正式配套。沿用 [v1.1.0-rc.1](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json) 的全部 ZIP 字节，仅更改外部文件名。包内说明保留候选标识，已安装该候选版无需重装。[验收记录](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)涵盖三档离线复验、UI 150% 六关实测、三关整包撤回抽查与塔林完成态。
 
-[增强正式清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/manifest.json)和[版本兼容表](README.md#版本兼容表)登记当前组合。[基础清单](UoC2-ZH/release/v1.5.3/manifest.json)保留首发时配套的 v1.0.0-rc.1 记录。基础包的 `strings.yml` SHA-256 为 `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e`。
+[增强正式清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/release/enhanced-v1.1.0/manifest.json)和[版本兼容表](README.md#版本兼容表)登记当前组合。[基础清单](UoC2-ZH/release/v1.5.3/manifest.json)保留首发时配套的 v1.0.0-rc.1 记录。基础包的 `strings.yml` SHA-256 为 `01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e`。
 
 - **基础包**　[正式版验收](UoC2-ZH/reports/v1.5.3-stable-acceptance.md)保留受测候选 ZIP 和两份 CSV 的全部字节。相对 v1.5.2 [修订 297 条](UoC2-ZH/release/v1.5.3/相比稳定版的改动.csv)，[补齐 10 键](UoC2-ZH/reports/recheck-152/supplements.csv)。16,805 个已复核英文分支、36 个中文独有形式和 10 个补缺合计 16,851 个词典分支。[22 条暂译](UoC2-ZH/release/v1.5.3/后续版本待校对.csv)继续保留。
-- **增强包**　2026-12-26，v1.0.0-rc.1 通过[正式版验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)并原样转正。保留受测 ZIP 和包内候选说明，已安装者无需重装。《北风行动》验证了单装、联装和只撤回 `UoC2-ZH-Enhanced` 后的显示。两类增援点击与部署见[原组合实测](UoC2-ZH/reports/v1.5.3-game-test.md)。
+- **增强 v1.0.0**　2026-12-26，v1.0.0-rc.1 通过[正式版验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)并原样转正。保留受测 ZIP 和包内候选说明，已安装者无需重装。《北风行动》验证了单装、联装和只撤回 `UoC2-ZH-Enhanced` 后的显示。两类增援点击与部署见[原组合实测](UoC2-ZH/reports/v1.5.3-game-test.md)。
 
-专项进度另见[增强包版本计划](ROADMAP.md#增强包版本计划)。D1、D2 的基本目标已完成。增强 v1.1.0-rc.1 的实机验收暂停。D3 已确定[共享字体方案](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)，尚无安装包。
+专项进度另见[增强包版本计划](ROADMAP.md#增强包版本计划)。D1、D2 的基本目标已完成。增强 v1.1.0 已正式发布。D3 已确定[共享字体方案](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)，尚无安装包。
 
 ## 来源候选 v1.5.3-rc.1 与 D1 Alpha 7
 

@@ -1,23 +1,23 @@
 # 《统一指挥 II》简体中文精校
 
-适用于 Windows Steam Build 25892462 的简体中文（`chi`）。**只需汉化就下载基础包。需要改善部队长名称显示，可加装界面增强正式版。希望同时改善目标和分数页，可选增强候选版。**
+适用于 Windows Steam Build 25892462 的简体中文（`chi`）。**只需汉化可单独下载精校包。要改善部队长名称、任务目标和分数页的显示，再加装界面增强包。**
 
 | 最新配套下载 | 内容 | 验收记录 |
 |---|---|---|
 | [简体中文精校 v1.5.3 · 正式版 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3/UoC2-ZH/release/v1.5.3/UoC2_ZH_Proofread-v1.5.3.zip) | 修订 297 条译文，补齐 10 个缺键 | [清单](UoC2-ZH/release/v1.5.3/manifest.json) · [正式版验收](UoC2-ZH/reports/v1.5.3-stable-acceptance.md) |
-| [简体中文界面增强 v1.1.0-rc.1 · 候选版 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.1.0-rc.1/UoC2-ZH/release/enhanced-v1.1.0-rc.1/UoC2-ZH-Enhanced-v1.1.0-rc.1.zip) | 整合 D1 部队标题和 D2 目标、时限与计分排版 | [清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json) · [离线验收，待实机对照](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) |
-| [简体中文界面增强 v1.0.0 · 正式版 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/UoC2-ZH-Enhanced-v1.0.0.zip) | D1 部队标题自动缩放和分行，不含词典 | [清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/manifest.json) · [正式版验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md) |
+| [简体中文界面增强 v1.1.0 · 正式版 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.1.0/UoC2-ZH/release/enhanced-v1.1.0/UoC2-ZH-Enhanced-v1.1.0.zip) | D1 部队标题和 D2 目标、时限与计分排版 | [清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/release/enhanced-v1.1.0/manifest.json) · [正式版验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md) |
 
-**两种增强包只选一个。** 试用 v1.1.0-rc.1 时，保留精校 v1.5.3，先移出整个旧增强目录再解压。继续使用正式组合时，已装精校 v1.5.3-rc.1 和增强 v1.0.0-rc.1 的玩家无需重装。增强正式版 ZIP 内的 `README.txt` 仍标注 v1.0.0-rc.1。使用 D1 Alpha 7 的玩家请先退出游戏，将 `UoC2-ZH-D1-Alpha7` 整个移出加载目录，再安装正式增强包。
+**已装增强 v1.1.0-rc.1 无需重装。** 正式 ZIP 与该候选版逐字节相同，包内 `README.txt` 保留候选标识。精校 v1.5.3 也无需更换。从增强 v1.0.0 或 D1 Alpha 7 升级时，退出游戏，将整个旧增强目录移出 `_packages` 再解压新版。只启用一个增强版本。
 
 ## 版本兼容表
 
 | 基础包 | 界面增强 | 使用范围 |
 |---|---|---|
 | v1.5.3 | 不安装 | 可单独使用。原版字体下部分长名称仍可能越框 |
-| v1.5.3 | **v1.1.0-rc.1（D1、D2）** | **候选配套**。[实际 ZIP](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 已离线验证单装、联装和整包撤回。原型有实机记录，候选包待实测。只需 D1 时选增强正式版 |
-| v1.5.3 | **v1.0.0（D1）** | **当前正式配套**。[《北风行动》实测](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)完成单装、联装和独立撤回。离线核对 5,412 个标题、10,631 组标题与兵种配对 |
-| v1.5.3 | v1.0.0-rc.1（D1） | [来源候选](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json)与正式增强包的 ZIP 指纹相同 |
+| v1.5.3 | **v1.1.0（D1、D2）** | **当前正式配套**。[六关实测及整包撤回](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)，含塔林完成态、地图图例和两类增援操作 |
+| v1.5.3 | v1.1.0-rc.1（D1、D2） | [来源候选](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json)与 v1.1.0 的 ZIP 指纹相同 |
+| v1.5.3 | [v1.0.0（仅 D1）](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/UoC2-ZH-Enhanced-v1.0.0.zip) | 旧版。[《北风行动》实测](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)完成单装、联装和独立撤回。离线核对 5,412 个标题、10,631 组标题与兵种配对 |
+| v1.5.3 | v1.0.0-rc.1（D1） | [来源候选](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0-rc.1/UoC2-ZH/release/enhanced-v1.0.0-rc.1/manifest.json)与增强 v1.0.0 的 ZIP 指纹相同 |
 | v1.5.3-rc.1 | D1 Alpha 7 | [原组合实机记录](UoC2-ZH/reports/v1.5.3-game-test.md)覆盖代表标题、两类增援的边缘点击与部署、卡牌结算 |
 | v1.5.3 或其来源候选 | D1 Alpha 6 及更早 | 未适配 163 个新标题，请勿混装 |
 | v1.5.2 | D1 Alpha 6 | [历史组合](UoC2-ZH/reports/v1.5.2-stable-acceptance.md)仅有联装初验，旧版下载见[版本记录](VERSION.md) |
@@ -31,13 +31,13 @@
    - 基础词典 `UoC2_ZH_Proofread\localization\chi\strings.yml`
    - 增强面板 `UoC2-ZH-Enhanced\config\ui\sheets\unit.patch.yml`
    - 增强字体 `UoC2-ZH-Enhanced\assets\fonts\UoC2D1Serif7-Bold.ttf`
-   - 增强 v1.1.0-rc.1 还应在同一 `sheets` 目录中看到 `objective.patch.yml` 和 `score.patch.yml`，`fonts` 目录中共五份字体。
-3. 从 Steam 启动简体中文，核对菜单和单位面板。使用候选版时再检查目标和分数页。异常见[维护流程](MAINTENANCE.md)。
+   - 增强 v1.1.0 还应在同一 `sheets` 目录中看到 `objective.patch.yml` 和 `score.patch.yml`，`fonts` 目录中共五份字体。
+3. 从 Steam 启动简体中文，核对菜单和单位面板。加装增强 v1.1.0 后再检查目标和分数页。异常见[维护流程](MAINTENANCE.md)。
 4. 退出游戏后只移出 `UoC2-ZH-Enhanced` 即可保留汉化并撤回排版。移出两包可恢复官方中文。切换游戏语言、更新游戏或启用其他同类面板补丁前，请先撤回增强包。
 
 ## 发展方向
 
-D1 部队标题和 D2 目标与计分已完成基本开发目标。D1 已正式发布，D2 随增强候选版提供，候选包的实机对照暂缓。D3 司令部仅完成[离线研究](https://github.com/Ned1uM/uoc2-zh/blob/2d379b1bc35caa0ba8040c2a19775502c3ac8867/UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)，已确定[复用 D2 字体](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)，当前下载包均不含 D3。
+D1 部队标题和 D2 目标与计分已完成基本开发目标。两项已随增强 v1.1.0 正式发布，转入维护和回归。D3 司令部仅完成[离线研究](https://github.com/Ned1uM/uoc2-zh/blob/2d379b1bc35caa0ba8040c2a19775502c3ac8867/UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)，已确定[复用 D2 字体](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)，当前下载包均不含 D3。
 
 现有 16,805 个英文对应分支已完成首轮复核，另有 36 个中文独有形式。[22 条暂译](UoC2-ZH/release/v1.5.3/后续版本待校对.csv)保留待考。先按[译名规则](UoC2-ZH/REVIEW_PLAN.md#部队名称与兵种)核实文本，再单独检查控件能否完整显示。反馈见[问题台账](FEEDBACK.md)，后续计划见[路线图](ROADMAP.md)。
 

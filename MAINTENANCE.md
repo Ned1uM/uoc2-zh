@@ -28,7 +28,7 @@ v1.5.3-rc.1 的[范围](UoC2-ZH/reports/v1.5.3-rc.1-scope.json)分别冻结旧�
 
 ## 两包配套与兼容性
 
-[增强开发规范](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md)维护字体分工与回归范围。状态文件的 `enhancement` 指正式版，`enhancement_candidate` 指候选包，`enhancement_work` 记录专项进度。D1、D2 的基本目标已完成，候选实机对照仍暂停。
+[增强开发规范](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md)维护字体分工与回归范围。状态文件的 `enhancement` 指正式版，`enhancement_candidate` 保留来源候选及其转正状态，`enhancement_work` 记录专项进度。精校 v1.5.3 与增强 v1.1.0 的配套证据见[正式验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)。
 
 基础包和统一增强包按[版本规则](VERSION.md#版本规则)独立编号、配套发布。基础包维护词典及获准的正文断行。增强包维护字体、中文专用 CSS 和面板 YAML。先对照[当前组合](README.md#版本兼容表)及[验收清单](RELEASE_CHECKLIST.md#增强包与配套验收)，按下表决定复验范围。
 

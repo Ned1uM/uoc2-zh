@@ -13,31 +13,34 @@
   ],
   "paused": [
     "22 条暂译待补证，详见 UoC2-ZH/release/v1.5.3/后续版本待校对.csv",
-    "UI-04、UI-07 暂缓，UI-09 固定英文归 R1。增强 v1.1.0-rc.1 实机对照暂停。",
+    "UI-04、UI-07 暂缓，UI-09 固定英文归 R1",
     "v1.6.0 至 v1.9.0 尚未启动，v2.0.0 为长期目标",
     "R1 仅规划独立可行性研究，不开发运行时补丁，不阻塞两包发版",
     "H1 史实指挥官补全与考证仅存档方案评估，暂不立项，未排期，见 ROADMAP.md",
     "编辑器布局与任务目标判定一起延期。后续核对塔曼截止回合、摩拉维亚-布拉格战役战俘数恰好达到 135 的结算。"
   ],
-  "next_action": "D1、D2 已完成基本开发目标，转入维护与回归。增强 v1.1.0-rc.1 实机验收暂停，正式增强版仍为 v1.0.0。D3 已确定复用 D2 额外目标粗体。Alpha 2 尚未启动，获准后再处理 35 个超宽标题，复查将领行、共享字模及撤回。任务判定和编辑器适配延期。",
+  "next_action": "D1、D2 已完成基本开发目标，转入维护与回归。精校 v1.5.3 与增强 v1.1.0 已正式配套。D3 已确定复用 D2 额外目标粗体。Alpha 2 尚未启动，获准后再处理 35 个超宽标题，复查将领行、共享字模及撤回。任务判定和编辑器适配延期。",
   "evidence": "v1.5.3-stable-acceptance.md",
   "enhancement": {
-    "version": "v1.0.0",
-    "tag": "enhanced-v1.0.0",
-    "archive": "UoC2-ZH-Enhanced-v1.0.0.zip",
-    "zip_sha256": "7504ab7c696c3785bd21696c77ca5804c1f34fd2c0f0b501df37a5074c0a4f19",
+    "version": "v1.1.0",
+    "tag": "enhanced-v1.1.0",
+    "archive": "UoC2-ZH-Enhanced-v1.1.0.zip",
+    "zip_sha256": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
     "components": [
-      "D1"
+      "D1",
+      "D2"
     ],
     "stage": "stable",
     "base_version": "v1.5.3",
     "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
-    "manifest": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/release/enhanced-v1.0.0/manifest.json",
+    "manifest": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/release/enhanced-v1.1.0/manifest.json",
     "live_game_tested": true,
-    "source_candidate": "v1.0.0-rc.1",
+    "source_candidate": "v1.1.0-rc.1",
     "base_tag": "v1.5.3",
     "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
-    "evidence": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md"
+    "evidence": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md",
+    "source_resources_game_tested": true,
+    "offline_verified": true
   },
   "enhancement_candidate": {
     "version": "v1.1.0-rc.1",
@@ -52,12 +55,14 @@
     "base_tag": "v1.5.3",
     "base_zip_sha256": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
     "base_yaml_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
-    "live_game_tested": false,
+    "live_game_tested": true,
     "source_resources_game_tested": true,
-    "stage": "awaiting_game_test",
+    "stage": "promoted",
     "offline_verified": true,
     "manifest": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/release/enhanced-v1.1.0-rc.1/manifest.json",
-    "evidence": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md"
+    "evidence": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md",
+    "promoted_to": "v1.1.0",
+    "live_evidence": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md"
   },
   "enhancement_work": {
     "development_guide": "https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md",
@@ -69,8 +74,8 @@
     "D2": {
       "basic_goal_met": true,
       "focus": "maintenance_and_regression",
-      "candidate": "v1.1.0-rc.1",
-      "prototype_live_tested": true
+      "prototype_live_tested": true,
+      "stable_since": "v1.1.0"
     },
     "D3": {
       "stage": "offline_feasibility",

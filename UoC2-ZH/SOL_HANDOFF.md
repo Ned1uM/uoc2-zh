@@ -15,10 +15,10 @@ python -B -X utf8 tools/project_status.py
 
 ## 当前工作与下一步
 
-- **当前配套**　[精校 v1.5.3 正式版](reports/v1.5.3-stable-acceptance.md)与[界面增强 v1.0.0 正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)。基础包晋升自 v1.5.3-rc.1，修订 297 条，另补 10 个无序号键。增强正式版沿用 D1 Alpha 7 字体和面板补丁，新根目录为 `UoC2-ZH-Enhanced`。16,805 个英文分支已复核，保留 36 个中文独有形式和 22 条暂译。
+- **当前配套**　[精校 v1.5.3 正式版](reports/v1.5.3-stable-acceptance.md)与[界面增强 v1.1.0 正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)。基础包晋升自 v1.5.3-rc.1，修订 297 条，另补 10 个无序号键。增强包整合 D1 部队标题与 D2 目标和计分排版，目录为 `UoC2-ZH-Enhanced`。16,805 个英文分支已复核，保留 36 个中文独有形式和 22 条暂译。
 - **验收范围**　[原组合实测](reports/v1.5.3-game-test.md)覆盖代表名称、两类增援边缘点击与部署及卡牌结算。增强 v1.0.0-rc.1 在 UI 150% 下通过[《北风行动》三项实机对照](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)后原样转正。任务目标判定和编辑器布局一并延期。
 - **复验**　按[正式版验收](reports/v1.5.3-stable-acceptance.md)与[补缺规则](../MAINTENANCE.md#按清单加入缺键)操作。`check_release_153.py` 核验来源候选。另比对正式 ZIP 和两份 CSV 的实际指纹。历史 118 条通过 `check_revisions_152.py --historical` 重放。新改译见[专项表](reports/v1.5.3-military.csv)。不要用旧版 adjudicate.py 或 check_units.py 重写分片。
-- **增强进度**　D1、D2 完成基本开发目标。D1 已正式发布，D2 的 Alpha 4 原型已实测。[增强 v1.1.0-rc.1](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/rc11/README.md) 已完成离线验收，候选实机暂停。D3 Alpha 1 离线研究已完成，后续按[开发规范](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)复用 D2 额外目标粗体，Alpha 2 尚未启动。
+- **增强进度**　[增强 v1.1.0](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md) 从 v1.1.0-rc.1 原样转正，六关实测、三关撤回抽查和塔林完成态通过。D1、D2 转入维护与回归。D3 Alpha 1 离线研究已完成，后续按[开发规范](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)复用 D2 额外目标粗体，Alpha 2 尚未启动。
 - **边界**　UI-04、UI-07 暂缓，UI-09 仅登记。v1.6.0 及后续基础版本未启动。R1 仅规划，H1 仅存档评估。以[路线图](../ROADMAP.md)和[台账](../FEEDBACK.md)为准。
 
 ## 技能调用
