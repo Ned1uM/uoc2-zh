@@ -4,7 +4,9 @@
 
 D1、D2 已完成基本开发目标。两项均已随增强 v1.1.0 正式发布。下列试验按当时的输入和证据保存。
 
-**[D3 Alpha 1 · 司令部离线研究](d3/README.md)** 查明指挥点和名称在同一行分配宽度，比较统一改字号和两条整名匹配。已确定复用 D2 额外目标粗体，现有两条规则仅在内存中验证，未出试装包。[原尺寸对照](d3/d3-comparison.png) · [逐项测量](d3/d3-widths.csv) · [数据](d3/d3.json)
+**[D3 Alpha 2 · 司令部详情离线原型](d3/a2/README.md)** 从增强 v1.1.0 的额外目标粗体派生。35 种超宽标题全部入栏，253 种正常标题逐像素不变。完成共享字体、D1、D2 与撤回回归，未实机、未打包。[详情对照](d3/a2/comparison.png) · [35 种标题](d3/a2/all-titles.png) · [字距试验](d3/a2/proportions.png) · [逐名测量](d3/a2/titles.csv) · [六态回放](d3/a2/regression.json)
+
+**[D3 Alpha 1 · 司令部离线研究](d3/README.md)** 查明指挥点和名称在同一行分配宽度，比较统一改字号和两条整名匹配。已确定复用 D2 额外目标粗体，当时的两条规则仅在内存中验证，未出试装包。[原尺寸对照](d3/d3-comparison.png) · [逐项测量](d3/d3-widths.csv) · [数据](d3/d3.json)
 
 **[界面增强 v1.1.0 正式版](v110/README.md)** 配套精校 v1.5.3，已完成六关实测、三关整包撤回抽查和塔林完成态复核。[来源候选](rc11/README.md)与正式 ZIP 逐字节相同。[离线记录](rc11/acceptance.json) · [正式清单](../../release/enhanced-v1.1.0/manifest.json)
 

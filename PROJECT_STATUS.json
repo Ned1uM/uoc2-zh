@@ -50,7 +50,7 @@
     "report": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md",
     "live_evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md"
   },
-  "next_action": "D1、D2 已完成基本开发目标，转入维护与回归。精校 v1.5.3 与增强 v1.1.0 已正式配套。D3 已确定复用 D2 额外目标粗体。Alpha 2 尚未启动，获准后再处理 35 个超宽标题，复查将领行、共享字模及撤回。任务判定和编辑器适配延期。顶层版本与词典字段对应 v1.5.1 复现基线。",
+  "next_action": "D3 Alpha 2 离线原型完成，保留 35 种长名与 253 种正常标题的对照证据。D1、D2 和两种撤回已离线复验。原型未试装、未实机，等待用户决定是否进入下一阶段。增强 v1.2.0 仅为规划。UI-04、UI-07、任务判定及编辑器适配仍暂缓。正式配套为精校 v1.5.3 和增强 v1.1.0，顶层版本字段保留 v1.5.1 复现基线。",
   "evidence": "v1.5.1-stable-acceptance.md",
   "enhancement_candidate": {
     "version": "v1.1.0-rc.1",
@@ -75,19 +75,30 @@
     "live_evidence": "UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md"
   },
   "d3_prototype": {
-    "version": "D3 Alpha 1",
-    "stage": "offline_feasibility",
+    "version": "D3 Alpha 2",
+    "stage": "offline_prototype",
     "base_version": "v1.5.3",
-    "enhancement_version": "v1.1.0-rc.1",
+    "enhancement_version": "v1.1.0",
     "reference_ui_scale": 150,
+    "ignore_system_ui_scaling": true,
+    "offline_verified": true,
     "live_game_tested": false,
+    "installed": false,
     "released": false,
+    "archive_created": false,
     "source_titles": 288,
     "overflow_titles": 35,
-    "selective_samples": 2,
-    "report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md",
-    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d3/d3.json",
-    "evidence_sha256": "2acf3321f5c4615883ed30ee1531f225c9adbbab3748ccec81ffdef6965bc2c2"
+    "selective_samples": 35,
+    "unchanged_titles": 253,
+    "affected_deployments": 164,
+    "shared_font_source_sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+    "shared_font_derived_sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd",
+    "report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md",
+    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/a2.json",
+    "evidence_sha256": "5484545bf318a9b29030b866ea8f234a8abfede5c8651f1fa38d358ff1ca416f",
+    "regression": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/regression.json",
+    "regression_sha256": "db94416fe0d99ade9befb23233cd1d0d041880ac6a724ee34229c9d07b6236a9",
+    "previous_report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md"
   },
   "enhancement_work": {
     "development_guide": "DEVELOPMENT.md",
@@ -103,14 +114,16 @@
       "stable_since": "v1.1.0"
     },
     "D3": {
-      "stage": "offline_feasibility",
-      "prototype": "D3 Alpha 1",
+      "stage": "offline_prototype",
+      "prototype": "D3 Alpha 2",
       "font_reuse": "approved",
       "shared_with": "D2",
       "source_family": "UoC2D2Bonus4",
       "source_member": "assets/fonts/UoC2D2Bonus4-Bold.ttf",
       "implemented_in_release": false,
-      "report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md"
+      "report": "UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md",
+      "offline_verified": true,
+      "live_game_tested": false
     }
   }
 }

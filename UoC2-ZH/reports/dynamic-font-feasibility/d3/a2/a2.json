@@ -1,0 +1,2789 @@
+{
+  "alpha1_reference_sha256": "2acf3321f5c4615883ed30ee1531f225c9adbbab3748ccec81ffdef6965bc2c2",
+  "artifacts_sha256": {
+    "all-titles.png": "696d8ac8ce861f8a8b8bf8f9bf66c545e5131b96e747002440ab38e2ff5bc706",
+    "comparison.png": "b1d556fd9d13c7d0c355dc324733ff3220a631dc5711d5a1b4089551060fb09c",
+    "hq_sheet_chi.css": "35c67b519564da9c349e16088ddc21e10db6369d1328fe173d2f92d421bb222e",
+    "proportions.png": "0f99ab02a047e3b2b327a50ee264af4bb3ea89e1cff293c595681efc94d23f34",
+    "regression.json": "db94416fe0d99ade9befb23233cd1d0d041880ac6a724ee34229c9d07b6236a9",
+    "titles.csv": "f2a014e95ffa4f70d5e6712523ea22978a3ba9820873a595357c72122d749e19"
+  },
+  "base_version": "v1.5.3",
+  "build": 25892462,
+  "controller": {
+    "build": 25892462,
+    "cases_per_source": 196,
+    "examples": [
+      {
+        "cp_remaining": "3",
+        "cp_total": "/3",
+        "css": "brass",
+        "general": "波波夫",
+        "hq_id": 27,
+        "name": "波罗的海沿岸第2方面军",
+        "nominal_max_cp": 3,
+        "scenario": "leningrad_novgorod",
+        "supply": 3,
+        "tooltip_override": null,
+        "unit_selected": false
+      },
+      {
+        "cp_remaining": "0",
+        "cp_total": "/3",
+        "css": null,
+        "general": "波波夫",
+        "hq_id": 27,
+        "name": "波罗的海沿岸第2方面军",
+        "nominal_max_cp": 3,
+        "scenario": "leningrad_novgorod",
+        "supply": 3,
+        "tooltip_override": null,
+        "unit_selected": true
+      },
+      {
+        "cp_remaining": "1",
+        "cp_total": "/1",
+        "css": "brass_suppressed",
+        "general": "波波夫",
+        "hq_id": 27,
+        "name": "波罗的海沿岸第2方面军",
+        "nominal_max_cp": 3,
+        "scenario": "leningrad_novgorod",
+        "supply": 2,
+        "tooltip_override": "hq_sheet.cp_total_2",
+        "unit_selected": false
+      },
+      {
+        "cp_remaining": "0",
+        "cp_total": "/1",
+        "css": "suppressed",
+        "general": "波波夫",
+        "hq_id": 27,
+        "name": "波罗的海沿岸第2方面军",
+        "nominal_max_cp": 3,
+        "scenario": "leningrad_novgorod",
+        "supply": 2,
+        "tooltip_override": "hq_sheet.cp_total_2",
+        "unit_selected": true
+      },
+      {
+        "cp_remaining": "0",
+        "cp_total": "/-",
+        "css": null,
+        "general": "波波夫",
+        "hq_id": 27,
+        "name": "波罗的海沿岸第2方面军",
+        "nominal_max_cp": 3,
+        "scenario": "leningrad_novgorod",
+        "supply": 1,
+        "tooltip_override": "hq_sheet.cp_total_1",
+        "unit_selected": true
+      },
+      {
+        "cp_remaining": "0",
+        "cp_total": "/-",
+        "css": "brass",
+        "general": "波波夫",
+        "hq_id": 27,
+        "name": "波罗的海沿岸第2方面军",
+        "nominal_max_cp": 3,
+        "scenario": "leningrad_novgorod",
+        "supply": 0,
+        "tooltip_override": "hq_sheet.cp_total_0",
+        "unit_selected": false
+      },
+      {
+        "cp_remaining": "9",
+        "cp_total": "/9",
+        "css": "brass",
+        "general": "戈沃罗夫",
+        "hq_id": 27,
+        "name": "波罗的海沿岸第2方面军",
+        "nominal_max_cp": 9,
+        "scenario": "kurland_pocket",
+        "supply": 3,
+        "tooltip_override": null,
+        "unit_selected": false
+      },
+      {
+        "cp_remaining": "7",
+        "cp_total": "/7",
+        "css": "suppressed",
+        "general": "戈沃罗夫",
+        "hq_id": 27,
+        "name": "波罗的海沿岸第2方面军",
+        "nominal_max_cp": 9,
+        "scenario": "kurland_pocket",
+        "supply": 2,
+        "tooltip_override": "hq_sheet.cp_total_2",
+        "unit_selected": true
+      }
+    ],
+    "initial_limits": {
+      "3": 4,
+      "4": 23,
+      "5": 75,
+      "6": 266,
+      "7": 154,
+      "8": 764,
+      "9": 182
+    },
+    "initial_replays": 2936,
+    "initial_supply": [
+      3
+    ],
+    "key_general_pairs": 551,
+    "live_game_tested": false,
+    "scope": "只重放视图和控件传值。按每份部署原值对照，再合成上限 3–9、补给 0–3、余点 0 至当前上限。不推断战役继承、实机可达性、布局或绘制。",
+    "source_rows": 1468,
+    "source_tables": 332,
+    "synthetic_replays": 287728,
+    "title_states": 170,
+    "tooltip_states": 172,
+    "translated_pairs": 487
+  },
+  "css": {
+    "changed": {
+      "hq_name": [
+        "font-family"
+      ],
+      "hq_name/text": [
+        "font-family"
+      ]
+    },
+    "css_sha256": "35c67b519564da9c349e16088ddc21e10db6369d1328fe173d2f92d421bb222e",
+    "hits": [
+      "hq_name"
+    ],
+    "languages": [
+      "chi",
+      "eng",
+      "ger",
+      "rus",
+      "jpn",
+      "kor"
+    ],
+    "nodes": 38,
+    "properties": 98,
+    "routes": 83,
+    "scales": {
+      "100": {
+        "cp_remaining": 34,
+        "cp_total": 34,
+        "general_name": 14,
+        "hq_name": 20
+      },
+      "150": {
+        "cp_remaining": 51,
+        "cp_total": 51,
+        "general_name": 21,
+        "hq_name": 30
+      },
+      "200": {
+        "cp_remaining": 68,
+        "cp_total": 68,
+        "general_name": 28,
+        "hq_name": 40
+      }
+    },
+    "states": [
+      "default",
+      "brass",
+      "brass_suppressed",
+      "suppressed"
+    ],
+    "without_dictionary": [
+      "jpn",
+      "kor"
+    ]
+  },
+  "designs": {
+    "中东司令部预备队": {
+      "advance": 938,
+      "pivot": 380,
+      "source_width_150": 240,
+      "x": 918,
+      "y": 1000
+    },
+    "保加利亚第1集团军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "保加利亚第2集团军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "保加利亚第3集团军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "克莱斯特装甲集群": {
+      "advance": 938,
+      "pivot": 380,
+      "source_width_150": 240,
+      "x": 918,
+      "y": 1000
+    },
+    "党卫军第11装甲集团军": {
+      "advance": 739,
+      "pivot": 380,
+      "source_width_150": 305,
+      "x": 719,
+      "y": 880
+    },
+    "党卫军第6装甲集团军": {
+      "advance": 785,
+      "pivot": 380,
+      "source_width_150": 287,
+      "x": 765,
+      "y": 920
+    },
+    "南斯拉夫人民解放军第1集团军": {
+      "advance": 555,
+      "pivot": 380,
+      "source_width_150": 407,
+      "x": 515,
+      "y": 750
+    },
+    "厄立特里亚司令部": {
+      "advance": 938,
+      "pivot": 380,
+      "source_width_150": 240,
+      "x": 918,
+      "y": 1000
+    },
+    "古德里安装甲集群": {
+      "advance": 938,
+      "pivot": 380,
+      "source_width_150": 240,
+      "x": 918,
+      "y": 1000
+    },
+    "安东内斯库集团军群": {
+      "advance": 835,
+      "pivot": 380,
+      "source_width_150": 270,
+      "x": 815,
+      "y": 960
+    },
+    "德国陆军总司令部": {
+      "advance": 938,
+      "pivot": 380,
+      "source_width_150": 240,
+      "x": 918,
+      "y": 1000
+    },
+    "意大利联合交战陆军": {
+      "advance": 835,
+      "pivot": 380,
+      "source_width_150": 270,
+      "x": 815,
+      "y": 960
+    },
+    "意大利驻俄集团军": {
+      "advance": 938,
+      "pivot": 380,
+      "source_width_150": 240,
+      "x": 918,
+      "y": 1000
+    },
+    "捷克斯洛伐克第1集团军": {
+      "advance": 710,
+      "pivot": 380,
+      "source_width_150": 317,
+      "x": 670,
+      "y": 840
+    },
+    "摩洛哥驻军司令部": {
+      "advance": 938,
+      "pivot": 380,
+      "source_width_150": 240,
+      "x": 918,
+      "y": 1000
+    },
+    "斯大林格勒方面军": {
+      "advance": 938,
+      "pivot": 380,
+      "source_width_150": 240,
+      "x": 918,
+      "y": 1000
+    },
+    "新罗西斯克海军基地": {
+      "advance": 835,
+      "pivot": 380,
+      "source_width_150": 270,
+      "x": 815,
+      "y": 960
+    },
+    "波罗的海沿岸第1方面军": {
+      "advance": 710,
+      "pivot": 380,
+      "source_width_150": 317,
+      "x": 670,
+      "y": 840
+    },
+    "波罗的海沿岸第2方面军": {
+      "advance": 710,
+      "pivot": 380,
+      "source_width_150": 317,
+      "x": 670,
+      "y": 840
+    },
+    "波罗的海沿岸第3方面军": {
+      "advance": 710,
+      "pivot": 380,
+      "source_width_150": 317,
+      "x": 670,
+      "y": 840
+    },
+    "瑞典武装部队最高司令": {
+      "advance": 752,
+      "pivot": 380,
+      "source_width_150": 300,
+      "x": 732,
+      "y": 880
+    },
+    "白俄罗斯第1方面军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "白俄罗斯第2方面军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "白俄罗斯第3方面军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "第6集团军（被围）": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "罗马尼亚第1集团军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "罗马尼亚第3集团军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "罗马尼亚第4集团军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "自由法国第1集团军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "苏军最高统帅部预备队": {
+      "advance": 752,
+      "pivot": 380,
+      "source_width_150": 300,
+      "x": 732,
+      "y": 880
+    },
+    "近卫第3坦克集团军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "近卫第5坦克集团军": {
+      "advance": 877,
+      "pivot": 380,
+      "source_width_150": 257,
+      "x": 857,
+      "y": 970
+    },
+    "阿马拉部队司令部": {
+      "advance": 938,
+      "pivot": 380,
+      "source_width_150": 240,
+      "x": 918,
+      "y": 1000
+    },
+    "驻丹麦德军司令部": {
+      "advance": 938,
+      "pivot": 380,
+      "source_width_150": 240,
+      "x": 918,
+      "y": 1000
+    }
+  },
+  "font": {
+    "appended_lookups": 13,
+    "derived_glyphs": 63239,
+    "derived_sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd",
+    "family": "UoC2D2Bonus4",
+    "license_and_metrics_preserved": true,
+    "mapped": 43029,
+    "original_order_preserved": true,
+    "source_glyphs": 63068,
+    "source_lookups": 54,
+    "source_sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314"
+  },
+  "geometry": {
+    "deployments": 2028,
+    "empty_deployments": 139,
+    "generals": 270,
+    "inputs": {
+      "_packages/base/config/ui/custom/hq_sheet_ovr/default.yml": "ad5bad6fb601de6179409779f715a0d9d27c07bf67ae4d5d09c0ca4581e367ce",
+      "cairo": "3674d242044891315d6c52d00e77cebf993bb5929793c301adbbe43508039c57",
+      "engine/ui/backgrounds": "356a9fd47ebb8f8e58a6354aa777942a91dadfa33bd579670165fd2cf9fb5800",
+      "engine/ui/custom/hq_sheet_ovr": "5432d9b037fef5adce4d47116a49fdcc67185a11f071b38cde47c5f52e519082",
+      "engine/ui/system": "fc859bfe28a3fb01f5660a5543a97d7fd254b9abbdebb7cf2b69c7ad513d3bff",
+      "engine/ui/widgets/background": "0f58279d9416b54cd25cb931f8e14b25f55485eada0cbaeeb2bb8ccd6bbe4683",
+      "engine/ui/widgets/label": "afea5f3640cd22a8720599d712e6bd099586a5e7abe13646990ec460d1a31cb5",
+      "engine/ui/window": "e59b76dc0ff9579d62ec9d12212dc72598a5833f2710c47b50975edc5c04f402"
+    },
+    "live_game_tested": false,
+    "measures": "各矩形用 x、y、宽、高。各 y 区间右开。body_y 为任意非零主字，dark_y 为主字 alpha≥128，painted_y 含阴影。先裁切再统计被后画实线覆盖的主字和纯阴影，covered_255 只数全不透明主字。负间距表示纵向范围相交。",
+    "mouse_events_sent": false,
+    "nonempty_pairs": 432,
+    "scales": {
+      "100": {
+        "cp": {
+          "cropped_or_covered": 0,
+          "display_pairs": 55,
+          "examples": {
+            "0/-": [
+              "default",
+              "brass"
+            ],
+            "1/1": [
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "3/3": [
+              "default",
+              "brass",
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "9/9": [
+              "default",
+              "brass"
+            ]
+          },
+          "font_px": 34,
+          "horizontal_gap": 0,
+          "paint_styles": {
+            "cp_remaining": {
+              "rgb": "bcb4a0",
+              "shadow_offsets": []
+            },
+            "cp_total": {
+              "brass": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "brass_suppressed": {
+                "rgb": "690000",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "shadow_rgb": "a9a498"
+              },
+              "default": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "suppressed": {
+                "rgb": "915454",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              }
+            },
+            "general_name": {
+              "rgb": "969e4d",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            },
+            "hq_name": {
+              "rgb": "bcb4a0",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            }
+          },
+          "painted_variants": 66,
+          "rects": {
+            "cp_remaining": [
+              26,
+              107,
+              39,
+              38
+            ],
+            "cp_total": [
+              67,
+              102,
+              33,
+              49
+            ]
+          },
+          "state_triples": 170
+        },
+        "divider": {
+          "hq_rgb": [
+            "46402a",
+            "726b52"
+          ],
+          "opaque_pixels": 444,
+          "rect": [
+            28,
+            153,
+            222,
+            2
+          ],
+          "unit_rgb": [
+            "040504",
+            "323029"
+          ]
+        },
+        "general_px": 14,
+        "margin_minus_3_trial": {
+          "covered_deployments": 0,
+          "covered_names": 0,
+          "covered_names_128": 0,
+          "covered_names_255": 0,
+          "covered_pairs": 0,
+          "examples": {
+            "安德森": {
+              "body_pixels": 430,
+              "body_y": [
+                136,
+                152
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                137,
+                151
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                136,
+                152
+              ],
+              "width": 42
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 1341,
+              "body_y": [
+                136,
+                152
+              ],
+              "clipped_width": 6,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                137,
+                151
+              ],
+              "lost_painted": 68,
+              "lost_x": 58,
+              "lost_y": 0,
+              "painted_y": [
+                136,
+                152
+              ],
+              "width": 158
+            },
+            "波波夫": {
+              "body_pixels": 397,
+              "body_y": [
+                136,
+                152
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                137,
+                151
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                136,
+                152
+              ],
+              "width": 42
+            }
+          },
+          "general_rect": [
+            100,
+            135,
+            152,
+            17
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 2,
+              "divider": 1
+            },
+            "dark_y": {
+              "between": 4,
+              "divider": 2
+            },
+            "painted_y": {
+              "between": 1,
+              "divider": 1
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 1482,
+              "cp_total": 1617
+            },
+            "cp_points_with_rim": 3425,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 152
+          },
+          "shadow_without_body": 0,
+          "vertical_cut": 0
+        },
+        "title_clipped_or_covered": 0,
+        "title_px": 20,
+        "title_rect": [
+          100,
+          107,
+          152,
+          29
+        ],
+        "unchanged_spacing": {
+          "covered_deployments": 1889,
+          "covered_names": 270,
+          "covered_names_128": 268,
+          "covered_names_255": 12,
+          "covered_pairs": 432,
+          "examples": {
+            "安德森": {
+              "body_pixels": 430,
+              "body_y": [
+                139,
+                155
+              ],
+              "clipped_width": 0,
+              "covered": 27,
+              "covered_128": 6,
+              "covered_255": 0,
+              "covered_shadow_only": 36,
+              "dark_y": [
+                140,
+                154
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                139,
+                155
+              ],
+              "width": 42
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 1341,
+              "body_y": [
+                139,
+                155
+              ],
+              "clipped_width": 6,
+              "covered": 72,
+              "covered_128": 16,
+              "covered_255": 0,
+              "covered_shadow_only": 111,
+              "dark_y": [
+                140,
+                154
+              ],
+              "lost_painted": 68,
+              "lost_x": 58,
+              "lost_y": 0,
+              "painted_y": [
+                139,
+                155
+              ],
+              "width": 158
+            },
+            "波波夫": {
+              "body_pixels": 397,
+              "body_y": [
+                139,
+                155
+              ],
+              "clipped_width": 0,
+              "covered": 31,
+              "covered_128": 5,
+              "covered_255": 0,
+              "covered_shadow_only": 28,
+              "dark_y": [
+                140,
+                154
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                139,
+                155
+              ],
+              "width": 42
+            }
+          },
+          "general_rect": [
+            100,
+            138,
+            152,
+            17
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 5,
+              "divider": -2
+            },
+            "dark_y": {
+              "between": 7,
+              "divider": -1
+            },
+            "painted_y": {
+              "between": 4,
+              "divider": -2
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 1482,
+              "cp_total": 1617
+            },
+            "cp_points_with_rim": 3425,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 0
+          },
+          "shadow_without_body": 0,
+          "vertical_cut": 0
+        }
+      },
+      "150": {
+        "cp": {
+          "cropped_or_covered": 0,
+          "display_pairs": 55,
+          "examples": {
+            "0/-": [
+              "default",
+              "brass"
+            ],
+            "1/1": [
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "3/3": [
+              "default",
+              "brass",
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "9/9": [
+              "default",
+              "brass"
+            ]
+          },
+          "font_px": 51,
+          "horizontal_gap": 0,
+          "paint_styles": {
+            "cp_remaining": {
+              "rgb": "bcb4a0",
+              "shadow_offsets": []
+            },
+            "cp_total": {
+              "brass": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "brass_suppressed": {
+                "rgb": "690000",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "shadow_rgb": "a9a498"
+              },
+              "default": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "suppressed": {
+                "rgb": "915454",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              }
+            },
+            "general_name": {
+              "rgb": "969e4d",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            },
+            "hq_name": {
+              "rgb": "bcb4a0",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            }
+          },
+          "painted_variants": 66,
+          "rects": {
+            "cp_remaining": [
+              39,
+              160,
+              58,
+              57
+            ],
+            "cp_total": [
+              100,
+              152,
+              50,
+              74
+            ]
+          },
+          "state_triples": 170
+        },
+        "divider": {
+          "hq_rgb": [
+            "46402a",
+            "726b52"
+          ],
+          "opaque_pixels": 666,
+          "rect": [
+            42,
+            229,
+            333,
+            2
+          ],
+          "unit_rgb": [
+            "040504",
+            "323029"
+          ]
+        },
+        "general_px": 21,
+        "margin_minus_3_trial": {
+          "covered_deployments": 0,
+          "covered_names": 0,
+          "covered_names_128": 0,
+          "covered_names_255": 0,
+          "covered_pairs": 0,
+          "examples": {
+            "安德森": {
+              "body_pixels": 790,
+              "body_y": [
+                206,
+                227
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                206,
+                227
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                206,
+                228
+              ],
+              "width": 63
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 2420,
+              "body_y": [
+                205,
+                227
+              ],
+              "clipped_width": 10,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                206,
+                227
+              ],
+              "lost_painted": 147,
+              "lost_x": 116,
+              "lost_y": 0,
+              "painted_y": [
+                205,
+                228
+              ],
+              "width": 238
+            },
+            "波波夫": {
+              "body_pixels": 710,
+              "body_y": [
+                206,
+                227
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                206,
+                227
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                206,
+                228
+              ],
+              "width": 63
+            }
+          },
+          "general_rect": [
+            150,
+            203,
+            228,
+            26
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 6,
+              "divider": 1
+            },
+            "dark_y": {
+              "between": 7,
+              "divider": 2
+            },
+            "painted_y": {
+              "between": 5,
+              "divider": 0
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 3306,
+              "cp_total": 3700
+            },
+            "cp_points_with_rim": 7492,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 228
+          },
+          "shadow_without_body": 0,
+          "vertical_cut": 0
+        },
+        "title_clipped_or_covered": 0,
+        "title_px": 30,
+        "title_rect": [
+          150,
+          160,
+          228,
+          44
+        ],
+        "unchanged_spacing": {
+          "covered_deployments": 1889,
+          "covered_names": 270,
+          "covered_names_128": 270,
+          "covered_names_255": 270,
+          "covered_pairs": 432,
+          "examples": {
+            "安德森": {
+              "body_pixels": 790,
+              "body_y": [
+                210,
+                231
+              ],
+              "clipped_width": 0,
+              "covered": 52,
+              "covered_128": 30,
+              "covered_255": 7,
+              "covered_shadow_only": 39,
+              "dark_y": [
+                210,
+                231
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                210,
+                232
+              ],
+              "width": 63
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 2420,
+              "body_y": [
+                209,
+                231
+              ],
+              "clipped_width": 10,
+              "covered": 150,
+              "covered_128": 80,
+              "covered_255": 18,
+              "covered_shadow_only": 105,
+              "dark_y": [
+                210,
+                231
+              ],
+              "lost_painted": 147,
+              "lost_x": 116,
+              "lost_y": 0,
+              "painted_y": [
+                209,
+                232
+              ],
+              "width": 238
+            },
+            "波波夫": {
+              "body_pixels": 710,
+              "body_y": [
+                210,
+                231
+              ],
+              "clipped_width": 0,
+              "covered": 60,
+              "covered_128": 24,
+              "covered_255": 4,
+              "covered_shadow_only": 29,
+              "dark_y": [
+                210,
+                231
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                210,
+                232
+              ],
+              "width": 63
+            }
+          },
+          "general_rect": [
+            150,
+            207,
+            228,
+            26
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 10,
+              "divider": -3
+            },
+            "dark_y": {
+              "between": 11,
+              "divider": -2
+            },
+            "painted_y": {
+              "between": 9,
+              "divider": -4
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 3306,
+              "cp_total": 3700
+            },
+            "cp_points_with_rim": 7492,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 0
+          },
+          "shadow_without_body": 0,
+          "vertical_cut": 0
+        }
+      },
+      "200": {
+        "cp": {
+          "cropped_or_covered": 0,
+          "display_pairs": 55,
+          "examples": {
+            "0/-": [
+              "default",
+              "brass"
+            ],
+            "1/1": [
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "3/3": [
+              "default",
+              "brass",
+              "suppressed",
+              "brass_suppressed"
+            ],
+            "9/9": [
+              "default",
+              "brass"
+            ]
+          },
+          "font_px": 68,
+          "horizontal_gap": 0,
+          "paint_styles": {
+            "cp_remaining": {
+              "rgb": "bcb4a0",
+              "shadow_offsets": []
+            },
+            "cp_total": {
+              "brass": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "brass_suppressed": {
+                "rgb": "690000",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "shadow_rgb": "a9a498"
+              },
+              "default": {
+                "rgb": "bcb4a0",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              },
+              "suppressed": {
+                "rgb": "915454",
+                "shadow_alpha": 0.5,
+                "shadow_offsets": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "shadow_rgb": "000000"
+              }
+            },
+            "general_name": {
+              "rgb": "969e4d",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            },
+            "hq_name": {
+              "rgb": "bcb4a0",
+              "shadow_alpha": 0.5,
+              "shadow_offsets": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "shadow_rgb": "000000"
+            }
+          },
+          "painted_variants": 66,
+          "rects": {
+            "cp_remaining": [
+              52,
+              214,
+              78,
+              76
+            ],
+            "cp_total": [
+              134,
+              203,
+              66,
+              98
+            ]
+          },
+          "state_triples": 170
+        },
+        "divider": {
+          "hq_rgb": [
+            "46402a",
+            "726b52"
+          ],
+          "opaque_pixels": 1776,
+          "rect": [
+            56,
+            306,
+            444,
+            4
+          ],
+          "unit_rgb": [
+            "040504",
+            "323029"
+          ]
+        },
+        "general_px": 28,
+        "margin_minus_3_trial": {
+          "covered_deployments": 0,
+          "covered_names": 0,
+          "covered_names_128": 0,
+          "covered_names_255": 0,
+          "covered_pairs": 0,
+          "examples": {
+            "安德森": {
+              "body_pixels": 1239,
+              "body_y": [
+                272,
+                300
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                273,
+                300
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                272,
+                301
+              ],
+              "width": 84
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 3879,
+              "body_y": [
+                272,
+                300
+              ],
+              "clipped_width": 13,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                272,
+                300
+              ],
+              "lost_painted": 225,
+              "lost_x": 177,
+              "lost_y": 0,
+              "painted_y": [
+                272,
+                301
+              ],
+              "width": 317
+            },
+            "波波夫": {
+              "body_pixels": 1123,
+              "body_y": [
+                272,
+                300
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 0,
+              "dark_y": [
+                273,
+                300
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                272,
+                301
+              ],
+              "width": 84
+            }
+          },
+          "general_rect": [
+            200,
+            270,
+            304,
+            33
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 5,
+              "divider": 6
+            },
+            "dark_y": {
+              "between": 7,
+              "divider": 6
+            },
+            "painted_y": {
+              "between": 4,
+              "divider": 5
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 5928,
+              "cp_total": 6468
+            },
+            "cp_points_with_rim": 13040,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 608
+          },
+          "shadow_without_body": 0,
+          "vertical_cut": 0
+        },
+        "title_clipped_or_covered": 0,
+        "title_px": 40,
+        "title_rect": [
+          200,
+          214,
+          304,
+          58
+        ],
+        "unchanged_spacing": {
+          "covered_deployments": 0,
+          "covered_names": 0,
+          "covered_names_128": 0,
+          "covered_names_255": 0,
+          "covered_pairs": 0,
+          "examples": {
+            "安德森": {
+              "body_pixels": 1239,
+              "body_y": [
+                278,
+                306
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 19,
+              "dark_y": [
+                279,
+                306
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                278,
+                307
+              ],
+              "width": 84
+            },
+            "康斯坦丁内斯库·克拉普斯": {
+              "body_pixels": 3879,
+              "body_y": [
+                278,
+                306
+              ],
+              "clipped_width": 13,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 59,
+              "dark_y": [
+                278,
+                306
+              ],
+              "lost_painted": 225,
+              "lost_x": 177,
+              "lost_y": 0,
+              "painted_y": [
+                278,
+                307
+              ],
+              "width": 317
+            },
+            "波波夫": {
+              "body_pixels": 1123,
+              "body_y": [
+                278,
+                306
+              ],
+              "clipped_width": 0,
+              "covered": 0,
+              "covered_128": 0,
+              "covered_255": 0,
+              "covered_shadow_only": 21,
+              "dark_y": [
+                279,
+                306
+              ],
+              "lost_painted": 0,
+              "lost_x": 0,
+              "lost_y": 0,
+              "painted_y": [
+                278,
+                307
+              ],
+              "width": 84
+            }
+          },
+          "general_rect": [
+            200,
+            276,
+            304,
+            33
+          ],
+          "horizontal_cut": [
+            "康斯坦丁内斯库·克拉普斯"
+          ],
+          "min_clear_rows": {
+            "body_y": {
+              "between": 11,
+              "divider": 0
+            },
+            "dark_y": {
+              "between": 13,
+              "divider": 0
+            },
+            "painted_y": {
+              "between": 10,
+              "divider": -1
+            }
+          },
+          "pointer": {
+            "cp_pixels": {
+              "cp_remaining": 5928,
+              "cp_total": 6468
+            },
+            "cp_points_with_rim": 13040,
+            "draw_order": [
+              "_background",
+              "cp_remaining",
+              "cp_total",
+              "hq_name",
+              "general_name",
+              "separator_h",
+              "_overlay"
+            ],
+            "title_to_general": 0
+          },
+          "shadow_without_body": 269,
+          "vertical_cut": 0
+        }
+      }
+    },
+    "scope": "默认透明前景，选中司令部或指挥范围内部队。原生 CPU 贴图及图层顺序离线推算，未模拟 OpenGL 采样、淡入淡出、超出指挥范围的前景、下半部内容或窗口间遮挡。",
+    "selected_margin": 0,
+    "titles": 288,
+    "trial_margin": -3,
+    "unique_pairs": 487
+  },
+  "ignore_system_ui_scaling": true,
+  "input_sha256": {
+    "_packages/base/assets/fonts/NotoSansCJKsc-Bold.otf": "9cd6c106d54cec938405ae19388cb4bc685ad2ff0270d03358bf61aa67e1ccb9",
+    "_packages/base/assets/fonts/NotoSansCJKsc-Regular.otf": "1652500938055a232cfbfa321de6ebaadfc5635dd9f75e369bc991d14a6512dd",
+    "_packages/base/assets/fonts/NotoSerifCJKsc-Bold.otf": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+    "_packages/base/assets/fonts/NotoSerifCJKsc-Regular.otf": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+    "bin/win64/SDL2.dll": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4",
+    "bin/win64/SDL2_ttf.dll": "86febaf2ca137e417808a646b5920cdd10d7093b30a2071abde40b012c923c3d"
+  },
+  "installed": false,
+  "language": "chi",
+  "live_game_tested": false,
+  "other_views": {
+    "detail_after": {
+      "affected_rows": 0,
+      "distinct": 160,
+      "faction_matches": 1024,
+      "horizontal_ink_loss": 0,
+      "with_coordinate": 977,
+      "without_fixed_faction": 29
+    },
+    "original": {
+      "d1_exact_overlap": [
+        "中央方面军",
+        "党卫军第1装甲军",
+        "党卫军第2装甲军",
+        "海岸部队",
+        "滨海集团军",
+        "第14装甲军",
+        "第27集团军",
+        "第46集团军",
+        "第4军",
+        "英国第13军",
+        "近卫第1集团军",
+        "近卫第7集团军"
+      ],
+      "d1_overflow_overlap": [],
+      "detail": {
+        "affected_rows": 110,
+        "distinct": 160,
+        "faction_matches": 1024,
+        "horizontal_ink_loss": 25,
+        "with_coordinate": 977,
+        "without_fixed_faction": 29
+      },
+      "enroute": {
+        "actual_eligibility_verified": false,
+        "initial_examples": {
+          "importer": {
+            "brief": "叙利亚特遣军",
+            "full": "叙利亚特遣军",
+            "general": "克劳威尔",
+            "max_cp": 6,
+            "on_map": false,
+            "scene": "引入者",
+            "super_brief": "SKS",
+            "trucks": 3,
+            "turn_disbanded": 0
+          },
+          "kasserine": {
+            "brief": "德国非洲军",
+            "full": "非洲军",
+            "general": "克拉默",
+            "max_cp": 9,
+            "on_map": false,
+            "scene": "卡塞林隘口战役",
+            "super_brief": "DAK",
+            "trucks": 2,
+            "turn_disbanded": 1
+          },
+          "merkur": {
+            "brief": "第11航空军",
+            "full": "",
+            "general": "施图登特",
+            "max_cp": 6,
+            "on_map": false,
+            "scene": "水星行动",
+            "super_brief": "XI",
+            "trucks": 3,
+            "turn_disbanded": 0
+          },
+          "novorossiysk": {
+            "brief": "新罗西斯克海军基地",
+            "full": "新罗西斯克海军基地",
+            "general": "霍洛斯季亚科夫",
+            "max_cp": 5,
+            "on_map": false,
+            "scene": "新罗西斯克",
+            "super_brief": "NNB",
+            "trucks": 2,
+            "turn_disbanded": 0
+          }
+        },
+        "matching": 47,
+        "matching_missing_full": 6,
+        "missing_full": 20,
+        "raw_without_coordinates": 61,
+        "rows": 72,
+        "scales": {
+          "100": {
+            "list_name": {
+              "example": "新罗西斯克海军基地",
+              "width": 135
+            },
+            "range_widths": {
+              "指挥范围10MP（3辆卡车）": 171,
+              "指挥范围8MP（2辆卡车）": 163
+            },
+            "tooltip_cp": {
+              "example": "每回合获得 9 指挥点",
+              "width": 127
+            },
+            "tooltip_limit": 170,
+            "tooltip_name": {
+              "example": "新罗西斯克海军基地",
+              "width": 126
+            }
+          },
+          "150": {
+            "list_name": {
+              "example": "新罗西斯克海军基地",
+              "width": 198
+            },
+            "range_widths": {
+              "指挥范围10MP（3辆卡车）": 256,
+              "指挥范围8MP（2辆卡车）": 245
+            },
+            "tooltip_cp": {
+              "example": "每回合获得 9 指挥点",
+              "width": 191
+            },
+            "tooltip_limit": 255,
+            "tooltip_name": {
+              "example": "新罗西斯克海军基地",
+              "width": 189
+            }
+          },
+          "200": {
+            "list_name": {
+              "example": "新罗西斯克海军基地",
+              "width": 270
+            },
+            "range_widths": {
+              "指挥范围10MP（3辆卡车）": 342,
+              "指挥范围8MP（2辆卡车）": 327
+            },
+            "tooltip_cp": {
+              "example": "每回合获得 9 指挥点",
+              "width": 254
+            },
+            "tooltip_limit": 340,
+            "tooltip_name": {
+              "example": "新罗西斯克海军基地",
+              "width": 252
+            }
+          }
+        },
+        "trucks": {
+          "1": 19,
+          "2": 47,
+          "3": 6
+        }
+      },
+      "input_sha256": {
+        "_packages/base/config/ui/css/game_enroute_menu.css": "8b23528a4a62ca05cf646cfdb4b553c4f65db087532d55e2f38e8f76a884575b",
+        "_packages/base/config/ui/css/tooltip_enroute_hq.css": "3c004af7bad6c0506cd0ff7574a2af1973cc57e4a83067d2daf3e1142e4aa3c0",
+        "_packages/base/config/ui/custom/hq_selector_button_bg/default.yml": "5316566c3e0762f608198ce592dfd1650bbfc63b5c410a9dca8119e665333974",
+        "d1_pairs": "fdd8f5d2e4d5b4f603f7adbb5447b0711adcf73aba03e6b1037c61daf265f8a3",
+        "documents": "4b8997a918ee8bfa1e4218b4e0df142da3e30f0d75bb37965f63f6373c996f82",
+        "lib/engine/ui/custom/hq_selector.pyc": "a73885f3cd2f25ae4b1ee6db4e76ae5490f6a16ae9823f51cff858975ef597f4",
+        "lib/uoc2/game_world/ctrl.pyc": "627bfd2875afd01e7ae9e1239d377fbf8fd9db24eed02541ecdc1ab37cb2fee9"
+      },
+      "raw_super_brief_keys": 254,
+      "selector": {
+        "final_button_positions_verified": false,
+        "longest": [
+          80,
+          "NW"
+        ],
+        "matching_names": 136,
+        "over_three": [],
+        "samples_150": {
+          "2B": {
+            "first_ink": 2,
+            "last_ink": 51,
+            "px": 42,
+            "text": "2B",
+            "width": 54
+          },
+          "5TA": {
+            "first_ink": 1,
+            "last_ink": 51,
+            "px": 27,
+            "text": "5TA",
+            "width": 52
+          },
+          "DAK": {
+            "first_ink": 1,
+            "last_ink": 59,
+            "px": 27,
+            "text": "DAK",
+            "width": 60
+          },
+          "NW": {
+            "first_ink": 1,
+            "last_ink": 78,
+            "px": 42,
+            "text": "NW",
+            "width": 80
+          },
+          "WF": {
+            "first_ink": 0,
+            "last_ink": 70,
+            "px": 42,
+            "text": "WF",
+            "width": 72
+          }
+        }
+      }
+    },
+    "screen_and_mouse_verified": false,
+    "tooltip_wrap": {
+      "input_sha256": {
+        "_packages/base/config/ui/css/tooltip_enroute_hq.css": "3c004af7bad6c0506cd0ff7574a2af1973cc57e4a83067d2daf3e1142e4aa3c0",
+        "_packages/base/config/ui/yml/tooltip_enroute_hq.yml": "07e73e0e484b2318a26aedd3d9a56ece5240cf8a71a54c8a0032808a05d19693",
+        "lib/engine/ui/widgets/multiline.pyc": "82c89f923b720c63d5b02712d8ae17ae290740fd4ffcd1b114d799b10db6d09a"
+      },
+      "scales": {
+        "100": [
+          {
+            "font_px": 14,
+            "height": 21,
+            "limit": 170,
+            "lines": [
+              "指挥范围8MP（2辆卡车）"
+            ],
+            "text": "指挥范围8MP（2辆卡车）",
+            "unwrapped": 163,
+            "widths": [
+              163
+            ],
+            "y": [
+              0
+            ]
+          },
+          {
+            "font_px": 14,
+            "height": 42,
+            "limit": 170,
+            "lines": [
+              "指挥范围10MP（3辆卡车",
+              "）"
+            ],
+            "text": "指挥范围10MP（3辆卡车）",
+            "unwrapped": 171,
+            "widths": [
+              157,
+              14
+            ],
+            "y": [
+              0,
+              21
+            ]
+          }
+        ],
+        "150": [
+          {
+            "font_px": 21,
+            "height": 31,
+            "limit": 255,
+            "lines": [
+              "指挥范围8MP（2辆卡车）"
+            ],
+            "text": "指挥范围8MP（2辆卡车）",
+            "unwrapped": 245,
+            "widths": [
+              245
+            ],
+            "y": [
+              0
+            ]
+          },
+          {
+            "font_px": 21,
+            "height": 62,
+            "limit": 255,
+            "lines": [
+              "指挥范围10MP（3辆卡车",
+              "）"
+            ],
+            "text": "指挥范围10MP（3辆卡车）",
+            "unwrapped": 256,
+            "widths": [
+              235,
+              21
+            ],
+            "y": [
+              0,
+              31
+            ]
+          }
+        ],
+        "200": [
+          {
+            "font_px": 28,
+            "height": 41,
+            "limit": 340,
+            "lines": [
+              "指挥范围8MP（2辆卡车）"
+            ],
+            "text": "指挥范围8MP（2辆卡车）",
+            "unwrapped": 327,
+            "widths": [
+              327
+            ],
+            "y": [
+              0
+            ]
+          },
+          {
+            "font_px": 28,
+            "height": 82,
+            "limit": 340,
+            "lines": [
+              "指挥范围10MP（3辆卡车",
+              "）"
+            ],
+            "text": "指挥范围10MP（3辆卡车）",
+            "unwrapped": 342,
+            "widths": [
+              314,
+              28
+            ],
+            "y": [
+              0,
+              41
+            ]
+          }
+        ]
+      },
+      "whole_window_verified": false
+    },
+    "unchanged": [
+      "selector",
+      "enroute"
+    ]
+  },
+  "prototype": "D3 Alpha 2",
+  "raster": {
+    "affected_rows": 164,
+    "bonus": {
+      "containing_target": [
+        [
+          "近卫第5坦克集团军",
+          "重创近卫第5坦克集团军"
+        ]
+      ],
+      "extra_padded": 48,
+      "name_states": 5130,
+      "names": 855,
+      "replay": {
+        "14": {
+          "extra_padded": 16,
+          "identical": true,
+          "name_states": 1710,
+          "ordered_mask_sha256": "9376cc677e42d0e31f8ed9771ce295666d0a52ad38f26acdbb936e3f71d0b5c3"
+        },
+        "21": {
+          "extra_padded": 16,
+          "identical": true,
+          "name_states": 1710,
+          "ordered_mask_sha256": "19b76cc25015edfeb4de3c356f9954d2f4844507efe752f20f549fd9e081a69b"
+        },
+        "28": {
+          "extra_padded": 16,
+          "identical": true,
+          "name_states": 1710,
+          "ordered_mask_sha256": "839a9983f553064b81c7ffa14d8861738e8abf50d0b86c6fe071b14d9c9c4788"
+        }
+      },
+      "same_normal_names": [
+        "华沙",
+        "莫德林"
+      ],
+      "same_target_names": []
+    },
+    "scales": {
+      "100": {
+        "controls_equal": 432,
+        "font_px": 20,
+        "max_width": 151,
+        "min_ink_height": 16,
+        "min_spare": 1,
+        "new_clips": 0,
+        "normal_and_placeholder_sha256": "cbeebafa7cea9fc64b9c42812700b83aa8ca5395a6cb117d6e00a6f831f9566b",
+        "normal_equal": 253,
+        "padded": [
+          "爱琴海司令部"
+        ],
+        "placeholder": "VII US",
+        "switch_draws": 140,
+        "title_width": 152
+      },
+      "150": {
+        "controls_equal": 432,
+        "font_px": 30,
+        "max_width": 226,
+        "min_ink_height": 22,
+        "min_spare": 2,
+        "new_clips": 0,
+        "normal_and_placeholder_sha256": "d58eae1159021cda5153673cd7633276c1428341efede2d1e56979eddbe90e99",
+        "normal_equal": 253,
+        "padded": [
+          "爱琴海司令部"
+        ],
+        "placeholder": "VII US",
+        "switch_draws": 140,
+        "title_width": 228
+      },
+      "200": {
+        "controls_equal": 432,
+        "font_px": 40,
+        "max_width": 301,
+        "min_ink_height": 30,
+        "min_spare": 3,
+        "new_clips": 0,
+        "normal_and_placeholder_sha256": "dd938a3fff203d5ab1ee515ce5f1ec194636172b10d83ceded5eaa8be3ec46be",
+        "normal_equal": 253,
+        "padded": [
+          "爱琴海司令部"
+        ],
+        "placeholder": "VII US",
+        "switch_draws": 140,
+        "title_width": 304
+      }
+    },
+    "targets": 35
+  },
+  "reference_scale": 150,
+  "references": {
+    "id_hq_name_brief_2_dot__Baltic_Front": {
+      "appearances": [],
+      "roster_sources": [
+        "dlc8/data/campaigns/zitadelle.usc/hqs.yml#20"
+      ]
+    },
+    "id_hq_name_brief_2nd_Baltic": {
+      "appearances": [
+        {
+          "general": "戈沃罗夫",
+          "max_cp": 9,
+          "scene": "库尔兰包围圈",
+          "super_brief": "2B",
+          "variant": ""
+        },
+        {
+          "general": "戈沃罗夫",
+          "max_cp": 9,
+          "scene": "库尔兰包围圈",
+          "super_brief": "2B",
+          "variant": "jugla"
+        },
+        {
+          "general": "波波夫",
+          "max_cp": 3,
+          "scene": "列宁格勒-诺夫哥罗德战役",
+          "super_brief": "2B",
+          "variant": ""
+        },
+        {
+          "general": "叶廖缅科",
+          "max_cp": 8,
+          "scene": "里加-梅梅尔战役",
+          "super_brief": "2B",
+          "variant": ""
+        },
+        {
+          "general": "叶廖缅科",
+          "max_cp": 8,
+          "scene": "希奥利艾-马多纳战役",
+          "super_brief": "2B",
+          "variant": ""
+        },
+        {
+          "general": "叶廖缅科",
+          "max_cp": 9,
+          "scene": "塔林-采西斯战役",
+          "super_brief": "2B",
+          "variant": ""
+        },
+        {
+          "general": "叶廖缅科",
+          "max_cp": 9,
+          "scene": "塔林-采西斯战役",
+          "super_brief": "2B",
+          "variant": "madonanarva"
+        }
+      ],
+      "roster_sources": [
+        "dlc9/data/campaigns/berlin.usc/hqs.yml#27"
+      ]
+    }
+  },
+  "released": false,
+  "roster": {
+    "boundaries": [
+      "词典中的同译只作形状与调用联查。",
+      "CP 以关卡明示的基准和初始补给计算，前于回合补给更新。period 或难度的模板替换、战役继承及存档状态未覆盖。",
+      "名册无战场实例，指挥点留空。开局部署与显式或继承变体经过原版关系拼接。",
+      "on_map 仅表示资源内有坐标，turn_disbanded 保留原值，不推断当回合可见性或增援资格。"
+    ],
+    "build": 25892462,
+    "code_sha256": {
+      "uoc2/game_world/hq_ctrl.pyc": "d78e6320b34fcdf22e12ad3c3da18f4f25a285cf3aafa38ee657ee236b763a00",
+      "uoc2/state/entities/data_validation/hq.pyc": "952a6fcc3cb4c443eebc919030120df4ee57010f206ffdf6b0bffc9ed2f0727e",
+      "uoc2/state/entities/hq.pyc": "f1953576281ac6003341450793c8c47e5bbbe144915572c2d4182bb9df5940ef",
+      "uoc2/state/entities_view/hq.pyc": "d7a0d4c1f0ea2baf6b13f7fa49ae374fed95445e497a190885455b6401cc0761",
+      "uoc2/state/scenario/variant_serialization.pyc": "2959464a8ff5cc7aee0bc7986e616f5bac4d4f7f212506735d6b296ea1dc6846"
+    },
+    "coverage": {
+      "deployment_full_name_rows": 1342,
+      "deployment_short_name_fallback_rows": 686,
+      "deployment_unique_names": 288,
+      "deployment_used_name_keys": 385,
+      "deployment_without_general": 139,
+      "full_name_rows": 1668,
+      "initial_cp": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "localized_names": 307,
+      "rows": 2693,
+      "short_name_fallback_rows": 1025,
+      "unique_general_names": 270,
+      "unique_names": 310,
+      "unplaced_rows": 72,
+      "used_name_keys": 415
+    },
+    "dictionary_version": "v1.5.3",
+    "inventory": {
+      "catalogue_rows": 665,
+      "effective_scenario_rows": 1430,
+      "effective_variant_rows": 598,
+      "general_files": 304,
+      "hq_tables": 358,
+      "inherited_variant_rows": 560,
+      "scenarios": 303,
+      "source_hq_records": 2133,
+      "template_files": 213,
+      "variants": 108
+    },
+    "live_game_tested": false,
+    "missing": {
+      "deployed_localized_names": [],
+      "deployment_cp": [],
+      "general_types": [],
+      "localized_generals": [],
+      "localized_names": [
+        "id_hq_name_brief_Evil_HQ",
+        "id_hq_name_brief_HQ",
+        "id_hq_name_full_7_dot__Armeekorps"
+      ],
+      "name_keys": [],
+      "rosters": [],
+      "templates": []
+    },
+    "paired_display_keys": {
+      "A集团军群": [
+        "id_hq_name_brief_Heeresgruppe_A",
+        "id_hq_name_full_Heeresgruppe_A"
+      ],
+      "C集团军群": [
+        "id_hq_name_brief_HG_C",
+        "id_hq_name_full_Heeredgruppe_C"
+      ],
+      "W部队": [
+        "id_hq_name_brief_W_Force",
+        "id_hq_name_full_W_Force"
+      ],
+      "中央方面军": [
+        "id_hq_name_brief_Central_Front",
+        "id_hq_name_full_Central_Front"
+      ],
+      "中央集团军群": [
+        "id_hq_name_brief_HGM",
+        "id_hq_name_full_HG_Mitte",
+        "id_hq_name_full_Heeresgruppe_Mitte"
+      ],
+      "乌克兰第1方面军": [
+        "id_hq_name_brief_1st_Ukrainian",
+        "id_hq_name_brief_1st_Ukranian",
+        "id_hq_name_full_1_dot__Ukranian_Front",
+        "id_hq_name_full_1st_Ukrainian_Front"
+      ],
+      "乌克兰第2方面军": [
+        "id_hq_name_brief_2_dot__Ukrainian",
+        "id_hq_name_brief_2nd_Ukranian",
+        "id_hq_name_full_2_dot__Ukranian_Front",
+        "id_hq_name_full_2nd_Ukrainian_Front"
+      ],
+      "乌克兰第3方面军": [
+        "id_hq_name_brief_3_dot__Ukrainian",
+        "id_hq_name_brief_3_dot__Ukranian",
+        "id_hq_name_brief_3rd_Ukrainian"
+      ],
+      "乌克兰第4方面军": [
+        "id_hq_name_brief_4th_Ukranian",
+        "id_hq_name_full_4th_Ukrainian_Front"
+      ],
+      "克里特岛守军": [
+        "id_hq_name_brief_CREFORCE",
+        "id_hq_name_brief_Creforce"
+      ],
+      "党卫军第6装甲集团军": [
+        "id_hq_name_brief_6_dot__SS_PzAoK",
+        "id_hq_name_brief_SS_PzAoK_6"
+      ],
+      "列宁格勒方面军": [
+        "id_hq_name_brief_Leningrad_Front",
+        "id_hq_name_full_Leningrad_Front"
+      ],
+      "利古里亚集团军": [
+        "id_hq_name_brief_AOK_Ligurien",
+        "id_hq_name_brief_Armata_Liguria"
+      ],
+      "加里宁方面军": [
+        "id_hq_name_brief_Kalinin_Front",
+        "id_hq_name_full_Kalinin_Front"
+      ],
+      "匈牙利第1集团军": [
+        "id_hq_name_brief_1_dot__Hadsereg",
+        "id_hq_name_brief_Hungarian_1st"
+      ],
+      "匈牙利第2集团军": [
+        "id_hq_name_brief_2_dot__Hadsereg",
+        "id_hq_name_full_2_dot__Magyar_Hadsereg"
+      ],
+      "匈牙利第3集团军": [
+        "id_hq_name_brief_3_dot__Hadsereg",
+        "id_hq_name_full_3_dot__Magyar_Hadsereg"
+      ],
+      "北方集团军群": [
+        "id_hq_name_full_HG_Nord",
+        "id_hq_name_full_Heeresgruppe_Nord"
+      ],
+      "北高加索方面军": [
+        "id_hq_name_brief_North_Caucasus_Front",
+        "id_hq_name_full_North_Caucasus_Front"
+      ],
+      "南方方面军": [
+        "id_hq_name_full_South_Front",
+        "id_hq_name_full_Southern_Front"
+      ],
+      "南部司令部": [
+        "id_hq_name_brief_Southern_Cmd_dot_",
+        "id_hq_name_brief_Southern_Command"
+      ],
+      "卡累利阿方面军": [
+        "id_hq_name_brief_Karelian_Front",
+        "id_hq_name_full_Karelian_Front"
+      ],
+      "外高加索": [
+        "id_hq_name_brief_Transcaucasian",
+        "id_hq_name_brief_Transcaucasus"
+      ],
+      "布良斯克方面军": [
+        "id_hq_name_brief_Bryansk_Front",
+        "id_hq_name_full_Bryansk_Front"
+      ],
+      "德国非洲军": [
+        "id_hq_name_full_DAK",
+        "id_hq_name_full_Deutsches_Afrika_Korps"
+      ],
+      "托布鲁克要塞": [
+        "id_hq_name_brief_Fortress_Tobruk",
+        "id_hq_name_brief_Tobruk_Fortress",
+        "id_hq_name_full_Tobruk_Fortress"
+      ],
+      "昔兰尼加司令部": [
+        "id_hq_name_brief_CYRCOM",
+        "id_hq_name_full_Cyrenaica_Cmd_dot_"
+      ],
+      "沃尔霍夫方面军": [
+        "id_hq_name_brief_Volkhov_Front",
+        "id_hq_name_full_Volkhov_Front"
+      ],
+      "沃罗涅日方面军": [
+        "id_hq_name_brief_Voronezh_Front",
+        "id_hq_name_full_Voronezh_Front"
+      ],
+      "波罗的海沿岸第2方面军": [
+        "id_hq_name_brief_2_dot__Baltic_Front",
+        "id_hq_name_brief_2nd_Baltic"
+      ],
+      "澳大利亚第1军": [
+        "id_hq_name_brief_I_Australian",
+        "id_hq_name_full_I_dot__Australian"
+      ],
+      "白俄罗斯第1方面军": [
+        "id_hq_name_brief_1st_Belorussian",
+        "id_hq_name_brief_1st_Belorussian_Front"
+      ],
+      "白俄罗斯第2方面军": [
+        "id_hq_name_brief_2nd_Belorussian",
+        "id_hq_name_brief_2nd_Belorussian_Front"
+      ],
+      "第10集团军": [
+        "id_hq_name_brief_10__Armata",
+        "id_hq_name_full_10_dot__Armee"
+      ],
+      "第11航空军": [
+        "id_hq_name_brief_Fliegerkorps_XI",
+        "id_hq_name_brief_XI_dot__Fliegerkorps"
+      ],
+      "第11集团军": [
+        "id_hq_name_brief_11__Armata",
+        "id_hq_name_full_11_dot__Armee"
+      ],
+      "第12集团军": [
+        "id_hq_name_brief_12_Armee",
+        "id_hq_name_brief_AOK_12"
+      ],
+      "第17集团军": [
+        "id_hq_name_brief_17_dot__Armee",
+        "id_hq_name_full_17_dot__Armee"
+      ],
+      "第18集团军": [
+        "id_hq_name_brief_18_dot__Armee",
+        "id_hq_name_brief_18th_Army"
+      ],
+      "第19集团军": [
+        "id_hq_name_brief_AOK_19",
+        "id_hq_name_full_19_dot__Armee"
+      ],
+      "第1坦克集团军": [
+        "id_hq_name_brief_1_dot__Tank_Army",
+        "id_hq_name_full_1st_Tank_Army"
+      ],
+      "第1装甲集团军": [
+        "id_hq_name_brief_1_dot__Panzerarmee",
+        "id_hq_name_full_1_dot__Panzerarmee"
+      ],
+      "第1集团军": [
+        "id_hq_name_brief_1__Armata",
+        "id_hq_name_brief_AOK_1",
+        "id_hq_name_brief_First_Army",
+        "id_hq_name_full_1_dot__Armee"
+      ],
+      "第2装甲集团军": [
+        "id_hq_name_brief_2_dot__Panzerarmee",
+        "id_hq_name_brief_PzAoK_2",
+        "id_hq_name_full_2_dot__Panzerarmee"
+      ],
+      "第2集团军": [
+        "id_hq_name_brief_2__Armata",
+        "id_hq_name_brief_2_dot__Armee",
+        "id_hq_name_brief_2nd_Army",
+        "id_hq_name_brief_Second_Army",
+        "id_hq_name_full_2_dot__Armee",
+        "id_hq_name_full_2nd_Army"
+      ],
+      "第3装甲集团军": [
+        "id_hq_name_brief_3_dot__Panzerarmee",
+        "id_hq_name_brief_PzAOK_3",
+        "id_hq_name_brief_Pz_minus_AOK_3",
+        "id_hq_name_full_3_dot__Panzerarmee"
+      ],
+      "第3集团军": [
+        "id_hq_name_brief_3_dot__Armee",
+        "id_hq_name_brief_3rd_Army",
+        "id_hq_name_brief_Armata_3",
+        "id_hq_name_full_3rd_Army"
+      ],
+      "第4坦克集团军": [
+        "id_hq_name_brief_4_dot__Tank_Army",
+        "id_hq_name_full_4th_Tank_Army"
+      ],
+      "第4装甲集团军": [
+        "id_hq_name_brief_4_dot__Panzerarmee",
+        "id_hq_name_full_4_dot__Panzerarmee",
+        "id_hq_name_full_4_dot__Panzerarmee_"
+      ],
+      "第4集团军": [
+        "id_hq_name_brief_4_dot__Armee",
+        "id_hq_name_brief_Armata_4",
+        "id_hq_name_brief_Fourth_Army"
+      ],
+      "第5装甲集团军": [
+        "id_hq_name_brief_5_dot__PzA",
+        "id_hq_name_full_5_dot__Panzerarmee"
+      ],
+      "第5集团军": [
+        "id_hq_name_brief_5_dot__Army",
+        "id_hq_name_full_5th_Army"
+      ],
+      "第6集团军": [
+        "id_hq_name_brief_6_dot__Armee",
+        "id_hq_name_full_6_dot__Armee"
+      ],
+      "第8集团军": [
+        "id_hq_name_brief_8_dot__Armee",
+        "id_hq_name_brief_8_dot__Army",
+        "id_hq_name_brief_8th_Army",
+        "id_hq_name_full_8_dot__Armee"
+      ],
+      "第9集团军": [
+        "id_hq_name_brief_9__Armata",
+        "id_hq_name_brief_9_dot__Armee",
+        "id_hq_name_full_9_dot__Armee"
+      ],
+      "罗马尼亚第4集团军": [
+        "id_hq_name_brief_Armata_4_dot_",
+        "id_hq_name_full_Armata_a_4_minus_a"
+      ],
+      "美军第15集团军": [
+        "id_hq_name_brief_US_15th",
+        "id_hq_name_brief_US_Fifteenth"
+      ],
+      "美军第1集团军": [
+        "id_hq_name_brief_US_First_Army",
+        "id_hq_name_full_US_1st_Army"
+      ],
+      "美军第2军": [
+        "id_hq_name_brief_US_II_Corps",
+        "id_hq_name_full_US_II_Corps",
+        "id_hq_name_full_US_II_dot__Corps"
+      ],
+      "美军第3集团军": [
+        "id_hq_name_brief_US_Third_Army",
+        "id_hq_name_full_US_3rd_Army"
+      ],
+      "美军第7集团军": [
+        "id_hq_name_brief_US_7th",
+        "id_hq_name_brief_US_Seventh_Army",
+        "id_hq_name_full_US_7th_Army"
+      ],
+      "美军第9集团军": [
+        "id_hq_name_brief_US_Ninth_Army",
+        "id_hq_name_full_US_9th_Army"
+      ],
+      "肯普夫战役集群": [
+        "id_hq_name_brief_Arm_dot__Abt_dot__Kempf",
+        "id_hq_name_brief_Armeeabt_dot__Kempf",
+        "id_hq_name_full_Armeeabt_dot__Kempf"
+      ],
+      "英军第1集团军": [
+        "id_hq_name_brief_British_1st",
+        "id_hq_name_full_British_1st_Army"
+      ],
+      "英军第2集团军": [
+        "id_hq_name_brief_British_2nd",
+        "id_hq_name_full_British_2nd_Army"
+      ],
+      "英军第30军": [
+        "id_hq_name_brief_BR_XXX_Corps",
+        "id_hq_name_brief_XXX_Corps",
+        "id_hq_name_full_XXX_Corps"
+      ],
+      "英国第10军": [
+        "id_hq_name_brief_X_Corps",
+        "id_hq_name_full_X_Corps"
+      ],
+      "英国第13军": [
+        "id_hq_name_brief_XIII_Corps",
+        "id_hq_name_full_XIII_Corps"
+      ],
+      "英国第5军": [
+        "id_hq_name_brief_V_Corps",
+        "id_hq_name_full_V_Corps"
+      ],
+      "草原方面军": [
+        "id_hq_name_brief_Steppe_Front",
+        "id_hq_name_full_Steppe_Front"
+      ],
+      "西南方面军": [
+        "id_hq_name_brief_Southwest_Front",
+        "id_hq_name_full_SW_Front"
+      ],
+      "西方方面军": [
+        "id_hq_name_brief_Western_Front",
+        "id_hq_name_full_West_Front",
+        "id_hq_name_full_Western_Front"
+      ],
+      "西部特遣队": [
+        "id_hq_name_full_Western_TF",
+        "id_hq_name_full_Western_Task_Force"
+      ],
+      "近卫第5坦克集团军": [
+        "id_hq_name_brief_5_dot__Guards_Tank",
+        "id_hq_name_full_5th_Guards_Tank_Army"
+      ],
+      "阿尔卑斯集团军": [
+        "id_hq_name_brief_Arm_e_des_Alpes",
+        "id_hq_name_full_d_singlequote_Arme_s_des_Alpes"
+      ],
+      "非洲装甲集团军": [
+        "id_hq_name_brief_PzA__singlequote_Afrika_singlequote_",
+        "id_hq_name_full_Panzerarmee__singlequote_Afrika_singlequote_"
+      ],
+      "预备队方面军": [
+        "id_hq_name_brief_Reserve_Front",
+        "id_hq_name_full_Reserve_Front"
+      ]
+    },
+    "scenario_brief_disagreements": [
+      "dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/hqs.yml#19",
+      "dlc10/data/campaigns/ardennes.usc/scenarios/massifcentral/hqs.yml#18",
+      "dlc7/data/campaigns/fox.usc/scenarios/cicero/hqs.yml#14"
+    ],
+    "source_sha256": {
+      "generals": "ee54b951b60090ace9451df4cfe099073735296c3418f4136fab0b6d6f5cc804",
+      "hq_tables": "f6bd4712cc95d8938310c0def8557965607a7c18fe90325eca17a67d35d46170",
+      "locales": "416225bb4f49ffd86b4da446f5d50c6d3bb08dfa969c20d076394d587b09b7b8",
+      "templates": "eca0f5dace5c4fea38a5386fb3b13d1948e67e0e9e100caee9c9240da4ec6999",
+      "variant_deletions": "88e166a39f047b07a4a564f4f712e99a1587e95619655d38145bf37f2be956de"
+    }
+  },
+  "sizes": {
+    "archive_created": false,
+    "css": 44,
+    "css_deflate9": 44,
+    "css_headers": 170,
+    "derived": 24046712,
+    "derived_deflate9": 19614283,
+    "font_deflate9_delta": 34892,
+    "font_delta": 44712,
+    "installed_files_delta": 44756,
+    "projected_zip": 97606982,
+    "projected_zip_delta": 35106,
+    "source": 24002000,
+    "source_deflate9": 19579391,
+    "stable_zip": 97571876,
+    "zlib": "1.3.1.zlib-ng"
+  },
+  "stable": "v1.1.0",
+  "trials": {
+    "alpha1": {
+      "南斯拉夫人民解放军第1集团军": {
+        "bottom": 32,
+        "ink_height": 16,
+        "ink_width": 203,
+        "internal_blank_runs": 20,
+        "median_blank_width": 2.0,
+        "sha256": "6134ca61db838321a37aaa4e3d6633e04afd4dfb4cab2e96ed910cc825e5a490",
+        "strong_rows": 14,
+        "top": 16,
+        "width": 203
+      },
+      "波罗的海沿岸第2方面军": {
+        "bottom": 34,
+        "ink_height": 20,
+        "ink_width": 217,
+        "internal_blank_runs": 10,
+        "median_blank_width": 2.0,
+        "sha256": "be16c658f28ba109476941c926c5b885423fd0d5567d611b67f4bc59c536e0cd",
+        "strong_rows": 20,
+        "top": 14,
+        "width": 217
+      }
+    },
+    "alpha2": {
+      "南斯拉夫人民解放军第1集团军": {
+        "bottom": 35,
+        "ink_height": 22,
+        "ink_width": 224,
+        "internal_blank_runs": 14,
+        "median_blank_width": 2.5,
+        "sha256": "32a0695eadef52ecf622056932508c576047381c53c74e4c4a80eac83ff942be",
+        "strong_rows": 22,
+        "top": 13,
+        "width": 226
+      },
+      "波罗的海沿岸第2方面军": {
+        "bottom": 37,
+        "ink_height": 26,
+        "ink_width": 224,
+        "internal_blank_runs": 10,
+        "median_blank_width": 3.0,
+        "sha256": "ef841a69fd182e459c9f48a77f86da5f0472aaa9f946d49cfd47ced2ee24a01a",
+        "strong_rows": 24,
+        "top": 11,
+        "width": 225
+      }
+    },
+    "original": {
+      "南斯拉夫人民解放军第1集团军": {
+        "bottom": 39,
+        "ink_height": 30,
+        "ink_width": 406,
+        "internal_blank_runs": 13,
+        "median_blank_width": 2,
+        "sha256": "cc159c77e09de0d0a0bb0d04c3be34bddc4558e9214d8e7c4835ae16cae9aee2",
+        "strong_rows": 29,
+        "top": 9,
+        "width": 407
+      },
+      "波罗的海沿岸第2方面军": {
+        "bottom": 39,
+        "ink_height": 30,
+        "ink_width": 317,
+        "internal_blank_runs": 10,
+        "median_blank_width": 2.0,
+        "sha256": "2c76594d7c08e94902c67bea76eea275fe3093f75cc394c8135a640fbc0a94aa",
+        "strong_rows": 29,
+        "top": 9,
+        "width": 317
+      }
+    },
+    "tall": {
+      "南斯拉夫人民解放军第1集团军": {
+        "bottom": 35,
+        "ink_height": 22,
+        "ink_width": 226,
+        "internal_blank_runs": 14,
+        "median_blank_width": 2.0,
+        "per_mille": {
+          "advance": 555,
+          "pivot": 380,
+          "x": 555,
+          "y": 750
+        },
+        "sha256": "e90012f24aea9c3761c8d43a9f3cf54de8d67238e446f99789c614a7aab04a44",
+        "strong_rows": 22,
+        "top": 13,
+        "width": 226
+      },
+      "波罗的海沿岸第2方面军": {
+        "bottom": 37,
+        "ink_height": 26,
+        "ink_width": 225,
+        "internal_blank_runs": 10,
+        "median_blank_width": 2.0,
+        "per_mille": {
+          "advance": 710,
+          "pivot": 380,
+          "x": 710,
+          "y": 840
+        },
+        "sha256": "90fe538404147b1d4ddfec5157ae44011911d50aa2c6fef31a5f9e8a8e38131e",
+        "strong_rows": 24,
+        "top": 11,
+        "width": 225
+      }
+    },
+    "taller": {
+      "南斯拉夫人民解放军第1集团军": {
+        "bottom": 36,
+        "ink_height": 24,
+        "ink_width": 224,
+        "internal_blank_runs": 13,
+        "median_blank_width": 3,
+        "per_mille": {
+          "advance": 555,
+          "pivot": 380,
+          "x": 515,
+          "y": 800
+        },
+        "sha256": "002760ec6b8a32778c02a1940e4c815e705865468a156576f49f8ea38dee9483",
+        "strong_rows": 24,
+        "top": 12,
+        "width": 226
+      },
+      "波罗的海沿岸第2方面军": {
+        "bottom": 38,
+        "ink_height": 27,
+        "ink_width": 224,
+        "internal_blank_runs": 10,
+        "median_blank_width": 3.0,
+        "per_mille": {
+          "advance": 710,
+          "pivot": 380,
+          "x": 670,
+          "y": 890
+        },
+        "sha256": "7630aa7712042cbaef0070abe797fc7e73be25c886d32d5ce106413aa568f7e5",
+        "strong_rows": 26,
+        "top": 11,
+        "width": 225
+      }
+    },
+    "uniform": {
+      "南斯拉夫人民解放军第1集团军": {
+        "bottom": 33,
+        "ink_height": 18,
+        "ink_width": 224,
+        "internal_blank_runs": 22,
+        "median_blank_width": 1.0,
+        "per_mille": {
+          "advance": 550,
+          "pivot": 380,
+          "x": 550,
+          "y": 550
+        },
+        "sha256": "bad2ac0da9efc57b8fe2cc30c935aa120b5dad515a98dc2ab3d5f3a5da7cb76d",
+        "strong_rows": 16,
+        "top": 15,
+        "width": 224
+      },
+      "波罗的海沿岸第2方面军": {
+        "bottom": 35,
+        "ink_height": 22,
+        "ink_width": 225,
+        "internal_blank_runs": 12,
+        "median_blank_width": 2.0,
+        "per_mille": {
+          "advance": 710,
+          "pivot": 380,
+          "x": 710,
+          "y": 710
+        },
+        "sha256": "3c870f823dc6bb1e690e8acd626602c1800a178ba5b7faa07515c089ee859ca4",
+        "strong_rows": 20,
+        "top": 13,
+        "width": 225
+      }
+    }
+  }
+}

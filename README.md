@@ -38,9 +38,9 @@
 
 ## 研究计划
 
-D1、D2 已完成基本开发目标，后续以维护和回归为主。增强 v1.1.0 已从实测候选版原样转正。[D3 司令部研究](UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)已验证两个长名样本，确定复用 D2 额外目标粗体。现有安装包不含 D3。
+D1、D2 已转入维护和回归。[D3 Alpha 2 离线原型](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md)在司令部详情中保留完整译名，35 种超宽标题全部入栏，253 种正常标题逐像素不变。尚未实机验证，现有安装包不含 D3。
 
-[开发规范](DEVELOPMENT.md) · [原尺寸离线对照](UoC2-ZH/reports/dynamic-font-feasibility/d3/d3-comparison.png) · [阶段与交付条件](ROADMAP.md#阶段与交付条件) · [主线版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则) · [本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
+[开发规范](DEVELOPMENT.md) · [原尺寸离线对照](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/comparison.png) · [阶段与交付条件](ROADMAP.md#阶段与交付条件) · [主线版本规则](https://github.com/Ned1uM/uoc2-zh/blob/main/VERSION.md#版本规则) · [本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
 
 ## 项目导航
 

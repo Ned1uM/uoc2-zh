@@ -15,7 +15,7 @@
 
 ## 当前配套
 
-精校 v1.5.3 与增强 v1.1.0 已正式配套，含 D1 和 D2。下表与链接保留各自的发行状态。D3 按[开发规范](DEVELOPMENT.md#d3-字体复用)复用 D2 额外目标粗体，尚未纳入任何发行版。
+精校 v1.5.3 与增强 v1.1.0 已正式配套，含 D1 和 D2。2026-12-27 完成 [D3 Alpha 2 离线原型](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md)，从增强正式 ZIP 的额外目标粗体派生 35 条整名规则。[v1.2.0](ROADMAP.md#阶段与交付条件)仍为规划，未制作候选或试装包，原型没有发行标签或实机结论。
 
 **增强 v1.1.0 正式版**　2026-12-27，沿用 D1 正式资源，加入 D2 Alpha 4 目标与计分排版。通过[六关实测、撤回对照和塔林完成态复核](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)。[下载 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/enhanced-v1.1.0/UoC2-ZH/release/enhanced-v1.1.0/UoC2-ZH-Enhanced-v1.1.0.zip) · [正式清单](UoC2-ZH/release/enhanced-v1.1.0/manifest.json) · [附注标签](https://github.com/Ned1uM/uoc2-zh/tree/enhanced-v1.1.0)
 

@@ -19,7 +19,7 @@ python -B -X utf8 tools/project_status.py
 
 [增强 v1.1.0 正式版](reports/dynamic-font-feasibility/v110/README.md)与精校 v1.5.3 配套。六关实测、三关整包撤回和塔林完成态通过。来源候选 v1.1.0-rc.1 原样转正，已安装者无需重装。D1、D2 转入维护和回归。
 
-方案 B 分工见[研究路线](../ROADMAP.md#方案-b-与推进顺序)。D1、D2、D3 逐项纳入同一增强包。D3 Alpha 1 已完成[离线研究](reports/dynamic-font-feasibility/d3/README.md)。后续遵循[字体复用规范](../DEVELOPMENT.md#d3-字体复用)，在 D2 额外目标粗体副本中追加整名规则，保留 D1 字体和现有制品。Alpha 2 尚未启动，其他专项及 [R1](../ROADMAP.md#r1-深层汉化可行性研究)分别按规划推进。全项目阶段以[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)为准，调用证据和复查工具在主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)维护。
+方案 B 分工见[研究路线](../ROADMAP.md#方案-b-与推进顺序)。D1、D2、D3 逐项纳入同一增强包。[D3 Alpha 2](reports/dynamic-font-feasibility/d3/a2/README.md)已完成 35 种超宽标题的离线适配。按[字体复用规范](../DEVELOPMENT.md#d3-字体复用)从正式 v1.1.0 派生，单撤时恢复原始 D2 共享粗体。原型未实机，保留 UI-07 和独立入口。等用户决定下一阶段，不启动候选制作。全项目阶段以[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)为准，调用证据和复查工具在主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)维护。
 
 ## 技能调用
 
