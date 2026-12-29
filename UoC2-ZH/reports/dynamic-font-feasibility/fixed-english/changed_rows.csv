@@ -1,0 +1,361 @@
+﻿scale,scene,faction,rank,key,face,source,display,state,strike,turn,evidence,rail,side,side_px,value,value_px,limit,stable,trial,old_gap,gap
+100,france/colmar_pocket,allies,4,id_objective_name_brief_106_dot__PzBde,Score,Destroy 第106装甲旅,消灭第106装甲旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,148,116,59,91
+100,france/colmar_pocket,allies,4,id_objective_name_brief_106_dot__PzBde,Score,Destroy 第106装甲旅,消灭第106装甲旅,额外·完成,True,1,model,0,,0,20/20,37,195,148,116,47,79
+100,france/colmar_pocket,allies,4,id_objective_name_brief_106_dot__PzBde,Score,Destroy 第106装甲旅,消灭第106装甲旅,额外·失败,True,1,model,0,,0,0/20,29,203,148,116,55,87
+100,france/dragoon,allies,8,id_objective_name_brief_11_dot__PzD,Score,Destroy 第11装甲师,消灭第11装甲师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,140,107,67,100
+100,france/dragoon,allies,8,id_objective_name_brief_11_dot__PzD,Score,Destroy 第11装甲师,消灭第11装甲师,额外·完成,True,1,model,0,,0,20/20,37,195,140,107,55,88
+100,france/dragoon,allies,8,id_objective_name_brief_11_dot__PzD,Score,Destroy 第11装甲师,消灭第11装甲师,额外·失败,True,1,model,0,,0,0/20,29,203,140,107,63,96
+100,tutorial_6/tutorial_6,allies,4,id_objective_name_brief_Destroy_Unit,Score,Destroy 摧毁单位,摧毁单位,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,122,60,85,147
+100,tutorial_6/tutorial_6,allies,4,id_objective_name_brief_Destroy_Unit,Score,Destroy 摧毁单位,摧毁单位,额外·完成,True,1,model,0,,0,20/20,37,195,122,60,73,135
+100,tutorial_6/tutorial_6,allies,4,id_objective_name_brief_Destroy_Unit,Score,Destroy 摧毁单位,摧毁单位,额外·失败,True,1,model,0,,0,0/20,29,203,122,60,81,143
+100,blitzkrieg/scandes,axis,4,id_objective_name_brief_148_dot__Bde,Score,Destroy 第148旅,消灭第148旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,118,86,89,121
+100,blitzkrieg/scandes,axis,4,id_objective_name_brief_148_dot__Bde,Score,Destroy 第148旅,消灭第148旅,额外·完成,True,1,model,0,,0,20/20,37,195,118,86,77,109
+100,blitzkrieg/scandes,axis,4,id_objective_name_brief_148_dot__Bde,Score,Destroy 第148旅,消灭第148旅,额外·失败,True,1,model,0,,0,0/20,29,203,118,86,85,117
+100,blitzkrieg/scandes,axis,5,id_objective_name_brief_15_dot__Bde,Score,Destroy 第15旅,消灭第15旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,110,77,97,130
+100,blitzkrieg/scandes,axis,5,id_objective_name_brief_15_dot__Bde,Score,Destroy 第15旅,消灭第15旅,额外·完成,True,1,model,0,,0,20/20,37,195,110,77,85,118
+100,blitzkrieg/scandes,axis,5,id_objective_name_brief_15_dot__Bde,Score,Destroy 第15旅,消灭第15旅,额外·失败,True,1,model,0,,0,0/20,29,203,110,77,93,126
+100,blitzkrieg/scandes,axis,6,id_objective_name_brief_146_dot__Bde,Score,Destroy 第146旅,消灭第146旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,118,86,89,121
+100,blitzkrieg/scandes,axis,6,id_objective_name_brief_146_dot__Bde,Score,Destroy 第146旅,消灭第146旅,额外·完成,True,1,model,0,,0,20/20,37,195,118,86,77,109
+100,blitzkrieg/scandes,axis,6,id_objective_name_brief_146_dot__Bde,Score,Destroy 第146旅,消灭第146旅,额外·失败,True,1,model,0,,0,0/20,29,203,118,86,85,117
+100,blitzkrieg/scandes,axis,7,id_objective_name_brief_147_dot__Bde,Score,Destroy 第147旅,消灭第147旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,118,86,89,121
+100,blitzkrieg/scandes,axis,7,id_objective_name_brief_147_dot__Bde,Score,Destroy 第147旅,消灭第147旅,额外·完成,True,1,model,0,,0,20/20,37,195,118,86,77,109
+100,blitzkrieg/scandes,axis,7,id_objective_name_brief_147_dot__Bde,Score,Destroy 第147旅,消灭第147旅,额外·失败,True,1,model,0,,0,0/20,29,203,118,86,85,117
+100,ardennes/portugal,axis,7,id_objective_name_brief_Eliminate_Churchill,Score,Destroy 消灭丘吉尔,消灭丘吉尔,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,138,76,69,131
+100,ardennes/portugal,axis,7,id_objective_name_brief_Eliminate_Churchill,Score,Destroy 消灭丘吉尔,消灭丘吉尔,额外·完成,True,1,model,0,,0,20/20,37,195,138,76,57,119
+100,ardennes/portugal,axis,7,id_objective_name_brief_Eliminate_Churchill,Score,Destroy 消灭丘吉尔,消灭丘吉尔,额外·失败,True,1,model,0,,0,0/20,29,203,138,76,65,127
+100,ardennes/portugal,axis,8,id_objective_name_brief_Save_Italia_exclamation_,Score,Keep 拯救意大利！ Alive,拯救意大利！,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,174,90,33,117
+100,ardennes/portugal,axis,8,id_objective_name_brief_Save_Italia_exclamation_,Score,Keep 拯救意大利！ Alive,拯救意大利！,额外·完成,True,1,model,0,,0,20/20,37,195,174,90,21,105
+100,ardennes/portugal,axis,8,id_objective_name_brief_Save_Italia_exclamation_,Score,Keep 拯救意大利！ Alive,拯救意大利！,额外·失败,True,1,model,0,,0,0/20,29,203,174,90,29,113
+100,ardennes/sonnenwende,axis,8,id_objective_name_brief_Destroy_12_dot__GTC,Score,Destroy 消灭近卫第12坦克军,消灭近卫第12坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,184,137,23,70
+100,ardennes/sonnenwende,axis,8,id_objective_name_brief_Destroy_12_dot__GTC,Score,Destroy 消灭近卫第12坦克军,消灭近卫第12坦克军,额外·完成,True,1,model,0,,0,20/20,37,195,184,137,11,58
+100,ardennes/sonnenwende,axis,8,id_objective_name_brief_Destroy_12_dot__GTC,Score,Destroy 消灭近卫第12坦克军,消灭近卫第12坦克军,额外·失败,True,1,model,0,,0,0/20,29,203,184,137,19,66
+100,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,140,107,67,100
+100,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·完成,True,1,model,0,,0,20/20,37,195,140,107,55,88
+100,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·失败,True,1,model,0,,0,0/20,29,203,140,107,63,96
+100,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,140,107,67,100
+100,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·完成,True,1,model,0,,0,20/20,37,195,140,107,55,88
+100,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·失败,True,1,model,0,,0,0/20,29,203,140,107,63,96
+100,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,140,107,67,100
+100,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·完成,True,1,model,0,,0,20/20,37,195,140,107,55,88
+100,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·失败,True,1,model,0,,0,0/20,29,203,140,107,63,96
+100,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,140,107,67,100
+100,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·完成,True,1,model,0,,0,20/20,37,195,140,107,55,88
+100,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·失败,True,1,model,0,,0,0/20,29,203,140,107,63,96
+100,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,140,107,67,100
+100,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·完成,True,1,model,0,,0,20/20,37,195,140,107,55,88
+100,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·失败,True,1,model,0,,0,0/20,29,203,140,107,63,96
+100,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,140,107,67,100
+100,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·完成,True,1,model,0,,0,20/20,37,195,140,107,55,88
+100,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·失败,True,1,model,0,,0,0/20,29,203,140,107,63,96
+100,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,161,137,46,70
+100,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·完成,True,1,model,0,,0,20/20,37,195,161,137,34,58
+100,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·失败,True,1,model,0,,0,0/20,29,203,161,137,42,66
+100,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,161,137,46,70
+100,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·完成,True,1,model,0,,0,20/20,37,195,161,137,34,58
+100,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·失败,True,1,model,0,,0,0/20,29,203,161,137,42,66
+100,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,161,137,46,70
+100,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·完成,True,1,model,0,,0,20/20,37,195,161,137,34,58
+100,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·失败,True,1,model,0,,0,0/20,29,203,161,137,42,66
+100,desert/amba_alagi,allies,6,id_objective_name_brief_Ft_dot__Toselli_Garrison,Score,Destroy 托赛里堡驻军,消灭托赛里堡驻军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,152,120,55,87
+100,desert/amba_alagi,allies,6,id_objective_name_brief_Ft_dot__Toselli_Garrison,Score,Destroy 托赛里堡驻军,消灭托赛里堡驻军,额外·完成,True,1,model,0,,0,20/20,37,195,152,120,43,75
+100,desert/amba_alagi,allies,6,id_objective_name_brief_Ft_dot__Toselli_Garrison,Score,Destroy 托赛里堡驻军,消灭托赛里堡驻军,额外·失败,True,1,model,0,,0,0/20,29,203,152,120,51,83
+100,desert/battleaxe,allies,7,id_objective_name_brief_6_dot__RTR,Score,Keep 第6皇家坦克团 Alive,确保第6皇家坦克团存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,182,158,25,49
+100,desert/battleaxe,allies,7,id_objective_name_brief_6_dot__RTR,Score,Keep 第6皇家坦克团 Alive,确保第6皇家坦克团存活,额外·完成,True,1,model,0,,0,20/20,37,195,182,158,13,37
+100,desert/battleaxe,allies,7,id_objective_name_brief_6_dot__RTR,Score,Keep 第6皇家坦克团 Alive,确保第6皇家坦克团存活,额外·失败,True,1,model,0,,0,0/20,29,203,182,158,21,45
+100,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,122,90,85,117
+100,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·完成,True,1,model,0,,0,20/20,37,195,122,90,73,105
+100,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·失败,True,1,model,0,,0,0/20,29,203,122,90,81,113
+100,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,122,90,85,117
+100,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·完成,True,1,model,0,,0,20/20,37,195,122,90,73,105
+100,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·失败,True,1,model,0,,0,0/20,29,203,122,90,81,113
+100,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,122,90,85,117
+100,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·完成,True,1,model,0,,0,20/20,37,195,122,90,73,105
+100,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·失败,True,1,model,0,,0,0/20,29,203,122,90,81,113
+100,kursk/izyum_mius,soviet,6,id_objective_name_brief_Defeat_SS__Totenkopf_,Score,Destroy 击败党卫军第3“骷髅”师,击败党卫军第3“骷髅”师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,182,173,25,34
+100,kursk/izyum_mius,soviet,6,id_objective_name_brief_Defeat_SS__Totenkopf_,Score,Destroy 击败党卫军第3“骷髅”师,击败党卫军第3“骷髅”师,额外·完成,True,1,model,0,,0,20/20,37,195,182,173,13,22
+100,kursk/izyum_mius,soviet,6,id_objective_name_brief_Defeat_SS__Totenkopf_,Score,Destroy 击败党卫军第3“骷髅”师,击败党卫军第3“骷髅”师,额外·失败,True,1,model,0,,0,0/20,29,203,182,173,21,30
+100,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,170,107,37,100
+100,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·完成,True,1,model,0,,0,20/20,37,195,170,107,25,88
+100,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·失败,True,1,model,0,,0,0/20,29,203,170,107,33,96
+100,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,178,116,29,91
+100,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·完成,True,1,model,0,,0,20/20,37,195,178,116,17,79
+100,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·失败,True,1,model,0,,0,0/20,29,203,178,116,25,87
+100,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,170,107,37,100
+100,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·完成,True,1,model,0,,0,20/20,37,195,170,107,25,88
+100,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·失败,True,1,model,0,,0,0/20,29,203,170,107,33,96
+100,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,178,116,29,91
+100,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·完成,True,1,model,0,,0,20/20,37,195,178,116,17,79
+100,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·失败,True,1,model,0,,0,0/20,29,203,178,116,25,87
+100,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,170,107,37,100
+100,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·完成,True,1,model,0,,0,20/20,37,195,170,107,25,88
+100,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·失败,True,1,model,0,,0,0/20,29,203,170,107,33,96
+100,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,178,116,29,91
+100,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·完成,True,1,model,0,,0,20/20,37,195,178,116,17,79
+100,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·失败,True,1,model,0,,0,0/20,29,203,178,116,25,87
+100,zitadelle/orel_bryansk,axis,5,id_objective_name_brief_Rout_1st_TC,Score,Destroy 击溃第1坦克军,击溃第1坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,161,98,46,109
+100,zitadelle/orel_bryansk,axis,5,id_objective_name_brief_Rout_1st_TC,Score,Destroy 击溃第1坦克军,击溃第1坦克军,额外·完成,True,1,model,0,,0,20/20,37,195,161,98,34,97
+100,zitadelle/orel_bryansk,axis,5,id_objective_name_brief_Rout_1st_TC,Score,Destroy 击溃第1坦克军,击溃第1坦克军,额外·失败,True,1,model,0,,0,0/20,29,203,161,98,42,105
+100,zitadelle/orel_bryansk,axis,6,id_objective_name_brief_Rout_2nd_MC,Score,Destroy 击溃第2机械化军,击溃第2机械化军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,176,113,31,94
+100,zitadelle/orel_bryansk,axis,6,id_objective_name_brief_Rout_2nd_MC,Score,Destroy 击溃第2机械化军,击溃第2机械化军,额外·完成,True,1,model,0,,0,20/20,37,195,176,113,19,82
+100,zitadelle/orel_bryansk,axis,6,id_objective_name_brief_Rout_2nd_MC,Score,Destroy 击溃第2机械化军,击溃第2机械化军,额外·失败,True,1,model,0,,0,0/20,29,203,176,113,27,90
+100,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,178,116,29,91
+100,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·完成,True,1,model,0,,0,20/20,37,195,178,116,17,79
+100,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·失败,True,1,model,0,,0,0/20,29,203,178,116,25,87
+100,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,178,116,29,91
+100,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·完成,True,1,model,0,,0,20/20,37,195,178,116,17,79
+100,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·失败,True,1,model,0,,0,0/20,29,203,178,116,25,87
+100,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,178,116,29,91
+100,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·完成,True,1,model,0,,0,20/20,37,195,178,116,17,79
+100,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·失败,True,1,model,0,,0,0/20,29,203,178,116,25,87
+100,balaton/torda,axis,8,id_objective_name_brief_Crush_group_Niculescu,Score,Destroy 击溃尼库列斯库集群,击溃尼库列斯库集群,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,184,135,23,72
+100,balaton/torda,axis,8,id_objective_name_brief_Crush_group_Niculescu,Score,Destroy 击溃尼库列斯库集群,击溃尼库列斯库集群,额外·完成,True,1,model,0,,0,20/20,37,195,184,135,11,60
+100,balaton/torda,axis,8,id_objective_name_brief_Crush_group_Niculescu,Score,Destroy 击溃尼库列斯库集群,击溃尼库列斯库集群,额外·失败,True,1,model,0,,0,0/20,29,203,184,135,19,68
+100,berlin/tallinn_cesis,soviet,7,id_objective_name_brief_Clear_out_SS__Nordland_,Score,Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,25,207,191,159,16,48
+100,berlin/tallinn_cesis,soviet,7,id_objective_name_brief_Clear_out_SS__Nordland_,Score,Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,额外·完成,True,1,model,0,,0,20/20,37,195,191,159,4,36
+100,berlin/tallinn_cesis,soviet,7,id_objective_name_brief_Clear_out_SS__Nordland_,Score,Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,额外·失败,True,1,model,0,,0,0/20,29,203,191,159,12,44
+100,berlin/kurland_pocket,soviet,6,Rout Army Group North,Bonus,Rout Army Group North,击溃北方集团军群,未完成,False,1,replay,55,,0,,0,177,164,112,13,65
+100,berlin/kurland_pocket,soviet,6,Rout Army Group North,Score,Rout Army Group North,击溃北方集团军群,未完成,False,1,replay,0,,0,-/20,25,207,181,120,26,87
+100,berlin/kurland_pocket,soviet,6,Rout Army Group North,Bonus,Rout Army Group North,击溃北方集团军群,完成,True,1,model,55,,0,,0,177,164,112,13,65
+100,berlin/kurland_pocket,soviet,6,Rout Army Group North,Score,Rout Army Group North,击溃北方集团军群,完成,True,1,model,0,,0,20/20,37,195,181,120,14,75
+100,berlin/kurland_pocket,soviet,6,Rout Army Group North,Bonus,Rout Army Group North,击溃北方集团军群,失败,True,1,model,55,,0,,0,177,164,112,13,65
+100,berlin/kurland_pocket,soviet,6,Rout Army Group North,Score,Rout Army Group North,击溃北方集团军群,失败,True,1,model,0,,0,0/20,29,203,181,120,22,83
+150,france/colmar_pocket,allies,4,id_objective_name_brief_106_dot__PzBde,Score,Destroy 第106装甲旅,消灭第106装甲旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,218,170,93,141
+150,france/colmar_pocket,allies,4,id_objective_name_brief_106_dot__PzBde,Score,Destroy 第106装甲旅,消灭第106装甲旅,额外·完成,True,1,model,0,,0,20/20,55,294,218,170,76,124
+150,france/colmar_pocket,allies,4,id_objective_name_brief_106_dot__PzBde,Score,Destroy 第106装甲旅,消灭第106装甲旅,额外·失败,True,1,model,0,,0,0/20,43,306,218,170,88,136
+150,france/dragoon,allies,8,id_objective_name_brief_11_dot__PzD,Score,Destroy 第11装甲师,消灭第11装甲师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,205,157,106,154
+150,france/dragoon,allies,8,id_objective_name_brief_11_dot__PzD,Score,Destroy 第11装甲师,消灭第11装甲师,额外·完成,True,1,model,0,,0,20/20,55,294,205,157,89,137
+150,france/dragoon,allies,8,id_objective_name_brief_11_dot__PzD,Score,Destroy 第11装甲师,消灭第11装甲师,额外·失败,True,1,model,0,,0,0/20,43,306,205,157,101,149
+150,tutorial_6/tutorial_6,allies,4,id_objective_name_brief_Destroy_Unit,Score,Destroy 摧毁单位,摧毁单位,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,179,88,132,223
+150,tutorial_6/tutorial_6,allies,4,id_objective_name_brief_Destroy_Unit,Score,Destroy 摧毁单位,摧毁单位,额外·完成,True,1,model,0,,0,20/20,55,294,179,88,115,206
+150,tutorial_6/tutorial_6,allies,4,id_objective_name_brief_Destroy_Unit,Score,Destroy 摧毁单位,摧毁单位,额外·失败,True,1,model,0,,0,0/20,43,306,179,88,127,218
+150,blitzkrieg/scandes,axis,4,id_objective_name_brief_148_dot__Bde,Score,Destroy 第148旅,消灭第148旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,174,126,137,185
+150,blitzkrieg/scandes,axis,4,id_objective_name_brief_148_dot__Bde,Score,Destroy 第148旅,消灭第148旅,额外·完成,True,1,model,0,,0,20/20,55,294,174,126,120,168
+150,blitzkrieg/scandes,axis,4,id_objective_name_brief_148_dot__Bde,Score,Destroy 第148旅,消灭第148旅,额外·失败,True,1,model,0,,0,0/20,43,306,174,126,132,180
+150,blitzkrieg/scandes,axis,5,id_objective_name_brief_15_dot__Bde,Score,Destroy 第15旅,消灭第15旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,161,113,150,198
+150,blitzkrieg/scandes,axis,5,id_objective_name_brief_15_dot__Bde,Score,Destroy 第15旅,消灭第15旅,额外·完成,True,1,model,0,,0,20/20,55,294,161,113,133,181
+150,blitzkrieg/scandes,axis,5,id_objective_name_brief_15_dot__Bde,Score,Destroy 第15旅,消灭第15旅,额外·失败,True,1,model,0,,0,0/20,43,306,161,113,145,193
+150,blitzkrieg/scandes,axis,6,id_objective_name_brief_146_dot__Bde,Score,Destroy 第146旅,消灭第146旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,174,126,137,185
+150,blitzkrieg/scandes,axis,6,id_objective_name_brief_146_dot__Bde,Score,Destroy 第146旅,消灭第146旅,额外·完成,True,1,model,0,,0,20/20,55,294,174,126,120,168
+150,blitzkrieg/scandes,axis,6,id_objective_name_brief_146_dot__Bde,Score,Destroy 第146旅,消灭第146旅,额外·失败,True,1,model,0,,0,0/20,43,306,174,126,132,180
+150,blitzkrieg/scandes,axis,7,id_objective_name_brief_147_dot__Bde,Score,Destroy 第147旅,消灭第147旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,174,126,137,185
+150,blitzkrieg/scandes,axis,7,id_objective_name_brief_147_dot__Bde,Score,Destroy 第147旅,消灭第147旅,额外·完成,True,1,model,0,,0,20/20,55,294,174,126,120,168
+150,blitzkrieg/scandes,axis,7,id_objective_name_brief_147_dot__Bde,Score,Destroy 第147旅,消灭第147旅,额外·失败,True,1,model,0,,0,0/20,43,306,174,126,132,180
+150,ardennes/portugal,axis,7,id_objective_name_brief_Eliminate_Churchill,Score,Destroy 消灭丘吉尔,消灭丘吉尔,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,202,111,109,200
+150,ardennes/portugal,axis,7,id_objective_name_brief_Eliminate_Churchill,Score,Destroy 消灭丘吉尔,消灭丘吉尔,额外·完成,True,1,model,0,,0,20/20,55,294,202,111,92,183
+150,ardennes/portugal,axis,7,id_objective_name_brief_Eliminate_Churchill,Score,Destroy 消灭丘吉尔,消灭丘吉尔,额外·失败,True,1,model,0,,0,0/20,43,306,202,111,104,195
+150,ardennes/portugal,axis,8,id_objective_name_brief_Save_Italia_exclamation_,Score,Keep 拯救意大利！ Alive,拯救意大利！,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,255,132,56,179
+150,ardennes/portugal,axis,8,id_objective_name_brief_Save_Italia_exclamation_,Score,Keep 拯救意大利！ Alive,拯救意大利！,额外·完成,True,1,model,0,,0,20/20,55,294,255,132,39,162
+150,ardennes/portugal,axis,8,id_objective_name_brief_Save_Italia_exclamation_,Score,Keep 拯救意大利！ Alive,拯救意大利！,额外·失败,True,1,model,0,,0,0/20,43,306,255,132,51,174
+150,ardennes/sonnenwende,axis,8,id_objective_name_brief_Destroy_12_dot__GTC,Score,Destroy 消灭近卫第12坦克军,消灭近卫第12坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,270,201,41,110
+150,ardennes/sonnenwende,axis,8,id_objective_name_brief_Destroy_12_dot__GTC,Score,Destroy 消灭近卫第12坦克军,消灭近卫第12坦克军,额外·完成,True,1,model,0,,0,20/20,55,294,270,201,24,93
+150,ardennes/sonnenwende,axis,8,id_objective_name_brief_Destroy_12_dot__GTC,Score,Destroy 消灭近卫第12坦克军,消灭近卫第12坦克军,额外·失败,True,1,model,0,,0,0/20,43,306,270,201,36,105
+150,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,205,157,106,154
+150,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·完成,True,1,model,0,,0,20/20,55,294,205,157,89,137
+150,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·失败,True,1,model,0,,0,0/20,43,306,205,157,101,149
+150,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,205,157,106,154
+150,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·完成,True,1,model,0,,0,20/20,55,294,205,157,89,137
+150,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·失败,True,1,model,0,,0,0/20,43,306,205,157,101,149
+150,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,205,157,106,154
+150,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·完成,True,1,model,0,,0,20/20,55,294,205,157,89,137
+150,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·失败,True,1,model,0,,0,0/20,43,306,205,157,101,149
+150,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,205,157,106,154
+150,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·完成,True,1,model,0,,0,20/20,55,294,205,157,89,137
+150,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·失败,True,1,model,0,,0,0/20,43,306,205,157,101,149
+150,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,205,157,106,154
+150,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·完成,True,1,model,0,,0,20/20,55,294,205,157,89,137
+150,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·失败,True,1,model,0,,0,0/20,43,306,205,157,101,149
+150,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,205,157,106,154
+150,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·完成,True,1,model,0,,0,20/20,55,294,205,157,89,137
+150,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·失败,True,1,model,0,,0,0/20,43,306,205,157,101,149
+150,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,236,201,75,110
+150,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·完成,True,1,model,0,,0,20/20,55,294,236,201,58,93
+150,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·失败,True,1,model,0,,0,0/20,43,306,236,201,70,105
+150,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,236,201,75,110
+150,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·完成,True,1,model,0,,0,20/20,55,294,236,201,58,93
+150,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·失败,True,1,model,0,,0,0/20,43,306,236,201,70,105
+150,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,236,201,75,110
+150,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·完成,True,1,model,0,,0,20/20,55,294,236,201,58,93
+150,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·失败,True,1,model,0,,0,0/20,43,306,236,201,70,105
+150,desert/amba_alagi,allies,6,id_objective_name_brief_Ft_dot__Toselli_Garrison,Score,Destroy 托赛里堡驻军,消灭托赛里堡驻军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,223,176,88,135
+150,desert/amba_alagi,allies,6,id_objective_name_brief_Ft_dot__Toselli_Garrison,Score,Destroy 托赛里堡驻军,消灭托赛里堡驻军,额外·完成,True,1,model,0,,0,20/20,55,294,223,176,71,118
+150,desert/amba_alagi,allies,6,id_objective_name_brief_Ft_dot__Toselli_Garrison,Score,Destroy 托赛里堡驻军,消灭托赛里堡驻军,额外·失败,True,1,model,0,,0,0/20,43,306,223,176,83,130
+150,desert/battleaxe,allies,7,id_objective_name_brief_6_dot__RTR,Score,Keep 第6皇家坦克团 Alive,确保第6皇家坦克团存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,268,232,43,79
+150,desert/battleaxe,allies,7,id_objective_name_brief_6_dot__RTR,Score,Keep 第6皇家坦克团 Alive,确保第6皇家坦克团存活,额外·完成,True,1,model,0,,0,20/20,55,294,268,232,26,62
+150,desert/battleaxe,allies,7,id_objective_name_brief_6_dot__RTR,Score,Keep 第6皇家坦克团 Alive,确保第6皇家坦克团存活,额外·失败,True,1,model,0,,0,0/20,43,306,268,232,38,74
+150,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,179,132,132,179
+150,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·完成,True,1,model,0,,0,20/20,55,294,179,132,115,162
+150,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·失败,True,1,model,0,,0,0/20,43,306,179,132,127,174
+150,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,179,132,132,179
+150,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·完成,True,1,model,0,,0,20/20,55,294,179,132,115,162
+150,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·失败,True,1,model,0,,0,0/20,43,306,179,132,127,174
+150,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,179,132,132,179
+150,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·完成,True,1,model,0,,0,20/20,55,294,179,132,115,162
+150,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·失败,True,1,model,0,,0,0/20,43,306,179,132,127,174
+150,kursk/izyum_mius,soviet,6,id_objective_name_brief_Defeat_SS__Totenkopf_,Score,Destroy 击败党卫军第3“骷髅”师,击败党卫军第3“骷髅”师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,268,254,43,57
+150,kursk/izyum_mius,soviet,6,id_objective_name_brief_Defeat_SS__Totenkopf_,Score,Destroy 击败党卫军第3“骷髅”师,击败党卫军第3“骷髅”师,额外·完成,True,1,model,0,,0,20/20,55,294,268,254,26,40
+150,kursk/izyum_mius,soviet,6,id_objective_name_brief_Defeat_SS__Totenkopf_,Score,Destroy 击败党卫军第3“骷髅”师,击败党卫军第3“骷髅”师,额外·失败,True,1,model,0,,0,0/20,43,306,268,254,38,52
+150,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,249,157,62,154
+150,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·完成,True,1,model,0,,0,20/20,55,294,249,157,45,137
+150,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·失败,True,1,model,0,,0,0/20,43,306,249,157,57,149
+150,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,262,170,49,141
+150,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·完成,True,1,model,0,,0,20/20,55,294,262,170,32,124
+150,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·失败,True,1,model,0,,0,0/20,43,306,262,170,44,136
+150,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,249,157,62,154
+150,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·完成,True,1,model,0,,0,20/20,55,294,249,157,45,137
+150,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·失败,True,1,model,0,,0,0/20,43,306,249,157,57,149
+150,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,262,170,49,141
+150,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·完成,True,1,model,0,,0,20/20,55,294,262,170,32,124
+150,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·失败,True,1,model,0,,0,0/20,43,306,262,170,44,136
+150,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,249,157,62,154
+150,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·完成,True,1,model,0,,0,20/20,55,294,249,157,45,137
+150,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·失败,True,1,model,0,,0,0/20,43,306,249,157,57,149
+150,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,262,170,49,141
+150,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·完成,True,1,model,0,,0,20/20,55,294,262,170,32,124
+150,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·失败,True,1,model,0,,0,0/20,43,306,262,170,44,136
+150,zitadelle/orel_bryansk,axis,5,id_objective_name_brief_Rout_1st_TC,Score,Destroy 击溃第1坦克军,击溃第1坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,236,144,75,167
+150,zitadelle/orel_bryansk,axis,5,id_objective_name_brief_Rout_1st_TC,Score,Destroy 击溃第1坦克军,击溃第1坦克军,额外·完成,True,1,model,0,,0,20/20,55,294,236,144,58,150
+150,zitadelle/orel_bryansk,axis,5,id_objective_name_brief_Rout_1st_TC,Score,Destroy 击溃第1坦克军,击溃第1坦克军,额外·失败,True,1,model,0,,0,0/20,43,306,236,144,70,162
+150,zitadelle/orel_bryansk,axis,6,id_objective_name_brief_Rout_2nd_MC,Score,Destroy 击溃第2机械化军,击溃第2机械化军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,258,166,53,145
+150,zitadelle/orel_bryansk,axis,6,id_objective_name_brief_Rout_2nd_MC,Score,Destroy 击溃第2机械化军,击溃第2机械化军,额外·完成,True,1,model,0,,0,20/20,55,294,258,166,36,128
+150,zitadelle/orel_bryansk,axis,6,id_objective_name_brief_Rout_2nd_MC,Score,Destroy 击溃第2机械化军,击溃第2机械化军,额外·失败,True,1,model,0,,0,0/20,43,306,258,166,48,140
+150,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,262,170,49,141
+150,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·完成,True,1,model,0,,0,20/20,55,294,262,170,32,124
+150,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·失败,True,1,model,0,,0,0/20,43,306,262,170,44,136
+150,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,262,170,49,141
+150,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·完成,True,1,model,0,,0,20/20,55,294,262,170,32,124
+150,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·失败,True,1,model,0,,0,0/20,43,306,262,170,44,136
+150,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,262,170,49,141
+150,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·完成,True,1,model,0,,0,20/20,55,294,262,170,32,124
+150,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·失败,True,1,model,0,,0,0/20,43,306,262,170,44,136
+150,balaton/torda,axis,8,id_objective_name_brief_Crush_group_Niculescu,Score,Destroy 击溃尼库列斯库集群,击溃尼库列斯库集群,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,269,198,42,113
+150,balaton/torda,axis,8,id_objective_name_brief_Crush_group_Niculescu,Score,Destroy 击溃尼库列斯库集群,击溃尼库列斯库集群,额外·完成,True,1,model,0,,0,20/20,55,294,269,198,25,96
+150,balaton/torda,axis,8,id_objective_name_brief_Crush_group_Niculescu,Score,Destroy 击溃尼库列斯库集群,击溃尼库列斯库集群,额外·失败,True,1,model,0,,0,0/20,43,306,269,198,37,108
+150,berlin/tallinn_cesis,soviet,7,id_objective_name_brief_Clear_out_SS__Nordland_,Score,Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,38,311,282,233,29,78
+150,berlin/tallinn_cesis,soviet,7,id_objective_name_brief_Clear_out_SS__Nordland_,Score,Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,额外·完成,True,1,model,0,,0,20/20,55,294,282,233,12,61
+150,berlin/tallinn_cesis,soviet,7,id_objective_name_brief_Clear_out_SS__Nordland_,Score,Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,额外·失败,True,1,model,0,,0,0/20,43,306,282,233,24,73
+150,berlin/kurland_pocket,soviet,6,Rout Army Group North,Bonus,Rout Army Group North,击溃北方集团军群,未完成,False,1,replay,82,,0,,0,267,246,168,21,99
+150,berlin/kurland_pocket,soviet,6,Rout Army Group North,Score,Rout Army Group North,击溃北方集团军群,未完成,False,1,replay,0,,0,-/20,38,311,266,176,45,135
+150,berlin/kurland_pocket,soviet,6,Rout Army Group North,Bonus,Rout Army Group North,击溃北方集团军群,完成,True,1,model,82,,0,,0,267,246,168,21,99
+150,berlin/kurland_pocket,soviet,6,Rout Army Group North,Score,Rout Army Group North,击溃北方集团军群,完成,True,1,model,0,,0,20/20,55,294,266,176,28,118
+150,berlin/kurland_pocket,soviet,6,Rout Army Group North,Bonus,Rout Army Group North,击溃北方集团军群,失败,True,1,model,82,,0,,0,267,246,168,21,99
+150,berlin/kurland_pocket,soviet,6,Rout Army Group North,Score,Rout Army Group North,击溃北方集团军群,失败,True,1,model,0,,0,0/20,43,306,266,176,40,130
+200,france/colmar_pocket,allies,4,id_objective_name_brief_106_dot__PzBde,Score,Destroy 第106装甲旅,消灭第106装甲旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,297,232,116,181
+200,france/colmar_pocket,allies,4,id_objective_name_brief_106_dot__PzBde,Score,Destroy 第106装甲旅,消灭第106装甲旅,额外·完成,True,1,model,0,,0,20/20,75,389,297,232,92,157
+200,france/colmar_pocket,allies,4,id_objective_name_brief_106_dot__PzBde,Score,Destroy 第106装甲旅,消灭第106装甲旅,额外·失败,True,1,model,0,,0,0/20,58,406,297,232,109,174
+200,france/dragoon,allies,8,id_objective_name_brief_11_dot__PzD,Score,Destroy 第11装甲师,消灭第11装甲师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,280,215,133,198
+200,france/dragoon,allies,8,id_objective_name_brief_11_dot__PzD,Score,Destroy 第11装甲师,消灭第11装甲师,额外·完成,True,1,model,0,,0,20/20,75,389,280,215,109,174
+200,france/dragoon,allies,8,id_objective_name_brief_11_dot__PzD,Score,Destroy 第11装甲师,消灭第11装甲师,额外·失败,True,1,model,0,,0,0/20,58,406,280,215,126,191
+200,tutorial_6/tutorial_6,allies,4,id_objective_name_brief_Destroy_Unit,Score,Destroy 摧毁单位,摧毁单位,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,245,120,168,293
+200,tutorial_6/tutorial_6,allies,4,id_objective_name_brief_Destroy_Unit,Score,Destroy 摧毁单位,摧毁单位,额外·完成,True,1,model,0,,0,20/20,75,389,245,120,144,269
+200,tutorial_6/tutorial_6,allies,4,id_objective_name_brief_Destroy_Unit,Score,Destroy 摧毁单位,摧毁单位,额外·失败,True,1,model,0,,0,0/20,58,406,245,120,161,286
+200,blitzkrieg/scandes,axis,4,id_objective_name_brief_148_dot__Bde,Score,Destroy 第148旅,消灭第148旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,237,172,176,241
+200,blitzkrieg/scandes,axis,4,id_objective_name_brief_148_dot__Bde,Score,Destroy 第148旅,消灭第148旅,额外·完成,True,1,model,0,,0,20/20,75,389,237,172,152,217
+200,blitzkrieg/scandes,axis,4,id_objective_name_brief_148_dot__Bde,Score,Destroy 第148旅,消灭第148旅,额外·失败,True,1,model,0,,0,0/20,58,406,237,172,169,234
+200,blitzkrieg/scandes,axis,5,id_objective_name_brief_15_dot__Bde,Score,Destroy 第15旅,消灭第15旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,220,155,193,258
+200,blitzkrieg/scandes,axis,5,id_objective_name_brief_15_dot__Bde,Score,Destroy 第15旅,消灭第15旅,额外·完成,True,1,model,0,,0,20/20,75,389,220,155,169,234
+200,blitzkrieg/scandes,axis,5,id_objective_name_brief_15_dot__Bde,Score,Destroy 第15旅,消灭第15旅,额外·失败,True,1,model,0,,0,0/20,58,406,220,155,186,251
+200,blitzkrieg/scandes,axis,6,id_objective_name_brief_146_dot__Bde,Score,Destroy 第146旅,消灭第146旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,237,172,176,241
+200,blitzkrieg/scandes,axis,6,id_objective_name_brief_146_dot__Bde,Score,Destroy 第146旅,消灭第146旅,额外·完成,True,1,model,0,,0,20/20,75,389,237,172,152,217
+200,blitzkrieg/scandes,axis,6,id_objective_name_brief_146_dot__Bde,Score,Destroy 第146旅,消灭第146旅,额外·失败,True,1,model,0,,0,0/20,58,406,237,172,169,234
+200,blitzkrieg/scandes,axis,7,id_objective_name_brief_147_dot__Bde,Score,Destroy 第147旅,消灭第147旅,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,237,172,176,241
+200,blitzkrieg/scandes,axis,7,id_objective_name_brief_147_dot__Bde,Score,Destroy 第147旅,消灭第147旅,额外·完成,True,1,model,0,,0,20/20,75,389,237,172,152,217
+200,blitzkrieg/scandes,axis,7,id_objective_name_brief_147_dot__Bde,Score,Destroy 第147旅,消灭第147旅,额外·失败,True,1,model,0,,0,0/20,58,406,237,172,169,234
+200,ardennes/portugal,axis,7,id_objective_name_brief_Eliminate_Churchill,Score,Destroy 消灭丘吉尔,消灭丘吉尔,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,277,152,136,261
+200,ardennes/portugal,axis,7,id_objective_name_brief_Eliminate_Churchill,Score,Destroy 消灭丘吉尔,消灭丘吉尔,额外·完成,True,1,model,0,,0,20/20,75,389,277,152,112,237
+200,ardennes/portugal,axis,7,id_objective_name_brief_Eliminate_Churchill,Score,Destroy 消灭丘吉尔,消灭丘吉尔,额外·失败,True,1,model,0,,0,0/20,58,406,277,152,129,254
+200,ardennes/portugal,axis,8,id_objective_name_brief_Save_Italia_exclamation_,Score,Keep 拯救意大利！ Alive,拯救意大利！,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,348,180,65,233
+200,ardennes/portugal,axis,8,id_objective_name_brief_Save_Italia_exclamation_,Score,Keep 拯救意大利！ Alive,拯救意大利！,额外·完成,True,1,model,0,,0,20/20,75,389,348,180,41,209
+200,ardennes/portugal,axis,8,id_objective_name_brief_Save_Italia_exclamation_,Score,Keep 拯救意大利！ Alive,拯救意大利！,额外·失败,True,1,model,0,,0,0/20,58,406,348,180,58,226
+200,ardennes/sonnenwende,axis,8,id_objective_name_brief_Destroy_12_dot__GTC,Score,Destroy 消灭近卫第12坦克军,消灭近卫第12坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,368,275,45,138
+200,ardennes/sonnenwende,axis,8,id_objective_name_brief_Destroy_12_dot__GTC,Score,Destroy 消灭近卫第12坦克军,消灭近卫第12坦克军,额外·完成,True,1,model,0,,0,20/20,75,389,368,275,21,114
+200,ardennes/sonnenwende,axis,8,id_objective_name_brief_Destroy_12_dot__GTC,Score,Destroy 消灭近卫第12坦克军,消灭近卫第12坦克军,额外·失败,True,1,model,0,,0,0/20,58,406,368,275,38,131
+200,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,280,215,133,198
+200,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·完成,True,1,model,0,,0,20/20,75,389,280,215,109,174
+200,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·失败,True,1,model,0,,0,0/20,58,406,280,215,126,191
+200,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,280,215,133,198
+200,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·完成,True,1,model,0,,0,20/20,75,389,280,215,109,174
+200,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·失败,True,1,model,0,,0,0/20,58,406,280,215,126,191
+200,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,280,215,133,198
+200,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·完成,True,1,model,0,,0,20/20,75,389,280,215,109,174
+200,stalingrad/3rd_kharkov,axis,8,id_objective_name_brief_25_dot__Tank_Corps,Score,Destroy 第25坦克军,消灭第25坦克军,额外·失败,True,1,model,0,,0,0/20,58,406,280,215,126,191
+200,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,280,215,133,198
+200,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·完成,True,1,model,0,,0,20/20,75,389,280,215,109,174
+200,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·失败,True,1,model,0,,0,0/20,58,406,280,215,126,191
+200,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,280,215,133,198
+200,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·完成,True,1,model,0,,0,20/20,75,389,280,215,109,174
+200,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·失败,True,1,model,0,,0,0/20,58,406,280,215,126,191
+200,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,280,215,133,198
+200,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·完成,True,1,model,0,,0,20/20,75,389,280,215,109,174
+200,stalingrad/crimea_1942,axis,4,id_objective_name_brief_47th_Army,Score,Destroy 第47集团军,消灭第47集团军,额外·失败,True,1,model,0,,0,0/20,58,406,280,215,126,191
+200,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,323,275,90,138
+200,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·完成,True,1,model,0,,0,20/20,75,389,323,275,66,114
+200,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·失败,True,1,model,0,,0,0/20,58,406,323,275,83,131
+200,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,323,275,90,138
+200,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·完成,True,1,model,0,,0,20/20,75,389,323,275,66,114
+200,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·失败,True,1,model,0,,0,0/20,58,406,323,275,83,131
+200,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,323,275,90,138
+200,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·完成,True,1,model,0,,0,20/20,75,389,323,275,66,114
+200,stalingrad/gewitterwolke,axis,6,id_objective_name_brief_14th_Panzer,Score,Keep 第14装甲师 Alive,确保第14装甲师存活,额外·失败,True,1,model,0,,0,0/20,58,406,323,275,83,131
+200,desert/amba_alagi,allies,6,id_objective_name_brief_Ft_dot__Toselli_Garrison,Score,Destroy 托赛里堡驻军,消灭托赛里堡驻军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,305,240,108,173
+200,desert/amba_alagi,allies,6,id_objective_name_brief_Ft_dot__Toselli_Garrison,Score,Destroy 托赛里堡驻军,消灭托赛里堡驻军,额外·完成,True,1,model,0,,0,20/20,75,389,305,240,84,149
+200,desert/amba_alagi,allies,6,id_objective_name_brief_Ft_dot__Toselli_Garrison,Score,Destroy 托赛里堡驻军,消灭托赛里堡驻军,额外·失败,True,1,model,0,,0,0/20,58,406,305,240,101,166
+200,desert/battleaxe,allies,7,id_objective_name_brief_6_dot__RTR,Score,Keep 第6皇家坦克团 Alive,确保第6皇家坦克团存活,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,365,317,48,96
+200,desert/battleaxe,allies,7,id_objective_name_brief_6_dot__RTR,Score,Keep 第6皇家坦克团 Alive,确保第6皇家坦克团存活,额外·完成,True,1,model,0,,0,20/20,75,389,365,317,24,72
+200,desert/battleaxe,allies,7,id_objective_name_brief_6_dot__RTR,Score,Keep 第6皇家坦克团 Alive,确保第6皇家坦克团存活,额外·失败,True,1,model,0,,0,0/20,58,406,365,317,41,89
+200,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,245,180,168,233
+200,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·完成,True,1,model,0,,0,20/20,75,389,245,180,144,209
+200,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·失败,True,1,model,0,,0,0/20,58,406,245,180,161,226
+200,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,245,180,168,233
+200,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·完成,True,1,model,0,,0,20/20,75,389,245,180,144,209
+200,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·失败,True,1,model,0,,0,0/20,58,406,245,180,161,226
+200,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,245,180,168,233
+200,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·完成,True,1,model,0,,0,20/20,75,389,245,180,144,209
+200,desert/epirus_offensive,allies,8,id_objective_name_brief_Julia_Division,Score,Destroy 朱莉亚师,消灭朱莉亚师,额外·失败,True,1,model,0,,0,0/20,58,406,245,180,161,226
+200,kursk/izyum_mius,soviet,6,id_objective_name_brief_Defeat_SS__Totenkopf_,Score,Destroy 击败党卫军第3“骷髅”师,击败党卫军第3“骷髅”师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,364,347,49,66
+200,kursk/izyum_mius,soviet,6,id_objective_name_brief_Defeat_SS__Totenkopf_,Score,Destroy 击败党卫军第3“骷髅”师,击败党卫军第3“骷髅”师,额外·完成,True,1,model,0,,0,20/20,75,389,364,347,25,42
+200,kursk/izyum_mius,soviet,6,id_objective_name_brief_Defeat_SS__Totenkopf_,Score,Destroy 击败党卫军第3“骷髅”师,击败党卫军第3“骷髅”师,额外·失败,True,1,model,0,,0,0/20,58,406,364,347,42,59
+200,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,340,215,73,198
+200,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·完成,True,1,model,0,,0,20/20,75,389,340,215,49,174
+200,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·失败,True,1,model,0,,0,0/20,58,406,340,215,66,191
+200,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,357,232,56,181
+200,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·完成,True,1,model,0,,0,20/20,75,389,357,232,32,157
+200,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·失败,True,1,model,0,,0,0/20,58,406,357,232,49,174
+200,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,340,215,73,198
+200,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·完成,True,1,model,0,,0,20/20,75,389,340,215,49,174
+200,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·失败,True,1,model,0,,0,0/20,58,406,340,215,66,191
+200,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,357,232,56,181
+200,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·完成,True,1,model,0,,0,20/20,75,389,357,232,32,157
+200,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·失败,True,1,model,0,,0,0/20,58,406,357,232,49,174
+200,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,340,215,73,198
+200,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·完成,True,1,model,0,,0,20/20,75,389,340,215,49,174
+200,kursk/taman,soviet,4,id_objective_name_brief_Wipe_Out_98_dot__ID,Score,Destroy 消灭第98步兵师,消灭第98步兵师,额外·失败,True,1,model,0,,0,0/20,58,406,340,215,66,191
+200,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,357,232,56,181
+200,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·完成,True,1,model,0,,0,20/20,75,389,357,232,32,157
+200,kursk/taman,soviet,5,id_objective_name_brief_Wipe_Out_370_dot__ID,Score,Destroy 消灭第370步兵师,消灭第370步兵师,额外·失败,True,1,model,0,,0,0/20,58,406,357,232,49,174
+200,zitadelle/orel_bryansk,axis,5,id_objective_name_brief_Rout_1st_TC,Score,Destroy 击溃第1坦克军,击溃第1坦克军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,322,197,91,216
+200,zitadelle/orel_bryansk,axis,5,id_objective_name_brief_Rout_1st_TC,Score,Destroy 击溃第1坦克军,击溃第1坦克军,额外·完成,True,1,model,0,,0,20/20,75,389,322,197,67,192
+200,zitadelle/orel_bryansk,axis,5,id_objective_name_brief_Rout_1st_TC,Score,Destroy 击溃第1坦克军,击溃第1坦克军,额外·失败,True,1,model,0,,0,0/20,58,406,322,197,84,209
+200,zitadelle/orel_bryansk,axis,6,id_objective_name_brief_Rout_2nd_MC,Score,Destroy 击溃第2机械化军,击溃第2机械化军,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,352,227,61,186
+200,zitadelle/orel_bryansk,axis,6,id_objective_name_brief_Rout_2nd_MC,Score,Destroy 击溃第2机械化军,击溃第2机械化军,额外·完成,True,1,model,0,,0,20/20,75,389,352,227,37,162
+200,zitadelle/orel_bryansk,axis,6,id_objective_name_brief_Rout_2nd_MC,Score,Destroy 击溃第2机械化军,击溃第2机械化军,额外·失败,True,1,model,0,,0,0/20,58,406,352,227,54,179
+200,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,357,232,56,181
+200,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·完成,True,1,model,0,,0,20/20,75,389,357,232,32,157
+200,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·失败,True,1,model,0,,0,0/20,58,406,357,232,49,174
+200,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,357,232,56,181
+200,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·完成,True,1,model,0,,0,20/20,75,389,357,232,32,157
+200,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·失败,True,1,model,0,,0,0/20,58,406,357,232,49,174
+200,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,357,232,56,181
+200,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·完成,True,1,model,0,,0,20/20,75,389,357,232,32,157
+200,zitadelle/zitadelle_south,axis,6,id_objective_name_brief_Destroy_375_dot__RD,Score,Destroy 消灭第375步兵师,消灭第375步兵师,额外·失败,True,1,model,0,,0,0/20,58,406,357,232,49,174
+200,balaton/torda,axis,8,id_objective_name_brief_Crush_group_Niculescu,Score,Destroy 击溃尼库列斯库集群,击溃尼库列斯库集群,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,368,270,45,143
+200,balaton/torda,axis,8,id_objective_name_brief_Crush_group_Niculescu,Score,Destroy 击溃尼库列斯库集群,击溃尼库列斯库集群,额外·完成,True,1,model,0,,0,20/20,75,389,368,270,21,119
+200,balaton/torda,axis,8,id_objective_name_brief_Crush_group_Niculescu,Score,Destroy 击溃尼库列斯库集群,击溃尼库列斯库集群,额外·失败,True,1,model,0,,0,0/20,58,406,368,270,38,136
+200,berlin/tallinn_cesis,soviet,7,id_objective_name_brief_Clear_out_SS__Nordland_,Score,Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,额外·未完成·无期限栏,False,1,replay,0,,0,-/20,51,413,383,318,30,95
+200,berlin/tallinn_cesis,soviet,7,id_objective_name_brief_Clear_out_SS__Nordland_,Score,Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,额外·完成,True,1,model,0,,0,20/20,75,389,383,318,6,71
+200,berlin/tallinn_cesis,soviet,7,id_objective_name_brief_Clear_out_SS__Nordland_,Score,Destroy 肃清党卫军第11“北欧”志愿装甲掷弹兵师,肃清党卫军第11“北欧”志愿装甲掷弹兵师,额外·失败,True,1,model,0,,0,0/20,58,406,383,318,23,88
+200,berlin/kurland_pocket,soviet,6,Rout Army Group North,Bonus,Rout Army Group North,击溃北方集团军群,未完成,False,1,replay,110,,0,,0,354,328,224,26,130
+200,berlin/kurland_pocket,soviet,6,Rout Army Group North,Score,Rout Army Group North,击溃北方集团军群,未完成,False,1,replay,0,,0,-/20,51,413,363,240,50,173
+200,berlin/kurland_pocket,soviet,6,Rout Army Group North,Bonus,Rout Army Group North,击溃北方集团军群,完成,True,1,model,110,,0,,0,354,328,224,26,130
+200,berlin/kurland_pocket,soviet,6,Rout Army Group North,Score,Rout Army Group North,击溃北方集团军群,完成,True,1,model,0,,0,20/20,75,389,363,240,26,149
+200,berlin/kurland_pocket,soviet,6,Rout Army Group North,Bonus,Rout Army Group North,击溃北方集团军群,失败,True,1,model,110,,0,,0,354,328,224,26,130
+200,berlin/kurland_pocket,soviet,6,Rout Army Group North,Score,Rout Army Group North,击溃北方集团军群,失败,True,1,model,0,,0,0/20,58,406,363,240,43,166

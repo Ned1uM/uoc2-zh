@@ -1,0 +1,536 @@
+{
+  "build": "25892462",
+  "controls_per_style": [
+    "肃清党卫军第11“北欧”志愿装甲掷弹兵师",
+    "击溃北方集团军群",
+    " Rout Army Group North",
+    "Rout Army Group North ",
+    "Rout Army Group NorthX",
+    "XRout Army Group North",
+    "Rout Army Group Nort",
+    "rout army group north"
+  ],
+  "corpus": {
+    "bonus_hq_common": [
+      "华沙",
+      "莫德林"
+    ],
+    "bonus_names": 855,
+    "bonus_rows": 9203,
+    "hq_rows": 2028,
+    "hq_titles": 288,
+    "placeholder": "VII US",
+    "target_difficulties": [
+      "classic",
+      "easy",
+      "normal"
+    ],
+    "target_phases": [
+      "captured",
+      "failed",
+      "near_limit",
+      "opening"
+    ],
+    "target_rows": 6,
+    "target_source": "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml#5"
+  },
+  "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+  "installed": false,
+  "live_game_tested": false,
+  "original_patch_sha256": "0087fb19d49d72aed2762f8ca792f894f7c42af2be42886ae8eb25ba9eebed55",
+  "per_face": {
+    "changed": 6,
+    "extra_padded": 48,
+    "name_states": 5130
+  },
+  "proofread": "v1.5.3",
+  "rule": {
+    "Rout Army Group North": "击溃北方集团军群"
+  },
+  "sources": {
+    "d3-alpha3": {
+      "archive_sha256": "eadb969eec15dbc59365dc36dcaa8a3d5948856c0db3a03c26d3da24639b829e",
+      "bonus": {
+        "100": {
+          "after_sha256": "5e71ddd0226b8f31c94aae0dbe64597df9b41a4730f8f24f7347abb76567cd00",
+          "before_sha256": "9376cc677e42d0e31f8ed9771ce295666d0a52ad38f26acdbb936e3f71d0b5c3",
+          "changed": 2,
+          "extra_padded": 16,
+          "limit_px": 177,
+          "name_states": 1710,
+          "padded_names": [
+            "炼油厂",
+            "索克纳",
+            "索利齐",
+            "索契",
+            "索尔塔瓦拉",
+            "索尔诺克",
+            "索日河桥头堡",
+            "索鲁姆"
+          ],
+          "px": 14,
+          "target": {
+            "normal": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 21,
+                "ink_bounds": [
+                  0,
+                  4,
+                  164,
+                  18
+                ],
+                "pixels_sha256": "6339d9de6dce4e7da3ebdc754d76d12da9b55b5e8f2a4e5f1a1b6324b3491f4e",
+                "width": 164
+              },
+              "replaced": {
+                "height": 21,
+                "ink_bounds": [
+                  0,
+                  4,
+                  112,
+                  20
+                ],
+                "pixels_sha256": "cb0c772d62f995dcfd25cd995a116cd431c89331d218b0de49c14a8c19ed8743",
+                "width": 112
+              },
+              "spare_px": 65
+            },
+            "strike": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 21,
+                "ink_bounds": [
+                  0,
+                  4,
+                  164,
+                  18
+                ],
+                "pixels_sha256": "6b0cc731dbd4248dd0942594be0e1efda68480816126783b7d4198bda6153b75",
+                "width": 164
+              },
+              "replaced": {
+                "height": 21,
+                "ink_bounds": [
+                  0,
+                  4,
+                  112,
+                  20
+                ],
+                "pixels_sha256": "2bbc457965034ff1a6fca20b494589f588b36fb7d4d21564d129d6cfc7d65162",
+                "width": 112
+              },
+              "spare_px": 65
+            }
+          }
+        },
+        "150": {
+          "after_sha256": "83ecbc8cc2579ce0c1fae1d86258b55997f25788d76b0518f65d2788258012cc",
+          "before_sha256": "19b76cc25015edfeb4de3c356f9954d2f4844507efe752f20f549fd9e081a69b",
+          "changed": 2,
+          "extra_padded": 16,
+          "limit_px": 267,
+          "name_states": 1710,
+          "padded_names": [
+            "炼油厂",
+            "索克纳",
+            "索利齐",
+            "索契",
+            "索尔塔瓦拉",
+            "索尔诺克",
+            "索日河桥头堡",
+            "索鲁姆"
+          ],
+          "px": 21,
+          "target": {
+            "normal": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 31,
+                "ink_bounds": [
+                  0,
+                  6,
+                  245,
+                  26
+                ],
+                "pixels_sha256": "ab0060ebf31ecb43395cd2166c1942b7e35eeabc817561feaaf5bf94a35d74c1",
+                "width": 246
+              },
+              "replaced": {
+                "height": 31,
+                "ink_bounds": [
+                  0,
+                  7,
+                  168,
+                  28
+                ],
+                "pixels_sha256": "ff224f9c2909fa67871c9e42648031f28e215babcc623034824b37b009bc57df",
+                "width": 168
+              },
+              "spare_px": 99
+            },
+            "strike": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 31,
+                "ink_bounds": [
+                  0,
+                  6,
+                  246,
+                  26
+                ],
+                "pixels_sha256": "6787dad2e2d39175cd398bd684040857d5a8f55963d0afe3591b78c224b517e4",
+                "width": 246
+              },
+              "replaced": {
+                "height": 31,
+                "ink_bounds": [
+                  0,
+                  7,
+                  168,
+                  28
+                ],
+                "pixels_sha256": "cf7c18ae03242134092c56f2408c5a9708bb3da29f7dd4ffad2b986360d3b3ee",
+                "width": 168
+              },
+              "spare_px": 99
+            }
+          }
+        },
+        "200": {
+          "after_sha256": "70a63b9e52e448a661700781f6ed8662d45bb5f3414e09b73da3e1b5be541a4e",
+          "before_sha256": "839a9983f553064b81c7ffa14d8861738e8abf50d0b86c6fe071b14d9c9c4788",
+          "changed": 2,
+          "extra_padded": 16,
+          "limit_px": 354,
+          "name_states": 1710,
+          "padded_names": [
+            "炼油厂",
+            "索克纳",
+            "索利齐",
+            "索契",
+            "索尔塔瓦拉",
+            "索尔诺克",
+            "索日河桥头堡",
+            "索鲁姆"
+          ],
+          "px": 28,
+          "target": {
+            "normal": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 41,
+                "ink_bounds": [
+                  1,
+                  8,
+                  328,
+                  34
+                ],
+                "pixels_sha256": "586828899e268213d45a5f7ee6f4be2673a156f4e59df6a81fc8c9a8218c707c",
+                "width": 328
+              },
+              "replaced": {
+                "height": 41,
+                "ink_bounds": [
+                  0,
+                  8,
+                  224,
+                  36
+                ],
+                "pixels_sha256": "12ee21b7d00b27e192c948f05a509c519edd64160d258f6a8c06ff9c2414c2c0",
+                "width": 224
+              },
+              "spare_px": 130
+            },
+            "strike": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 41,
+                "ink_bounds": [
+                  0,
+                  8,
+                  328,
+                  34
+                ],
+                "pixels_sha256": "1f18fc29e3b7509ce2c90d19bdd169a23918aad78bb6b4b319799c96ec05c82d",
+                "width": 328
+              },
+              "replaced": {
+                "height": 41,
+                "ink_bounds": [
+                  0,
+                  8,
+                  224,
+                  36
+                ],
+                "pixels_sha256": "89cae134d9e4bd3795788f913db6e0c4e9068ce77c67d3bb8cd8919c2496e7a6",
+                "width": 224
+              },
+              "spare_px": 130
+            }
+          }
+        }
+      },
+      "derived_sha256": "f8b920088a515761dd3352bce480922c568a5ee98b774d0ce06094e3a3623645",
+      "hq": {
+        "100": {
+          "all_samples_sha256": "aaaf8428d5cc9ad8821066c60f9d7856da238b4cfea6e7771d7c674711d9a64b",
+          "changed": 0,
+          "extra_unpadded": [
+            "爱琴海司令部"
+          ],
+          "normal_and_placeholder_sha256": "cbeebafa7cea9fc64b9c42812700b83aa8ca5395a6cb117d6e00a6f831f9566b",
+          "px": 20,
+          "title_states": 289
+        },
+        "150": {
+          "all_samples_sha256": "a61c33dc8493c97e6a4d15d5b1930be8803bc183f9e2bb87eb16606bf9270ebf",
+          "changed": 0,
+          "extra_unpadded": [
+            "爱琴海司令部"
+          ],
+          "normal_and_placeholder_sha256": "d58eae1159021cda5153673cd7633276c1428341efede2d1e56979eddbe90e99",
+          "px": 30,
+          "title_states": 289
+        },
+        "200": {
+          "all_samples_sha256": "96959d1ebef6e9075a3b108b0aedbb7a406c193fb3b68b58d5fcb9c7c0fdff08",
+          "changed": 0,
+          "extra_unpadded": [
+            "爱琴海司令部"
+          ],
+          "normal_and_placeholder_sha256": "dd938a3fff203d5ab1ee515ce5f1ec194636172b10d83ceded5eaa8be3ec46be",
+          "px": 40,
+          "title_states": 289
+        }
+      },
+      "original_sha256": "8d709ad0ca7b92f8e16aa7af5e879a3159461d999247f945f5a12dd7bc2b6afd"
+    },
+    "enhanced-v1.1.0": {
+      "archive_sha256": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
+      "bonus": {
+        "100": {
+          "after_sha256": "5e71ddd0226b8f31c94aae0dbe64597df9b41a4730f8f24f7347abb76567cd00",
+          "before_sha256": "9376cc677e42d0e31f8ed9771ce295666d0a52ad38f26acdbb936e3f71d0b5c3",
+          "changed": 2,
+          "extra_padded": 16,
+          "limit_px": 177,
+          "name_states": 1710,
+          "padded_names": [
+            "炼油厂",
+            "索克纳",
+            "索利齐",
+            "索契",
+            "索尔塔瓦拉",
+            "索尔诺克",
+            "索日河桥头堡",
+            "索鲁姆"
+          ],
+          "px": 14,
+          "target": {
+            "normal": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 21,
+                "ink_bounds": [
+                  0,
+                  4,
+                  164,
+                  18
+                ],
+                "pixels_sha256": "6339d9de6dce4e7da3ebdc754d76d12da9b55b5e8f2a4e5f1a1b6324b3491f4e",
+                "width": 164
+              },
+              "replaced": {
+                "height": 21,
+                "ink_bounds": [
+                  0,
+                  4,
+                  112,
+                  20
+                ],
+                "pixels_sha256": "cb0c772d62f995dcfd25cd995a116cd431c89331d218b0de49c14a8c19ed8743",
+                "width": 112
+              },
+              "spare_px": 65
+            },
+            "strike": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 21,
+                "ink_bounds": [
+                  0,
+                  4,
+                  164,
+                  18
+                ],
+                "pixels_sha256": "6b0cc731dbd4248dd0942594be0e1efda68480816126783b7d4198bda6153b75",
+                "width": 164
+              },
+              "replaced": {
+                "height": 21,
+                "ink_bounds": [
+                  0,
+                  4,
+                  112,
+                  20
+                ],
+                "pixels_sha256": "2bbc457965034ff1a6fca20b494589f588b36fb7d4d21564d129d6cfc7d65162",
+                "width": 112
+              },
+              "spare_px": 65
+            }
+          }
+        },
+        "150": {
+          "after_sha256": "83ecbc8cc2579ce0c1fae1d86258b55997f25788d76b0518f65d2788258012cc",
+          "before_sha256": "19b76cc25015edfeb4de3c356f9954d2f4844507efe752f20f549fd9e081a69b",
+          "changed": 2,
+          "extra_padded": 16,
+          "limit_px": 267,
+          "name_states": 1710,
+          "padded_names": [
+            "炼油厂",
+            "索克纳",
+            "索利齐",
+            "索契",
+            "索尔塔瓦拉",
+            "索尔诺克",
+            "索日河桥头堡",
+            "索鲁姆"
+          ],
+          "px": 21,
+          "target": {
+            "normal": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 31,
+                "ink_bounds": [
+                  0,
+                  6,
+                  245,
+                  26
+                ],
+                "pixels_sha256": "ab0060ebf31ecb43395cd2166c1942b7e35eeabc817561feaaf5bf94a35d74c1",
+                "width": 246
+              },
+              "replaced": {
+                "height": 31,
+                "ink_bounds": [
+                  0,
+                  7,
+                  168,
+                  28
+                ],
+                "pixels_sha256": "ff224f9c2909fa67871c9e42648031f28e215babcc623034824b37b009bc57df",
+                "width": 168
+              },
+              "spare_px": 99
+            },
+            "strike": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 31,
+                "ink_bounds": [
+                  0,
+                  6,
+                  246,
+                  26
+                ],
+                "pixels_sha256": "6787dad2e2d39175cd398bd684040857d5a8f55963d0afe3591b78c224b517e4",
+                "width": 246
+              },
+              "replaced": {
+                "height": 31,
+                "ink_bounds": [
+                  0,
+                  7,
+                  168,
+                  28
+                ],
+                "pixels_sha256": "cf7c18ae03242134092c56f2408c5a9708bb3da29f7dd4ffad2b986360d3b3ee",
+                "width": 168
+              },
+              "spare_px": 99
+            }
+          }
+        },
+        "200": {
+          "after_sha256": "70a63b9e52e448a661700781f6ed8662d45bb5f3414e09b73da3e1b5be541a4e",
+          "before_sha256": "839a9983f553064b81c7ffa14d8861738e8abf50d0b86c6fe071b14d9c9c4788",
+          "changed": 2,
+          "extra_padded": 16,
+          "limit_px": 354,
+          "name_states": 1710,
+          "padded_names": [
+            "炼油厂",
+            "索克纳",
+            "索利齐",
+            "索契",
+            "索尔塔瓦拉",
+            "索尔诺克",
+            "索日河桥头堡",
+            "索鲁姆"
+          ],
+          "px": 28,
+          "target": {
+            "normal": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 41,
+                "ink_bounds": [
+                  1,
+                  8,
+                  328,
+                  34
+                ],
+                "pixels_sha256": "586828899e268213d45a5f7ee6f4be2673a156f4e59df6a81fc8c9a8218c707c",
+                "width": 328
+              },
+              "replaced": {
+                "height": 41,
+                "ink_bounds": [
+                  0,
+                  8,
+                  224,
+                  36
+                ],
+                "pixels_sha256": "12ee21b7d00b27e192c948f05a509c519edd64160d258f6a8c06ff9c2414c2c0",
+                "width": 224
+              },
+              "spare_px": 130
+            },
+            "strike": {
+              "equals_direct_chinese": true,
+              "original": {
+                "height": 41,
+                "ink_bounds": [
+                  0,
+                  8,
+                  328,
+                  34
+                ],
+                "pixels_sha256": "1f18fc29e3b7509ce2c90d19bdd169a23918aad78bb6b4b319799c96ec05c82d",
+                "width": 328
+              },
+              "replaced": {
+                "height": 41,
+                "ink_bounds": [
+                  0,
+                  8,
+                  224,
+                  36
+                ],
+                "pixels_sha256": "89cae134d9e4bd3795788f913db6e0c4e9068ce77c67d3bb8cd8919c2496e7a6",
+                "width": 224
+              },
+              "spare_px": 130
+            }
+          }
+        }
+      },
+      "derived_sha256": "fbd41561212dc95219522e6b8c66901203cfbe63c380939d9bf4f0b9627fe68e",
+      "original_sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314"
+    }
+  }
+}

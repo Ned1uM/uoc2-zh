@@ -1,0 +1,125 @@
+{
+  "live_game_tested": false,
+  "scales": {
+    "100": {
+      "checks": 78402,
+      "controls": {
+        "sheet:objective#bonus_description_font": 10934,
+        "sheet:objective#bonus_font": 1,
+        "sheet:objective#bonus_name_font": 10772,
+        "sheet:objective#deadline": 2208,
+        "sheet:objective#objective_font": 19471,
+        "sheet:score#campaign_total": 3,
+        "sheet:score#objective_font": 30241,
+        "sheet:score#objective_font_turns": 4729,
+        "sheet:score#result": 16,
+        "sheet:score#total_font": 27
+      },
+      "layout": {
+        "award_max_px": 18,
+        "award_x": 28,
+        "bonus_rect": 48,
+        "icon_gap_min": 1,
+        "native_traces": 1316,
+        "rail": 55,
+        "row": 232
+      },
+      "literal_checks": 6,
+      "min_trial_gap": 22,
+      "other_score_names": 1298,
+      "overflow_by_profile": {
+        "stable": 0,
+        "trial": 0
+      },
+      "targeted_by_evidence": {
+        "model": 80,
+        "replay": 40
+      },
+      "targeted_by_face": {
+        "Bonus": 3,
+        "Score": 117
+      },
+      "unchanged_score_bitmaps": 2596
+    },
+    "150": {
+      "checks": 78402,
+      "controls": {
+        "sheet:objective#bonus_description_font": 10934,
+        "sheet:objective#bonus_font": 1,
+        "sheet:objective#bonus_name_font": 10772,
+        "sheet:objective#deadline": 2208,
+        "sheet:objective#objective_font": 19471,
+        "sheet:score#campaign_total": 3,
+        "sheet:score#objective_font": 30241,
+        "sheet:score#objective_font_turns": 4729,
+        "sheet:score#result": 16,
+        "sheet:score#total_font": 27
+      },
+      "layout": {
+        "award_max_px": 28,
+        "award_x": 42,
+        "bonus_rect": 72,
+        "icon_gap_min": 1,
+        "native_traces": 1316,
+        "rail": 82,
+        "row": 349
+      },
+      "literal_checks": 6,
+      "min_trial_gap": 40,
+      "other_score_names": 1298,
+      "overflow_by_profile": {
+        "stable": 0,
+        "trial": 0
+      },
+      "targeted_by_evidence": {
+        "model": 80,
+        "replay": 40
+      },
+      "targeted_by_face": {
+        "Bonus": 3,
+        "Score": 117
+      },
+      "unchanged_score_bitmaps": 2596
+    },
+    "200": {
+      "checks": 78402,
+      "controls": {
+        "sheet:objective#bonus_description_font": 10934,
+        "sheet:objective#bonus_font": 1,
+        "sheet:objective#bonus_name_font": 10772,
+        "sheet:objective#deadline": 2208,
+        "sheet:objective#objective_font": 19471,
+        "sheet:score#campaign_total": 3,
+        "sheet:score#objective_font": 30241,
+        "sheet:score#objective_font_turns": 4729,
+        "sheet:score#result": 16,
+        "sheet:score#total_font": 27
+      },
+      "layout": {
+        "award_max_px": 37,
+        "award_x": 56,
+        "bonus_rect": 96,
+        "icon_gap_min": 2,
+        "native_traces": 1316,
+        "rail": 110,
+        "row": 464
+      },
+      "literal_checks": 6,
+      "min_trial_gap": 42,
+      "other_score_names": 1298,
+      "overflow_by_profile": {
+        "stable": 0,
+        "trial": 0
+      },
+      "targeted_by_evidence": {
+        "model": 80,
+        "replay": 40
+      },
+      "targeted_by_face": {
+        "Bonus": 3,
+        "Score": 117
+      },
+      "unchanged_score_bitmaps": 2596
+    }
+  }
+}

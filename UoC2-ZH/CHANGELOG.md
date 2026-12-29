@@ -1,5 +1,10 @@
 # 修改记录
 
+## UI-09 固定英文离线原型 · 2026-12-29
+
+- [计分整句与库尔兰目标](reports/dynamic-font-feasibility/fixed-english/README.md)在增强 v1.1.0 的两份字体副本上验证。新增[原尺寸对照](reports/dynamic-font-feasibility/fixed-english/comparison.png)、入口表、共用字体与撤回证据。未制包、未安装、未实机。
+- 将真实场景小样、反例与按影响面复验写入[开发规范](../DEVELOPMENT.md#从真实场景验证改进)。现行配套和 D3 试装版不变。
+
 ## D3 Alpha 3 小范围试装 · 2026-12-27
 
 - [完整试装包](reports/dynamic-font-feasibility/d3/a3/README.md)配套精校 v1.5.3。D1、D2 和 D3 共用一个增强目录，沿用 Alpha 2 的字形和 CSS。实际 ZIP 为 97,607,082 字节，较增强 v1.1.0 增加 35,206 字节。

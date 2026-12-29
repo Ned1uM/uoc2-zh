@@ -13,6 +13,8 @@
 | v1.2.0 | 计划加入 D3。[Alpha 3 试装包](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md)通过三档离线验收。下一步须先获准安装，再按 [UI 150% 清单](UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md)实测并对照撤回。未制作候选版 |
 | v1.3.0 | 配合基础包的正文排版，完善所需界面资源 |
 
+[UI-09 固定英文离线原型](UoC2-ZH/reports/dynamic-font-feasibility/fixed-english/README.md)在正式 D2 资源的副本上验证，另查库尔兰目标。未指定发行版本，不改变 D3 试装内容或 v1.2.0 计划。下一步先决定是否做独立试装，再谈合入。按[场景验证流程](DEVELOPMENT.md#从真实场景验证改进)安排新实验。
+
 [当前下载与配套](README.md)由两包的版本标签定位。历史 Alpha 标签、制品、清单和测试记录原样归档。正文更新未影响增强项，可复核沿用已发增强版本。改部队名称须重新核验 D1。任务目标判定和编辑器布局延期，见[主线实机记录](https://github.com/Ned1uM/uoc2-zh/blob/v1.5.3/UoC2-ZH/reports/v1.5.3-game-test.md)。
 
 ## 方案 B 与推进顺序
@@ -42,7 +44,7 @@ Alpha 2 收紧了期限留白。Alpha 3 沿用这套时限字形，仅将目标�
 
 Alpha 4 扩大计分页可用宽度。塔林计分行的名称从 271 增至 282 像素，满分 20/20 前余 12 像素。普罗斯库罗夫页眉从超过内框 19 像素变为框内余 13 像素。地图图例也使用计分页的侧边距，已实测地形双栏和移动图例的边缘命中。[实机对照](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md) · [原尺寸对照](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/a4-comparison.png) · [离线证据与复测入口](UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md)
 
-追踪分数由 `score.yml` 的 `objective_font` 和 `objective_font_turns` 分别控制名称和期限，另查已完成状态及分值。UI-09 的 26 条记录由计分函数拼接 `Destroy` 或 `Keep … Alive`，纳入 [R1](#r1-深层汉化可行性研究)，保留共用短名。[目标、计分与地图调用依据](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
+追踪分数由 `score.yml` 的 `objective_font` 和 `objective_font_turns` 分别控制名称和期限，另查已完成状态及分值。UI-09 的 26 条记录由计分函数拼接 `Destroy` 或 `Keep … Alive`，保留共用短名。显示层原型仅限 24 种计分整串，程序模板仍归 [R1](#r1-深层汉化可行性研究) 规划。[目标、计分与地图调用依据](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)
 
 ## 界面适配与实测
 

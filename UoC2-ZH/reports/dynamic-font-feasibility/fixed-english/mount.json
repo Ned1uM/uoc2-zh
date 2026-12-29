@@ -1,0 +1,475 @@
+{
+  "build": 25892462,
+  "changed_roles": [
+    "objective.bonus_name_font",
+    "objective.title_font",
+    "score.objective_font",
+    "score.title_font"
+  ],
+  "full_withdrawal": true,
+  "history_reference": "eb76ef3ce05b50f6c495fb0956d4dca7bc6fbbe5ec4b3d44d575ed6acb47a7ea",
+  "installed": false,
+  "live_game_tested": false,
+  "original_members": {
+    "OFL.txt": "5fd1420c454b105caeb8a3773d2a636aca3101d12f3f04421930db81eb6867dd",
+    "README.txt": "204c02d150c3ffb08464bc666c11d1298f07e6252f97f204d7fafb91da401502",
+    "assets/fonts/UoC2D1Serif7-Bold.ttf": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+    "assets/fonts/UoC2D2Bonus4-Bold.ttf": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+    "assets/fonts/UoC2D2Info4-Regular.ttf": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+    "assets/fonts/UoC2D2Obj4-Bold.ttf": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+    "assets/fonts/UoC2D2Score4-Bold.ttf": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+    "config/ui/sheets/objective.patch.yml": "0087fb19d49d72aed2762f8ca792f894f7c42af2be42886ae8eb25ba9eebed55",
+    "config/ui/sheets/score.patch.yml": "8a2a93a307425f0ed467059c17c342a8bea23be01956986ac54bc968a3d2e628",
+    "config/ui/sheets/unit.patch.yml": "c011ca6a3ecdb480769722472d837f9044a218ce7fcdbc8dd53ec0fa4e275701"
+  },
+  "scales": {
+    "100": {
+      "legend_highlights": 292,
+      "objective_headers": 269,
+      "objective_layouts": 45,
+      "pairs": 10631,
+      "score_headers": 269,
+      "score_layouts": 180,
+      "titles": 5412
+    },
+    "150": {
+      "legend_highlights": 292,
+      "objective_headers": 269,
+      "objective_layouts": 45,
+      "pairs": 10631,
+      "score_headers": 269,
+      "score_layouts": 180,
+      "titles": 5412
+    },
+    "200": {
+      "legend_highlights": 292,
+      "objective_headers": 269,
+      "objective_layouts": 45,
+      "pairs": 10631,
+      "score_headers": 269,
+      "score_layouts": 180,
+      "titles": 5412
+    }
+  },
+  "states": {
+    "base": {
+      "controls_sha256": "fa00349e1d6a365483bbee406ba5a2cc81638442998836cf1ab0d6414dc93630",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "objective_side_padding": 12,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+          "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+          "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [],
+      "score_side_padding": 12,
+      "sheet_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "unchanged_styles": 31
+    },
+    "released": {
+      "controls_sha256": "973bd37876c95612ace7b2441ace1e231752ef4d36ea85a0340ce9236a64d5f6",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "objective_side_padding": 8,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "UoC2D2Bonus4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+          "sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "UoC2D1Serif7",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D1Serif7-Bold.ttf",
+          "sha256": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2-ZH-Enhanced",
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [
+        "config/ui/sheets/unit.patch.yml",
+        "config/ui/sheets/objective.patch.yml",
+        "config/ui/sheets/score.patch.yml"
+      ],
+      "score_side_padding": 8,
+      "sheet_sha256": "7453d2ddc38fa2569e99e80edd67ee1ec55257ece9ca78b1607bfecaeebc425d",
+      "unchanged_styles": 22
+    },
+    "restored_base": {
+      "controls_sha256": "fa00349e1d6a365483bbee406ba5a2cc81638442998836cf1ab0d6414dc93630",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "objective_side_padding": 12,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+          "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Regular.otf",
+          "sha256": "efa5e49879a789c1ecad8f07e1813c7f9aa6c4b951fdbb5791d85d67345632d7",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "Noto Serif CJK SC",
+          "path": "base/assets/fonts/NotoSerifCJKsc-Bold.otf",
+          "sha256": "2dcb7dd34444afc79fce6c2f67afe018b6bbe87af98bf0918d7316c58416157b",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [],
+      "score_side_padding": 12,
+      "sheet_sha256": "96ddee8d1e0bf5f9c4ccb69cb3ac844f942ca1c35285825f6dbd44924f982bd2",
+      "unchanged_styles": 31
+    },
+    "restored_pair": {
+      "controls_sha256": "973bd37876c95612ace7b2441ace1e231752ef4d36ea85a0340ce9236a64d5f6",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "objective_side_padding": 8,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "UoC2D2Bonus4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+          "sha256": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "UoC2D1Serif7",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D1Serif7-Bold.ttf",
+          "sha256": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2-ZH-Enhanced",
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [
+        "config/ui/sheets/unit.patch.yml",
+        "config/ui/sheets/objective.patch.yml",
+        "config/ui/sheets/score.patch.yml"
+      ],
+      "score_side_padding": 8,
+      "sheet_sha256": "7453d2ddc38fa2569e99e80edd67ee1ec55257ece9ca78b1607bfecaeebc425d",
+      "unchanged_styles": 22
+    },
+    "trial": {
+      "controls_sha256": "973bd37876c95612ace7b2441ace1e231752ef4d36ea85a0340ce9236a64d5f6",
+      "dictionary_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+      "objective_side_padding": 8,
+      "opened": {
+        "objective.bonus_description_font": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 14,
+          "style": "Regular"
+        },
+        "objective.bonus_name_font": {
+          "family": "UoC2D2Bonus4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Bonus4-Bold.ttf",
+          "sha256": "fbd41561212dc95219522e6b8c66901203cfbe63c380939d9bf4f0b9627fe68e",
+          "size": 14,
+          "style": "Bold"
+        },
+        "objective.objective_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 16,
+          "style": "Bold"
+        },
+        "objective.subtitle_font": {
+          "family": "UoC2D2Obj4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Obj4-Bold.ttf",
+          "sha256": "430da74f0c944b13e0e07043e706502509ea1a2588bacb4fa440ce39460c8268",
+          "size": 12,
+          "style": "Bold"
+        },
+        "objective.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "a0da0dc089b719b74a2d484ed53a9672709ee2aeb97a03a1efae6a14f16de26c",
+          "size": 25,
+          "style": "Bold"
+        },
+        "score.objective_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "a0da0dc089b719b74a2d484ed53a9672709ee2aeb97a03a1efae6a14f16de26c",
+          "size": 15,
+          "style": "Bold"
+        },
+        "score.objective_font_turns": {
+          "family": "UoC2D2Info4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Info4-Regular.ttf",
+          "sha256": "7b6a8acb3d822c6ad3d1f4fed5fba5b4fa146b66ddc479301bf4c79ecb97beab",
+          "size": 15,
+          "style": "Regular"
+        },
+        "score.title_font": {
+          "family": "UoC2D2Score4",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D2Score4-Bold.ttf",
+          "sha256": "a0da0dc089b719b74a2d484ed53a9672709ee2aeb97a03a1efae6a14f16de26c",
+          "size": 25,
+          "style": "Bold"
+        },
+        "unit.unit_font": {
+          "family": "UoC2D1Serif7",
+          "path": "UoC2-ZH-Enhanced/assets/fonts/UoC2D1Serif7-Bold.ttf",
+          "sha256": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+          "size": 22,
+          "style": "Bold"
+        }
+      },
+      "packages": [
+        "UoC2-ZH-Enhanced",
+        "UoC2_ZH_Proofread"
+      ],
+      "patches": [
+        "config/ui/sheets/unit.patch.yml",
+        "config/ui/sheets/objective.patch.yml",
+        "config/ui/sheets/score.patch.yml"
+      ],
+      "score_side_padding": 8,
+      "sheet_sha256": "7453d2ddc38fa2569e99e80edd67ee1ec55257ece9ca78b1607bfecaeebc425d",
+      "unchanged_styles": 22
+    }
+  },
+  "tallinn_gaps_stable_trial": {
+    "100": [
+      4,
+      36
+    ],
+    "150": [
+      12,
+      61
+    ],
+    "200": [
+      6,
+      71
+    ]
+  },
+  "trial_overrides": {
+    "assets/fonts/UoC2D2Bonus4-Bold.ttf": "fbd41561212dc95219522e6b8c66901203cfbe63c380939d9bf4f0b9627fe68e",
+    "assets/fonts/UoC2D2Score4-Bold.ttf": "a0da0dc089b719b74a2d484ed53a9672709ee2aeb97a03a1efae6a14f16de26c"
+  },
+  "trial_withdrawn": true
+}

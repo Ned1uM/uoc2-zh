@@ -14,8 +14,8 @@
   ],
   "paused": [
     "22条暂译待补证，详见 UoC2-ZH/release/v1.5.1/后续版本待校对.csv",
-    "UI-04、UI-07 暂缓，UI-09 固定英文归 R1",
-    "长篇正文与全量排查分阶段进行，尚未启动"
+    "UI-04、UI-07 暂缓。UI-09 仅验证离线资源显示，R1 程序层仍在规划",
+    "主线 E1 第三阶段已完成首轮离线扫描。E2–E4、长篇正文排版未启动"
   ],
   "enhancement": {
     "version": "v1.1.0",
@@ -50,7 +50,30 @@
     "report": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/README.md",
     "live_evidence": "UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md"
   },
-  "next_action": "D3 Alpha 3 试装包已完成三档离线验收。尚未安装、未实机，等待用户确认安装。游戏和桌面操作另需授权。正式配套保持精校 v1.5.3 与增强 v1.1.0。增强 v1.2.0 未制作候选。顶层版本字段保留 v1.5.1 复现基线。",
+  "fixed_english_prototype": {
+    "stage": "offline_prototype",
+    "issue": "UI-09",
+    "base_version": "v1.5.3",
+    "enhancement_version": "v1.1.0",
+    "reference_ui_scale": 150,
+    "ignore_system_ui_scaling": true,
+    "score_objectives": 26,
+    "distinct_score_phrases": 24,
+    "extra_literal": "Rout Army Group North",
+    "extra_literal_panels": 2,
+    "offline_verified": true,
+    "live_game_tested": false,
+    "installed": false,
+    "archive_created": false,
+    "released": false,
+    "includes_d3": false,
+    "report": "UoC2-ZH/reports/dynamic-font-feasibility/fixed-english/README.md",
+    "evidence": "UoC2-ZH/reports/dynamic-font-feasibility/fixed-english/prototype.json",
+    "evidence_sha256": "a51bf3c9a9e688ccc0b71e116cb4f38d1ba3b93edfc2c5cbbd5de4ec5840aea7",
+    "regression": "UoC2-ZH/reports/dynamic-font-feasibility/fixed-english/mount.json",
+    "regression_sha256": "51677d7be7a13f98f500a060b7a47acacf67931270ffbbbf7d82cd715c7fbed0"
+  },
+  "next_action": "固定英文资源原型离线验证通过。是否制作独立试装包待定，不并入 D3。D3 Alpha 3 试装包已完成三档离线验收。尚未安装、未实机，等待用户确认安装。游戏和桌面操作另需授权。正式配套保持精校 v1.5.3 与增强 v1.1.0。增强 v1.2.0 未制作候选。顶层版本字段保留 v1.5.1 复现基线。",
   "evidence": "v1.5.1-stable-acceptance.md",
   "enhancement_candidate": {
     "version": "v1.1.0-rc.1",

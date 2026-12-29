@@ -4,6 +4,8 @@
 
 D1、D2 已完成基本开发目标。两项均已随增强 v1.1.0 正式发布。下列试验按当时的输入和证据保存。
 
+**[UI-09 · 固定英文资源原型](fixed-english/README.md)** 24 种计分整句和库尔兰两处目标显示。仅有离线证据，未打包、未实机。[原尺寸对照](fixed-english/comparison.png) · [入口](fixed-english/routes.csv) · [共享回归](fixed-english/shared.json) · [隔离撤回](fixed-english/mount.json)
+
 **[D3 Alpha 3 · 司令部试装包](d3/a3/README.md)** 实际 ZIP 通过六态整目录切换、两轮 D1/D2 回归和三档渲染复核。未安装，待 [UI 150% 实机验收](d3/a3/TESTS.md)。[清单](../../release/d3-alpha3/manifest.json) · [实际回放](d3/a3/cold-load.json) · [字模复验](d3/a3/render.json)
 
 **[D3 Alpha 2 · 司令部详情离线原型](d3/a2/README.md)** 从增强 v1.1.0 的额外目标粗体派生。35 种超宽标题全部入栏，253 种正常标题逐像素不变。完成共享字体、D1、D2 与撤回回归，未实机、未打包。[详情对照](d3/a2/comparison.png) · [35 种标题](d3/a2/all-titles.png) · [字距试验](d3/a2/proportions.png) · [逐名测量](d3/a2/titles.csv) · [六态回放](d3/a2/regression.json)

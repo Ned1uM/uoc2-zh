@@ -34,6 +34,10 @@ Windows Steam Build 25892462，简体中文。基础包和增强包分别编号�
 
 [界面增强主页与下载](README.md) · [精校主页与兼容表](https://github.com/Ned1uM/uoc2-zh/blob/main/README.md#版本兼容表) · [增强清单](UoC2-ZH/release/enhanced-v1.1.0/manifest.json) · [离线与实机验收](UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)
 
+## 未编号的离线研究
+
+[固定英文原型](UoC2-ZH/reports/dynamic-font-feasibility/fixed-english/README.md)派生自精校 v1.5.3 与增强 v1.1.0 的配套资源。未打包、未实机，不进入兼容表。D3 Alpha 3 只作独立兼容性对照。两项若合用，须从同一基线重新生成共享字体并复验，不能相互覆盖。
+
 ## D3 Alpha 3 小范围试装
 
 2026-12-27 · 配套精校 v1.5.3。附注标签 `enhanced-d3-alpha3`。从增强 v1.1.0 和 [Alpha 2 离线原型](UoC2-ZH/reports/dynamic-font-feasibility/d3/a2/README.md)派生，包含 D1、D2、D3，与正式增强版本互斥。已完成三档离线验收，待确认后安装。尚无实机结果。

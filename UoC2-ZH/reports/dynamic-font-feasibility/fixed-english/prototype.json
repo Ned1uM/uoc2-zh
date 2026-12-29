@@ -1,0 +1,35 @@
+{
+  "base_zip": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+  "build": 25892462,
+  "fonts": {
+    "Bonus": {
+      "deflate9_increase": 112,
+      "increase": 424,
+      "stable_bytes": 24002000,
+      "stable_sha": "b8c9c7a7c8b320b2201dd361139077f92598ed0ebee2638e7d4df98e847bb314",
+      "trial_bytes": 24002424,
+      "trial_sha": "fbd41561212dc95219522e6b8c66901203cfbe63c380939d9bf4f0b9627fe68e",
+      "unicode_count": 43029
+    },
+    "Score": {
+      "deflate9_increase": 2077,
+      "increase": 5944,
+      "stable_bytes": 24062116,
+      "stable_sha": "d8590024d4c16c95c01feb3311d404ac14ea989c28fc99d8d896473861f54e68",
+      "trial_bytes": 24068060,
+      "trial_sha": "a0da0dc089b719b74a2d484ed53a9672709ee2aeb97a03a1efae6a14f16de26c",
+      "unicode_count": 43029
+    }
+  },
+  "game_launched": false,
+  "includes_d3": false,
+  "installed": false,
+  "live_game_tested": false,
+  "observations": 156,
+  "real_routes": 28,
+  "routes_sha": "3510bdad8a874c21852e38dbc539fb77e9ad34f100ab99e0273b65a0a03145ce",
+  "rules_sha": "d50bde7527f8758b87d476c410f0ecc42fed911449d7169175645849627ea3df",
+  "stable_zip": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
+  "unaffected_checks": 2028,
+  "uses_external_font_package": false
+}

@@ -21,6 +21,8 @@ python -B -X utf8 tools/project_status.py
 
 方案 B 分工见[研究路线](../ROADMAP.md#方案-b-与推进顺序)。D1、D2、D3 逐项纳入同一增强包。[D3 Alpha 3 试装包](reports/dynamic-font-feasibility/d3/a3/README.md)已离线通过，精校 v1.5.3 与增强正式版 v1.1.0 不变。尚未安装或实机。先等用户确认安装，游戏和桌面操作需另有授权。保护个人战役存档，按 [UI 150% 实机清单](reports/dynamic-font-feasibility/d3/a3/TESTS.md)核对，单撤时整体换回 v1.1.0。保留 UI-07，不启动候选制作。全项目阶段以[主线路线图](https://github.com/Ned1uM/uoc2-zh/blob/main/ROADMAP.md)为准，调用证据和复查工具在主线[本地化追踪资料](https://github.com/Ned1uM/uoc2-zh/tree/main/UoC2-ZH/reports/localization-trace)维护。
 
+[UI-09 固定英文原型](reports/dynamic-font-feasibility/fixed-english/README.md)已通过离线回放和渲染验证，未制包。复用[小样与回归流程](../DEVELOPMENT.md#从真实场景验证改进)，优先给出玩家可见的前后对照及误命中反例。导演剪辑版 1.1 的译文建议只复核，勿移入生效词典。D3 试装和本项独立决策。
+
 ## 技能调用
 
 复核入口为 [`$uoc2-zh-review`](../.agents/skills/uoc2-zh-review/SKILL.md)。若会话没有列出该技能，直接读取链接文件，沿用已完成的检查。可直接使用以下提示：
