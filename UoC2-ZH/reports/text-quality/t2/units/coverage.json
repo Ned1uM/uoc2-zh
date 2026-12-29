@@ -1,0 +1,31 @@
+{
+  "build": 25892462,
+  "changes": 339,
+  "counts": {
+    "brief": 6418,
+    "catalogue": 12688,
+    "full": 24,
+    "multi_date": 3022,
+    "multi_type": 1636,
+    "occurrences": 36338,
+    "rename": 87,
+    "shared_id": 341,
+    "仅名册": 557,
+    "关卡": 5866,
+    "未定位": 19
+  },
+  "keys": 150,
+  "live_game": false,
+  "sources": {
+    "reports/director-integration/approved.csv": "47bb3685a88cc4cd2fc43bab71c74e18243f7d63112f325da6054a79bc105e34",
+    "reports/recheck-152/units.md": "347d0af3449435cc3217478448946bb8259246dc9080c7b0d919891b654280b2",
+    "reports/v1.5.2-unit-review.csv": "fc01576b23e90270ea175aca9c60ac4b12cea85802e247c0c998e1771dfe417c",
+    "reports/v1.5.3-military.csv": "144a374790c1039af44690ca2be48de8e488a7b5879b9826a21e38fdea42abcf",
+    "tools/unit_contexts_152.py": "cb2bbf029daabf4c781fa721b45bd1656291c48b86a2692b3509aebe5dac4ed1"
+  },
+  "templated": 4191,
+  "templates": 476,
+  "title_entries": 6442,
+  "types": 627,
+  "unlinked": 31
+}

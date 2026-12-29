@@ -21,78 +21,78 @@
     "入口待证，仅查参考字形": 7,
     "条件模型": 1,
     "条件模型、离线回放": 2,
-    "离线回放": 122
+    "离线回放": 126
   },
   "grid": {
     "100": {
       "base": {
-        "count": 151,
+        "count": 155,
         "increased_lines": 38,
         "new_or_worse": 0,
         "quality": {
           "advance": 13,
           "bound": 5,
           "model": 7,
-          "replay": 126
+          "replay": 130
         }
       },
       "enhanced": {
-        "count": 151,
+        "count": 155,
         "increased_lines": 38,
         "new_or_worse": 0,
         "quality": {
           "advance": 13,
           "bound": 5,
           "model": 7,
-          "replay": 126
+          "replay": 130
         }
       }
     },
     "150": {
       "base": {
-        "count": 151,
+        "count": 155,
         "increased_lines": 38,
         "new_or_worse": 0,
         "quality": {
           "advance": 13,
           "bound": 5,
           "model": 7,
-          "replay": 126
+          "replay": 130
         }
       },
       "enhanced": {
-        "count": 151,
+        "count": 155,
         "increased_lines": 38,
         "new_or_worse": 0,
         "quality": {
           "advance": 13,
           "bound": 5,
           "model": 7,
-          "replay": 126
+          "replay": 130
         }
       }
     },
     "200": {
       "base": {
-        "count": 151,
+        "count": 155,
         "increased_lines": 38,
         "new_or_worse": 0,
         "quality": {
           "advance": 13,
           "bound": 5,
           "model": 7,
-          "replay": 126
+          "replay": 130
         }
       },
       "enhanced": {
-        "count": 151,
+        "count": 155,
         "increased_lines": 38,
         "new_or_worse": 0,
         "quality": {
           "advance": 13,
           "bound": 5,
           "model": 7,
-          "replay": 126
+          "replay": 130
         }
       }
     }
@@ -108,7 +108,7 @@
     9192,
     9338
   ],
-  "proposals": 148,
+  "proposals": 152,
   "score_150": [
     {
       "gap": 126,
@@ -121,5 +121,5 @@
       "points": -9999
     }
   ],
-  "source": "ce001bfcb9fecf6487d67ad18e1f68427fb511d8b8d79bb60bd17d13c456a32c"
+  "source": "01f8803fc1c64807b6e95aa7087e7417a6cc6e991f826f3f657baae6cda36163"
 }

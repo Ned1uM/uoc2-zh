@@ -100,7 +100,7 @@ function jump(q=""){
 for(const t of tabs){const n=t==="全部"?rows.length:rows.filter(r=>r.decision===t).length;
  const tab=button(t+" "+nf(n),()=>{current=t;page=0;draw()});tab.value=t;$("tabs").append(tab)}
 for(const [key,name] of Object.entries(modules)){const opt=field("option",name);opt.value=key;$("area").append(opt)}
-for(const [label,q] of [["两处原句与关联提示","8368 8370 8641 8744"],["经验与压制","8344 8345"],["坚守阵地","5001 8051 8093 8234 8334 8814 10048 10087"],["卡车归还","8281 8611 8615"],["里程碑","8902 8956 9088"],["计分","9927 9928"]])$("quick").append(button(label,()=>jump(q)));
+for(const [label,q] of [["两处英文错误与关联订正","8368 8370 8641 8744"],["经验与压制","8344 8345"],["坚守阵地","5001 8051 8093 8234 8334 8814 10048 10087"],["卡车归还","8281 8611 8615"],["里程碑","8902 8956 9088"],["计分","9927 9928"]])$("quick").append(button(label,()=>jump(q)));
 $("query").oninput=()=>{if($("query").value.trim())current="全部";page=0;draw()};
 for(const id of ["area","level"])$(id).onchange=()=>{page=0;draw()};
 $("clear").onclick=()=>jump();

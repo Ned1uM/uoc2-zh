@@ -1,0 +1,26 @@
+﻿n,k,sample,en,before,text,test,status
+8368,id_super_tooltip_sheet_items_att_loss_details,32,"A step loss means that it's either KIA, or turns into stragglers.
+The same goes for specialists.
+","每损失 1 个兵力点，相应人员就会阵亡或失散。
+配属分队也是如此。
+","每损失 1 个普通兵力点，相应人员就会阵亡或失散。
+损失的配属分队不会转为失散官兵。
+",tooltips/combat-evidence.json#losses_kia_sup_stragglers,确认订正，待集中合并
+8370,id_super_tooltip_sheet_items_dfe_loss_details,,"A step loss means that it's either KIA, or turns into stragglers.
+The same goes for specialists.
+","每损失 1 个兵力点，相应人员就会阵亡或失散。
+配属分队也是如此。
+","每损失 1 个普通兵力点，相应人员就会阵亡或失散。
+损失的配属分队不会转为失散官兵。
+",tooltips/combat-evidence.json#losses_kia_sup_stragglers,确认订正，待集中合并
+8641,id_super_tooltip_sheet_items_supply_legend_supplied_hqs_bullet_2_3,31,"• 3 turns: all CPs suppressed, all force pool steps turn into stragglers",• 第 3 回合：所有指挥点均受压制，预备兵力池中的兵力全部转为失散官兵,• 第 3 回合：所有指挥点受压制，预备兵力池清空，失散官兵数量受周围格子容量限制,cross/cross.json#hq_pool,确认订正，待集中合并
+8744,id_super_tooltip_hq_sheet_hq_icon_0,,"Out of supply for 3 turns. All CPs suppressed. Force pool
+turned to stragglers. HQ will be destroyed if out of supply on
+next turn.
+","已连续 3 回合缺乏补给。所有指挥点受压制，
+预备兵力池中的人员已成为失散官兵。
+若下回合仍缺乏补给，司令部将被摧毁。
+","已连续 3 回合缺乏补给，所有指挥点受压制。
+预备兵力池清空，失散官兵数量受周围格子容量限制。
+若下回合仍缺乏补给，司令部将被摧毁。
+",cross/cross.json#hq_pool,确认订正，待集中合并

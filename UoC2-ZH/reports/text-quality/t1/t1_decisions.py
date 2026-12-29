@@ -1,4 +1,6 @@
 """Main-window decisions for T1. This module cannot apply edits to the working translation."""
+from t1_confirmed import apply_to_draft
+
 NO_RETREAT = {
     5001:"地图防御浮字。无退路时还要区分 4994 的受困结果，不能把浮字理解为禁止位移。",
     8051:"下令入口。与 8762 的降低撤退概率、可能增加损失一致。",
@@ -31,7 +33,6 @@ POLISH={
     8551:"小河无可通行的桥时，单位须在回合开始时紧邻河岸才能渡河。\n渡河时，若行动点仍满，就会锁定并显示为灰色。\n",
     8554:"• 工兵或两栖特种部队可抵消河流偏移",
     8684:"胜利！这条战役路线已完成。\n如果不想重玩最后一关，\n点此查看通关后的战役地图。\n",
-    8744:"已连续 3 回合缺乏补给，所有指挥点受压制。\n预备兵力池清空，能安置的兵力转为失散官兵。\n若下回合仍缺乏补给，司令部将被摧毁。\n",
     8810:"攻击方消耗行动点，保留堑壕等级。另有 1 个兵力点受到压制，也可能是配属兵力点。\n",
     8803:" • 步兵单位须有可战炮兵配属分队。所属司令部允许时，可用可战工兵配属分队代替。",
     8816:" • 非新兵，且须有行动点",
@@ -60,11 +61,6 @@ P1.update({8379,8611,8615,15,16,17,19,20,8067,8277,8349,8352,8355,8440,8451,8463
            8633,8655,8664,8744,8803,8816,8818,8833,8869,8902,8914,8968,8974,9012,9156,
            9190,9191,9192,9210,9221,9225,9338,9481,9530,9632,9645,9657})
 P3 = {5280,9374,9510,9562,9573,9584,9651,9691,9697}
-# No independent release decision: keep all 50 confirmation records and their existing strings frozen.
-PROTECTED_CONFLICT = {
-    8368: "与防守方 8370 同文。程序计算失散的对象是普通兵力点，不能让攻守双方说明相互矛盾。范围内只标记证据，8370 连带暂不交付。",
-    8641: "第三次缺补清空预备兵力池，实际生成失散人员受可用格和容量限制。原确认样本 31，保留原文并单列反例。"
-}
 GAPS={9789,9790,9916}
 SEMANTIC_GAPS={5014,5036,9720,9742,9763,*range(9787,9793),9913,9916,9862,9870,9968,10110,10238,10243,10359}
 
@@ -87,6 +83,12 @@ def adjudicate(r, w):
         x["followup"]="同名入口待核"
         x["reason"]="不直接套用“坚守阵地”。9789、9790 缺已确认的正常调用，9916 仅有配属旗标条件样本。"
         x["evidence"]+="；t1/hold/README.md"
+    if n in {9561,9563,9619}:
+        title=12561 if n==9563 else 12562
+        x["decision"]="建议修改"
+        x["text"]=x.get("text",w["text"]).replace("战斗指挥部","战斗群").replace("沿铁路前进，绕过那支","沿铁路绕过那支")
+        x["reason"]=f"教程指向 {title} 的可操作部队，须与标题“战斗群”及兵种 4029 一致。" + ("保留虚弱状态和沿铁路绕行的指示。" if n==9563 else "目标及行动步骤不变。")
+        x["evidence"]+=f"；t1/tutorial-units.csv#{n}；t2/units/contexts.csv#{title}"
     if n==8589:
         x["text"]="可在尚无桥梁的河流格边架设浮桥。\n浮桥会造成一定程度的补给受阻，\n通行规则与固定桥梁相同。\n"
         x["reason"]="已有浮桥或损毁的固定桥均不适用。两种桥的通行判定一致，摧毁和修复规则有别。"
@@ -122,15 +124,6 @@ def adjudicate(r, w):
         x["decision"]="保留"
         x["reason"]="标准行动时连接枢纽延迟 1 回合、失联延迟 2 回合，部署期间走 on_turn=0。核对本轮实词典。"
         x["evidence"]+="；t1/lessons.json#examples.trucks；lib/uoc2/state/game/actions/supply_hubs.pyc:79–89"
-    if n in PROTECTED_CONFLICT:
-        x["reason"]=PROTECTED_CONFLICT[n]
-        x["followup"]="确认样本有反例"
-        x["evidence"]+=("；t1/cross/README.md" if n==8641 else "；t1/tooltips/combat-evidence.json#losses_kia_sup_stragglers")
-    if n==8370:
-        x["followup"]="联动 8368，暂不交付"
-    if n==8744:
-        x["followup"]="联动 8641，暂不交付"
-        x["evidence"]+="；t1/cross/README.md"
     if n in {9862,9869,9870}:
         x["evidence"]+="；t1/reorg/README.md；layout-e1/phase2/arguments.csv:352–354,399"
     if n==9869:
@@ -157,4 +150,5 @@ def adjudicate(r, w):
                 "语义待核" if n in SEMANTIC_GAPS else "位置或触发待核" if n<7956 or n>9341 else "提示依据待核")
         elif x["decision"]=="暂缓":
             x["followup"]="旧入口暂缓" if 7956<=n<=9341 else "编辑器暂缓"
+    apply_to_draft(x)
     return x

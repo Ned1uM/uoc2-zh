@@ -1,0 +1,898 @@
+﻿n,group,template,anchor,english,working
+2765,entities,ger,,Panzer Brigade 150,第150装甲旅
+2783,entities,ger,,Volkssturm,国民突击队
+2789,entities,ger,,M26(a),M26重型坦克（缴获型）
+2796,entities,rsi,,M43 105/25,M43 105/25型突击炮
+2807,entities,spa,,Spanish Armored,西班牙装甲部队
+2812,entities,sws,,BOREL,博雷尔
+2822,entities,us,,MILLIKIN,米利金
+2828,entities,por,,Portuguese Infantry,葡萄牙步兵
+2860,entities,hun,,Ejtőernyő z.,伞兵营
+2872,entities,hun,,MAJOR,马约尔
+2893,entities,sov,,Assault Group,突击组
+2907,entities,sov,,SU-100,SU-100坦克歼击车
+2935,entities,czechoslovak,,Czechoslovak,捷克斯洛伐克
+2939,entities,cz,,LT vz. 38,LT vz. 38坦克
+2959,entities,yug,,Lovci na Tenkove,南斯拉夫坦克猎手
+2963,entities,yug,,Bombaši,南斯拉夫游击队掷弹兵
+2980,entities,ger,,Brummbär,灰熊式突击炮
+2984,entities,ger,,Ferdinand,费迪南自行反坦克炮
+2989,entities,ger,,RSI Paracadutisti,意大利社会共和国伞兵
+3001,entities,ger,,VON KÜCHLER,冯·屈希勒
+3060,entities,sov,,GOVOROV,戈沃罗夫
+3076,entities,sov,,GORDEYEV,戈尔杰耶夫
+3096,entities,ger,,WEBER,韦伯
+3111,entities,ita,,Benvenuto Gioda,本韦努托·乔达
+3128,entities,uk,,HOLMES,霍尔姆斯
+3130,entities,uk,,Maltese Irregulars,马耳他非正规军
+3139,entities,ind,,MAYNE,梅恩
+3141,entities,aus,,LAVARACK,拉瓦莱克
+3146,entities,uk,,British Motorized,英军摩托化部队
+3170,entities,uk,,HORROCKS,霍罗克斯
+3177,entities,uk,,Valentine III,瓦伦丁坦克三型
+3179,entities,uk,,Bishop,主教自行火炮
+3191,entities,gr,,PAPADOPOULOS,帕帕多普洛斯
+3197,entities,sa,,South African Infantry,南非步兵
+3213,entities,ita,,Autoblindo 41,41式装甲车
+3214,entities,ita,,M13/40,M13/40坦克
+3224,entities,ita,,TELLERA,特莱拉
+3274,entities,ger,,STUMME,施图姆
+3276,entities,ger,,VON THOMA,冯·托马
+3281,entities,ger,,Pzkw.IV Ausf.F2,四号坦克F2型
+3328,entities,sov,,VATUTIN,瓦图京
+3332,entities,sov,,LIZYUKOV,利祖科夫
+3338,entities,sov,,ROMANENKO,罗曼年科
+3344,entities,sov,,ROTMISTROV,罗特米斯特罗夫
+3372,entities,rom,,CONSTANTINESCU-CLAPS,康斯坦丁内斯库·克拉普斯
+3392,entities,sov,,REMEZOV,列梅佐夫
+3409,entities,ita,,Blackshirts,黑衫军
+3442,entities,fin,,HEINRICHS,海因里希
+3447,entities,sov,,Sappers,工兵
+3480,entities,sov,,POPOV,波波夫
+3506,entities,ger,,VON MANSTEIN,冯·曼施坦因
+3536,entities,nor,,LAAKE,莱克
+3567,entities,ger,,Fedor von Bock,费多尔·冯·博克
+3578,entities,fr,,BILLOTTE,比约特
+3584,entities,fr,,PRETELAT,普雷特拉
+3598,entities,bra,,Brazilian Infantry,巴西步兵
+3599,entities,brazilian,,Brazilian,巴西
+3602,entities,can,,Harry Crerar,哈里·克里勒
+3605,entities,canadian,,Canadian,加拿大
+3610,entities,cro,,Croatian Infantry,克罗地亚步兵
+3611,entities,croatian,,Hungarian,匈牙利
+3631,entities,ff,,Foreign Legion,外籍军团
+3636,entities,finnish,,Finnish,芬兰
+3637,entities,free,,Free French,自由法国
+3638,entities,french,,French,法国
+3644,entities,front,,Mediterranean,地中海
+3653,entities,front,,NORTHERN EUROPE,北欧
+3668,entities,front,,South,南部
+3676,entities,front,,EASTERN FRONT,东线
+3687,entities,front,,Mediterranean,地中海
+3719,entities,ger,,EBERBACH,艾伯巴赫
+3727,entities,ger,,German Fallschirmjäger,德国伞兵
+3732,entities,ger,,Paul Hausser,保罗·豪塞尔
+3746,entities,est,,Estonian Militia,爱沙尼亚民兵
+3747,entities,ger,,KESSELRING,凯塞林
+3777,entities,ger,,88mm Flak 41,88毫米41型高射炮
+3788,entities,ger,,Pzkw.II,二号坦克
+3807,entities,ger,,VON ARNIM,冯·阿尼姆
+3829,entities,german,,German,德国
+3838,entities,hq,,Level 3,3级
+3842,entities,ger,,German Grenztruppen,德国边防军
+3848,entities,hungarian,,Hungarian,匈牙利
+3850,entities,indian,,Indian,印度
+3863,entities,ita,,Bersaglieri,意大利轻步兵
+3865,entities,italian,,Italian,意大利
+3868,entities,new,,New Zealand,新西兰
+3872,entities,nz,,28th Maori Btl.,毛利第28营
+3877,entities,pol,,BORTNOWSKI,博特诺夫斯基
+3891,entities,polish,,Polish,波兰
+3894,entities,rom,,Romanian Armor,罗马尼亚装甲部队
+3900,entities,south,,South African,南非
+3915,entities,sov,,Soviet Airborne,苏联空降兵
+3925,entities,sich,,German Security Unit,德国警备部队
+3927,entities,ss,,SS Infantry,党卫军步兵
+3952,entities,sov,,ZAKHAROV,扎哈罗夫
+3960,entities,sov,,BADANOV,巴达诺夫
+4004,entities,uk,,Churchill Heavy Tank,丘吉尔重型坦克
+4014,entities,uk,,TILNEY,蒂尔尼
+4031,entities,us,,M4 Sherman,M4谢尔曼中型坦克
+4038,entities,us,,BRADLEY,布雷德利
+4061,entities,us,,Rangers,游骑兵
+4075,entities,vf,,Spahis,斯帕希骑兵团
+4077,entities,yugoslavian,,Yugoslav,南斯拉夫
+4079,entities,swedish,,Swedish,瑞典
+4080,entities,dutch,,Dutch,荷兰
+4084,entities,australian,,Australian,澳大利亚
+4085,entities,spanish,,Spanish,西班牙
+4086,entities,slovak,,Slovak,斯洛伐克
+4088,entities,romanian,,Romanian,罗马尼亚
+4089,entities,estonian,,Estonian,爱沙尼亚
+4093,entities,bel,,Belgian Infantry,比利时步兵
+4094,entities,bul,,Bulgarian Cavalry,保加利亚骑兵
+4103,entities,fr,,French Armored (DLM),法国装甲部队（轻机械化师）
+4108,entities,ger,,German Cavalry,德国骑兵
+4117,entities,nl,,Dutch Infantry,荷兰步兵
+4127,entities,svk,,Slovak Motorized,斯洛伐克摩托化部队
+4129,entities,swe,,Swedish Infantry,瑞典步兵
+4138,entities,belgian,,Belgian,比利时
+4139,entities,bulgarian,,Bulgarian,保加利亚
+4142,entities,greek,,Greek,希腊
+4143,entities,norwegian,,Norwegian,挪威
+4148,entities,swiss,,Swiss,瑞士
+4153,entities,soviet,,Soviet,苏联
+4710,hqs,hq,,10,10
+4722,hqs,hq,,18,18
+4729,hqs,hq,,1CS,1CS
+4731,hqs,hq,,1GA,1GA
+4801,hqs,hq,,60A,60A
+4805,hqs,hq,,6SC,6SC
+4808,hqs,hq,,7,7
+4844,hqs,hq,,CA,CA
+4845,hqs,hq,,CC,CC
+4890,hqs,hq,,KS,KS
+4902,hqs,hq,,N,N
+4915,hqs,hq,,Pz1,Pz1
+4917,hqs,hq,,Pz3,Pz3
+4930,hqs,hq,,SC,SC
+4950,hqs,hq,,T,T
+4967,hqs,hq,,X,X
+10380,units,2/german,10365,101. Jäger,第101猎兵师
+10409,units,6/soviet,10371,103. RD,第103步兵师
+10416,units,3/german,10367,104. Jg,第104猎兵师
+10418,units,19/german,10397,104. KG,第104战斗群
+10420,units,6/soviet,10371,104. RD,第104步兵师
+10423,units,7/soviet,10372,104. Rifle Corps,第104步兵军
+10425,units,10/french,10377,105. DIF,第105要塞步兵师
+10427,units,7/soviet,10372,105. Rifle Corps,第105步兵军
+10437,units,24/soviet,10410,106. Rifle Bde.,第106步兵旅
+10453,units,6/soviet,10371,108. RD,第108步兵师
+10456,units,13/soviet,10389,108. TD,第108坦克师
+10458,units,21/soviet,10399,109. RC,第109步兵军
+10459,units,6/soviet,10371,109. RD,第109步兵师
+10514,units,23/soviet,10408,10. RB,第10步兵旅
+10552,units,16/german,10394,112. ID,第112步兵师
+10562,units,6/soviet,10371,113. RD,第113步兵师
+10567,units,21/soviet,10399,114. RC,第114步兵军
+10575,units,6/soviet,10371,115. RD,第115步兵师
+10590,units,25/german,10417,117. JgD,第117猎兵师
+10592,units,4/german,10369,117. Jg (Tle),第117猎兵师（一部）
+10597,units,7/soviet,10372,117. Rifle Corps,第117步兵军
+10599,units,83/soviet,10573,118. Fortified Region,第118筑垒地域
+10603,units,85/german,10591,118. Jg (Rst),第118猎兵师（残部）
+10606,units,7/soviet,10372,118. Rifle Corps,第118步兵军
+10609,units,21/soviet,10399,119. RC,第119步兵军
+10618,units,29/soviet,10449,11. CD,第11骑兵师
+10624,units,22/soviet,10406,11. GRC,近卫第11步兵军
+10629,units,48/soviet,10485,11. Guards RC,近卫第11步兵军
+10635,units,55/swedish,10494,11. IR,第11步兵团
+10657,units,7/soviet,10372,11. Rifle Corps,第11步兵军
+10668,units,75/spanish,10530,11a División,第11师
+10687,units,6/soviet,10371,122. RD,第122步兵师
+10691,units,26/german,10430,123. ID (KG),第123步兵师（战斗群）
+10694,units,6/soviet,10371,123. RD,第123步兵师
+10699,units,71/soviet,10525,124. Tank Bde.,第124坦克旅
+10706,units,7/soviet,10372,125. Rifle Corps,第125步兵军
+10708,units,101/italian,10700,126º RF 'La Spezia',第126“拉斯佩齐亚”步兵团
+10712,units,26/german,10430,126. ID (KG),第126步兵师（战斗群）
+10724,units,91/uk,10637,128. Infantry Bde.,第128步兵旅
+10730,units,17/german,10395,129. ID (Ma),第129步兵师（主力）
+10734,units,21/soviet,10399,129. RC,第129步兵军
+10737,units,24/soviet,10410,129. Rifle Bde.,第129步兵旅
+10739,units,71/soviet,10525,129. Tank Bde.,第129坦克旅
+10761,units,51/hungarian,10488,12. Gyalogdandár,匈牙利第12步兵旅
+10764,units,26/german,10430,12. ID (KG),第12步兵师（战斗群）
+10784,units,71/soviet,10525,12. Tank Bde.,第12坦克旅
+10789,units,75/spanish,10530,12a División,第12师
+10792,units,23/soviet,10408,130. RB,第130步兵旅
+10793,units,21/soviet,10399,130. RC,第130步兵军
+10794,units,6/soviet,10371,130. RD,第130步兵师
+10803,units,23/soviet,10408,131. RB,第131步兵旅
+10826,units,91/uk,10637,133. Infantry Bde.,第133步兵旅
+10836,units,6/soviet,10371,134. RD,第134步兵师
+10841,units,114/us,10830,135. RCT,第135团战斗队
+10857,units,19/german,10397,137. KG,第137战斗群
+10874,units,22/soviet,10406,13. GRC,近卫第13步兵军
+10885,units,55/swedish,10494,13. IR,第13步兵团
+10888,units,31/hungarian,10451,13. LD,匈牙利第13轻型师
+10889,units,58/german,10502,13. LwFD,德国第13空军野战师
+10901,units,71/soviet,10525,13. Tank Bde.,第13坦克旅
+10902,units,14/us,10390,13. US Abn,美国第13空降师
+10908,units,6/soviet,10371,141. RD,第141步兵师
+10927,units,122/uk,10921,148. Bde,第148旅
+10931,units,6/soviet,10371,149. RD,第149步兵师
+10937,units,15/us,10392,14. Cav,第14骑兵群
+10940,units,22/soviet,10406,14. GRC,近卫第14步兵军
+10942,units,46/german,10483,14. GrR 'Oberrhein',第14“上莱茵”掷弹兵团
+10948,units,55/swedish,10494,14. IR,第14步兵团
+10950,units,91/uk,10637,14. Infantry Bde.,第14步兵旅
+10953,units,21/soviet,10399,14. RC,第14步兵军
+10968,units,6/soviet,10371,150. RD,第150步兵师
+10977,units,6/soviet,10371,152. RD,第152步兵师
+10978,units,24/soviet,10410,152. Rifle Bde.,第152步兵旅
+10980,units,28/free_french,10448,152e RI,法国第152步兵团
+10989,units,91/uk,10637,154. Infantry Bde.,第154步兵旅
+10992,units,125/uk,10935,155. BR Bde,英国第155旅
+11004,units,6/soviet,10371,157. RD,第157步兵师
+11014,units,117/german,10863,159. RD (Tle.),第159预备师（一部）
+11024,units,109/french,10750,15. DM,法国第15摩托化步兵师
+11027,units,22/soviet,10406,15. GRC,近卫第15步兵军
+11033,units,16/german,10394,15. ID,第15步兵师
+11034,units,17/german,10395,15. ID (Ma),第15步兵师（主力）
+11036,units,55/swedish,10494,15. IR,第15步兵团
+11043,units,58/german,10502,15. LwFD,德国第15空军野战师
+11045,units,63/bulgarian_s,10507,15. Pehotna Divizija,保加利亚第15步兵师
+11058,units,7/soviet,10372,15. Rifle Corps,第15步兵军
+11076,units,26/german,10430,161. ID (KG),第161步兵师（战斗群）
+11077,units,56/indian,10496,161. Indian Bde.,印度第161旅
+11079,units,6/soviet,10371,161. RD,第161步兵师
+11086,units,17/german,10395,163. ID (Ma),第163步兵师（主力）
+11088,units,20/soviet,10407,163. MD,第163摩托化师
+11094,units,6/soviet,10371,164. RD,第164步兵师
+11098,units,139/soviet,11090,166. Guards Rifle Reg.,近卫第166步兵团
+11099,units,16/german,10394,166. ID,第166步兵师
+11101,units,123/german,11015,166. Res-ID,第166预备役步兵师
+11105,units,105/german,10731,167. ID (Rst),第167步兵师（残部）
+11107,units,91/uk,10637,167. Infantry Bde.,第167步兵旅
+11113,units,26/german,10430,168. ID (KG),第168步兵师（战斗群）
+11124,units,16/german,10394,169. ID,第169步兵师
+11125,units,91/uk,10637,169. Infantry Bde.,第169步兵旅
+11128,units,132/italian,11019,16ª RF 'Savona',第16“萨沃纳”步兵团
+11160,units,67/german,10513,16. PzGrD (Tle),第16装甲掷弹兵师（一部）
+11164,units,99/soviet,10652,16. RC Remnants,第16步兵军残部
+11187,units,6/soviet,10371,170. RD,第170步兵师
+11189,units,6/soviet,10371,171. RD,第171步兵师
+11192,units,104/italian,10723,172. RFC,第172海岸步兵团
+11202,units,146/italian,11199,177ª Legione CC.NN.,第177黑衫军团
+11204,units,6/soviet,10371,178. RD,第178步兵师
+11213,units,29/soviet,10449,17. CD,第17骑兵师
+11223,units,18/german,10396,17. ID (Tle),第17步兵师（一部）
+11230,units,64/german,10773,17. PzD,第17装甲师
+11231,units,97/german,10649,17. PzD (Ma),第17装甲师（主力）
+11240,units,71/soviet,10525,17. Tank Bde.,第17坦克旅
+11244,units,126/polish,10961,17. WDP,第17大波兰步兵师
+11246,units,100/yugoslavian_s,10667,17. pd NOVJ,南斯拉夫人民解放军第17步兵师
+11247,units,76/belgian,10531,17e DI (R),比利时第17预备步兵师
+11250,units,6/soviet,10371,180. RD,第180步兵师
+11252,units,16/german,10394,181. ID,第181步兵师
+11253,units,6/soviet,10371,181. RD,第181步兵师
+11256,units,6/soviet,10371,182. RD,第182步兵师
+11273,units,149/italian,11266,187º RP 'Folgore',第187“闪电”伞兵团
+11275,units,6/soviet,10371,187. RD,第187步兵师
+11293,units,108/uk,10747,18. BR ID,英军第18步兵师
+11317,units,6/soviet,10371,18. RD,第18步兵师
+11322,units,147/soviet,11257,18. Rifle Division,第18步兵师
+11326,units,13/soviet,10389,18. TD,第18坦克师
+11343,units,6/soviet,10371,194. RD,第194步兵师
+11344,units,147/soviet,11257,194. Rifle Division,第194步兵师
+11358,units,147/soviet,11257,198. Rifle Division,第198步兵师
+11363,units,142/australian,11129,19. Australian Bde.,澳大利亚第19旅
+11382,units,110/finnish,10772,19. Prikaati,第19旅
+11386,units,98/german,10650,19. PzD (Tle),第19装甲师（一部）
+11391,units,24/soviet,10410,19. Rifle Bde.,第19步兵旅
+11396,units,159/hungarian,11329,19. Tartalék H.,匈牙利第19后备师
+11414,units,35/soviet,10465,1. Abn. Bde.,第1空降旅
+11417,units,124/uk,10934,1. Airlanding Bde.,第1机降旅
+11476,units,40/finnish,10473,1. Divisioona,第1师
+11479,units,42/polish_s,10475,1. Dywizja Piechoty,波兰第1步兵师
+11500,units,88/hungarian,10753,1. GH,匈牙利第1步兵师
+11550,units,18/german,10396,1. ID (Tle),第1步兵师（一部）
+11573,units,59/soviet,10503,1. MBr,第1机械化旅
+11595,units,96/german,10648,1. PzD (KG),第1装甲师（战斗群）
+11626,units,72/soviet,10526,1. Tank Corps,第1坦克军
+11685,units,210/uk,11679,201. Guards Bde.,第201近卫旅
+11690,units,20/soviet,10407,202. MD,第202摩托化师
+11692,units,16/german,10394,203. ID,第203步兵师
+11700,units,20/soviet,10407,204. MD,第204摩托化师
+11713,units,6/soviet,10371,207. RD,第207步兵师
+11720,units,18/german,10396,208. ID (Tle),第208步兵师（一部）
+11725,units,20/soviet,10407,209. MD,第209摩托化师
+11728,units,161/italian,11360,20° RF 'Brescia',第20“布雷西亚”步兵团
+11732,units,29/soviet,10449,20. CD,第20骑兵师
+11733,units,143/soviet,11131,20. CR,第20骑兵团
+11735,units,38/french,10871,20. DI,法国第20步兵师
+11746,units,56/indian,10496,20. Indian Bde.,印度第20旅
+11752,units,234/soviet,11583,20. NKVD RD,内务人民委员部第20步兵师
+11756,units,98/german,10650,20. PzD (Tle),第20装甲师（一部）
+11758,units,66/german,11313,20. PzGrD (KG),第20装甲掷弹兵师（战斗群）
+11766,units,70/soviet,10523,20. TC,第20坦克军
+11767,units,13/soviet,10389,20. TD,第20坦克师
+11769,units,72/soviet,10526,20. Tank Corps,第20坦克军
+11772,units,259/italian_a,11724,210ª DA,第210辅助师
+11792,units,16/german,10394,213. ID,第213步兵师
+11803,units,35/soviet,10465,214. Abn. Bde.,第214空降旅
+11818,units,20/soviet,10407,216. MD,第216摩托化师
+11820,units,69/soviet,10522,216. TB,第216坦克旅
+11826,units,20/soviet,10407,218. MD,第218摩托化师
+11827,units,6/soviet,10371,218. RD,第218步兵师
+11836,units,142/australian,11129,21. Australian Bde.,澳大利亚第21旅
+11840,units,38/french,10871,21. DI,法国第21步兵师
+11848,units,49/soviet,10630,21. Guards Rifle Corps,近卫第21步兵军
+11854,units,56/indian,10496,21. Indian Bde.,印度第21旅
+11855,units,91/indian,11377,21. Infantry Bde.,第21步兵旅
+11859,units,93/german,10641,21. LwFD (Tle),德国第21空军野战师（一部）
+11861,units,60/greek,11751,21. Metaxas,梅塔克萨斯防线（21）
+11869,units,6/soviet,10371,21. RD,第21步兵师
+11870,units,24/soviet,10410,21. Rifle Bde.,第21步兵旅
+11871,units,7/soviet,10372,21. Rifle Corps,第21步兵军
+11893,units,16/german,10394,225. ID,第225步兵师
+11895,units,6/soviet,10371,225. RD,第225步兵师
+11911,units,6/soviet,10371,229. RD,第229步兵师
+11919,units,22/soviet,10406,22. GRC,近卫第22步兵军
+11923,units,129/german,10985,22. ID ,第22步兵师
+11925,units,18/german,10396,22. ID (Tle),第22步兵师（一部）
+11938,units,13/soviet,10389,22. TD,第22坦克师
+11951,units,6/soviet,10371,232. RD,第232步兵师
+11952,units,6/soviet,10371,233. RD,第233步兵师
+11956,units,6/soviet,10371,235. RD,第235步兵师
+11964,units,6/soviet,10371,237. RD,第237步兵师
+11965,units,8/soviet,10373,237. TBr,第237坦克旅
+11971,units,107/hungarian,10740,23 Tartalék H,匈牙利第23后备师
+11972,units,172/uk,11424,23. Armoured Bde.,第23装甲旅
+11974,units,108/uk,10747,23. BR ID,英军第23步兵师
+11982,units,163/german,11368,23. Flak-Div.,第23高射炮师
+11986,units,49/soviet,10630,23. Guards Rifle Corps,近卫第23步兵军
+11989,units,16/german,10394,23. ID,第23步兵师
+11990,units,18/german,10396,23. ID (Tle),第23步兵师（一部）
+12000,units,98/german,10650,23. PzD (Tle),第23装甲师（一部）
+12032,units,16/german,10394,245. ID,第245步兵师
+12040,units,6/soviet,10371,247. RD,第247步兵师
+12041,units,23/soviet,10408,248. RB,第248步兵旅
+12060,units,49/soviet,10630,24. Guards Rifle Corps,近卫第24步兵军
+12063,units,144/hungarian,11140,24. Hadosztály (Rst),匈牙利第24师（残部）
+12073,units,64/german,10773,24. PzD,第24装甲师
+12077,units,164/german,11387,24. PzD (-),第24装甲师（缺编）
+12080,units,145/soviet_a,11194,24. RD a,第24步兵师 a
+12086,units,100/yugoslavian_s,10667,24. pd NOVJ,南斯拉夫人民解放军第24步兵师
+12093,units,18/german,10396,251. ID (Tle),第251步兵师（一部）
+12094,units,6/soviet,10371,251. RD,第251步兵师
+12095,units,16/german,10394,252. ID,第252步兵师
+12101,units,26/german,10430,253. ID (KG),第253步兵师（战斗群）
+12105,units,24/soviet,10410,253. Rifle Bde.,第253步兵旅
+12108,units,280/indian,12098,254. Indian Tank Bde.,印度第254坦克旅
+12110,units,69/soviet,10522,254. TB,第254坦克旅
+12135,units,157/australian,11287,25. AUS Bde,澳大利亚第25旅
+12141,units,270/uk,11842,25. East Africa Bde.,东非第25旅
+12144,units,119/soviet,10878,25. Guards RD,近卫第25步兵师
+12146,units,52/hungarian,10489,25. Hadosztály,匈牙利第25师
+12155,units,240/german,11597,25. PzD (Rst),第25装甲师（残部）
+12168,units,100/yugoslavian_s,10667,25. pd NOVJ,南斯拉夫人民解放军第25步兵师
+12172,units,145/soviet_a,11194,261. RD a,第261步兵师 a
+12174,units,6/soviet,10371,262. RD,第262步兵师
+12188,units,6/soviet,10371,266. RD,第266步兵师
+12195,units,6/soviet,10371,269. RD,第269步兵师
+12200,units,177/uk,11433,26. BR Armd Bde.,英国第26装甲旅
+12201,units,29/soviet,10449,26. CD,第26骑兵师
+12205,units,270/uk,11842,26. East Africa Bde.,东非第26旅
+12214,units,57/indian,10949,26. Indian ID,印度第26步兵师
+12215,units,134/us,11038,26. Infantry Reg.,第26步兵团
+12228,units,6/soviet,10371,270. RD,第270步兵师
+12238,units,145/soviet_a,11194,273. RD a,第273步兵师 a
+12241,units,16/german,10394,275. ID,第275步兵师
+12242,units,6/soviet,10371,275. RD,第275步兵师
+12269,units,16/german,10394,27. ID,第27步兵师
+12273,units,6/soviet,10371,27. RD,第27步兵师
+12290,units,265/german,11801,281. Sich (Ma),第281警备师（主力）
+12291,units,266/german,11802,281. Sich (Tle),第281警备师（一部）
+12300,units,256/german,11688,285. Sich,第285警备师
+12301,units,266/german,11802,285. Sich (Tle),第285警备师（一部）
+12302,units,16/german,10394,286. ID,第286步兵师
+12303,units,17/german,10395,286. ID (Ma),第286步兵师（主力）
+12311,units,256/german,11688,287. Sich,第287警备师
+12316,units,282/italian,12256,28º RF 'Pavia',第28“帕维亚”步兵团
+12321,units,29/soviet,10449,28. CD,第28骑兵师
+12323,units,283/french,12262,28. DI Alp,第28山地步兵师
+12330,units,1/german,10364,28. JD,第28猎兵师
+12361,units,6/soviet,10371,291. RD,第291步兵师
+12379,units,81/german,10561,295. ID (-),第295步兵师（缺编）
+12382,units,17/german,10395,296. ID (Ma),第296步兵师（主力）
+12385,units,16/german,10394,297. ID,第297步兵师
+12390,units,16/german,10394,298. ID,第298步兵师
+12399,units,268/uk,11838,29. Bde Grp.,第29旅群
+12400,units,29/soviet,10449,29. CD,第29骑兵师
+12406,units,119/soviet,10878,29. Guards RD,近卫第29步兵师
+12413,units,65/german,10511,29. PzGrD,第29装甲掷弹兵师
+12415,units,6/soviet,10371,29. RD,第29步兵师
+12429,units,165/italian,11405,2ª Divisione libica,利比亚第2师
+12430,units,166/hungarian,11412,2. AD,匈牙利第2装甲师
+12432,units,169/german,11418,2. Alarm-Einheit,第2应急部队
+12436,units,37/uk,10467,2. BR Armd,英军第2装甲师
+12437,units,108/uk,10747,2. BR ID,英军第2步兵师
+12438,units,178/uk,11437,2. BR MD,英国第2机动师
+12454,units,183/free_french,11456,2. DCEO,法国第2远东殖民师
+12459,units,38/french,10871,2. DI,法国第2步兵师
+12462,units,187/french,11466,2. DINA,第2北非步兵师
+12469,units,191/slovak,11474,2. Divízia,第2师
+12472,units,193/czechoslovak_s,11477,2. Divize,捷克斯洛伐克第2师
+12477,units,196/free_french,11481,2. FF Bde.,第2自由法国旅
+12483,units,199/german,11490,2. FsjgD,第2空降猎兵师
+12491,units,44/soviet,10481,2. GTC,近卫第2坦克军
+12496,units,212/soviet,11528,2. Guards Cav Corps,近卫第2骑兵军
+12497,units,213/soviet,11529,2. Guards DNO,近卫第2民兵师
+12498,units,214/soviet,11531,2. Guards MC,近卫第2机械化军
+12499,units,215/soviet,11532,2. Guards MRD,近卫第2摩托化步兵师
+12506,units,219/hungarian,11544,2. Hegyi Br.,匈牙利第2山地旅
+12507,units,220/hungarian,11545,2. Hegyi PD,匈牙利第2山地步兵师
+12512,units,3/german,10367,2. Jg,第2猎兵师
+12520,units,229/uk,11575,2. MNBDO,第2机动海军基地防御部队
+12521,units,94/german,10643,2. Mar,第2海军步兵师
+12524,units,233/hungarian,11581,2. Mot. Bde,第2摩托化旅
+12533,units,239/hungarian,11590,2. Pancélos H,匈牙利第2装甲师
+12537,units,64/german,10773,2. PzD,第2装甲师
+12541,units,6/soviet,10371,2. RD,第2步兵师
+12551,units,243/uk,11620,2. Support Group,第2支援群
+12554,units,13/soviet,10389,2. TD,第2坦克师
+12556,units,71/soviet,10525,2. Tank Bde.,第2坦克旅
+12558,units,84/soviet,10970,2. UR,第2筑垒地域
+12566,units,74/finnish,10529,2. divisioona,第2师
+12568,units,251/finnish,11649,2. jääkäri prk.,第2猎兵旅
+12582,units,252/belgian,11664,2e DC,比利时第2骑兵师
+12606,units,6/soviet,10371,303. RD,第303步兵师
+12610,units,6/soviet,10371,304. RD,第304步兵师
+12614,units,16/german,10394,306. ID,第306步兵师
+12620,units,16/german,10394,309. ID,第309步兵师
+12625,units,286/italian,12396,30º RF 'Pisa',第30“比萨”步兵团
+12633,units,26/german,10430,30. ID (KG),第30步兵师（战斗群）
+12638,units,21/soviet,10399,30. RC,第30步兵军
+12658,units,6/soviet,10371,314. RD,第314步兵师
+12666,units,6/soviet,10371,318. RD,第318步兵师
+12669,units,6/soviet,10371,319. RD,第319步兵师
+12694,units,71/soviet,10525,31. Tank Bde.,第31坦克旅
+12697,units,112/german,11110,31. VGD,第31国民掷弹兵师
+12723,units,112/german,11110,326. VGD,第326国民掷弹兵师
+12726,units,26/german,10430,327. ID (KG),第327步兵师（战斗群）
+12732,units,26/german,10430,328. ID (KG),第328步兵师（战斗群）
+12736,units,16/german,10394,329. ID,第329步兵师
+12741,units,303/italian,12673,32° RF 'Sienna',第32“锡耶纳”步兵团
+12742,units,113/italian,10808,32º Reg. carri,第32坦克团
+12750,units,119/soviet,10878,32. Guards RD,近卫第32步兵师
+12756,units,304/indian,12684,32. Indian AD,印度第32装甲师
+12772,units,6/soviet,10371,331. RD,第331步兵师
+12779,units,80/german,10546,333. ID (Tle.),第333步兵师（一部）
+12781,units,6/soviet,10371,333. RD,第333步兵师
+12785,units,18/german,10396,334. ID (Tle),第334步兵师（一部）
+12791,units,6/soviet,10371,335. RD,第335步兵师
+12795,units,6/soviet,10371,336. RD,第336步兵师
+12817,units,119/soviet,10878,33. Guards RD,近卫第33步兵师
+12823,units,7/soviet,10372,33. Rifle Corps,第33步兵军
+12824,units,242/soviet,11607,33. SB,第33滑雪旅
+12830,units,112/german,11110,340. VGD,第340国民掷弹兵师
+12833,units,26/german,10430,342. ID (KG),第342步兵师（战斗群）
+12843,units,16/german,10394,346. ID,第346步兵师
+12845,units,276/german,11950,346. ID (bo),第346步兵师（固定守备）
+12850,units,145/soviet_a,11194,347. RD a,第347步兵师 a
+12855,units,133/german,11029,349. GrD,第349掷弹兵师
+12861,units,307/italian,12812,34º RF 'Livorno',第34“里窝那”步兵团
+12865,units,49/soviet,10630,34. Guards Rifle Corps,近卫第34步兵军
+12867,units,17/german,10395,34. ID (Ma),第34步兵师（主力）
+12870,units,21/soviet,10399,34. RC,第34步兵军
+12893,units,16/german,10394,355. ID,第355步兵师
+12895,units,6/soviet,10371,355. RD,第355步兵师
+12900,units,6/soviet,10371,357. RD,第357步兵师
+12913,units,22/soviet,10406,35. GRC,近卫第35步兵军
+12916,units,49/soviet,10630,35. Guards Rifle Corps,近卫第35步兵军
+12930,units,71/soviet,10525,35. Tank Bde.,第35坦克旅
+12936,units,27/soviet,10441,361. RR,第361步兵团
+12949,units,6/soviet,10371,366. RD,第366步兵师
+12960,units,311/italian,12909,36º RF 'Pistoia',第36“皮斯托亚”步兵团
+12961,units,86/uk,10616,36. Bde. Group,第36旅战斗群
+12968,units,119/soviet,10878,36. Guards RD,近卫第36步兵师
+12971,units,17/german,10395,36. ID (Ma),第36步兵师（主力）
+12983,units,313/german,12927,36. SS-Pol-GrD (KG),党卫军第36警察掷弹兵师（战斗群）
+12987,units,138/german,11065,36. WGD-SS,党卫军第36武装掷弹兵师
+12990,units,127/free_french,10964,36e DI,法国第36步兵师
+12997,units,18/german,10396,371. ID (Tle),第371步兵师（一部）
+13010,units,81/german,10561,376. ID (-),第376步兵师（缺编）
+13022,units,29/soviet,10449,37. CD,第37骑兵师
+13032,units,21/soviet,10399,37. RC,第37步兵军
+13034,units,24/soviet,10410,37. Rifle Bde.,第37步兵旅
+13036,units,13/soviet,10389,37. TD,第37坦克师
+13037,units,9/german,12696,37. US ID,美军第37步兵师
+13038,units,100/yugoslavian_s,10667,37. pd NOVJ,南斯拉夫人民解放军第37步兵师
+13045,units,279/soviet,12044,383. NKVD Reg.,第383内务人民委员部团
+13047,units,16/german,10394,384. ID,第384步兵师
+13049,units,315/soviet,12958,384. Naval Battalion,第384海军营
+13051,units,16/german,10394,385. ID,第385步兵师
+13054,units,18/german,10396,387. ID (Tle),第387步兵师（一部）
+13058,units,27/soviet,10441,388. RR,第388步兵团
+13059,units,16/german,10394,389. ID,第389步兵师
+13062,units,81/german,10561,389. ID (-),第389步兵师（缺编）
+13072,units,108/uk,10747,38. BR ID,英军第38步兵师
+13078,units,30/soviet,10480,38. GRD,近卫第38步兵师
+13080,units,49/soviet,10630,38. Guards Rifle Corps,近卫第38步兵军
+13084,units,6/soviet,10371,38. RD,第38步兵师
+13089,units,13/soviet,10389,38. TD,第38坦克师
+13100,units,6/soviet,10371,391. RD,第391步兵师
+13103,units,314/german,12957,392. ID (kroat.),第392步兵师（克罗地亚）
+13104,units,6/soviet,10371,392. RD,第392步兵师
+13122,units,318/german,13117,398. OFK,第398战地总指挥部
+13129,units,181/soviet_a,11451,39. CD a,第39骑兵师 a
+13149,units,167/soviet,11415,3. Abn. Corps,第3空降军
+13151,units,170/us,11419,3. Arm CCA,第3装甲师A战斗群
+13152,units,171/us,11420,3. Arm CCB,第3装甲师B战斗群
+13161,units,290/polish,12449,3. Carpathian Bde.,第3喀尔巴阡旅
+13173,units,188/french,11467,3. DIP,波兰第3步兵师
+13174,units,189/french,11468,3. DLC,第3轻装骑兵师
+13176,units,190/french,11470,3. DLM,第3轻机械化师
+13179,units,292/polish,12467,3. DPL,波兰第3军团步兵师
+13181,units,41/croatian,10752,3. Divizija,克罗地亚第3师
+13182,units,194/norwegian,11478,3. Dragon-Reg.,第3龙骑兵团
+13184,units,42/polish_s,10475,3. Dywizja Piechoty,波兰第3步兵师
+13187,units,200/soviet,11496,3. GCC,近卫第3骑兵军
+13193,units,152/german,11277,3. Geb,第3山地师
+13195,units,206/german,11515,3. Geb (Tle),第3山地师（一部）
+13200,units,212/soviet,11528,3. Guards Cav Corps,近卫第3骑兵军
+13203,units,216/soviet,11533,3. Guards Mech Corps,近卫第3机械化军
+13204,units,119/soviet,10878,3. Guards RD,近卫第3步兵师
+13205,units,49/soviet,10630,3. Guards Rifle Corps,近卫第3步兵军
+13215,units,221/german,11553,3. KD,德国第3骑兵师
+13216,units,222/swedish,11555,3. KR,瑞典第3骑兵团
+13219,units,224/yugoslavian,11558,3. Konica Div.,第3骑兵师
+13226,units,272/soviet,11860,3. MRR,第3摩托化步兵团
+13227,units,230/german,11578,3. Mar-ID,第3海军步兵师
+13247,units,137/german,11051,3. Pzgr,第3装甲掷弹兵师
+13248,units,294/german,12540,3. RAD-Div. z.b.V.,第3德意志帝国劳役特遣师
+13249,units,21/soviet,10399,3. RC,第3步兵军
+13255,units,296/south_african,12546,3. SA Bde.,南非第3旅
+13265,units,71/soviet,10525,3. Tank Bde.,第3坦克旅
+13271,units,249/uk,11646,3. (Malta) Infantry Bde.,第3（马耳他）步兵旅
+13289,units,301/free_french,12588,3e GTM,第3摩洛哥塔博尔群
+13291,units,302/free_french,12589,3e RTA,阿尔及利亚第3散兵团
+13310,units,16/german,10394,408. ID,第408步兵师
+13311,units,6/soviet_a,13298,408. RD,第408步兵师
+13316,units,319/italian,13127,40º RF 'Bologna',第40“博洛尼亚”步兵团
+13322,units,38/french,10871,40. DI,法国第40步兵师
+13340,units,6/soviet,10371,415. RD,第415步兵师
+13351,units,30/soviet,10480,41. GRD,近卫第41步兵师
+13365,units,6/soviet,10371,422. RD,第422步兵师
+13372,units,37/uk,10467,42. BR Armd,英军第42装甲师
+13374,units,38/french,10871,42. DI,法国第42步兵师
+13376,units,25/german,10417,42. JgD,第42猎兵师
+13395,units,147/soviet,11257,43. Rifle Division,第43步兵师
+13400,units,255/german,11687,444. SD,第444警备师
+13413,units,119/soviet,10878,44. Guards RD,近卫第44步兵师
+13428,units,256/german,11688,451. Sich,第451警备师
+13430,units,255/german,11687,454. SD,第454警备师
+13436,units,30/soviet,10480,45. GRD,近卫第45步兵师
+13451,units,306/german,12704,45. VGrD (Tle),第45国民掷弹兵师（一部）
+13461,units,281/soviet,12196,46. A,第46集团军
+13477,units,7/soviet,10372,46. Rifle Corps,第46步兵军
+13482,units,27/soviet,10441,476. RR,第476步兵团
+13492,units,38/french,10871,47. DI,法国第47步兵师
+13501,units,6/soviet,10371,47. RD,第47步兵师
+13515,units,108/uk,10747,48. BR ID,英军第48步兵师
+13518,units,119/soviet,10878,48. Guards RD,近卫第48步兵师
+13523,units,95/yugoslavian_s,10645,48. PD NOVJ,南斯拉夫人民解放军第48步兵师
+13537,units,160/german,11338,49. ID (bo.),第49步兵师（固定守备）
+13545,units,13/soviet,10389,49. TD,第49坦克师
+13550,units,320/italian,13147,4° Reg. Alpini,第4山地团
+13551,units,167/soviet,11415,4. Abn. Corps,第4空降军
+13554,units,277/uk,12137,4. BR Armd Bde,英国第4装甲旅
+13562,units,321/us,13162,4. Cavalry Bde.,第4骑兵旅
+13565,units,184/french,11459,4. DCr,法国第4装甲后备师
+13585,units,204/greek,11505,4. GRE Rgt,希腊第4团
+13586,units,44/soviet,10481,4. GTC,近卫第4坦克军
+13592,units,211/soviet,11526,4. Guards CC,近卫第4骑兵军
+13599,units,47/soviet,10484,4. Guards RB,近卫第4步兵旅
+13601,units,49/soviet,10630,4. Guards Rifle Corps,近卫第4步兵军
+13604,units,16/german,10394,4. ID,第4步兵师
+13611,units,324/german,13217,4. Kav. Br.,德国第4骑兵旅
+13620,units,62/new_zealand,10506,4. NZ Bde,新西兰第4旅
+13623,units,235/soviet,11584,4. Navy Div.,第4海军师
+13626,units,64/german,10773,4. PzD,第4装甲师
+13631,units,6/soviet,10371,4. RD,第4步兵师
+13643,units,297/swiss,12552,4. Sw ID,瑞士第4步兵师
+13655,units,298/free_french,12580,4e BFL,第4自由法国旅
+13656,units,300/belgian,12584,4e DI,比利时第4步兵师
+13658,units,253/dutch,11666,4e Div.,荷兰第4步兵师
+13663,units,340/free_french,13661,4e RTT,第4突尼斯步兵团
+13678,units,342/us,13668,506. Airborne Reg.,第506空降团
+13679,units,343/us,13669,506. Para Reg.,第506伞兵团
+13694,units,23/soviet,10408,50. RB,第50步兵旅
+13700,units,342/us,13668,511. Airborne Reg.,第511空降团
+13702,units,27/soviet,10441,514. RR,第514步兵团
+13714,units,30/soviet,10480,51. GRD,近卫第51步兵师
+13726,units,38/french,10871,52. DI,法国第52步兵师
+13735,units,7/soviet,10372,52. Rifle Corps,第52步兵军
+13744,units,38/french,10871,53. DI,法国第53步兵师
+13766,units,112/german,11110,545. VGD,第545国民掷弹兵师
+13768,units,133/german,11029,547. GrD,第547掷弹兵师
+13771,units,112/german,11110,547. VGD,第547国民掷弹兵师
+13798,units,273/soviet,11898,554. Mtn Rgt.,第554山地团
+13800,units,16/german,10394,556. ID,第556步兵师
+13805,units,133/german,11029,559. GrD,第559掷弹兵师
+13812,units,38/french,10871,55. DI,法国第55步兵师
+13823,units,27/soviet,10441,560. RR,第560步兵团
+13832,units,308/german,13754,563. GrD (Ma),第563掷弹兵师（主力）
+13833,units,309/german,13759,563. GrD (Tle),第563掷弹兵师（一部）
+13846,units,6/soviet,10371,56. RD,第56步兵师
+13859,units,30/soviet,10480,57. GRD,近卫第57步兵师
+13885,units,116/soviet,10860,58. Rifle Brigade,第58步兵旅
+13889,units,32/soviet,10819,591. Rifle Reg.,第591步兵团
+13892,units,148/french,11955,59. DLI,第59轻装步兵师
+13896,units,33/polish_s,10463,5 Dywizja Piechoty,波兰第5步兵师
+13901,units,167/soviet,11415,5. Abn. Corps,第5空降军
+13904,units,179/belgian,11445,5. CA,比利时第5军
+13905,units,289/soviet,12447,5. CC,第5骑兵军
+13908,units,335/canadian,13561,5. CDN Bde,加拿大第5旅
+13920,units,42/polish_s,10475,5. Dywizja Piechoty,波兰第5步兵师
+13924,units,202/german,11498,5. GD,第5山地师
+13927,units,203/soviet,11501,5. GMC,近卫第5机械化军
+13934,units,336/bulgarian_s,13590,5. Granicna Brigada,保加利亚第5边防旅
+13935,units,208/swiss,11519,5. Grenz,第5边防部队
+13936,units,89/soviet,10628,5. Guards CD,近卫第5骑兵师
+13939,units,47/soviet,10484,5. Guards RB,近卫第5步兵旅
+13941,units,119/soviet,10878,5. Guards RD,近卫第5步兵师
+13943,units,217/soviet,11536,5. Guards TC,近卫第5坦克军
+13948,units,55/swedish,10494,5. IR,第5步兵团
+13954,units,285/german,12333,5. Jg (Ma),第5猎兵师（主力）
+13960,units,228/german,11858,5. LwFD (Ma),德国第5空军野战师（主力）
+13962,units,120/soviet,10890,5. MC,第5机械化军
+13963,units,232/soviet,11580,5. Mech Corps,第5机械化军
+13965,units,337/new_zealand,13621,5. NZ Bde.,新西兰第5旅
+13966,units,293/soviet,12526,5. Naval Bde.,第5海军旅
+13971,units,326/polish,13238,5. Polish ID,波兰第5步兵师
+13972,units,64/german,10773,5. PzD,第5装甲师
+13978,units,296/south_african,12546,5. SA Bde.,南非第5旅
+13982,units,297/swiss,12552,5. Sw ID,瑞士第5步兵师
+13984,units,13/soviet,10389,5. TD,第5坦克师
+13985,units,71/soviet,10525,5. Tank Bde.,第5坦克旅
+13986,units,72/soviet,10526,5. Tank Corps,第5坦克军
+13987,units,111/hungarian,10785,5. Tartalék H,匈牙利第5后备师
+13989,units,73/us,10527,5. US Armd,美军第5装甲师
+13993,units,250/norwegian,11648,5. divisjon,第5师
+13995,units,299/free_french,12581,5e DB,法国第5装甲师
+13999,units,339/free_french,13660,5e RTM,摩洛哥第5散兵团
+14003,units,16/german,10394,600. ID,第600步兵师
+14016,units,16/german,10394,60. ID,第60步兵师
+14018,units,287/german,12409,60. ID (mot.) (-),第60摩托化步兵师（缺编）
+14034,units,29/soviet,10449,61. CD,第61骑兵师
+14041,units,21/soviet,10399,61. RC,第61步兵军
+14044,units,75/spanish,10530,61a División,第61师
+14064,units,21/soviet,10399,62. RC,第62步兵军
+14066,units,7/soviet,10372,62. Rifle Corps,第62步兵军
+14068,units,331/spanish,13385,62a División de Montaña,第62山地师
+14100,units,7/soviet,10372,64. Rifle Corps,第64步兵军
+14110,units,325/soviet,13233,65. NRB,第65海军步兵旅
+14125,units,30/soviet,10480,66. GRD,近卫第66步兵师
+14126,units,130/soviet,10990,66. MR Bde,第66摩托化步兵旅
+14127,units,21/soviet,10399,66. RC,第66步兵军
+14128,units,6/soviet,10371,66. RD,第66步兵师
+14130,units,7/soviet,10372,66. Rifle Corps,第66步兵军
+14132,units,330/us,13346,67. Armd Rgt,第67装甲团
+14137,units,6/soviet,10371,67. RD,第67步兵师
+14139,units,346/german,13870,688. GrR,第688掷弹兵团
+14143,units,30/soviet,10480,68. GRD,近卫第68步兵师
+14144,units,16/german,10394,68. ID,第68步兵师
+14146,units,17/german,10395,68. ID (Ma),第68步兵师（主力）
+14156,units,17/german,10395,69. ID (Ma),第69步兵师（主力）
+14159,units,325/soviet,13233,69. NRB,第69海军步兵旅
+14160,units,21/soviet,10399,69. RC,第69步兵军
+14163,units,71/soviet,10525,69. Tank Bde.,第69坦克旅
+14175,units,175/uk,11429,6. BR Abn,英国第6空降师
+14178,units,179/belgian,11445,6. CA,比利时第6军
+14179,units,289/soviet,12447,6. CC,第6骑兵军
+14186,units,118/soviet,10872,6. DNO,第6民兵师
+14188,units,192/swiss_a,11475,6. Division,第6师
+14195,units,151/german,11276,6. GEB,第6山地师
+14201,units,204/greek,11505,6. GRE Rgt,希腊第6团
+14208,units,208/swiss,11519,6. Grenz,第6边防部队
+14210,units,89/soviet,10628,6. Guards CD,近卫第6骑兵师
+14215,units,49/soviet,10630,6. Guards Rifle Corps,近卫第6步兵军
+14240,units,21/soviet,10399,6. RC,第6步兵军
+14242,units,295/uk,12543,6. RTR,第6皇家坦克团
+14249,units,297/swiss,12552,6. Sw ID,瑞士第6步兵师
+14257,units,305/german,12703,6. VGrD (Ma),第6国民掷弹兵师（主力）
+14262,units,100/yugoslavian_s,10667,6. pd NOVJ,南斯拉夫人民解放军第6步兵师
+14275,units,256/german,11688,707. Sich,第707警备师
+14279,units,264/german,11781,708. VGrD,第708国民掷弹兵师
+14290,units,7/soviet,10372,70. Rifle Corps,第70步兵军
+14295,units,16/german,10394,712. ID,第712步兵师
+14314,units,333/soviet,13522,71. Naval Brigade,第71海军旅
+14327,units,16/german,10394,72. ID,第72步兵师
+14328,units,17/german,10395,72. ID (Ma),第72步兵师（主力）
+14336,units,16/german,10394,73. ID,第73步兵师
+14338,units,18/german,10396,73. ID (Tle),第73步兵师（一部）
+14340,units,21/soviet,10399,73. RC,第73步兵军
+14345,units,350/soviet,14063,74. Navy Bde.,第74海军旅
+14347,units,6/soviet,10371,74. RD,第74步兵师
+14351,units,82/soviet,10572,75. FR,第75筑垒地域
+14354,units,17/german,10395,75. ID (Ma),第75步兵师（主力）
+14356,units,350/soviet,14063,75. Navy Bde.,第75海军旅
+14364,units,355/italian,14349,76º RF 'Napoli',第76“那不勒斯”步兵团
+14365,units,108/uk,10747,76. BR ID,英军第76步兵师
+14366,units,29/soviet,10449,76. CD,第76骑兵师
+14368,units,30/soviet,10480,76. GRD,近卫第76步兵师
+14373,units,293/soviet,12526,76. Naval Bde.,第76海军旅
+14383,units,30/soviet,10480,77. GRD,近卫第77步兵师
+14387,units,21/soviet,10399,77. RC,第77步兵军
+14403,units,147/soviet,11257,78. Rifle Division,第78步兵师
+14408,units,29/soviet,10449,79. CD,第79骑兵师
+14412,units,18/german,10396,79. ID (Tle),第79步兵师（一部）
+14416,units,7/soviet,10372,79. Rifle Corps,第79步兵军
+14424,units,35/soviet,10465,7. Abn. Bde.,第7空降旅
+14427,units,36/uk,10466,7. Armoured Div.,第7装甲师
+14430,units,179/belgian,11445,7. CA,比利时第7军
+14433,units,180/canadian,13160,7. CDN ID,加拿大第7步兵师
+14440,units,118/soviet,10872,7. DNO,第7民兵师
+14442,units,40/finnish,10473,7. Divisioona,第7师
+14444,units,42/polish_s,10475,7. Dywizja Piechoty,波兰第7步兵师
+14451,units,201/soviet,11497,7. GCD,近卫第7骑兵师
+14452,units,151/german,11276,7. GEB,第7山地师
+14467,units,49/soviet,10630,7. Guards Rifle Corps,近卫第7步兵军
+14468,units,50/soviet,10631,7. Guards Tank Corps,近卫第7坦克军
+14473,units,56/indian,10496,7. Indian Bde.,印度第7旅
+14477,units,31/hungarian,10451,7. LD,匈牙利第7轻型师
+14485,units,293/soviet,12526,7. Naval Bde.,第7海军旅
+14495,units,6/soviet,10371,7. RD,第7步兵师
+14516,units,253/dutch,11666,7e Div.,荷兰第7步兵师
+14532,units,6/soviet,10371,80. RD,第80步兵师
+14533,units,7/soviet,10372,80. Rifle Corps,第80步兵军
+14536,units,16/german,10394,81. ID,第81步兵师
+14541,units,18/german,10396,81. ID (Tle),第81步兵师（一部）
+14545,units,21/soviet,10399,81. RC,第81步兵军
+14548,units,75/spanish,10530,81a División,第81师
+14554,units,18/german,10396,82. ID (Tle),第82步兵师（一部）
+14579,units,7/soviet,10372,83. Rifle Corps,第83步兵军
+14587,units,6/soviet,10371,84. RD,第84步兵师
+14589,units,7/soviet,10372,84. Rifle Corps,第84步兵军
+14599,units,27/soviet,10441,867. RR,第867步兵团
+14601,units,357/italian,14591,86º RF 'Sabratha',第86“塞卜拉泰”步兵团
+14605,units,26/german,10430,86. ID (KG),第86步兵师（战斗群）
+14606,units,17/german,10395,86. ID (Ma),第86步兵师（主力）
+14610,units,27/soviet,10441,871. RR,第871步兵团
+14612,units,27/soviet,10441,876. RR,第876步兵团
+14615,units,322/french,14551,87. DIA,阿尔及利亚第87步兵师
+14621,units,358/italian,14613,88º RF 'Friuli',第88“弗留利”步兵团
+14623,units,150/us,11274,88. Glider Reg.,第88滑翔机团
+14631,units,21/soviet,10399,89. RC,第89步兵军
+14632,units,6/soviet,10371,89. RD,第89步兵师
+14633,units,7/soviet,10372,89. Rifle Corps,第89步兵军
+14634,units,9/us,12225,89. US ID,美军第89步兵师
+14639,units,172/uk,11424,8. Armoured Bde.,第8装甲旅
+14658,units,40/finnish,10473,8. Divisioona,第8师
+14662,units,203/soviet,11501,8. GMC,近卫第8机械化军
+14665,units,44/soviet,10481,8. GTC,近卫第8坦克军
+14668,units,47/soviet,10484,8. Guards RB,近卫第8步兵旅
+14675,units,54/indian,10493,8. IND ID,印度第8步兵师
+14684,units,11/soviet,10386,8. MRD,第8摩托化步兵师
+14686,units,275/soviet,11928,8. NKVD MRD,内务人民委员部第8摩托化步兵师
+14691,units,356/german,14491,8. PzD (Tle.),第8装甲师（一部）
+14702,units,329/swiss,13260,8. Sw. GebirgsDiv.,瑞士第8山地师
+14704,units,13/soviet,10389,8. TD,第8坦克师
+14715,units,30/soviet,10480,90. GRD,近卫第90步兵师
+14729,units,29/soviet,10449,91. CD,第91骑兵师
+14735,units,21/soviet,10399,91. RC,第91步兵军
+14740,units,69/soviet,10522,91. TB,第91坦克旅
+14742,units,359/italian,14727,92º RF 'Basilicata',第92“巴斯利卡塔”步兵团
+14743,units,30/soviet,10480,92. GRD,近卫第92步兵师
+14745,units,21/soviet,10399,92. RC,第92步兵军
+14755,units,6/soviet,10371,93. RD,第93步兵师
+14762,units,7/soviet,10372,94. Rifle Corps,第94步兵军
+14770,units,7/soviet,10372,95. Rifle Corps,第95步兵军
+14777,units,106/soviet,10733,96. ITB,第96独立坦克营
+14791,units,23/soviet_a,10548,98. RB,第98步兵旅
+14792,units,21/soviet,10399,98. RC,第98步兵军
+14793,units,6/soviet,10371,98. RD,第98步兵师
+14797,units,5/german,10370,99. Leichte,第99轻步兵师
+14798,units,6/soviet,10371,99. RD,第99步兵师
+14800,units,131/free_french,11018,99e RIA,法国第99山地步兵团
+14802,units,34/italian,10464,9º Reg. bersaglieri,第9轻步兵团
+14824,units,198/german,11844,9. FjD,第9空降猎兵师
+14841,units,26/german,10430,9. ID (KG),第9步兵师（战斗群）
+14843,units,55/swedish,10494,9. IR,第9步兵团
+14846,units,316/soviet,12976,9. KD,第9骑兵师
+14847,units,31/hungarian,10451,9. LD,匈牙利第9轻型师
+14872,units,71/soviet,10525,9. Tank Bde.,第9坦克旅
+14873,units,72/soviet,10526,9. Tank Corps,第9坦克军
+14878,units,247/us,13269,9. US Armd CCB,美军第9装甲师B战斗群
+14879,units,248/us,11634,9. US Armd CCR,美军第9装甲师R战斗群
+14889,units,77/us,10533,9th Armd CCA,第9装甲师A战斗群
+14890,units,78/us,10534,9th Armd CCB,第9装甲师B战斗群
+14891,units,79/us,10535,9th Armd CCR,第9装甲师R战斗群
+14894,units,360/german,14893,A.-Schützen-Reg. 962,第962非洲步枪团
+14911,units,361/german,14910,Al. Einh. (2),应急部队（2）
+14914,units,362/german,14913,Alarm Btl. (2),应急营（2）
+14929,units,363/german,14928,Ausb-Div. 464,第464训练师
+14955,units,365/italian_a,14953,Batteria 763,第763炮兵连
+14984,units,368/romanian,14982,Brig. 2 Fort.,罗马尼亚第2要塞旅
+14987,units,367/romanian,14979,Brig. 5 Cav.,罗马尼亚第5骑兵旅
+15020,units,370/romanian,15017,Brigadă 104 Munte,罗马尼亚第104山地旅
+15088,units,371/german,15087,DGr. Bether (KG2),“贝瑟”师级战斗群（2）
+15102,units,372/german,15100,Div.Nr. 178,第178师
+15108,units,372/german,15100,Div.Nr. 465,第465师
+15114,units,373/german,15113,Div. 463,第463师
+15126,units,374/german,15123,Div. z.b.V 610,第610特遣师
+15135,units,375/german,15128,Div. z.b.V. 610,第610特遣师
+15145,units,376/german,15144,Division 408,第408师
+15179,units,378/romanian_s,15158,Divizia 18 Munte,罗马尼亚第18山地师
+15193,units,380/romanian,15160,Divizia 1 Infanterie,罗马尼亚第1步兵师
+15197,units,379/romanian_s,15159,Divizia 1. Munte,罗马尼亚第1山地师
+15221,units,382/romanian,15188,Divizia 5 Cav Mot.,罗马尼亚第5摩托化骑兵师
+15226,units,377/romanian,15161,Divizia 6,罗马尼亚第6师
+15227,units,383/romanian,15222,Divizia 6 Cavalerie,罗马尼亚第6骑兵师
+15233,units,380/romanian,15160,Divizia 7 Infanterie,罗马尼亚第7步兵师
+15239,units,380/romanian,15160,Divizia 8 Infanterie,罗马尼亚第8步兵师
+15243,units,377/romanian,15161,Divizia 9,罗马尼亚第9师
+15247,units,384/romanian_s,15196,Divizia 9. Cavalerie,罗马尼亚第9骑兵师
+15248,units,381/romanian_s,15185,Divizia 9. Infanterie,罗马尼亚第9步兵师
+15250,units,385/romanian,15249,Divizia Garda (2),罗马尼亚近卫师（2）
+15252,units,386/romanian,15251,Divizia Graniceri (2),罗马尼亚边防师（2）
+15260,units,389/romanian_s,15257,Divizie 14. de Instructie,罗马尼亚第14训练师
+15261,units,388/romanian_s,15256,Divizie 15 de Instructie,罗马尼亚第15训练师
+15265,units,388/romanian_s,15256,Divizie 1 de Instructie,罗马尼亚第1训练师
+15270,units,387/romanian_s,15255,Divizie 21 Infanterie,罗马尼亚第21步兵师
+15273,units,387/romanian_s,15255,Divizie 3 Infanterie,罗马尼亚第3步兵师
+15274,units,388/romanian_s,15256,Divizie 3 de Instructie,罗马尼亚第3训练师
+15275,units,389/romanian_s,15257,Divizie 3. de Instructie,罗马尼亚第3训练师
+15278,units,388/romanian_s,15256,Divizie 6 de Instructie,罗马尼亚第6训练师
+15328,units,391/german,15324,FJ-Reg. 5,第5空降猎兵团
+15344,units,392/soviet,15343,FR Proskurov 2,普罗斯库罗夫第2筑垒地域
+15350,units,393/soviet,15349,FR Sortavala 2,索尔塔瓦拉第2筑垒地域
+15355,units,394/soviet,15353,FR Vyborg 3,维堡第3筑垒地域
+15359,units,395/soviet,15358,FR Zhitomir 2,日托米尔第2筑垒地域
+15396,units,397/german,15393,FjR 4,第4空降猎兵团
+15450,units,402/german,15448,Garnison 3,第3驻军
+15461,units,403/german,15460,Gebirgs-Reg. 85,第85山地团
+15463,units,404/german,15462,Gebirgsjäger-Reg. 143,第143山地猎兵团
+15475,units,406/german,15474,Gr.Reg. 736,第736掷弹兵团
+15603,units,409/german,15602,Gr-Reg. 755,第755掷弹兵团
+15610,units,410/german,15608,Grenadier-Reg. 423,第423掷弹兵团
+15738,units,412/german,15736,IR 310.,第310步兵团
+15756,units,413/german,15746,IR. 307,第307步兵团
+15764,units,413/german,15746,IR. 349,第349步兵团
+15811,units,414/german,15806,Infanterie-Reg. 721,第721步兵团
+15842,units,415/german,15841,KG Junck (2),容克战斗群（2）
+15852,units,416/german,15851,KG Mathias (2),马蒂亚斯战斗群（2）
+15854,units,417/german,15853,KG Ohlen (2),奥伦战斗群（2）
+15865,units,418/german,15864,KG SS 'Schill' (2),党卫军“席尔”战斗群（2）
+15868,units,419/german,15867,KG SS 'Volkmann' (2),党卫军“福尔克曼”战斗群（2）
+15889,units,420/german,15887,KG 'Bach' (3),巴赫战斗群（3）
+15965,units,421/german,15964,Korück 550,第550后方地区指挥部
+15967,units,422/german,15966,Korück 590.,第590后方地区指挥部
+16041,units,423/soviet,16039,Moscow Militia (3),莫斯科民兵（3）
+16065,units,424/soviet,16063,Odessa Fortress (3),敖德萨要塞（3）
+16069,units,425/soviet,16067,Odessa Workers (3),敖德萨工人（3）
+16076,units,426/german,16075,Ost btl. 561,第561东部营
+16090,units,427/german,16088,Panzer-Reg. 33,第33装甲团
+16120,units,428/german,16119,Pol. Rgt. 15,第15警察团
+16134,units,429/german,16133,Pt. 208,208高地
+16142,units,430/german,16137,PzBr. 112,第112装甲旅
+16152,units,431/german,16151,PzD 'Feldherrnhalle' 2,第2“统帅堂”装甲师
+16172,units,432/german,16171,PzJg. Abt. 662,第662坦克歼击营
+16175,units,433/german,16173,PzJg-Br. 3,第3坦克歼击旅
+16190,units,434/german,16189,Pz. Abt. 500,第500坦克营
+16212,units,437/german,16208,Pzgr-Reg. 2 HG,第2“赫尔曼·戈林”装甲掷弹兵团
+16213,units,438/german,16209,Pzgr-Reg. 2 Sardinien,第2撒丁岛装甲掷弹兵团
+16223,units,435/german,16222,Pzgr-Reg. 86,第86装甲掷弹兵团
+16235,units,440/italian,16234,RF 20 'Brescia',第20“布雷西亚”步兵团
+16237,units,441/italian,16236,RF 28 'Pavia',第28“帕维亚”步兵团
+16239,units,442/italian,16238,RF 40 'Bologna',第40“博洛尼亚”步兵团
+16241,units,443/italian,16240,RF 46 'Reggio',第46“雷焦”步兵团
+16243,units,444/italian,16242,RF 60 'Calabria',第60“卡拉布里亚”步兵团
+16245,units,445/italian,16244,RF 88 'Friuli',第88“弗留利”步兵团
+16262,units,446/italian,16261,RM 66 'Trieste',第66“的里雅斯特”摩托化步兵团
+16266,units,447/german,16265,RR. 2,第2骑兵团
+16302,units,450/portugese,16301,Reg. de Cavalaria N.º 6,葡萄牙第6骑兵团
+16304,units,451/portugese,16303,Reg. de Engenharia N.º 3,葡萄牙第3工兵团
+16309,units,452/portugese,16305,Reg. de Infantaria N.º 13,葡萄牙第13步兵团
+16314,units,452/portugese,16305,Reg. de Infantaria N.º 3,葡萄牙第3步兵团
+16317,units,452/portugese,16305,Reg. de Infantaria N.º 6,葡萄牙第6步兵团
+16318,units,452/portugese,16305,Reg. de Infantaria N.º 7,葡萄牙第7步兵团
+16349,units,453/french,16348,SF 2,第2设防区
+16386,units,454/german,16385,SS Pol. Rgt. 8,党卫军第8警察团
+16457,units,456/german,16456,SS-Inf.Br.2,党卫军第2步兵旅
+16471,units,458/german,16470,Schützen Brig. 9,第9步兵旅
+16474,units,459/german,16473,Schützen-Brig. 5,第5步兵旅
+16492,units,461/german,16491,Sich. Gr. (2),警备群（2）
+16495,units,462/german,16494,Sich. Reg. 610,第610警备团
+16498,units,463/german,16496,Sich. (3),警备部队（3）
+16500,units,464/german,16499,Sich. d. Bau. 2,第2工程保卫队
+16609,units,468/german,16607,V.St. Btl. (3),国民突击队营（3）
+16654,units,469/german,16653,Westwall 3,西墙3
+16663,units,470/soviet,16662,Workers Btls. (2),工人营（2）
+16670,units,470/soviet,16662,Workers Btls. (9),工人营（9）
+16738,units,471/german,16735,Äuß-Vtg-Zone (4),外围防御带（4）
+16740,units,471/german,16735,Äuß-Vtg-Zone (6),外围防御带（6）
+16780,units,476/german,16779,zbV. 905,第905特遣队

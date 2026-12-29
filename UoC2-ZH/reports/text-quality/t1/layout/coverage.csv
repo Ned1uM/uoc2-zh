@@ -33,6 +33,7 @@
 8355,离线回放,tooltip_sheet#post_text,1,未见异常
 8361,离线回放,tooltip_sheet#details_text,0,未见异常
 8366,离线回放,tooltip_sheet#details_text,1,未见异常
+8368,离线回放,tooltip_sheet#details_text,0,未见异常
 8370,离线回放,tooltip_sheet#details_text,0,未见异常
 8379,离线回放,tooltip_sheet#super_text,1,未见异常
 8389,离线回放,tooltip_sheet#super_text,0,未见异常
@@ -60,6 +61,7 @@
 8630,离线回放,tooltip_legend#details_1_text,0,未见异常
 8633,离线回放,tooltip_legend#bullet,1,未见异常
 8635,离线回放,tooltip_legend#details_3_text,1,未见异常
+8641,离线回放,tooltip_legend#bullet,0,未见异常
 8644,离线回放,tooltip_legend#details_1_text,1,未见异常
 8655,离线回放,tooltip_legend#details_3_text,1,未见异常
 8664,离线回放,tooltip_legend#details_3_text,1,未见异常
@@ -120,6 +122,7 @@
 9530,离线回放,tutorial_scripted#main_text,0,未见异常
 9542,离线回放,tutorial_scripted#main_text,1,未见异常
 9545,离线回放,tutorial_scripted#main_text,1,未见异常
+9561,离线回放,tutorial_scripted#orders_text,0,未见异常
 9562,离线回放,tutorial_scripted#orders_text,0,未见异常
 9563,离线回放,tutorial_scripted#orders_text,0,未见异常
 9573,离线回放,tutorial_scripted#tips_text,0,未见异常
@@ -128,6 +131,7 @@
 9590,离线回放,tutorial_scripted#main_text,0,未见异常
 9592,离线回放,tutorial_scripted#main_text,0,未见异常
 9596,离线回放,tutorial_scripted#main_text,1,未见异常
+9619,离线回放,tutorial_scripted#orders_text,0,未见异常
 9630,离线回放,tutorial_scripted#tips_text,0,未见异常
 9632,离线回放,tutorial_scripted#main_text,0,未见异常
 9633,离线回放,tutorial_scripted#main_text,0,未见异常

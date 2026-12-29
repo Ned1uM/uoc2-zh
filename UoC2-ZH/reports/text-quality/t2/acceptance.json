@@ -1,0 +1,50 @@
+{
+  "checked_by_group": {
+    "entities": 123,
+    "hqs": 16,
+    "units": 758
+  },
+  "d1_150": {
+    "baseline": 0,
+    "enroute_new": 3,
+    "improved": 0,
+    "new": 7,
+    "new_issues": {
+      "未来战役徽章包络": 7,
+      "模型墨迹重叠": 5,
+      "边框净距": 1
+    },
+    "new_title_ids": [
+      11078,
+      11611,
+      12482,
+      15735,
+      15805,
+      16007
+    ],
+    "pairs": 207,
+    "proposed": 7
+  },
+  "dictionary_keys_after_simulation": 16852,
+  "live_game_tested": false,
+  "protected_unchanged_in_t2": 50,
+  "reviewed_drafts": 339,
+  "saved_or_installed": false,
+  "t1_original_sample_exceptions": [
+    8368,
+    8641
+  ],
+  "t2": 187,
+  "test_kind": "in-memory text overlays and offline D1 image metrics only",
+  "unit_reuse": {
+    "affected": {
+      "deployment": 455,
+      "prepositioned": 1,
+      "reinforcement": 50
+    },
+    "new_same_scenario_names": [],
+    "original_sets": 28871,
+    "proposed_sets": 28871
+  },
+  "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+}

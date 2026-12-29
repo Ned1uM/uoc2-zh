@@ -1,4 +1,4 @@
-"""Read-only T0/T1 checks. All outputs are compared in place. No application or display launch."""
+"""Read-only T0–T2 checks. All outputs are compared in place. No application or display launch."""
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import csv
@@ -26,7 +26,12 @@ JOBS = [
     ("t1/tooltips/collect.py",), ("t1/tooltips/replay_supply.py",),
     ("t1/tooltips/replay_combat.py",), ("t1/reorg/replay.py",),
     ("t1/compile_review.py",), ("t1/layout/replay.py",), ("t1/build_view.py",),
-    ("t1/test_view.cjs",), ("../../tools/project_status.py",),
+    ("t1/test_view.cjs",), ("t2/units/context.py",), ("t2/units/review.py",),
+    ("t2/entities/review.py",), ("t2/entities/review.py","--findings"), ("t2/entities/native_routes.py",),
+    ("t2/hqs/context.py","--complete","--game",GAME), ("t2/hqs/context.py","--combos","--game",GAME),
+    ("t2/units_focus/review.py",), ("t2/compile_t2.py",), ("t2/measure.py",),
+    ("t2/measure_d1.py",), ("t2/accept.py",), ("t2/view.py",), ("t2/test_view.cjs",),
+    ("../../tools/project_status.py",),
     ("../../tools/check_queue.py","--complete","--summary")
 ]
 
@@ -62,13 +67,23 @@ def cross_check():
             and len(entries)==check["coverage"]==check["scope"]==len(audit)==2905
             and len(keys)==len(proposals)==layout["proposals"]==check["proposed"]
             and keys=={n for n,v in entries.items() if v["decision"]=="建议修改"}
-            and len(protected)==50 and protected.isdisjoint(keys)
-            and set(check["protected_counterexamples"])=={8368,8641}
-            and set(check["linked_proposals_on_hold"])=={8370,8744}
+            and len(protected)==50 and protected & keys == {8368,8641}
+            and set(check["sample_exceptions"])=={8368,8641}
+            and set(check["approved_corrections"])=={8368,8370,8641,8744} and not check["linked_proposals_on_hold"]
             and summary["priorities"]==check["priorities"]
             and not layout["line_edge_alerts"] and not layout["live_game_tested"]
-            and sum(v["count"] for s in layout["grid"].values() for v in s.values())==906):
+            and sum(v["count"] for s in layout["grid"].values() for v in s.values())==930):
         raise ValueError("复核范围、联动或排版统计有变化")
+    t2=state["t2"]
+    second=json.loads((ROOT/"t2/summary.json").read_text(encoding="utf8"))
+    metrics=json.loads((ROOT/"t2/acceptance.json").read_text(encoding="utf8"))
+    if any(second["totals"][k]!=t2[f] for k,f in fields.items() if k!="暂缓"):
+        raise ValueError("T2 分类统计与项目状态不符")
+    if not (second["entries"]==t2["scope"]==8664 and t2["priorities"]==second["priorities"]
+            and metrics["d1_150"]["new_title_ids"]==t2["d1_150_risk_titles"]
+            and metrics["reviewed_drafts"]==check["proposed"]+t2["proposed"]==339
+            and not t2["proposals_applied"] and not t2["in_game_tested"]):
+        raise ValueError("T2 与基线不一致")
     for p in ROOT.rglob("*.md"):
         for url in re.findall(r"\[[^\]\n]*\]\(([^)]+)\)",p.read_text(encoding="utf8")):
             if not url.startswith(("#","https://")) and not (p.parent/url.split("#")[0]).exists():

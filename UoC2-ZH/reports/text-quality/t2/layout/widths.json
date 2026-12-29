@@ -1,0 +1,29 @@
+{
+  "confirmed_missing_cases": [],
+  "enhanced_levels": {
+    "100": {
+      "advance": 427,
+      "replay": 9
+    },
+    "150": {
+      "advance": 427,
+      "replay": 9
+    },
+    "200": {
+      "advance": 427,
+      "replay": 9
+    }
+  },
+  "entry_150": {
+    "仅文字进位": 170,
+    "入口待证": 9,
+    "存在边界依据": 8
+  },
+  "examples": 2616,
+  "live_game": false,
+  "metrics": "individual E1 controls or fragments. Unit panel model and emblem comparisons are in d1-pairs.csv.",
+  "missing_glyphs": [],
+  "proposals": 187,
+  "risks": [],
+  "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+}

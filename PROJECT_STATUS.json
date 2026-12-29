@@ -63,7 +63,7 @@
       8345
     ]
   },
-  "next_action": "T0 已建基线。T1 已复核 2,905 条，148 条建议未合并，273 条待补证，10 条暂缓。保留 8368、8641 原文，8370、8744 暂不交付。后续按方案转 T2 军事专名。暂停新增字体适配，D3 等待安装确认。",
+  "next_action": "T1、T2 已有 339 条拟译，含四条已核准订正。T3 按战时通行地名联查地图、目标、关名与简报。先复核，不合并，暂停字体适配和 D3 安装。",
   "evidence": "v1.5.3-stable-acceptance.md",
   "enhancement": {
     "version": "v1.1.0",
@@ -267,7 +267,7 @@
   "text_quality_review": {
     "plan": "UoC2-ZH/reports/text-quality/PLAN.md",
     "base_commit": "3aaed7a4ff7a713725b010119a7f6c635f4c6669",
-    "stage": "T1",
+    "stage": "T3",
     "review_only": true,
     "merge_authorized": false,
     "font_adaptation_paused": true,
@@ -285,32 +285,78 @@
       "priority": 103,
       "state": "reviewed_with_open_items",
       "coverage": 2905,
-      "retained": 2185,
+      "retained": 2183,
       "prior_evidence": 268,
-      "protected": 21,
-      "proposed": 148,
+      "protected": 19,
+      "proposed": 152,
       "priorities": {
-        "P1": 98,
-        "P2": 40,
+        "P1": 100,
+        "P2": 42,
         "P3": 10
       },
       "pending_evidence": 273,
       "narratives_for_t4": 135,
       "deferred": 10,
-      "protected_counterexamples": [
-        8368,
-        8641
-      ],
-      "linked_proposals_on_hold": [
-        8370,
-        8744
-      ],
+      "linked_proposals_on_hold": [],
       "proposals_applied": 0,
       "in_game_tested": false,
       "report": "UoC2-ZH/reports/text-quality/t1/README.md",
       "summary": "UoC2-ZH/reports/text-quality/t1/summary.json",
-      "layout": "UoC2-ZH/reports/text-quality/t1/layout/summary.json"
+      "layout": "UoC2-ZH/reports/text-quality/t1/layout/summary.json",
+      "sample_exceptions": [
+        8368,
+        8641
+      ],
+      "approved_corrections": [
+        8368,
+        8370,
+        8641,
+        8744
+      ],
+      "tutorial_links": [
+        9561,
+        9563,
+        9619
+      ]
     },
-    "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+    "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696",
+    "t2": {
+      "scope": 8664,
+      "priority": 347,
+      "state": "reviewed_with_open_items",
+      "retained": 5351,
+      "prior_evidence": 2988,
+      "protected": 11,
+      "proposed": 187,
+      "priorities": {
+        "P2": 186,
+        "P3": 1
+      },
+      "pending_evidence": 127,
+      "d1_150_risk_titles": [
+        11078,
+        11611,
+        12482,
+        15735,
+        15805,
+        16007
+      ],
+      "in_game_tested": false,
+      "proposals_applied": 0,
+      "report": "UoC2-ZH/reports/text-quality/t2/README.md",
+      "summary": "UoC2-ZH/reports/text-quality/t2/summary.json"
+    },
+    "t3": {
+      "scope": 3990,
+      "state": "in_progress",
+      "approved_place_name": {
+        "name": "但泽",
+        "ids": [
+          1206,
+          5633
+        ]
+      },
+      "policy": "优先战时通行名称，地图、目标和简报尽量统一。共用键和架空路线逐处判断。"
+    }
   }
 }

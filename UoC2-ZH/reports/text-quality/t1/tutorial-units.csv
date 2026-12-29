@@ -1,0 +1,4 @@
+﻿n,chapter,unit,title,white,kind,blue,before,text,sources
+9561,8,8,12562,美军第2装甲师B战斗群,us_arm_cc_42,美军装甲战斗群,将美军第2装甲师B战斗指挥部移入“第2控制区”目标。,将美军第2装甲师B战斗群移入“第2控制区”目标。,base/data/scenarios/tutorial_8.usc/scenarios/tutorial_8/units.yml base/data/scenarios/tutorial_8.usc/units.yml base/data/entity_types/unit_types/us_arm_cc_42.yml
+9563,8,7,12561,美军第2装甲师A战斗群,us_arm_cc_42,美军装甲战斗群,让美军第2装甲师A战斗指挥部沿铁路前进，越过那支薄弱的部队，进入亚历山大。,让美军第2装甲师A战斗群沿铁路绕过那支虚弱单位，进入亚历山大。,base/data/scenarios/tutorial_8.usc/scenarios/tutorial_8/units.yml base/data/scenarios/tutorial_8.usc/units.yml base/data/entity_types/unit_types/us_arm_cc_42.yml
+9619,91,8,12562,美军第2装甲师B战斗群,us_arm_cc_42,美军装甲战斗群,将美军第2装甲师B战斗指挥部向南移动 1 格，再把鼠标悬停在“抢渡大桥”目标上的敌方单位上。,将美军第2装甲师B战斗群向南移动 1 格，再把鼠标悬停在“抢渡大桥”目标上的敌方单位上。,base/data/scenarios/tutorial_91.usc/scenarios/tutorial_91/units.yml base/data/scenarios/tutorial_91.usc/units.yml base/data/entity_types/unit_types/us_arm_cc_42.yml
