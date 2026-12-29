@@ -49,7 +49,7 @@
 {"n": 7595, "note": "挪威行动令德海军半数以上水面舰船沉没或失战力，陆空控制海岸，盟军无空掩护难守而仍登陆两地。 对照 id_situation_s_trondheim_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7606, "note": "1941年3月27日、签约两天后政变、彼得二世拒绝批准三国条约、德国入侵点燃宗教民族分裂，原译准确。 对照 id_situation_s_unternehmen_25_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7607, "note": "法国陷落后英方先占挪威的假想叙述，瑞典铁矿出口受威胁，德军施压；保留原文反事实。 对照 id_situation_s_unternehmen_tiger_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。"}
-{"n": 7611, "note": "守卫莱茵河行动（7387），美军最薄防区、天气迫盟军飞机停飞，1940与现今的差异。 对照 id_situation_s_wacht_am_rhein_c_wacht_am_rhein_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7611, "note": "专项复核（导演剪辑版 1.1）　以“贸然”保留 ill-advised 的评价，穿越阿登和恶劣天气停飞两点明确，行动代号同步。 合并同义修饰，兼顾战役侧栏和简报两个框宽。", "text": "德军贸然发动代号为“守望莱茵”的攻势，直击美军防线最弱处。恶劣的天气迫使盟军飞机停飞。德军装甲师再度试图以闪电战穿越阿登……然而，时局早已不同于决定命运的1940年夏天。"}
 {"n": 7614, "note": "德国重军备经济波动、瑞典铁矿经挪威沿岸运送、担忧盟军切运输而先控制挪丹。 对照 id_situation_s_wesertag_c_blitzkrieg_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7615, "note": "39集团军、0/1/2回合部署集群、不许退让及将失散官兵转为可战兵力点（8299、8758）均明确。 对照 id_dispatch_s_seydlitz_c_seydlitz_p_base（base/localization/eng/scenarios.yml）。", "text": "虽然今夏主攻由南方集团军群承担，我们在中央地区仍有任务。\n你的主要目标是包围并消灭苏联第39集团军。\n苏军很可能沿整条战线零星施压，而我们的严格命令是不许退让。\n注意：中央集团军群可利用预备兵力池，\n在第0、1和2回合部署集群，以加强薄弱的前线。\n记住，将集群部署在失散官兵所在位置，\n可将他们作为可战兵力点加入该集群。\n"}
 {"n": 7616, "note": "红军冬季未能包围中央集团军群，6月德反击收缩突出部，塞德利茨须歼第39集团军和第11骑兵军。 对照 id_situation_s_seydlitz_c_seydlitz_p_base（base/localization/eng/scenarios.yml）。"}

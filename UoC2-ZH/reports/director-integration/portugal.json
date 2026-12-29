@@ -1,0 +1,30 @@
+{
+  "build": 25892462,
+  "baseline": "v1.5.3",
+  "baseline_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+  "dictionary_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696",
+  "cumulative_supplement_sha256": "6ab039e16b1b33ec04d1051ae92aafd5c0abd0616e484b1bdc042c7e0b4db38f",
+  "sha256": {
+    "tools/localization.pyc": "765d3d78bd05daaeaa5f9010dbf616543d30990a93b03e1c58e6c304dd1a4894",
+    "uoc2/state/game/actions/hq_force_pool.pyc": "43309ea4add6904d5fa99212568c022e594da055e498c217d48642543a7c5037",
+    "uoc2/game_world/ctrl.pyc": "627bfd2875afd01e7ae9e1239d377fbf8fd9db24eed02541ecdc1ab37cb2fee9"
+  },
+  "scene": "葡萄牙",
+  "mode": "热座盟军",
+  "unit": 737,
+  "hq": 6,
+  "reorg_event": {
+    "nationality": "portugese",
+    "turn": 1,
+    "equipment": "infantry",
+    "steps": 1,
+    "spec": null
+  },
+  "localization_key": "id_portugese_brief",
+  "before": "+1 ERR: id_portugese_brief 步兵，可用时间：1 回合",
+  "after": "+1 葡萄牙 步兵，可用时间：1 回合",
+  "baseline_top_keys": 16796,
+  "dictionary_top_keys": 16797,
+  "changed_existing_keys": 232,
+  "live_game_tested": false
+}

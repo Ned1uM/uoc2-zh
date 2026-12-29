@@ -62,7 +62,7 @@
 {"n": 7199, "note": "行动代号 Emergenza A 对应“紧急救援A”；关联实际关卡 dlc7/data/campaigns/fox.usc/scenarios/emergenza_a/main.yml。7631/7632显示解围后继续东非紧急攻势，保留代号 A。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7200, "note": "战事/进军/训练标题 Epirus Offensive 对应“伊庇鲁斯进攻”；关联实际关卡 dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7201, "note": "战事/进军/训练标题 Ethiopian Blitz 对应“埃塞俄比亚闪电战”；关联实际关卡 dlc6/data/campaigns/desert.usc/scenarios/ethiopian_blitz/main.yml。 保留标题的原有指向、行动代号或序号。"}
-{"n": 7202, "note": "行动代号 Exporter 对应“输出者行动”；关联实际关卡 dlc6/data/campaigns/desert.usc/scenarios/exporter/main.yml。 保留标题的原有指向、行动代号或序号。"}
+{"n": 7202, "note": "专项复核（导演剪辑版 1.1）　Exporter 作行动代号，采用简报已有的“出口商”，保留“行动”以标明性质。", "text": "出口商行动"}
 {"n": 7203, "note": "行动代号 Fall Blau II 对应“蓝色行动II”；关联实际关卡 dlc4/data/campaigns/stalingrad.usc/scenarios/fall_blau_2/main.yml。与7383同一 Fall Blau 系列，编号II正确；9000里程碑沿用蓝色行动II。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7204, "note": "行动代号 Fall Braun 对应“棕色行动”；关联实际关卡 dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_braun/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7205, "note": "行动代号 Fall Rot East 对应“东线红色行动”；关联实际关卡 dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_rot_east/main.yml。 保留标题的原有指向、行动代号或序号。"}
@@ -80,8 +80,8 @@
 {"n": 7217, "note": "战事/进军/训练标题 Gates of Moscow 对应“莫斯科大门”；关联实际关卡 dlc2/data/campaigns/barbarossa.usc/scenarios/gates_of_moscow/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7218, "note": "地理或地点标题 Gazala 对应“加扎拉”；关联实际关卡 dlc7/data/campaigns/fox.usc/scenarios/gazala/main.yml。 城市或目标同名序号 5770，一致。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7219, "note": "行动代号 Gewitterwolke 对应“雷雨行动”；关联实际关卡 dlc4/data/campaigns/stalingrad.usc/scenarios/gewitterwolke/main.yml。 保留标题的原有指向、行动代号或序号。"}
-{"n": 7220, "note": "地理或地点标题 Gomel-Rechitsa 对应“戈梅利-列奇察”；关联实际关卡 dlc8/data/campaigns/kursk.usc/scenarios/gomel/main.yml。 保留标题的原有指向、行动代号或序号。"}
-{"n": 7222, "note": "地理或地点标题 Gothic Line 对应“哥德防线”；关联实际关卡 base/data/campaigns/west.usc/scenarios/gothic_line/main.yml。 保留标题的原有指向、行动代号或序号。"}
+{"n": 7220, "note": "专项复核（导演剪辑版 1.1）　复合关名的后一城市 Rechitsa 与地图及目标同步为雷奇察。保留前一城市戈梅利及连接号。", "text": "戈梅利-雷奇察"}
+{"n": 7222, "note": "专项复核（导演剪辑版 1.1）　Gothic Line 与简报、态势已有的哥特防线一致，避免被误当成两条防线。", "text": "哥特防线"}
 {"n": 7223, "note": "战事/进军/训练标题 Disaster in Greece 对应“希腊的灾难”；关联实际关卡 dlc6/data/campaigns/desert.usc/scenarios/greek_disaster/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7224, "note": "行动代号 Herkules II 对应“海格力斯行动II”；关联实际关卡 dlc7/data/campaigns/fox.usc/scenarios/herkules_2/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7225, "note": "行动代号 Herkules I 对应“海格力斯行动I”；关联实际关卡 dlc7/data/campaigns/fox.usc/scenarios/herkules/main.yml。 保留标题的原有指向、行动代号或序号。"}
@@ -134,7 +134,7 @@
 {"n": 7294, "note": "行动代号 Overlord 对应“霸王行动”；关联实际关卡 base/data/campaigns/west.usc/scenarios/overlord/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7295, "note": "战事/进军/训练标题 Panzerschlacht Paris 对应“巴黎坦克战”；关联实际关卡 dlc1/data/campaigns/blitzkrieg.usc/scenarios/panzerschlacht_paris/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7296, "note": "行动代号 Unternehmen Blücher 对应“布吕歇尔行动”；关联实际关卡 dlc10/data/campaigns/ardennes.usc/scenarios/pariscannes/main.yml。 保留标题的原有指向、行动代号或序号。"}
-{"n": 7298, "note": "地理或地点标题 Po Valley 对应“波河流域”；关联实际关卡 base/data/campaigns/west.usc/scenarios/po_valley/main.yml。 保留标题的原有指向、行动代号或序号。"}
+{"n": 7298, "note": "专项复核（导演剪辑版 1.1）　战役目标是进军波河平原，地貌和正文均支持此称呼。并非把整个流域都作为占领范围。", "text": "波河平原"}
 {"n": 7299, "note": "地理或地点标题 The Polish Plain 对应“波兰平原”；关联实际关卡 dlc1/data/campaigns/blitzkrieg.usc/scenarios/polish_plain/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7300, "note": "地理或地点标题 Portugal 对应“葡萄牙”；关联实际关卡 dlc10/data/campaigns/ardennes.usc/scenarios/portugal/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7301, "note": "战事/进军/训练标题 Moravia-Prague 对应“摩拉维亚-布拉格战役”；关联实际关卡 dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/main.yml。 保留标题的原有指向、行动代号或序号。"}
@@ -201,12 +201,12 @@
 {"n": 7379, "note": "行动代号 Veritable and Grenade 对应“真实与手榴弹”；关联实际关卡 base/data/campaigns/west.usc/scenarios/veritable_and_grenade/main.yml。7609简报分别使用真实与手榴弹行动，标题含两个代号。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7380, "note": "战事/进军/训练标题 Vilnius-Białystok 对应“维尔纽斯-比亚韦斯托克战役”；关联实际关卡 dlc9/data/campaigns/berlin.usc/scenarios/vilnius/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7381, "note": "战事/进军/训练标题 Vistula-Oder 对应“维斯瓦河-奥得河战役”；关联实际关卡 dlc9/data/campaigns/berlin.usc/scenarios/vistula_oder/main.yml。 保留标题的原有指向、行动代号或序号。"}
-{"n": 7382, "note": "战事/进军/训练标题 Volturno Line 对应“沃土诺防线”；关联实际关卡 base/data/campaigns/west.usc/scenarios/volturno_line/main.yml。 保留标题的原有指向、行动代号或序号。"}
+{"n": 7382, "note": "专项复核（导演剪辑版 1.1）　Volturno 的现有正文写作沃尔图诺。关卡标题统一，保留防线类别。", "text": "沃尔图诺防线"}
 {"n": 7383, "note": "行动代号 Fall Blau I 对应“蓝色行动I”；关联实际关卡 dlc4/data/campaigns/stalingrad.usc/scenarios/voronezh/main.yml。与7203同一 Fall Blau 系列，编号I正确；保留当前关卡标题口径。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7384, "note": "战事/进军/训练标题 Voronezh-Kastornoye 对应“沃罗涅日-卡斯托尔诺耶”；关联实际关卡 dlc5/data/campaigns/don.usc/scenarios/voronezh_kastornoye/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7385, "note": "战事/进军/训练标题 Vyazma - Rzhev 对应“维亚济马 - 勒热夫”；关联实际关卡 dlc2/data/campaigns/barbarossa.usc/scenarios/vyazma_rzhev/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7386, "note": "行动代号 Wacht an der Donau 对应“多瑙河守望”；关联实际关卡 dlc9/data/campaigns/balaton.usc/scenarios/wacht_am_donau/main.yml。 保留标题的原有指向、行动代号或序号。"}
-{"n": 7387, "note": "行动代号 Wacht am Rhein 对应“守卫莱茵河”；关联实际关卡 base/data/scenarios/wacht_am_rhein.usc/scenarios/wacht_am_rhein/main.yml。 保留标题的原有指向、行动代号或序号。"}
+{"n": 7387, "note": "专项复核（导演剪辑版 1.1）　独立关卡的显示名采用既有资料和过场沿用的“守望莱茵”。同一代号在各段历史和任务简报同步。", "text": "守望莱茵"}
 {"n": 7388, "note": "行动代号 Herbstnebel 对应“秋雾行动”；关联实际关卡 base/data/campaigns/west.usc/scenarios/wacht_im_nordrhein/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7389, "note": "地理或地点标题 Wadi Akarit 对应“瓦迪阿卡利特”；关联实际关卡 base/data/campaigns/west.usc/scenarios/wadi_akarit/main.yml。 保留标题的原有指向、行动代号或序号。"}
 {"n": 7390, "note": "行动代号 Unternehmen Wal 对应“鲸鱼行动”；关联实际关卡 dlc10/data/campaigns/ardennes.usc/scenarios/wal/main.yml。 保留标题的原有指向、行动代号或序号。"}

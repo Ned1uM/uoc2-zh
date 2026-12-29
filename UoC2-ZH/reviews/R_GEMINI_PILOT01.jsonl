@@ -22,7 +22,7 @@
 {"n": 10807, "note": "132ª DC Ariete，DC 为装甲师，原称号采用音译阿里亚特，与现有命名体例一致。 dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 10808, "note": "Reg. carri 为 Reggimento carri，坦克团层级及132番号准确。 dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 10822, "note": "DC Littorio 对应装甲师及利托里奥称号，133番号正确。 dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 10823, "note": "Reg. carri 为坦克团，133番号吻合，原文与现译均带尾空格，现译保留。 dlc7/data/campaigns/fox.usc/units.yml"}
+{"n": 10823, "note": "专项复核（导演剪辑版 1.1）　133º 的团级与坦克兵种均保留。删除 carri 后的排版空格，词典键本身不改。", "text": "第133坦克团"}
 {"n": 10824, "note": "与10822同133ª DC Littorio，采用第133“利托里奥”装甲师的统一语序。 dlc1/data/campaigns/blitzkrieg.usc/units.yml", "text": "第133“利托里奥”装甲师"}
 {"n": 10827, "note": "Infantry Bde. (L) 对照同番号10828的 Lorried Inf. Bde.，车载术语统一。 dlc6/data/campaigns/desert.usc/units.yml", "text": "第133步兵旅（车载）"}
 {"n": 10828, "note": "Lorried Inf. Bde. 即车载步兵旅，133番号及与10827的车载术语对应。 dlc7/data/campaigns/fox.usc/units.yml"}

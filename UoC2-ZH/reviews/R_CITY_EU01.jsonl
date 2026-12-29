@@ -343,7 +343,7 @@
 {"n": 1436, "note": "Guben：地图标签及俄德译名可对应现译“古本”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0027_0024.yml"}
 {"n": 1437, "note": "Guelma：地图标签及俄德译名可对应现译“盖勒马”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0019_0040.yml"}
 {"n": 1438, "note": "Guernsey：地图标签及俄德译名可对应现译“根西岛”，保留合理历史名或音译；base/data/maps/english_channel/features/cities/0002_0005.yml"}
-{"n": 1439, "note": "Gurjev ：地图标签及俄德译名可对应现译“古里耶夫 ”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0053_0025.yml"}
+{"n": 1439, "note": "专项复核（导演剪辑版 1.1）　Gurjev 的原键和正文地名不变。只清除末尾空格，缩放标签仍需查锚点。", "text": "古里耶夫"}
 {"n": 1440, "note": "Györ：地图标签及俄德译名可对应现译“杰尔”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0028_0029.yml"}
 {"n": 1351, "note": "Görlitz：地图标签及俄德译名可对应现译“格尔利茨”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0027_0025.yml"}
 {"n": 1353, "note": "Göteborg：地图标签及俄德译名可对应现译“哥德堡”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0026_0018.yml"}
@@ -405,7 +405,7 @@
 {"n": 1545, "note": "Kalamata：地图标签及俄德译名可对应现译“卡拉马塔”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0031_0040.yml"}
 {"n": 1547, "note": "Kalevala：地图标签及俄德译名可对应现译“卡勒瓦拉”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0035_0010.yml"}
 {"n": 1549, "note": "Kalisz：地图标签及俄德译名可对应现译“卡利什”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0029_0025.yml"}
-{"n": 1553, "note": "Kalyazin ：地图标签及俄德译名可对应现译“卡利亚津 ”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0040_0018.yml"}
+{"n": 1553, "note": "专项复核（导演剪辑版 1.1）　只清理 Kalyazin 标签末空格，不改变卡利亚津拼写或键尾下划线。", "text": "卡利亚津"}
 {"n": 1554, "note": "Kamenets-Podolsky：地图标签及俄德译名可对应现译“卡梅涅茨-波杜尔斯基”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0034_0028.yml"}
 {"n": 1557, "note": "Kamyshin：地图标签及俄德译名可对应现译“卡梅申”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0047_0024.yml"}
 {"n": 1558, "note": "Kanevskaya：地图标签及俄德译名可对应现译“卡涅夫斯卡亚”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0044_0029.yml"}

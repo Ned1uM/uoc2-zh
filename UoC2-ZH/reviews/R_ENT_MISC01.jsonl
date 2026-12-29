@@ -5,7 +5,7 @@
 {"n": 2987, "note": "v1.5.2 3种类型，5个共用名称。三种 ger_gd 型均为装甲类，保留专名，蓝字补明游戏兵种。见专项表 2987。", "text": "大德意志装甲部队"}
 {"n": 2988, "note": "SS Waffen Grenadier：游戏资源原始标签，俄文 SS Waffen Grenadier，现译“武装党卫军掷弹兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/ss_leg_dlc10.yml、base/data/entity_types/unit_types/ss_leg_dlc8.yml"}
 {"n": 3041, "note": "KV-85：游戏资源同组 KV-85，俄文 КВ-85，现译“KV-85”保留名称、型号或类别信息；base/data/entity_types/specialists/sov_heavy_tank_dlc8_opt.yml、base/data/entity_types/specialists/sov_heavy_tank_dlc9.yml"}
-{"n": 3042, "note": "KV-85：游戏资源同组 KV-85，俄文 КВ-85，现译“KV-85坦克”保留名称、型号或类别信息；base/data/entity_types/specialists/sov_heavy_tank_dlc8_opt.yml、base/data/entity_types/specialists/sov_heavy_tank_dlc9.yml"}
+{"n": 3042, "note": "专项复核（导演剪辑版 1.1）　KV-85 的重型类别与苏军重坦配属相符，全名补足“重型”，型号保持不变。", "text": "KV-85重型坦克"}
 {"n": 3055, "note": "Soviet Assault Concentration：游戏资源原始标签，俄文 Сосредоточение войск КА перед наступлением，现译“苏军集中突击”保留名称、型号或类别信息；base/data/entity_types/unit_types/sov_ass_dlc8.yml"}
 {"n": 3064, "note": "Czechoslovak Bde.：游戏资源同组 1st Czechoslovak Bde.，俄文 Czechoslovak Bde.，现译“捷克斯洛伐克旅”保留名称、型号或类别信息；base/data/entity_types/specialists/sov_cz_dlc8.yml"}
 {"n": 3065, "note": "1st Czechoslovak Bde.：游戏资源同组 Czechoslovak Bde.，俄文 1st Czechoslovak Bde.，现译“捷克斯洛伐克第1旅”保留名称、型号或类别信息；base/data/entity_types/specialists/sov_cz_dlc8.yml"}
@@ -60,12 +60,12 @@
 {"n": 3423, "note": "149mm 14/31M：游戏资源同组 149mm 14/31M，俄文 149-мм пушка 14/31M，现译“14/31式149毫米榴弹炮”保留名称、型号或类别信息；base/data/entity_types/specialists/hun_towed_arty_41.yml、base/data/entity_types/specialists/hun_towed_arty_dlc9.yml"}
 {"n": 3426, "note": "122 H/10-40：游戏资源同组 122 H/10-40，俄文 122 H/10-40，现译“122 H/10-40炮”保留名称、型号或类别信息；base/data/entity_types/specialists/fin_towed_arty_41.yml、base/data/entity_types/specialists/fin_towed_arty_dlc8.yml"}
 {"n": 3427, "note": "122 H/10-40：游戏资源同组 122 H/10-40，俄文 122 H/10-40，现译“122 H/10-40牵引式榴弹炮”保留名称、型号或类别信息；base/data/entity_types/specialists/fin_towed_arty_41.yml、base/data/entity_types/specialists/fin_towed_arty_dlc8.yml"}
-{"n": 3450, "note": "45mm M1937：游戏资源同组 45mm M1937，俄文 45-мм M1937，现译“37式45毫米炮”保留名称、型号或类别信息；base/data/entity_types/specialists/sov_towed_at_41.yml"}
-{"n": 3451, "note": "45mm M1937：游戏资源同组 45mm M1937，俄文 45-мм M1937，现译“1937年式45mm反坦克炮”保留名称、型号或类别信息；base/data/entity_types/specialists/sov_towed_at_41.yml"}
+{"n": 3450, "note": "专项复核（导演剪辑版 1.1）　短名保留37式简写并补反坦克用途，与现有3384的短名逐字统一。", "text": "37式45毫米反坦克炮"}
+{"n": 3451, "note": "专项复核（导演剪辑版 1.1）　维持1937年式和45口径，把单位 mm 按中文全名统一为毫米。", "text": "1937年式45毫米反坦克炮"}
 {"n": 3498, "note": "Sd.Kfz. 232：游戏资源同组 Sd.Kfz. 232 (8 Rad)，俄文 Sd.Kfz. 232，现译“Sd.Kfz.232装甲车”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_recon_41.yml、base/data/entity_types/specialists/ger_recon_dlc7_opt.yml"}
 {"n": 3499, "note": "Sd.Kfz. 232 (8 Rad)：游戏资源同组 Sd.Kfz. 232，俄文 Sd.Kfz. 232 (8 Rad)，现译“Sd.Kfz.232 8轮重装甲车”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_recon_41.yml、base/data/entity_types/specialists/ger_recon_dlc7_opt.yml"}
-{"n": 3500, "note": "StuG IIIB：游戏资源同组 StuG IIIB，俄文 StuG IIIB，现译“StuG IIIB”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_asg_41.yml"}
-{"n": 3501, "note": "StuG IIIB：游戏资源同组 StuG IIIB，俄文 StuG IIIB，现译“StuG三号突击炮B型”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_asg_41.yml"}
+{"n": 3500, "note": "专项复核（导演剪辑版 1.1）　StuG IIIB 中文化，保留 B 型，与本库三号突击炮各改型可直接比较。", "text": "三号突击炮（B型）"}
+{"n": 3501, "note": "专项复核（导演剪辑版 1.1）　去掉“StuG三号突击炮”中重复的缩写，保留 B 型。与同一短名一致。", "text": "三号突击炮（B型）"}
 {"n": 3510, "note": "12cm m32：游戏资源同组 12 cm felthaubits/m32，俄文 12 cm m32，现译“12cm m32”保留名称、型号或类别信息；base/data/entity_types/specialists/nor_arty_towed_40.yml"}
 {"n": 3511, "note": "12 cm felthaubits/m32：游戏资源同组 12cm m32，俄文 120-мм гаубица M-32，现译“挪威M32式12厘米榴弹炮”保留名称、型号或类别信息；base/data/entity_types/specialists/nor_arty_towed_40.yml"}
 {"n": 3530, "note": "149/13 M.14：游戏资源同组 Obice da 149/13 Modello 14，俄文 149/13 M.14，现译“149/13型14式榴弹炮”保留名称、型号或类别信息；base/data/entity_types/specialists/ita_arty_towed_39.yml、base/data/entity_types/specialists/ita_arty_towed_41.yml"}
@@ -137,10 +137,10 @@
 {"n": 3695, "note": "North Africa：游戏资源原始标签，俄文 Северная Африка，现译“北非”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
 {"n": 3696, "note": "NORTH AFRICA：游戏资源原始标签，俄文 СЕВЕРНАЯ АФРИКА，现译“北非”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
 {"n": 3697, "note": "N.Afr：游戏资源原始标签，俄文 Сев. Афр.，现译“北非”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
-{"n": 3708, "note": "StuG IIIG：游戏资源同组 StuG. III Ausf.G，俄文 StuG IIIG，现译“StuG IIIG”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_at_42.yml"}
-{"n": 3709, "note": "StuG. III Ausf.G：游戏资源同组 StuG IIIG，俄文 StuG. III Ausf.G，现译“三号突击炮G型”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_at_42.yml"}
+{"n": 3708, "note": "专项复核（导演剪辑版 1.1）　IIIG 保留 G 型。短名写法与已经汉化的同系列 G 型一致。", "text": "三号突击炮（G型）"}
+{"n": 3709, "note": "专项复核（导演剪辑版 1.1）　Ausf.G 已给出改型，补分隔括号，与3708一致，不再重复德文缩写。", "text": "三号突击炮（G型）"}
 {"n": 3710, "note": "Jagdpanther：游戏资源同组 Jagdpanzer V 'Jagdpanther'，俄文 Jagdpanther，现译“猎豹式”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_at_42_opt.yml"}
-{"n": 3711, "note": "Jagdpanzer V 'Jagdpanther'：游戏资源同组 Jagdpanther，俄文 Jagdpanzer V «Jagdpanther»，现译“猎豹式驱逐战车”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_at_42_opt.yml"}
+{"n": 3711, "note": "专项复核（导演剪辑版 1.1）　全名确有 V 和 Jagdpanther，两项均保留。用“五号”区别只写 Jagdpanther 的2834。", "text": "五号“猎豹”坦克歼击车"}
 {"n": 3712, "note": "German Bodenständige：游戏资源原始标签，俄文 Немецкая стац. пехота，现译“德军固定守备部队”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_bod_44.yml"}
 {"n": 3727, "note": "German Fallschirmjäger：游戏资源原始标签，俄文 Немецкие парашютисты，现译“德国伞兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_fsjg_40.yml、base/data/entity_types/unit_types/ger_fsjg_41.yml"}
 {"n": 3728, "note": "German Gebirgsjäger：游戏资源原始标签，俄文 Немецкие горные стрелки，现译“德国山地猎兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_geb_39.yml、base/data/entity_types/unit_types/ger_geb_40.yml"}
@@ -164,14 +164,14 @@
 {"n": 3776, "note": "88mm Flak：游戏资源同组 88mm Flak 41，俄文 88-мм FlaK 41，现译“88毫米高射炮”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_towed_at_42.yml"}
 {"n": 3777, "note": "88mm Flak 41：游戏资源同组 88mm Flak，俄文 88-мм зенитное орудие FlaK 41，现译“88毫米41型高射炮”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_towed_at_42.yml"}
 {"n": 3778, "note": "German Volksgrenadier：游戏资源原始标签，俄文 Немецкие фольксгренадеры，现译“德国国民掷弹兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/ger_vg_44.yml、base/data/entity_types/unit_types/ger_vg_dlc10.yml"}
-{"n": 3779, "note": "StuG IIIA：游戏资源同组 Sturmgeschütz，俄文 StuG IIIA，现译“StuG IIIA”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_asg_40.yml"}
+{"n": 3779, "note": "专项复核（导演剪辑版 1.1）　短名 StuG IIIA 明示三号 A 型，保留完整改型并按同系列中文化。", "text": "三号突击炮（A型）"}
 {"n": 3780, "note": "Sturmgeschütz：游戏资源同组 StuG IIIA，俄文 Sturmgeschütz，现译“突击炮”保留名称、型号或类别信息；base/data/entity_types/specialists/ger_asg_40.yml"}
 {"n": 3791, "note": "155 mm wz. 1917：游戏资源同组 155 mm wz. 1917 Schneider，俄文 155 mm wz. 1917，现译“施耐德1917年式155毫米榴弹炮”保留名称、型号或类别信息；base/data/entity_types/specialists/pol_arty_39.yml"}
 {"n": 3792, "note": "155 mm wz. 1917 Schneider：游戏资源同组 155 mm wz. 1917，俄文 155-мм пушка Шнейдера образца 1917 года，现译“施耐德1917年式155毫米榴弹炮”保留名称、型号或类别信息；base/data/entity_types/specialists/pol_arty_39.yml"}
 {"n": 3795, "note": "R35：游戏资源同组 Renault R35，俄文 R35，现译“R35”保留名称、型号或类别信息；base/data/entity_types/specialists/fr_armx_40.yml"}
 {"n": 3796, "note": "Renault R35：游戏资源同组 R35，俄文 Renault R35，现译“雷诺R-35轻型坦克”保留名称、型号或类别信息；base/data/entity_types/specialists/fr_armx_40.yml"}
 {"n": 3799, "note": "47mm APX：游戏资源同组 47 mm semi-automatique mle 1937，俄文 47mm APX，现译“47毫米APX反坦克炮”保留名称、型号或类别信息；base/data/entity_types/specialists/fr_at_towed_40.yml"}
-{"n": 3800, "note": "47 mm semi-automatique mle 1937：游戏资源同组 47mm APX，俄文 47-мм противотанковая пушка Пюто образца 1937 года，现译“47毫米半自动反坦克炮”保留名称、型号或类别信息；base/data/entity_types/specialists/fr_at_towed_40.yml"}
+{"n": 3800, "note": "专项复核（导演剪辑版 1.1）　mle 1937 明示年式，保留半自动、47毫米及法军反坦克配属用途。 按型号与炮种分段，防止在‘反坦克’一词中间断开。", "text": "1937年式47毫米 半自动反坦克炮"}
 {"n": 3801, "note": "Panhard 178：游戏资源同组 AMD 35 Panhard 178，俄文 Panhard 178，现译“潘哈德178轮式战车”保留名称、型号或类别信息；base/data/entity_types/specialists/fr_recon_40.yml"}
 {"n": 3802, "note": "AMD 35 Panhard 178：游戏资源同组 Panhard 178，俄文 Бронеавтомобиль Panhard 178 (AMD-35)，现译“潘哈德178 AMD-35轮式战车”保留名称、型号或类别信息；base/data/entity_types/specialists/fr_recon_40.yml"}
 {"n": 3829, "note": "German：游戏资源原始标签，俄文 Немецк.，现译“德国”保留名称、型号或类别信息；base/data/entity_types/nationalities.yml"}
@@ -186,8 +186,8 @@
 {"n": 3845, "note": "Hungarian Armor：游戏资源原始标签，俄文 Венгерская бронетехника，现译“匈牙利装甲部队”保留名称、型号或类别信息；base/data/entity_types/unit_types/hun_arm_44.yml、base/data/entity_types/unit_types/hun_arm_dlc4.yml"}
 {"n": 3848, "note": "Hungarian：游戏资源原始标签，俄文 Венгерск.，现译“匈牙利”保留名称、型号或类别信息；base/data/entity_types/nationalities.yml"}
 {"n": 3850, "note": "Indian：游戏资源原始标签，俄文 Инд.，现译“印度”保留名称、型号或类别信息；base/data/entity_types/nationalities.yml"}
-{"n": 3853, "note": "Semovente：游戏资源同组 Semovente 75/18，俄文 Semovente，现译“自走炮”保留名称、型号或类别信息；base/data/entity_types/specialists/ita_at_42.yml"}
-{"n": 3854, "note": "Semovente 75/18：游戏资源同组 Semovente，俄文 Semovente 75/18，现译“75/18式自走炮”保留名称、型号或类别信息；base/data/entity_types/specialists/ita_at_42.yml"}
+{"n": 3853, "note": "专项复核（导演剪辑版 1.1）　Semovente 短名不含75/18，保留通称，只统一“自行火炮”。", "text": "自行火炮"}
+{"n": 3854, "note": "专项复核（导演剪辑版 1.1）　对应长名明确75/18，完整保留型号，和3251用词统一。", "text": "75/18式自行火炮"}
 {"n": 3864, "note": "Italian：游戏资源原始标签，俄文 Итал.，现译“意大利”保留名称、型号或类别信息；base/data/entity_types/nationalities.yml"}
 {"n": 3865, "note": "Italian：游戏资源原始标签，俄文 Итал.，现译“意大利”保留名称、型号或类别信息；base/data/entity_types/nationalities.yml"}
 {"n": 3866, "note": "Gurkha Rifles：游戏资源同组 Royal Gurkha Rifles，俄文 Гуркхские стрелки，现译“廓尔喀步兵”保留名称、型号或类别信息；base/data/entity_types/specialists/ind_gur_42.yml、base/data/entity_types/specialists/ind_gur_dlc8.yml"}
@@ -220,7 +220,7 @@
 {"n": 3985, "note": "Cromwell：游戏资源同组 Cruiser, Mk.VIII, Cromwell，俄文 Cromwell，现译“克伦威尔坦克”保留名称、型号或类别信息；base/data/entity_types/specialists/uk_armx_44.yml、base/data/entity_types/specialists/uk_armx_dlc10.yml"}
 {"n": 3986, "note": "Cruiser, Mk.VIII, Cromwell：游戏资源同组 Cromwell，俄文 Cruiser, Mk.VIII, Cromwell，现译“Mk.VIII“克伦威尔”巡洋坦克”保留名称、型号或类别信息；base/data/entity_types/specialists/uk_armx_44.yml、base/data/entity_types/specialists/uk_armx_dlc10.yml"}
 {"n": 3987, "note": "M7 Priest：游戏资源同组 M7 Priest，俄文 M7 Priest，现译“M7牧师”保留名称、型号或类别信息；base/data/entity_types/specialists/uk_arty_42.yml、base/data/entity_types/specialists/uk_arty_dlc10.yml"}
-{"n": 3988, "note": "M7 Priest：游戏资源同组 M7 Priest，俄文 M7 Priest，现译“M7牧师式自走炮”保留名称、型号或类别信息；base/data/entity_types/specialists/uk_arty_42.yml、base/data/entity_types/specialists/uk_arty_dlc10.yml"}
+{"n": 3988, "note": "专项复核（导演剪辑版 1.1）　M7 Priest 以“牧师”标注别称，译作自行榴弹炮。M7 与短名一致。", "text": "M7“牧师”自行榴弹炮"}
 {"n": 3989, "note": "Firefly：游戏资源同组 Sherman Firefly Mk.VC，俄文 Firefly，现译“萤火虫坦克”保留名称、型号或类别信息；base/data/entity_types/specialists/uk_at_44_opt.yml"}
 {"n": 3990, "note": "Sherman Firefly Mk.VC：游戏资源同组 Firefly，俄文 Sherman Firefly Mk.VC，现译“谢尔曼 Mk VC“萤火虫”坦克”保留名称、型号或类别信息；base/data/entity_types/specialists/uk_at_44_opt.yml"}
 {"n": 4003, "note": "Churchill：游戏资源同组 Churchill Heavy Tank，俄文 Churchill Heavy Tank，现译“丘吉尔坦克”保留名称、型号或类别信息；base/data/entity_types/specialists/uk_heavy_43.yml、base/data/entity_types/specialists/uk_heavy_dlc10.yml"}
@@ -236,7 +236,7 @@
 {"n": 4031, "note": "M4 Sherman：游戏资源同组 M4 Sherman，俄文 M4 Sherman，现译“M4谢尔曼中型坦克”保留名称、型号或类别信息；base/data/entity_types/specialists/us_armx_42.yml、base/data/entity_types/specialists/us_armx_dlc10.yml"}
 {"n": 4033, "note": "DD Sherman：游戏资源同组 DD Sherman，俄文 DD Sherman，现译“谢尔曼DD水陆坦克”保留名称、型号或类别信息；base/data/entity_types/specialists/us_armx_42_opt.yml"}
 {"n": 4034, "note": "M7 Priest：游戏资源同组 M7 Priest，俄文 M7 Priest，现译“M7牧师”保留名称、型号或类别信息；base/data/entity_types/specialists/us_arty_42.yml、base/data/entity_types/specialists/us_arty_dlc10.yml"}
-{"n": 4035, "note": "M7 Priest：游戏资源同组 M7 Priest，俄文 M7 Priest，现译“M7牧师式自走炮”保留名称、型号或类别信息；base/data/entity_types/specialists/us_arty_42.yml、base/data/entity_types/specialists/us_arty_dlc10.yml"}
+{"n": 4035, "note": "专项复核（导演剪辑版 1.1）　另一美军炮兵配置也是 M7 Priest，同步“牧师”与自行榴弹炮分类。", "text": "M7“牧师”自行榴弹炮"}
 {"n": 4042, "note": "Engineers：游戏资源同组 Engineers，俄文 Сапёры，现译“美国工兵”保留名称、型号或类别信息；base/data/entity_types/specialists/us_eng_42.yml、base/data/entity_types/specialists/us_eng_dlc10.yml"}
 {"n": 4043, "note": "Engineers：游戏资源同组 Engineers，俄文 Сапёры，现译“美国陆军工兵部队”保留名称、型号或类别信息；base/data/entity_types/specialists/us_eng_42.yml、base/data/entity_types/specialists/us_eng_dlc10.yml"}
 {"n": 4051, "note": "US Mountaineers：游戏资源原始标签，俄文 Горные стрелки США，现译“美军山地兵”保留名称、型号或类别信息；base/data/entity_types/unit_types/us_mtn_45.yml"}
@@ -287,12 +287,12 @@
 {"n": 4155, "note": "Bulgarian：游戏资源原始标签，俄文 Болгары，现译“保加利亚”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
 {"n": 4156, "note": "Romanian：游戏资源原始标签，俄文 Румыны，现译“罗马尼亚”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
 {"n": 4157, "note": "Yugoslav：游戏资源原始标签，俄文 Югославы，现译“南斯拉夫”保留名称、型号或类别信息；base/localization/eng/entities.yml"}
-{"n": 3090, "text": "210毫米42型NbW火箭炮", "note": "同型号短全名，本作新复核7645明确使用火箭发射器，保留Nebelwerfer/NbW识别号；源资源 base/localization/eng/entities.yml。"}
-{"n": 3091, "text": "210毫米42型Nebelwerfer火箭炮", "note": "同型号短全名，本作新复核7645明确使用火箭发射器，保留Nebelwerfer/NbW识别号；源资源 base/localization/eng/entities.yml。"}
-{"n": 3774, "text": "150毫米41型NbW火箭炮", "note": "与210毫米型号同系列、7645游戏简报火箭炮类别；保留短长型号；源资源 base/localization/eng/entities.yml。"}
-{"n": 3775, "text": "150毫米41型Nebelwerfer火箭炮", "note": "与210毫米型号同系列、7645游戏简报火箭炮类别；保留短长型号；源资源 base/localization/eng/entities.yml。"}
+{"n": 3090, "note": "专项复核（导演剪辑版 1.1）　NbW 42 在三个 DLC 的配属定义中共用。保留型号42和210毫米，采用多管火箭炮通称。", "text": "42型210毫米多管火箭炮"}
+{"n": 3091, "note": "专项复核（导演剪辑版 1.1）　采纳炮种和口径次序，全名保留原文的 Nebelwerfer，便于识别系列，不与简称完全合并。 在原称括注前留出分词点，防止左括号滞留上一行。", "text": "42型210毫米多管火箭炮 （Nebelwerfer）"}
+{"n": 3774, "note": "专项复核（导演剪辑版 1.1）　15cm 换算150毫米，保留41型，中文短名采用多管火箭炮，区别210毫米42型。", "text": "41型150毫米多管火箭炮"}
+{"n": 3775, "note": "专项复核（导演剪辑版 1.1）　火箭炮类别准确。全名保留原注明示的装备系列，与另一口径的3091同式。 与3091一致，将完整原称括注放在同一行。", "text": "41型150毫米多管火箭炮 （Nebelwerfer）"}
 {"n": 3120, "text": "执事", "note": "同一英军反坦克配属，Deacon车辆代号译执事，保留Porteé以对应英文型号；源资源 base/localization/eng/entities.yml。"}
-{"n": 3121, "text": "“执事”（Porteé）", "note": "同一英军反坦克配属，Deacon车辆代号译执事，保留Porteé以对应英文型号；源资源 base/localization/eng/entities.yml。"}
+{"n": 3121, "note": "专项复核（导演剪辑版 1.1）　用“车载反坦克炮”说明用途。原作另写 Porteé，保留该识别词和既有“执事”称呼，不额外添装甲型号。 在括注前留分词点，避免将原名从字母P后截开。", "text": "“执事”车载反坦克炮 （Porteé）"}
 {"n": 3308, "text": "M1931/37式122毫米火炮", "note": "三个资源同一122毫米M1931/37型号；用中性火炮避免源英文炮种争议；源资源 base/localization/eng/entities.yml；俄文 122-мм пушка А-19。"}
 {"n": 3386, "text": "M1931/37式122毫米火炮", "note": "三个资源同一122毫米M1931/37型号；用中性火炮避免源英文炮种争议；源资源 base/localization/eng/entities.yml；俄文 122-мм пушка А-19。"}
 {"n": 3936, "text": "M1931/37式122毫米火炮", "note": "三个资源同一122毫米M1931/37型号；用中性火炮避免源英文炮种争议；源资源 base/localization/eng/entities.yml；俄文 122-мм пушка А-19。"}
@@ -303,7 +303,7 @@
 {"n": 3497, "text": "Mrs 18型210毫米重型榴弹炮", "note": "短全名同为21 cm Mörser 18，沿用同一重型榴弹炮名称；源资源 base/localization/eng/entities.yml；俄文 21-см мортира Mörser 18。"}
 {"n": 3594, "text": "155 L Mod.1917", "note": "型号短名保留L及年份，对应长名法语Canon；源资源 base/localization/eng/entities.yml。"}
 {"n": 3595, "text": "1917年式155毫米长身管火炮", "note": "长名Canon de 155 L，L与短名对应且类别采用火炮，消除未经源确认的榴弹炮类别；源资源 base/localization/eng/entities.yml；俄文 155-мм пушка образца 1917 года。"}
-{"n": 3596, "text": "T-13 B3", "note": "比利时反坦克资源内短名T-13 B3、长名T-13各自保留原标识；源资源 base/localization/eng/entities.yml。"}
+{"n": 3596, "note": "专项复核（导演剪辑版 1.1）　比利时 T-13 B3 的反坦克用途明确。保留具体 B3 标识，不能回退为短名 T-13。", "text": "T-13 B3坦克歼击车"}
 {"n": 3597, "text": "T-13", "note": "比利时反坦克资源内短名T-13 B3、长名T-13各自保留原标识；源资源 base/localization/eng/entities.yml。"}
 {"n": 3606, "text": "Fw 190A", "note": "英文原型号完整；其相邻长名异常后缀不影响短名；源资源 base/localization/eng/entities.yml。"}
 {"n": 3607, "text": "Fw 190A aaa", "note": "三个本机语言资源均含原后缀aaa，未查到有效引用，因此按源保留全部字符，登记源资源异常（不擅删）。"}

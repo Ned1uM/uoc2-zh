@@ -316,7 +316,7 @@
 {"n": 2349, "note": "Shimsk：地图标签及俄德译名可对应现译“希姆斯克”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0036_0017.yml"}
 {"n": 2350, "note": "Shiraz：地图标签及俄德译名可对应现译“设拉子”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0060_0044.yml"}
 {"n": 2353, "note": "Shkodër：地图标签及俄德译名可对应现译“斯库台”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0029_0035.yml"}
-{"n": 2354, "note": "Shostka ：地图标签及俄德译名可对应现译“绍斯特卡 ”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0039_0024.yml"}
+{"n": 2354, "note": "专项复核（导演剪辑版 1.1）　Shostka 标签只删末空格，绍斯特卡译名及原键保持不变。", "text": "绍斯特卡"}
 {"n": 2355, "note": "Shrewsbury：地图标签及俄德译名可对应现译“什鲁斯伯里”，保留合理历史名或音译；base/data/maps/english_channel/features/cities/0003_0002.yml"}
 {"n": 2356, "note": "Shumen：地图标签及俄德译名可对应现译“舒门”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0035_0034.yml"}
 {"n": 2357, "note": "Sibiu：地图标签及俄德译名可对应现译“锡比乌”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0033_0031.yml"}
@@ -331,7 +331,7 @@
 {"n": 2378, "note": "Sisian：地图标签及俄德译名可对应现译“锡西安”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0051_0035.yml"}
 {"n": 2379, "note": "Sitia：地图标签及俄德译名可对应现译“锡蒂亚”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0035_0042.yml"}
 {"n": 2382, "note": "Slatina：地图标签及俄德译名可对应现译“斯拉蒂纳”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0033_0032.yml"}
-{"n": 2383, "note": "Slaviansk ：地图标签及俄德译名可对应现译“斯拉维扬斯克 ”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0042_0027.yml"}
+{"n": 2383, "note": "专项复核（导演剪辑版 1.1）　Slaviansk 保留时期地名“斯拉维扬斯克”，仅清理无文字含义的尾空格。", "text": "斯拉维扬斯克"}
 {"n": 2384, "note": "Slavonski Brod：地图标签及俄德译名可对应现译“斯拉沃尼亚布罗德”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0028_0032.yml"}
 {"n": 2385, "note": "Slavyansk：地图标签及俄德译名可对应现译“斯拉维扬斯克”，保留合理历史名或音译；base/data/maps/europe_10/features/cities/0043_0030.yml"}
 {"n": 2387, "text": "斯利滕", "note": "europe_10 Sliten：利比亚 Sliten，俄文 Слитен。 俄文旁证 Слитен；base/data/maps/europe_10/features/cities/0025_0045.yml"}

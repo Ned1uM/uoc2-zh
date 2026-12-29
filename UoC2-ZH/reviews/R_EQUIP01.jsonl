@@ -7,7 +7,7 @@
 {"n": 2769, "note": "同实体 PzKpfw.VIB 'Tiger II'，与长/短名序号 2769, 2770 对应；本机实体定义 base/data/entity_types/specialists/ger_heavy_pzx_dlc10_opt.yml。按原文型号、装备类别或部队名称核对，保留“虎王重型坦克”。"}
 {"n": 2770, "note": "同实体 PzKpfw.VIB 'Tiger II'，与长/短名序号 2769, 2770 对应；本机实体定义 base/data/entity_types/specialists/ger_heavy_pzx_dlc10_opt.yml。按原文型号、装备类别或部队名称核对，保留“虎王重型坦克”。"}
 {"n": 2771, "note": "同实体 Jagdpanzer 38，与长/短名序号 2771, 2772 对应；本机实体定义 base/data/entity_types/specialists/ger_at_dlc10.yml。按原文型号、装备类别或部队名称核对，保留“追猎者坦克歼击车”。"}
-{"n": 2772, "note": "同实体 Jagdpanzer 38，与长/短名序号 2771, 2772 对应；本机实体定义 base/data/entity_types/specialists/ger_at_dlc10.yml。按原文型号、装备类别或部队名称核对，保留“追猎者坦克歼击车”。"}
+{"n": 2772, "note": "专项复核（导演剪辑版 1.1）　Jagdpanzer 38 全名应把38写出来。保留既有通称“追猎者”，不把38当作火炮口径。 在称号和类别间留出分词点，避免在255像素提示中形成空白首行。", "text": "38型“追猎者” 坦克歼击车"}
 {"n": 2773, "note": "同实体 Borgward IV，与长/短名序号 2773, 2774 对应；本机实体定义 base/data/entity_types/specialists/ger_red_eng_dlc10.yml。按原文型号、装备类别或部队名称核对，保留“博格瓦德四号重型遥控爆破车”。"}
 {"n": 2774, "note": "同实体 Borgward IV，与长/短名序号 2773, 2774 对应；本机实体定义 base/data/entity_types/specialists/ger_red_eng_dlc10.yml。按原文型号、装备类别或部队名称核对，保留“博格瓦德四号重型遥控爆破车”。"}
 {"n": 2775, "note": "同实体 PzKpfw.VIII 'Maus'，与长/短名序号 2775, 2776 对应；本机实体定义 base/data/entity_types/specialists/ger_red_heavy_pzx_dlc10.yml。按原文型号、装备类别或部队名称核对，保留“鼠式超重型坦克”。"}
@@ -32,14 +32,14 @@
 {"n": 2805, "note": "同实体 155 C m.1917 Schneider，与长/短名序号 2804, 2805 对应；本机实体定义 base/data/entity_types/specialists/spa_towed_arty_dlc10.yml。按原文型号、装备类别或部队名称核对，保留“施耐德1917年式155毫米榴弹炮”。"}
 {"n": 2808, "note": "同实体 Legión，与长/短名序号 2808, 2809 对应；本机实体定义 base/data/entity_types/specialists/spa_ski_dlc10.yml。按原文型号、装备类别或部队名称核对，保留“西班牙军团”。"}
 {"n": 2809, "note": "同实体 Legión，与长/短名序号 2808, 2809 对应；本机实体定义 base/data/entity_types/specialists/spa_ski_dlc10.yml。按原文型号、装备类别或部队名称核对，保留“西班牙军团”。"}
-{"n": 2833, "note": "同实体 Jagdpanther，与长/短名序号 2833, 2834 对应；本机实体定义 base/data/entity_types/specialists/ger_at_dlc10_opt.yml。按原文型号、装备类别或部队名称核对，保留“猎豹式驱逐战车”。"}
-{"n": 2834, "note": "同实体 Jagdpanther，与长/短名序号 2833, 2834 对应；本机实体定义 base/data/entity_types/specialists/ger_at_dlc10_opt.yml。按原文型号、装备类别或部队名称核对，保留“猎豹式驱逐战车”。"}
+{"n": 2833, "note": "专项复核（导演剪辑版 1.1）　Jagdpanther 短名保留“猎豹式”，反坦克配属统一为坦克歼击车。", "text": "猎豹式坦克歼击车"}
+{"n": 2834, "note": "专项复核（导演剪辑版 1.1）　英文与短名同为 Jagdpanther，选用与2833相同的全称，不让同一对象因界面切换而换用另一套引号。", "text": "猎豹式坦克歼击车"}
 {"n": 2835, "note": "同实体 PzKpfw.IV Ausf.H，与长/短名序号 2835, 2836 对应；本机实体定义 base/data/entity_types/specialists/ger_pzx_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“四号坦克（H型）”。"}
 {"n": 2836, "note": "同实体 PzKpfw.IV Ausf.H，与长/短名序号 2835, 2836 对应；本机实体定义 base/data/entity_types/specialists/ger_pzx_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“四号坦克（H型）”。"}
 {"n": 2850, "note": "同实体 43M Zrínyi，与长/短名序号 2850, 2851 对应；本机实体定义 base/data/entity_types/specialists/hun_asg_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“43M“兹里尼”II型突击炮”。"}
 {"n": 2851, "note": "同实体 43M Zrínyi，与长/短名序号 2850, 2851 对应；本机实体定义 base/data/entity_types/specialists/hun_asg_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“43M“兹里尼”II型突击炮”。"}
-{"n": 2852, "note": "同实体 Hetzer，与长/短名序号 2852, 2853 对应；本机实体定义 base/data/entity_types/specialists/hun_at_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“追猎者自行反坦克炮”。"}
-{"n": 2853, "note": "同实体 Hetzer，与长/短名序号 2852, 2853 对应；本机实体定义 base/data/entity_types/specialists/hun_at_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“追猎者自行反坦克炮”。"}
+{"n": 2852, "note": "专项复核（导演剪辑版 1.1）　匈军使用的 Hetzer 是与德军同名的歼击车。以“追猎者”维持识别，不把国别写进装备名。", "text": "追猎者坦克歼击车"}
+{"n": 2853, "note": "专项复核（导演剪辑版 1.1）　Hetzer 长名无型号，沿用当前键明示的通称，不从2772引入数字。", "text": "追猎者坦克歼击车"}
 {"n": 2854, "note": "同实体 39M Csaba，与长/短名序号 2854, 2855 对应；本机实体定义 base/data/entity_types/specialists/hun_recon_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“39M查巴装甲车”。"}
 {"n": 2855, "note": "同实体 39M Csaba，与长/短名序号 2854, 2855 对应；本机实体定义 base/data/entity_types/specialists/hun_recon_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“39M查巴装甲车”。"}
 {"n": 2856, "note": "同实体 44M Buzogányvető，与长/短名序号 2856, 2857 对应；本机实体定义 base/data/entity_types/specialists/hun_at_opt_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“44M“狼牙棒投掷器””。"}
@@ -69,9 +69,9 @@
 {"n": 2899, "note": "同实体 122mm M1938，与长/短名序号 2899, 2900 对应；本机实体定义 base/data/entity_types/specialists/sov_towed_arty_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“M1938 122毫米榴弹炮”。"}
 {"n": 2900, "note": "同实体 122mm M1938，与长/短名序号 2899, 2900 对应；本机实体定义 base/data/entity_types/specialists/sov_towed_arty_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“M1938 122毫米榴弹炮”。"}
 {"n": 2901, "note": "同实体 T-34，与长/短名序号 2901, 2902 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“T-34”。"}
-{"n": 2902, "note": "同实体 T-34，与长/短名序号 2901, 2902 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“T-34”。"}
+{"n": 2902, "note": "专项复核（导演剪辑版 1.1）　T-34 是当前装甲配属的型号。全名补充中型坦克，短名仍保留裸型号。", "text": "T-34中型坦克"}
 {"n": 2903, "note": "同实体 T-34-85，与长/短名序号 2903, 2904 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_dlc9_opt.yml。按原文型号、装备类别或部队名称核对，保留“T-34-85”。"}
-{"n": 2904, "note": "同实体 T-34-85，与长/短名序号 2903, 2904 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_dlc9_opt.yml。按原文型号、装备类别或部队名称核对，保留“T-34-85”。"}
+{"n": 2904, "note": "专项复核（导演剪辑版 1.1）　T-34-85 保留原型号的连字符，长名说明中型坦克，不与未标85的键混用。", "text": "T-34-85中型坦克"}
 {"n": 2905, "note": "同实体 M4A2 Sherman，与长/短名序号 2905, 2906 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_lease_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“M4A2谢尔曼坦克”。"}
 {"n": 2906, "note": "同实体 M4A2 Sherman，与长/短名序号 2905, 2906 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_lease_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“M4A2谢尔曼坦克”。"}
 {"n": 2907, "note": "同实体 SU-100，与长/短名序号 2907, 2908 对应；本机实体定义 base/data/entity_types/specialists/sov_at_dlc9_opt.yml。按原文型号、装备类别或部队名称核对，保留“SU-100坦克歼击车”。"}
@@ -113,7 +113,7 @@
 {"n": 2968, "note": "同实体 IS-2，与长/短名序号 2968, 2969 对应；本机实体定义 base/data/entity_types/specialists/pol_s_heavy_tank_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“IS-2重型坦克”。"}
 {"n": 2969, "note": "同实体 IS-2，与长/短名序号 2968, 2969 对应；本机实体定义 base/data/entity_types/specialists/pol_s_heavy_tank_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“IS-2重型坦克”。"}
 {"n": 2970, "note": "同实体 T-34/85，与长/短名序号 2970, 2971 对应；本机实体定义 base/data/entity_types/specialists/pol_s_armx_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“T-34/85”。"}
-{"n": 2971, "note": "同实体 T-34/85，与长/短名序号 2970, 2971 对应；本机实体定义 base/data/entity_types/specialists/pol_s_armx_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“T-34/85”。"}
+{"n": 2971, "note": "专项复核（导演剪辑版 1.1）　波军装备原文为 T-34/85，保留斜线。补充类别但不擅改型号拼法。", "text": "T-34/85中型坦克"}
 {"n": 2972, "note": "同实体 Saperzy，与长/短名序号 2972, 2973 对应；本机实体定义 base/data/entity_types/specialists/pol_s_eng_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“波兰工兵”。"}
 {"n": 2973, "note": "同实体 Saperzy，与长/短名序号 2972, 2973 对应；本机实体定义 base/data/entity_types/specialists/pol_s_eng_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“波兰工兵”。"}
 {"n": 2974, "note": "同实体 Kawaleria，与长/短名序号 2974, 2975 对应；本机实体定义 base/data/entity_types/specialists/pol_s_recon_dlc9.yml。按原文型号、装备类别或部队名称核对，保留“波兰骑兵”。"}
@@ -122,8 +122,8 @@
 {"n": 2978, "note": "同实体 StuG IIIG，与长/短名序号 2977, 2978 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_dlc10.yml。型号 III 和改型 G 对应三号突击炮 G 型，联查其他三号突击炮型号，避免三G这种误读。", "text": "三号突击炮（G型）"}
 {"n": 2979, "note": "同实体 Brummbär，与长/短名序号 2979, 2980 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_dlc8_opt.yml。按原文型号、装备类别或部队名称核对，保留“灰熊式突击炮”。"}
 {"n": 2980, "note": "同实体 Brummbär，与长/短名序号 2979, 2980 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_dlc8_opt.yml。按原文型号、装备类别或部队名称核对，保留“灰熊式突击炮”。"}
-{"n": 2981, "note": "同实体 Hummel，与长/短名序号 2981, 2982 对应；本机实体定义 base/data/entity_types/specialists/ger_arty_dlc10_opt.yml。按原文型号、装备类别或部队名称核对，保留“野蜂式自行火炮”。"}
-{"n": 2982, "note": "同实体 Hummel，与长/短名序号 2981, 2982 对应；本机实体定义 base/data/entity_types/specialists/ger_arty_dlc10_opt.yml。按原文型号、装备类别或部队名称核对，保留“野蜂式自行火炮”。"}
+{"n": 2981, "note": "专项复核（导演剪辑版 1.1）　Hummel 配属是野蜂式自行榴弹炮，明确榴弹炮类别，避免被理解为突击炮。", "text": "野蜂式自行榴弹炮"}
+{"n": 2982, "note": "专项复核（导演剪辑版 1.1）　同一野蜂式装备的长短名均无原文数字。与2981同译，不另加口径。", "text": "野蜂式自行榴弹炮"}
 {"n": 2983, "note": "同实体 Ferdinand，与长/短名序号 2983, 2984 对应；本机实体定义 base/data/entity_types/specialists/ger_at_dlc8_opt.yml。按原文型号、装备类别或部队名称核对，保留“费迪南自行反坦克炮”。"}
 {"n": 2984, "note": "同实体 Ferdinand，与长/短名序号 2983, 2984 对应；本机实体定义 base/data/entity_types/specialists/ger_at_dlc8_opt.yml。按原文型号、装备类别或部队名称核对，保留“费迪南自行反坦克炮”。"}
 {"n": 2985, "note": "同实体 75mm Pak 40，与长/短名序号 2985, 2986 对应；本机实体定义 base/data/entity_types/specialists/ger_towed_at_dlc10.yml。按原文型号、装备类别或部队名称核对，保留“Pak40型75毫米反坦克炮”。"}
@@ -132,8 +132,8 @@
 {"n": 2990, "note": "同实体 RSI Paracadutisti，与长/短名序号 2989, 2990 对应；本机实体定义 base/data/entity_types/specialists/ger_spec_ita_dlc8.yml。按原文型号、装备类别或部队名称核对，保留“意大利社会共和国伞兵”。"}
 {"n": 2991, "note": "同实体 M15/42，与长/短名序号 2991, 2992 对应；本机实体定义 base/data/entity_types/specialists/ger_pzx_ita_dlc8.yml。按原文型号、装备类别或部队名称核对，保留“M15/42坦克”。"}
 {"n": 2992, "note": "同实体 M15/42，与长/短名序号 2991, 2992 对应；本机实体定义 base/data/entity_types/specialists/ger_pzx_ita_dlc8.yml。按原文型号、装备类别或部队名称核对，保留“M15/42坦克”。"}
-{"n": 2993, "note": "同实体 Semovente da 105/25，与长/短名序号 2993, 2994 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_ita_dlc8.yml。按原文型号、装备类别或部队名称核对，保留“105/25式自走炮”。"}
-{"n": 2994, "note": "同实体 Semovente da 105/25，与长/短名序号 2993, 2994 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_ita_dlc8.yml。按原文型号、装备类别或部队名称核对，保留“105/25式自走炮”。"}
+{"n": 2993, "note": "专项复核（导演剪辑版 1.1）　Semovente da 105/25 采用通用名“自行火炮”，保留炮型两段数字。德军使用的意制装备不改为德国型号。", "text": "105/25式自行火炮"}
+{"n": 2994, "note": "专项复核（导演剪辑版 1.1）　105/25 全称与短名共用同一意制突击炮配置。保留斜线和“式”，统一中文炮种用词。", "text": "105/25式自行火炮"}
 {"n": 2995, "note": "同实体 PzKpfw.V 'Panther'，与长/短名序号 2995, 2996 对应；本机实体定义 base/data/entity_types/specialists/ger_pzx_dlc10_opt.yml。按原文型号、装备类别或部队名称核对，保留“豹式坦克”。"}
 {"n": 2996, "note": "同实体 PzKpfw.V 'Panther'，与长/短名序号 2995, 2996 对应；本机实体定义 base/data/entity_types/specialists/ger_pzx_dlc10_opt.yml。按原文型号、装备类别或部队名称核对，保留“豹式坦克”。"}
 {"n": 2997, "note": "同实体 88mm Pak 43，与长/短名序号 2997, 2998 对应；本机实体定义 base/data/entity_types/specialists/ger_towed_at_dlc10_opt.yml。按原文型号、装备类别或部队名称核对，保留“Pak43型88毫米反坦克炮”。"}
@@ -149,9 +149,9 @@
 {"n": 3047, "note": "同实体 T-70，与长/短名序号 3047, 3048 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_dlc5.yml。按原文型号、装备类别或部队名称核对，保留“T-70坦克”。"}
 {"n": 3048, "note": "同实体 T-70，与长/短名序号 3047, 3048 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_dlc5.yml。按原文型号、装备类别或部队名称核对，保留“T-70坦克”。"}
 {"n": 3049, "note": "同实体 IPTABr，与长/短名序号 3049, 3050 对应；本机实体定义 base/data/entity_types/specialists/sov_towed_at_dlc8_opt.yml。原文与现译均为 IPTABr，俄文 ИПТАБр，苏军反坦克炮兵配属类型明确，保留源短码。 主代理已核实原回稿疑问。"}
-{"n": 3050, "note": "同实体 IPTABr，与长/短名序号 3049, 3050 对应；本机实体定义 base/data/entity_types/specialists/sov_towed_at_dlc8_opt.yml。原文与现译均为 IPTABr，俄文 ИПТАБр，苏军反坦克炮兵配属类型明确，保留源短码。 主代理已核实原回稿疑问。"}
+{"n": 3050, "note": "专项复核（导演剪辑版 1.1）　俄文 ИПТАБр 可展开为反坦克炮兵旅。保留拉丁缩写便于与短名、英文本和战斗序列互查。", "text": "反坦克炮兵旅（IPTABr）"}
 {"n": 3051, "note": "同实体 MTsP，与长/短名序号 3051, 3052 对应；本机实体定义 base/data/entity_types/specialists/sov_recon_dlc8_opt.yml。原文与现译均为 MTsP，苏军侦察配属实体对应，保留识别码。 主代理已核实原回稿疑问。"}
-{"n": 3052, "note": "同实体 MTsP，与长/短名序号 3051, 3052 对应；本机实体定义 base/data/entity_types/specialists/sov_recon_dlc8_opt.yml。原文与现译均为 MTsP，苏军侦察配属实体对应，保留识别码。 主代理已核实原回稿疑问。"}
+{"n": 3052, "note": "专项复核（导演剪辑版 1.1）　苏军侦察配属名 MTsP 对应 мцп，指摩托车团。保留括注，不按官方简中把部队译成一种侦察车。", "text": "摩托车团（MTsP）"}
 {"n": 3053, "note": "同实体 T-34 Model 1943，与长/短名序号 3053, 3054 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_dlc8_opt.yml。按原文型号、装备类别或部队名称核对，保留“T-34 1943年型”。"}
 {"n": 3054, "note": "同实体 T-34 Model 1943，与长/短名序号 3053, 3054 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_dlc8_opt.yml。按原文型号、装备类别或部队名称核对，保留“T-34 1943年型”。"}
 {"n": 3056, "note": "同实体 SU-85，与长/短名序号 3056, 3057 对应；本机实体定义 base/data/entity_types/specialists/sov_at_dlc8_opt.yml。按原文型号、装备类别或部队名称核对，保留“SU-85坦克歼击车”。"}
@@ -164,10 +164,10 @@
 {"n": 3083, "note": "同实体 Kradschützen，与长/短名序号 3082, 3083 对应；本机实体定义 base/data/entity_types/specialists/ger_recon_dlc7.yml。按原文型号、装备类别或部队名称核对，保留“摩托车步兵”。"}
 {"n": 3092, "note": "同实体 StuG IIID，与长/短名序号 3092, 3093 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_dlc7.yml。按原文型号、装备类别或部队名称核对，保留“三号突击炮（D型）”。"}
 {"n": 3093, "note": "同实体 StuG IIID，与长/短名序号 3092, 3093 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_dlc7.yml。按原文型号、装备类别或部队名称核对，保留“三号突击炮（D型）”。"}
-{"n": 3100, "note": "同实体 Semovente da 47/32，与长/短名序号 3100, 3101 对应；本机实体定义 base/data/entity_types/specialists/ita_at_dlc7.yml。按原文型号、装备类别或部队名称核对，保留“47/32式自走炮”。"}
-{"n": 3101, "note": "同实体 Semovente da 47/32，与长/短名序号 3100, 3101 对应；本机实体定义 base/data/entity_types/specialists/ita_at_dlc7.yml。按原文型号、装备类别或部队名称核对，保留“47/32式自走炮”。"}
-{"n": 3102, "note": "同实体 Semovente da 90/53，与长/短名序号 3102, 3103 对应；本机实体定义 base/data/entity_types/specialists/ita_at_dlc7_opt.yml。按原文型号、装备类别或部队名称核对，保留“90/53式自走炮”。"}
-{"n": 3103, "note": "同实体 Semovente da 90/53，与长/短名序号 3102, 3103 对应；本机实体定义 base/data/entity_types/specialists/ita_at_dlc7_opt.yml。按原文型号、装备类别或部队名称核对，保留“90/53式自走炮”。"}
+{"n": 3100, "note": "专项复核（导演剪辑版 1.1）　意军47/32仍按完整装备型号显示，统一“自行火炮”，不另推断建制。", "text": "47/32式自行火炮"}
+{"n": 3101, "note": "专项复核（导演剪辑版 1.1）　47/32 对应全名未增加口径之外的描述。与3100保持同一炮种译法。", "text": "47/32式自行火炮"}
+{"n": 3102, "note": "专项复核（导演剪辑版 1.1）　90/53 与47/32为不同意军反坦克配属，保留90/53及式样，不复用隔壁的型号。", "text": "90/53式自行火炮"}
+{"n": 3103, "note": "专项复核（导演剪辑版 1.1）　Semovente da 90/53 全称保留斜线，不把后半段写成第二门炮的口径。", "text": "90/53式自行火炮"}
 {"n": 3176, "note": "同实体 Valentine III，与长/短名序号 3176, 3177 对应；本机实体定义 base/data/entity_types/specialists/uk_armx_dlc6.yml。按原文型号、装备类别或部队名称核对，保留“瓦伦丁坦克三型”。"}
 {"n": 3177, "note": "同实体 Valentine III，与长/短名序号 3176, 3177 对应；本机实体定义 base/data/entity_types/specialists/uk_armx_dlc6.yml。按原文型号、装备类别或部队名称核对，保留“瓦伦丁坦克三型”。"}
 {"n": 3178, "note": "同实体 Bishop，与长/短名序号 3178, 3179 对应；本机实体定义 base/data/entity_types/specialists/uk_arty_dlc6.yml。按原文型号、装备类别或部队名称核对，保留“主教自行火炮”。"}
@@ -182,12 +182,12 @@
 {"n": 3213, "note": "同实体 Autoblindo 41，与长/短名序号 3212, 3213 对应；本机实体定义 base/data/entity_types/specialists/ita_recon_dlc6_opt.yml。按原文型号、装备类别或部队名称核对，保留“41式装甲车”。"}
 {"n": 3248, "note": "同实体 Alpini，与长/短名序号 3248, 3249 对应；本机实体定义 base/data/entity_types/specialists/ita_a_spec_dlc8.yml。按原文型号、装备类别或部队名称核对，保留“意大利山地部队”。"}
 {"n": 3249, "note": "同实体 Alpini，与长/短名序号 3248, 3249 对应；本机实体定义 base/data/entity_types/specialists/ita_a_spec_dlc8.yml。按原文型号、装备类别或部队名称核对，保留“意大利山地部队”。"}
-{"n": 3250, "note": "同实体 Semovente da 75/18，与长/短名序号 3250, 3251 对应；本机实体定义 base/data/entity_types/specialists/ita_asg_dlc6.yml。按原文型号、装备类别或部队名称核对，保留“75/18式自走炮”。"}
-{"n": 3251, "note": "同实体 Semovente da 75/18，与长/短名序号 3250, 3251 对应；本机实体定义 base/data/entity_types/specialists/ita_asg_dlc6.yml。按原文型号、装备类别或部队名称核对，保留“75/18式自走炮”。"}
+{"n": 3250, "note": "专项复核（导演剪辑版 1.1）　75/18 保持意式装备编号，统一“自行火炮”，不改成其他75毫米装备。", "text": "75/18式自行火炮"}
+{"n": 3251, "note": "专项复核（导演剪辑版 1.1）　长名 Semovente da 75/18 和短名同指一型。与另一战区的3854统一。", "text": "75/18式自行火炮"}
 {"n": 3280, "note": "同实体 Pzkw.IV Ausf.F2，与长/短名序号 3280, 3281 对应；本机实体定义 base/data/entity_types/specialists/ger_pzx_dlc6_opt.yml。按原文型号、装备类别或部队名称核对，保留“四号坦克F2型”。"}
 {"n": 3281, "note": "同实体 Pzkw.IV Ausf.F2，与长/短名序号 3280, 3281 对应；本机实体定义 base/data/entity_types/specialists/ger_pzx_dlc6_opt.yml。按原文型号、装备类别或部队名称核对，保留“四号坦克F2型”。"}
 {"n": 3282, "note": "同实体 Marder III，与长/短名序号 3282, 3283 对应；本机实体定义 base/data/entity_types/specialists/ger_at_dlc6.yml。按原文型号、装备类别或部队名称核对，保留“黄鼠狼III”。"}
-{"n": 3283, "note": "同实体 Marder III，与长/短名序号 3282, 3283 对应；本机实体定义 base/data/entity_types/specialists/ger_at_dlc6.yml。按原文型号、装备类别或部队名称核对，保留“黄鼠狼III”。"}
+{"n": 3283, "note": "专项复核（导演剪辑版 1.1）　Marder III 扩写歼击车类别，保留罗马数字 III，与 II 型明确区分。", "text": "黄鼠狼III型坦克歼击车"}
 {"n": 3291, "note": "同实体 Foreign Legion，与长/短名序号 3291, 3292 对应；本机实体定义 base/data/entity_types/specialists/vf_spec_dlc6.yml。按原文型号、装备类别或部队名称核对，保留“外籍军团”。"}
 {"n": 3292, "note": "同实体 Foreign Legion，与长/短名序号 3291, 3292 对应；本机实体定义 base/data/entity_types/specialists/vf_spec_dlc6.yml。按原文型号、装备类别或部队名称核对，保留“外籍军团”。"}
 {"n": 3304, "note": "同实体 T-34/76，与长/短名序号 3304, 3305 对应；本机实体定义 base/data/entity_types/specialists/sov_a_armx_dlc4_opt.yml。按原文型号、装备类别或部队名称核对，保留“T-34/76坦克”。"}
@@ -195,32 +195,32 @@
 {"n": 3306, "note": "同实体 Lend Lease M3c Lee，与长/短名序号 3306, 3307 对应；本机实体定义 base/data/entity_types/specialists/sov_a_armx_lease_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“租借法案援助的M3c“李””。"}
 {"n": 3307, "note": "同实体 Lend Lease M3c Lee，与长/短名序号 3306, 3307 对应；本机实体定义 base/data/entity_types/specialists/sov_a_armx_lease_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“租借法案援助的M3c“李””。"}
 {"n": 3310, "note": "同实体 45mm M1942，与长/短名序号 3310, 3311 对应；本机实体定义 base/data/entity_types/specialists/sov_a_towed_at_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“42式45毫米反坦克炮”。"}
-{"n": 3311, "note": "同实体 45mm M1942，与长/短名序号 3310, 3311 对应；本机实体定义 base/data/entity_types/specialists/sov_a_towed_at_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“42式45毫米反坦克炮”。"}
+{"n": 3311, "note": "专项复核（导演剪辑版 1.1）　M1942 是年式，45毫米才是口径。全名用四位年份消除歧义。", "text": "1942年式45毫米反坦克炮"}
 {"n": 3314, "note": "同实体 SU-76，与长/短名序号 3314, 3315 对应；本机实体定义 base/data/entity_types/specialists/sov_asg_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“SU-76”。"}
-{"n": 3315, "note": "同实体 SU-76，与长/短名序号 3314, 3315 对应；本机实体定义 base/data/entity_types/specialists/sov_asg_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“SU-76”。"}
+{"n": 3315, "note": "专项复核（导演剪辑版 1.1）　SU-76 在苏军突击炮配属全名中可明确为自行火炮，不把它写成无炮塔坦克或另一改型。", "text": "SU-76自行火炮"}
 {"n": 3316, "note": "同实体 Lend Lease M3c Lee，与长/短名序号 3316, 3317 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_lease_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“租借法案援助的M3c“李””。"}
 {"n": 3317, "note": "同实体 Lend Lease M3c Lee，与长/短名序号 3316, 3317 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_lease_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“租借法案援助的M3c“李””。"}
 {"n": 3318, "note": "同实体 T-60，与长/短名序号 3318, 3319 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“T-60”。"}
-{"n": 3319, "note": "同实体 T-60，与长/短名序号 3318, 3319 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“T-60”。"}
+{"n": 3319, "note": "专项复核（导演剪辑版 1.1）　全名保留 T-60，补轻型坦克，未把短名同化为其他苏军轻型型号。", "text": "T-60轻型坦克"}
 {"n": 3320, "note": "同实体 45mm M1942，与长/短名序号 3320, 3321 对应；本机实体定义 base/data/entity_types/specialists/sov_towed_at_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“42式45毫米反坦克炮”。"}
-{"n": 3321, "note": "同实体 45mm M1942，与长/短名序号 3320, 3321 对应；本机实体定义 base/data/entity_types/specialists/sov_towed_at_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“42式45毫米反坦克炮”。"}
+{"n": 3321, "note": "专项复核（导演剪辑版 1.1）　另一支苏军的45mm M1942 同样写1942年式，和3311共用同一中文识别形式。", "text": "1942年式45毫米反坦克炮"}
 {"n": 3346, "note": "同实体 Pioniere，与长/短名序号 3346, 3347 对应；本机实体定义 base/data/entity_types/specialists/ger_eng_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“德国工兵”。"}
 {"n": 3347, "note": "同实体 Pioniere，与长/短名序号 3346, 3347 对应；本机实体定义 base/data/entity_types/specialists/ger_eng_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“德国工兵”。"}
 {"n": 3348, "note": "同实体 Sturm Pioniere，与长/短名序号 3348, 3349 对应；本机实体定义 base/data/entity_types/specialists/ger_eng_dlc4_opt.yml。按原文型号、装备类别或部队名称核对，保留“突击工兵”。"}
 {"n": 3349, "note": "同实体 Sturm Pioniere，与长/短名序号 3348, 3349 对应；本机实体定义 base/data/entity_types/specialists/ger_eng_dlc4_opt.yml。按原文型号、装备类别或部队名称核对，保留“突击工兵”。"}
-{"n": 3350, "note": "同实体 StuG IIIE，与长/短名序号 3350, 3351 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“StuG IIIE”。"}
-{"n": 3351, "note": "同实体 StuG IIIE，与长/短名序号 3350, 3351 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“StuG IIIE”。"}
-{"n": 3352, "note": "同实体 StuG IIIF，与长/短名序号 3352, 3353 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_dlc4_opt.yml。按原文型号、装备类别或部队名称核对，保留“StuG IIIF”。"}
-{"n": 3353, "note": "同实体 StuG IIIF，与长/短名序号 3352, 3353 对应；本机实体定义 base/data/entity_types/specialists/ger_asg_dlc4_opt.yml。按原文型号、装备类别或部队名称核对，保留“StuG IIIF”。"}
+{"n": 3350, "note": "专项复核（导演剪辑版 1.1）　StuG IIIE 对齐本库三号突击炮 D、G 型的括注规则。短名保留 E，不删型号。", "text": "三号突击炮（E型）"}
+{"n": 3351, "note": "专项复核（导演剪辑版 1.1）　全名亦为 IIIE，与3350一致，不能写成相邻 F 型。", "text": "三号突击炮（E型）"}
+{"n": 3352, "note": "专项复核（导演剪辑版 1.1）　IIIF 的 F 是型号后缀。中文采用三号突击炮（F型），与 E 型分开。", "text": "三号突击炮（F型）"}
+{"n": 3353, "note": "专项复核（导演剪辑版 1.1）　长名与短名均明示 F。同步3352，避免提示显示旧外文。", "text": "三号突击炮（F型）"}
 {"n": 3360, "note": "同实体 88mm Flak 41，与长/短名序号 3360, 3361 对应；本机实体定义 base/data/entity_types/specialists/ger_towed_at_dlc4_opt.yml。按原文型号、装备类别或部队名称核对，保留“88毫米41型高射炮”。"}
 {"n": 3361, "note": "同实体 88mm Flak 41，与长/短名序号 3360, 3361 对应；本机实体定义 base/data/entity_types/specialists/ger_towed_at_dlc4_opt.yml。按原文型号、装备类别或部队名称核对，保留“88毫米41型高射炮”。"}
 {"n": 3362, "note": "同实体 Marder II，与长/短名序号 3362, 3363 对应；本机实体定义 base/data/entity_types/specialists/ger_at_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“黄鼠狼II”。"}
-{"n": 3363, "note": "同实体 Marder II，与长/短名序号 3362, 3363 对应；本机实体定义 base/data/entity_types/specialists/ger_at_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“黄鼠狼II”。"}
+{"n": 3363, "note": "专项复核（导演剪辑版 1.1）　Marder II 写明坦克歼击车，保留 II，避免与同系列 III 混淆。", "text": "黄鼠狼II型坦克歼击车"}
 {"n": 3377, "note": "同实体 Bersaglieri，与长/短名序号 3376, 3377 对应；本机实体定义 base/data/entity_types/specialists/ita_a_recon_dlc8.yml。按原文型号、装备类别或部队名称核对，保留“意大利轻步兵”。"}
 {"n": 3380, "note": "同实体 Úttörők，与长/短名序号 3380, 3381 对应；本机实体定义 base/data/entity_types/specialists/hun_eng_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“匈牙利工兵”。"}
 {"n": 3381, "note": "同实体 Úttörők，与长/短名序号 3380, 3381 对应；本机实体定义 base/data/entity_types/specialists/hun_eng_dlc4.yml。按原文型号、装备类别或部队名称核对，保留“匈牙利工兵”。"}
 {"n": 3384, "note": "同实体 45mm M1937，与长/短名序号 3384, 3385 对应；本机实体定义 base/data/entity_types/specialists/sov_towed_at_dlc3.yml。按原文型号、装备类别或部队名称核对，保留“37式45毫米反坦克炮”。"}
-{"n": 3385, "note": "同实体 45mm M1937，与长/短名序号 3384, 3385 对应；本机实体定义 base/data/entity_types/specialists/sov_towed_at_dlc3.yml。按原文型号、装备类别或部队名称核对，保留“37式45毫米反坦克炮”。"}
+{"n": 3385, "note": "专项复核（导演剪辑版 1.1）　45mm M1937 采用1937年式45毫米反坦克炮，与另一个苏军全名键3451同译。", "text": "1937年式45毫米反坦克炮"}
 {"n": 3408, "note": "同实体 Blackshirts，与长/短名序号 3408, 3409 对应；本机实体定义 base/data/entity_types/specialists/ita_spec_41.yml。按原文型号、装备类别或部队名称核对，保留“黑衫军”。"}
 {"n": 3409, "note": "同实体 Blackshirts，与长/短名序号 3408, 3409 对应；本机实体定义 base/data/entity_types/specialists/ita_spec_41.yml。按原文型号、装备类别或部队名称核对，保留“黑衫军”。"}
 {"n": 3414, "note": "同实体 Pionieri，与长/短名序号 3414, 3415 对应；本机实体定义 base/data/entity_types/specialists/rom_eng_41.yml。按原文型号、装备类别或部队名称核对，保留“工兵”。"}
@@ -240,7 +240,7 @@
 {"n": 3452, "note": "同实体 T-34/76，与长/短名序号 3452, 3453 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_41_opt.yml。按原文型号、装备类别或部队名称核对，保留“T-34/76坦克”。"}
 {"n": 3453, "note": "同实体 T-34/76，与长/短名序号 3452, 3453 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_41_opt.yml。按原文型号、装备类别或部队名称核对，保留“T-34/76坦克”。"}
 {"n": 3454, "note": "同实体 T-26，与长/短名序号 3454, 3455 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_41.yml。按原文型号、装备类别或部队名称核对，保留“T-26坦克”。"}
-{"n": 3455, "note": "同实体 T-26，与长/短名序号 3454, 3455 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_41.yml。按原文型号、装备类别或部队名称核对，保留“T-26坦克”。"}
+{"n": 3455, "note": "专项复核（导演剪辑版 1.1）　同库另一 T-26 已用轻型坦克，补齐该全名的分类，不附加具体炮塔型。", "text": "T-26轻型坦克"}
 {"n": 3456, "note": "同实体 KV-1，与长/短名序号 3456, 3457 对应；本机实体定义 base/data/entity_types/specialists/sov_heavy_tank_41_opt.yml。按原文型号、装备类别或部队名称核对，保留“KV-1坦克”。"}
 {"n": 3457, "note": "同实体 KV-1，与长/短名序号 3456, 3457 对应；本机实体定义 base/data/entity_types/specialists/sov_heavy_tank_41_opt.yml。按原文型号、装备类别或部队名称核对，保留“KV-1坦克”。"}
 {"n": 3458, "note": "同实体 STZ-5 'Ni'，与长/短名序号 3458, 3459 对应；本机实体定义 base/data/entity_types/specialists/sov_stz_41.yml。确认为敖德萨战时 STZ 系列牵引车改造的 NI 坦克，NI 即 Na Ispug，当前恐怖绰号保留。 主代理已核实原回稿疑问。"}
@@ -262,8 +262,8 @@
 {"n": 3724, "note": "同实体 Pioniere，与长/短名序号 3723, 3724 对应；本机实体定义 base/data/entity_types/specialists/ger_eng_42.yml。按原文型号、装备类别或部队名称核对，保留“德国工兵”。"}
 {"n": 3770, "note": "同实体 Tauchpanzer III，与长/短名序号 3770, 3771 对应；本机实体定义 base/data/entity_types/specialists/ger_pzx_40_opt.yml。Tauchpanzer 明示潜水改型；本机独立 ger_pzx_40_opt 定义区别于普通三号坦克，补回改型。", "text": "三号潜水型坦克"}
 {"n": 3771, "note": "同实体 Tauchpanzer III，与长/短名序号 3770, 3771 对应；本机实体定义 base/data/entity_types/specialists/ger_pzx_40_opt.yml。Tauchpanzer 明示潜水改型；本机独立 ger_pzx_40_opt 定义区别于普通三号坦克，补回改型。", "text": "三号潜水型坦克"}
-{"n": 3781, "note": "同实体 PzJg I，与长/短名序号 3781, 3782 对应；本机实体定义 base/data/entity_types/specialists/ger_at_40.yml。按原文型号、装备类别或部队名称核对，保留“一号驱逐战车”。"}
-{"n": 3782, "note": "同实体 PzJg I，与长/短名序号 3781, 3782 对应；本机实体定义 base/data/entity_types/specialists/ger_at_40.yml。按原文型号、装备类别或部队名称核对，保留“一号驱逐战车”。"}
+{"n": 3781, "note": "专项复核（导演剪辑版 1.1）　PzJg I 的 I 保留为一号，沿用同批坦克歼击车术语，不能写成一号坦克。", "text": "一号坦克歼击车"}
+{"n": 3782, "note": "专项复核（导演剪辑版 1.1）　长名仍是 PzJg I，无别称或炮型需补。与3781统一。", "text": "一号坦克歼击车"}
 {"n": 3783, "note": "同实体 s.I.G.33，与长/短名序号 3783, 3784 对应；本机实体定义 base/data/entity_types/specialists/ger_arty_40.yml。按原文型号、装备类别或部队名称核对，保留“s.I.G.33步兵炮”。"}
 {"n": 3784, "note": "同实体 s.I.G.33，与长/短名序号 3783, 3784 对应；本机实体定义 base/data/entity_types/specialists/ger_arty_40.yml。按原文型号、装备类别或部队名称核对，保留“s.I.G.33步兵炮”。"}
 {"n": 3785, "note": "同实体 Sd.Kfz. 222，与长/短名序号 3785, 3786 对应；本机实体定义 base/data/entity_types/specialists/ger_recon_39.yml。按原文型号、装备类别或部队名称核对，保留“Sd.Kfz.222”。"}
@@ -285,11 +285,11 @@
 {"n": 3862, "note": "同实体 Bersaglieri，与长/短名序号 3862, 3863 对应；本机实体定义 base/data/entity_types/specialists/ita_spec_42_opt.yml。按原文型号、装备类别或部队名称核对，保留“意大利轻步兵”。"}
 {"n": 3863, "note": "同实体 Bersaglieri，与长/短名序号 3862, 3863 对应；本机实体定义 base/data/entity_types/specialists/ita_spec_42_opt.yml。按原文型号、装备类别或部队名称核对，保留“意大利轻步兵”。"}
 {"n": 3901, "note": "同实体 T-34，与长/短名序号 3901, 3902 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_42.yml。按原文型号、装备类别或部队名称核对，保留“T-34”。"}
-{"n": 3902, "note": "同实体 T-34，与长/短名序号 3901, 3902 对应；本机实体定义 base/data/entity_types/specialists/sov_armx_42.yml。按原文型号、装备类别或部队名称核对，保留“T-34”。"}
+{"n": 3902, "note": "专项复核（导演剪辑版 1.1）　苏军1942装甲配属的全名是 T-34，不增添85。只补中型坦克。", "text": "T-34中型坦克"}
 {"n": 3910, "note": "同实体 IS-2，与长/短名序号 3910, 3911 对应；本机实体定义 base/data/entity_types/specialists/sov_heavy_tank_44.yml。按原文型号、装备类别或部队名称核对，保留“IS-2”。"}
-{"n": 3911, "note": "同实体 IS-2，与长/短名序号 3910, 3911 对应；本机实体定义 base/data/entity_types/specialists/sov_heavy_tank_44.yml。按原文型号、装备类别或部队名称核对，保留“IS-2”。"}
+{"n": 3911, "note": "专项复核（导演剪辑版 1.1）　IS-2 取重型坦克类别，保留独立型号2，不与下一代 IS-3 合并。", "text": "IS-2重型坦克"}
 {"n": 3912, "note": "同实体 IS-3，与长/短名序号 3912, 3913 对应；本机实体定义 base/data/entity_types/specialists/sov_heavy_tank_45.yml。按原文型号、装备类别或部队名称核对，保留“IS-3”。"}
-{"n": 3913, "note": "同实体 IS-3，与长/短名序号 3912, 3913 对应；本机实体定义 base/data/entity_types/specialists/sov_heavy_tank_45.yml。按原文型号、装备类别或部队名称核对，保留“IS-3”。"}
+{"n": 3913, "note": "专项复核（导演剪辑版 1.1）　IS-3 长名沿用重坦分类，保留3，不据此推定某关史实列装。", "text": "IS-3重型坦克"}
 {"n": 3999, "note": "同实体 Engineers，与长/短名序号 3999, 4000 对应；本机实体定义 base/data/entity_types/specialists/uk_eng_42.yml。按原文型号、装备类别或部队名称核对，保留“工兵”。"}
 {"n": 4000, "note": "同实体 Engineers，与长/短名序号 3999, 4000 对应；本机实体定义 base/data/entity_types/specialists/uk_eng_42.yml。按原文型号、装备类别或部队名称核对，保留“工兵”。"}
 {"n": 4005, "note": "同实体 Hobart's Funnies，与长/短名序号 4005, 4006 对应；本机实体定义 base/data/entity_types/specialists/uk_heavy_43_opt.yml。按原文型号、装备类别或部队名称核对，保留“霍巴特滑稽坦克”。"}
@@ -297,7 +297,7 @@
 {"n": 4019, "note": "同实体 Royal Marines，与长/短名序号 4019, 4020 对应；本机实体定义 base/data/entity_types/specialists/uk_spec_42.yml。按原文型号、装备类别或部队名称核对，保留“皇家海军陆战队”。"}
 {"n": 4020, "note": "同实体 Royal Marines，与长/短名序号 4019, 4020 对应；本机实体定义 base/data/entity_types/specialists/uk_spec_42.yml。按原文型号、装备类别或部队名称核对，保留“皇家海军陆战队”。"}
 {"n": 4036, "note": "同实体 M10，与长/短名序号 4036, 4037 对应；本机实体定义 base/data/entity_types/specialists/us_at_42.yml。原文与现译均为 M10，美国反坦克配属实体，型号明确，保持源短码。 主代理已核实原回稿疑问。"}
-{"n": 4037, "note": "同实体 M10，与长/短名序号 4036, 4037 对应；本机实体定义 base/data/entity_types/specialists/us_at_42.yml。原文与现译均为 M10，美国反坦克配属实体，型号明确，保持源短码。 主代理已核实原回稿疑问。"}
+{"n": 4037, "note": "专项复核（导演剪辑版 1.1）　M10 在该美军反坦克配属中是坦克歼击车。全名补类别，短名仍仅标型号。", "text": "M10坦克歼击车"}
 {"n": 4046, "note": "同实体 M26 Pershing，与长/短名序号 4046, 4047 对应；本机实体定义 base/data/entity_types/specialists/us_heavy_45_opt.yml。按原文型号、装备类别或部队名称核对，保留“M26“潘兴””。"}
 {"n": 4047, "note": "同实体 M26 Pershing，与长/短名序号 4046, 4047 对应；本机实体定义 base/data/entity_types/specialists/us_heavy_45_opt.yml。按原文型号、装备类别或部队名称核对，保留“M26“潘兴””。"}
 {"n": 4057, "note": "同实体 M8 Greyhound，与长/短名序号 4057, 4058 对应；本机实体定义 base/data/entity_types/specialists/us_recon_42.yml。按原文型号、装备类别或部队名称核对，保留“M8灰狗”。"}
@@ -308,8 +308,8 @@
 {"n": 4068, "note": "同实体 47mm Mod 31，与长/短名序号 4067, 4068 对应；本机实体定义 base/data/entity_types/specialists/sws_a_towed_at_dlc10.yml。本机瑞士 sws_towed_at_40 与 sws_a_towed_at_dlc10 两定义均为牵引反坦克类型，原译榴弹炮误导武器作用；保留源口径及型号。 主代理已核实原回稿疑问。", "text": "47毫米Mod 31型反坦克炮"}
 {"n": 4074, "note": "同实体 Spahis，与长/短名序号 4074, 4075 对应；本机实体定义 base/data/entity_types/specialists/vf_recon_42.yml。按原文型号、装备类别或部队名称核对，保留“斯帕希骑兵团”。"}
 {"n": 4075, "note": "同实体 Spahis，与长/短名序号 4074, 4075 对应；本机实体定义 base/data/entity_types/specialists/vf_recon_42.yml。按原文型号、装备类别或部队名称核对，保留“斯帕希骑兵团”。"}
-{"n": 2927, "text": "SHKODA 37型80毫米火炮", "note": "两项同一保加利亚牵引反坦克配属，型号照源，不另指定未经证实的炮种；源资源 base/localization/eng/entities.yml。"}
-{"n": 2928, "text": "SHKODA 37型80毫米火炮", "note": "两项同一保加利亚牵引反坦克配属，型号照源，不另指定未经证实的炮种；源资源 base/localization/eng/entities.yml。"}
+{"n": 2927, "note": "专项复核（导演剪辑版 1.1）　SHKODA 译作斯柯达。保留37型和80毫米两个不同数值，不擅改实际口径。", "text": "斯柯达37型80毫米炮"}
+{"n": 2928, "note": "专项复核（导演剪辑版 1.1）　全名没有给出更细炮种，采用与2927相同的“斯柯达37型80毫米炮”，避免将型号当口径。", "text": "斯柯达37型80毫米炮"}
 {"n": 4065, "text": "105毫米Mod 36型火炮", "note": "同瑞士牵引炮兵定义；称火炮即可保留105毫米Mod 36型号并避免未经源确认炮种；源资源 base/localization/eng/entities.yml。"}
 {"n": 4066, "text": "105毫米Mod 36型火炮", "note": "同瑞士牵引炮兵定义；称火炮即可保留105毫米Mod 36型号并避免未经源确认炮种；源资源 base/localization/eng/entities.yml；俄文 105-мм пушка Mod 36。"}
 {"n": 4069, "text": "侨民旅", "note": "瑞士特殊分队同一英文Expat Brigade，按词义为侨民，避免将国籍推定为外国；源资源 base/localization/eng/entities.yml。"}

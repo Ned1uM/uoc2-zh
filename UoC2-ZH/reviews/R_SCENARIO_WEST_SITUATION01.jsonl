@@ -25,10 +25,10 @@
 {"n": 7580, "note": "巴顿第3集团军在低地国家攻势南翼向德国边境；美国第7集团军追击蔚蓝海岸战役残部，德国增援应对。 对照 id_situation_s_race_across_france_c_west_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7581, "note": "北面控制波罗的海入口、南面阻止阿尔卑斯筑防，中路巴顿命令是易北河却可能抢柏林。 对照 id_situation_s_race_for_berlin_c_west_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7582, "note": "德军按希特勒命令坚守莱茵西岸，雷马根被美军突破；combined arms 应为诸兵种协同攻击。 对照 id_situation_s_rhine_crossing_north_c_west_p_base（base/localization/eng/scenarios.yml）。", "text": "希特勒命令各集团军坚守莱茵河西岸。这导致德军沿河防御部署混乱，最终被美军在雷马根附近突破。现在，英军准备在更北面的地段发动诸兵种协同突击。盟军的最终目标是包围鲁尔。"}
-{"n": 7584, "note": "亚平宁前未及加固，盟军涌入波河河谷，德军沿波河构筑防御；突破后有向阿尔卑斯与巴尔干推进的自由。 对照 id_situation_s_road_from_rimini_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7584, "note": "专项复核（导演剪辑版 1.1）　采用简明因果和统一地名，补回德军作最后一搏的语气。路线仍是假设。 缩短结句，消除666像素正文框中孤立的句号。", "text": "盟军抢在轴心国部队构筑防御阵地前突破了亚平宁山脉，正大举进入波河平原。德军沿波河掘壕固守，作最后一搏，力保意大利北部。一旦突破这道防线，盟军便可直奔阿尔卑斯山与巴尔干半岛。"}
 {"n": 7586, "note": "一月内突破古斯塔夫防线，OKW令凯塞林直接指挥并调集巴尔干可用预备队，须抢在敌军构筑阵地前突破。 对照 id_situation_s_rush_for_the_apennines_c_west_p_base（base/localization/eng/scenarios.yml）。", "text": "盟军以出色的战场指挥和坚定决心，在一个月内突破了古斯塔夫防线。国防军最高统帅部惊慌失措，令阿尔贝特·凯塞林元帅直接指挥这一战局，并紧急调集新的预备队，包括来自巴尔干半岛的所有可用部队。盟军能否赶在这些部队构筑防御阵地之前突破亚平宁山脉？"}
 {"n": 7591, "note": "第7集团军趋原捷克斯洛伐克边境，法第1集团军阻止阿尔卑斯堡垒；法军释放原供远东的新组建师。 对照 id_situation_s_southern_germany_c_west_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7608, "note": "假想战役中德国投降后的东西方对立、西方撤军条件及斯大林抢在原子弹前发动进攻，条件与语义保持。 对照 id_situation_s_unthinkable_c_west_p_base（base/localization/eng/scenarios.yml）。"}
 {"n": 7610, "note": "两海间沃尔图诺防线是北进首道预设防线，天气恶化使作战酷似一战，避免把必须一词拆行。 对照 id_situation_s_volturno_line_c_west_p_base（base/localization/eng/scenarios.yml）。", "text": "德军已建立从第勒尼安海延伸至亚得里亚海的稳定战线。\n这条“沃尔图诺防线”是盟军北进途中\n必须突破的众多预设防线中的第一条。\n加上不断恶化的天气，\n意大利战役开始像上一场世界大战。\n"}
 {"n": 7612, "note": "德军已发起全力攻势，ULTRA截获情报在行动前一日警告，盟军增援，恶劣天气影响空军并阻滞德军。 对照 id_situation_s_wacht_im_nordrhein_c_west_p_base（base/localization/eng/scenarios.yml）。", "text": "正当盟军重整部队准备进攻鲁尔之际，德国最高统帅部发起全面攻势，企图将盟军逼回莱茵河对岸。盟军通过超级机密情报截获的通信，在进攻前一天收到警告，现正紧急向该地区增派部队。恶劣天气将妨碍空中力量有效介入，但也可能阻碍德军的机动。"}
-{"n": 7613, "note": "美军盖塔尔马克纳西受阻，英第8突破马雷斯，瓦迪阿卡里特是剩余障碍；制空及海上补给受损正确。 对照 id_situation_s_wadi_akarit_c_west_p_base（base/localization/eng/scenarios.yml）。"}
+{"n": 7613, "note": "专项复核（导演剪辑版 1.1）　上风不等于全面掌握制空权。保留原文强度及空海两面信息，地名对齐关名。", "text": "美军在盖塔尔和马克纳西附近受阻，\n英军第8集团军却已突破马雷斯防线。\n蒙哥马利的部队只需越过瓦迪阿卡利特，就能进入开阔地带。\n盟军已在空中占据上风，海上也只有极少数轴心国补给船\n能安然抵达突尼斯。\n"}

@@ -25,10 +25,18 @@ def run(final_with_deferred=False, corrections=None):
   from supplements import (check_dictionary_keys, check_stock_keys, reviewed_supplements,
                            supplement_fingerprint)
   version,digest=corrections
-  require(not final_with_deferred and re.fullmatch(r'v\d+\.\d+\.\d+-rc\.\d+',version),'旧项合并参数无效')
+  # An approved working merge can precede any decision to number a candidate.
+  draft=cfg.get('working_translation',{})
+  unnumbered=(version==draft.get('scope_id') and digest==draft.get('scope_sha256')
+              and re.fullmatch(r'[a-z][a-z0-9-]*',version))
+  require(not final_with_deferred and (unnumbered or re.fullmatch(r'v\d+\.\d+\.\d+-rc\.\d+',version)),
+          '旧项合并参数无效')
   file=W/'reports'/f'{version}-scope.json'
   require(sha(file)==digest,'旧项范围指纹不符')
   scope=read(file)
+  if unnumbered:
+   require(scope.get('purpose')=='working_translation' and scope.get('version')==version,
+           '未编号合并必须绑定工作稿冻结范围')
   source=W/'translation_status.json'
   stable=read(W/'release'/cfg['stable']/'manifest.json')
   require(scope['version']==version and sha(source)==stable['status_sha256'],'候选号或稳定版工作稿不符')
@@ -140,7 +148,7 @@ if __name__=='__main__':
  parser=argparse.ArgumentParser()
  parser.add_argument('--apply',action='store_true',help='达到节点后集中写入工作稿')
  parser.add_argument('--final-with-deferred',action='store_true',help='用户明确批准后，仅在全部初审与独立复核完成时允许最终暂定项集中合并')
- parser.add_argument('--corrections',nargs=2,metavar=('VERSION','SCOPE_SHA256'),help='仅全量复核完成后按冻结的候选范围与译文修正旧项')
+ parser.add_argument('--corrections',nargs=2,metavar=('SCOPE_ID','SCOPE_SHA256'),help='仅全量复核完成后按冻结的工作稿或候选范围与译文修正旧项')
  args=parser.parse_args()
  if args.corrections and (not args.apply or args.final_with_deferred):
   parser.error('--corrections 仅与 --apply 一起使用')

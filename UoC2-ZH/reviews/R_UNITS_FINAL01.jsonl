@@ -368,7 +368,7 @@
 {"n": 16027, "note": "Maxim Gorky (II)：逐字核对专名、地理限定及编制词，现译保留原文的姓名或地点及实际单位类别；现采用“马克西姆·高尔基（II）”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_inf_41）；俄文 Максим Горький (II)"}
 {"n": 16043, "note": "Mot. Rifle Bde.：旅级称号与序号、国别和单位资源一致；现采用“摩托化步兵旅”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mrd_41）；俄文 Мотострелк. бргд."}
 {"n": 16045, "note": "NO Dnipro：俄文 НО Днепр 与 sov_mil 类型表明为第聂伯罗地区民兵；现译采用现代 Dnipro 音译，保留现有可识别名称；现采用“迪尼普民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Днепр"}
-{"n": 16046, "note": "NO Kremenchug：俄文 НО 与民兵单位资源匹配，保留地点名；现采用“克勒曼楚民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Кременчуг"}
+{"n": 16046, "note": "专项复核（导演剪辑版 1.1）　NO 民兵类别有两份苏军名册支持，修正地名并与地图1669和目标5949联动。", "text": "克列缅丘格民兵"}
 {"n": 16047, "note": "NO Nikolaev：俄文 НО 与民兵单位资源匹配，保留地点名；现采用“尼古拉耶夫民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Николаев"}
 {"n": 16048, "note": "NO Rostov：俄文 НО 与民兵单位资源匹配，保留地点名；现采用“罗斯托夫民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Ростов"}
 {"n": 16049, "note": "NO Stalino：俄文 НО 与民兵单位资源匹配，保留地点名；现采用“斯大林诺民兵”；dlc2/data/campaigns/barbarossa.usc/units.yml（sov_mil_41）；俄文 НО Сталино"}
@@ -406,7 +406,7 @@
 {"n": 16008, "note": "Lett-Bat.：营级名称与序号及单位资源对应；现采用“拉脱维亚营”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 Lett-Bat."}
 {"n": 16416, "note": "SS 'Das Reich' Reg. D.：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“帝国”德意志团”；dlc5/data/campaigns/don.usc/units.yml（ss_wpzgr_dlc5）；俄文 SS «Das Reich» Reg. D."}
 {"n": 16417, "note": "SS 'Das Reich' Reg. F.：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“帝国”元首团”；dlc5/data/campaigns/don.usc/units.yml（ss_wpzgr_dlc5）；俄文 SS «Das Reich» Reg. F."}
-{"n": 16379, "note": "SS Br. ‘Langemarck’ ：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“兰格马克”旅 ”；dlc9/data/campaigns/berlin.usc/units.yml（ss_wleg_dlc9）；俄文 SS Br. ‘Langemarck’ "}
+{"n": 16379, "note": "专项复核（导演剪辑版 1.1）　保留党卫军、旅级与“兰格马克”称号。仅删尾空格，与无空格异拼一致。", "text": "党卫军“兰格马克”旅"}
 {"n": 16381, "note": "SS Kav. Div.：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军骑兵师”；dlc8/data/campaigns/kursk.usc/units.yml（ss_cav_dlc8）；俄文 SS Kav. Div."}
 {"n": 16382, "note": "SS Kav. Div. (Ma)：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军骑兵师（主力）”；dlc8/data/campaigns/kursk.usc/units.yml（ss_cav_dlc8）；俄文 SS Kav. Div. (Ma)"}
 {"n": 16442, "note": "SS-Br. ‘Charlemagne’：SS 表示党卫军，国别及实际资源、称号和已给层级对应；现采用“党卫军“查理曼大帝”旅”；dlc9/data/campaigns/berlin.usc/units.yml（ss_leg_dlc9）；俄文 SS-Br. ‘Charlemagne’"}

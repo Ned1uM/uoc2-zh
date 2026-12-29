@@ -15,14 +15,14 @@
 {"n": 7856, "note": "德机动师赴莫斯科，苏军在季赫温及罗斯托夫侧翼牵制，季赫温-沃尔霍夫铁路为生命之路补给。 对照 id_situation_s_tikhvin_offensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。"}
 {"n": 7858, "note": "乌克兰战线延长、罗斯托夫装甲无步兵支援，苏新部队反攻及该段无部队能援莫斯科，叙述齐全。 对照 id_situation_s_rostov_offensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。"}
 {"n": 7860, "note": "冬季泥泞冻结、德军步兵推进装甲合围、近克里姆林宫、苏军投入数十生力部队扼止德军。 对照 id_situation_s_moscow_defensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。"}
-{"n": 7862, "note": "德军攻势停滞并构筑冬防，苏军续反攻，以右钩拳绕卡里宁德军后方。 对照 id_situation_s_moscow_offensive_right_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。"}
+{"n": 7862, "note": "专项复核（导演剪辑版 1.1）　此处是加里宁城周围的德军后方，不能写成方面军。沿用右翼迂回的描述。", "text": "德军的猛攻停了下来，德国国防军正伺机建立防御阵地，\n为即将来临的冬天做准备。局势暂缓，\n恰好给了苏军所需要的机会，冬季大反攻得以继续，\n苏军打算施展一记“右钩拳”，飞速绕到加里宁周围德军的后方。\n"}
 {"n": 7864, "note": "德国第53军处图拉东突出部，开阔冻土利机动，苏军可击退并可能合围过度延伸的师。 对照 id_situation_s_moscow_offensive_left_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。"}
 {"n": 7865, "note": "南部部分阵地仅侦察分队防守，迅速追击疲惫敌军防其缩短重建防线。 对照 id_scenario_dispatch_s_moscow_offensive_left_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。"}
 {"n": 7866, "note": "starvation rations 指极低口粮配给；沃尔霍夫方面军统合多个集团军，双翼彻底歼敌第18集团军为目标。 对照 id_situation_s_lyuban_offensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。", "text": "列宁格勒的苏军口粮配给已降至饥饿水平，\n无力发动进攻；必须从被围困城市外部实施解围。\n为此，沃尔霍夫方面军统合了数个集团军。\n苏军计划实施一次复杂的双翼进攻，\n力求彻底歼灭正在围困城市的德国第18集团军。\n"}
 {"n": 7867, "note": "invest the entire front 指对全线施压寻找建立桥头堡的薄弱处，与方面军兵力投入不同；logistics network 为后勤网络。 对照 id_scenario_dispatch_s_lyuban_offensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。", "text": "在季赫温失利后，敌军缩短了防线，\n退至沃尔霍夫河后方。你的任务是向敌军全线施压，\n寻找薄弱地段以便建立桥头堡。\n渡过沃尔霍夫河后，派一支部队肃清莫斯科-列宁格勒铁路线，\n另一支深入打击敌军的后勤网络。\n"}
-{"n": 7868, "note": "spoiling attacks 指用于打乱或牵制敌军的进攻，南北分别支援卡里宁和沃尔霍夫方面军，二月包围杰米扬斯克。 对照 id_situation_s_demyansk_offensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。", "text": "苏联西北方面军在冬季大反攻中扮演着支援的角色。\n它将朝两个方向发动牵制性进攻：向北支援沃尔霍夫方面军，\n以及向南支援卡里宁方面军。到了二月，新的契机出现，\n他们将有机会包围暴露在杰米扬斯克的德军。\n"}
+{"n": 7868, "note": "专项复核（导演剪辑版 1.1）　分别向北支援沃尔霍夫和向南支援加里宁，统一名称而不动方向与时点。", "text": "苏联西北方面军在冬季大反攻中扮演着支援的角色。\n它将朝两个方向发动牵制性进攻：向北支援沃尔霍夫方面军，\n以及向南支援加里宁方面军。到了二月，新的契机出现，\n他们将有机会包围暴露在杰米扬斯克的德军。\n"}
 {"n": 7870, "note": "勒热夫诗歌引出绞肉机、冬季反攻终局意图两方面军钳击中央集团军群与德军防守韧性。 对照 id_situation_s_rzhev_offensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。"}
-{"n": 7871, "note": "卡里宁与西方方面军自十二月初进攻，不休整、两翼深入斯摩棱斯克与维亚济马会合，歼中央集团军群。 对照 id_scenario_dispatch_s_rzhev_offensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。"}
+{"n": 7871, "note": "专项复核（导演剪辑版 1.1）　采用统一方面军名，修正“尽管部队伤亡和疲惫”的搭配，不改变会师地点及时间。", "text": "自12月初以来，加里宁方面军和西方方面军一直在击退入侵者。\n尽管部队伤亡不小、疲惫不堪，两个方面军仍将不作停顿地继续进攻。\n两翼须深入敌后，在斯摩棱斯克与维亚济马之间会合，\n随后歼灭被包围的中央集团军群。\n"}
 {"n": 7872, "note": "backwater 指双方统帅视为次要方向，非僵持地带；苏军疲惫少支援仍进攻，结果惨重。 对照 id_situation_s_kursk_orel_offensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。", "text": "奥廖尔-库尔斯克地区介于莫斯科和哈尔科夫大规模行动之间，\n无论是苏联还是德国的最高统帅部都将其视为一个次要作战方向。\n尽管苏军的部队疲惫且缺少支援，\n仍然试图在这条战线沿途发动一系列的进攻。结果可想而知非常惨烈。\n"}
 {"n": 7873, "note": "较少兵力和预备队、防强大德机动力量、严重伤亡会提前结束进攻，善用普通编队。 对照 id_scenario_dispatch_s_kursk_orel_offensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。"}
 {"n": 7874, "note": "罗斯托夫胜利后两翼进攻哈尔科夫，exploitation force 指扩大战果部队向第聂伯，不必已有撤退敌军可追击。 对照 id_situation_s_barvenkovo_offensive_c_moscow_p_base（base/localization/eng/scenarios_moscow.yml）。", "text": "在罗斯托夫取得胜利后，苏军计划在哈尔科夫发动更具野心的进攻。\n计划以复杂的两翼攻势夺取城市，\n同时派出用于扩大战果的部队向第聂伯河挺进。若能成功，\n苏军可能将轴心国集团军困在亚速海沿岸。\n"}

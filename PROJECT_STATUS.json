@@ -2,7 +2,7 @@
   "stable": "v1.5.3",
   "candidate": "v1.5.3-rc.1",
   "build": 25892462,
-  "stage": "stable",
+  "stage": "planning",
   "stable_game_tested": true,
   "candidate_game_tested": true,
   "scope": "v1.5.3-rc.1-scope.json",
@@ -45,7 +45,7 @@
   "director_review": {
     "version": "1.1",
     "base_version": "v1.5.3",
-    "stage": "review_only",
+    "stage": "merged_into_working_translation",
     "changed_keys": 241,
     "added_keys": 43,
     "adopt": 175,
@@ -54,11 +54,16 @@
     "skip": 42,
     "unresolved": 3,
     "proposed_keys": 233,
-    "merged": false,
+    "merged": true,
     "active_queue_changed": false,
-    "evidence": "本地专项复核表，未随本次管理文档提交。175 项直接建议、58 项改后建议均待授权。"
+    "evidence": "UoC2-ZH/reports/director-integration/README.md",
+    "unresolved_ids": [
+      117,
+      8344,
+      8345
+    ]
   },
-  "next_action": "精校 v1.5.3 与增强 v1.1.0 保持正式配套。固定英文资源原型是否独立试装待定。导演剪辑版 233 项建议只复核，未合并。D3 Alpha 3 等待安装确认。E1 的卡面 509、537 和标点 9341 等留待补证。",
+  "next_action": "工作稿合并完毕，未发版。先复核并冻结相关译名，再集中适配 D1 并按最终词典复验。v1.7.0、v1.8.0 按原计划补查同类问题。正式配套仍为精校 v1.5.3 与增强 v1.1.0。D3 试装等待用户确认。",
   "evidence": "v1.5.3-stable-acceptance.md",
   "enhancement": {
     "version": "v1.1.0",
@@ -238,5 +243,25 @@
       "full_pixel_comparison": false,
       "d3_enabled": false
     }
+  },
+  "working_translation": {
+    "scope_id": "director-integration",
+    "scope_sha256": "f3e8d542b9f68f14fc1135a8a024502742b2ad46ad4fe1565f38f3199123bffc",
+    "merged": true,
+    "base_version": "v1.5.3",
+    "master": "UoC2-ZH/working/localization/chi/strings.yml",
+    "status_sha256": "220c017188febe35d6f808bc02daddae83289f295683307eb6698142f965643b",
+    "yaml_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696",
+    "added_keys": 1,
+    "changed_existing_keys": 232,
+    "changed_existing_leaves": 233,
+    "verified_offline": true,
+    "live_game_tested": false,
+    "candidate_created": false,
+    "report": "UoC2-ZH/reports/director-integration/README.md",
+    "evidence_sha256": "fca0c5619fd3b5e84a95c350922f0a51a189feadf8f58698c7af24eeed53466c",
+    "d1_compatible": false,
+    "d1_risk": "配增强 v1.1.0，150% 波兰第21和第22山地步兵师标题与模型重叠超出阈值。内存试验未纳入配套。",
+    "font_policy": "复核并冻结相关译文后集中适配，改名期间按影响范围检测。"
   }
 }

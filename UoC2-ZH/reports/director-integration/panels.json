@@ -1,0 +1,723 @@
+{
+  "build": 25892462,
+  "enhanced": "v1.1.0",
+  "enhanced_zip_sha256": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
+  "files_sha256": {
+    "panels-ui09.csv": "319dbbdfde528c590e6063d69c8d7a50f3b7a6c5a9e3f16d03132c09774bf3fe",
+    "panels.csv": "9096c6e2ad12ce5708a1c94d710a1235321138f3bdc8afbe37ccb3fd7dac61e9"
+  },
+  "live_game_tested": false,
+  "prototype_loaded": false,
+  "scales": {
+    "100": {
+      "affected": [
+        5860,
+        5949,
+        7202,
+        7220,
+        7222,
+        7298,
+        7382,
+        7387,
+        9890,
+        9892,
+        9926,
+        9929
+      ],
+      "coverage": {
+        "base": {
+          "header": {
+            "after_over": 2,
+            "before_over": 2,
+            "checks": 561,
+            "different": 12,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 3,
+            "before_over": 3,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 1630,
+            "before_over": 1630,
+            "checks": 78402,
+            "different": 342,
+            "new_over": 0,
+            "worse": 0
+          }
+        },
+        "enhanced": {
+          "header": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 561,
+            "different": 12,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 78402,
+            "different": 342,
+            "new_over": 0,
+            "worse": 0
+          }
+        }
+      },
+      "fixed_checks": 240,
+      "fixed_groups": 104,
+      "layout": {
+        "base": {
+          "award_max_px": 18,
+          "award_x": 28,
+          "bonus_rect": 48,
+          "icon_gap_min": 1,
+          "native_traces": 1316,
+          "rail": 55,
+          "row": 224
+        },
+        "enhanced": {
+          "award_max_px": 18,
+          "award_x": 28,
+          "bonus_rect": 48,
+          "icon_gap_min": 1,
+          "native_traces": 1316,
+          "rail": 55,
+          "row": 232
+        }
+      }
+    },
+    "150": {
+      "affected": [
+        5860,
+        5949,
+        7202,
+        7220,
+        7222,
+        7298,
+        7382,
+        7387,
+        9890,
+        9892,
+        9926,
+        9929
+      ],
+      "coverage": {
+        "base": {
+          "header": {
+            "after_over": 2,
+            "before_over": 2,
+            "checks": 561,
+            "different": 12,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 1601,
+            "before_over": 1601,
+            "checks": 78402,
+            "different": 342,
+            "new_over": 0,
+            "worse": 0
+          }
+        },
+        "enhanced": {
+          "header": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 561,
+            "different": 12,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 78402,
+            "different": 342,
+            "new_over": 0,
+            "worse": 0
+          }
+        }
+      },
+      "fixed_checks": 240,
+      "fixed_groups": 104,
+      "layout": {
+        "base": {
+          "award_max_px": 28,
+          "award_x": 42,
+          "bonus_rect": 72,
+          "icon_gap_min": 1,
+          "native_traces": 1316,
+          "rail": 82,
+          "row": 337
+        },
+        "enhanced": {
+          "award_max_px": 28,
+          "award_x": 42,
+          "bonus_rect": 72,
+          "icon_gap_min": 1,
+          "native_traces": 1316,
+          "rail": 82,
+          "row": 349
+        }
+      }
+    },
+    "200": {
+      "affected": [
+        5860,
+        5949,
+        7202,
+        7220,
+        7222,
+        7298,
+        7382,
+        7387,
+        9890,
+        9892,
+        9926,
+        9929
+      ],
+      "coverage": {
+        "base": {
+          "header": {
+            "after_over": 2,
+            "before_over": 2,
+            "checks": 561,
+            "different": 12,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 3,
+            "before_over": 3,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 1868,
+            "before_over": 1868,
+            "checks": 78402,
+            "different": 342,
+            "new_over": 0,
+            "worse": 0
+          }
+        },
+        "enhanced": {
+          "header": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 561,
+            "different": 12,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 78402,
+            "different": 342,
+            "new_over": 0,
+            "worse": 0
+          }
+        }
+      },
+      "fixed_checks": 240,
+      "fixed_groups": 104,
+      "layout": {
+        "base": {
+          "award_max_px": 37,
+          "award_x": 56,
+          "bonus_rect": 96,
+          "icon_gap_min": 2,
+          "native_traces": 1316,
+          "rail": 110,
+          "row": 448
+        },
+        "enhanced": {
+          "award_max_px": 37,
+          "award_x": 56,
+          "bonus_rect": 96,
+          "icon_gap_min": 2,
+          "native_traces": 1316,
+          "rail": 110,
+          "row": 464
+        }
+      }
+    }
+  },
+  "scenarios": {
+    "conditional_samples": {
+      "失败": 5872,
+      "完成": 24849,
+      "未完成": 34801
+    },
+    "distinct_key_events": 30244,
+    "effective_rows": 2810,
+    "excluded_sources": [],
+    "literals": {
+      "Rout Army Group North": "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml#5"
+    },
+    "scenes": 411,
+    "source_rows": 2093,
+    "variants": 108,
+    "visible_by_level": {
+      "classic": 2810,
+      "easy": 2810,
+      "hard": 2810,
+      "normal": 2810
+    },
+    "visible_sources": 2093
+  },
+  "sharing": {
+    "bonus_added": [
+      "克列缅丘格"
+    ],
+    "bonus_added_with_hq_fragment": [],
+    "bonus_after": 855,
+    "bonus_before": 855,
+    "bonus_masks": {
+      "100": {
+        "changed": [
+          {
+            "new": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "2c2ee925a94412cacf864fe1174a2a83cb59a005faf6227a3a3a4e69a6d5d473",
+              "width": 70
+            },
+            "old": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "6ca2a137fcfbceb4cdebbad6b091932a829fe2a1cc505dec30db3c1258c3efa5",
+              "width": 57
+            },
+            "strike": false
+          },
+          {
+            "new": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "22132e3e2a24659fc6d9e33acfb2b57dafc33f7115808ad4fa57906ef2febaa6",
+              "width": 70
+            },
+            "old": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "05d565f0706ea19b0fb44382dd13617d8197cc149a19808245b31e9b55ad896e",
+              "width": 57
+            },
+            "strike": true
+          }
+        ],
+        "identical_extra_padded": 16,
+        "identical_name_states": 1708,
+        "name_states": 1710,
+        "new_ordered_sha256": "18b243e060cd1a2e0d89f7ae7575b40ffeaa8b0caad259f9cb7b8b5bef2d35f8",
+        "old_ordered_sha256": "9376cc677e42d0e31f8ed9771ce295666d0a52ad38f26acdbb936e3f71d0b5c3",
+        "padded_names": [
+          "炼油厂",
+          "索克纳",
+          "索利齐",
+          "索契",
+          "索尔塔瓦拉",
+          "索尔诺克",
+          "索日河桥头堡",
+          "索鲁姆"
+        ],
+        "px": 14
+      },
+      "150": {
+        "changed": [
+          {
+            "new": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "a67b23a08c2aad8fa9a11f12a23f8c697f5541320c665a1fa10158479ce70a2b",
+              "width": 105
+            },
+            "old": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "1a52adbdc41838e84ec5390a6f3835a1398010ce9035131f6d1987d61a9a87a8",
+              "width": 85
+            },
+            "strike": false
+          },
+          {
+            "new": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "9cee3ac04793b4eb878546a5b327046ed93700ed16e5f60da638f5a7ed83e09d",
+              "width": 105
+            },
+            "old": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "856e9b307acbb4ddbed19c5738f2638b6b1ea412fb5a9cd715eea6c5e6563b7c",
+              "width": 85
+            },
+            "strike": true
+          }
+        ],
+        "identical_extra_padded": 16,
+        "identical_name_states": 1708,
+        "name_states": 1710,
+        "new_ordered_sha256": "d9f0e62932f68ef29641eb1cfc8e3697b518185969d7564ec0396bbc8a0a127d",
+        "old_ordered_sha256": "19b76cc25015edfeb4de3c356f9954d2f4844507efe752f20f549fd9e081a69b",
+        "padded_names": [
+          "炼油厂",
+          "索克纳",
+          "索利齐",
+          "索契",
+          "索尔塔瓦拉",
+          "索尔诺克",
+          "索日河桥头堡",
+          "索鲁姆"
+        ],
+        "px": 21
+      },
+      "200": {
+        "changed": [
+          {
+            "new": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "97037ef45c92fd1ebeac87f5870d54a0740a3bfcaea9c7870dea95cab2b545ed",
+              "width": 140
+            },
+            "old": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "2a55603bd8e8a6ab161e0609b4be3e944d151cd56e23b844c3ccaa62c1374830",
+              "width": 113
+            },
+            "strike": false
+          },
+          {
+            "new": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "28dc9141920826f9e329395b4f018345dfedda73da257d229eec893aa263b278",
+              "width": 140
+            },
+            "old": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "116a0f8e64eb604b782e741d1bad0ea80d94c023feef8c346834322865fde984",
+              "width": 113
+            },
+            "strike": true
+          }
+        ],
+        "identical_extra_padded": 16,
+        "identical_name_states": 1708,
+        "name_states": 1710,
+        "new_ordered_sha256": "3f28c7f4647d59ab472d5d75a6b91324e2e60d9e7635417c4e579a5c7ff39670",
+        "old_ordered_sha256": "839a9983f553064b81c7ffa14d8861738e8abf50d0b86c6fe071b14d9c9c4788",
+        "padded_names": [
+          "炼油厂",
+          "索克纳",
+          "索利齐",
+          "索契",
+          "索尔塔瓦拉",
+          "索尔诺克",
+          "索日河桥头堡",
+          "索鲁姆"
+        ],
+        "px": 28
+      }
+    },
+    "bonus_removed": [
+      "克勒曼楚"
+    ],
+    "changed_hq_details": 0,
+    "deployment": 2028,
+    "hq_brief_rows": [
+      {
+        "key": "id_hq_name_brief_Sudan_",
+        "new": "苏丹",
+        "old": "苏丹 ",
+        "on_map": true,
+        "persistent": true,
+        "scene": "安巴阿拉吉",
+        "selector": "SDF",
+        "source": "dlc6/data/campaigns/desert.usc/scenarios/amba_alagi/hqs.yml#8",
+        "title": "苏丹防卫军",
+        "title_key": "id_hq_name_full_Sudan_Def_dot__Force",
+        "variant": ""
+      },
+      {
+        "key": "id_hq_name_brief_Sudan_",
+        "new": "苏丹",
+        "old": "苏丹 ",
+        "on_map": true,
+        "persistent": true,
+        "scene": "克伦战役",
+        "selector": "SDF",
+        "source": "dlc6/data/campaigns/desert.usc/scenarios/battle_of_keren/hqs.yml#8",
+        "title": "苏丹防卫军",
+        "title_key": "id_hq_name_full_Sudan_Def_dot__Force",
+        "variant": ""
+      },
+      {
+        "key": "id_hq_name_brief_Sudan_",
+        "new": "苏丹",
+        "old": "苏丹 ",
+        "on_map": true,
+        "persistent": true,
+        "scene": "克伦战役",
+        "selector": "SDF",
+        "source": "dlc6/data/campaigns/desert.usc/scenarios/battle_of_keren/hqs.yml#8",
+        "title": "苏丹防卫军",
+        "title_key": "id_hq_name_full_Sudan_Def_dot__Force",
+        "variant": "kubkub"
+      },
+      {
+        "key": "id_hq_name_brief_Sudan_",
+        "new": "苏丹",
+        "old": "苏丹 ",
+        "on_map": true,
+        "persistent": true,
+        "scene": "通往克伦之路",
+        "selector": "SDF",
+        "source": "dlc6/data/campaigns/desert.usc/scenarios/roads_to_keren/hqs.yml#8",
+        "title": "苏丹防卫军",
+        "title_key": "id_hq_name_full_Sudan_Def_dot__Force",
+        "variant": ""
+      }
+    ],
+    "hq_general_names": 270,
+    "hq_titles": 288,
+    "shared_titles": [
+      "华沙",
+      "莫德林"
+    ],
+    "sudan_controls": {
+      "campaign_hqs#hq_button": {
+        "advance": {
+          "100": {
+            "after": 28,
+            "before": 31,
+            "px": 14
+          },
+          "150": {
+            "after": 42,
+            "before": 47,
+            "px": 21
+          },
+          "200": {
+            "after": 56,
+            "before": 63,
+            "px": 28
+          }
+        },
+        "after": "苏丹",
+        "before": "苏丹 ",
+        "condition": "当前战线持续司令部列表动态按钮",
+        "design_size_only": false,
+        "fragment": false,
+        "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:1955-1961,1989-1998"
+      },
+      "campaign_sidebar_game#hq_name_label": {
+        "advance": {
+          "100": {
+            "after": 24,
+            "before": 27,
+            "px": 12
+          },
+          "150": {
+            "after": 36,
+            "before": 40,
+            "px": 18
+          },
+          "200": {
+            "after": 48,
+            "before": 54,
+            "px": 24
+          }
+        },
+        "after": "苏丹",
+        "before": "苏丹 ",
+        "condition": "基础场景前八个持续司令部，分两组，每组最多四个",
+        "design_size_only": false,
+        "fragment": false,
+        "source": "lib/uoc2/state/campaign/campaign_doc.pyc:349-356 → lib/uoc2/main_screen/campaign_ctrl.pyc:1774-1784,1800-1805"
+      },
+      "edit_hq#name_brief": {
+        "advance": {
+          "100": {
+            "after": 28,
+            "before": 31,
+            "px": 14
+          },
+          "150": {
+            "after": 42,
+            "before": 47,
+            "px": 21
+          },
+          "200": {
+            "after": 56,
+            "before": 63,
+            "px": 28
+          }
+        },
+        "after": "苏丹",
+        "before": "苏丹 ",
+        "condition": "仅登记编辑器字段，取决于载入数据",
+        "design_size_only": false,
+        "fragment": false,
+        "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:1973"
+      },
+      "game_hq_upgrade#title": {
+        "advance": {
+          "100": {
+            "after": 88,
+            "before": 93,
+            "px": 22
+          },
+          "150": {
+            "after": 132,
+            "before": 140,
+            "px": 33
+          },
+          "200": {
+            "after": 176,
+            "before": 187,
+            "px": 44
+          }
+        },
+        "after": "升级苏丹",
+        "before": "升级苏丹 ",
+        "condition": "存在下一项升级时，将短名传给 id_hq_upgrade_title",
+        "design_size_only": false,
+        "fragment": false,
+        "source": "lib/uoc2/game_world/ctrl.pyc:4470-4481"
+      },
+      "map:hq#name": {
+        "advance": {
+          "100": {
+            "after": 88,
+            "before": 97,
+            "px": 44
+          },
+          "150": {
+            "after": 88,
+            "before": 97,
+            "px": 44
+          },
+          "200": {
+            "after": 88,
+            "before": 97,
+            "px": 44
+          }
+        },
+        "after": "苏丹",
+        "before": "苏丹 ",
+        "condition": "地图司令部，译文仅取前 15 个字符",
+        "design_size_only": true,
+        "fragment": false,
+        "source": "lib/uoc2/common/scalables.pyc:594-615"
+      },
+      "reminder#item_notification": {
+        "advance": {
+          "100": {
+            "after": 28,
+            "before": 31,
+            "px": 14
+          },
+          "150": {
+            "after": 42,
+            "before": 47,
+            "px": 21
+          },
+          "200": {
+            "after": 56,
+            "before": 63,
+            "px": 28
+          }
+        },
+        "after": "苏丹",
+        "before": "苏丹 ",
+        "condition": "三级工程提醒，列出当前符合条件的持续司令部短名",
+        "design_size_only": false,
+        "fragment": true,
+        "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:622-628"
+      }
+    }
+  },
+  "stable": "v1.5.3",
+  "stable_sha256": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e",
+  "ui09_targets_sha256": "d50bde7527f8758b87d476c410f0ecc42fed911449d7169175645849627ea3df",
+  "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+}

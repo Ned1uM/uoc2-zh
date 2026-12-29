@@ -193,13 +193,13 @@
 {"n": 14433, "note": "7. CDN ID：按 #. CDN ID 与 加拿大第#步兵师 对照国籍、编制及部队编号 7，现译保留；can_inf_dlc10；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 14651, "note": "8. CDN ID：按 #. CDN ID 与 加拿大第#步兵师 对照国籍、编制及部队编号 8，现译保留；can_inf_dlc10；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 14814, "note": "9. CDN ID：按 #. CDN ID 与 加拿大第#步兵师 对照国籍、编制及部队编号 9，现译保留；can_inf_dlc10；dlc10/data/campaigns/ardennes.usc/units.yml"}
-{"n": 12460, "note": "2. DIC：按 #. DIC 与 殖民地第#步兵师 对照国籍、编制及部队编号 2，现译保留；fr_col_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 13171, "note": "3. DIC：按 #. DIC 与 殖民地第#步兵师 对照国籍、编制及部队编号 3，现译保留；fr_col_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 13568, "note": "4. DIC：按 #. DIC 与 殖民地第#步兵师 对照国籍、编制及部队编号 4，现译保留；fr_col_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 13913, "note": "5. DIC：按 #. DIC 与 殖民地第#步兵师 对照国籍、编制及部队编号 5，现译保留；fr_col_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 14184, "note": "6. DIC：按 #. DIC 与 殖民地第#步兵师 对照国籍、编制及部队编号 6，现译保留；fr_col_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 14437, "note": "7. DIC：按 #. DIC 与 殖民地第#步兵师 对照国籍、编制及部队编号 7，现译保留；fr_col_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 14653, "note": "8. DIC：按 #. DIC 与 殖民地第#步兵师 对照国籍、编制及部队编号 8，现译保留；fr_col_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 12460, "note": "专项复核（导演剪辑版 1.1）　法军 DIC 的殖民地修饰步兵类别。第2置前，参照第1殖民地步兵师。未确认普通关卡入口。", "text": "第2殖民地步兵师"}
+{"n": 13171, "note": "专项复核（导演剪辑版 1.1）　3. DIC 为法军殖民地步兵师。将第3置于兵种前，与第1师既有用法一致。", "text": "第3殖民地步兵师"}
+{"n": 13568, "note": "专项复核（导演剪辑版 1.1）　4. DIC 里的殖民地属于兵种定语，不能与相邻的波兰第4师同作国别处理。", "text": "第4殖民地步兵师"}
+{"n": 13913, "note": "专项复核（导演剪辑版 1.1）　5. DIC 是第5殖民地步兵师，按第4、6师次序统一属性与番号。", "text": "第5殖民地步兵师"}
+{"n": 14184, "note": "专项复核（导演剪辑版 1.1）　6. DIC 的师号置于“殖民地步兵”前，保留法军原键所指类别。", "text": "第6殖民地步兵师"}
+{"n": 14437, "note": "专项复核（导演剪辑版 1.1）　7. DIC 与波兰7. DP 分属不同名册条目。采用第7殖民地步兵师。", "text": "第7殖民地步兵师"}
+{"n": 14653, "note": "专项复核（导演剪辑版 1.1）　8. DIC 参照第1至第7殖民地步兵师。仅有候选位置，保留名册依据。", "text": "第8殖民地步兵师"}
 {"n": 11505, "note": "1. GRE Rgt：按 #. GRE Rgt 与 希腊第#团 对照国籍、编制及部队编号 1，现译保留；gr_inf_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 13191, "note": "3. GRE Rgt：按 #. GRE Rgt 与 希腊第#团 对照国籍、编制及部队编号 3，现译保留；gr_inf_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 13585, "note": "4. GRE Rgt：按 #. GRE Rgt 与 希腊第#团 对照国籍、编制及部队编号 4，现译保留；gr_inf_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
@@ -534,8 +534,8 @@
 {"n": 12568, "note": "2. jääkäri prk.：按 #. jääkäri prk. 与 第#猎兵旅 对照国籍、编制及部队编号 2，现译保留；fin_jag_mot_41；dlc2/data/campaigns/barbarossa.usc/units.yml"}
 {"n": 11467, "note": "1. DIP：按 #. DIP 与 波兰第#步兵师 对照国籍、编制及部队编号 1，现译保留；fr_inf_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
 {"n": 13173, "note": "3. DIP：按 #. DIP 与 波兰第#步兵师 对照国籍、编制及部队编号 3，现译保留；fr_inf_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 12463, "note": "2. DIP：按 #. DIP 与 第#波兰步兵师 对照国籍、编制及部队编号 2，现译保留；fr_inf_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 13570, "note": "4. DIP：按 #. DIP 与 第#波兰步兵师 对照国籍、编制及部队编号 4，现译保留；fr_inf_40；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 12463, "note": "专项复核（导演剪辑版 1.1）　2. DIP 的原审已辨为驻法波兰部队。沿用波兰国别，不因法军步兵模型改作法国，也不从另一长名引进新称号。", "text": "波兰第2步兵师"}
+{"n": 13570, "note": "专项复核（导演剪辑版 1.1）　4. DIP 采用原审核实的波兰国别，法军模型保留在蓝字。与另一键的4. DP 同译，不推断两者是同一支队伍。", "text": "波兰第4步兵师"}
 {"n": 12478, "text": "第2空降猎兵师", "note": "FJg / Fjg 与 12481 的 FjD 同一师名用法。按原文保留战斗群标记及番号，不改变单位类型。（专项表 12478，德3）"}
 {"n": 14823, "text": "第9空降猎兵师", "note": "FJg / Fjg 与 14824 的 FjD 同一师名用法。按原文保留战斗群标记及番号，不改变单位类型。（专项表 14823，德3）"}
 {"n": 10483, "note": "10. GrR 'Oberrhein'：按 #. GrR 'Oberrhein' 与 第#“上莱茵”掷弹兵团 对照国籍、编制及部队编号 10，现译保留；ger_res_dlc10；dlc10/data/campaigns/ardennes.usc/units.yml"}
@@ -606,8 +606,8 @@
 {"n": 11727, "note": "20ª DF 'Friuli'：按 #ª DF 'Friuli' 与 第#“弗留利”步兵师 对照国籍、编制及部队编号 20，现译保留；ita_inf_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 11405, "note": "1ª Divisione libica：按 #ª Divisione libica 与 利比亚第#师 对照国籍、编制及部队编号 1，现译保留；ita_col_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 12429, "note": "2ª Divisione libica：按 #ª Divisione libica 与 利比亚第#师 对照国籍、编制及部队编号 2，现译保留；ita_col_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 11361, "note": "19ª RF 'Brescia' ：按 #ª RF 'Brescia'  与 第#“布雷西亚”步兵团  对照国籍、编制及部队编号 19，现译保留；ita_semi_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
-{"n": 11729, "note": "20ª RF 'Brescia' ：按 #ª RF 'Brescia'  与 第#“布雷西亚”步兵团  对照国籍、编制及部队编号 20，现译保留；ita_semi_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
+{"n": 11361, "note": "专项复核（导演剪辑版 1.1）　第19团的 Brescia 称号与另两个异拼键一致。只撤尾空格，不把团写成师。", "text": "第19“布雷西亚”步兵团"}
+{"n": 11729, "note": "专项复核（导演剪辑版 1.1）　第20“布雷西亚”团跨两份意军名册。去尾空格，同第19团，保留引号与团号。", "text": "第20“布雷西亚”步兵团"}
 {"n": 11019, "note": "15ª RF 'Savona'：按 #ª RF 'Savona' 与 第#“萨沃纳”步兵团 对照国籍、编制及部队编号 15，现译保留；ita_semi_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 11128, "note": "16ª RF 'Savona'：按 #ª RF 'Savona' 与 第#“萨沃纳”步兵团 对照国籍、编制及部队编号 16，现译保留；ita_semi_dlc6；dlc6/data/campaigns/desert.usc/units.yml"}
 {"n": 12673, "text": "第31“锡耶纳”步兵团", "note": "31° RF 'Sienna'：与13712 Siena 师名称的锡耶纳统一，核对序号 31；ita_inf_dlc7；dlc7/data/campaigns/fox.usc/units.yml"}

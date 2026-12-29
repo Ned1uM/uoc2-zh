@@ -2,6 +2,8 @@
 
 适用于 Windows Steam Build 25892462 的简体中文（`chi`）。**只需汉化可单独下载精校包。要改善部队长名称、任务目标和分数页的显示，再加装界面增强包。**
 
+[开发工作稿](UoC2-ZH/reports/director-integration/README.md)已合并 233 项译文调整，存在 D1 长名兼容性风险，尚未发布。日常使用仍选下方正式配套。
+
 | 最新配套下载 | 内容 | 验收记录 |
 |---|---|---|
 | [简体中文精校 v1.5.3 · 正式版 ZIP](https://github.com/Ned1uM/uoc2-zh/raw/refs/tags/v1.5.3/UoC2-ZH/release/v1.5.3/UoC2_ZH_Proofread-v1.5.3.zip) | 修订 297 条译文，补齐 10 个缺键 | [清单](UoC2-ZH/release/v1.5.3/manifest.json) · [正式版验收](UoC2-ZH/reports/v1.5.3-stable-acceptance.md) |

@@ -7,7 +7,7 @@
 {"n": 7831, "note": "rest, repairs, and replenishment 三项并列，补回装备修理，保留两周。", "text": "7月下旬的米乌斯河进攻行动由于稍显仓促，加上被敌人察觉，\n战果好坏参半。尽管苏军在绍尔-莫吉拉一带取得了一些战果，\n让德军机械化部队遭受了严重损失，\n但形势依然危险。由于南方面军的部分部队被包围，\n上级下令撤回米乌斯河一线。经过两周的休整、装备维修和补充，\n前线形势有所转变，现在应当再次进攻顿巴斯。\n"}
 {"n": 7833, "note": "8月中旬以来南方面军迅速解放顿巴斯，托尔布欣坦克和骑兵机械化集群破敌河防，已较初始位置推进350公里。 对照id_situation_s_melitopol_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。", "text": "自8月中旬以来，南方面军\n在解放顿巴斯的进攻中意外迅速地取得了一系列胜利。\n托尔布欣的坦克和骑兵机械化集群粉碎了撤退德军依托\n该地区河流立足的每次尝试。但他们\n已从出发阵地向前推进350公里，下一次尝试或许会更加困难。\n"}
 {"n": 7835, "note": "虽从勒热夫/维亚济马撤退，斯摩棱斯克突出部仍威胁莫斯科，7和8月夺回战略主动权，两年血战后可望突破。 对照id_situation_s_early_smolensk_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
-{"n": 7837, "note": "西方方面军实力相对不足，叶尔尼亚、斯帕斯-杰缅斯克战果未扩展，罗斯拉夫仍被占，可能暂停及卡里宁支援。 对照id_situation_s_smolensk1943_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
+{"n": 7837, "note": "专项复核（导演剪辑版 1.1）　区分西方方面军与提供支援的加里宁方面军，沿用暂停推进的可能语气。", "text": "西方方面军由于相对较弱，未能将其在叶尔尼亚\n和斯帕斯-杰缅斯克取得的英勇胜利转化为全面胜利，\n进攻的速度一直非常缓慢，罗斯拉夫仍在敌人手中，\n前线与斯摩棱斯克也依然相距甚远。要想完成任务，\n可能必须稍作停顿，同时需要加里宁方面军的支援。\n"}
 {"n": 7838, "note": "直接攻布良斯克无效，西方方面军北面河段被忽视，或南穿森林包围守军，原文两种可选进路保留。 对照id_dispatch_s_bryansk_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
 {"n": 7839, "note": "库图佐夫虽成功但艰难，德第9退杰斯纳后构筑防线，森林助防，波波夫需巧妙方案。 对照id_situation_s_bryansk_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}
 {"n": 7840, "note": "直入港口及指定滩头、黑海舰队全力支援、第18步兵师从东进城可绕过坚固防御，西小地滩头支援。 对照id_dispatch_s_novorossiysk_c_kursk_p_base（base/localization/eng/scenarios_kursk.yml）。"}

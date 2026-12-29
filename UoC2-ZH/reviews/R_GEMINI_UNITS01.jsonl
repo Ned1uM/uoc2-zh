@@ -53,8 +53,8 @@
 {"n": 16771, "note": "占位/通用编号unit_55，refs为ita_inf_42，德俄保留原文，候选忠实保留编号。；base/data/campaigns/france.usc/units.yml"}
 {"n": 12449, "note": "refs为pol_inf_dlc7，Bde.为旅，德俄一致，喀尔巴阡译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 13161, "note": "refs为pol_inf_dlc7，Bde.为旅，德俄一致，喀尔巴阡译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
-{"n": 11841, "note": "DPG为波兰语Dywizja Piechoty Górskiej（山地步兵师），refs为pol_mtn_39，德俄一致保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
-{"n": 11916, "note": "DPG为波兰语山地步兵师，refs为pol_mtn_39，德俄一致，候选准确保留。；dlc1/data/campaigns/blitzkrieg.usc/units.yml"}
+{"n": 11841, "note": "专项复核（导演剪辑版 1.1）　DPG 明示山地步兵。采用国别前置，并将“步兵”补全，以区别只泛称山地的编制。", "text": "波兰第21山地步兵师"}
+{"n": 11916, "note": "专项复核（导演剪辑版 1.1）　与第21师同属 Dywizja Piechoty Górskiej，保留独立番号与步兵类别。", "text": "波兰第22山地步兵师"}
 {"n": 12467, "note": "DPL 为 Dywizja Piechoty Legionów，军团称号，原译误作轻装；1939年编制表2 DP Legionów；https://wp39.struktury.net/jednostki-piechoty-podczas-pokoju；dlc1/data/campaigns/blitzkrieg.usc/units.yml", "text": "波兰第2军团步兵师"}
 {"n": 13179, "note": "DPL 为 Dywizja Piechoty Legionów，军团称号，与12467统一；1939年编制表3 DP Legionów；https://wp39.struktury.net/jednostki-piechoty-podczas-pokoju；dlc1/data/campaigns/blitzkrieg.usc/units.yml", "text": "波兰第3军团步兵师"}
 {"n": 11587, "note": "PL Armd为波兰装甲师，refs为pol_arm_43/dlc10，德俄一致，国别编号准确保留。；base/data/campaigns/france.usc/units.yml"}
@@ -113,8 +113,8 @@
 {"n": 14175, "note": "BR Abn对应英国空降师，refs为uk_ab_42/dlc10，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 12442, "text": "国王直属马耳他团第2营", "note": "KO Malta 同 10470、13157，营号按剧本。Btl. 是第2营，隶属顺序对照 11443、12441。（专项表 12442，英2）"}
 {"n": 13157, "text": "国王直属马耳他团第3营", "note": "KO Malta 同 10470、12442，营号按剧本。Btl. 是第3营，隶属顺序对照 11443、12441。（专项表 13157，英2）"}
-{"n": 13692, "note": "Indian Para Bde.为印度伞兵旅，refs为uk_ab_dlc10（英属印度伞兵旅），德俄一致保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
-{"n": 14385, "note": "Indian Para Bde.为印度伞兵旅，refs为uk_ab_dlc10，德俄一致，译名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
+{"n": 13692, "note": "专项复核（导演剪辑版 1.1）　Indian 是旅的所属修饰。按同库印度第10旅次序排作印度第50伞兵旅，英国空降模型不替代国别。", "text": "印度第50伞兵旅"}
+{"n": 14385, "note": "专项复核（导演剪辑版 1.1）　沿用剧本的 Indian Para Bde. 设定，保留第77伞兵旅，不擅自改成另一种史实编制。", "text": "印度第77伞兵旅"}
 {"n": 11575, "note": "MNBDO为机动海军基地防御组织/部队，refs为uk_inf_dlc7，德俄一致，译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 12520, "note": "MNBDO为机动海军基地防御组织/部队，refs为uk_inf_dlc7，德俄一致，译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 13162, "note": "Cavalry Bde.为骑兵旅，refs为us_inf_dlc7，德俄保留原文，译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
@@ -141,7 +141,7 @@
 {"n": 11439, "text": "第4突尼斯步兵团第1营", "note": "同关 557（13663）明写 4e RTT，558 为该团第1营，保留团号与营号。（专项表 11439，词典互证）"}
 {"n": 11460, "note": "DFL为Division française libre，refs为ff_inf_42/dlc8，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 13170, "note": "DIA为Division d'infanterie algérienne，refs为ff_inf_42/dlc8，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 14816, "note": "DIC为Division d'infanterie coloniale，refs为ff_inf_42，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
+{"n": 14816, "note": "专项复核（导演剪辑版 1.1）　9. DIC 在法国和西线共用，虽属自由法国模型，仍保留本键明示的殖民地步兵类别，与第1师排序一致。", "text": "第9殖民地步兵师"}
 {"n": 12461, "note": "DIM为Division d'infanterie marocaine，refs为ff_inf_42/dlc8，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 11472, "note": "DMI为Division motorisée d'infanterie，refs为ff_inf_42，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 13573, "note": "DMM为Division marocaine de montagne，refs为ff_mtn_43/dlc8，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
@@ -209,8 +209,8 @@
 {"n": 13641, "note": "Sich. Rgt.为警备团，refs为ger_sich_dlc8，德俄一致，译名准确保留。；dlc8/data/campaigns/kursk.usc/units.yml"}
 {"n": 14404, "note": "德军第78风暴师，refs为ger_inf_dlc8/dlc9，德俄一致，译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}
 {"n": 14405, "note": "Rst为残部，第78风暴师残部，refs为ger_inf2_dlc9，德俄一致保留。；dlc9/data/campaigns/berlin.usc/units.yml"}
-{"n": 11635, "note": "教学关 tutorial.usc 使用德国游戏模型模拟美军单位；英德俄短名均明确 US CD，按显示原名保留美国骑兵师。；base/data/campaigns/tutorial.usc/units.yml"}
-{"n": 13849, "note": "教学关 tutorial.usc 使用德国游戏模型模拟美军单位；英德俄短名均明确 US Cav Bde，按原名保留第56美国骑兵旅。；base/data/campaigns/tutorial.usc/units.yml"}
+{"n": 11635, "note": "专项复核（导演剪辑版 1.1）　教程槽虽借德国骑兵模型，白字 US CD 指美军骑兵师。保留第1师，与第56骑兵旅区别。", "text": "美军第1骑兵师"}
+{"n": 13849, "note": "专项复核（导演剪辑版 1.1）　教程 US Cav Bde 明示美军骑兵旅。将国别置于56之前，保留旅级，不据借用模型改国别。", "text": "美军第56骑兵旅"}
 {"n": 12649, "text": "党卫军第30武装掷弹兵师", "note": "WGD der SS 中 Waffen 修饰掷弹兵师，联查 11065、12987、12988。共用键不加国别。（专项表 12649，德1）"}
 {"n": 14978, "note": "Brig.为旅，编号1005，refs为ger_inf_42，德俄一致，译名准确保留。；base/data/campaigns/france.usc/units.yml"}
 {"n": 15153, "note": "z.b.V.为特遣，第606特遣师，refs为ger_wvg_dlc10，德俄一致，译名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
@@ -356,7 +356,7 @@
 {"n": 12184, "note": "RF为意语步兵团，refs为ita_inf_dlc7，德俄一致，莱切译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 12674, "note": "Reg. carristi为意语坦克团，refs为ita_arm_dlc7，德俄一致，译名准确保留。；dlc7/data/campaigns/fox.usc/units.yml"}
 {"n": 12525, "note": "NZD为新西兰师，refs跨nz_arm/inf多剧本，德俄一致，未擅补兵种保留。；base/data/campaigns/france.usc/units.yml"}
-{"n": 11400, "note": "波兰语Korpus Pancerny为装甲军，refs为pol_s_tank_dlc9；依试点保留英中德俄共有尾空格备查。；dlc9/data/campaigns/berlin.usc/units.yml"}
+{"n": 11400, "note": "专项复核（导演剪辑版 1.1）　保留 Korpus 的军级与波兰国别。去掉末空格可与带点异拼名完全一致。", "text": "波兰第1装甲军"}
 {"n": 11438, "note": "波兰语Brygada Spadochronowa为伞兵旅，refs为pol_inf_dlc10，德俄一致，译名准确保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 11559, "note": "波兰语Korpus Pancerny为装甲军，refs为pol_s_tank_dlc10，德俄一致，与n=11400一致保留。；dlc10/data/campaigns/ardennes.usc/units.yml"}
 {"n": 12528, "note": "PL ABr为波兰装甲旅，refs为pol_arm_dlc8，德俄一致，译名准确保留。；dlc8/data/campaigns/zitadelle.usc/units.yml"}

@@ -72,6 +72,25 @@ def summary():
         held = sum(r["review"] == "待裁决" for r in draft["entries"])
         print("工作稿", "状态有变化" if sha(path) != rc["status_sha256"] else "尚无变化",
               "待独立复核", pending, "待裁决", held, "（两项独立统计）")
+        working = cfg.get("working_translation")
+        if working:
+            scope_id = working["scope_id"]
+            require(re.fullmatch(r"[a-z][a-z0-9-]*", scope_id), "未编号工作稿标识无效")
+            scope_file = W / "reports" / (scope_id + "-scope.json")
+            require(sha(scope_file) == working["scope_sha256"], "工作稿范围指纹异常")
+            scope = read(scope_file)
+            require(scope["version"] == scope_id and scope["purpose"] == "working_translation"
+                    and scope["base_tag"] == cfg["stable"] and scope["build"] == cfg["build"],
+                    "工作稿来源有变化")
+            if working.get("merged"):
+                from supplements import supplement_fingerprint, reviewed_supplements
+                marker = supplement_fingerprint(scope_id, stable.get("supplements_sha256"),
+                                                scope.get("supplements_sha256"))
+                require(sha(path) == working["status_sha256"] and draft["supplements_sha256"] == marker
+                        and sha(W / "working/localization/chi/strings.yml") == working["yaml_sha256"],
+                        "工作稿或主文件指纹不符")
+                print("已合并专项", scope_id, "旧项分支", sum(map(len, scope["scope"].values())),
+                      "累计补缺", len(reviewed_supplements(cfg["build"], marker)))
     elif cfg["stage"] == "stable":
         rc = read(W / "release" / cfg["candidate"] / "manifest.json")
         require(stable["channel"] == "stable" and cfg["stable_game_tested"] and cfg["candidate_game_tested"]
@@ -95,14 +114,16 @@ def summary():
         print("已完成", ",".join(cfg["completed_groups"]), "范围", sum(map(len, groups.values())),
               "改译", rc["changed_since_stable"], "暂定", rc["deferred"])
         if "supplements_sha256" in rc:
-            from supplements import reviewed_supplements
+            from supplements import reviewed_supplements, supplement_fingerprint
             marker = rc["supplements_sha256"]
             count = len(reviewed_supplements(cfg["build"], marker))
             inherited = stable.get("supplements_sha256")
-            require(marker == (inherited or read(W / "reports" / cfg["scope"]).get("supplements_sha256"))
+            approval = read(W / "reports" / cfg["scope"]).get("supplements_sha256")
+            added = count - len(reviewed_supplements(cfg["build"], inherited))
+            require(marker == supplement_fingerprint(cfg["candidate"], inherited, approval)
                     and marker == read(W / "translation_status.json").get("supplements_sha256")
                     and rc["dictionary_entries"] == rc["entries"] + count
-                    and rc["added_since_stable"] == (0 if inherited else count), "补缺状态漂移")
+                    and rc["added_since_stable"] == added, "补缺状态漂移")
             print("独立补缺", count, "本版新增", rc["added_since_stable"], "词典分支", rc["dictionary_entries"])
     print("暂停", "、".join(cfg["paused"]))
     print(cfg["next_action"])

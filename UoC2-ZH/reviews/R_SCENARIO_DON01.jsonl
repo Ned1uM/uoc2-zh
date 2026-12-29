@@ -6,7 +6,7 @@
 {"n": 7809, "note": "第1装甲集团军由高加索A集团军群转顿河集团军群，必须经罗斯托夫，第4装甲集团军且战且退掩护道路。 对照 id_dispatch_s_rostov_race_c_don_p_base（base/localization/eng/scenarios_don.yml）。", "text": "第1装甲集团军正从位于高加索地区的A集团军群转移至新组建的顿河集团军群。\n不过，要想实现这一目标它必须得穿过罗斯托夫。\n你的命令是阻止这一切的发生！这将是一项极其艰巨的任务，\n因为第4装甲集团军正且战且退，掩护罗斯托夫的道路。\n"}
 {"n": 7810, "note": "1943年1月下旬轴心损失巨大，疾驰行动（7216）进攻顿巴斯北部，计划不断扩大。 对照 id_situation_s_gallop_c_don_p_base（base/localization/eng/scenarios_don.yml）。"}
 {"n": 7811, "note": "北顿涅茨沿线数处突破、第6集团军伊久姆方向维持沃罗涅日联络，补充兵员及后勤接近极限但不停整顿。 对照 id_dispatch_s_gallop_c_don_p_base（base/localization/eng/scenarios_don.yml）。"}
-{"n": 7812, "note": "恒星行动（7341）目标库尔斯克至哈尔科夫，苏军进攻能力趋极限，德精锐增援进入战区。 对照 id_situation_s_star_c_don_p_base（base/localization/eng/scenarios_don.yml）。"}
+{"n": 7812, "note": "专项复核（导演剪辑版 1.1）　保留进攻计划及逐渐逼近极限的态势，避免把后续的结果说成当时已知。", "text": "在顿河一带连战告捷后，沃罗涅日方面军准备发动恒星行动，\n计划推进到库尔斯克与哈尔科夫一线。\n然而，苏军的攻势已逐渐逼近极限，\n德军精锐增援部队也开始陆续抵达战区……\n"}
 {"n": 7813, "note": "迅速渡奥斯科尔后向哈尔科夫和库尔斯克推进，部分仍肃清后方、德党卫军新机动部队可能赶来。 对照 id_dispatch_s_star_c_don_p_base（base/localization/eng/scenarios_don.yml）。"}
 {"n": 7814, "note": "收缩斯大林格勒包围圈两次失败，初因低估包围圈兵力、再因近卫第2集团军调应冬季风暴（7392）；1月中旬歼保卢斯第6集团军。 对照 id_situation_s_koltso_c_don_p_base（base/localization/eng/scenarios_don.yml）。", "text": "虽然苏军最高统帅部一直优先考虑肃清斯大林格勒包围圈，但前两次尝试都未能成功。\n第一次是因为苏军低估了包围圈内轴心国军队的兵力。\n第二次则是因为近卫第2集团军被调去应对德军解围行动“冬季风暴”。\n如今已是1月中旬，苏军发动第三次、\n也就是最后一次歼灭保卢斯第6集团军的攻势。\n"}
 {"n": 7816, "note": "顿河进攻后德第2集团军沃罗涅日三面受敌，无及时撤退令则面临合围。 对照 id_situation_s_voronezh_kastornoye_c_don_p_base（base/localization/eng/scenarios_don.yml）。"}
