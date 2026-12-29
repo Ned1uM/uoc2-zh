@@ -37,13 +37,15 @@
 
 ## 发展方向
 
-D1 部队标题和 D2 目标与计分已完成基本开发目标。两项已随增强 v1.1.0 正式发布，转入维护和回归。D3 司令部仅完成[离线研究](https://github.com/Ned1uM/uoc2-zh/blob/2d379b1bc35caa0ba8040c2a19775502c3ac8867/UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)，已确定[复用 D2 字体](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)，当前下载包均不含 D3。
+D1 部队标题和 D2 目标与计分已完成基本开发目标。两项已随增强 v1.1.0 正式发布，转入维护和回归。[D3 Alpha 3](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d3-alpha3/UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md) 试装包已完成离线验收，尚未安装或实机验证。当前正式包均不含 D3。
 
 现有 16,805 个英文对应分支已完成首轮复核，另有 36 个中文独有形式。[22 条暂译](UoC2-ZH/release/v1.5.3/后续版本待校对.csv)保留待考。先按[译名规则](UoC2-ZH/REVIEW_PLAN.md#部队名称与兵种)核实文本，再单独检查控件能否完整显示。反馈见[问题台账](FEEDBACK.md)，后续计划见[路线图](ROADMAP.md)。
 
-本轮已将[发布后初稿](UoC2-ZH/reports/recheck-152/README.md)与[同类军事专名专项](UoC2-ZH/reports/v1.5.3-military.md)合入 v1.5.3。例子包括皇家东肯特团（Buffs）第4营和第22“阿尔卑斯猎兵”步兵师。五个编辑器目标全称改用中英双名，游戏短名保持原样。详见[全部改译](UoC2-ZH/release/v1.5.3/相比稳定版的改动.csv)和[独立补缺](UoC2-ZH/reports/recheck-152/supplements.csv)。
+基础包已将[发布后初稿](UoC2-ZH/reports/recheck-152/README.md)与[同类军事专名专项](UoC2-ZH/reports/v1.5.3-military.md)合入 v1.5.3。例子包括皇家东肯特团（Buffs）第4营和第22“阿尔卑斯猎兵”步兵师。五个编辑器目标全称改用中英双名，游戏短名保持原样。详见[全部改译](UoC2-ZH/release/v1.5.3/相比稳定版的改动.csv)和[独立补缺](UoC2-ZH/reports/recheck-152/supplements.csv)。
 
 ## 查询词条
+
+[下载 v1.5.3 排版索引](https://github.com/Ned1uM/uoc2-zh/raw/refs/heads/main/UoC2-ZH/reports/layout-e1/排版索引.html)，用浏览器离线打开。按序号、名称或控件查询正式译文、共用位置和排版参数。E1 第一阶段已登记 16,851 个分支，15,719 个至少定位到一处。查阅[覆盖范围与未决项](UoC2-ZH/reports/layout-e1/)了解证据边界。
 
 [下载离线词条索引](https://github.com/Ned1uM/uoc2-zh/raw/refs/heads/main/UoC2-ZH/reports/localization-trace/汉化词条索引.html) 后用浏览器打开，输入序号、名称或关卡即可查来源和共用位置。索引保留 v1.5.2 预览，另列 v1.5.3-rc.1 的改译、补缺和候选行号。该候选词典与 v1.5.3 完全一致，使用时无需安装 Mod。详见[使用说明和离线证据](UoC2-ZH/reports/localization-trace/)。
 

@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>统一指挥 II · 词条与控件排版索引</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #192c30; --muted: #4d6265; --line: #d7ded9; --paper: #fffefa;
+  --desk: #f2f3eb; --pine: #165b4b; --teal: #e5f0e8; --navy: #193437;
+  --gold: #f3deb0; --warm: #fbefda; --amber: #794712;
+  --sans: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
+  --mono: Consolas, "Cascadia Mono", monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--desk); color: var(--ink); font: 15px/1.6 var(--sans); }
+[hidden] { display: none !important; }
+h1, h2, h3, p, dl, dd { margin: 0; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: .42; }
+button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+  outline: 2px solid #176d60; outline-offset: 2px;
+}
+button:focus-visible { z-index: 1; }
+code, .number, .mono { font: .92em/1.55 var(--mono); overflow-wrap: anywhere; }
+.shell { width: min(1460px, calc(100% - 64px)); margin-inline: auto; }
+.masthead { background: var(--navy); color: #f9fbf6; border-bottom: 3px solid #386e60; }
+.masthead > .shell { padding-block: 31px 34px; display: flex; align-items: end; justify-content: space-between; gap: 32px; }
+.project { color: #c5d9cf; font-size: 13px; font-weight: 600; }
+h1 { font-size: clamp(27px, 3vw, 40px); font-weight: 700; line-height: 1.24; margin: 8px 0 10px; }
+.scope { color: #d6e3dc; font-size: 14px; }
+.metrics { display: flex; gap: clamp(20px, 3vw, 44px); flex-shrink: 0; }
+.metrics > div { padding-left: 15px; border-left: 1px solid #5d8178; }
+.metrics dt { color: #c5d9cf; font-size: 12px; }
+.metrics dd { font: 600 clamp(22px, 2.6vw, 32px)/1.25 var(--mono); color: #fff4d9; }
+main { padding-block: 24px 30px; }
+.surface { border: 1px solid var(--line); border-radius: 9px; background: var(--paper); }
+.search-panel { padding: 16px; margin-bottom: 16px; }
+.fields { display: grid; grid-template-columns: minmax(210px, 1fr) minmax(123px, .25fr) minmax(135px, .26fr) auto; gap: 12px; align-items: end; }
+.field { min-width: 0; display: grid; gap: 4px; font-size: 13px; font-weight: 600; }
+input, select, .quiet-button { border: 1px solid #b9c9c2; background: #fff; border-radius: 5px; min-height: 41px; }
+input, select { width: 100%; padding: 7px 10px; font-size: 14px; font-weight: 400; }
+input::placeholder { color: #687a78; }
+.quiet-button { padding: 6px 12px; white-space: nowrap; color: var(--pine); font-size: 13px; font-weight: 600; }
+.quiet-button:hover:not(:disabled) { background: var(--teal); border-color: #77a297; }
+.examples { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin-top: 11px; }
+.example, .link-button { border: 0; background: transparent; padding: 1px 4px; color: var(--pine); text-decoration: underline; text-underline-offset: 3px; }
+.example { font-size: 12px; }
+.link-button:hover, .example:hover { color: #804711; }
+.guide { margin-bottom: 16px; padding: 9px 13px; font-size: 13px; }
+.guide summary, .fold summary { cursor: pointer; font-weight: 600; }
+.guide dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; margin: 9px 0 5px; }
+.guide dt { font-weight: 600; }
+.guide dd, .muted, .empty { color: var(--muted); }
+.workspace { display: grid; grid-template-columns: minmax(267px, .67fr) minmax(0, 1.5fr); gap: 16px; align-items: start; }
+.results { position: sticky; top: 13px; overflow: hidden; }
+.results-header, .results-footer { padding: 10px 12px; background: #eef2eb; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.results-header { border-bottom: 1px solid var(--line); }
+.results-footer { border-top: 1px solid var(--line); }
+.results h2 { font-size: 14px; }
+.results-header span, #page { color: var(--muted); font-size: 12px; }
+.results-list { max-height: min(68vh, 740px); overflow: auto; overscroll-behavior: contain; }
+.result { width: 100%; border: 0; border-bottom: 1px solid #e6ebe3; background: transparent; padding: 12px 13px; text-align: left; display: grid; gap: 4px; position: relative; }
+.result:last-child { border-bottom: 0; }
+.result:hover { background: #f2f7ef; }
+.result[aria-pressed="true"] { background: var(--teal); box-shadow: inset 3px 0 var(--pine); }
+.result-line, .badges { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.result-line { justify-content: space-between; font-size: 12px; color: var(--muted); }
+.result-text { line-height: 1.5; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.badge { background: #eef0eb; color: #41534f; padding: 2px 7px; line-height: 1.5; border-radius: 4px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.badge.confirmed { background: var(--teal); color: #1a5949; }
+.badge.candidate { background: var(--warm); color: var(--amber); }
+.pages { display: flex; gap: 7px; align-items: center; }
+.pages .quiet-button { min-height: 31px; padding: 3px 8px; }
+.detail { min-width: 0; padding: clamp(15px, 2.2vw, 28px); }
+.detail:focus { outline: none; }
+.detail section + section { margin-top: 25px; border-top: 1px solid var(--line); padding-top: 18px; }
+.detail h2 { font-size: 19px; line-height: 1.4; }
+.detail p, .detail dd, .detail code, .detail h2, .detail h3 { overflow-wrap: anywhere; }
+.meta { color: var(--muted); font-size: 13px; margin-block: 7px 11px; }
+.keyline { display: flex; align-items: start; justify-content: space-between; gap: 12px; padding: 8px 9px; margin-top: 10px; background: #eef2eb; border-radius: 5px; }
+.keyline code { padding-top: 4px; }
+.keyline .quiet-button { min-height: 30px; padding: 3px 7px; }
+.translation { margin-top: 12px; padding: 11px 13px; border: 1px solid var(--line); border-radius: 6px; background: #f8faf5; white-space: pre-wrap; line-height: 1.75; }
+.versions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 11px; }
+.versions > div { min-width: 0; padding: 10px 11px; border: 1px solid var(--line); border-radius: 6px; }
+.versions h3 { color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+.versions p, .preserve { white-space: pre-wrap; }
+.branch-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.branch-list .quiet-button { min-height: 31px; padding: 3px 8px; }
+.branch-list [aria-current="true"] { background: var(--teal); border-color: #77a297; }
+.notice { background: var(--warm); color: #593b16; border-left: 2px solid #bc8242; padding: 8px 11px; margin: 11px 0; font-size: 13px; }
+.section-note { color: var(--muted); font-size: 13px; margin: 6px 0 10px; }
+.control { border: 1px solid var(--line); border-radius: 6px; margin-top: 10px; padding: 11px 12px; }
+.control-caption { display: flex; align-items: center; justify-content: space-between; gap: 9px; flex-wrap: wrap; }
+.control-caption code { font-size: 14px; color: var(--pine); font-weight: 600; }
+.box-title { margin: 11px 0 5px; color: var(--ink); font-size: 13px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; }
+th, td { padding: 5px 8px; vertical-align: top; border-bottom: 1px solid #e6ebe3; }
+thead th { background: #f0f4ed; color: #384f49; }
+tbody th { font-weight: 400; color: var(--muted); width: 28%; min-width: 6em; }
+td { overflow-wrap: anywhere; }
+.fold { margin-top: 9px; padding: 6px 8px; background: #f5f7f1; border-radius: 4px; font-size: 13px; }
+.fold[open] { padding-bottom: 9px; }
+.fold dl { margin-top: 5px; }
+.fold dd { margin-bottom: 6px; white-space: pre-wrap; }
+.fold dt { color: var(--muted); font-size: 12px; }
+.source-list, .conditions { list-style: none; margin: 7px 0 0; padding: 0; }
+.source-row, .conditions li { border-top: 1px solid #e7ebe4; padding: 6px 0; font-size: 13px; }
+.source-list code, .conditions code { display: block; color: #294c4c; }
+.conditions p { margin-top: 4px; }
+.load-more { margin-top: 9px; }
+.empty { padding: 14px 0; }
+.results-list .empty { padding: 14px 13px; }
+.foot { color: var(--muted); font-size: 12px; padding-block: 0 23px; }
+@media (max-width: 1000px) {
+  .shell { width: calc(100% - 32px); }
+  .workspace { grid-template-columns: minmax(230px, .7fr) minmax(0, 1.4fr); gap: 11px; }
+}
+@media (max-width: 740px) {
+  .masthead > .shell { display: grid; gap: 15px; padding-block: 22px; }
+  .fields { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; }
+  .fields .query { grid-column: 1 / -1; }
+  .workspace { grid-template-columns: 1fr; }
+  .results { position: static; }
+  .results-list { max-height: 29vh; }
+  .detail { scroll-margin-top: 10px; }
+}
+@media (max-width: 430px) {
+  .shell { width: calc(100% - 20px); }
+  .versions { grid-template-columns: 1fr; }
+  .fields { gap: 7px; }
+  .search-panel { padding: 10px; }
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="shell">
+    <div>
+      <p class="project">统一指挥 II · 简体中文精校 v1.5.3</p>
+      <h1>词条与控件排版索引</h1>
+      <p class="scope">E1 第一阶段 · Steam Build 25892462 · 离线证据 · UI 150% 为主基准</p>
+    </div>
+    <dl class="metrics" aria-label="索引范围">
+      <div><dt>词条分支</dt><dd id="total-rows">—</dd></div>
+      <div><dt>不同键名</dt><dd id="total-keys">—</dd></div>
+      <div><dt>控件与模板</dt><dd id="total-controls">—</dd></div>
+    </dl>
+  </div>
+</header>
+<main class="shell">
+  <section class="search-panel surface" aria-label="检索与筛选">
+    <div class="fields">
+      <label class="field query">搜索<input id="query" type="search" placeholder="序号、键名、中英文、控件或引用位置" autocomplete="off" spellcheck="false"></label>
+      <label class="field">模块<select id="module"><option value="">所有模块</option></select></label>
+      <label class="field">证据等级<select id="evidence">
+        <option value="">全部等级</option><option value="已定位">已定位 · 确认绑定</option>
+        <option value="候选">候选绑定</option><option value="仅引用">仅有引用</option><option value="未定位">未定位</option>
+      </select></label>
+      <button type="button" class="quiet-button" id="reset">清除筛选</button>
+    </div>
+    <div class="examples" aria-label="检索示例">
+      <button type="button" class="example" data-search="7895">#7895 形势说明</button>
+      <button type="button" class="example" data-search="13556">#13556 部队标题</button>
+      <button type="button" class="example" data-search="hq_sheet#hq_name">司令部名称栏</button>
+      <button type="button" class="example" data-search="tutorial_scripted">脚本教程</button>
+      <button type="button" class="example" data-search="tooltip_card">卡牌提示</button>
+    </div>
+  </section>
+  <details class="guide surface">
+    <summary>如何读排版参数和证据</summary>
+    <dl>
+      <dt>声明宽</dt><dd>普通窗口的控件自身 CSS 宽度。祖先节点的宽度不用于代填。</dd>
+      <dt>初排宽</dt><dd>多行控件计算自然大小时传入的折行宽度。</dd>
+      <dt>可用宽</dt><dd>证据明确给出的文字空间。共享列、动态定位或最终裁切无法确认时留空。</dd>
+      <dt>参考几何</dt><dd>自绘面板的内框、锚点、列区或模型参考。单位为物理像素，内部画布与窗口尺度分列。</dd>
+      <dt>证据范围</dt><dd>确认表示调用与控件有离线证据。候选、仅引用和未定位各有独立标记。UI 100% 和 200% 为辅助档。</dd>
+    </dl>
+  </details>
+  <div class="workspace">
+    <aside class="results surface" aria-label="词条列表">
+      <div class="results-header"><h2>搜索结果</h2><span id="count" aria-live="polite"></span></div>
+      <div class="results-list" id="results"></div>
+      <div class="results-footer"><span id="page" aria-live="polite"></span><div class="pages">
+        <button type="button" class="quiet-button" id="previous">上一页</button>
+        <button type="button" class="quiet-button" id="next">下一页</button>
+      </div></div>
+    </aside>
+    <article class="detail surface" id="detail" tabindex="-1" aria-label="词条详情"></article>
+  </div>
+  <noscript>请启用本地 JavaScript 以使用查询功能。页面无需联网。</noscript>
+</main>
+<footer class="shell foot">游戏中的最终字形、裁切与命中区域仍需实机核对。</footer>
+<script id="e1-data" type="application/json">/*E1_DATA*/</script>
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+const fmt = new Intl.NumberFormat("zh-CN");
+const perPage = 36;
+const levels = {"已定位": "confirmed", "确认": "confirmed", "候选": "candidate"};
+const namedWrap = {
+  "split_//": "按 // 拆成两行",
+  native_multiline: "原生多行折行", single_line: "单行", split_text: "按空白分词折行",
+};
+const fields = {
+  parent: "上级节点", enclosing: "上级声明宽度参考", texture_px: "贴图字号", paired_key: "配对词条",
+  position: "位置", placement: "排布", formula: "计算公式", shadow: "设计阴影", shadow_design: "设计阴影",
+  family: "字体族（CSS 映射前）", font_file: "实际字体文件", weight: "字重", size: "设计字号",
+  px: "绘制字号", width: "声明宽", text_width: "文字节点声明宽", available_width: "可用宽",
+  natural_wrap_width: "初排宽", layout_width: "布局参考框宽", wrap: "折行规则", line_limit: "显式行数",
+  min_width: "最小宽", max_width: "最大宽", height: "声明高", min_height: "最小高", max_height: "最大高",
+  scale_applied: "控件实际采用的比例", font_style: "字形样式", anchor: "文字锚点", canvas: "内部画布",
+  image: "外部图像", outer_window: "外窗", align: "对齐方式", line_height: "行高", pitch: "行距",
+  row_height: "行高", reference_geometry: "参考几何", geometry: "参考几何", source: "布局证据",
+  geometry_source: "参考几何来源", reference_rects: "参考框坐标", style_evidence: "样式证据", width_basis: "宽度依据",
+  type: "控件类型", text_align: "文字对齐", css_route_source: "样式调用证据", css_files: "样式级联文件",
+  language_override_chi: "使用简中覆盖", languages_150: "其他语言相对简中差异", states: "状态覆盖",
+};
+const dimensions = new Set(["size", "px", "width", "text_width", "available_width", "natural_wrap_width",
+  "layout_width", "min_width", "max_width", "height", "min_height", "max_height", "pitch", "line_height", "row_height"]);
+
+function node(tag, text, className) {
+  const elem = document.createElement(tag);
+  if (className) elem.className = className;
+  if (text !== undefined && text !== null) elem.textContent = String(text);
+  return elem;
+}
+
+function itemButton(text, className, action) {
+  const elem = node("button", text, className);
+  elem.type = "button";
+  elem.addEventListener("click", action);
+  return elem;
+}
+
+function badge(text) {
+  return node("span", text, "badge" + (levels[text] ? " " + levels[text] : ""));
+}
+
+function normalize(text) {
+  return String(text ?? "").normalize("NFKC").replaceAll("\\", "/").toLowerCase();
+}
+
+function valueText(value, field = "", depth = 0) {
+  if (value === null || value === undefined || value === "") return "暂无记录";
+  if (typeof value === "boolean") return value ? "是" : "否";
+  if (typeof value === "number") {
+    if (field === "scale_applied") return value + "%";
+    return dimensions.has(field) || field.startsWith("padding_") ? value + " px" : String(value);
+  }
+  if (field === "wrap" && typeof value === "string") return namedWrap[value] || value;
+  if (Array.isArray(value)) {
+    if (!value.length) return "无";
+    const delimiter = depth === 0 && value.some(item => typeof item === "string" && item.includes("/")) ? "\n" : " · ";
+    return value.map(item => valueText(item, "", depth + 1)).join(delimiter);
+  }
+  if (typeof value === "object") {
+    const pairs = Object.entries(value);
+    if (!pairs.length) return "无差异记录";
+    return pairs.map(([key, item]) => `${fields[key] || key}　${valueText(item, key, depth + 1)}`)
+      .join(depth === 0 ? "\n" : "；");
+  }
+  return String(value);
+}
+
+function own(map, key) {
+  return Object.hasOwn(map, key) ? map[key] : undefined;
+}
+
+function buildIndex(data) {
+  const rows = data.rows;
+  const controls = data.controls ?? {};
+  const files = data.refs?.files ?? [];
+  const refs = data.refs?.hits ?? {};
+  const manual = data.refs?.manual ?? {};
+  const bindings = data.bindings ?? {};
+  const groups = new Map();
+  const controlKeys = new Map();
+  const numbers = new Map();
+  const keysBySearch = new Map();
+  const controlsBySearch = new Map(Object.keys(controls).map(key => [normalize(key), key]));
+  const rowSearch = [];
+  const contextSearch = new Map();
+  rows.forEach((row, index) => {
+    if (!groups.has(row.key)) groups.set(row.key, []);
+    groups.get(row.key).push(index);
+    if (Number.isInteger(row.n)) numbers.set(row.n, index);
+    rowSearch.push(normalize([row.n, row.key, row.branch, row.text, row.en, row.official,
+      row.module, row.kind, row.origin, row.line].join("\n")));
+    if (!contextSearch.has(row.key)) {
+      keysBySearch.set(normalize(row.key), row.key);
+      const profile = own(data.profiles ?? {}, row.key);
+      const context = profile ? [profile.direct, profile.conditional] : [];
+      for (const [id, source, condition] of own(bindings, row.key) ?? []) {
+        if (!controlKeys.has(id)) controlKeys.set(id, new Set());
+        controlKeys.get(id).add(row.key);
+        const style = own(controls, id);
+        context.push(id, source, condition, valueText(style?.source), valueText(style?.css_files),
+          style?.font_file, style?.enhanced?.font_file, style?.width_basis, style?.enclosing?.id);
+      }
+      for (const [file, line, ...note] of own(refs, row.key) ?? []) {
+        context.push(`${files[file] ?? ""}:${line}`, ...note);
+      }
+      if (own(manual, row.key)) context.push(valueText(own(manual, row.key)));
+      contextSearch.set(row.key, normalize(context.join("\n")));
+    }
+  });
+  return {rows, controls, files, refs, manual, bindings, groups, controlKeys, numbers,
+    keysBySearch, controlsBySearch, rowSearch, contextSearch};
+}
+
+function find(index, query, module, evidence) {
+  const term = normalize(query).trim();
+  const exactNumber = /^#?\d+$/.test(term) ? index.numbers.get(Number(term.replace(/^#/, ""))) : undefined;
+  const exactKey = index.keysBySearch.get(term);
+  const exactControl = index.controlsBySearch.get(term);
+  const tokens = term.split(/\s+/).filter(Boolean);
+  const matches = [];
+  for (let id = 0; id < index.rows.length; id++) {
+    const row = index.rows[id];
+    if (module && module !== row.module || evidence && evidence !== row.state) continue;
+    if (exactNumber !== undefined && id !== exactNumber) continue;
+    if (exactNumber === undefined && exactKey !== undefined && row.key !== exactKey) continue;
+    if (exactNumber === undefined && exactKey === undefined && exactControl !== undefined &&
+        !index.controlKeys.get(exactControl)?.has(row.key)) continue;
+    if (exactNumber === undefined && exactKey === undefined && exactControl === undefined &&
+        !tokens.every(token => index.rowSearch[id].includes(token) || index.contextSearch.get(row.key).includes(token))) continue;
+    matches.push(id);
+  }
+  return matches;
+}
+
+function dataTable(rows, enhanced) {
+  const container = node("div", null, "table-wrap");
+  const table = node("table");
+  const header = node("tr");
+  for (const label of enhanced ? ["参数", "原版", "增强参考"] : ["参数", "原版"]) {
+    const th = node("th", label); th.scope = "col"; header.append(th);
+  }
+  const thead = node("thead"); thead.append(header); table.append(thead);
+  const body = node("tbody");
+  for (const [label, old, changed] of rows) {
+    const row = node("tr");
+    const name = node("th", label); name.scope = "row";
+    row.append(name, node("td", old, "preserve"));
+    if (enhanced) row.append(node("td", changed, "preserve"));
+    body.append(row);
+  }
+  table.append(body); container.append(table);
+  return container;
+}
+
+function compareParams(style, id) {
+  const compare = node("div");
+  const variant = style.enhanced;
+  const delta = variant && !Array.isArray(variant) && typeof variant === "object" ? variant : {};
+  const containsDelta = Object.keys(delta).length > 0;
+  const comparison = { ...style, ...delta };
+  const drawing = style.type === "direct" || id.startsWith("sheet:");
+  const core = ["family", "weight", "size", "px", "width", "natural_wrap_width", "available_width", "wrap"];
+  for (const optional of ["font_file", "text_width", "layout_width", "line_limit", "anchor", "canvas", "outer_window", "reference_geometry"]) {
+    if (style[optional] != null || delta[optional] != null) core.push(optional);
+  }
+  compare.append(node("h3", "UI 150% · 主基准", "box-title"));
+  compare.append(dataTable(core.map(field => [field === "width" && drawing ? "参考几何宽" : fields[field],
+    valueText(style[field], field), valueText(comparison[field], field)]), containsDelta));
+  if (containsDelta) {
+    const label = delta.version || delta.channel || delta.status || delta.scope;
+    if (label) compare.append(node("p", `增强参考 · ${valueText(label)}`, "section-note"));
+    const extra = Object.keys(delta).filter(field => !core.includes(field));
+    if (extra.length) compare.append(parameterFold("增强参考的其他字段", delta, extra));
+  } else if ((variant && typeof variant !== "object") || (Array.isArray(variant) && variant.length)) {
+    compare.append(node("p", "增强参考 · " + valueText(variant), "section-note preserve"));
+  } else {
+    compare.append(node("p", variant ? "当前记录未列增强差异。" : "当前控件暂无增强参考。", "section-note"));
+  }
+  const scales = style.scales;
+  if (scales && (scales["100"] || scales["200"])) {
+    const fold = node("details", null, "fold");
+    fold.append(node("summary", "UI 100% 与 200% · 辅助档"));
+    for (const scale of ["100", "200"]) {
+      const params = scales[scale];
+      if (!params) continue;
+      const enhanced = params.enhanced && Object.keys(params.enhanced).length > 0;
+      const alternate = enhanced ? {...params, ...params.enhanced} : params;
+      const subset = ["px", "width", "natural_wrap_width", "available_width", "scale_applied"];
+      if (params.anchor) subset.push("anchor");
+      if (params.canvas) subset.push("canvas");
+      const measurements = subset.map(field =>
+        [field === "width" && drawing ? "参考几何宽" : fields[field], valueText(params[field], field),
+          valueText(alternate[field], field)]);
+      if (style.reference_rects?.[scale]?.[2] != null) {
+        const width = valueText(style.reference_rects[scale][2], "layout_width");
+        measurements.push([fields.layout_width, width, "暂无记录"]);
+      }
+      fold.append(node("h3", `UI ${scale}%`, "box-title"), dataTable(measurements, enhanced));
+    }
+    compare.append(fold);
+  }
+  if (style.note) compare.append(node("p", valueText(style.note), "notice preserve"));
+  const rest = Object.keys(style).filter(field => !core.includes(field) && !["enhanced", "scales", "note"].includes(field));
+  if (rest.length) compare.append(parameterFold("样式来源、状态与其他字段", style, rest));
+  return compare;
+}
+
+function parameterFold(title, data, keys) {
+  const fold = node("details", null, "fold");
+  const list = node("dl");
+  for (const key of keys) {
+    const value = data[key];
+    if (value === null || value === undefined || value === "") continue;
+    list.append(node("dt", fields[key] || key), node("dd", valueText(value, key)));
+  }
+  fold.append(node("summary", title), list);
+  return fold;
+}
+
+function progressive(parent, items, pageSize, render, label) {
+  let offset = 0;
+  const button = itemButton("", "quiet-button load-more", advance);
+  function advance() {
+    for (const item of items.slice(offset, offset + pageSize)) parent.insertBefore(render(item), button);
+    offset = Math.min(items.length, offset + pageSize);
+    button.hidden = offset >= items.length;
+    if (!button.hidden) button.textContent = `继续展开${label} · 剩余 ${fmt.format(items.length - offset)}`;
+  }
+  parent.append(button);
+  advance();
+}
+
+function init(data) {
+  const index = buildIndex(data);
+  const {rows} = index;
+  const detail = $("detail");
+  const results = $("results");
+  let matches = [], page = 0, selected, timer, composing = false;
+  $("total-rows").textContent = fmt.format(rows.length);
+  $("total-keys").textContent = fmt.format(index.groups.size);
+  $("total-controls").textContent = fmt.format(Object.keys(index.controls).length);
+  for (const name of [...new Set(rows.map(row => row.module).filter(Boolean))].sort((a, b) => a.localeCompare(b, "zh-CN"))) {
+    const option = node("option", name); option.value = name; $("module").append(option);
+  }
+
+  function search(term) {
+    $("query").value = term;
+    $("module").value = "";
+    $("evidence").value = "";
+    refilter();
+  }
+
+  function refilter() {
+    clearTimeout(timer);
+    matches = find(index, $("query").value, $("module").value, $("evidence").value);
+    page = 0;
+    selected = matches[0];
+    listPage();
+    showDetail();
+  }
+
+  function listPage() {
+    $("count").textContent = `${fmt.format(matches.length)} 个分支`;
+    const pages = Math.ceil(matches.length / perPage);
+    $("page").textContent = pages ? `第 ${fmt.format(page + 1)} / ${fmt.format(pages)} 页` : "0 页";
+    $("previous").disabled = page === 0;
+    $("next").disabled = page + 1 >= pages;
+    results.replaceChildren();
+    for (const id of matches.slice(page * perPage, (page + 1) * perPage)) {
+      const row = rows[id];
+      const label = row.n === null ? row.kind : `#${row.n}`;
+      const button = itemButton(null, "result", () => choose(id, true));
+      button.dataset.row = id;
+      button.setAttribute("aria-pressed", id === selected ? "true" : "false");
+      const sub = node("span", null, "result-line");
+      sub.append(node("span", [label, row.module, row.branch].filter(Boolean).join(" · "), "number"), badge(row.state));
+      const text = node("span", row.text.replace(/\s+/g, " ") || row.key, "result-text");
+      button.append(sub, text);
+      results.append(button);
+    }
+    if (!matches.length) results.append(node("p", "没有符合条件的词条。", "empty"));
+    results.scrollTop = 0;
+  }
+
+  function choose(id, move) {
+    selected = id;
+    for (const button of results.children) {
+      if (button.dataset.row !== undefined) button.setAttribute("aria-pressed", Number(button.dataset.row) === id ? "true" : "false");
+    }
+    showDetail();
+    if (move && window.matchMedia("(max-width: 740px)").matches) {
+      detail.focus({preventScroll: true});
+      detail.scrollIntoView({block: "start"});
+    }
+  }
+
+  function step(delta) {
+    page += delta;
+    selected = matches[page * perPage];
+    listPage();
+    showDetail();
+  }
+
+  function showControl(id, records) {
+    const card = node("div", null, "control");
+    const title = node("div", null, "control-caption");
+    const confidence = [...new Set(records.map(record => record[3]))].filter(Boolean);
+    const marks = node("div", null, "badges");
+    for (const level of confidence) marks.append(badge(level));
+    title.append(node("code", id), marks);
+    card.append(title);
+    const style = own(index.controls, id);
+    if (style) {
+      const labels = [style.style_evidence, style.width_basis].filter(Boolean);
+      if (labels.length) card.append(node("p", labels.join(" · "), "section-note"));
+      card.append(compareParams(style, id));
+      if (style.enclosing) {
+        const box = style.enclosing;
+        card.append(node("p", "上级 " + box.id + " 声明宽 " + box.width + " px。内边距及同排内容仍会占用空间。", "section-note"));
+      }
+      const examples = (data.examples ?? []).filter(r => r.control === id && r.scale === 150);
+      if (examples.length) {
+        const fold = node("details", null, "fold");
+        fold.append(node("summary", "D2 历史样例 · 同一控件的占位"));
+        fold.append(node("p", "仅说明这个控件如何分配行宽。样例来自以往的离线验收，可能使用其他词条。", "section-note"));
+        const seen = new Set();
+        for (const sample of examples) {
+          const category = sample.scene + sample.body;
+          if (seen.has(category)) continue;
+          seen.add(category);
+          const fixed = sample.suffix_px + sample.score_px;
+          fold.append(node("p", sample.scene + " · " + sample.difficulty + " · " + sample.state, "meta"));
+          fold.append(node("p", sample.body + sample.suffix + (sample.score ? "　" + sample.score : ""), "preserve"));
+          fold.append(node("p", "共享行宽 " + sample.shared_px + " px，期限或分值占 " + fixed + " px。", "section-note"));
+          if (seen.size >= 3) break;
+        }
+        card.append(fold);
+      }
+    }
+    else card.append(node("p", "当前绑定暂无可用排版参数。", "notice"));
+    const list = node("ul", null, "conditions");
+    for (const [, source, condition, level] of records) {
+      const item = node("li");
+      if (source) item.append(node("code", source));
+      if (condition) item.append(node("p", condition));
+      if (confidence.length > 1 && level) item.append(badge(level));
+      list.append(item);
+    }
+    const conditions = node("details", null, "fold");
+    conditions.open = records.length <= 2;
+    conditions.append(node("summary", `绑定证据与运行条件 · ${fmt.format(records.length)} 条`), list);
+    card.append(conditions);
+    const shared = index.controlKeys.get(id)?.size || 0;
+    if (shared > 1) {
+      card.append(itemButton(`查看共用此控件的 ${fmt.format(shared)} 个键`, "link-button load-more", () => search(id)));
+    }
+    return card;
+  }
+
+  function showDetail() {
+    detail.replaceChildren();
+    if (selected === undefined) {
+      detail.append(node("h2", "没有符合条件的词条"), node("p", "可以尝试完整序号、缩短关键词，或清除筛选。", "section-note"));
+      return;
+    }
+    const row = rows[selected];
+    const header = node("section");
+    const meta = node("div", null, "badges");
+    meta.append(badge(row.state), badge(row.kind));
+    if (row.module) meta.append(badge(row.module));
+    const label = row.n === null ? "无旧序号" : `序号 #${row.n}`;
+    header.append(node("h2", label + (row.branch ? ` · 分支 ${row.branch}` : "")), node("p", "正式中文 · 精校 v1.5.3", "meta"), meta);
+    const keyline = node("div", null, "keyline");
+    const key = node("code", row.key);
+    const copy = itemButton("复制键名", "quiet-button", async () => {
+      try {
+        await navigator.clipboard.writeText(row.key);
+        copy.textContent = "已复制";
+      } catch {
+        const range = document.createRange(); range.selectNodeContents(key);
+        window.getSelection().removeAllRanges(); window.getSelection().addRange(range);
+        copy.textContent = "已选中";
+      }
+    });
+    keyline.append(key, copy);
+    header.append(keyline, node("p", row.text || "（空值）", "translation"));
+    if (row.line != null) header.append(node("p", `localization/chi/strings.yml:${row.line}`, "meta mono"));
+    if (row.params) header.append(node("p", `参数　${row.params}`, "meta preserve"));
+    if (row.branch) header.append(node("p", "首个实参按原类型选分支，未匹配回退 default。整数与同形数字字符串须区分。", "meta"));
+    if (row.reason) header.append(node("p", row.reason, "notice preserve"));
+    const profile = own(data.profiles ?? {}, row.key);
+    if (profile) {
+      const fold = node("details", null, "fold");
+      fold.open = true;
+      fold.append(node("summary", "增强 v1.1.0 · D1 部队白字的整名设计"));
+      fold.append(node("p", [profile.first, profile.second].filter(Boolean).join("\n"), "preserve"));
+      fold.append(node("p", "字形比例 " + profile.size + "/22" + (profile.half ? " · 收紧标点" : "") +
+        (profile.prefix ? " · 另有前置空格规则" : "") + " · 设计记录 " + profile.id, "meta"));
+      fold.append(node("p", "上面展示字体内的排版分行。面板字号不变，其他控件按各自规则处理。", "section-note"));
+      if (profile.direct) fold.append(node("p", "直接配对　" + profile.direct, "meta mono"));
+      if (profile.conditional) fold.append(node("p", "条件配对　" + profile.conditional, "meta mono"));
+      header.append(fold);
+    }
+    if (row.en || row.official) {
+      const versions = node("div", null, "versions");
+      for (const [title, value] of [["英文原文", row.en], ["官方简中", row.official]]) {
+        if (!value) continue;
+        const version = node("div");
+        version.append(node("h3", title), node("p", value));
+        if (title === "英文原文" && row.origin) {
+          version.append(node("p", [row.origin, row.origin_line].filter(Boolean).join(":"), "meta mono"));
+        }
+        versions.append(version);
+      }
+      header.append(versions);
+    }
+    const gloss = [row.context, row.related, row.note].filter(Boolean);
+    if (row.kind === "补缺" && gloss.length) header.append(node("p", gloss.join("\n"), "meta preserve"));
+    const siblings = index.groups.get(row.key);
+    if (siblings.length > 1) {
+      const choices = node("div", null, "branch-list");
+      header.append(node("h3", "同一键的分支", "box-title"), choices);
+      for (const id of siblings) {
+        const sibling = rows[id];
+        const control = itemButton(sibling.branch || (sibling.n === null ? "默认" : `#${sibling.n}`),
+          "quiet-button", () => choose(id, false));
+        if (id === selected) control.setAttribute("aria-current", "true");
+        choices.append(control);
+      }
+    }
+    detail.append(header);
+
+    const context = node("section");
+    const bindings = new Map();
+    for (const record of own(index.bindings, row.key) ?? []) {
+      const id = record[0];
+      if (!bindings.has(id)) bindings.set(id, []);
+      bindings.get(id).push(record);
+    }
+    context.append(node("h2", `控件绑定 · ${fmt.format(bindings.size)}`));
+    if (bindings.size) {
+      context.append(node("p", "同一键各分支共享调用证据，实际显示取决于分支和运行条件。", "section-note"));
+      progressive(context, [...bindings], 6, ([id, records]) => showControl(id, records), "控件");
+    } else context.append(node("p", "没有可确认或候选的具体控件。", "empty"));
+    detail.append(context);
+
+    const source = node("section");
+    const hits = own(index.refs, row.key) ?? [];
+    const manual = own(index.manual, row.key);
+    source.append(node("h2", `引用位置 · ${fmt.format(hits.length)}`));
+    if (manual) source.append(node("p", `人工调用证据　${valueText(manual)}`, "notice preserve"));
+    if (hits.length) {
+      source.append(node("p", "引用可来自资源、代码常量或动态拼键线索。具体呈现位置见控件绑定。", "section-note"));
+      const list = node("div", null, "source-list");
+      progressive(list, hits, 24, ([file, line, ...notes]) => {
+        const record = node("div", null, "source-row");
+        record.append(node("code", `${index.files[file] ?? "路径未记录"}${line == null ? "" : ":" + line}`));
+        if (notes.length) record.append(node("p", valueText(notes), "muted preserve"));
+        return record;
+      }, "引用");
+      source.append(list);
+    } else if (!manual) source.append(node("p", "当前索引没有记录这个键的引用位置。", "empty"));
+    detail.append(source);
+  }
+
+  $("query").addEventListener("compositionstart", () => { composing = true; clearTimeout(timer); });
+  $("query").addEventListener("compositionend", () => { composing = false; refilter(); });
+  $("query").addEventListener("input", () => {
+    if (composing) return;
+    clearTimeout(timer);
+    timer = setTimeout(refilter, 85);
+  });
+  $("module").addEventListener("change", refilter);
+  $("evidence").addEventListener("change", refilter);
+  $("reset").addEventListener("click", () => { search(""); $("query").focus(); });
+  $("previous").addEventListener("click", () => step(-1));
+  $("next").addEventListener("click", () => step(1));
+  for (const button of document.querySelectorAll("[data-search]")) {
+    button.addEventListener("click", () => search(button.dataset.search));
+  }
+  refilter();
+}
+
+try {
+  init(JSON.parse($("e1-data").textContent));
+} catch (error) {
+  $("detail").append(node("h2", "索引数据无法读取"), node("p", "请使用生成后的完整单文件索引。", "section-note"));
+  console.error(error);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+{
+  "all_controls": 3311,
+  "auxiliary_scales": [
+    100,
+    200
+  ],
+  "base": "v1.5.3",
+  "branches": 16851,
+  "branches_with_all_confirmed_widths": 65,
+  "branches_with_also_candidates": 341,
+  "branches_with_known_net_width": 931,
+  "branches_with_verified_font": 15712,
+  "build": 25892462,
+  "by_branch": {
+    "仅引用": 122,
+    "候选": 839,
+    "已定位": 15719,
+    "未定位": 171
+  },
+  "by_key": {
+    "仅引用": 122,
+    "候选": 839,
+    "已定位": 15664,
+    "未定位": 171
+  },
+  "by_module": {
+    "achievements": {
+      "已定位": 20
+    },
+    "army_text": {
+      "已定位": 174
+    },
+    "campaign": {
+      "已定位": 243,
+      "未定位": 4
+    },
+    "campaign_ardennes": {
+      "已定位": 6
+    },
+    "campaign_balaton": {
+      "已定位": 5
+    },
+    "campaign_berlin": {
+      "已定位": 6
+    },
+    "campaign_desert": {
+      "仅引用": 1,
+      "已定位": 6
+    },
+    "campaign_don": {
+      "已定位": 5
+    },
+    "campaign_fox": {
+      "已定位": 6
+    },
+    "campaign_kursk": {
+      "已定位": 6
+    },
+    "campaign_moscow": {
+      "已定位": 6
+    },
+    "campaign_stalingrad": {
+      "已定位": 6
+    },
+    "campaign_zitadelle": {
+      "已定位": 7
+    },
+    "cards": {
+      "已定位": 79
+    },
+    "cinematic": {
+      "已定位": 202,
+      "未定位": 5
+    },
+    "cities": {
+      "已定位": 1972
+    },
+    "entities": {
+      "候选": 208,
+      "已定位": 1154,
+      "未定位": 36
+    },
+    "hqs": {
+      "仅引用": 53,
+      "已定位": 765,
+      "未定位": 6
+    },
+    "in_world": {
+      "仅引用": 1,
+      "已定位": 32,
+      "未定位": 2
+    },
+    "menus": {
+      "已定位": 328,
+      "未定位": 19
+    },
+    "objectives": {
+      "已定位": 1456,
+      "未定位": 2
+    },
+    "reminders": {
+      "已定位": 19
+    },
+    "scenario_data": {
+      "已定位": 560
+    },
+    "scenarios": {
+      "仅引用": 2,
+      "已定位": 217
+    },
+    "scenarios_africa": {
+      "已定位": 50
+    },
+    "scenarios_ardennes": {
+      "已定位": 28,
+      "未定位": 1
+    },
+    "scenarios_balaton": {
+      "已定位": 14
+    },
+    "scenarios_berlin": {
+      "已定位": 50
+    },
+    "scenarios_desert_rats": {
+      "已定位": 42
+    },
+    "scenarios_don": {
+      "已定位": 22
+    },
+    "scenarios_kursk": {
+      "已定位": 32
+    },
+    "scenarios_moscow": {
+      "已定位": 22
+    },
+    "scenarios_stalingrad": {
+      "已定位": 48
+    },
+    "scenarios_zitadelle": {
+      "已定位": 30
+    },
+    "tooltips": {
+      "仅引用": 6,
+      "候选": 50,
+      "已定位": 1330,
+      "未定位": 6
+    },
+    "tutorial": {
+      "已定位": 366
+    },
+    "ui": {
+      "仅引用": 35,
+      "候选": 27,
+      "已定位": 550,
+      "未定位": 71
+    },
+    "units": {
+      "仅引用": 24,
+      "候选": 554,
+      "已定位": 5845,
+      "未定位": 19
+    },
+    "补缺": {
+      "已定位": 10
+    }
+  },
+  "components": [
+    "D1",
+    "D2"
+  ],
+  "confirmed_branch_pairs": 38921,
+  "confirmed_controls": 1080,
+  "confirmed_pairs": 38850,
+  "confirmed_styles": 1068,
+  "controls_by_style": {
+    "绘制或生成规则": 437,
+    "缺样式路由": 12,
+    "调用可追溯": 631
+  },
+  "controls_by_width": {
+    "上级声明宽": 200,
+    "参考框": 2,
+    "声明或共享行": 23,
+    "多行初排": 92,
+    "已知净宽": 4,
+    "按内容或视野生成": 151,
+    "运行时或未知": 608
+  },
+  "enhanced": "v1.1.0",
+  "format_branches": 240,
+  "full_text_measured": false,
+  "ignore_system_ui_scaling": true,
+  "keys": 16796,
+  "kinds": {
+    "中文独有": 36,
+    "英中": 16805,
+    "补缺": 10
+  },
+  "language": "chi",
+  "links": {
+    "候选": 2076,
+    "确认": 41628
+  },
+  "live_game_tested": false,
+  "multi_control_branches": 12134,
+  "multiline_branches": 1427,
+  "no_trace_by_key": {
+    "候选": 4,
+    "已定位": 978,
+    "未定位": 171
+  },
+  "only_edit_routes": 832,
+  "plural_branches": 77,
+  "plural_keys": 22,
+  "reference": {
+    "d1_conditional": 1300,
+    "d1_direct": 9331,
+    "d1_keys": 6399,
+    "d1_pairs": 10631,
+    "d1_titles": 5412,
+    "d1_two_lines": 128,
+    "d2_examples": 651
+  },
+  "reference_ui_scale": 150,
+  "shipped_changes": false,
+  "stage": "E1-1"
+}

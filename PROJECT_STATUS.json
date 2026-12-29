@@ -14,12 +14,12 @@
   "paused": [
     "22 条暂译待补证，详见 UoC2-ZH/release/v1.5.3/后续版本待校对.csv",
     "UI-04、UI-07 暂缓，UI-09 固定英文归 R1",
-    "v1.6.0 至 v1.9.0 尚未启动，v2.0.0 为长期目标",
+    "v1.6.0 仅 E1 第一阶段建表完成。全量风险扫描与 E2–E4 未启动。v1.7.0 至 v1.9.0 未启动，v2.0.0 为长期目标",
     "R1 仅规划独立可行性研究，不开发运行时补丁，不阻塞两包发版",
     "H1 史实指挥官补全与考证仅存档方案评估，暂不立项，未排期，见 ROADMAP.md",
     "编辑器布局与任务目标判定一起延期。后续核对塔曼截止回合、摩拉维亚-布拉格战役战俘数恰好达到 135 的结算。"
   ],
-  "next_action": "D1、D2 已完成基本开发目标，转入维护与回归。精校 v1.5.3 与增强 v1.1.0 已正式配套。D3 已确定复用 D2 额外目标粗体。Alpha 2 尚未启动，获准后再处理 35 个超宽标题，复查将领行、共享字模及撤回。任务判定和编辑器适配延期。",
+  "next_action": "精校 v1.5.3 与增强 v1.1.0 保持正式配套。E1 第一阶段索引已离线复验，下一步建议补动态净宽与参数样本，再做同控件的三套文本比较，待安排。D3 Alpha 3 已离线验收，等待用户确认后方可试装，尚未实机。",
   "evidence": "v1.5.3-stable-acceptance.md",
   "enhancement": {
     "version": "v1.1.0",
@@ -78,14 +78,41 @@
       "stable_since": "v1.1.0"
     },
     "D3": {
-      "stage": "offline_feasibility",
-      "prototype": "D3 Alpha 1",
+      "stage": "awaiting_installation",
+      "prototype": "D3 Alpha 3",
       "font_reuse": "approved",
       "shared_with": "D2",
       "source_family": "UoC2D2Bonus4",
       "source_member": "assets/fonts/UoC2D2Bonus4-Bold.ttf",
       "implemented_in_release": false,
-      "report": "https://github.com/Ned1uM/uoc2-zh/blob/2d379b1bc35caa0ba8040c2a19775502c3ac8867/UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md"
+      "report": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d3-alpha3/UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md",
+      "offline_verified": true,
+      "live_game_tested": false,
+      "checklist": "https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d3-alpha3/UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md",
+      "installed": false
     }
+  },
+  "layout_e1": {
+    "target": "v1.6.0",
+    "phase": 1,
+    "stage": "mapping_verified",
+    "baseline": "v1.5.3",
+    "enhanced": "v1.1.0",
+    "report": "UoC2-ZH/reports/layout-e1/ACCEPTANCE.md",
+    "index": "UoC2-ZH/reports/layout-e1/排版索引.html",
+    "summary": "UoC2-ZH/reports/layout-e1/summary.json",
+    "branches": 16851,
+    "keys": 16796,
+    "by_branch": {
+      "仅引用": 122,
+      "候选": 839,
+      "已定位": 15719,
+      "未定位": 171
+    },
+    "confirmed_controls": 1080,
+    "confirmed_branch_pairs": 38921,
+    "offline_verified": true,
+    "full_text_measured": false,
+    "live_game_tested": false
   }
 }

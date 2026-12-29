@@ -1,0 +1,27 @@
+{
+  "build": 25892462,
+  "logic": {
+    "count": 476,
+    "sha256": "8770f3b292243941369e11147b2090a7f5a806225735fce0789a216524e3e5c8"
+  },
+  "ui": {
+    "count": 93,
+    "sha256": "53a7fbe6946e4342d7bbbabf64ca1224d030363927eb4bae6439ca3d065e1283"
+  },
+  "config": {
+    "count": 295,
+    "sha256": "23ac1aeec522a931e2f5d0db42d75b15dba0a33e17575be8c5388b91b1e0961c"
+  },
+  "data": {
+    "count": 14372,
+    "sha256": "bebf1dfe8b1658a9132519c567f748a2227ddd882b28f6a998a74cb91cb21378"
+  },
+  "locales": {
+    "count": 40,
+    "sha256": "10e12c7daa849995d2e712781a089479b3a695ec0d6cc5d95583ddd6f5385f7f"
+  },
+  "fonts": {
+    "count": 6,
+    "sha256": "20041fe9fc8920c049154493e8b093021aa5f21f31e3f6874136ff572f9bb7bc"
+  }
+}

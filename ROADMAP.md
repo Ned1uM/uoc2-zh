@@ -4,12 +4,12 @@
 
 ## 阶段与交付条件
 
-两包按[版本规则](VERSION.md#版本规则)独立编号、配套发布。任何部队译名变化都须重新检查 D1。只改正文时按[兼容性流程](MAINTENANCE.md#两包配套与兼容性)判断能否沿用增强包。D1、D2 已完成基本开发目标，后续以维护和回归为主。两项合入增强 v1.1.0 正式版。D3 已完成 Alpha 1 离线研究。[R1](#r1-深层汉化可行性研究) 独立规划，[H1 史实指挥官补全与考证](#h1-史实指挥官补全与考证)仅存档方案评估。实际阶段及暂停项见[项目状态](PROJECT_STATUS.json)。
+两包按[版本规则](VERSION.md#版本规则)独立编号、配套发布。任何部队译名变化都须重新检查 D1。只改正文时按[兼容性流程](MAINTENANCE.md#两包配套与兼容性)判断能否沿用增强包。D1、D2 已完成基本开发目标，后续以维护和回归为主。两项合入增强 v1.1.0 正式版。D3 Alpha 3 试装包已通过离线验收，待确认试装。[R1](#r1-深层汉化可行性研究) 独立规划，[H1 史实指挥官补全与考证](#h1-史实指挥官补全与考证)仅存档方案评估。实际阶段及暂停项见[项目状态](PROJECT_STATUS.json)。
 
 | 基础包 | 要解决的问题 | 验收依据 |
 |---|---|---|
 | [v1.5.3 同类军事专名复核](#v153-同类军事专名复核) | 已转正，修订称号、缩写、隶属顺序和同部异译 | 改译、补缺、增强配套分开验收 |
-| [v1.6.0 全量排版](#全量文本长度排查计划) | E1–E4 覆盖全量文本、长篇正文、交互界面和特殊格式 | 按词条和控件列出风险、未覆盖项、格式回归及代表场景实测 |
+| [v1.6.0 全量排版](#全量文本长度排查计划) | E1 第一阶段建表完成。后续排查文本风险，E2–E4 仍待安排 | 按词条和控件列出风险、未覆盖项、格式回归及代表场景实测 |
 | [v1.7.0 军事历史考证](#v170-军事历史考证) | 系统考证专名、沿革和历史叙述，保留架空路线 | 分战役和路线记录依据，逐条复核 22 条暂译 |
 | [v1.8.0 机制与文体](#v180-机制与文体) | 核对游戏实际行为，统一教程、提示和叙述 | 用调用路径和离线实验核实条件、数值与结果，保留存疑项 |
 | v1.9.0 综合验收 | 检查本体与各 DLC 的文本覆盖、界面表现、安装组合、版本兼容和独立撤回 | 按场景标明通过、失败、未测或不适用，写明已知限制与回退结果 |
@@ -28,7 +28,7 @@
 | D1 Alpha 7 | 已按 v1.5.3-rc.1 重算 201 个改动短名键，新增 163 个不同标题，试装标签为 `enhanced-d1-alpha7` |
 | v1.0.0 | 仅含 D1。配精校 v1.5.3 通过[离线与实机验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)，已从 v1.0.0-rc.1 原样转正 |
 | v1.1.0 | [已正式发布](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)，精校 v1.5.3 配套 D1 和 D2。六关实测、三关撤回对照和塔林完成态通过，由 v1.1.0-rc.1 原样转正 |
-| v1.2.0 | 计划加入 D3 司令部。[Alpha 1](https://github.com/Ned1uM/uoc2-zh/blob/2d379b1bc35caa0ba8040c2a19775502c3ac8867/UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)完成离线研究，确定复用 D2 额外目标粗体。Alpha 2 尚未启动 |
+| v1.2.0 | 计划加入 D3 司令部。[D3 Alpha 3](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d3-alpha3/UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md) 已通过离线验收，等待用户确认试装，未启动候选制作 |
 | v1.3.0 | 配合基础包长篇正文专项，纳入已验证的控件排版调整 |
 
 ## 反馈与专项分工
@@ -48,7 +48,7 @@
 |---|---|---|
 | D1（UI-06） | [增强 v1.0.0](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)复验 5,412 个标题、10,631 个配对。《北风行动》单装、联装与独立撤回对照通过。[增强 v1.1.0](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)复查北风长名和两类增援部署 | 改动部队名称、兵种或控件时复验配对、分行、徽章与撤回 |
 | D2 目标与计分（UI-01） | [Alpha 4](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md)已实测页眉、完成划线与地图图例。保留 5947 全称。地图有目标时 5947 可覆盖城市键 1667，里程碑 8990 独立 | 按[正式验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)回归目标、期限、分值、图例和整包撤回。共享字体变化须回归普通与划线状态。固定英文归 UI-09 |
-| D3 司令部（UI-03） | [离线对照](https://github.com/Ned1uM/uoc2-zh/blob/2d379b1bc35caa0ba8040c2a19775502c3ac8867/UoC2-ZH/reports/dynamic-font-feasibility/d3/README.md)在 288 种出场标题中找到 35 种超宽。保留名称，两个样本已验证整名缩放 | 获准后按[字体复用规范](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md#d3-字体复用)适配全量。将领、指挥点、选择器和增援分别核对，复验 D1、D2 |
+| D3 司令部（UI-03） | [D3 Alpha 3](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d3-alpha3/UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md) 在 D2 额外目标粗体副本上适配 35 种超宽标题。253 种正常标题保留原效果 | 仅在用户确认后试装，按[UI 150% 清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d3-alpha3/UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md)核对名称、将领、指挥点、选择器与增援 |
 
 ### 暂缓与仅登记项
 
@@ -61,7 +61,9 @@
 
 ## 全量文本长度排查计划
 
-基础包 v1.6.0 分为四个专项。此前的局部修订先做[关联位置检查](MAINTENANCE.md#改译时的长度检查)。以届时游戏 Build 和定稿为准。v1.5.2 有 16,841 个文本分支，含 16,805 个英文对应分支及 36 个中文独有形式。已批准的新增键另计。
+基础包 v1.6.0 分为四个专项。此前的局部修订先做[关联位置检查](MAINTENANCE.md#改译时的长度检查)。[E1 第一阶段](UoC2-ZH/reports/layout-e1/)以 Build 25892462、精校 v1.5.3 和增强 v1.1.0 建表，16,805 个英文对应分支、36 个中文独有形式和 10 个补缺全部登记。
+
+[离线验收](UoC2-ZH/reports/layout-e1/ACCEPTANCE.md)定位到 15,719 个分支的至少一个显示位置，另有 1,132 个分支[尚待核实](UoC2-ZH/reports/layout-e1/unresolved.csv)。下一步建议补足动态净宽、参数与同排占位，再逐分支比较三套文本。本阶段没有判定全量溢出或修改排版。
 
 | 专项 | 覆盖范围 | 检查重点 |
 |---|---|---|
@@ -70,7 +72,7 @@
 | E3 交互界面排版 | 按钮、卡牌、菜单、悬浮提示、教程及编辑器 | 测量不同状态与动态数值，检查遮挡、截断、图标和点击区域 |
 | E4 字幕与特殊文本 | 过场字幕、独立第二行、诗歌、列表及特殊格式 | 分别检查 `text` 和 `text_sub` 的宽度与时序，保留诗行、列表层次、控制符和格式字段 |
 
-以[调用索引](UoC2-ZH/reports/localization-trace/)为线索。一个键在多个窗口使用时分开评估，汇总按分支去重。未自动定位的键继续查找或标为未确定。按场景登记可用宽度、测量方式、风险及证据，区分原版已有、汉化新增或加重、归因未明。先复测影响操作和判断的高风险项，保留未覆盖范围及原因。字符数仅用于初筛。
+先查[排版索引](UoC2-ZH/reports/layout-e1/)，用[调用索引](UoC2-ZH/reports/localization-trace/)追溯引用。一个键在多个窗口使用时分开评估，汇总按分支去重。未自动定位的键继续查找或标为未确定。按场景登记可用宽度、测量方式、风险及证据，区分原版已有、汉化新增或加重、归因未明。先复测影响操作和判断的高风险项，保留未覆盖范围及原因。字符数仅用于初筛。
 
 ## 长篇文本换行与排版优化
 

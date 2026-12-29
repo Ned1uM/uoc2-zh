@@ -1,0 +1,2704 @@
+{
+  "game": {
+    "build": 25892462,
+    "config": {
+      "count": 295,
+      "sha256": "23ac1aeec522a931e2f5d0db42d75b15dba0a33e17575be8c5388b91b1e0961c"
+    },
+    "data": {
+      "count": 14372,
+      "sha256": "bebf1dfe8b1658a9132519c567f748a2227ddd882b28f6a998a74cb91cb21378"
+    },
+    "fonts": {
+      "count": 6,
+      "sha256": "20041fe9fc8920c049154493e8b093021aa5f21f31e3f6874136ff572f9bb7bc"
+    },
+    "locales": {
+      "count": 40,
+      "sha256": "10e12c7daa849995d2e712781a089479b3a695ec0d6cc5d95583ddd6f5385f7f"
+    },
+    "logic": {
+      "count": 476,
+      "sha256": "8770f3b292243941369e11147b2090a7f5a806225735fce0789a216524e3e5c8"
+    },
+    "ui": {
+      "count": 93,
+      "sha256": "53a7fbe6946e4342d7bbbabf64ca1224d030363927eb4bae6439ca3d065e1283"
+    }
+  },
+  "pins": {
+    "base": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+    "base_manifest": "2073456f4e5f09a5797512f541ddea06d4d5b2033f30da06a0de0f808b74b06d",
+    "comparison": "5925637322c4533538379f8f15950e1d4df004aa9eee8825bd244ca96112f318",
+    "enhanced": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
+    "enhanced_manifest": "e44fe4e83065b420486a01140689403130728b2cd3e3db5b3d4cdebd61d9f2ee",
+    "evidence": "0ed7c262c905435aec0568c435ad6b6f1174722f29434a94efeccd4f6dcbd50e",
+    "index": "623c0487fec7c04ef6e0f5fe17955461894f1b8e2e2fc643870ac19477959875",
+    "supplements": "b538cbcb713794b18baed509e17b96e69e53fcd7a22d3916507d872d3e0d24ef",
+    "yaml": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e"
+  },
+  "research": {
+    "d2/a4/a4.json": "eb76ef3ce05b50f6c495fb0956d4dca7bc6fbbe5ec4b3d44d575ed6acb47a7ea",
+    "d2/d2_cases.py": "a3572bfe2ccfa0de27aaf532239ece75eecd0caf1b83cb77bccbf78b1f31a343",
+    "d2/d2_inventory.py": "f1eeb2680ec721709256c94077371920eb3b28daefa911d5af2b49f1b7f3e341",
+    "d3/a3/cold-load.json": "f0315e1f973f391206c3965783c6d074419a17393b4a4edaae7d6788566f57d6",
+    "d3/a3/render.json": "b745b7ccfa6dcb3368145fc5ef6c1b2a36ba477e6d6f4f238a4812619edb3a2d",
+    "d3/d3_roster.py": "a57cd8e5eab3bcb6f51c189937e77c1d8cd7d2e4ab3275c1b0bc52ff16da53e3",
+    "rc11/acceptance.json": "27e8823d4d833da714803fbda2887b336a589fba140bfc10583c7313f8c5f796",
+    "stage2/d1-a7.json": "546eccb5ffbbe180927c7900e87cccfa6cd912a2e726bd0070c44fe29fb96230"
+  },
+  "sources": {
+    "context": {
+      "bindings": 10563,
+      "card_definitions": 39,
+      "card_reskins": 10,
+      "cinematics": 47,
+      "custom_controls": 364,
+      "deployed_hqs": 2028,
+      "selector_keys": 254,
+      "titles": 288,
+      "tutorial_locations": 376
+    },
+    "css": {
+      "adapter_sha256": "16e1bc219ff9de778647c3ba38bc5dbcee45f35b3f5f9605efe68a3bfade9116",
+      "bound_keys": 340,
+      "controls": 2874,
+      "gaps": {
+        "_packages/base/config/ui/yml/card_menu.yml": "未确定 CSS 文件或无 CSS 的调用路径",
+        "_packages/base/config/ui/yml/edit_bb.yml": "未确定 CSS 文件或无 CSS 的调用路径",
+        "_packages/base/config/ui/yml/options_controls4.yml": "未确定 CSS 文件或无 CSS 的调用路径"
+      },
+      "input_sha256": {
+        "_packages/base/config/ui/css/add_campaign_entity.css": "834807a86ce466abdf974e5f48a066900c971bd7b157a496fc783d937b369913",
+        "_packages/base/config/ui/css/add_menu.css": "f6b83cfacbe1f0cbd4e410a540dc24a1aa65eae668a0ce83702bedea82b55509",
+        "_packages/base/config/ui/css/army_text.css": "dbd0ee3382d53f61d2346abcccfb366b552b5974793cb3ef7323a302cb493f06",
+        "_packages/base/config/ui/css/banner_action_view.css": "fa08003ac635eff1bee795de7042036b837b090650684cdcf9dbd8af77b2e272",
+        "_packages/base/config/ui/css/banner_action_view_chi.css": "23a9b98a20a308144f5705d0188887a6f0731b9789ab31c494dd2726f3657ee1",
+        "_packages/base/config/ui/css/banner_info_view.css": "8aa96fec9c5df24d83c15628a58fc2c2fee12e260921ab31d02b4956b4a4e14b",
+        "_packages/base/config/ui/css/banner_info_view_chi.css": "23a9b98a20a308144f5705d0188887a6f0731b9789ab31c494dd2726f3657ee1",
+        "_packages/base/config/ui/css/briefing.css": "4acf0392ec7ad9de6dcfa8a7bdfb932fe75ada42baefc5460b7a02be52fe982b",
+        "_packages/base/config/ui/css/campaign_bar.css": "b8d5fdcbad0bff2b299ee4b338bb456d846b9c669ce2e4e76569c216afa9bf6a",
+        "_packages/base/config/ui/css/campaign_hq_upgrade.css": "98eba1724b7d36bed56d21b13a1ef130834a6096305d97b966d6da32ede9779b",
+        "_packages/base/config/ui/css/campaign_hqs.css": "97bba595249e3d0089c199287c73432711ea19a36a02834d5ec8c7c9dbcad78a",
+        "_packages/base/config/ui/css/campaign_sidebar_bg.css": "401952b7104b5e854b3033f2a77630152857ab25e73a55805e15c1489a07d508",
+        "_packages/base/config/ui/css/campaign_sidebar_front.css": "6e85dd2d31961e32620bbcab02f3e7ee172c4b67aa48ee31db646354bbfe3038",
+        "_packages/base/config/ui/css/campaign_sidebar_game.css": "2cd7ffa4ac8cbdeac069809874d69518623fe8c1edd9cc66685fab40df4962b2",
+        "_packages/base/config/ui/css/campaign_sidebar_strategic.css": "971941f6ff7f77b36faa85f98e27fc65ff0b13e76bd7740015ca72994d6f8812",
+        "_packages/base/config/ui/css/card_button.css": "97c90ff5310d1fb7a7be424785982738367f6271872f541cea197ecb44b923f2",
+        "_packages/base/config/ui/css/cinematic_test_toolbox.css": "faecbd7cf7f05e73456e94fd1915c2b5c7f79982e5275bef72a1406a2b553e4c",
+        "_packages/base/config/ui/css/continue.css": "d934e383e5ef5f38c7f80227dee34142f905f8a6dc3aa2670e556e947b4edb6e",
+        "_packages/base/config/ui/css/defeat.css": "ae4919b94e150b8703b47193b1671949c014caa74225c54f4835cf6ec520cfb0",
+        "_packages/base/config/ui/css/dialog.css": "3d3bd68ad3f034c03010d0fad53ae847f1768e37d3dab951303a0e4b56ea0cdf",
+        "_packages/base/config/ui/css/dialog_confirm.css": "efeae3671d0f846c2ed65faa9a8bb432afea6564992a68628f4a5335d2bbe0de",
+        "_packages/base/config/ui/css/dialog_one_more_turn.css": "e07a33fd35d7cc21bde8d0bc8eef451992eb6d676ae75ec22617e0ec6ed4e072",
+        "_packages/base/config/ui/css/edit_entity.css": "2f34aba7d0a023a7de63914a9ae16ec8382ce86e8eed2c490651634bb3f26264",
+        "_packages/base/config/ui/css/entity_add_menu.css": "82d27bf0616dcf2c77ea69795eb49f1fd7a073b9db2c5fef16c87c1f17f55646",
+        "_packages/base/config/ui/css/entity_edit_menu.css": "864f2dcc07946306ab886c314ffe07aa65310e6db3ce7e135ed97263357d4af2",
+        "_packages/base/config/ui/css/env.css": "9b70440e36a1948ea9cafa7fa7bb4d7361c7dfcea734c2b74afa1ce9a35c54b4",
+        "_packages/base/config/ui/css/exit_game_campaign.css": "30abe77f5ecc5dddebc165c6fdf98f76da64ac93c8088d903f4668a10bed2cc7",
+        "_packages/base/config/ui/css/game_enroute_menu.css": "8b23528a4a62ca05cf646cfdb4b553c4f65db087532d55e2f38e8f76a884575b",
+        "_packages/base/config/ui/css/game_hq_upgrade.css": "04fe2d4b2be83ec6a849468d83374cd102aec8e96203a30e9cd70f61e02620e5",
+        "_packages/base/config/ui/css/game_main_menu.css": "8c7a1fb3069ee3af1249e747578afea94f89d828cda54a27baaee5acd6d6f542",
+        "_packages/base/config/ui/css/game_tips.css": "3cc23652c4128ccc605c49c275ab9535392caba646c0d741a0f4846f83a6ba4b",
+        "_packages/base/config/ui/css/gamebar.css": "19485a8a775e6eade884e11963807a605e121178e8f74c4ad2a32a6a98da8772",
+        "_packages/base/config/ui/css/hotseat_turn_dialog.css": "c526b0742d89cae21a0bfb142d453f09b2d3695d228b3f9ed373b8b4362c53d1",
+        "_packages/base/config/ui/css/hq_bar.css": "3ed2aa473bada7b46ad7ef8fc7793f474f0e938d07a665ade5455587ddc651f1",
+        "_packages/base/config/ui/css/hq_menu.css": "d8f8d047f21413918c851ca5aa588c340f39e9c41bb88907f8e311907fff4127",
+        "_packages/base/config/ui/css/hq_selector.css": "1cf8eb017e20878eece0e3519e320cfd99f8ed1bdebf33ed15ec6f31d1fb1e9d",
+        "_packages/base/config/ui/css/hq_sheet.css": "7dee29b45a56109b2d4c63ffb344cfc2f24bce78565b2272cdd41ea1f2bb836f",
+        "_packages/base/config/ui/css/main_bg.css": "401952b7104b5e854b3033f2a77630152857ab25e73a55805e15c1489a07d508",
+        "_packages/base/config/ui/css/main_dialog_new_campaign.css": "a0a9ad8d06b182f31f545dbfd1145d9b3e5caf85ecaa4d01ec9793f3c33597dd",
+        "_packages/base/config/ui/css/main_dialog_new_game.css": "431c3b804b6561ddf3526a3e6f69a71b662ac919cba4912a5619884d7741c91d",
+        "_packages/base/config/ui/css/main_dialog_new_map.css": "9825837a077389172559c76445472bf5805d65f7b21417966e1955eebf315449",
+        "_packages/base/config/ui/css/main_dialog_new_scenario.css": "02df7f3161f161f5d8f337ce262d7fa267631e5c85a4155839b5245d22f0ca34",
+        "_packages/base/config/ui/css/main_screen.css": "21c3b228e1ff80def02d3de1e94ff03acdfcd53f46fafbf38d16c1fc8f34ae35",
+        "_packages/base/config/ui/css/main_screen_selector.css": "894757073cb53322240b9fc0da172a94a2affc3b7907409c1e7c147d2de66682",
+        "_packages/base/config/ui/css/main_screen_selector_base.css": "544e815945a475df1ae96b65fdebff40d0f7134f9534aeceb6afdf198061c3c2",
+        "_packages/base/config/ui/css/map_editor_toolbox.css": "b8f1813f0baa2a83972d2353262d0789d396f844460e7fe343ca48c686a1d0c8",
+        "_packages/base/config/ui/css/message.css": "e4b77312beaef1b3db51e1c582708fe27c8a07a2a0859f2f3c0ffcde8ad663b5",
+        "_packages/base/config/ui/css/news.css": "79a2de39aa3187b290bd745f72aa2f0afd1275684fe8a999751d5dfa8b50237e",
+        "_packages/base/config/ui/css/options.css": "99bac1a15f116085a0ca4d4020f9a7fd84fa910d377a7bbb621357ccf50017b0",
+        "_packages/base/config/ui/css/options_chi.css": "6e0150deb5843e3325d6580ec38325937ee53b9c1ca505fda0eb24b100d796f9",
+        "_packages/base/config/ui/css/options_menu.css": "95abc4f1d02efd5fa204c1664bc8c5e53c9786756d9343beef5d1abac0b688cf",
+        "_packages/base/config/ui/css/progress.css": "a3ce25e31598cb4677bf31d540cd49c4590ed1dd84cccb5f26a94a10345df493",
+        "_packages/base/config/ui/css/reminder.css": "2faf39f24c5f957be9364458771ae0273a6852afccf2d2441b899e61a653c22d",
+        "_packages/base/config/ui/css/save_changes.css": "b035c17771f890d3758d573ee915b29b7d3c82cf8f9ebd9ad4040928b54f0852",
+        "_packages/base/config/ui/css/sc_add_unit.css": "e9e959ee022066ddc86feb2009e22e1e8464fb2c3b732ff068252ebec63a3290",
+        "_packages/base/config/ui/css/scbar.css": "d393c96aa5697ee2891a678838bc715bd649190f97b7432541e369b7bd5128fb",
+        "_packages/base/config/ui/css/scenario_editor_toolbox.css": "4df20642c6c9d0e46d5e51812471401d689cfe0d52199efa4595c705d1fa572b",
+        "_packages/base/config/ui/css/shared.css": "f0704575f458ec4264f59cca48618cac1432fee5bd70b2a01372fd58a1b82dbb",
+        "_packages/base/config/ui/css/sheet.css": "857c700bec26d42e9ffa396e2d31bfb9c94b59fceb52aa2a8e73a392fa840336",
+        "_packages/base/config/ui/css/theater.css": "2d18a9e0e84da44a0c45cffa0cb4d95a3a4c7242fd9f34b770fcf2f54a9258f9",
+        "_packages/base/config/ui/css/tooltip.css": "397587bb197b0ae611d6ea12832a57454b1c34334d9a618ce05aa5f329574508",
+        "_packages/base/config/ui/css/tooltip_card.css": "a82f52e0f88dc82b87042424856f91d976935f833e072a6e14f2f178ab9cc854",
+        "_packages/base/config/ui/css/tooltip_difficulty.css": "417fef3c7c33b58073161741a279565e35d9672d618d8e5f6fd08363d305c220",
+        "_packages/base/config/ui/css/tooltip_enroute_hq.css": "3c004af7bad6c0506cd0ff7574a2af1973cc57e4a83067d2daf3e1142e4aa3c0",
+        "_packages/base/config/ui/css/tooltip_enroute_unit.css": "eacae18cd27e7ca1ddf7f19756301ce7e496aeba75a5bbb53e9db8740fdae2a7",
+        "_packages/base/config/ui/css/tooltip_hq_action.css": "739b49bfc437e243e3980ff0dfacbf2f680857b98f0e44d41820a459514620e6",
+        "_packages/base/config/ui/css/tooltip_hq_menu_eq_armor.css": "9e6f512decc8a9e2abbb4abc6b31bda2324923048188507b02dfd79d5cd069d1",
+        "_packages/base/config/ui/css/tooltip_hq_menu_eq_infantry.css": "5bbd3360c00c97a081d19567b152829d509fc3dbcd91230c077b2912766bc308",
+        "_packages/base/config/ui/css/tooltip_hq_menu_spec.css": "30daed35f4e57e581f60d8ae0e3682d7fc13c6983f902230ad498a7cdf5f0779",
+        "_packages/base/config/ui/css/tooltip_hq_menu_step.css": "dcbe8f4a9533a4decfd537f8498aea9797ee17499755510f94e28724a982d3d3",
+        "_packages/base/config/ui/css/tooltip_legend.css": "4a958afeea4e55e3b1148dede2ccb12b97f1ddd6133e080f5dbab91d7ed3e845",
+        "_packages/base/config/ui/css/tooltip_milestone.css": "acbcfc241d14f7576a1d7559413f7247481f9987750ee5f775e153042bf06b4f",
+        "_packages/base/config/ui/css/tooltip_sheet.css": "739b49bfc437e243e3980ff0dfacbf2f680857b98f0e44d41820a459514620e6",
+        "_packages/base/config/ui/css/tooltip_super.css": "2c50ec179084abe8d381f41c1488c45f72727988a52323d2a37e864045a54054",
+        "_packages/base/config/ui/css/tooltip_super_hotkey.css": "49ba9b1760b61872f8161aaf852816f973c9e6402334998b9b6bc4741d249165",
+        "_packages/base/config/ui/css/tooltip_theater.css": "739b49bfc437e243e3980ff0dfacbf2f680857b98f0e44d41820a459514620e6",
+        "_packages/base/config/ui/css/transient_ding_negative.css": "ddd7f0003e51a08437df21fed4dfda21dbb308d9e878dbc69c492015a57e162c",
+        "_packages/base/config/ui/css/transient_ding_neutral.css": "e6290b5eb8d1e8c7a31637e77727e69678743c5907deb23ca3bf9a877bc4fadd",
+        "_packages/base/config/ui/css/transient_ding_positive.css": "edc5234d079737d527ad4d4382a0806517b51ee07ba0d57f7b200c7c5d8232c5",
+        "_packages/base/config/ui/css/transient_message.css": "a87916fd6bb87e07eb52527c91f3f8a902cd2d8d2b78a9cfb0a766aa57b53534",
+        "_packages/base/config/ui/css/tutorial.css": "ab3f536a51cce45d014133cd7ae303f3cc55d49b66202218a8465b50cc802da2",
+        "_packages/base/config/ui/css/tutorial_campaign.css": "5821a7598d4d681f21647a3323f2ea42bb5530642bc5b386a789e3a3f16eb5c4",
+        "_packages/base/config/ui/css/tutorial_chi.css": "03beb9d38d9062ab1aaf53a7ab03b76e96d321b63117b54b8bc6215c0aa92bd7",
+        "_packages/base/config/ui/css/tutorial_ger.css": "03beb9d38d9062ab1aaf53a7ab03b76e96d321b63117b54b8bc6215c0aa92bd7",
+        "_packages/base/config/ui/css/tutorial_pointer.css": "a0a7bae9c446c0d933a9c30e150f61f33e4145de26008fbb2f26ced8e26565c6",
+        "_packages/base/config/ui/css/tutorial_rus.css": "03beb9d38d9062ab1aaf53a7ab03b76e96d321b63117b54b8bc6215c0aa92bd7",
+        "_packages/base/config/ui/css/tutorial_scripted.css": "b5a849f09a89a8dc02239b4e8f425cbdb9f2d5abba39abcbb694bc5d25907596",
+        "_packages/base/config/ui/css/tutorial_scripted_campaign.css": "2570f819eb273d3e55fff16744560a06d4bc0eb8723379ab30c27f20fcb5e221",
+        "_packages/base/config/ui/css/tutorial_scripted_chi.css": "1835c3f0d289e759de8129103c2958fa6a90cb6fa844b9f1352f65fc64395d71",
+        "_packages/base/config/ui/css/tutorial_scripted_ger.css": "1835c3f0d289e759de8129103c2958fa6a90cb6fa844b9f1352f65fc64395d71",
+        "_packages/base/config/ui/css/tutorial_scripted_rus.css": "1835c3f0d289e759de8129103c2958fa6a90cb6fa844b9f1352f65fc64395d71",
+        "_packages/base/config/ui/css/victory.css": "a45af6ce5c4e655dc3f27ad29563ea1c6faa77b22a1a7dc918257dd597fff31f",
+        "_packages/base/config/ui/css/workshop_item_create.css": "954c31645671618bc44f5ae6a7e0acb6816fe6dbd920c127cb2c1649d66176e8",
+        "_packages/base/config/ui/yml/add_campaign_entity.yml": "8797006446176e407e8af5969a1dbdb31cd5fbff24623f01761968477e93c675",
+        "_packages/base/config/ui/yml/add_menu.yml": "894a336127f1525ad958dbb469d1b4053ce9edf315fb786a361a36e07e909814",
+        "_packages/base/config/ui/yml/ai_hints.yml": "5a685a605e22a311dafea0bb7ecb0dabd1d8f825f4d3416f0cbb051e0c10e39d",
+        "_packages/base/config/ui/yml/army_text.yml": "a387e52843cf1f7edbd6b379e9706e94a3c310886b78b89b2a7b47b4eef0722c",
+        "_packages/base/config/ui/yml/banner.yml": "1e79a8d733f1ed82f7d5eafcf00a43035c0f5db5a24e46e55cb0d111fcde1412",
+        "_packages/base/config/ui/yml/briefing.yml": "76fd6f32bb31c1be3edd756c24ce680d0dbd1648c6ce1c8606a59741d36227c8",
+        "_packages/base/config/ui/yml/campaign_bar_conference.yml": "0b23e18a75e3e7161c2aef3816768647339d043780619c1158de7b61bbf2930a",
+        "_packages/base/config/ui/yml/campaign_bar_segment.yml": "217164a709c098a0c43d8dc128389ffc267fb9a1293193b41f3a13358c1b8829",
+        "_packages/base/config/ui/yml/campaign_hq_upgrade.yml": "804ede66fb9962923290b04089cbff9b79b1ce096beea714f011a67e086c5c75",
+        "_packages/base/config/ui/yml/campaign_hqs.yml": "c54ac99949f6243f917eec8929e23dd4c900305120bf0a7181d69e6ff1a6d2ba",
+        "_packages/base/config/ui/yml/campaign_sidebar_bg.yml": "42b5a80a17a723d3e9d4999c77ecc838eb1b6a58423f172038d7ff4716eada7a",
+        "_packages/base/config/ui/yml/campaign_sidebar_front.yml": "cecd3301e18e18b19b6680b6f47785d292c49bc111de3bcde1efe3a6ba85fb85",
+        "_packages/base/config/ui/yml/campaign_sidebar_game.yml": "6b38935324a68ceb6015cdb6b4a826897c1e3bbb8dcb26448164c90585d1e9c9",
+        "_packages/base/config/ui/yml/campaign_sidebar_strategic.yml": "806a0703594f2311c756d0d11fa2893bce8cf6b6bd33ae4db8772faa116c3b31",
+        "_packages/base/config/ui/yml/card_button.yml": "094d6de0fb36e086b5d985b60ed585e6525750e90ab3f00349e8a5585828805c",
+        "_packages/base/config/ui/yml/card_menu.yml": "e2de9d2b100d7d4ca201853379c47b84284ae16cd3b2d2f705b4c9b63476efc2",
+        "_packages/base/config/ui/yml/cinematic_test_toolbox.yml": "ef86a0348a82f65fe3a5eff796c8b86a63fc34dbdbf57eb525039c6b3aeadc06",
+        "_packages/base/config/ui/yml/continue.yml": "b17552d435998d36b5d9377f207aeae5e24a27c823e78bb9dfe26f4f9a05c4ab",
+        "_packages/base/config/ui/yml/defeat.yml": "a150561a9e4332e6f9a95e06c6e2879c87c2003a6a3fca5dcf4337780d3a405b",
+        "_packages/base/config/ui/yml/dialog.yml": "fd8401635a95c2a26d4c2df25b074fbfde85491f439b5fa2ecf922bec6f16d68",
+        "_packages/base/config/ui/yml/dialog_confirm.yml": "6a49d283998ebb273f2578e607f38ec78187f3cb06886ab5e54419534a56abf3",
+        "_packages/base/config/ui/yml/edit_bb.yml": "6076a1ee3624625677d3107f3299a6ef06b5c2e284d8632cbecbb1c0ed6aee0a",
+        "_packages/base/config/ui/yml/edit_campaign.yml": "25cf1f487dee57adabc696046c9fb1a2be3c4268c462c9c5cb960a36dc11c7c2",
+        "_packages/base/config/ui/yml/edit_cities_name.yml": "e91448874f92a5297e001cdbae5f0dd60cfeb4c814391d56f5a9f6a09fa606e4",
+        "_packages/base/config/ui/yml/edit_env.yml": "d0c88ade68cacae3a148edaca3ac07716e5770fa776dddedc5c72438b60feb0e",
+        "_packages/base/config/ui/yml/edit_hq.yml": "474b81620072ff475c87f6ed62ec0b9abf2a1a8da7dc4fa2cd8e22ed40127ccd",
+        "_packages/base/config/ui/yml/edit_lci.yml": "929d9c4e8f604233660e5b551b14c5599edf3c9ea6fbbf6216a7b73ae0930e44",
+        "_packages/base/config/ui/yml/edit_objective.yml": "b6e12e382c4d3b76d30a10cc11396c5c8fd49b92b0bc7cbd684a17a18d976ffd",
+        "_packages/base/config/ui/yml/edit_para_plane.yml": "3db47d1ad4d3db3ec5771ab7f05a4527673faf0b847707d9b3dd9b0002a7c255",
+        "_packages/base/config/ui/yml/edit_scenario.yml": "7af23aea794187a0dba789fc67ffbd9e0bede331e0b7fd5726b035922d0f5a29",
+        "_packages/base/config/ui/yml/edit_supply_source.yml": "a835d3677361fa4088f8928fde437ba27685662daceaa24ab8d61ad46103e38f",
+        "_packages/base/config/ui/yml/edit_theater_assets.yml": "1941ddd5f877cc746e6e9b2460e46c997e5c9835faa1c45e315b0826e18b4c99",
+        "_packages/base/config/ui/yml/edit_unit.yml": "22848e3aef09c54e59a3b32da368193e14eba0109d2b55ca5f3af59754bbc485",
+        "_packages/base/config/ui/yml/entity_add_menu.yml": "2aa6773c623b50c7271ec899c6773b576f3147b4fc50fd23a06bea237e5b9d98",
+        "_packages/base/config/ui/yml/entity_edit_menu.yml": "b2e324222ef0757c6ad43c3ce1eaa95bf59185a3de6d98794fa8e9555ab4cb46",
+        "_packages/base/config/ui/yml/env_fog.yml": "603438c04652fd23280a8979314f1d2458df5020276aef84522657bab2ec7797",
+        "_packages/base/config/ui/yml/env_post.yml": "e578c1972c5bbae2c510db098247b7e7c10aca85cadfabce381e017b1b4c00c9",
+        "_packages/base/config/ui/yml/env_sun.yml": "0942ae81c9309e92fdb531edc31fd190faecad30eb24c2de022bd07e70fb6cff",
+        "_packages/base/config/ui/yml/env_water.yml": "3d8f75c8657b660081067ab89bf63b6c3bd3f39c9abe1d944bb88f7b61fc38ef",
+        "_packages/base/config/ui/yml/exit_game.yml": "ff464ba7159dd94e2ce21ac370013536b9bcb578afdd23477115a129ecee5a9a",
+        "_packages/base/config/ui/yml/exit_game_campaign.yml": "898dce56e2ad87247842b085d0c9960551bcccbb51facf7c565a647482d7faed",
+        "_packages/base/config/ui/yml/game_enroute_menu.yml": "2749ddd6b5dfdf8e666dc31d2e6ce986f2f664a383263deb462eb45a6603533b",
+        "_packages/base/config/ui/yml/game_hq_upgrade.yml": "e3d2796cb269171b252260e30092e8fe41c4df498d920378559c5a1ea541e1d4",
+        "_packages/base/config/ui/yml/game_main_menu.yml": "c6bb22a6e11a3940c028b1117317c47d1d4dcb91a23323f92f46e0da0de2cfb3",
+        "_packages/base/config/ui/yml/game_tips.yml": "782c0ddb764417da7f8ae89b610fa04e3ef1886082ff70d3479f5ac1ff557ec9",
+        "_packages/base/config/ui/yml/gamebar.yml": "b7fd36cd8cfa43320a1d59cee7e49f3f73feb8e1eb7e616fa12689da2a0bd9fc",
+        "_packages/base/config/ui/yml/gamebar_deployment.yml": "e985ce606cefab2ff5f8480306d118d79168897b620a010d39de258856df7a44",
+        "_packages/base/config/ui/yml/gamebar_history.yml": "fe74f87e0f73d0c986952799d9b6560927d0d4ae7350bf815976daee2859cedd",
+        "_packages/base/config/ui/yml/gamebar_nonphasing.yml": "ba1cb007f34800e8067ab2f2c16e0e13504e00c9fea17df892938d6c8f4f9ffa",
+        "_packages/base/config/ui/yml/hotseat_turn_dialog.yml": "e98c8bc592433c305e9cb5124d82d805d155eed3f4bab99fdf6dae3d869c92fc",
+        "_packages/base/config/ui/yml/hq_bar.yml": "117dd43ce0667de98f8d6285a5694d7a7f542affbb38df6a04342b8495574e37",
+        "_packages/base/config/ui/yml/hq_menu.yml": "a5be0561247131b51c21445eabab083d1d61d72232cc453e935793ebbb63aa10",
+        "_packages/base/config/ui/yml/hq_menu_brass.yml": "d9201cf77a063b06e88f4b4274f46188319912dc344264f8f508edbab6c24c33",
+        "_packages/base/config/ui/yml/hq_menu_titled_allies.yml": "3498bb2b8457dbe6f002478b1e4d28b5eecaa92151f38afc52c8af7cdc2c34cb",
+        "_packages/base/config/ui/yml/hq_menu_titled_axis.yml": "ab6d8236f608ef9d800819b5a6a1940862a597c50852cc2ee4751e4468f5f6d0",
+        "_packages/base/config/ui/yml/hq_menu_titled_brass.yml": "90e97758e5b9d8f3e977fb1615d653c75e9dd4f854a3423edb36c0b66850bf4d",
+        "_packages/base/config/ui/yml/hq_menu_titled_neutral.yml": "a59588b68548d7186da0ea902776a2a6362171efc3e89d0fd152b2309cc77b1b",
+        "_packages/base/config/ui/yml/hq_menu_titled_soviet.yml": "a59588b68548d7186da0ea902776a2a6362171efc3e89d0fd152b2309cc77b1b",
+        "_packages/base/config/ui/yml/hq_selector.yml": "82a2d273d8d344307bacef73a5b21a21c03c45710e9a4819326320e682691201",
+        "_packages/base/config/ui/yml/hq_sheet.yml": "5438d335e25409041041ce2b2c55d873343d5c72b39b6805250bb780dc9a5e62",
+        "_packages/base/config/ui/yml/main_bg.yml": "c74c097a36704710daf69e5404644835c391078b39b66bb25ec135e32910d143",
+        "_packages/base/config/ui/yml/main_dialog_new_campaign.yml": "8fac85e4950d66db314a90e45e3003933172ba44b60324948c10b008d03df868",
+        "_packages/base/config/ui/yml/main_dialog_new_game.yml": "0468473063860dec9180924f6fdf9df0482bf596fede88cf167fb5f3ddb97834",
+        "_packages/base/config/ui/yml/main_dialog_new_map.yml": "32b0ad71854bcb2f7b893327ef75d70f3a17b5810a03cc23956f7a554952ff58",
+        "_packages/base/config/ui/yml/main_dialog_new_scenario.yml": "e87b849c916fa002573ba51b85336213b8b14cc57509e235e567fc5a87c81959",
+        "_packages/base/config/ui/yml/main_screen.yml": "b80885e365210f20ed7aa0db26deca131d759e36d86781ed9625ee522146cf4b",
+        "_packages/base/config/ui/yml/main_screen_selector.yml": "e986e0c5965240adac9d5652f4c9b960ca68d463d9526c01c68e4e779b3662ee",
+        "_packages/base/config/ui/yml/main_screen_selector_base.yml": "a13041dde3924918a5a814cb1790514acfc7ab3a950288afd22f688e41e2f0bf",
+        "_packages/base/config/ui/yml/map_editor_toolbox.yml": "778797436636af51347580355c749f322f9efd06d8a76dc29282c495a58014ed",
+        "_packages/base/config/ui/yml/message.yml": "00640e1f855a8af4433c77b6c64dfd5e512c257c4a125c182e3db6340cf662ab",
+        "_packages/base/config/ui/yml/news.yml": "f9ee610946d0dffa3c55a22b9ce4c8948bd273f4bd879f87924930b7b49222d9",
+        "_packages/base/config/ui/yml/options_audio.yml": "3494739561f831e69e221e7b46e001214f785e92bdafa0ab8aba032819bc8baf",
+        "_packages/base/config/ui/yml/options_bg.yml": "5d1d58800f4791bc7f6c85b65234a804512ff831a903c672d547ae1f238e8094",
+        "_packages/base/config/ui/yml/options_controls1.yml": "84fd8a8aef2813a45e89454176423738a64c06eef578681c0c7fb5fe1b2a3fff",
+        "_packages/base/config/ui/yml/options_controls2.yml": "84aeaf2e80e810d6c0fc8ee70108ec005fd41f78db9edcedcc436eeb86e85fc2",
+        "_packages/base/config/ui/yml/options_controls3.yml": "5d0b56c3c40c9211719a7e71da46feb7f3391ded2ba5c8fec05c7e134f59f4d0",
+        "_packages/base/config/ui/yml/options_controls4.yml": "055209e6393f8e510039e2fd1db447ece612cda839a5aa032b32b036dfa5639b",
+        "_packages/base/config/ui/yml/options_gameplay.yml": "7bed6313372084f232a75824941f61de70772b71cf39e9ed064bc33a5b8a231f",
+        "_packages/base/config/ui/yml/options_general.yml": "8433f903041b0b67fba397938c63f1064ad0636dca142bac6007c7809722dec3",
+        "_packages/base/config/ui/yml/options_menu.yml": "3cf7f49ec27c8585b3fe1c4499ad5eb0b3a19963518aadefe0ea7392715dfdaf",
+        "_packages/base/config/ui/yml/options_reminders.yml": "663f91c0b2e1715ff64912a5bcbf6fb2f1aa955c35268e45b67f32fe7817ef56",
+        "_packages/base/config/ui/yml/options_video.yml": "5439646db20b04023bc1636888a20093dfa458f2797b43bef3f56a42177ca0ea",
+        "_packages/base/config/ui/yml/progress.yml": "3edb6a80d6040f6e43f65df05004ec930980bb9781cf2d3ccbd3eca876d7a4e8",
+        "_packages/base/config/ui/yml/reminder.yml": "54b14156f4c50fe36b523f6397d636068c69eb63ecde1e30bfe22dc99e9c7dc5",
+        "_packages/base/config/ui/yml/save_changes.yml": "489b7e9dd71e4db20d7fc29e5d676637050141242587fbc437ed2d57ecb129f9",
+        "_packages/base/config/ui/yml/sc_add_unit.yml": "8bc008c0993a4eeeec1412700cb383e42e73fc4b5829e94c5b2f71f3865bfa63",
+        "_packages/base/config/ui/yml/scbar.yml": "f063470afc0cf55aca6c1b175384e3b163e3d9cf02bf9fd62f19c3e835600a77",
+        "_packages/base/config/ui/yml/scenario_editor_toolbox.yml": "9136631a6d969cbe68b55289d6e98d2220ce47f9f630eb42763af4224bd4ec56",
+        "_packages/base/config/ui/yml/sheet.yml": "f30a02299471f79342ada8991507a1d435f87c48a5726077d9723528b7b2d778",
+        "_packages/base/config/ui/yml/theater.yml": "fe629cc4bcd32d5087475653fce5b0a3645e8a52be9fe083a6dc96725e62b885",
+        "_packages/base/config/ui/yml/tooltip.yml": "f8781ba4dcedf3fa9ccb45864cb6371bba56911f0fcc5dc4b2d469dfc8618906",
+        "_packages/base/config/ui/yml/tooltip_card.yml": "dc2297acbdddcfb14b2813c0a1dbe7366c8fcf28037505554837ae0027535ea1",
+        "_packages/base/config/ui/yml/tooltip_difficulty.yml": "7e657438939f69b66a7c199347b8a404c62b9220023e32244f395bc514405310",
+        "_packages/base/config/ui/yml/tooltip_enroute_hq.yml": "07e73e0e484b2318a26aedd3d9a56ece5240cf8a71a54c8a0032808a05d19693",
+        "_packages/base/config/ui/yml/tooltip_enroute_unit.yml": "5af5d4c0cfba4930a076a225c28a1380b9a130f59afbf2f7ddf4f48b88720f8a",
+        "_packages/base/config/ui/yml/tooltip_hq_action.yml": "8e97aa3c34f8cbafb5cec107788abe62f8bcacbc2109f5487431f4274a7b0530",
+        "_packages/base/config/ui/yml/tooltip_hq_menu_eq_armor.yml": "cd4ac82d436eaa03f817a129352659e910838f478eac3e138b47bbf719dba253",
+        "_packages/base/config/ui/yml/tooltip_hq_menu_eq_infantry.yml": "1ba97103ccd11c627bfa32a5107350e29ff7e5bce55694279302b0d31b696c87",
+        "_packages/base/config/ui/yml/tooltip_hq_menu_spec.yml": "67607fc69f61de71159c95717ff4feb52f15c903ba164135bf49fec7fc1afb72",
+        "_packages/base/config/ui/yml/tooltip_hq_menu_step.yml": "fc2afa197e49585bcfb334a968385cfbc0e469448d3706e6e297f74c9e65c43c",
+        "_packages/base/config/ui/yml/tooltip_legend.yml": "c4971fddc5d721fd3e58f3ac5ba0a37a957ad514a132b2685b2f140a24b16b1c",
+        "_packages/base/config/ui/yml/tooltip_milestone.yml": "e238485086a9c414b723f2d4201ab1388662f77ff7eb7a4491ec176e0532476c",
+        "_packages/base/config/ui/yml/tooltip_sheet.yml": "a0525d2bf54c8b742b8a98842bcf4eb7016169341c6e9ace6bb13a5267b8f4cd",
+        "_packages/base/config/ui/yml/tooltip_super.yml": "d2b8dc6303ac67c13249267512be85d89c938658273e427b3aae4b2a5b7b123b",
+        "_packages/base/config/ui/yml/tooltip_super_hotkey.yml": "6000442e32dbc558356259330cfc13d068cfbe1d36b7349e7160afcb00c48ff1",
+        "_packages/base/config/ui/yml/tooltip_theater.yml": "aca2698895b4f7a79f1723c15620e0700abf8fd83bb66542a8ac5940d4084153",
+        "_packages/base/config/ui/yml/transient_ding.yml": "7df3e79147878f0038fec54d20b302867e19d5169a6e3e3fc6adf0b798d23736",
+        "_packages/base/config/ui/yml/transient_message.yml": "625e8e0c8cda04feddb71060ecc206da447f2e0389604ce0efb74d32d20c9ee8",
+        "_packages/base/config/ui/yml/tutorial.yml": "c1f936ebc54f574eced8b8d184ef1b9fdfe95a8001a871493fa669c6eae774a1",
+        "_packages/base/config/ui/yml/tutorial_bg.yml": "69a3e1a7ecc4a6eef7e3d63c54d9131287a6a2c9c7fecf8d6a5b02413632dd5f",
+        "_packages/base/config/ui/yml/tutorial_pointer.yml": "49874ddb6c7759d29037ae1d31693edb29fc843dcef106291c4dfcbfefa43f5d",
+        "_packages/base/config/ui/yml/tutorial_scripted.yml": "97f1ad54c7c341a98621c2a1bc4934b420054127c13c39ee2a3ac40302ad18e4",
+        "_packages/base/config/ui/yml/victory.yml": "fe9a7f2b6f418e3ce7e2c6845a93989771dc509f09ebb7373205355674ddb1a1",
+        "_packages/base/config/ui/yml/warning_dialog.yml": "d7cf191fc72af73f756e8b2c6271c0d5bbea2e3ee0428339d7173bc5b543e3f5",
+        "_packages/base/config/ui/yml/workshop_item_create.yml": "b66df9a2e36ef0e2ca1833806865fc7ddaebc670914215843d8c938001d4c34e"
+      },
+      "language": "chi",
+      "live_game_tested": false,
+      "reference_ui_scale": 150,
+      "routes": {
+        "add_campaign_entity": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/add_campaign_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/add_campaign_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/add_campaign_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/add_campaign_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_add_window:1351"
+        },
+        "add_menu": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/add_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/add_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/add_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/add_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/ctrl.pyc:976–1004 + lib/engine/ui/menu.pyc:42–46,149–159"
+        },
+        "ai_hints": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "army_text": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/army_text.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/army_text.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/army_text.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/army_text.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._create_army_text:2262"
+        },
+        "banner": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/banner_info_view.css",
+              "_packages/base/config/ui/css/banner_info_view_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/banner_info_view.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/banner_info_view.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/banner_info_view.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_banner"
+        },
+        "banner@action": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/banner_action_view.css",
+              "_packages/base/config/ui/css/banner_action_view_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/banner_action_view.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/banner_action_view.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/banner_action_view.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_banner"
+        },
+        "briefing": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/briefing.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/briefing.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/briefing.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/briefing.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._cr_show_briefing"
+        },
+        "campaign_bar_conference": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/campaign_bar.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/campaign_bar.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/campaign_bar.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/campaign_bar.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._show_campaign_bar"
+        },
+        "campaign_bar_segment": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/campaign_bar.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/campaign_bar.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/campaign_bar.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/campaign_bar.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._show_campaign_bar"
+        },
+        "campaign_hq_upgrade": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/campaign_hq_upgrade.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/campaign_hq_upgrade.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/campaign_hq_upgrade.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/campaign_hq_upgrade.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._create_hq_upgrade:2025"
+        },
+        "campaign_hqs": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/campaign_hqs.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/campaign_hqs.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/campaign_hqs.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/campaign_hqs.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._create_campaign_hqs"
+        },
+        "campaign_sidebar_bg": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/campaign_sidebar_bg.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/campaign_sidebar_bg.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/campaign_sidebar_bg.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/campaign_sidebar_bg.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._show_campaign_sidebar:1484"
+        },
+        "campaign_sidebar_front": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/campaign_sidebar_front.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/campaign_sidebar_front.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/campaign_sidebar_front.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/campaign_sidebar_front.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._show_campaign_sidebar_front"
+        },
+        "campaign_sidebar_game": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/campaign_sidebar_game.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/campaign_sidebar_game.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/campaign_sidebar_game.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/campaign_sidebar_game.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._show_campaign_sidebar_game"
+        },
+        "campaign_sidebar_strategic": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/campaign_sidebar_strategic.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/campaign_sidebar_strategic.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/campaign_sidebar_strategic.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/campaign_sidebar_strategic.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._show_campaign_sidebar_strategic"
+        },
+        "card_button": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/card_button.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/card_button.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/card_button.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/card_button.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_card_button:4425"
+        },
+        "cinematic_test_toolbox": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/cinematic_test_toolbox.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/cinematic_test_toolbox.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/cinematic_test_toolbox.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/cinematic_test_toolbox.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._show_cinematic_test_toolbox:294"
+        },
+        "continue": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/continue.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/continue.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/continue.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/continue.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_continue_dialog:3250"
+        },
+        "defeat": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/defeat.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/defeat.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/defeat.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/defeat.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_end_game_dialog:3191–3197"
+        },
+        "dialog": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/dialog.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/dialog.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/dialog.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/dialog.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._cr_confirm_dialog:1494–1500"
+        },
+        "dialog_confirm": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/dialog_confirm.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/dialog_confirm.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/dialog_confirm.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/dialog_confirm.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._cr_surrender"
+        },
+        "dialog_confirm@observer": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/dialog_one_more_turn.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/dialog_one_more_turn.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/dialog_one_more_turn.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/dialog_one_more_turn.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._cr_observer_ai"
+        },
+        "edit_campaign": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "edit_cities_name": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/map_editor/ctrl.pyc:MapEditorCtrl._show_edit_cities_name"
+        },
+        "edit_env": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "edit_hq": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "edit_lci": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "edit_objective": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "edit_para_plane": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "edit_scenario": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "edit_supply_source": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "edit_theater_assets": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "edit_unit": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/edit_entity.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_window/_init_ai_hints_window/_init_edit_theater_assets_window"
+        },
+        "entity_add_menu": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/entity_add_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/entity_add_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/entity_add_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/entity_add_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._create_add_menu_ctrl:1377"
+        },
+        "entity_edit_menu": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/entity_edit_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/entity_edit_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/entity_edit_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/entity_edit_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._create_visibility_menu_steam_ws:375"
+        },
+        "env_fog": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/env.css"
+            ]
+          },
+          "source": "lib/uoc2/common/env_ctrl.pyc:EnvCtrl._create_window"
+        },
+        "env_post": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/env.css"
+            ]
+          },
+          "source": "lib/uoc2/common/env_ctrl.pyc:EnvCtrl._create_window"
+        },
+        "env_sun": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/env.css"
+            ]
+          },
+          "source": "lib/uoc2/common/env_ctrl.pyc:EnvCtrl._create_window"
+        },
+        "env_water": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/env.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/env.css"
+            ]
+          },
+          "source": "lib/uoc2/common/env_ctrl.pyc:EnvCtrl._create_window"
+        },
+        "exit_game": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/save_changes.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/save_changes.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/save_changes.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/save_changes.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._cr_debug_end_game_dialog"
+        },
+        "exit_game_campaign": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/exit_game_campaign.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/exit_game_campaign.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/exit_game_campaign.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/exit_game_campaign.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._cr_debug_end_game_dialog:2673–2690"
+        },
+        "game_enroute_menu": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/game_enroute_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/game_enroute_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/game_enroute_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/game_enroute_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._create_enroute_menu_ctrl"
+        },
+        "game_hq_upgrade": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/game_hq_upgrade.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/game_hq_upgrade.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/game_hq_upgrade.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/game_hq_upgrade.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._cr_hq_upgrade_dialog:4477,4536"
+        },
+        "game_main_menu": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/game_main_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/game_main_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/game_main_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/game_main_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._create_menu_ctrl:4605"
+        },
+        "game_tips": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/game_tips.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/game_tips.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/game_tips.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/game_tips.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_tips:5023"
+        },
+        "gamebar": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_gamebar:3455–3468"
+        },
+        "gamebar_deployment": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_gamebar:3455–3468"
+        },
+        "gamebar_history": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_gamebar:3455–3468"
+        },
+        "gamebar_nonphasing": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/gamebar.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_gamebar:3455–3468"
+        },
+        "hotseat_turn_dialog": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hotseat_turn_dialog.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hotseat_turn_dialog.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hotseat_turn_dialog.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hotseat_turn_dialog.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._cr_end_turn:376–380"
+        },
+        "hq_bar": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hq_bar.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hq_bar.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hq_bar.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hq_bar.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl._create_bar:228"
+        },
+        "hq_menu": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl._create_menu_ctrl:443–447,509–792; lib/engine/ui/menu.pyc:Menu.add_menu_window:65–92"
+        },
+        "hq_menu_brass": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl._create_menu_ctrl:443–447,509–792; lib/engine/ui/menu.pyc:Menu.add_menu_window:65–92"
+        },
+        "hq_menu_titled_allies": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl._create_menu_ctrl:443–447,509–792; lib/engine/ui/menu.pyc:Menu.add_menu_window:65–92"
+        },
+        "hq_menu_titled_axis": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl._create_menu_ctrl:443–447,509–792; lib/engine/ui/menu.pyc:Menu.add_menu_window:65–92"
+        },
+        "hq_menu_titled_brass": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl._create_menu_ctrl:443–447,509–792; lib/engine/ui/menu.pyc:Menu.add_menu_window:65–92"
+        },
+        "hq_menu_titled_neutral": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl._create_menu_ctrl:443–447,509–792; lib/engine/ui/menu.pyc:Menu.add_menu_window:65–92"
+        },
+        "hq_menu_titled_soviet": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hq_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl._create_menu_ctrl:443–447,509–792; lib/engine/ui/menu.pyc:Menu.add_menu_window:65–92"
+        },
+        "hq_selector": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hq_selector.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hq_selector.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hq_selector.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hq_selector.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_hq_selector:3650"
+        },
+        "hq_sheet": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/hq_sheet.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/hq_sheet.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/hq_sheet.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/hq_sheet.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl._create_sheet"
+        },
+        "main_bg": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/main_bg.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/main_bg.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/main_bg.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/main_bg.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/ctrl.pyc:MainScreenCtrl._show_main:308–309"
+        },
+        "main_dialog_new_campaign": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/main_dialog_new_campaign.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/main_dialog_new_campaign.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/main_dialog_new_campaign.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/main_dialog_new_campaign.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/ctrl.pyc:MainScreenCtrl._show_main_dialog_new_campaign:879"
+        },
+        "main_dialog_new_game": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/main_dialog_new_game.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/main_dialog_new_game.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/main_dialog_new_game.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/main_dialog_new_game.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/ctrl.pyc:MainScreenCtrl._show_main_dialog_new_game:729"
+        },
+        "main_dialog_new_map": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/main_dialog_new_map.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/main_dialog_new_map.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/main_dialog_new_map.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/main_dialog_new_map.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/ctrl.pyc:MainScreenCtrl._show_main_dialog_new_map:480"
+        },
+        "main_dialog_new_scenario": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/main_dialog_new_scenario.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/main_dialog_new_scenario.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/main_dialog_new_scenario.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/main_dialog_new_scenario.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/ctrl.pyc:MainScreenCtrl._show_main_dialog_new_scenario:578–579"
+        },
+        "main_screen": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/main_screen.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/main_screen.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/main_screen.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/main_screen.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/ctrl.pyc:MainScreenCtrl._show_main:319–327"
+        },
+        "main_screen_selector": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/main_screen_selector.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/main_screen_selector.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/main_screen_selector.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/main_screen_selector.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/ctrl.pyc:MainScreenCtrl._show_selector:1119"
+        },
+        "main_screen_selector_base": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/main_screen_selector_base.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/main_screen_selector_base.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/main_screen_selector_base.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/main_screen_selector_base.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/ctrl.pyc:MainScreenCtrl._show_selector_base:1099"
+        },
+        "map_editor_toolbox": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/map_editor_toolbox.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/map_editor_toolbox.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/map_editor_toolbox.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/map_editor_toolbox.css"
+            ]
+          },
+          "source": "lib/uoc2/map_editor/ctrl.pyc:MapEditorCtrl.cr_setup:91"
+        },
+        "message": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/message.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/message.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/message.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/message.css"
+            ]
+          },
+          "source": "lib/uoc2/common/msg_ctrl.pyc:MessageCtrl._drop_message:295,306–307"
+        },
+        "news": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/news.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/news.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/news.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/news.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/news_ctrl.pyc:NewsCtrl._show_news:104"
+        },
+        "options_audio": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/options.css",
+              "_packages/base/config/ui/css/options_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/options.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/opt_ctrl.pyc:OptCtrl._show_bg/_show_content"
+        },
+        "options_bg": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/options.css",
+              "_packages/base/config/ui/css/options_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/options.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/opt_ctrl.pyc:OptCtrl._show_bg/_show_content"
+        },
+        "options_controls1": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/options.css",
+              "_packages/base/config/ui/css/options_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/options.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/opt_ctrl.pyc:OptCtrl._show_bg/_show_content"
+        },
+        "options_controls2": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/options.css",
+              "_packages/base/config/ui/css/options_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/options.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/opt_ctrl.pyc:OptCtrl._show_bg/_show_content"
+        },
+        "options_controls3": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/options.css",
+              "_packages/base/config/ui/css/options_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/options.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/opt_ctrl.pyc:OptCtrl._show_bg/_show_content"
+        },
+        "options_gameplay": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/options.css",
+              "_packages/base/config/ui/css/options_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/options.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/opt_ctrl.pyc:OptCtrl._show_bg/_show_content"
+        },
+        "options_general": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/options.css",
+              "_packages/base/config/ui/css/options_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/options.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/opt_ctrl.pyc:OptCtrl._show_bg/_show_content"
+        },
+        "options_menu": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/options_menu.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/options_menu.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/options_menu.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/options_menu.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/opt_ctrl.pyc:OptCtrl._init_menu:175"
+        },
+        "options_reminders": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/options.css",
+              "_packages/base/config/ui/css/options_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/options.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/opt_ctrl.pyc:OptCtrl._show_bg/_show_content"
+        },
+        "options_video": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/options.css",
+              "_packages/base/config/ui/css/options_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/options.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/options.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/opt_ctrl.pyc:OptCtrl._show_bg/_show_content"
+        },
+        "progress": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/progress.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/progress.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/progress.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/progress.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/ctrl.pyc:MainScreenCtrl.on_enter__setup:1828"
+        },
+        "reminder": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/reminder.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/reminder.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/reminder.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/reminder.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._cr_show_reminder_dialog:5427–5434; lib/uoc2/main_screen/campaign_ctrl.pyc:607–630"
+        },
+        "save_changes": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/save_changes.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/save_changes.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/save_changes.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/save_changes.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._cr_save_changes_dialog:2705"
+        },
+        "sc_add_unit": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/sc_add_unit.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/sc_add_unit.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/sc_add_unit.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/sc_add_unit.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/ctrl.pyc:ScenarioEditorCtrl._show_add_unit:943"
+        },
+        "scbar": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/scbar.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/scbar.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/scbar.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/scbar.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/ctrl.pyc:ScenarioEditorCtrl.on_enter__active:152–153,slot_window_resized:696–697"
+        },
+        "scenario_editor_toolbox": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/scenario_editor_toolbox.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/scenario_editor_toolbox.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/scenario_editor_toolbox.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/scenario_editor_toolbox.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/ctrl.pyc:ScenarioEditorCtrl.on_enter__active:144–145,slot_window_resized:687–688"
+        },
+        "sheet": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/sheet.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/sheet.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/sheet.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/sheet.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_sheets:3566"
+        },
+        "theater": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/theater.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/theater.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/theater.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/theater.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/theater_ctrl.pyc:TheaterCtrl._show_theater:135"
+        },
+        "tooltip": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl.slot_tooltip_add_campaign_entity:1478"
+        },
+        "tooltip_card": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_card.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_card.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_card.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_card.css"
+            ]
+          },
+          "source": "lib/uoc2/common/deck_ctrl.pyc:DeckCtrl._set_tooltip"
+        },
+        "tooltip_difficulty": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_difficulty.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_difficulty.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_difficulty.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_difficulty.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/ctrl.pyc:MainScreenCtrl.difficulty_tooltip:2348"
+        },
+        "tooltip_enroute_hq": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_enroute_hq.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_enroute_hq.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_enroute_hq.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_enroute_hq.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl.slot_enroute_menu_tooltip:4200,4228–4229"
+        },
+        "tooltip_enroute_unit": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_enroute_unit.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_enroute_unit.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_enroute_unit.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_enroute_unit.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl.slot_enroute_menu_tooltip:4189,4194–4195"
+        },
+        "tooltip_hq_action": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_hq_action.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_hq_action.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_hq_action.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_hq_action.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl._hq_action_tooltip:1083"
+        },
+        "tooltip_hq_menu_eq_armor": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_eq_armor.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_eq_armor.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_eq_armor.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_eq_armor.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl.slot_tooltip_hq_menu:1202,1224–1225"
+        },
+        "tooltip_hq_menu_eq_infantry": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_eq_infantry.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_eq_infantry.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_eq_infantry.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_eq_infantry.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/hq_ctrl.pyc:HQCtrl.slot_tooltip_hq_menu:1181,1199–1200"
+        },
+        "tooltip_hq_menu_spec": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_spec.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_spec.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_spec.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_spec.css"
+            ]
+          },
+          "source": "lib/uoc2/common/tooltips.pyc:spec_super_tooltip:286"
+        },
+        "tooltip_hq_menu_step": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_step.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_step.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_step.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_hq_menu_step.css"
+            ]
+          },
+          "source": "lib/uoc2/common/tooltips.pyc:step_super_tooltip:234"
+        },
+        "tooltip_legend": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_legend.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_legend.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_legend.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_legend.css"
+            ]
+          },
+          "source": "lib/uoc2/common/tooltips.pyc:legend_sheet_super_tooltip:121"
+        },
+        "tooltip_milestone": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_milestone.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_milestone.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_milestone.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_milestone.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/tooltips.pyc:milestone_super_tooltip:16"
+        },
+        "tooltip_sheet": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_sheet.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_sheet.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_sheet.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_sheet.css"
+            ]
+          },
+          "source": "lib/uoc2/common/tooltips.pyc:sheet_super_tooltip:176"
+        },
+        "tooltip_super": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_super.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_super.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_super.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_super.css"
+            ]
+          },
+          "source": "lib/engine/ui/tooltips.pyc:Tooltips._tooltip_super:149"
+        },
+        "tooltip_super_hotkey": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_super_hotkey.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_super_hotkey.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_super_hotkey.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_super_hotkey.css"
+            ]
+          },
+          "source": "lib/engine/ui/tooltips.pyc:Tooltips._tooltip_super_hotkey:112"
+        },
+        "tooltip_theater": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tooltip_hq_action.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tooltip_hq_action.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tooltip_hq_action.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tooltip_hq_action.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/theater_ctrl.pyc:TheaterCtrl._theater_tooltip"
+        },
+        "transient_ding": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/transient_ding_neutral.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/transient_ding_neutral.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/transient_ding_neutral.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/transient_ding_neutral.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/transient_ctrl.pyc:TransientCtrl.ding"
+        },
+        "transient_ding@negative": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/transient_ding_negative.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/transient_ding_negative.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/transient_ding_negative.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/transient_ding_negative.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/transient_ctrl.pyc:TransientCtrl.ding"
+        },
+        "transient_ding@positive": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/transient_ding_positive.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/transient_ding_positive.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/transient_ding_positive.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/transient_ding_positive.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/transient_ctrl.pyc:TransientCtrl.ding"
+        },
+        "transient_message": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/transient_message.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/transient_message.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/transient_message.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/transient_message.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/transient_ctrl.pyc:TransientCtrl.message:123,128–130"
+        },
+        "tutorial": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tutorial.css",
+              "_packages/base/config/ui/css/tutorial_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tutorial.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tutorial.css",
+              "_packages/base/config/ui/css/tutorial_ger.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tutorial.css",
+              "_packages/base/config/ui/css/tutorial_rus.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_tutorial_content:5314"
+        },
+        "tutorial_bg": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tutorial.css",
+              "_packages/base/config/ui/css/tutorial_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tutorial.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tutorial.css",
+              "_packages/base/config/ui/css/tutorial_ger.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tutorial.css",
+              "_packages/base/config/ui/css/tutorial_rus.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_tutorial_bg"
+        },
+        "tutorial_bg@campaign": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tutorial_campaign.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tutorial_campaign.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tutorial_campaign.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tutorial_campaign.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._show_tutorial_bg"
+        },
+        "tutorial_pointer": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tutorial_pointer.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tutorial_pointer.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tutorial_pointer.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tutorial_pointer.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._scripted_tutorial_actions:5103"
+        },
+        "tutorial_scripted": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tutorial_scripted.css",
+              "_packages/base/config/ui/css/tutorial_scripted_chi.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tutorial_scripted.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tutorial_scripted.css",
+              "_packages/base/config/ui/css/tutorial_scripted_ger.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tutorial_scripted.css",
+              "_packages/base/config/ui/css/tutorial_scripted_rus.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_scripted_tutorial_content"
+        },
+        "tutorial_scripted@campaign": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/tutorial_scripted_campaign.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/tutorial_scripted_campaign.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/tutorial_scripted_campaign.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/tutorial_scripted_campaign.css"
+            ]
+          },
+          "source": "lib/uoc2/main_screen/campaign_ctrl.pyc:CampaignCtrl._show_scripted_tutorial_content"
+        },
+        "victory": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/victory.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/victory.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/victory.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/victory.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._show_end_game_dialog:3107,3164"
+        },
+        "warning_dialog": {
+          "confidence": "reviewed_code",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/dialog.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/dialog.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/dialog.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/dialog.css"
+            ]
+          },
+          "source": "lib/uoc2/game_world/ctrl.pyc:GameWorldCtrl._cr_warning_dialog"
+        },
+        "workshop_item_create": {
+          "confidence": "literal_code_pair",
+          "languages": {
+            "chi": [
+              "_packages/base/config/ui/css/workshop_item_create.css"
+            ],
+            "eng": [
+              "_packages/base/config/ui/css/workshop_item_create.css"
+            ],
+            "ger": [
+              "_packages/base/config/ui/css/workshop_item_create.css"
+            ],
+            "rus": [
+              "_packages/base/config/ui/css/workshop_item_create.css"
+            ]
+          },
+          "source": "lib/uoc2/scenario_editor/edit_ctrl.pyc:EditCtrl._init_workshop_window:395"
+        }
+      },
+      "static_bindings": 448,
+      "stock_css": 93,
+      "stock_window_yml": 115
+    },
+    "dynamic": {
+      "branches_candidate_only": 65,
+      "branches_confirmed": 1595,
+      "candidate_bindings": 286,
+      "configured_trigger_candidates": 132,
+      "confirmed_bindings": 2594,
+      "generated_controls": 14,
+      "tooltip_branch_count": 1380,
+      "tooltip_branches_confirmed": 1263,
+      "tooltip_branches_without_confirmed": [
+        "id_footer_beta",
+        "id_footer_beta_partial",
+        "id_footer_spec",
+        "id_super_tooltip_campaign_hq_upgrade_buy",
+        "id_super_tooltip_campaign_hq_upgrade_force_pool_level_3_label",
+        "id_super_tooltip_campaign_hq_upgrade_intel_level_1_label",
+        "id_super_tooltip_campaign_hq_upgrade_intel_level_2_label",
+        "id_super_tooltip_campaign_hq_upgrade_intel_level_3_label",
+        "id_super_tooltip_campaign_hq_upgrade_truck",
+        "id_super_tooltip_card_button_card_button_no_use",
+        "id_super_tooltip_card_text_air_attack",
+        "id_super_tooltip_card_text_air_fleet",
+        "id_super_tooltip_card_text_air_hq",
+        "id_super_tooltip_card_text_air_supply",
+        "id_super_tooltip_card_text_arty_prep",
+        "id_super_tooltip_card_text_divisional_para",
+        "id_super_tooltip_card_text_espionage",
+        "id_super_tooltip_card_text_flying_artillery",
+        "id_super_tooltip_card_text_long_range_recon",
+        "id_super_tooltip_card_text_naval_bombardment",
+        "id_super_tooltip_card_text_power_hq",
+        "id_super_tooltip_card_text_precision_bombing",
+        "id_super_tooltip_card_text_sabotage",
+        "id_super_tooltip_card_text_saturation_strike",
+        "id_super_tooltip_card_text_store",
+        "id_super_tooltip_card_text_tactical_naval_assault",
+        "id_super_tooltip_card_text_tactical_para",
+        "id_super_tooltip_card_text_truck",
+        "id_super_tooltip_card_text_truck_axis",
+        "id_super_tooltip_deck_box_card_widget",
+        "id_super_tooltip_deck_discard_box_card_widget",
+        "id_super_tooltip_empty_string",
+        "id_super_tooltip_entity_edit_menu_card",
+        "id_super_tooltip_entity_edit_menu_delay_unit",
+        "id_super_tooltip_entity_edit_menu_destroy_max",
+        "id_super_tooltip_entity_edit_menu_hq_upgrade",
+        "id_super_tooltip_entity_edit_menu_loss_max_spec",
+        "id_super_tooltip_entity_edit_menu_loss_max_step",
+        "id_super_tooltip_entity_edit_menu_prisoners",
+        "id_super_tooltip_entity_edit_menu_specialist",
+        "id_super_tooltip_entity_edit_menu_supply",
+        "id_super_tooltip_entity_edit_menu_take",
+        "id_super_tooltip_entity_edit_menu_take_hold",
+        "id_super_tooltip_entity_edit_menu_token",
+        "id_super_tooltip_entity_edit_menu_unit_kill",
+        "id_super_tooltip_entity_edit_menu_unit_survive",
+        "id_super_tooltip_hq_bar_branch_name_0",
+        "id_super_tooltip_hq_bar_branch_name_1",
+        "id_super_tooltip_hq_bar_branch_name_2",
+        "id_super_tooltip_hq_bar_branch_name_3",
+        "id_super_tooltip_hq_bar_elite_store",
+        "id_super_tooltip_hq_bar_motor_pool_plus",
+        "id_super_tooltip_hq_bar_store",
+        "id_super_tooltip_main_screen_new_game",
+        "id_super_tooltip_spec_flags_arty_bullet_1",
+        "id_super_tooltip_spec_flags_at_bullet_1",
+        "id_super_tooltip_spec_flags_at_bullet_2",
+        "id_super_tooltip_spec_flags_engineers_bullet_1",
+        "id_super_tooltip_spec_flags_engineers_bullet_2",
+        "id_super_tooltip_spec_flags_engineers_bullet_3",
+        "id_super_tooltip_spec_flags_engineers_bullet_4",
+        "id_super_tooltip_spec_flags_lci_bullet_1",
+        "id_super_tooltip_spec_flags_lci_bullet_2",
+        "id_super_tooltip_spec_flags_lci_engineers_bullet_1",
+        "id_super_tooltip_spec_flags_lci_engineers_bullet_2",
+        "id_super_tooltip_spec_flags_lci_engineers_bullet_3",
+        "id_super_tooltip_spec_flags_lci_engineers_bullet_4",
+        "id_super_tooltip_spec_flags_lci_engineers_bullet_5",
+        "id_super_tooltip_spec_flags_lci_special_bullet_1",
+        "id_super_tooltip_spec_flags_lci_special_bullet_2",
+        "id_super_tooltip_spec_flags_lci_special_bullet_3",
+        "id_super_tooltip_spec_flags_recon_bullet_1",
+        "id_super_tooltip_spec_flags_recon_bullet_2",
+        "id_super_tooltip_spec_flags_recon_bullet_3",
+        "id_super_tooltip_spec_flags_recon_bullet_4",
+        "id_super_tooltip_spec_flags_ski_bullet_1",
+        "id_super_tooltip_spec_flags_ski_bullet_2",
+        "id_super_tooltip_spec_flags_ski_bullet_3",
+        "id_super_tooltip_spec_flags_ski_bullet_4",
+        "id_super_tooltip_spec_flags_special_bullet_1",
+        "id_super_tooltip_spec_flags_towed_arty_bullet_1",
+        "id_super_tooltip_spec_flags_towed_arty_bullet_2",
+        "id_super_tooltip_spec_flags_towed_arty_bullet_3",
+        "id_super_tooltip_spec_flags_towed_at_bullet_1",
+        "id_super_tooltip_spec_flags_towed_at_bullet_2",
+        "id_super_tooltip_spec_flags_towed_at_bullet_3",
+        "id_super_tooltip_spec_flags_towed_at_bullet_4",
+        "id_super_tooltip_spec_flags_towed_at_bullet_5",
+        "id_super_tooltip_theater_plus",
+        "id_tooltip_campaign_hq_truck",
+        "id_tooltip_campaign_hq_upgrade_buy",
+        "id_tooltip_campaign_hq_upgrade_force_pool_level_3_label",
+        "id_tooltip_campaign_hq_upgrade_intel_level_1_label",
+        "id_tooltip_campaign_hq_upgrade_intel_level_2_label",
+        "id_tooltip_campaign_hq_upgrade_intel_level_3_label",
+        "id_tooltip_card_button_card_button",
+        "id_tooltip_deck_box_card_widget",
+        "id_tooltip_deck_discard_box_card_widget",
+        "id_tooltip_delay",
+        "id_tooltip_hq_bar_arrow_hide",
+        "id_tooltip_hq_bar_elite_store",
+        "id_tooltip_hq_bar_engineering_branch_name",
+        "id_tooltip_hq_bar_force_pool_branch_name",
+        "id_tooltip_hq_bar_logistics_branch_name",
+        "id_tooltip_hq_bar_motor_pool_plus",
+        "id_tooltip_hq_bar_operations_branch_name",
+        "id_tooltip_hq_bar_store",
+        "id_tooltip_main_screen_achievements",
+        "id_tooltip_main_screen_credits",
+        "id_tooltip_main_screen_new_game",
+        "id_tooltip_main_screen_stats",
+        "id_tooltip_sheet_items_equipment",
+        "id_tooltip_theater_plus",
+        "id_tooltip_theater_uses_total_0",
+        "id_tooltip_theater_uses_total_1",
+        "id_tooltip_theater_uses_turn_0",
+        "id_tooltip_theater_uses_turn_1"
+      ]
+    },
+    "events": {
+      "bindings": 625,
+      "controls": 10,
+      "keys": 483
+    },
+    "menus": {
+      "bindings": 180,
+      "bound_keys": 135,
+      "generated_controls": 10,
+      "hotkey_keys": 41,
+      "menu_keys": 337
+    },
+    "sheets": {
+      "bindings": 29008,
+      "candidate": 1518,
+      "cities": {
+        "editor": 650,
+        "editor_fallback": 638,
+        "editor_only": 622,
+        "ordinary": 1350,
+        "shared": 28
+      },
+      "combat": {
+        "proven_keys": 81,
+        "routes": {
+          "condition": 19,
+          "info_font": 58,
+          "title_font": 8
+        },
+        "scope": "拼键与绘字路径。条件优先，合计先取五项，再略去 arty_shift。不能据此确定具体排列或出现次数。",
+        "unassigned": [
+          "id_combat_sheet_frozen_swamp",
+          "id_combat_sheet_regular",
+          "id_combat_sheet_ruins"
+        ]
+      },
+      "controls": 39,
+      "layout_probed_in_game": false,
+      "legend": {
+        "body_keys": 40,
+        "views": 7
+      },
+      "linked_keys": 10696,
+      "objectives": {
+        "descriptions_with_rows": [
+          "destroy_max",
+          "loss_max_step",
+          "prisoners",
+          "take_by",
+          "take_by_hold",
+          "take_by_hold_turns",
+          "unit_kill",
+          "unit_kill_turn",
+          "unit_survive_forever",
+          "unit_survive_turn"
+        ],
+        "english_prefix_keys": 24,
+        "english_prefix_rows": 26,
+        "full_keys": 103,
+        "full_literal": [
+          "modlin"
+        ],
+        "header_keys": 275,
+        "in_panel_rows": 2093,
+        "map_keys": 1289,
+        "raw_rows": 2093,
+        "scenes": 411,
+        "short_keys": 1358,
+        "short_literal": [
+          "Rout Army Group North"
+        ],
+        "strategic_candidates": 32,
+        "tables": 337,
+        "token_rows": 180,
+        "unrepresented_rows": []
+      },
+      "samples": "相同键同一路径合并，资源路径给出实例。直接绘制位置为控件调用证据，不表示每局可达。",
+      "unit": {
+        "alternate_keys_in_dictionary": [],
+        "card_only": 10,
+        "deployment_rows_including_variants": {
+          "enroute_units.yml": 2965,
+          "prepositioned_assets.yml": 244,
+          "units.yml": 25910
+        },
+        "enroute_keys": 1505,
+        "enroute_type_keys": 112,
+        "full_keys": {
+          "id_unit_name_full_10_dot__Panzer_minus_Division": "base/data/campaigns/france.usc/units.yml#17",
+          "id_unit_name_full_1_dot__Armoured_Division": "base/data/campaigns/france.usc/units.yml#114",
+          "id_unit_name_full_1_dot__Divisione_fanteria__singlequote_Superga_singlequote_": "base/data/campaigns/france.usc/units.yml#19",
+          "id_unit_name_full_1_dot__US_Armoured_Division": "base/data/campaigns/france.usc/units.yml#110",
+          "id_unit_name_full_1st_British_Airborne_Brigade": "base/data/campaigns/france.usc/units.yml#22",
+          "id_unit_name_full_2_dot__DC": "base/data/campaigns/france.usc/units.yml#432",
+          "id_unit_name_full_2_dot__Divisione_Granatieri__singlequote_Littorio_singlequote_": "base/data/campaigns/france.usc/units.yml#590",
+          "id_unit_name_full_2nd_US_Armored_Division__singlequote_Hell_on_Wheels_singlequote_": "base/data/campaigns/france.usc/units.yml#5",
+          "id_unit_name_full_334_dot__ID": "base/data/campaigns/france.usc/units.yml#33",
+          "id_unit_name_full_3rd_US_Infantry_Division__singlequote_Marne_singlequote_": "base/data/campaigns/france.usc/units.yml#1",
+          "id_unit_name_full_45_dot__US_Infantry_Division": "base/data/campaigns/france.usc/units.yml#147",
+          "id_unit_name_full_4__Divisione_alpina__doublequote_Monterosa_doublequote_": "base/data/campaigns/france.usc/units.yml#581",
+          "id_unit_name_full_6th_British_Armoured_Division": "base/data/campaigns/france.usc/units.yml#48",
+          "id_unit_name_full_7_dot__Armoured_Division__singlequote_Desert_Rats_singlequote_": "base/data/campaigns/france.usc/units.yml#113",
+          "id_unit_name_full_9th_US_Infantry_Division__singlequote_Old_Reliables_singlequote_": "base/data/campaigns/france.usc/units.yml#3",
+          "id_unit_name_full_Corpo_Italiano_di_Liberazione": "base/data/campaigns/france.usc/units.yml#585",
+          "id_unit_name_full_Division_Hermann_G_ring": "base/data/campaigns/france.usc/units.yml#131",
+          "id_unit_name_full_Division_von_Broich": "base/data/campaigns/france.usc/units.yml#18",
+          "id_unit_name_full_Fallschirmj_ger_minus_Regiment__singlequote_Barenthin_singlequote_": "base/data/campaigns/france.usc/units.yml#20",
+          "id_unit_name_full_Festung_St_minus_Nazaire": "dlc10/data/campaigns/ardennes.usc/units.yml#576",
+          "id_unit_name_full_Mazagan_Garrison": "base/data/campaigns/france.usc/units.yml#10",
+          "id_unit_name_full_NULL": "base/data/campaigns/france.usc/units.yml#2",
+          "id_unit_name_full_NULL_underscore_STR": "base/data/campaigns/france.usc/units.yml#21",
+          "id_unit_name_full_Superga": "base/data/campaigns/france.usc/units.yml#37"
+        },
+        "full_reference": "UnitState:86 → entities_view/unit.pyc:225 保存全称。unit_sheet:101 与 edit_ctrl:2005 读取短名，不推断全称有显示入口。",
+        "observed_flags": [
+          "arty",
+          "at",
+          "engineers",
+          "lci",
+          "recon",
+          "ski",
+          "special",
+          "towed"
+        ],
+        "observed_movements": [
+          "cavalry",
+          "infantry",
+          "mobile",
+          "mountain"
+        ],
+        "placed_keys": 5845,
+        "roster_keys": 6399,
+        "roster_only": 554,
+        "specialist_keys": 247,
+        "type_files": 627,
+        "type_keys": 150,
+        "type_reference": "CampaignDoc.get_upgraded_unit_type:585–610；UnitTypes.get_history_unit_type:73–81。段内升级、变体推断与名册默认兵种并列，未按存档选择唯一结果。",
+        "untyped_alternate_values": 21
+      }
+    }
+  }
+}

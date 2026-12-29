@@ -1,0 +1,1133 @@
+﻿n,key,branch,line,kind,module,state,confirmed,candidates,references,params,newlines,reason,text,en,official,origin,origin_line
+213,id_plan_the_narrow_front_c_west_p_base,,213,英中,campaign,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,狭窄战线,The Narrow Front,狭窄前线,base/localization/eng/campaign.yml,55
+214,id_plan_balkans_c_west_p_base,,214,英中,campaign,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,巴尔干半岛,The Balkans,巴尔干半岛,base/localization/eng/campaign.yml,56
+215,id_plan_vienna_c_west_p_base,,215,英中,campaign,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,越过阿尔卑斯山,Beyond the Alps,越过阿尔卑斯山,base/localization/eng/campaign.yml,57
+350,id_milestone_out_on_a_limb,,350,英中,campaign,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,隆冬孤军深入,"Out on a Limb, in Winter",寒冬里的孤立无援,base/localization/eng/campaign.yml,221
+460,id_campaign_name_c_desert_p_base,,460,英中,campaign_desert,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,沙漠之鼠,Desert Rats,沙漠之鼠,base/localization/eng/campaign_desert.yml,2
+588,id_the_soviets_are_defeated,,588,英中,cinematic,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,苏军战败,The Soviets are defeated,苏军战败,base/localization/eng/cinematic.yml,9
+590,id_november_19th_1942,,590,英中,cinematic,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,1942年11月19日,"November 19th, 1942",1942年11月19日,base/localization/eng/cinematic.yml,11
+591,id_soviets_launch_operation_uranus,,591,英中,cinematic,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,苏军发动“天王星”行动,Soviets launch Operation Uranus,苏联发动天王星行动,base/localization/eng/cinematic.yml,12
+592,id_german_6th_army_is_surrounded,,592,英中,cinematic,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,德军第6集团军被围,German 6th Army is surrounded,德国第六集团军被包围,base/localization/eng/cinematic.yml,13
+626,id_51_divisions_1920_tanks_910_aircraft,,626,英中,cinematic,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,51个师，1920辆坦克，910架飞机,"51 divisions, 1.920 tanks, 910 aircraft",51个师，1920辆坦克，910架飞机,base/localization/eng/cinematic.yml,49
+2793,id_ger_holz_full,,2793,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,约翰内斯·赫尔茨,Johannes Hölz,约翰内斯·赫尔茨,base/localization/eng/entities.yml,37
+2811,id_vf_yague_full,,2811,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,胡安·亚圭·布兰科,Juan Yagüe y Blanco,胡安·亚圭·布兰科,base/localization/eng/entities.yml,57
+2813,id_sws_a_von_borel_full,,2813,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,朱尔斯·博雷尔,Jules Borel,朱尔斯·博雷尔,base/localization/eng/entities.yml,60
+2815,id_sws_a_von_constam_full,,2815,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,赫伯特·康斯坦姆,Herbert Constam,赫伯特·康斯坦姆,base/localization/eng/entities.yml,62
+2819,id_us_ridgway_full,,2819,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,马修·邦克·李奇微,Matthew Bunker Ridgway,马修·邦克·李奇微,base/localization/eng/entities.yml,68
+2821,id_us_middleton_full,,2821,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,特洛伊·休斯顿·米德尔顿,Troy Houston Middleton,特洛伊·休斯顿·米德尔顿,base/localization/eng/entities.yml,70
+2823,id_us_millikin_full,,2823,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,约翰·米利金,John Millikin,约翰·米利金,base/localization/eng/entities.yml,72
+2825,id_us_eddy_full,,2825,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,曼顿·斯普拉格·埃迪,Manton Sprague Eddy,曼顿·斯普拉格·埃迪,base/localization/eng/entities.yml,74
+2827,id_us_collins_full,,2827,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,约瑟夫·劳顿·柯林斯,Joseph Lawton Collins,约瑟夫·劳顿·柯林斯,base/localization/eng/entities.yml,76
+2832,id_ff_larminat_full,,2832,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,埃德加·德·拉米纳,Edgard de Larminat,埃德加·德·拉米纳,base/localization/eng/entities.yml,83
+2842,id_ger_niehoff_full,,2842,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,赫尔曼·尼霍夫,Hermann Niehoff,赫尔曼·尼霍夫,base/localization/eng/entities.yml,96
+2844,id_ger_lohr_full,,2844,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,亚历山大·勒尔,Alexander Löhr,亚历山大·勒尔,base/localization/eng/entities.yml,98
+2846,id_ger_wildenbruch_full,,2846,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,卡尔·普费弗尔-维尔登布鲁赫,Karl Pfeffer-Wildenbruch,卡尔·普费弗尔-维尔登布鲁赫,base/localization/eng/entities.yml,100
+2848,id_ger_berger_full,,2848,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,戈特洛布·伯格尔,Gottlob Berger,戈特洛布·伯格尔,base/localization/eng/entities.yml,102
+2863,id_hun_beregfy_full,,2863,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,贝雷格菲·卡罗利,Károly Beregfy,贝雷格菲·卡罗利,base/localization/eng/entities.yml,118
+2865,id_hun_geza_full,,2865,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,洛格特什·盖扎,Lakatos Géza,洛格特什·盖扎,base/localization/eng/entities.yml,120
+2871,id_hun_laszlo_full,,2871,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,拉斯洛·德索,Dezső László,拉斯洛·德索,base/localization/eng/entities.yml,126
+2890,id_rom_racovita_full,,2890,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,约安·米哈伊尔·拉科维察,Ioan Mihail Racoviță,米哈伊尔·拉科维塔,base/localization/eng/entities.yml,146
+2916,id_rom_s_avramescu_full,,2916,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,格奥尔基·阿夫拉梅斯库,Gheorghe Avramescu,格奥尔基·阿夫拉梅斯库,base/localization/eng/entities.yml,175
+2918,id_rom_s_macici_full,,2918,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,尼古拉·马西奇,Nicolae Macici,尼古拉·马西奇,base/localization/eng/entities.yml,177
+2920,id_bul_s_arm_dlc9_full,,2920,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,保加利亚坦克,Bulgarian Tank,T-11,base/localization/eng/entities.yml,180
+2930,id_bul_s_stoychev_full,,2930,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,弗拉迪米尔·斯托伊切夫,Vladimir Stoychev,弗拉迪米尔·斯托伊切夫,base/localization/eng/entities.yml,190
+2932,id_bul_s_stanchev_full,,2932,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,基里尔·斯坦切夫,Kiril Stanchev,基里尔·斯坦切夫,base/localization/eng/entities.yml,192
+2934,id_bul_s_krstev_full,,2934,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,阿森·克尔斯特夫,Asen Krstev,阿森·克尔斯特夫,base/localization/eng/entities.yml,194
+2954,id_cz_s_golian_full,,2954,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,杨·戈利安,Ján Golian,杨·戈利安,base/localization/eng/entities.yml,215
+2956,id_cz_s_viest_full,,2956,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,鲁道夫·维斯特,Rudolf Viest,鲁道夫·维斯特,base/localization/eng/entities.yml,217
+3002,id_ger_von_kuchler_full,,3002,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,格奥尔格·冯·屈希勒,Georg von Küchler,格奥尔格·冯·屈希勒尔,base/localization/eng/entities.yml,269
+3004,id_ger_hansen_full,,3004,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,克里斯蒂安·汉森,Christian Hansen,克里斯蒂安·汉森,base/localization/eng/entities.yml,271
+3006,id_ger_wohler_full,,3006,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,奥托·韦勒,Otto Wöhler,奥托·韦勒,base/localization/eng/entities.yml,273
+3008,id_ger_hollidt_full,,3008,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,卡尔·阿道夫·霍利特,Karl-Adolf Hollidt,卡尔·阿道夫·霍利特,base/localization/eng/entities.yml,275
+3012,id_ger_closner_full,,3012,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,埃里希·海因里希·克洛斯纳,Erich-Heinrich Clößner,埃里希·海因里希·克洛斯纳,base/localization/eng/entities.yml,279
+3014,id_ger_jaenecke_full,,3014,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,埃尔温·耶内克,Erwin Jaenecke,埃尔温·耶内克,base/localization/eng/entities.yml,281
+3016,id_ger_heinrici_full,,3016,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,戈特哈德·海因里希,Gotthard Heinrici,戈特哈德·海因里希,base/localization/eng/entities.yml,283
+3018,id_ger_stemmermann_full,,3018,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,威廉·施特默尔曼,Wilhelm Stemmermann,威廉·施特默尔曼,base/localization/eng/entities.yml,285
+3020,id_ger_hell_full,,3020,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,恩斯特·埃贝哈德·赫尔,Ernst-Eberhard Hell,恩斯特·埃贝哈德·赫尔,base/localization/eng/entities.yml,287
+3024,id_ger_breith_full,,3024,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,赫尔曼·布莱特,Hermann Breith,赫尔曼·布莱特,base/localization/eng/entities.yml,291
+3026,id_ger_von_vormann_full,,3026,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,尼古劳斯·冯·沃尔曼,Nikolaus von Vormann,尼可劳斯·冯·沃尔曼,base/localization/eng/entities.yml,293
+3028,id_ger_mueller_full,,3028,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,弗里德里希·威廉·穆勒,Friedrich-Wilhelm Müller,弗里德里希·威廉·穆勒,base/localization/eng/entities.yml,295
+3030,id_ger_de_angelis_full,,3030,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,马克西米利安·德·安吉利斯,Maximilian de Angelis,马克西米利安·德·安吉利斯,base/localization/eng/entities.yml,297
+3032,id_ger_hasse_full,,3032,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,威廉·哈斯,Wilhelm Hasse,威廉·哈斯,base/localization/eng/entities.yml,299
+3034,id_ger_kreysing_full,,3034,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,汉斯·克雷辛,Hans Kreysing,汉斯·克雷辛,base/localization/eng/entities.yml,301
+3055,id_sov_ass_dlc8_brief,,3055,英中,entities,候选,0,2,1,,0,编辑器添加单位的类型菜单。原始类型代码 + 空格 + (短名)，按所选国籍筛选后最多 35 项，实际可达性未验。,苏军集中突击,Soviet Assault Concentration,苏军集中突击,base/localization/eng/entities.yml,325
+3061,id_sov_govorov_full,,3061,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,列昂尼德·亚历山德罗维奇·戈沃罗夫,Leonid Aleksandrovich Govorov,列昂尼德·亚历山德罗维奇·戈沃罗夫,base/localization/eng/entities.yml,331
+3071,id_sov_polenov_full,,3071,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,维塔利·谢尔盖耶维奇·波列诺夫,Vitalii Sergeevich Polenov,维塔利·谢尔盖耶维奇·波列诺夫,base/localization/eng/entities.yml,341
+3073,id_sov_koroteyev_full,,3073,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,康斯坦丁·阿波罗诺维奇·科罗捷耶夫,Konstantin Apollonovich Koroteyev,康斯坦丁·阿波罗诺维奇·科罗捷耶夫,base/localization/eng/entities.yml,343
+3075,id_sov_kholostyakov_full,,3075,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,格奥尔基·霍洛斯季亚科夫,Georgy Kholostyakov,格奥尔基·霍洛斯季亚科夫,base/localization/eng/entities.yml,345
+3077,id_sov_gordeyev_full,,3077,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,亚历山大·戈尔杰耶夫,Alexander Gordeyev,亚历山大·戈尔杰耶夫,base/localization/eng/entities.yml,347
+3079,id_sov_leselidze_full,,3079,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,康斯坦丁·尼古拉耶维奇·莱塞利泽,Konstantin Nikolaevich Leselidze,康斯坦丁·尼古拉耶维奇·莱塞利泽,base/localization/eng/entities.yml,349
+3097,id_ger_weber_full,,3097,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,弗里德里希·韦伯,Friedrich Weber,弗里德里希·韦伯,base/localization/eng/entities.yml,370
+3099,id_ger_conrath_full,,3099,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,保罗·康拉特,Paul Conrath,保罗·康拉特,base/localization/eng/entities.yml,372
+3105,id_ita_de_vecchi_full,,3105,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,切萨雷·马里亚·德韦基,Cesare Maria De Vecchi,切萨雷·马里亚·德韦基,base/localization/eng/entities.yml,379
+3113,id_ita_sogni_full,,3113,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,维托里奥·索尼奥,Vittorio Sogno,维托里奥·索尼奥,base/localization/eng/entities.yml,387
+3115,id_ita_rossi_full,,3115,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,卡罗·罗西,Carlo Rossi,卡罗·罗西,base/localization/eng/entities.yml,389
+3117,id_ita_campioni_full,,3117,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,伊尼戈·坎皮翁尼,Inigo Campioni,伊尼戈·坎皮翁尼,base/localization/eng/entities.yml,391
+3119,id_vf_germain_full,,3119,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,盖坦·热尔曼,Gaëtan Germain,盖坦·热尔曼,base/localization/eng/entities.yml,394
+3123,id_uk_ramsden_full,,3123,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,威廉·哈夫洛克·查普林·拉姆斯登,William Havelock Chaplin Ramsden,威廉·哈夫洛克·卓别林·拉姆斯登,base/localization/eng/entities.yml,400
+3125,id_uk_ritchie_full,,3125,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,尼尔·里奇,Neil Ritchie,尼尔·里奇,base/localization/eng/entities.yml,402
+3127,id_uk_gott_full,,3127,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,“惩罚者”威廉·戈特,"William ""Strafer"" Gott",“惩罚者”威廉·戈特,base/localization/eng/entities.yml,404
+3129,id_uk_holmes_full,,3129,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,威廉·霍尔姆斯爵士,Sir William Holmes,威廉·霍尔姆斯爵士,base/localization/eng/entities.yml,406
+3132,id_uk_hucthison_full,,3132,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,巴尔弗·O. 哈奇森爵士,Sir Balfour O. Hutchison,巴尔弗·奥利芬特·哈奇森爵士,base/localization/eng/entities.yml,409
+3136,id_sa_pienaar_full,,3136,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,丹·皮纳尔,Dan Pienaar,丹·皮纳尔,base/localization/eng/entities.yml,414
+3138,id_ff_koeltz_full,,3138,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,路易·马里·科尔茨,Louis Marie Koeltz,路易·马里·科尔茨,base/localization/eng/entities.yml,417
+3140,id_ind_mayne_full,,3140,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,阿什顿·莫斯利·梅恩爵士,Sir Ashton Mosley Mayne,阿什顿·莫斯利·梅恩爵士,base/localization/eng/entities.yml,420
+3142,id_aus_lavarack_full,,3142,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,约翰·达德利·拉瓦莱克爵士,Sir John Dudley Lavarack,约翰·达德利·拉瓦莱克爵士,base/localization/eng/entities.yml,423
+3144,id_us_dawley_full,,3144,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,欧内斯特·J. 道利,Ernest J. Dawley,欧内斯特·约瑟夫·道利,base/localization/eng/entities.yml,426
+3151,id_uk_allfrey_full,,3151,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,查尔斯·瓦尔特·阿尔弗雷,Charles Walter Allfrey,查尔斯·瓦尔特·阿尔弗雷,base/localization/eng/entities.yml,436
+3159,id_uk_neame_full,,3159,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,菲利普·宁姆,Philip Neame,菲利普·宁姆,base/localization/eng/entities.yml,444
+3167,id_uk_savory_full,,3167,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,雷吉纳德·萨沃里,Reginald Savory,雷吉纳德·萨沃里,base/localization/eng/entities.yml,452
+3185,id_uk_scobie_full,,3185,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,罗纳德·麦肯齐·斯科比爵士,Sir Ronald MacKenzie Scobie,罗纳德·麦肯齐·斯科比爵士,base/localization/eng/entities.yml,470
+3188,id_gr_pitsikas_full,,3188,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,约阿尼斯·皮茨卡斯,Ioannis Pitsikas,约阿尼斯·皮茨卡斯,base/localization/eng/entities.yml,475
+3190,id_gr_demestichas_full,,3190,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,帕纳焦蒂斯·德梅斯蒂卡斯,Panagiotis Demestichas,帕纳焦蒂斯·德梅斯蒂卡斯,base/localization/eng/entities.yml,477
+3192,id_gr_papadopoulos_full,,3192,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,迪米特里奥斯·帕帕多普洛斯,Dimitrios Papadopoulos,迪米特里奥斯·帕帕多普洛斯,base/localization/eng/entities.yml,479
+3199,id_aus_morshead_full,,3199,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,莱斯利·詹姆斯·莫斯海德爵士,Sir Leslie James Morshead,莱斯利·詹姆斯·莫斯海德爵士,base/localization/eng/entities.yml,488
+3201,id_aus_blamey_full,,3201,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,托马斯·阿尔伯特·布拉梅爵士,Sir Thomas Albert Blamey,托马斯·阿尔伯特·布拉梅爵士,base/localization/eng/entities.yml,490
+3209,id_us_fredendall_full,,3209,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,劳埃德·罗尔斯顿·弗雷登道尔,Lloyd Ralston Fredendall,劳埃德·罗尔斯顿·弗雷登道尔,base/localization/eng/entities.yml,500
+3211,id_ita_orlando_full,,3211,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,塔迪奥·奥兰多,Taddeo Orlando,塔迪奥·奥兰多,base/localization/eng/entities.yml,504
+3217,id_ita_de_simone_full,,3217,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,卡洛·德·西蒙,Carlo De Simone,卡洛·德·西蒙,base/localization/eng/entities.yml,510
+3219,id_ita_de_piacentini_full,,3219,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,彼得罗·皮亚森蒂尼,Pietro Piacentini,彼得罗·皮亚森蒂尼,base/localization/eng/entities.yml,512
+3221,id_ita_berardi_full,,3221,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,保罗·贝拉尔迪,Paolo Berardi,保罗·贝拉尔迪,base/localization/eng/entities.yml,514
+3223,id_ita_aosta_full,,3223,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,奥斯塔公爵阿梅迪奥,Amadeo Duca d'Aosta,奥斯塔公爵阿梅迪奥,base/localization/eng/entities.yml,516
+3225,id_ita_tellera_full,,3225,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,朱塞佩·特莱拉,Giuseppe Tellera,朱塞佩·泰勒,base/localization/eng/entities.yml,518
+3227,id_ita_berti_full,,3227,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,马里奥·贝尔蒂,Mario Berti,马里奥·贝尔蒂,base/localization/eng/entities.yml,520
+3233,id_ita_vercellino_full,,3233,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,马里奥·韦尔切利诺,Mario Vercellino,马里奥·韦尔切利诺,base/localization/eng/entities.yml,526
+3235,id_ita_geloso_full,,3235,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,卡洛·格洛索,Carlo Geloso,卡洛·格洛索,base/localization/eng/entities.yml,528
+3237,id_ita_nasi_full,,3237,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,古列尔莫·纳西,Guglielmo Nasi,古列尔莫·纳西,base/localization/eng/entities.yml,530
+3239,id_ita_gazzera_full,,3239,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,彼得罗·加泽拉,Pietro Gazzera,彼得罗·加泽拉,base/localization/eng/entities.yml,532
+3255,id_ita_spatocco_full,,3255,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,卡洛·斯帕托科,Carlo Spatocco,卡洛·斯帕托科,base/localization/eng/entities.yml,548
+3259,id_ita_nebbia_full,,3259,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,爱德华多·内比亚,Edoardo Nebbia,爱德华多·内比亚,base/localization/eng/entities.yml,552
+3265,id_ita_bitossi_full,,3265,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,杰瓦西奥·比托西,Gervasio Bitossi,杰瓦西奥·比托西,base/localization/eng/entities.yml,558
+3267,id_ita_magli_full,,3267,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,乔瓦尼·马格利,Giovanni Magli,乔瓦尼·马格利,base/localization/eng/entities.yml,560
+3269,id_ita_basso_full,,3269,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,安东尼奥·巴索,Antonio Basso,安东尼奥·巴索,base/localization/eng/entities.yml,562
+3273,id_ger_von_bohme_full,,3273,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,弗朗茨·伯赫梅,Franz Böhme,弗朗茨·伯赫梅,base/localization/eng/entities.yml,567
+3275,id_ger_von_stumme_full,,3275,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,格奥尔格·施图姆,Georg Stumme,格奥尔格·施图姆,base/localization/eng/entities.yml,569
+3279,id_ger_fehn_full,,3279,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,古斯塔夫·费恩,Gustav Fehn,古斯塔夫·费恩,base/localization/eng/entities.yml,573
+3285,id_ger_lungershausen_full,,3285,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,卡尔-汉斯·朗格绍森,Carl-Hans Lungershausen,卡儿-汉斯·朗格绍森,base/localization/eng/entities.yml,579
+3287,id_ger_von_senger_full,,3287,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,弗里德林·冯·辛格尔·艾特林,Fridolin von Senger und Etterlin,弗里德林·冯·辛格尔·艾特林,base/localization/eng/entities.yml,581
+3290,id_vf_dentz_full,,3290,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,亨利·费尔南德·丹兹,Henri Fernand Dentz,亨利·费尔南德·丹兹,base/localization/eng/entities.yml,585
+3294,id_vf_koeltz_full,,3294,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,路易·马里·科尔茨,Louis Marie Koeltz,路易·马里·科尔茨,base/localization/eng/entities.yml,589
+3296,id_sov_purkayev_full,,3296,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,马克西姆·阿列克谢耶维奇·普尔卡耶夫,Maksim Alexeyevich Purkayev,马克西姆·阿列克谢耶维奇·普尔卡耶夫,base/localization/eng/entities.yml,593
+3298,id_sov_maslennikov_full,,3298,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,伊万·伊万诺维奇·马斯连尼科夫,Ivan Ivanovich Maslennikov,伊万·伊万诺维奇·马斯连尼科夫,base/localization/eng/entities.yml,595
+3300,id_sov_kurasov_full,,3300,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,弗拉基米尔·瓦西里耶维奇·库拉索夫,Vladimir Vasilyevich Kurasov,弗拉基米尔·瓦西里耶维奇·库拉索夫,base/localization/eng/entities.yml,597
+3313,id_sov_kozlov_full,,3313,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,德米特里·季莫费耶维奇·科兹洛夫,Dmitry Timofeyevich Kozlov,德米特里·季莫费耶维奇·科兹洛夫,base/localization/eng/entities.yml,614
+3323,id_sov_budyonny_full,,3323,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,谢苗·米哈伊洛维奇·布琼尼,Semyon Mikhailovich Budyonny,谢苗·米哈伊洛维奇·布琼尼,base/localization/eng/entities.yml,624
+3325,id_sov_chuikov_full,,3325,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,瓦西里·伊万诺维奇·崔可夫,Vasily Ivanovich Chuikov,瓦西里·伊万诺维奇·崔可夫,base/localization/eng/entities.yml,626
+3331,id_sov_gordov_full,,3331,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,瓦西里·尼古拉耶维奇·戈尔多夫,Vasily Nikolaevich Gordov,瓦西里·尼古拉耶维奇·戈尔多夫,base/localization/eng/entities.yml,632
+3333,id_sov_lizyukov_full,,3333,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,亚历山大·伊里奇·利祖科夫,Alexander Ilyich Lizyukov,亚历山大·伊里奇·利祖科夫,base/localization/eng/entities.yml,634
+3335,id_sov_reyter_full,,3335,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,马克斯·安德烈耶维奇·雷特,Max Andreyevich Reyter,马克斯·安德烈耶维奇·雷特,base/localization/eng/entities.yml,636
+3339,id_sov_romanenko_full,,3339,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,普罗科菲·洛格维诺维奇·罗曼年科,Prokofy Logvinovich Romanenko,普罗科菲·罗曼年科,base/localization/eng/entities.yml,640
+3341,id_sov_kryuchenkin_full,,3341,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,瓦西里·德米特里耶维奇·克留琴金,Vasily Dmitryevich Kryuchenkin,瓦西里·克留琴金,base/localization/eng/entities.yml,642
+3343,id_sov_moskalenko_full,,3343,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,基里尔·谢苗诺维奇·莫斯卡连科,Kirill Semyonovich Moskalenko,基里尔·莫斯卡连科,base/localization/eng/entities.yml,644
+3359,id_ger_von_weichs_full,,3359,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,马克西米利安·冯·魏克斯,Maximilian von Weichs,马克西米兰·冯·魏克斯,base/localization/eng/entities.yml,661
+3365,id_ger_von_salmuth_full,,3365,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,汉斯·冯·萨尔穆斯,Hans von Salmuth,汉斯·冯·萨尔穆斯,base/localization/eng/entities.yml,667
+3367,id_ger_weiss_full,,3367,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,瓦尔特·魏斯,Walter Weiß,瓦尔特·魏斯,base/localization/eng/entities.yml,669
+3369,id_ger_kempf_full,,3369,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,维尔纳·肯普夫,Werner Kempf,维尔纳·坎普夫,base/localization/eng/entities.yml,671
+3373,id_rom_constantinescu_full,,3373,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,康斯坦丁·康斯坦丁内斯库·克拉普斯,Constantin Constantinescu-Claps,康斯坦丁·康斯坦丁内斯库·克拉普斯,base/localization/eng/entities.yml,676
+3393,id_sov_remezov_full,,3393,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,费多尔·尼基季奇·列梅佐夫,Fyodor Nikitich Remezov,费多尔·尼基季奇·列梅佐夫,base/localization/eng/entities.yml,700
+3395,id_sov_lvov_full,,3395,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,弗拉基米尔·尼古拉耶维奇·利沃夫,Vladimir Nikolaevich Lvov,弗拉基米尔·尼古拉耶维奇·利沃夫,base/localization/eng/entities.yml,702
+3397,id_sov_pervushin_full,,3397,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,阿列克谢·尼古拉耶维奇·佩尔武申,Alexey Nikolaevich Pervushin,阿列克谢·尼古拉耶维奇·佩尔武申,base/localization/eng/entities.yml,704
+3403,id_ger_von_kluge_full,,3403,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,君特·冯·克鲁格,Günther von Kluge,君特·冯·克鲁格,base/localization/eng/entities.yml,711
+3405,id_ger_schmidt_full,,3405,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,鲁道夫·施密特,Rudolf Schmidt,鲁道夫·施密特,base/localization/eng/entities.yml,713
+3406,id_ita_towed_arty_41_brief,,3406,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,意105/32式加农炮,Cannone da 105/32,意105/32式加农炮,base/localization/eng/entities.yml,716
+3407,id_ita_towed_arty_41_full,,3407,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,意大利105/32式野战加农炮,Cannone da 105/32,意大利105/32式野战加农炮,base/localization/eng/entities.yml,717
+3421,id_rom_antonescu_full,,3421,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,扬·安东内斯库,Ion Antonescu,扬·安东内斯库,base/localization/eng/entities.yml,732
+3425,id_hun_miklos_full,,3425,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,米克洛什·贝拉,Béla Miklós,米克洛什·贝洛,base/localization/eng/entities.yml,737
+3437,id_fin_mannerheim_full,,3437,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,卡尔·古斯塔夫·埃米尔·曼纳海姆,Carl Gustaf Emil Mannerheim,卡尔·古斯塔夫·埃米尔·曼纳海姆,base/localization/eng/entities.yml,750
+3441,id_fin_laatikainen_full,,3441,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,塔韦蒂·拉蒂凯宁,Taavetti Laatikainen,戴维·拉提凯勒,base/localization/eng/entities.yml,754
+3443,id_fin_heinrichs_full,,3443,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,埃克塞尔·埃里克·海因里希,Axel Erik Heinrichs,埃克塞尔·埃里克·海因里希,base/localization/eng/entities.yml,756
+3445,id_fin_raappana_full,,3445,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,厄尔基·约翰内斯·拉帕纳,Erkki Johannes Raappana,厄尔基·约翰内斯·拉帕纳,base/localization/eng/entities.yml,758
+3461,id_sov_kuznetsov_full,,3461,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,费奥多尔·库兹涅佐夫,Fyodor Kuznetsov,费奥多尔·库兹涅佐夫,base/localization/eng/entities.yml,775
+3463,id_sov_pavlov_full,,3463,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,德米特里·格里戈里耶维奇·巴甫洛夫,Dmitry Grigoryevich Pavlov,德米特里·格里戈里耶維奇·巴甫洛夫,base/localization/eng/entities.yml,777
+3465,id_sov_kirponos_full,,3465,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,米哈伊尔·彼得罗维奇·基尔波诺斯,Mikhail Petrovich Kirponos,米哈伊尔·彼得罗维奇·基尔波诺斯,base/localization/eng/entities.yml,779
+3467,id_sov_tyulenev_full,,3467,英中,entities,候选,0,1,2,,0,有将领全名，未确认可进入战役升级页,伊万·秋列涅夫,Ivan Tyulenev,伊万·秋列涅夫,base/localization/eng/entities.yml,781
+3469,id_sov_ryabyshev_full,,3469,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,德米特里·伊万诺维奇·里亚贝舍夫,Dmitry Ivanovich Ryabyshev,德米特里·伊万诺维奇·里亚贝舍夫,base/localization/eng/entities.yml,783
+3477,id_sov_sobennikov_full,,3477,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,彼得·彼得罗维奇·索本尼科夫,Pyotr Petrovich Sobennikov,彼得·彼得罗维奇·索本尼科夫,base/localization/eng/entities.yml,791
+3483,id_sov_frolov_full,,3483,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,瓦勒良·亚历山德罗维奇·弗罗洛夫,Valerian Aleksandrovich Frolov,瓦勒良·亚历山德罗维奇·弗罗洛夫,base/localization/eng/entities.yml,797
+3487,id_sov_voroshilov_full,,3487,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,克利缅特·叶夫列莫维奇·伏罗希洛夫,Kliment Yefremovich Voroshilov,克利缅特·叶夫列莫维奇·伏罗希洛夫,base/localization/eng/entities.yml,801
+3489,id_sov_fedyuninsky_full,,3489,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,伊万·伊万诺维奇·费久宁斯基,Ivan Ivanovich Fedyuninsky,伊万·伊万诺维奇·费久宁斯基,base/localization/eng/entities.yml,803
+3491,id_sov_petrov_full,,3491,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,伊万·彼得罗夫,Ivan Petrov,伊万·彼得罗夫,base/localization/eng/entities.yml,805
+3493,id_sov_sofronov_full,,3493,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,格奥尔基·索弗罗诺夫,Georgy Sofronov,格奥尔基·索弗罗诺夫,base/localization/eng/entities.yml,807
+3495,id_sov_yefremov_full,,3495,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,米哈伊尔·叶夫列莫夫,Mikhail Yefremov,米哈伊尔·叶夫列莫夫,base/localization/eng/entities.yml,809
+3509,id_ger_von_schobert_full,,3509,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,欧根·里特·冯·肖伯特,Eugen Ritter von Schobert,欧根·里特·冯·肖伯特,base/localization/eng/entities.yml,824
+3513,id_hun_novak_full,,3513,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,戈龙迪-诺瓦克·埃莱梅尔,Elemér Gorondy-Novák,戈龙迪-诺瓦克·埃莱梅尔,base/localization/eng/entities.yml,829
+3515,id_gr_tsolakoglou_full,,3515,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,乔治·特索拉格格鲁,Georgios Tsolakoglou,乔治·特索拉格格鲁,base/localization/eng/entities.yml,831
+3517,id_gr_bakopoulos_full,,3517,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,康斯坦丁诺斯·巴科普洛斯,Konstantinos Bakopoulos,康斯坦丁诺斯·巴科普洛斯,base/localization/eng/entities.yml,833
+3518,id_ita_cavallero_full,,3518,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,乌戈·卡瓦列罗,Ugo Cavallero,乌戈·卡瓦列罗,base/localization/eng/entities.yml,834
+3521,id_ita_ambrosio_full,,3521,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,维托里奥·安布罗西奥,Vittorio Ambrosio,维托里奥·安布罗西奥,base/localization/eng/entities.yml,837
+3535,id_sws_guisan_full,,3535,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,亨利·吉桑,Henri Guisan,亨利·吉桑,base/localization/eng/entities.yml,851
+3537,id_nor_laake_full,,3537,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,克里斯蒂安·莱克,Kristian Laake,克里斯蒂安·莱克,base/localization/eng/entities.yml,853
+3539,id_nor_ruge_full,,3539,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,奥托·鲁格,Otto Ruge,奥托·鲁格,base/localization/eng/entities.yml,855
+3541,id_yug_simovic_full,,3541,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,杜尚·西莫维奇,Dušan Simović,杜尚·西莫维奇,base/localization/eng/entities.yml,857
+3543,id_yug_nedic_full,,3543,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,米兰·内迪奇,Milan Nedić,米兰·尼迪克,base/localization/eng/entities.yml,859
+3545,id_yug_nedic2_full,,3545,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,米卢廷·Đ. 内迪奇,Milutin Đ. Nedić,米卢汀·尼迪克,base/localization/eng/entities.yml,861
+3547,id_yug_petrovic_full,,3547,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,米洛拉德·彼得罗维奇,Milorad Petrović,米洛拉德·彼得罗维奇,base/localization/eng/entities.yml,863
+3549,id_yug_s_dapcevic_full,,3549,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,佩科·达普切维奇,Peko Dapčević,佩科·达普切维奇,base/localization/eng/entities.yml,865
+3551,id_fr_papagos_full,,3551,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,亚历山德罗斯·帕帕哥斯,Alexandros Papagos,亚历山德罗斯·帕帕哥斯,base/localization/eng/entities.yml,867
+3553,id_uk_wilson_full,,3553,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,亨利·梅特兰·威尔逊,Henry Maitland Wilson,亨利·梅特兰·威尔逊,base/localization/eng/entities.yml,869
+3555,id_ger_reinhardt_full,,3555,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,格奥尔格·汉斯·莱因哈特,Georg-Hans Reinhardt,格奥尔格·汉斯·莱因哈特,base/localization/eng/entities.yml,871
+3557,id_ger_stumme_full,,3557,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,格奥尔格·施图姆,Georg Stumme,格奥尔格·施图姆,base/localization/eng/entities.yml,873
+3575,id_uk_gort_full,,3575,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,第六代戈特子爵约翰·维里克,"John Vereker, 6th Viscount Gort",第六代戈特子爵约翰·维里克,base/localization/eng/entities.yml,891
+3577,id_fr_blanchard_full,,3577,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,乔治·莫里斯·让·布朗夏尔,Georges Maurice Jean Blanchard,乔治·莫里斯·让·布朗夏尔,base/localization/eng/entities.yml,893
+3579,id_fr_billotte_full,,3579,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,加斯顿·亨利·比约特,Gaston-Henri Billotte,加斯顿·亨利·比约特,base/localization/eng/entities.yml,895
+3581,id_fr_besson_full,,3581,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,安托万·马里·伯努瓦·贝松,Antoine-Marie-Benoit Besson,安托瓦内·玛丽·贝诺瓦·贝松,base/localization/eng/entities.yml,897
+3583,id_fr_huntziger_full,,3583,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,夏尔·安齐热,Charles Huntziger,夏尔·安齐热,base/localization/eng/entities.yml,899
+3585,id_fr_pretelat_full,,3585,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,安德烈·加斯顿·普雷特拉,Andre-Gaston Pretelat,安德烈·加斯顿·普雷特拉,base/localization/eng/entities.yml,901
+3587,id_nl_winkelman_full,,3587,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,亨利·杰勒德·温克尔曼,Henri Gerard Winkelman,亨利·杰勒德·温克尔曼,base/localization/eng/entities.yml,903
+3593,id_bel_leopold_full,,3593,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,利奥波德·菲利普·夏尔·阿尔贝·迈因拉德·于贝尔·马里·米歇尔,Léopold Philippe Charles Albert Meinrad Hubert Marie Michel,利奥波德·菲利普·查尔斯·艾伯特·米拉德·哈伯特斯·玛丽·米格尔,base/localization/eng/entities.yml,909
+3606,id_card_fw_190a_brief,,3606,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,Fw 190A,Fw 190A,Fw 190A,base/localization/eng/entities.yml,922
+3607,id_card_fw_190a_desc,,3607,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,Fw 190A aaa,Fw 190A aaa,Fw 190A aaa,base/localization/eng/entities.yml,923
+3608,id_card_naval_us_brief,,3608,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,海军特遣部队,Naval Task Force,海军特遣部队,base/localization/eng/entities.yml,924
+3609,id_card_naval_us_desc,,3609,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,海军特遣部队,Naval Task Force,海军特遣部队,base/localization/eng/entities.yml,925
+3612,id_faction_adj_allies,,3612,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,同盟国,Allied,同盟国,base/localization/eng/entities.yml,928
+3613,id_faction_adj_axis,,3613,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,轴心国,Axis,轴心国,base/localization/eng/entities.yml,929
+3614,id_faction_adj_neutral,,3614,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,中立国,Neutral,中立国,base/localization/eng/entities.yml,930
+3615,id_faction_adj_soviet,,3615,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,苏联,Soviet,苏联,base/localization/eng/entities.yml,931
+3616,id_faction_allies,,3616,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,同盟国,Allies,同盟国,base/localization/eng/entities.yml,932
+3617,id_faction_axis,,3617,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,轴心国,Axis,轴心国,base/localization/eng/entities.yml,933
+3618,id_faction_neutral,,3618,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,中立国,Neutral,中立国,base/localization/eng/entities.yml,934
+3619,id_faction_soviet,,3619,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,苏联,Soviet,苏联,base/localization/eng/entities.yml,935
+3624,id_ff_doyen_full,,3624,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,保罗·安德烈·杜安,Paul-André Doyen,保罗·安德烈·杜安,base/localization/eng/entities.yml,940
+3633,id_ff_towed_arty_42_brief,,3633,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,105毫米M2A1,105mm M2A1,105毫米M2A1,base/localization/eng/entities.yml,949
+3634,id_ff_towed_arty_42_full,,3634,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,105毫米M2A1榴弹炮,105mm M2A1 howitzer,105毫米M2A1榴弹炮,base/localization/eng/entities.yml,950
+3635,id_fin_inf_42_brief,,3635,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,芬兰步兵,Finnish Infantry,芬兰步兵,base/localization/eng/entities.yml,951
+3642,id_front_france_name_super_brief,,3642,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,北欧,N.Eur,北欧,base/localization/eng/entities.yml,958
+3646,id_front_italy_name_super_brief,,3646,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,地中海,Med.,地中海,base/localization/eng/entities.yml,962
+3650,id_front_tunisia_name_super_brief,,3650,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,地中海,Med.,地中海,base/localization/eng/entities.yml,966
+3654,id_front_eur_name_super_brief,,3654,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,北欧,N.Eur,北欧,base/localization/eng/entities.yml,970
+3658,id_front_scandi_name_super_brief,,3658,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,斯堪的纳维亚,Scand.,斯堪的纳维亚,base/localization/eng/entities.yml,974
+3662,id_front_balkans_name_super_brief,,3662,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,巴尔干半岛,Balkans,巴尔干半岛,base/localization/eng/entities.yml,978
+3666,id_front_north_name_super_brief,,3666,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,北部,North,北部,base/localization/eng/entities.yml,982
+3670,id_front_south_name_super_brief,,3670,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,南部,South,南部,base/localization/eng/entities.yml,986
+3677,id_front_ardennes_east_name_super_brief,,3677,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,东线,E.Fr.,东线,base/localization/eng/entities.yml,993
+3681,id_front_ardennes_eur_name_super_brief,,3681,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,西线,W.Fr.,西线,base/localization/eng/entities.yml,997
+3684,id_front_stalingrad_caucasus_name_super_brief,,3684,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,高加索,Caucs.,高加索,base/localization/eng/entities.yml,1000
+3689,id_front_egypt_name_super_brief,,3689,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,地中海,Med.,地中海,base/localization/eng/entities.yml,1005
+3693,id_front_east_africa_name_super_brief,,3693,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,东非,E.Af.,东非,base/localization/eng/entities.yml,1009
+3697,id_front_africa_name_super_brief,,3697,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,北非,N.Afr,北非,base/localization/eng/entities.yml,1013
+3720,id_ger_eberbach_full,,3720,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,海因里希·艾伯巴赫,Heinrich Eberbach,海因里希·艾伯巴赫,base/localization/eng/entities.yml,1036
+3722,id_ger_grasser_full,,3722,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,安东·格拉瑟,Anton Grasser,安东·格拉瑟,base/localization/eng/entities.yml,1038
+3726,id_ger_foertsch_full,,3726,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,赫尔曼·弗奇,Hermann Foertsch,赫尔曼·弗奇,base/localization/eng/entities.yml,1042
+3738,id_ger_herr_full,,3738,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,特劳戈特·海尔,Traugott Herr,特劳戈特·海尔,base/localization/eng/entities.yml,1054
+3740,id_ger_hube_full,,3740,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,汉斯-瓦伦丁·胡贝,Hans-Valentin Hube,汉斯-瓦伦丁·胡贝,base/localization/eng/entities.yml,1056
+3748,id_ger_kesselring_full,,3748,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,阿尔贝特·凯塞林,Albert Kesselring,阿尔贝特·凯塞林,base/localization/eng/entities.yml,1064
+3750,id_ger_kleffel_full,,3750,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,菲利普·克勒费尔,Philipp Kleffel,菲利普·克勒费尔,base/localization/eng/entities.yml,1066
+3752,id_ger_lemelsen_full,,3752,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,约阿希姆·利默尔森,Joachim Lemelsen,约阿希姆·利默尔森,base/localization/eng/entities.yml,1068
+3759,id_ger_rasp_full,,3759,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,希格弗里德·拉斯普,Siegfried Rasp,希格弗里德·拉斯普,base/localization/eng/entities.yml,1075
+3767,id_ger_schlemm_full,,3767,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,阿尔弗雷德·施勒姆,Alfred Schlemm,阿尔弗雷德·施勒姆,base/localization/eng/entities.yml,1083
+3769,id_ger_student_full,,3769,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,库尔特·施图登特,Kurt Student,库尔特·斯徒登特,base/localization/eng/entities.yml,1085
+3808,id_ger_von_arnim_full,,3808,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,汉斯-于尔根·冯·阿尼姆,Hans-Jürgen von Arnim,汉斯-于尔根·冯·阿尼姆,base/localization/eng/entities.yml,1124
+3810,id_ger_von_hanneken_full,,3810,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,赫尔曼·冯·汉内肯,Hermann von Hanneken,赫尔曼·冯·汉内肯,base/localization/eng/entities.yml,1126
+3812,id_ger_von_knobbelsdorf_full,,3812,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,奥托·冯·科诺贝斯道夫,Otto von Knobelsdorff,奥托·冯·科诺贝斯道夫,base/localization/eng/entities.yml,1128
+3818,id_ger_von_obstfelder_full,,3818,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,汉斯·冯·奥布斯特菲尔德,Hans von Obstfelder,汉斯·冯·奥布斯特菲尔德,base/localization/eng/entities.yml,1134
+3820,id_ger_von_schweppenburg_full,,3820,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,莱奥·盖尔·冯·施韦彭堡,Leo Geyr von Schweppenburg,莱奥·盖尔·冯·施韦彭堡,base/localization/eng/entities.yml,1136
+3824,id_ger_von_zangen_full,,3824,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,古斯塔夫-阿道夫·冯·灿根,Gustav-Adolf von Zangen,古斯塔夫·阿道夫·冯·查根,base/localization/eng/entities.yml,1140
+3826,id_ger_wenck_full,,3826,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,瓦尔特·温克,Walther Wenck,瓦尔特·温克,base/localization/eng/entities.yml,1142
+3828,id_ger_wiese_full,,3828,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,弗里德里希·维泽,Friedrich Wiese,弗雷德里希·维泽,base/localization/eng/entities.yml,1144
+3856,id_ita_guzzoni_full,,3856,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,阿尔弗雷多·古佐尼,Alfredo Guzzoni,阿尔弗雷德·古佐尼,base/localization/eng/entities.yml,1172
+3859,id_ita_messe_full,,3859,英中,entities,候选,0,1,2,,0,有将领全名，未确认可进入战役升级页,乔瓦尼·梅塞,Giovanni Messe,乔瓦尼·梅塞,base/localization/eng/entities.yml,1175
+3876,id_pol_biernacki_full,,3876,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,斯特凡·东布-别尔纳茨基,Stefan Dąb-Biernacki,斯特凡·杜布比尔纳基,base/localization/eng/entities.yml,1192
+3878,id_pol_bortnowski_full,,3878,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,弗拉迪斯拉夫·博特诺夫斯基,Władysław Bortnowski,弗拉迪斯拉夫·博特诺夫斯基,base/localization/eng/entities.yml,1194
+3880,id_pol_czuma_full,,3880,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,瓦勒瑞安·祖马,Walerian Czuma,瓦勒瑞安·祖马,base/localization/eng/entities.yml,1196
+3882,id_pol_fabrycy_full,,3882,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,卡齐米日·法布里齐,Kazimierz Fabrycy,卡齐米兹·法布里,base/localization/eng/entities.yml,1198
+3884,id_pol_kutrzeba_full,,3884,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,塔德乌斯·库特雷兹巴,Tadeusz Kutrzeba,塔德乌斯·库特雷兹巴,base/localization/eng/entities.yml,1200
+3886,id_pol_rommel_full,,3886,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,尤利乌什·鲁梅尔,Juliusz Rómmel,尤里乌什·卡罗尔·隆美尔,base/localization/eng/entities.yml,1202
+3888,id_pol_przedrzymirski_full,,3888,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,埃米尔·克鲁科维奇·普热杰米尔斯基,Emil Krukowicz-Przedrzymirski,埃米尔·克鲁科维奇·普热杰米尔斯基,base/localization/eng/entities.yml,1204
+3890,id_pol_szylling_full,,3890,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,安东尼·西勒宁,Antoni Szylling,安东尼·西勒宁,base/localization/eng/entities.yml,1206
+3897,id_rsi_graziani_full,,3897,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,鲁道夫·格拉齐亚尼,Rodolfo Graziani,鲁道夫·格拉齐亚尼,base/localization/eng/entities.yml,1213
+3908,id_sov_bagramyan_full,,3908,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,伊万·赫里斯托福罗维奇·巴格拉米扬,Ivan Khristoforovich Bagramyan,伊万·赫里斯托福罗维奇·巴格拉米扬,base/localization/eng/entities.yml,1224
+3916,id_sov_cos_41_brief,,3916,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,苏联哥萨克骑兵,Soviet Cossacks,苏联哥萨克骑兵,base/localization/eng/entities.yml,1232
+3951,id_sov_chernyakhovsky_full,,3951,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,伊万·丹尼洛维奇·切尔尼亚霍夫斯基,Ivan Danilovich Chernyakhovsky,伊万·丹尼洛维奇·切尔尼亚霍夫斯基,base/localization/eng/entities.yml,1267
+3953,id_sov_zakharov_full,,3953,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,格奥尔吉·费多罗维奇·扎哈罗夫,Georgiy Fedorovich Zakharov,格奥尔吉·费多罗维奇·扎哈罗夫,base/localization/eng/entities.yml,1269
+3965,id_sov_shlyomin_full,,3965,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,伊万·什略明,Ivan Shlyomin,伊万·什略明,base/localization/eng/entities.yml,1281
+3967,id_sov_trofimenko_full,,3967,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,谢尔盖·特罗菲缅科,Sergei Trofimenko,谢尔盖·特罗菲缅科,base/localization/eng/entities.yml,1283
+3975,id_swe_thornell_full,,3975,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,奥洛夫·格哈德·特尔内尔,Olof Gerhard Thörnell,奥洛夫·格哈德·特纳,base/localization/eng/entities.yml,1291
+3978,id_uk_anderson_full,,3978,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,肯尼斯·A·N·安德森,Kenneth A. N. Anderson,肯尼斯·A·N·安德森,base/localization/eng/entities.yml,1294
+3984,id_uk_wiart_full,,3984,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,卡顿·德·维阿特,Carton de Wiart,卡顿·德·维阿特,base/localization/eng/entities.yml,1300
+3992,id_uk_brooke_full,,3992,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,艾伦·布鲁克,Alan Brooke,艾伦·布鲁克,base/localization/eng/entities.yml,1308
+3994,id_uk_williams_full,,3994,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,盖·威廉姆斯,Guy Williams,盖·威廉姆斯,base/localization/eng/entities.yml,1310
+3996,id_uk_crerar_full,,3996,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,哈里·克里勒,Harry Crerar,哈里·克里勒,base/localization/eng/entities.yml,1312
+4002,id_uk_freyberg_full,,4002,英中,entities,候选,0,1,2,,0,有将领全名，未确认可进入战役升级页,伯纳德·C. 弗莱伯格,Bernard C. Freyberg,伯纳德·西里尔·弗莱伯格,base/localization/eng/entities.yml,1318
+4006,id_uk_heavy_43_opt_full,,4006,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,霍巴特滑稽坦克,Hobart's Funnies,霍巴特滑稽坦克,base/localization/eng/entities.yml,1322
+4015,id_uk_tilney_full,,4015,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,罗伯特·阿道夫·乔治·蒂尔尼,Robert Adolphus George Tilney,罗伯特·阿道夫·乔治·蒂尔尼,base/localization/eng/entities.yml,1331
+4045,id_us_gerow_full,,4045,英中,entities,候选,0,1,1,,0,有将领全名，未确认可进入战役升级页,伦纳德·T·杰罗,Leonard T. Gerow,伦纳德·T·杰罗,base/localization/eng/entities.yml,1361
+4116,id_ita_par_40_brief,,4116,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,意大利伞兵,Italian Paratroopers,意大利伞兵,base/localization/eng/entities.yml,1434
+4123,id_spa_cav_40_brief,,4123,英中,entities,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,西班牙骑兵,Spanish Cavalry,西班牙骑兵,base/localization/eng/entities.yml,1441
+4161,id_hq_name_brief_12_Armee,,4161,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,第12集团军,12 Armee,第12军,base/localization/eng/hqs.yml,4
+4181,id_hq_name_brief_1st_Guards_Tank_Army,,4181,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,近卫第1坦克集团军,1st Guards Tank Army,近卫坦克第1集团军,base/localization/eng/hqs.yml,24
+4190,id_hq_name_brief_2_dot__Baltic_Front,,4190,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,波罗的海沿岸第2方面军,2. Baltic Front,波罗的海沿岸第2方面军,base/localization/eng/hqs.yml,33
+4200,id_hq_name_brief_2nd_Guards_Tank_Army,,4200,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,近卫第2坦克集团军,2nd Guards Tank Army,近卫坦克第2集团军,base/localization/eng/hqs.yml,43
+4241,id_hq_name_brief_64_dot__Army,,4241,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,第64集团军,64. Army,第64军,base/localization/eng/hqs.yml,84
+4247,id_hq_name_brief_7_dot_AK,,4247,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,第7军,7.AK,第7军,base/localization/eng/hqs.yml,90
+4252,id_hq_name_brief_8_dot__Panzerarmee,,4252,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,第8装甲集团军,8. Panzerarmee,第8装甲集团军,base/localization/eng/hqs.yml,95
+4272,id_hq_name_brief_A_SWISS_HQ,,4272,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,瑞士司令部,A SWISS HQ,瑞士总部,base/localization/eng/hqs.yml,115
+4300,id_hq_name_brief_Briggs_Force,,4300,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,布里格斯部队,Briggs Force,布里格斯部队,base/localization/eng/hqs.yml,143
+4307,id_hq_name_brief_CREFORCE,,4307,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,克里特岛守军,CREFORCE,克里特军,base/localization/eng/hqs.yml,150
+4316,id_hq_name_brief_Coast_Group,,4316,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,海岸集群,Coast Group,海岸战斗群,base/localization/eng/hqs.yml,159
+4326,id_hq_name_brief_DFSH,,4326,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,芬军司令部（DFSH）,DFSH,步兵师最高统帅部,base/localization/eng/hqs.yml,169
+4371,id_hq_name_brief_IX_dot__Fliegerkorps,,4371,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,第9航空军,IX. Fliegerkorps,第9航空兵团,base/localization/eng/hqs.yml,214
+4375,id_hq_name_brief_Italian_6th,,4375,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,意大利第6集团军,Italian 6th,意大利第6军,base/localization/eng/hqs.yml,218
+4393,id_hq_name_brief_Ligurien,,4393,英中,hqs,仅引用,0,0,3,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,利古里亚,Ligurien,利古里亚,base/localization/eng/hqs.yml,236
+4398,id_hq_name_brief_Middle_East,,4398,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,中东,Middle East,中东,base/localization/eng/hqs.yml,241
+4411,id_hq_name_brief_P__maja,,4411,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,最高司令部,Päämaja,总部,base/localization/eng/hqs.yml,254
+4440,id_hq_name_brief_Pz_minus_AOK__singlequote_Afrika_singlequote_,,4440,英中,hqs,仅引用,0,0,3,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,非洲装甲集团军,Pz-AOK 'Afrika',非洲装甲集团军,base/localization/eng/hqs.yml,283
+4441,id_hq_name_brief_Pzgr_dot__2,,4441,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,第2装甲集群,Pzgr. 2,第2装甲集群,base/localization/eng/hqs.yml,284
+4447,id_hq_name_brief_SA_Corps,,4447,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,南非军,SA Corps,南非军团,base/localization/eng/hqs.yml,290
+4448,id_hq_name_brief_SS_PzAoK_6,,4448,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,党卫军第6装甲集团军,SS PzAoK 6,党卫军第6装甲集团军,base/localization/eng/hqs.yml,291
+4496,id_hq_name_brief_Vesting_Holland,,4496,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,荷兰要塞,Vesting Holland,荷兰要塞,base/localization/eng/hqs.yml,339
+4503,id_hq_name_brief_Wb_dot__Kanalinseln,,4503,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,海峡群岛国防军司令部,Wb. Kanalinseln,海峡群岛国防军司令部,base/localization/eng/hqs.yml,346
+4514,id_hq_name_brief_XIV_Pz,,4514,英中,hqs,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第14装甲军,XIV Pz,第14装甲军,base/localization/eng/hqs.yml,357
+4539,id_hq_name_brief_____,,4539,英中,hqs,仅引用,0,0,5,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,马其顿部队（ΤΣΑΜ）,ΤΣΑΜ,ΤΣΑΜ,base/localization/eng/hqs.yml,382
+4595,id_hq_name_full_Briggs_Force,,4595,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,布里格斯部队,Briggs Force,布里格斯部队,base/localization/eng/hqs.yml,438
+4623,id_hq_name_full_HG__singlequote_Ligurien_singlequote_,,4623,英中,hqs,仅引用,0,0,3,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,利古里亚集团军群,HG 'Ligurien',利古里亚集团军,base/localization/eng/hqs.yml,466
+4639,id_hq_name_full_Karelian_Front,,4639,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,卡累利阿方面军,Karelian Front,卡累利阿方面军,base/localization/eng/hqs.yml,482
+4646,id_hq_name_full_Northern_Front,,4646,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,北方方面军,Northern Front,北方面军,base/localization/eng/hqs.yml,489
+4651,id_hq_name_full_Panzerarmee__singlequote_Afrika_singlequote_,,4651,英中,hqs,仅引用,0,0,3,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,非洲装甲集团军,Panzerarmee 'Afrika',非洲装甲集团军,base/localization/eng/hqs.yml,494
+4659,id_hq_name_full_Reserve_Front,,4659,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,预备队方面军,Reserve Front,苏联预备方面军,base/localization/eng/hqs.yml,502
+4673,id_hq_name_full_Transcaucasus,,4673,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,外高加索方面军,Transcau. Front,外高加索前线,base/localization/eng/hqs.yml,516
+4677,id_hq_name_full_US_7th,,4677,英中,hqs,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,美军第7集团军,US 7th,美国第7军,base/localization/eng/hqs.yml,520
+4691,id_hq_name_full_Western_Macedonia_Army_Section,,4691,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,西马其顿集团军,Western Macedonia Army Section,西马其顿野战集团军,base/localization/eng/hqs.yml,534
+4693,id_hq_name_full_Western_Task_Force,,4693,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,西部特遣队,Western Task Force,西部特遣队,base/localization/eng/hqs.yml,536
+4695,id_hq_name_full_XIV_Pz,,4695,英中,hqs,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第14装甲军,XIV Pz,第14装甲军,base/localization/eng/hqs.yml,538
+4713,id_hq_name_super_brief_12A,,4713,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,12A,12A,12A,base/localization/eng/hqs.yml,556
+4718,id_hq_name_super_brief_16,,4718,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,16,16,16,base/localization/eng/hqs.yml,561
+4727,id_hq_name_super_brief_1BF,,4727,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,1BF,1BF,1BF,base/localization/eng/hqs.yml,570
+4749,id_hq_name_super_brief_2AB,,4749,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,2AB,2AB,2AB,base/localization/eng/hqs.yml,592
+4803,id_hq_name_super_brief_64,,4803,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,64,64,64,base/localization/eng/hqs.yml,646
+4814,id_hq_name_super_brief_8PA,,4814,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,8PA,8PA,8PA,base/localization/eng/hqs.yml,657
+4818,id_hq_name_super_brief_9FK,,4818,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,9FK,9FK,9FK,base/localization/eng/hqs.yml,661
+4846,id_hq_name_super_brief_CDN,,4846,英中,hqs,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,CDN,CDN,CDN,base/localization/eng/hqs.yml,689
+4850,id_hq_name_super_brief_CG,,4850,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,CG,CG,CG,base/localization/eng/hqs.yml,693
+4865,id_hq_name_super_brief_EHQ,,4865,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,EHQ,EHQ,EHQ,base/localization/eng/hqs.yml,708
+4880,id_hq_name_super_brief_HQ,,4880,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,HQ,HQ,HQ,base/localization/eng/hqs.yml,723
+4897,id_hq_name_super_brief_Ligurien,,4897,英中,hqs,仅引用,0,0,3,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,利古里亚,Ligurien,Ligurien,base/localization/eng/hqs.yml,740
+4900,id_hq_name_super_brief_MEC,,4900,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,MEC,MEC,MEC,base/localization/eng/hqs.yml,743
+4914,id_hq_name_super_brief_PG2,,4914,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,PG2,PG2,PG2,base/localization/eng/hqs.yml,757
+4938,id_hq_name_super_brief_SS6,,4938,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,SS6,SS6,SS6,base/localization/eng/hqs.yml,781
+4941,id_hq_name_super_brief_SV,,4941,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,SV,SV,SV,base/localization/eng/hqs.yml,784
+4944,id_hq_name_super_brief_SWS,,4944,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,SWS,SWS,SWS,base/localization/eng/hqs.yml,787
+4952,id_hq_name_super_brief_US_7th,,4952,英中,hqs,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,美第7,US 7th,US 7th,base/localization/eng/hqs.yml,795
+4953,id_hq_name_super_brief_US_9th,,4953,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,美第9,US 9th,US 9th,base/localization/eng/hqs.yml,796
+4956,id_hq_name_super_brief_VH,,4956,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,VH,VH,VH,base/localization/eng/hqs.yml,799
+4964,id_hq_name_super_brief_WK,,4964,英中,hqs,仅引用,0,0,1,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,WK,WK,WK,base/localization/eng/hqs.yml,807
+4965,id_hq_name_super_brief_WM,,4965,英中,hqs,仅引用,0,0,2,,0,有司令部资料，未在当前追踪的显示分支中取到该键，不按译文同名推断,WM,WM,WM,base/localization/eng/hqs.yml,808
+4971,id_hq_name_super_brief_XIV_Pz,,4971,英中,hqs,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,XIV Pz,XIV Pz,XIV Pz,base/localization/eng/hqs.yml,814
+5012,id_security_unit_name_full,,5014,英中,in_world,仅引用,0,0,2,{} {},0,资源或程序中有引用，未闭合至绘制位置,第{}{}警卫群,{}. {} Security Group,{}{}警卫分遣队,base/localization/eng/in_world.yml,38
+5013,id_tactical_unit_name_brief,,5015,英中,in_world,未定位,0,0,0,{} {},0,当前 Build 未找到可靠的调用证据，保留待查,第{}{}特遣队,{}. {} TF,{}第{}特遣部队,base/localization/eng/in_world.yml,41
+5014,id_tactical_unit_name_full,,5016,英中,in_world,未定位,0,0,0,{} {},0,当前 Build 未找到可靠的调用证据，保留待查,第{}{}特遣部队,{}. {} Task Force,{}第{}特遣部队,base/localization/eng/in_world.yml,42
+5023,id_new_game,,5025,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,新游戏,New Game,新游戏,base/localization/eng/menus.yml,10
+5036,id_stats,,5038,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,统计数据,Stats,统计数据,base/localization/eng/menus.yml,23
+5040,id_subgroup_milestones,,5042,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,里程碑,MILESTONES,里程碑,base/localization/eng/menus.yml,27
+5044,id_subgroup_contributors,,5046,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,贡献者,CONTRIBUTORS,贡献者,base/localization/eng/menus.yml,31
+5052,id_subgroup_new_game,,5054,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,新关卡,NEW SCENARIO,新场景,base/localization/eng/menus.yml,41
+5218,id_campaign_prestige,,5220,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,声望：,Prestige:,声望：,base/localization/eng/menus.yml,244
+5220,id_end_conference,,5222,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,结束战役会议,End Conference,结束会议,base/localization/eng/menus.yml,246
+5221,id_main_menu_campaign,,5223,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,主菜单,Main Menu,主菜单,base/localization/eng/menus.yml,247
+5240,id_save_changes,,5242,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,退出前是否保存更改？,Save changes before exiting?,退出前是否保存更改？,base/localization/eng/menus.yml,292
+5247,id_neutral_victory,,5249,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,中立国胜利,Neutral Victory,中立国胜利,base/localization/eng/menus.yml,299
+5250,id_allies_defeat,,5252,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,同盟国失败,Allied Defeat,同盟国失败,base/localization/eng/menus.yml,302
+5251,id_axis_defeat,,5253,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,轴心国失败,Axis Defeat,轴心国失败,base/localization/eng/menus.yml,303
+5252,id_soviet_defeat,,5254,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,苏联失败,Soviet Defeat,苏联失败,base/localization/eng/menus.yml,304
+5253,id_neutral_defeat,,5255,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,中立国失败,Neutral Defeat,中立国失败,base/localization/eng/menus.yml,305
+5257,id_neutral_defeat_subgroup,,5259,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,中立国失败,NEUTRAL DEFEAT,中立国失败,base/localization/eng/menus.yml,309
+5279,id_faction_turn_neutral,,5281,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,中立国回合,Neutral turn,中立国回合,base/localization/eng/menus.yml,331
+5294,id_scenario_length,,5296,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,关卡时长：,Scenario Length:,场景时长：,base/localization/eng/menus.yml,353
+5317,id_high_command,,5323,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,最高统帅部,HIGH COMMAND,最高统帅部,base/localization/eng/menus.yml,377
+5318,id_prestige,,5324,英中,menus,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,声望,prestige,声望,base/localization/eng/menus.yml,378
+6138,id_objective_name_brief_NULL,,6150,英中,objectives,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,NULL_STR,NULL_STR,NULL_STR,base/localization/eng/objectives.yml,778
+6766,id_objective_name_full_NULL,,6778,英中,objectives,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,NULL_STR,NULL_STR,NULL_STR,base/localization/eng/objectives.yml,1410
+7398,id_designer_notes_s_tunis_c_west_p_base,,7410,英中,scenarios,仅引用,0,0,1,,0,场景设计者备注，未见实际取文控件,无,none,无,base/localization/eng/scenarios.yml,1
+7399,id_designer_notes_s_wadi_akarit_c_west_p_base,,7411,英中,scenarios,仅引用,0,0,1,,5,场景设计者备注，未见实际取文控件,历史上，美军第2军和英军第1集团军\n未能截断轴心国军队撤往突尼斯桥头堡的退路。\n即便如此，德意两军仍在撤退中付出了沉重代价。\n在空中和海上，盟军都已取得决定性优势。\n突尼斯的轴心国军队败局已定。\n,"Historically, the US II. Corps and\nBritish 1st Army did not succeed in cutting off the Axis forces from retreating\ninto the Tunisian bridgehead. But the retreat still proved costly for the Germans\nand Italians. And in the air and at sea, the tide had turned decisively in favor\nof the Allies. The writing was on the wall for Axis forces in Tunisia.\n",在历史上，美国第2军团和英国第1集团军未能成功阻止轴心国军队撤退到突尼斯桥头堡。但事实证明，此次撤退还是让德意联军损失惨重。无论在空中还是海上，形势都明显转为有利于盟军。对于在突尼斯的轴心国军队来说，败局已定。,base/localization/eng/scenarios.yml,2
+7672,id_dispatch_s_race_to_the_meuse_v_werbomont_c_ardennes_p_base,,7684,英中,scenarios_ardennes,未定位,0,0,0,,7,当前 Build 未找到可靠的调用证据，保留待查,我们已击穿美军防线，进入敌人作战后方！你奉命继续围困巴斯通，\n同时全速向默兹河推进。第6装甲集团军已陷入停滞，\n正尽力派兵支援。你或许还能救出困在韦尔博蒙附近的派普战斗群。\n不过速度至关重要：盟军增援正大量涌来，\n预计敌人会从南方和西南方发起小规模反击。\n敌军尚未完全恢复组织，目前仍以团为单位作战。请注意：\n本关将持续5回合，即使占领所有目标也不会提前结束。\n,"We have succeeded in puncturing the American lines and are now in their operational rear! You \nare ordered to hold Bastogne under siege while driving hard and fast for the Meuse. 6th Panzer \nArmy has stalled and is sending what help it can our way. You may even be able to save KG Peiper\nthat has floundered near Werbomont. But speed is of the essence: Allied reinforcements are pouring \nin, and you can expect some small scale counterattacks from the south and southwest. However, the \nenemy has yet to fully regain his cohesion and is therefore still operating on a regimental level. \nPLEASE NOTE: This scenario will last 5 turns and NOT end if all objectives are taken.\n",我们成功击穿了美军防线，现在已来到敌人后方！你的任务是守住被围攻的巴斯通，同时火速向默兹河全力推进。第6装甲集团军已停止推进，正派力所能及的帮手赶来支援。你或许甚至有能力救下被困在韦尔博蒙附近的派普战斗群。不过速度是制胜的关键：盟军的增援正大量涌入，此外预计敌人将在南方和西南方向发起小规模的反击。好在，敌军的凝聚力尚未完全恢复，因此暂时仍在靠团级单位作战。特别注意：本场景将持续5回合，即使占领了所有目标也不会提前结束。,base/localization/eng/scenarios_ardennes.yml,35
+8041,id_tooltip_card_button_card_button,,8053,英中,tooltips,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,显示/隐藏卡牌组,Toggle Card Deck,显示/隐藏卡牌组,base/localization/eng/tooltips.yml,88
+8042,id_tooltip_hq_bar_store,,8054,英中,tooltips,候选,0,2,1,,0,触发 hq_bar.store。未显示详细提示。,部署付费兵力点,Deploy Paid Step,部署付费战力,base/localization/eng/tooltips.yml,89
+8043,id_tooltip_hq_bar_elite_store,,8055,英中,tooltips,候选,0,2,1,,0,触发 hq_bar.elite_store。未显示详细提示。,部署精锐兵力点,Deploy Elite Step,部署精英战力,base/localization/eng/tooltips.yml,90
+8067,id_tooltip_hq_bar_motor_pool_plus,,8079,英中,tooltips,候选,0,2,1,,0,触发 hq_bar.motor_pool_plus。未显示详细提示。,为所有单位启用车辆调度场,Motor Pool to All Units,所有单位的车辆调度场,base/localization/eng/tooltips.yml,114
+8075,id_tooltip_theater_plus,,8087,英中,tooltips,候选,0,2,7,,0,触发 theater.air_attack_plus。未显示详细提示。,增加可用次数,Add Uses,增加可用次数,base/localization/eng/tooltips.yml,122
+8085,id_tooltip_sheet_items_equipment,,8097,英中,tooltips,候选,0,1,1,,0,触发 sheet_items.equipment。未显示详细提示。,兵力点组成,Step Composition,战力组成,base/localization/eng/tooltips.yml,132
+8178,id_tooltip_main_screen_credits,,8190,英中,tooltips,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,贡献者名单,Contributor Credits,贡献者名单,base/localization/eng/tooltips.yml,225
+8179,id_tooltip_main_screen_stats,,8191,英中,tooltips,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,玩家统计数据,Player Stats,玩家统计数据,base/localization/eng/tooltips.yml,226
+8180,id_tooltip_main_screen_achievements,,8192,英中,tooltips,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,Steam 成就,Steam Achievements,Steam成就,base/localization/eng/tooltips.yml,227
+8185,id_tooltip_main_screen_new_game,,8197,英中,tooltips,候选,0,2,1,,0,触发 main_screen.new_game。未显示详细提示。,开始新游戏,Start New Game,开始新游戏,base/localization/eng/tooltips.yml,232
+8200,id_tooltip_deck_box_card_widget,,8212,英中,tooltips,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,玩家牌组,Player Deck,玩家牌组,base/localization/eng/tooltips.yml,247
+8201,id_tooltip_deck_discard_box_card_widget,,8213,英中,tooltips,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,回收栏,Recoup Bin,回收站,base/localization/eng/tooltips.yml,248
+8211,id_tooltip_hq_bar_force_pool_branch_name,,8223,英中,tooltips,候选,0,2,4,,0,触发 hq_bar.force_pool_branch_0。未显示详细提示。,预备兵力池,Force Pool,兵库,base/localization/eng/tooltips.yml,258
+8213,id_tooltip_hq_bar_operations_branch_name,,8225,英中,tooltips,候选,0,2,4,,0,触发 hq_bar.operations_branch_0。未显示详细提示。,作战,Operations,作战,base/localization/eng/tooltips.yml,260
+8214,id_tooltip_hq_bar_logistics_branch_name,,8226,英中,tooltips,候选,0,2,4,,0,触发 hq_bar.logistics_branch_0。未显示详细提示。,后勤,Logistics,后勤,base/localization/eng/tooltips.yml,261
+8215,id_tooltip_hq_bar_engineering_branch_name,,8227,英中,tooltips,候选,0,2,4,,0,触发 hq_bar.engineering_branch_0。未显示详细提示。,工兵,Engineering,工程建设,base/localization/eng/tooltips.yml,262
+8223,id_tooltip_hq_bar_arrow_hide,,8235,英中,tooltips,候选,0,1,1,,0,触发 hq_bar.arrow_hide。未显示详细提示。,隐藏司令部栏,Hide HQ Bar,隐藏总部条,base/localization/eng/tooltips.yml,270
+8251,id_tooltip_campaign_hq_upgrade_intel_level_1_label,,8263,英中,tooltips,候选,0,2,1,,0,触发 campaign_hq_upgrade.intel_level_1_label。未显示详细提示。,1级情报,Level-1 Intel,1级情报,base/localization/eng/tooltips.yml,298
+8252,id_tooltip_campaign_hq_upgrade_intel_level_2_label,,8264,英中,tooltips,候选,0,2,1,,0,触发 campaign_hq_upgrade.intel_level_2_label。未显示详细提示。,2级情报,Level-2 Intel,2级情报,base/localization/eng/tooltips.yml,299
+8253,id_tooltip_campaign_hq_upgrade_intel_level_3_label,,8265,英中,tooltips,候选,0,2,1,,0,触发 campaign_hq_upgrade.intel_level_3_label。未显示详细提示。,3级情报,Level-3 Intel,3级情报,base/localization/eng/tooltips.yml,300
+8254,id_tooltip_campaign_hq_upgrade_force_pool_level_3_label,,8266,英中,tooltips,候选,0,2,1,,0,触发 campaign_hq_upgrade.force_pool_level_3_label。未显示详细提示。,3级预备兵力池,Level-3 Force Pool,3级兵库,base/localization/eng/tooltips.yml,301
+8255,id_tooltip_campaign_hq_upgrade_buy,,8267,英中,tooltips,候选,0,2,6,,0,触发 campaign_hq_upgrade.range_buy。未显示详细提示。,购买升级,Buy Upgrade,购买升级,base/localization/eng/tooltips.yml,302
+8256,id_tooltip_campaign_hq_truck,,8268,英中,tooltips,候选,0,2,5,,0,触发 campaign_hq_upgrade.truck_1。未显示详细提示。,卡车支援,Truck Asset,卡车资产,base/localization/eng/tooltips.yml,303
+8689,id_super_tooltip_card_button_card_button_no_use,,8701,英中,tooltips,仅引用,0,0,1,,1,资源或程序中有引用，未闭合至绘制位置,当前只能查看卡牌，不能使用或弃置。\n,"Cards can be viewed, but not used or discarded at this time.\n",当前你可以查看你的卡牌，但不能使用或弃置它们。,base/localization/eng/tooltips.yml,1170
+8690,id_super_tooltip_main_screen_new_game,,8702,英中,tooltips,候选,0,1,1,,2,有条件调用或模板，缺具体触发或赋值证据,开始战役或独立剧本。战役流程较长，\n由多个相互关联的关卡组成。\n,"Start playing a campaign game or a standalone scenario. A campaign game is a longer\ngame consisting of multiple, linked scenarios.\n",开始游玩一场战役或一个独立场景。战役相对较长，由多个关联的场景组成。,base/localization/eng/tooltips.yml,1172
+8728,id_super_tooltip_deck_discard_box_card_widget,,8740,英中,tooltips,仅引用,0,0,1,,2,资源或程序中有引用，未闭合至绘制位置,将卡牌拖到这里，可回收声望或腾出牌组槽位，\n也可同时达到这两个目的。\n,Drop cards here to recoup their value in prestige and/or empty a slot in the\nplayer deck.\n,将卡牌丢入这里以将其回收转化为声望，并/或在玩家牌组中腾出一个空槽位。,base/localization/eng/tooltips.yml,1253
+8729,id_super_tooltip_deck_box_card_widget,,8741,英中,tooltips,仅引用,0,0,1,,2,资源或程序中有引用，未闭合至绘制位置,这是玩家牌组中的空槽位。所有槽位的功能相同，\n卡牌可在槽位之间自由移动。\n,"This is an empty slot in the player deck. Move cards between slots\nfreely, no slot is special.\n",这是玩家牌组中的一个空槽位。槽位都是一样的，你可以让卡牌在槽位间自由移动。,base/localization/eng/tooltips.yml,1256
+8745,id_super_tooltip_hq_bar_branch_name_0,,8757,英中,tooltips,候选,0,1,4,,2,有条件调用或模板，缺具体触发或赋值证据,这个司令部分支最多可提供 3 个等级的行动。\n该分支当前为 0 级。\n,This is an HQ branch: it can have up to 3 levels of HQ actions.\nThis branch is at level 0.\n,这是一个总部分支：最高可拥有3级总部行动。该分支目前等级为0。,base/localization/eng/tooltips.yml,1304
+8746,id_super_tooltip_hq_bar_branch_name_1,,8758,英中,tooltips,候选,0,1,4,,2,有条件调用或模板，缺具体触发或赋值证据,这个司令部分支最多可提供 3 个等级的行动。\n该分支当前为 1 级。上方按钮对应各项司令部行动。\n,This is an HQ branch: it can have up to 3 levels of HQ actions.\nThis branch is at level 1. Buttons above are the HQ actions.\n,这是一个总部分支：最高可拥有3级总部行动。该分支目前等级为1。上方为总部行动按钮。,base/localization/eng/tooltips.yml,1307
+8747,id_super_tooltip_hq_bar_branch_name_2,,8759,英中,tooltips,候选,0,1,4,,3,有条件调用或模板，缺具体触发或赋值证据,这个司令部分支最多可提供 3 个等级的行动。\n该分支当前为 2 级。上方按钮对应各项司令部行动。\n不同等级之间用小刻痕分隔。\n,"This is an HQ branch: it can have up to 3 levels of HQ actions.\nThis branch is at level 2. Buttons above are the HQ actions,\nwith levels separated by tiny notches.\n",这是一个总部分支：最高可拥有3级总部行动。该分支目前等级为2。上方为总部行动按钮，通过细小的缺口与等级隔开。,base/localization/eng/tooltips.yml,1310
+8748,id_super_tooltip_hq_bar_branch_name_3,,8760,英中,tooltips,候选,0,1,4,,3,有条件调用或模板，缺具体触发或赋值证据,这个司令部分支最多可提供 3 个等级的行动。\n该分支当前为 3 级。上方按钮对应各项司令部行动。\n不同等级之间用小刻痕分隔。\n,"This is an HQ branch: it can have up to 3 levels of HQ actions.\nThis branch is at level 3. Buttons above are the HQ actions,\nwith levels separated by tiny notches.\n",这是一个总部分支：最高可拥有3级总部行动。该分支目前等级为3。上方为总部行动按钮，通过细小的缺口与等级隔开。,base/localization/eng/tooltips.yml,1314
+8754,id_super_tooltip_hq_bar_store,,8766,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,花费声望，部署上级指挥部提供的一个兵力点或配属分队。\n,Deploy one paid step or specialist provided by higher command. Costs prestige to deploy.\n,部署一个由更高阶指挥官提供的付费战力或特种兵战力。部署需要花费声望。,base/localization/eng/tooltips.yml,1332
+8755,id_super_tooltip_hq_bar_elite_store,,8767,英中,tooltips,候选,0,1,1,,2,有条件调用或模板，缺具体触发或赋值证据,花费声望部署一个精锐兵力点或配属分队。\n每部署一个兵力点，单位仅损失 5 点经验值。\n,"Deploy one paid elite step or specialist. Costs prestige to deploy,\nbut units lose only 5 XP per step deployed.\n",部署一个付费精英战力或特种兵战力。部署需要花费声望，但每部署一个战力单位只会失去5点经验值。,base/localization/eng/tooltips.yml,1334
+8778,id_super_tooltip_hq_bar_motor_pool_plus,,8790,英中,tooltips,候选,0,1,1,,2,有条件调用或模板，缺具体触发或赋值证据,使用卡车卡牌，让该司令部所属的每个单位\n在整个关卡中都能使用车辆调度场。\n,Use truck card to enable motor pool for every unit of this HQ\nfor the entire scenario.\n,使用卡车卡牌，让隶属该总部的每个单位都能使用车辆调度场，效果持续整个场景。,base/localization/eng/tooltips.yml,1395
+8846,id_super_tooltip_theater_plus,,8858,英中,tooltips,候选,0,1,7,,1,有条件调用或模板，缺具体触发或赋值证据,使用牌组中的卡牌，可增加这项战区支援的可用次数。\n,Add uses to this theater asset by using a card from your deck.\n,使用你牌组中的卡牌，可以增加该战区资产的使用次数。,base/localization/eng/tooltips.yml,1503
+9190,id_super_tooltip_campaign_hq_upgrade_intel_level_1_label,,9210,英中,tooltips,候选,0,1,1,,2,有条件调用或模板，缺具体触发或赋值证据,回合开始时，可看清战争迷雾内 2 格范围的情况。\n俘获 3 名战俘后可揭示情报标记。\n,2-hex visibility into Fog of War at start turn. 3 prisoners\nneeded to reveal intel markers.\n,回合开始时获得2格战争迷雾中的视野。要揭示情报标记需要3名战俘。,base/localization/eng/tooltips.yml,2819
+9191,id_super_tooltip_campaign_hq_upgrade_intel_level_2_label,,9211,英中,tooltips,候选,0,1,1,,2,有条件调用或模板，缺具体触发或赋值证据,回合开始时揭示 1 格范围内的情报标记。\n需要 2 名战俘才能扩展情报标记。\n,1-hex reveal of intel markers at start turn. 2 prisoners\nneeded to expand intel markers.\n,回合开始时揭示1格情报标记。要扩展情报标记需要2名战俘。,base/localization/eng/tooltips.yml,2822
+9192,id_super_tooltip_campaign_hq_upgrade_intel_level_3_label,,9212,英中,tooltips,候选,0,1,1,,2,有条件调用或模板，缺具体触发或赋值证据,回合开始时揭示敌方防御标记。\n每俘获一人，就会扩展情报标记。\n,Reveal enemy defense markers at start turn.\nIntel markers expanded for each prisoner taken.\n,回合开始时揭示敌方防御标记。每虏获一名战俘都可以扩展情报标记。,base/localization/eng/tooltips.yml,2825
+9193,id_super_tooltip_campaign_hq_upgrade_force_pool_level_3_label,,9213,英中,tooltips,候选,0,1,1,,2,有条件调用或模板，缺具体触发或赋值证据,每回合开始时，司令部整编本部失散官兵\n无需消耗指挥点。\n,HQ does not pay the CP cost of reorganizing its own stragglers\nat the start of each turn.\n,总部在每回合开始时重组自己的散兵将不消耗命令点数。,base/localization/eng/tooltips.yml,2828
+9194,id_super_tooltip_campaign_hq_upgrade_buy,,9214,英中,tooltips,候选,0,1,6,,2,有条件调用或模板，缺具体触发或赋值证据,花费声望，将司令部升至高亮显示的等级。\n升级效果持续至本战役结束。\n,Spend prestige to upgrade the HQ to highlighted level. Upgrades\nare persistent for the remainder of the campaign.\n,花费声望升级总部至高亮显示的等级。升级的效果会一直持续到战役结束。,base/localization/eng/tooltips.yml,2831
+9195,id_super_tooltip_campaign_hq_upgrade_truck,,9215,英中,tooltips,候选,0,1,5,,2,有条件调用或模板，缺具体触发或赋值证据,司令部指挥范围等于卡车上显示的移动力。\n沿铁路连续移动时，移动力+3。\n,"HQ range is equal to the number of MPs shown on trucks. For movement,\nthere's +3MPs extra if it's an uninterrupted rail move.\n",卡车上显示的移动点数相当于总部的范围。如果是在未受干扰的铁路上移动，则可额外获得3点移动点数。,base/localization/eng/tooltips.yml,2834
+9240,id_super_tooltip_empty_string,,9260,英中,tooltips,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用, , , ,base/localization/eng/tooltips.yml,2896
+9242,id_footer_beta,,9262,英中,tooltips,未定位,0,0,0,,1,未找到可核实的触发入口或拼键调用,测试版：此功能尚不可用。\n,Beta Version: this feature is not yet available.\n,Beta测试版：此功能尚不可用。,base/localization/eng/tooltips.yml,2901
+9243,id_footer_beta_partial,,9263,英中,tooltips,未定位,0,0,0,,1,未找到可核实的触发入口或拼键调用,测试版：此功能尚未完全开发。\n,Beta Version: this feature is only partially complete.\n,Beta测试版：此功能尚未开发完成。,base/localization/eng/tooltips.yml,2903
+9299,id_tooltip_theater_uses_turn_0,,9319,英中,tooltips,候选,0,1,5,,0,触发 edit_theater_assets.air_supply__uses_turn__0。未显示详细提示。,阵营 1 每回合使用次数,Faction 1 uses per turn,阵营1每回合可使用次数,base/localization/eng/tooltips.yml,3003
+9300,id_tooltip_theater_uses_total_0,,9320,英中,tooltips,候选,0,1,5,,0,触发 edit_theater_assets.air_supply__uses_total__0。未显示详细提示。,阵营 1 总使用次数,Faction 1 uses total,阵营1总共可使用次数,base/localization/eng/tooltips.yml,3004
+9301,id_tooltip_theater_uses_turn_1,,9321,英中,tooltips,候选,0,1,5,,0,触发 edit_theater_assets.air_supply__uses_turn__1。未显示详细提示。,阵营 2 每回合使用次数,Faction 2 uses per turn,阵营2每回合可使用次数,base/localization/eng/tooltips.yml,3005
+9302,id_tooltip_theater_uses_total_1,,9322,英中,tooltips,候选,0,1,5,,0,触发 edit_theater_assets.air_supply__uses_total__1。未显示详细提示。,阵营 2 总使用次数,Faction 2 uses total,阵营2总共可使用次数,base/localization/eng/tooltips.yml,3006
+9326,id_super_tooltip_entity_edit_menu_take,,9346,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,占领目标后即完成。\n,The objective is completed if it's captured.\n,占领它后目标即完成。,base/localization/eng/tooltips.yml,3050
+9327,id_super_tooltip_entity_edit_menu_take_hold,,9347,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,占领目标并坚守指定回合数后完成。\n,The objective is completed if it's captured and held for a number of turns.\n,占领并守住它数回合后，目标才算完成。,base/localization/eng/tooltips.yml,3052
+9328,id_super_tooltip_entity_edit_menu_unit_survive,,9348,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,指定单位需要存活指定回合数。\n,The specified unit needs to survive for a number of turns.\n,指定的单位需要存活数回合。,base/localization/eng/tooltips.yml,3054
+9329,id_super_tooltip_entity_edit_menu_loss_max_step,,9349,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,指定类型的兵力点损失须少于 NUM 个。\n,The player can't lose more than NUM specified steps.\n,玩家不能失去多于所指定数量的战力。,base/localization/eng/tooltips.yml,3056
+9330,id_super_tooltip_entity_edit_menu_loss_max_spec,,9350,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,指定类型的配属分队损失须少于 NUM 支。\n,The player can't lose more than NUM specified specialsts.\n,玩家不能失去多于所指定数量的特种兵战力。,base/localization/eng/tooltips.yml,3058
+9331,id_super_tooltip_entity_edit_menu_destroy_max,,9351,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,被摧毁的城市和桥梁合计须少于 NUM 个。\n,No more than NUM cities and bridges can be destroyed.\n,被摧毁的城市和桥梁不能超过指定数量。,base/localization/eng/tooltips.yml,3060
+9332,id_super_tooltip_entity_edit_menu_unit_kill,,9352,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,最迟须在指定回合内消灭指定单位。\n,The specified unit needs to be killed by the specified turn.\n,该指定单位需要在指定回合击杀。,base/localization/eng/tooltips.yml,3062
+9333,id_super_tooltip_entity_edit_menu_prisoners,,9353,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,战俘数须达 NUM。\n,Capture NUM prisoners.\n,俘虏指定数量的战俘。,base/localization/eng/tooltips.yml,3064
+9334,id_super_tooltip_entity_edit_menu_card,,9354,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,奖励玩家指定卡牌。\n,The player is awarded the specified card.\n,玩家将获得指定卡牌作为奖励。,base/localization/eng/tooltips.yml,3067
+9335,id_super_tooltip_entity_edit_menu_delay_unit,,9355,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,指定的敌方在途单位将推迟若干回合抵达。\n,The specified enemy en route unit is delayed by a number of turns.\n,指定的敌方在途单位会拖延数回合。,base/localization/eng/tooltips.yml,3069
+9336,id_super_tooltip_entity_edit_menu_hq_upgrade,,9356,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,达成目标的单位所属司令部获得一次升级机会。\n,Free upgrade for the capturing unit's HQ.\n,俘虏单位的总部获得免费升级。 ,base/localization/eng/tooltips.yml,3071
+9337,id_super_tooltip_entity_edit_menu_specialist,,9357,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,达成目标的单位所属司令部将获得指定配属分队。\n,The specified specialist is awarded to the capturing unit's HQ.\n,俘虏单位的总部获得指定的特种兵战力作为奖励。,base/localization/eng/tooltips.yml,3073
+9338,id_super_tooltip_entity_edit_menu_supply,,9358,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,补给增加 10%。\n,Increases supply by 10%.\n,补给增加10%。,base/localization/eng/tooltips.yml,3075
+9339,id_super_tooltip_entity_edit_menu_token,,9359,英中,tooltips,候选,0,1,1,,1,有条件调用或模板，缺具体触发或赋值证据,奖励指定令牌。令牌用于解锁战役路线和剧本变体。\n,Awards the specified token. Tokens are used to unlock campaign tracks and scenario variants.\n,奖励指定的令牌。令牌可以用来解锁战役轨迹和场景变体。,base/localization/eng/tooltips.yml,3077
+9720,id_reset,,9740,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,重置,RESET,重置,base/localization/eng/ui.yml,14
+9741,id_show_minimap,,9761,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,显示小地图,Show Minimap,显示小地图,base/localization/eng/ui.yml,37
+9742,id_show_info_sheet,,9762,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,显示信息表,Show Info Sheet,显示信息表,base/localization/eng/ui.yml,38
+9761,id_supply_emergency,,9781,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,显示可补给单位,Show Suppliable Units,显示可补给单位,base/localization/eng/ui.yml,65
+9762,id_supply_emergency_unit,,9782,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,补给单位,Supply Unit,补给单位,base/localization/eng/ui.yml,66
+9763,id_motor_pool,,9783,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,车辆调度场,Motor Pool,车辆调度场,base/localization/eng/ui.yml,67
+9764,id_motor_pool_unit,,9784,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,使单位机动化,Motorize Unit,机动化单位,base/localization/eng/ui.yml,68
+9765,id_recon_in_force,,9785,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,武力侦察,Recon in Force,武力侦察,base/localization/eng/ui.yml,69
+9766,id_recon_in_force_unit,,9786,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,武力侦察,Recon in Force,武力侦察,base/localization/eng/ui.yml,70
+9767,id_bridge_repair,,9787,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,修复桥梁,Repair Bridge,修复桥梁,base/localization/eng/ui.yml,71
+9768,id_bridge_repair_unit,,9788,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,修复桥梁,Repair Bridge,修复桥梁,base/localization/eng/ui.yml,72
+9769,id_bridge_destroy,,9789,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,摧毁桥梁,Destroy Bridge,摧毁桥梁,base/localization/eng/ui.yml,73
+9770,id_bridge_destroy_unit,,9790,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,摧毁桥梁,Destroy Bridge,摧毁桥梁,base/localization/eng/ui.yml,74
+9771,id_bridge_create,,9791,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,架设桥梁,Create Bridge,架设桥梁,base/localization/eng/ui.yml,75
+9772,id_bridge_create_unit,,9792,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,架设桥梁,Create Bridge,架设桥梁,base/localization/eng/ui.yml,76
+9773,id_entrenchment_level_1,,9793,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,掘壕,Entrench,掘壕,base/localization/eng/ui.yml,77
+9774,id_entrenchment_level_2,,9794,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,筑垒,Fortify,筑垒,base/localization/eng/ui.yml,78
+9775,id_entrenchment_view_level_1,,9795,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,显示可掘壕单位,Show Entrenchable Units,显示可掘壕单位,base/localization/eng/ui.yml,79
+9776,id_entrenchment_view_level_2,,9796,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,显示可筑垒单位,Show Fortifiable Units,显示可筑垒单位,base/localization/eng/ui.yml,80
+9777,id_river_crossing,,9797,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,渡河,Cross River,渡河,base/localization/eng/ui.yml,81
+9778,id_river_crossing_unit,,9798,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,渡河,Cross River,渡河,base/localization/eng/ui.yml,82
+9779,id_assault_crossing,,9799,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,强渡,Assault Crossing,强渡,base/localization/eng/ui.yml,83
+9780,id_assault_crossing_unit,,9800,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,强渡,Assault Crossing,强渡,base/localization/eng/ui.yml,84
+9781,id_set_piece_attack,,9801,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,预备攻击,Set Piece Attack,定位攻击,base/localization/eng/ui.yml,85
+9782,id_set_piece_attack_unit,,9802,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,预备攻击,Set Piece Attack,定位攻击,base/localization/eng/ui.yml,86
+9783,id_pindown,,9803,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,佯攻,Feint Attack,佯攻,base/localization/eng/ui.yml,87
+9784,id_pindown_unit,,9804,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,佯攻,Feint Attack,佯攻,base/localization/eng/ui.yml,88
+9785,id_suppressive_fire,,9805,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,火力压制,Suppressive Fire,火力压制,base/localization/eng/ui.yml,89
+9786,id_suppressive_fire_unit,,9806,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,火力压制,Suppressive Fire,火力压制,base/localization/eng/ui.yml,90
+9787,id_rearguard,,9807,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,后卫部队,Rearguard,后卫部队,base/localization/eng/ui.yml,91
+9788,id_rearguard_unit,,9808,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,后卫部队,Rearguard,后卫部队,base/localization/eng/ui.yml,92
+9789,id_no_retreat,,9809,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,不能撤退,No Retreat,不能撤退,base/localization/eng/ui.yml,93
+9790,id_no_retreat_unit,,9810,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,不能撤退,No Retreat,不能撤退,base/localization/eng/ui.yml,94
+9791,id_elastic_defense,,9811,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,反击,Counterattack,反击,base/localization/eng/ui.yml,95
+9792,id_elastic_defense_unit,,9812,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,反击,Counterattack,反击,base/localization/eng/ui.yml,96
+9793,id_supply_dump,,9813,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,补给点,Supply Dump,补给点,base/localization/eng/ui.yml,97
+9794,id_supply_dump_unit,,9814,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,补给点,Supply Dump,补给点,base/localization/eng/ui.yml,98
+9854,id_deployment_phase,,9891,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,战斗准备,Battle Preparation,战斗准备,base/localization/eng/ui.yml,172
+9880,id_sheet_movement_ski,,9938,英中,ui,候选,0,4,0,,0,按当前 movement 拼接。仅枚举定义，未在兵种表中见到。,滑雪,ski,雪地兵,base/localization/eng/ui.yml,211
+9882,id_sheet_movement_fully_tracked,,9940,英中,ui,候选,0,4,0,,0,按当前 movement 拼接。仅枚举定义，未在兵种表中见到。,全履带,fully tracked,全履带,base/localization/eng/ui.yml,213
+9895,id_sheet_loss_max_spec,,9953,英中,ui,候选,0,1,1,{} {},0,loss_max_spec，传入阈值及当前计数。仅见模板分支，现行静态场景未命中。,配属分队损失少于 {} 支（当前：{}）,Lose <{} Specialists (Current: {}),损失 <{}点特种兵战力（当前：{}）,base/localization/eng/ui.yml,226
+9898,id_sheet_hold,,9956,英中,ui,候选,0,1,1,,0,take_hold，turns=-1，hold=-1。仅见模板分支，现行静态场景未命中。,守住目标,Hold Objective,占据目标,base/localization/eng/ui.yml,229
+9899,id_sheet_hold_until_turn_1,,9957,英中,ui,候选,0,1,1,,0,take_hold，turns=-1，hold=0。仅见模板分支，现行静态场景未命中。,守至第 1 回合,Hold Until Turn 1,占据直到回合1结束,base/localization/eng/ui.yml,230
+9900,id_sheet_hold_until_turn,,9958,英中,ui,候选,0,1,1,{},0,take_hold，turns=-1，传入 hold。仅见模板分支，现行静态场景未命中。,守至第 {} 回合,Hold Until Turn {},占据直到回合{}结束,base/localization/eng/ui.yml,231
+9901,id_sheet_take_and_hold,,9959,英中,ui,候选,0,1,1,,0,take_hold，turns=0，hold=-1。仅见模板分支，现行静态场景未命中。,占领并守住,Take and Hold,拿下并占据,base/localization/eng/ui.yml,232
+9902,id_sheet_take_hold_1_turn,,9960,英中,ui,候选,0,1,1,,0,take_hold，turns=0，hold=0。仅见模板分支，现行静态场景未命中。,占领并守住 1 回合,"Take, Hold for 1 Turn",拿下并占据1回合,base/localization/eng/ui.yml,233
+9903,id_sheet_take_hold_turns,,9961,英中,ui,候选,0,1,1,{},0,take_hold，turns=0，传入 hold。仅见模板分支，现行静态场景未命中。,占领并守至第 {} 回合,Take and Hold Until Turn {},拿下并占据直到回合{}结束,base/localization/eng/ui.yml,234
+9905,id_sheet_take_by_hold_1_turn,,9963,英中,ui,候选,0,1,1,{},0,take_hold，hold=0，传入期限。仅见模板分支，现行静态场景未命中。,最迟第{}回合占领，守住1回合,"Take by Turn {}, Hold for 1 Turn",在回合{}拿下并占据1个回合,base/localization/eng/ui.yml,236
+9913,id_sheet_spec_flag_aa,,9971,英中,ui,候选,0,2,0,,0,仅见允许的标志，未在配属定义中见到。,防空炮,AA,防空炮,base/localization/eng/ui.yml,246
+9916,id_sheet_spec_flag_no_retreat,,9974,英中,ui,候选,0,2,0,,0,仅见允许的标志，未在配属定义中见到。,不能撤退,NO RET,不能撤退,base/localization/eng/ui.yml,249
+10034,id_combat_sheet_regular,,10092,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,普通兵,regular,普通兵,base/localization/eng/ui.yml,398
+10043,id_combat_sheet_frozen_swamp,,10101,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,冰冻沼泽,frozen swamp,冰冻沼泽,base/localization/eng/ui.yml,407
+10044,id_combat_sheet_ruins,,10102,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,废墟,ruins,废墟,base/localization/eng/ui.yml,408
+10109,id_use_card,,10167,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,使用卡牌,Use Card,使用卡牌,base/localization/eng/ui.yml,477
+10110,id_discard,,10168,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,弃置（¢20）,Discard (¢20),丢弃（20美分）,base/localization/eng/ui.yml,478
+10140,id_entity_ID,,10198,英中,ui,仅引用,0,0,1,{},0,资源或程序中有引用，未闭合至绘制位置,ID：{},ID: {},名称：{},base/localization/eng/ui.yml,514
+10146,id_edit_entity_wrn_deploy_positions,,10204,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,单位部署位置格式错误,Error in unit deploy positions formatting,单位部署阵地格式错误,base/localization/eng/ui.yml,520
+10152,id_edit_objective_faction,,10210,英中,ui,仅引用,0,0,2,{},0,资源或程序中有引用，未闭合至绘制位置,玩家阵营：{},Player faction: {},玩家阵营：{},base/localization/eng/ui.yml,528
+10169,id_wrn_invalid_token,,10227,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,目标令牌只能包含下划线、字母和数字,Objective token can only contain underscores and alphanumeric characters,目标令牌只能包含下划线和字母数字字符,base/localization/eng/ui.yml,545
+10170,id_wrn_invalid_description,,10228,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,里程碑描述只能包含下划线、字母和数字,Milestone description can only contain underscores and alphanumeric characters,里程碑描述只能包含下划线和字母数字字符,base/localization/eng/ui.yml,546
+10171,id_obj_model_take,,10229,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.take。未显示详细提示。,占领,Take,Take,base/localization/eng/ui.yml,547
+10172,id_obj_model_take_hold,,10230,英中,ui,候选,0,2,2,,0,触发 entity_edit_menu.take_hold。未显示详细提示。,占领并守住,Take and Hold,Take and Hold,base/localization/eng/ui.yml,548
+10173,id_obj_model_unit_survive,,10231,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.unit_survive。未显示详细提示。,单位存活,Unit Survive,Unit Survive,base/localization/eng/ui.yml,549
+10174,id_obj_model_loss_max_step,,10232,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.loss_max_step。未显示详细提示。,兵力点损失上限,Maximum step loss,Maximum step loss,base/localization/eng/ui.yml,550
+10175,id_obj_model_loss_max_spec,,10233,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.loss_max_spec。未显示详细提示。,配属分队损失上限,Meximum spec loss,Meximum spec loss,base/localization/eng/ui.yml,551
+10176,id_obj_model_destroy_max,,10234,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.destroy_max。未显示详细提示。,摧毁数量上限,Destroy Max,Destroy Max,base/localization/eng/ui.yml,552
+10177,id_obj_model_unit_kill,,10235,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.unit_kill。未显示详细提示。,摧毁单位,Kill Unit,Kill Unit,base/localization/eng/ui.yml,553
+10178,id_obj_model_prisoners,,10236,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.prisoners。未显示详细提示。,战俘,Prisoners,Prisoners,base/localization/eng/ui.yml,554
+10179,id_obj_reward_none,,10237,英中,ui,候选,0,1,2,,0,触发 entity_edit_menu.none。未显示详细提示。,无奖励,No Reward,No Reward,base/localization/eng/ui.yml,555
+10180,id_obj_reward_card,,10238,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.card。未显示详细提示。,卡牌,Card,Card,base/localization/eng/ui.yml,556
+10181,id_obj_reward_delay_unit,,10239,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.delay_unit。未显示详细提示。,延迟敌方单位抵达,Delay Enemy Unit,Delay Enemy Unit,base/localization/eng/ui.yml,557
+10182,id_obj_reward_hq_upgrade,,10240,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.hq_upgrade。未显示详细提示。,司令部升级,HQ Upgrade,HQ Upgrade,base/localization/eng/ui.yml,558
+10183,id_obj_reward_specialist,,10241,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.specialist。未显示详细提示。,配属分队,Specialist,Specialist,base/localization/eng/ui.yml,559
+10184,id_obj_reward_supply,,10242,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.supply。未显示详细提示。,补给,Supply,Supply,base/localization/eng/ui.yml,560
+10185,id_obj_reward_token,,10243,英中,ui,候选,0,2,1,,0,触发 entity_edit_menu.token。未显示详细提示。,令牌,Token,Token,base/localization/eng/ui.yml,561
+10186,id_obj_reward_prestige,,10244,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,声望,Prestige,声望,base/localization/eng/ui.yml,562
+10187,id_obj_reward_surrender_nation,,10245,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,使国家投降,Surrender Nation,投降国家,base/localization/eng/ui.yml,563
+10194,id_edit_engineering,,10252,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,工兵等级：{},Engineering level: {},工程建设等级：{},base/localization/eng/ui.yml,571
+10195,id_edit_engineering_suppression,,10253,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,工兵压制：{},Engineering suppression: {},工程建设压制：{},base/localization/eng/ui.yml,572
+10196,id_edit_logistics,,10254,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,后勤：{},Logistics: {},后勤：{},base/localization/eng/ui.yml,573
+10197,id_edit_logistics_suppression,,10255,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,后勤压制：{},Logistics suppression: {},后勤压制：{},base/localization/eng/ui.yml,574
+10198,id_edit_operations,,10256,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,作战：{},Operations: {},作战：{},base/localization/eng/ui.yml,575
+10199,id_edit_operations_suppression,,10257,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,作战压制：{},Operations suppression: {},作战压制：{},base/localization/eng/ui.yml,576
+10200,id_edit_force_pool,,10258,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,预备兵力池：{},Force Pool: {},兵库：{},base/localization/eng/ui.yml,577
+10201,id_edit_force_pool_suppression,,10259,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,预备兵力池压制：{},Force Pool suppression: {},兵库压制：{},base/localization/eng/ui.yml,578
+10202,id_edit_intel,,10260,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,情报：{},Intel: {},情报：{},base/localization/eng/ui.yml,579
+10203,id_edit_intel_suppression,,10261,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,情报压制：{},Intel suppression: {},情报压制：{},base/localization/eng/ui.yml,580
+10211,id_edit_hq_remove_general,,10269,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,移除将领,Remove general,移除通用,base/localization/eng/ui.yml,588
+10213,id_edit_hq_wrn_fp,,10271,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,司令部预备兵力池条目设置有误,HQ Force pool item incorrectly specified,总部兵库物品描述错误,base/localization/eng/ui.yml,590
+10214,id_edit_hq_wrn_nationality,,10272,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,必须设置司令部国籍,HQ nationality must be set,必须设置总部国籍,base/localization/eng/ui.yml,591
+10215,id_edit_hq_wrn_names,,10273,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,必须设置司令部简称（name_brief）和极简名称（name_super_brief）,HQ name_brief and and name_super_brief must be set,必须设置总部name_brief和name_super_brief,base/localization/eng/ui.yml,592
+10216,id_edit_select_nationality,,10274,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,选择国籍,Select Nationality,选择国籍,base/localization/eng/ui.yml,593
+10227,id_edit_unit_spec_0,,10285,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,配属分队1：{},Specialist 1: {},特种兵1：{},base/localization/eng/ui.yml,605
+10228,id_edit_unit_spec_1,,10286,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,配属分队2：{},Specialist 2: {},特种兵2：{},base/localization/eng/ui.yml,606
+10229,id_edit_unit_spec_2,,10287,英中,ui,未定位,0,0,0,{},0,未找到可核实的触发入口或拼键调用,配属分队3：{},Specialist 3: {},特种兵3：{},base/localization/eng/ui.yml,607
+10230,id_edit_unit_delete_spec,,10288,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,删除配属分队,DELETE SPECIALIST,删除特种兵,base/localization/eng/ui.yml,608
+10232,id_edit_unit_wrn_name_brief,,10290,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,必须设置单位简称（name_brief）,Unit name_brief must be set,必须设置单位name_brief,base/localization/eng/ui.yml,610
+10238,id_edit_scenario_trucks,,10296,英中,ui,仅引用,0,0,1,{},0,资源或程序中有引用，未闭合至绘制位置,卡车 {}（用英文逗号分隔）：,Trucks {} (comma separated):,卡车{}（逗号分隔）：,base/localization/eng/ui.yml,618
+10243,id_edit_scenario_weather_hint,,10301,英中,ui,仅引用,0,0,2,{},0,资源或程序中有引用，未闭合至绘制位置,天气提示：{},Weather hint: {},气候提示：{},base/localization/eng/ui.yml,623
+10245,id_set_command_authority1,,10303,英中,ui,仅引用,0,0,2,{},0,资源或程序中有引用，未闭合至绘制位置,玩家 1 的指挥机构：{},Command Authority P1: {},指挥部P1：{},base/localization/eng/ui.yml,625
+10246,id_set_command_authority2,,10304,英中,ui,仅引用,0,0,2,{},0,资源或程序中有引用，未闭合至绘制位置,玩家 2 的指挥机构：{},Command Authority P2: {},指挥部P1：{},base/localization/eng/ui.yml,626
+10251,id_add_scenario_wrn_playable_area,,10309,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,可玩区域格式错误,Error in playable area formatting,可玩区域格式错误,base/localization/eng/ui.yml,631
+10252,id_confirm_delete_variant,,10310,英中,ui,仅引用,0,0,1,{},0,资源或程序中有引用，未闭合至绘制位置,确定要删除剧本变体“{}”吗？,Are you sure you want to delete scenario variant '{}',你确定要删除场景变体“{}”,base/localization/eng/ui.yml,632
+10255,id_ai_new_hint,,10313,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,新提示,New hint,新提示,base/localization/eng/ui.yml,637
+10263,id_wrn_no_play_levels,,10321,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,至少选择一个难度,Select at least one difficulty,至少选择一个难度,base/localization/eng/ui.yml,645
+10264,id_wrn_no_description,,10322,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,添加提示描述,Add hint description,添加提示描述,base/localization/eng/ui.yml,646
+10282,id_ws_item_wrn_title,,10340,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,尚未填写物品标题，或标题超过 128 个字符,Item title not set or is longer than 128 characters,物品标题未设置或标题长度超过128个字符,base/localization/eng/ui.yml,666
+10283,id_ws_item_wrn_description,,10341,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,尚未填写物品描述，或描述超过 8000 个字符,Item description not set or is longer than 8000 characters,物品描述未设置或标题长度超过8000个字符,base/localization/eng/ui.yml,667
+10284,id_ws_item_uploaded,,10342,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,已成功上传至 Steam 创意工坊！,Steam Workshop upload succesful!,已成功上传至Steam创意工坊！,base/localization/eng/ui.yml,668
+10298,id_add_campaign_unit_to_scenario,,10356,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,将战役单位添加到剧本,Add campaign unit to scenario,将作战单位添至场景,base/localization/eng/ui.yml,683
+10299,id_add_campaign_hq_to_scenario,,10357,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,将战役司令部添加到剧本,Add campaign HQ to scenario,将作战总部添至场景,base/localization/eng/ui.yml,684
+10305,id_edit_pp_wrn_deploy_uvs,,10363,英中,ui,仅引用,0,0,2,,0,资源或程序中有引用，未闭合至绘制位置,预先部署的支援目标 UV 坐标格式错误,Error in prepositioned asset target uvs formatting,预放置资产目标坐标格式错误,base/localization/eng/ui.yml,691
+10312,id_env_name,,10370,英中,ui,仅引用,0,0,1,{},0,资源或程序中有引用，未闭合至绘制位置,环境：{},ENVIRONMENT: {},环境：{},base/localization/eng/ui.yml,701
+10344,id_P1,,10402,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,P1,P1,P1,base/localization/eng/ui.yml,737
+10345,id_P2,,10403,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,P2,P2,P2,base/localization/eng/ui.yml,738
+10346,id_wrn_theater_asset_invalid,,10404,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,战区支援数值格式无效,Invalid theater asset value formatting,无效的战区资产值格式,base/localization/eng/ui.yml,739
+10347,id_playable_area_entities_in_unplayable,,10405,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,新划定的不可玩区域内仍有实体！,There are entities in the new unplayable part!,There are entities in the new unplayable part!,base/localization/eng/ui.yml,742
+10348,id_playable_area_horizontal_line,,10406,英中,ui,仅引用,0,0,1,{} {},0,资源或程序中有引用，未闭合至绘制位置,水平线长度必须为偶数（{}，{}）！,"Horizontal line has to be of even length ({}, {})!","Horizontal line has to be of even length ({}, {})!",base/localization/eng/ui.yml,743
+10349,id_playable_area_side_line,,10407,英中,ui,仅引用,0,0,1,{} {},0,资源或程序中有引用，未闭合至绘制位置,侧边线必须满足 abs(dv)==abs(du)/2（{}，{}）！,"Line on a side has to have abs(dv)==abs(du)/2 ({}, {})!","Line on a side has to have abs(dv)==abs(du)/2 ({}, {})!",base/localization/eng/ui.yml,744
+10350,id_playable_area_corner_line,,10408,英中,ui,仅引用,0,0,1,{} {},0,资源或程序中有引用，未闭合至绘制位置,侧边线必须满足 abs(dv)==abs(du)/2（{}，{}）！,"Line on a side has to have abs(dv)==abs(du)/2 ({}, {})!","Line on a side has to have abs(dv)==abs(du)/2 ({}, {})!",base/localization/eng/ui.yml,745
+10351,id_playable_area_repeated_positions,,10409,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,可玩区域存在重复坐标！,Repeated playable area positions!,Repeated playable area positions!,base/localization/eng/ui.yml,746
+10352,id_playable_area_not_ccw,,10410,英中,ui,仅引用,0,0,1,,0,资源或程序中有引用，未闭合至绘制位置,必须按逆时针方向指定可玩区域！,Playable area must be specified in the counter-clockwise direction!,Playable area must be specified in the counter-clockwise direction!,base/localization/eng/ui.yml,747
+10353,id_pan,,10411,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,平移,Pan,平移,base/localization/eng/ui.yml,750
+10354,id_zoom,,10412,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,缩放,Zoom,缩放,base/localization/eng/ui.yml,751
+10355,id_rotate,,10413,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,旋转,Rotate,旋转,base/localization/eng/ui.yml,752
+10356,id_select,,10414,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,选择,Select,选择,base/localization/eng/ui.yml,753
+10357,id_deselect,,10415,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,取消选择,Deselect,取消选择,base/localization/eng/ui.yml,754
+10358,id_move,,10416,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,移动,Move,移动,base/localization/eng/ui.yml,755
+10359,id_extended_move,,10417,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,扩展移动,Extended Move,扩展移动,base/localization/eng/ui.yml,756
+10360,id_hover_for_odds,,10418,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,悬停查看攻击胜算,Hover for attack odds,悬停显示攻击预测信息,base/localization/eng/ui.yml,757
+10361,id_hover_losses,,10419,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,我方损失：敌方损失,OUR LOSSES : THEIR LOSSES,我方损失：敌方损失,base/localization/eng/ui.yml,758
+10362,id_wheel_for_attacks,,10420,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,滚动鼠标滚轮选择特殊攻击,Mouse Wheel for special attacks,鼠标滚轮选择特殊攻击,base/localization/eng/ui.yml,759
+10363,id_feint_attack,,10421,英中,ui,未定位,0,0,0,,0,未找到可核实的触发入口或拼键调用,佯攻,Feint Attack,佯攻,base/localization/eng/ui.yml,760
+10376,id_unit_name_brief_101_dot__Airborne,,10434,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第101空降师,101. Airborne,第101空降师,base/localization/eng/units.yml,14
+10378,id_unit_name_brief_101_dot__DIT,,10436,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第101师（DIT）,101. DIT,101. DIT,base/localization/eng/units.yml,16
+10398,id_unit_name_brief_102_dot__MD,,10456,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第102摩托化师,102. MD,第102摩托化师,base/localization/eng/units.yml,37
+10412,id_unit_name_brief_103_dot__TD,,10470,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第103坦克师,103. TD,第103坦克师,base/localization/eng/units.yml,51
+10414,id_unit_name_brief_104_dot__DF__singlequote_Mantova_singlequote_,,10472,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第104“曼托瓦”步兵师,104. DF 'Mantova',第104“曼图亚”步兵师,base/localization/eng/units.yml,53
+10435,id_unit_name_brief_106_dot__RC,,10493,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第106步兵军,106. RC,第106步枪军,base/localization/eng/units.yml,74
+10439,id_unit_name_brief_106_dot__TD,,10497,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第106坦克师,106. TD,第106坦克师,base/localization/eng/units.yml,78
+10443,id_unit_name_brief_107_dot__RBr,,10501,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第107步兵旅,107. RBr,第107步枪旅,base/localization/eng/units.yml,82
+10450,id_unit_name_brief_108_dot__GRD,,10508,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第108步兵师,108. GRD,第108近卫步枪师,base/localization/eng/units.yml,89
+10462,id_unit_name_brief_109_dot__Rifle_Reg_dot_,,10520,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第109步兵团,109. Rifle Reg.,第109步枪团,base/localization/eng/units.yml,101
+10468,id_unit_name_brief_10_dot__Bersaglieri_Reg_dot_,,10526,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第10轻步兵团,10. Bersaglieri Reg.,第10狙击兵团,base/localization/eng/units.yml,107
+10474,id_unit_name_brief_10_dot__Divizija,,10532,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,克罗地亚第10师,10. Divizija,第10师,base/localization/eng/units.yml,113
+10504,id_unit_name_brief_10_dot__Metaxas,,10562,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（10）,10. Metaxas,第10梅塔克萨斯军,base/localization/eng/units.yml,145
+10512,id_unit_name_brief_10_dot__PzGrD__lparenthesis_KG_rparenthesis_,,10570,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第10装甲掷弹兵师（战斗群）,10. PzGrD (KG),第10装甲掷弹兵师（战斗群）,base/localization/eng/units.yml,153
+10574,id_unit_name_brief_115_dot__RC,,10632,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第115步兵军,115. RC,第115步枪军,base/localization/eng/units.yml,215
+10587,id_unit_name_brief_116_dot__UR,,10645,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第116筑垒地域,116. UR,第116筑防区,base/localization/eng/units.yml,228
+10594,id_unit_name_brief_117_dot__RC,,10652,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第117步兵军,117. RC,第117步枪军,base/localization/eng/units.yml,235
+10604,id_unit_name_brief_118_dot__RC,,10662,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第118步兵军,118. RC,第118步枪军,base/localization/eng/units.yml,245
+10607,id_unit_name_brief_118e_RI,,10665,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,法国第118步兵团,118e RI,法国第118步兵团,base/localization/eng/units.yml,248
+10608,id_unit_name_brief_119_dot__Fortified_Region,,10666,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第119筑垒地域,119. Fortified Region,第119筑垒地域,base/localization/eng/units.yml,249
+10622,id_unit_name_brief_11_dot__Divizija,,10680,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,克罗地亚第11师,11. Divizija,克罗地亚第11师,base/localization/eng/units.yml,263
+10623,id_unit_name_brief_11_dot__GH,,10681,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,匈牙利第11步兵师,11. GH,匈牙利第11步兵师,base/localization/eng/units.yml,264
+10632,id_unit_name_brief_11_dot__Gyalogdand_r,,10690,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,匈牙利第11步兵旅,11. Gyalogdandár,第11步兵旅,base/localization/eng/units.yml,273
+10633,id_unit_name_brief_11_dot__Hadoszt_ly_,,10691,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,匈牙利第11师,11. Hadosztály ,匈牙利第11师 ,base/localization/eng/units.yml,274
+10660,id_unit_name_brief_11_dot__SS_minus_Fwg_minus_PzGrD__singlequote_Norland_singlequote_,,10718,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军第11“北欧”志愿装甲掷弹兵师,11. SS-Fwg-PzGrD 'Norland',党卫军第11“北欧”志愿装甲掷弹兵师,base/localization/eng/units.yml,302
+10670,id_unit_name_brief_11th_ID,,10728,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第11步兵师,11th ID,第11步兵师,base/localization/eng/units.yml,313
+10679,id_unit_name_brief_121_dot__ID__lparenthesis_Ma_rparenthesis_,,10737,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第121步兵师（主力）,121. ID (Ma),第121步兵师（主力）,base/localization/eng/units.yml,322
+10707,id_unit_name_brief_126_RD,,10765,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第126步兵师,126 RD,第126步枪师,base/localization/eng/units.yml,350
+10709,id_unit_name_brief_126_dot__GRD,,10767,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第126步兵师,126. GRD,第126近卫步枪师,base/localization/eng/units.yml,352
+10711,id_unit_name_brief_126_dot__ID__lparenthesis_2_rparenthesis_,,10769,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第126步兵师（2）,126. ID (2),第126步兵师（2）,base/localization/eng/units.yml,354
+10720,id_unit_name_brief_127_dot__GRD,,10778,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第127步兵师,127. GRD,第127近卫步枪师,base/localization/eng/units.yml,363
+10762,id_unit_name_brief_12_dot__Hadoszt_ly_,,10820,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,匈牙利第12师,12. Hadosztály ,匈牙利第12师 ,base/localization/eng/units.yml,405
+10770,id_unit_name_brief_12_dot__Metaxas,,10828,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（12）,12. Metaxas,第12梅塔克萨斯军,base/localization/eng/units.yml,413
+10811,id_unit_name_brief_132_dot__ID__lparenthesis_Ma_rparenthesis_,,10869,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第132步兵师（主力）,132. ID (Ma),第132步兵师（主力）,base/localization/eng/units.yml,456
+10827,id_unit_name_brief_133_dot__Infantry_Bde_dot___lparenthesis_L_rparenthesis_,,10885,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第133步兵旅（车载）,133. Infantry Bde. (L),第133步兵旅（车运）,base/localization/eng/units.yml,472
+10873,id_unit_name_brief_13_dot__DP,,10931,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第13波兰步兵师,13. DP,第13波兰步兵师,base/localization/eng/units.yml,522
+10882,id_unit_name_brief_13_dot__Hercegova_ka_Div_dot_,,10940,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第13黑塞哥维那步兵师,13. Hercegovačka Div.,第13黑塞哥维那步兵师,base/localization/eng/units.yml,533
+10891,id_unit_name_brief_13_dot__Metaxas,,10949,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（13）,13. Metaxas,第13梅塔克萨斯军,base/localization/eng/units.yml,542
+10907,id_unit_name_brief_141_dot__RCT,,10965,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第141团战斗队,141. RCT,第141团战斗队,base/localization/eng/units.yml,559
+10911,id_unit_name_brief_142_dot__RCT,,10969,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第142团战斗队,142. RCT,第142团战斗队,base/localization/eng/units.yml,563
+10915,id_unit_name_brief_143_dot__RCT,,10973,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第143团战斗队,143. RCT,第143团战斗队,base/localization/eng/units.yml,567
+10954,id_unit_name_brief_14_dot__Reg_dot_,,11012,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,挪威第14步兵团,14. Reg.,第14步兵团,base/localization/eng/units.yml,606
+10955,id_unit_name_brief_14_dot__Rifle_Bde_dot_,,11013,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第14步兵旅,14. Rifle Bde.,第14步枪旅,base/localization/eng/units.yml,607
+10962,id_unit_name_brief_14_dot__divisioona,,11020,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第14师,14. divisioona,第14师,base/localization/eng/units.yml,614
+10987,id_unit_name_brief_153_dot__MD,,11045,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第153摩托化师,153. MD,第153摩托化师,base/localization/eng/units.yml,641
+10995,id_unit_name_brief_155_dot__UR,,11053,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第155筑垒地域,155. UR,第155筑防区,base/localization/eng/units.yml,649
+10998,id_unit_name_brief_156_dot__FR,,11056,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第156筑垒地域,156. FR,第156驻防军,base/localization/eng/units.yml,652
+10999,id_unit_name_brief_156_dot__Inf_dot__Reg_dot___lparenthesis_1_rparenthesis_,,11057,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第156步兵团（1）,156. Inf. Reg. (1),第156步兵团（1）,base/localization/eng/units.yml,653
+11000,id_unit_name_brief_156_dot__Inf_dot__Reg_dot___lparenthesis_2_rparenthesis_,,11058,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第156步兵团（2）,156. Inf. Reg. (2),第156步兵团（2）,base/localization/eng/units.yml,655
+11003,id_unit_name_brief_157_dot__RCT,,11061,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第157团战斗队,157. RCT,第157团战斗队,base/localization/eng/units.yml,659
+11026,id_unit_name_brief_15_dot__Divizija,,11084,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,克罗地亚第15师,15. Divizija,克罗地亚第15师,base/localization/eng/units.yml,682
+11055,id_unit_name_brief_15_dot__Reg_dot_,,11113,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,挪威第15步兵团,15. Reg.,第15步兵团,base/localization/eng/units.yml,712
+11057,id_unit_name_brief_15_dot__Rifle_Bde_dot_,,11115,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第15步兵旅,15. Rifle Bde.,第15步枪旅,base/localization/eng/units.yml,714
+11063,id_unit_name_brief_15_dot__Tank_Corps,,11121,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第15坦克军,15. Tank Corps,第15坦克军团,base/localization/eng/units.yml,720
+11066,id_unit_name_brief_15_dot__Zetska_Div_dot_,,11124,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第15采茨卡步兵师,15. Zetska Div.,第15采茨卡步兵师,base/localization/eng/units.yml,723
+11096,id_unit_name_brief_166_dot__CD,,11154,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第166骑兵师,166. CD,第166骑兵师,base/localization/eng/units.yml,753
+11104,id_unit_name_brief_167_dot__ID__lparenthesis_Ma_rparenthesis_,,11162,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第167步兵师（主力）,167. ID (Ma),第167步兵师（主力）,base/localization/eng/units.yml,761
+11130,id_unit_name_brief_16_dot__Brigade_Group,,11188,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第16旅战斗群,16. Brigade Group,第16旅战斗群,base/localization/eng/units.yml,788
+11148,id_unit_name_brief_16_dot__Metaxas,,11206,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（16）,16. Metaxas,第16梅塔克萨斯军,base/localization/eng/units.yml,807
+11154,id_unit_name_brief_16_dot__PzD__lparenthesis_Ma_rparenthesis_,,11212,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第16装甲师（主力）,16. PzD (Ma),第16装甲师（主力）,base/localization/eng/units.yml,813
+11167,id_unit_name_brief_16_dot__Reg_dot_,,11225,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,挪威第16步兵团,16. Reg.,第16步兵团,base/localization/eng/units.yml,826
+11182,id_unit_name_brief_170_dot__ID__lparenthesis_KG_rparenthesis_,,11240,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第170步兵师（战斗群）,170. ID (KG),第170步兵师（战斗群）,base/localization/eng/units.yml,842
+11205,id_unit_name_brief_178_dot__Rifle_Division,,11263,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第178步兵师,178. Rifle Division,第178步枪师,base/localization/eng/units.yml,867
+11206,id_unit_name_brief_179_dot__RCT,,11264,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第179团战斗队,179. RCT,第179团战斗队,base/localization/eng/units.yml,868
+11214,id_unit_name_brief_17_dot__DI,,11272,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,法国第17步兵师,17. DI,法国第17步兵师,base/localization/eng/units.yml,876
+11229,id_unit_name_brief_17_dot__PzC__lparenthesis_KG_rparenthesis_,,11287,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第17装甲军团（战斗群）,17. PzC (KG),第17装甲军团（战斗群）,base/localization/eng/units.yml,891
+11249,id_unit_name_brief_180_dot__RCT,,11307,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第180团战斗队,180. RCT,第180团战斗队,base/localization/eng/units.yml,912
+11263,id_unit_name_brief_184_dot__DF__singlequote_Nembo_singlequote_,,11321,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第184“雨云”步兵师,184. DF 'Nembo',第184“雨云”步兵师,base/localization/eng/units.yml,926
+11309,id_unit_name_brief_18_dot__Metaxas,,11367,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（18）,18. Metaxas,第18梅塔克萨斯军,base/localization/eng/units.yml,974
+11314,id_unit_name_brief_18_dot__PzGrD__lparenthesis_Tle_rparenthesis_,,11372,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第18装甲掷弹兵师（一部）,18. PzGrD (Tle),第18装甲掷弹兵师（分支）,base/localization/eng/units.yml,979
+11319,id_unit_name_brief_18_dot__Res_ID,,11377,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第18预备役步兵师,18. Res ID,第18预备役步兵师,base/localization/eng/units.yml,984
+11320,id_unit_name_brief_18_dot__Rifle_Bde_dot_,,11378,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第18步兵旅,18. Rifle Bde.,第18步枪旅,base/localization/eng/units.yml,985
+11347,id_unit_name_brief_196_dot__ID__lparenthesis_KG_rparenthesis_,,11405,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第196步兵师（战斗群）,196. ID (KG),第196步兵师（战斗群）,base/localization/eng/units.yml,1013
+11348,id_unit_name_brief_196_dot__ID__lparenthesis_Ma_rparenthesis_,,11406,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第196步兵师（主力）,196. ID (Ma),第196步兵师（主力）,base/localization/eng/units.yml,1014
+11372,id_unit_name_brief_19_dot__Guards_RD,,11430,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第19步兵师,19. Guards RD,第19近卫步枪师,base/localization/eng/units.yml,1038
+11381,id_unit_name_brief_19_dot__Metaxas,,11439,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（19）,19. Metaxas,第19梅塔克萨斯军,base/localization/eng/units.yml,1047
+11406,id_unit_name_brief_1__ampersand__2_dot__BR_Abn_Bdes,,11464,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,英国第1和第2空降旅,1 & 2. BR Abn Bdes,英国第1和第2空降旅,base/localization/eng/units.yml,1073
+11416,id_unit_name_brief_1_dot__Airborne_Brigade,,11474,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1空降旅,1. Airborne Brigade,第1空降旅,base/localization/eng/units.yml,1083
+11426,id_unit_name_brief_1_dot__Army_Tank_Bde_dot_,,11484,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1陆军坦克旅,1. Army Tank Bde.,第1军坦克旅,base/localization/eng/units.yml,1093
+11431,id_unit_name_brief_1_dot__BR_Abn__lparenthesis_2_rparenthesis_,,11489,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,英国第1空降部队（2）,1. BR Abn (2),英国第1空降旅（2）,base/localization/eng/units.yml,1099
+11434,id_unit_name_brief_1_dot__BR_Gds_dot__Bde_dot_,,11492,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,英国第1近卫旅,1. BR Gds. Bde.,英国第1近卫旅,base/localization/eng/units.yml,1102
+11472,id_unit_name_brief_1_dot__DMI,,11530,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1摩托化步兵师,1. DMI,第1摩托化步兵师,base/localization/eng/units.yml,1140
+11502,id_unit_name_brief_1_dot__GOIBr,,11560,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第1独立特种工兵旅,1. GOIBr,1. GOIBr,base/localization/eng/units.yml,1170
+11508,id_unit_name_brief_1_dot__GUR,,11566,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第1筑垒地域,1. GUR,第1近卫筑防区,base/localization/eng/units.yml,1176
+11516,id_unit_name_brief_1_dot__Gebirgs_dot_,,11574,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1山地师,1. Gebirgs.,第1Gebirgs.,base/localization/eng/units.yml,1184
+11548,id_unit_name_brief_1_dot__ID_168_dot__RCT,,11606,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1步兵师第168团战斗队,1. ID 168. RCT,第1步兵师第168团战斗队,base/localization/eng/units.yml,1220
+11571,id_unit_name_brief_1_dot__LwFD__lparenthesis_Ma_rparenthesis_,,11629,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德国第1空军野战师（主力）,1. LwFD (Ma),德国第1空军野战师（主力）,base/localization/eng/units.yml,1246
+11572,id_unit_name_brief_1_dot__LwFD__lparenthesis_Tle_rparenthesis_,,11630,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德国第1空军野战师（一部）,1. LwFD (Tle),德国第1空军野战师（分支）,base/localization/eng/units.yml,1247
+11588,id_unit_name_brief_1_dot__PL_Mtn,,11646,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,波兰第1山地旅,1. PL Mtn,1. PL Mtn,base/localization/eng/units.yml,1263
+11600,id_unit_name_brief_1_dot__PzgrD,,11658,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第1装甲掷弹兵师,1. PzgrD,第1装甲掷弹兵师,base/localization/eng/units.yml,1275
+11602,id_unit_name_brief_1_dot__R_Bde_dot_,,11660,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1步兵旅,1. Rifle Bde.,第1步枪旅,base/localization/eng/units.yml,1277
+11628,id_unit_name_brief_1_dot__US_Arm_CCC,,11686,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,美军第1装甲师C战斗群,1. US Arm CCC,美国第1装甲师C战斗指挥部,base/localization/eng/units.yml,1307
+11629,id_unit_name_brief_1_dot__US_Arm_CCD,,11687,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,美军第1装甲师D战斗群,1. US Arm CCD,美国第1装甲师D战斗指挥部,base/localization/eng/units.yml,1308
+11671,id_unit_name_brief_1er_RTM,,11729,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,摩洛哥第1散兵团,1er RTM,摩洛哥第1散兵团,base/localization/eng/units.yml,1353
+11674,id_unit_name_brief_1st_Commando_Bde_dot_,,11732,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1突击旅,1st Commando Bde.,第1突击旅,base/localization/eng/units.yml,1356
+11675,id_unit_name_brief_1st_ID,,11733,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第1步兵师,1st ID,第1步兵师,base/localization/eng/units.yml,1357
+11676,id_unit_name_brief_1st_Polish_Para_Bde_dot_,,11734,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,波兰第1伞兵旅,1st Polish Para Bde.,波兰第1伞兵旅,base/localization/eng/units.yml,1358
+11693,id_unit_name_brief_203_dot__ID__lparenthesis_Ma_rparenthesis_,,11751,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第203步兵师（主力）,203. ID (Ma),第203步兵师（主力）,base/localization/eng/units.yml,1375
+11694,id_unit_name_brief_203_dot__ID__lparenthesis_Tle_rparenthesis_,,11752,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第203步兵师（一部）,203. ID (Tle),第203步兵师（分支）,base/localization/eng/units.yml,1376
+11698,id_unit_name_brief_204__DC,,11756,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第204海岸师,204ª DC,第204海岸师,base/localization/eng/units.yml,1380
+11702,id_unit_name_brief_205__DC,,11760,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第205海岸师,205ª DC,第205海岸师,base/localization/eng/units.yml,1384
+11704,id_unit_name_brief_205_dot__ID__lparenthesis_Ma_rparenthesis_,,11762,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第205步兵师（主力）,205. ID (Ma),第205步兵师（主力）,base/localization/eng/units.yml,1386
+11705,id_unit_name_brief_205_dot__ID__lparenthesis_Tle_rparenthesis_,,11763,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第205步兵师（一部）,205. ID (Tle),第205步兵师（分支）,base/localization/eng/units.yml,1387
+11727,id_unit_name_brief_20__DF__singlequote_Friuli_singlequote_,,11785,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第20“弗留利”步兵师,20ª DF 'Friuli',第20“弗留利”步兵师,base/localization/eng/units.yml,1409
+11744,id_unit_name_brief_20_dot__ID__lparenthesis_KG_rparenthesis_,,11802,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第20步兵师（战斗群）,20. ID (KG),第20步兵师（战斗群）,base/localization/eng/units.yml,1427
+11760,id_unit_name_brief_20_dot__PzGrD__lparenthesis_Tle_rparenthesis_,,11818,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第20装甲掷弹兵师（一部）,20. PzGrD (Tle),第20装甲掷弹兵师（分支）,base/localization/eng/units.yml,1443
+11764,id_unit_name_brief_20_dot__Rifle_Bde_dot_,,11822,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第20步兵旅,20. Rifle Bde.,第20步枪旅,base/localization/eng/units.yml,1447
+11777,id_unit_name_brief_211_dot__CD,,11835,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第211海岸师,211. CD,第211骑兵师,base/localization/eng/units.yml,1460
+11783,id_unit_name_brief_212_dot__CD,,11841,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第212海岸师,212. CD,第212骑兵师,base/localization/eng/units.yml,1466
+11785,id_unit_name_brief_212_dot__ID__lparenthesis_KG_rparenthesis_,,11843,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第212步兵师（战斗群）,212. ID (KG),第212步兵师（战斗群）,base/localization/eng/units.yml,1468
+11786,id_unit_name_brief_212_dot__ID__lparenthesis_Ma_rparenthesis_,,11844,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第212步兵师（主力）,212. ID (Ma),第212步兵师（主力）,base/localization/eng/units.yml,1469
+11787,id_unit_name_brief_212_dot__ID__lparenthesis_Tle_rparenthesis_,,11845,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第212步兵师（一部）,212. ID (Tle),第212步兵师（分支）,base/localization/eng/units.yml,1470
+11804,id_unit_name_brief_214_dot__CD,,11862,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第214海岸师,214. CD,第214骑兵师,base/localization/eng/units.yml,1489
+11807,id_unit_name_brief_214_dot__ID__lparenthesis_Tle_rparenthesis_,,11865,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第214步兵师（一部）,214. ID (Tle),第214步兵师（分支）,base/localization/eng/units.yml,1492
+11817,id_unit_name_brief_216_dot__KG,,11875,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第216战斗群,216. KG,第216战斗群,base/localization/eng/units.yml,1502
+11843,id_unit_name_brief_21_dot__East_African_Bde_dot_,,11901,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,东非第21旅,21. East African Bde.,东非第21旅,base/localization/eng/units.yml,1528
+11849,id_unit_name_brief_21_dot__Hadoszt_ly_,,11907,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,匈牙利第21师,21. Hadosztály ,匈牙利第21师 ,base/localization/eng/units.yml,1534
+11877,id_unit_name_brief_21e_RI,,11935,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,法国第21步兵团,21e RI,法国第21步兵团,base/localization/eng/units.yml,1562
+11879,id_unit_name_brief_221_dot__GRD,,11937,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第221步兵师,221. GRD,第221近卫步枪师,base/localization/eng/units.yml,1564
+11892,id_unit_name_brief_225__DC,,11950,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第225海岸师,225ª DC,第225海岸师,base/localization/eng/units.yml,1577
+11896,id_unit_name_brief_226__DC,,11954,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第226海岸师,226ª DC,第226海岸师,base/localization/eng/units.yml,1581
+11901,id_unit_name_brief_227_dot__CD,,11959,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第227海岸师,227. CD,第227骑兵师,base/localization/eng/units.yml,1586
+11932,id_unit_name_brief_22_dot__R_Bde_dot_,,11990,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第22步兵旅,22. Rifle Bde.,第22步枪旅,base/localization/eng/units.yml,1622
+11945,id_unit_name_brief_230_dot__DBAF,,12003,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第230高山要塞半旅,230. DBAF,第230高山要塞半旅,base/localization/eng/units.yml,1635
+11994,id_unit_name_brief_23_dot__NKVD_MRD,,12052,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,内务人民委员部第23摩托化步兵师,23. NKVD MRD,第23内务人民委员部摩托化步枪师,base/localization/eng/units.yml,1684
+12004,id_unit_name_brief_23_dot__Rifle_Bde_dot_,,12062,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第23步兵旅,23. Rifle Bde.,第23步枪旅,base/localization/eng/units.yml,1694
+12013,id_unit_name_brief_23_dot__junk,,12071,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第23占位部队,23. junk,沿海第23师,base/localization/eng/units.yml,1705
+12051,id_unit_name_brief_24_dot__Army__lparenthesis_4_rparenthesis_,,12109,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第24集团军（4）,24. Army (4),第24军（4）,base/localization/eng/units.yml,1743
+12081,id_unit_name_brief_24_dot__R_Bde_dot_,,12139,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第24步兵旅,24. Rifle Bde.,第24步枪旅,base/localization/eng/units.yml,1774
+12088,id_unit_name_brief_24e_RIC,,12146,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第24殖民地步兵团,24e RIC,第24殖民地步兵团,base/localization/eng/units.yml,1781
+12102,id_unit_name_brief_253_dot__ID__lparenthesis_Ma_rparenthesis_,,12160,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第253步兵师（主力）,253. ID (Ma),第253步兵师（主力）,base/localization/eng/units.yml,1795
+12107,id_unit_name_brief_254_dot__Indian_Bde_dot_,,12165,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,印度第254旅,254. Indian Bde.,第254印度旅,base/localization/eng/units.yml,1800
+12119,id_unit_name_brief_256_dot__ID__lparenthesis_Rst_rparenthesis_,,12177,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第256步兵师（残部）,256. ID (Rst),第256步兵师（残部）,base/localization/eng/units.yml,1814
+12123,id_unit_name_brief_257_dot__ID__lparenthesis_KG_rparenthesis_,,12181,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第257步兵师（战斗群）,257. ID (KG),第257步兵师（战斗群）,base/localization/eng/units.yml,1818
+12132,id_unit_name_brief_259_dot__KG,,12190,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第259战斗群,259. KG,第259战斗群,base/localization/eng/units.yml,1827
+12154,id_unit_name_brief_25_dot__PzD__lparenthesis_Ma_rparenthesis_,,12212,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第25装甲师（主力）,25. PzD (Ma),第25装甲师（主力）,base/localization/eng/units.yml,1849
+12156,id_unit_name_brief_25_dot__PzD__lparenthesis_Tle_rparenthesis_,,12214,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第25装甲师（一部）,25. PzD (Tle),第25装甲师（分支）,base/localization/eng/units.yml,1851
+12161,id_unit_name_brief_25_dot__R_Bde_dot_,,12219,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第25步兵旅,25. Rifle Bde.,第25步枪旅,base/localization/eng/units.yml,1856
+12178,id_unit_name_brief_263_dot__ID__lparenthesis_KG_rparenthesis_,,12236,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第263步兵师（战斗群）,263. ID (KG),第263步兵师（战斗群）,base/localization/eng/units.yml,1873
+12206,id_unit_name_brief_26_dot__East_African_Bde_dot_,,12264,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,东非第26旅,26. East African Bde.,东非第26旅,base/localization/eng/units.yml,1901
+12211,id_unit_name_brief_26_dot__ID__lparenthesis_KG_rparenthesis_,,12269,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第26步兵师（战斗群）,26. ID (KG),第26步兵师（战斗群）,base/localization/eng/units.yml,1906
+12212,id_unit_name_brief_26_dot__ID__lparenthesis_Ma_rparenthesis_,,12270,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第26步兵师（主力）,26. ID (Ma),第26步兵师（主力）,base/localization/eng/units.yml,1907
+12213,id_unit_name_brief_26_dot__ID__lparenthesis_Tle_rparenthesis_,,12271,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第26步兵师（一部）,26. ID (Tle),第26步兵师（分支）,base/localization/eng/units.yml,1908
+12218,id_unit_name_brief_26_dot__RCT_comma__1_dot__US_ID,,12276,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,美军第1步兵师第26团战斗队,"26. RCT, 1. US ID",第26团战斗队，美国第1步兵师,base/localization/eng/units.yml,1913
+12221,id_unit_name_brief_26_dot__Rifle_Bde_dot_,,12279,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第26步兵旅,26. Rifle Bde.,第26步枪旅,base/localization/eng/units.yml,1916
+12231,id_unit_name_brief_271_dot__Sich,,12289,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第271警备师,271. Sich,第271警备师,base/localization/eng/units.yml,1926
+12239,id_unit_name_brief_274_dot__ID,,12297,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第274步兵师,274. ID,第274步兵师,base/localization/eng/units.yml,1934
+12254,id_unit_name_brief_27__DF__doublequote_Brescia_doublequote_,,12312,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第27“布雷西亚”步兵师,"27ª DF ""Brescia""",第27“布雷西亚”步兵师,base/localization/eng/units.yml,1949
+12266,id_unit_name_brief_27_dot__GRD,,12324,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第27步兵师,27. GRD,近卫第27步枪师,base/localization/eng/units.yml,1961
+12274,id_unit_name_brief_27_dot__Rifle_Bde_dot_,,12332,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第27步兵旅,27. Rifle Bde.,第27步枪旅,base/localization/eng/units.yml,1969
+12320,id_unit_name_brief_28_dot__Army__lparenthesis_4_rparenthesis_,,12378,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第28集团军（4）,28. Army (4),第28军（4）,base/localization/eng/units.yml,2017
+12341,id_unit_name_brief_28_dot__Rifle_Bde_dot_,,12399,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第28步兵旅,28. Rifle Bde.,第28步枪旅,base/localization/eng/units.yml,2038
+12398,id_unit_name_brief_29_dot__BR_Armd_Bde,,12456,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,英国第29装甲旅,29. BR Armd Bde,英国第29装甲旅,base/localization/eng/units.yml,2099
+12435,id_unit_name_brief_2_dot__BR_Abn_Bde,,12493,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,英国第2空降旅,2. BR Abn Bde,英国第2空降旅,base/localization/eng/units.yml,2139
+12453,id_unit_name_brief_2_dot__DC,,12511,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,法国第2骑兵师,2. DC,法国第2骑兵师,base/localization/eng/units.yml,2157
+12460,id_unit_name_brief_2_dot__DIC,,12518,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,殖民地第2步兵师,2. DIC,殖民地第2步兵师,base/localization/eng/units.yml,2164
+12473,id_unit_name_brief_2_dot__Divizija,,12531,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,克罗地亚第2师,2. Divizija,克罗地亚第2师,base/localization/eng/units.yml,2177
+12508,id_unit_name_brief_2_dot__ID,,12566,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第2步兵师,2. ID,第2步兵师,base/localization/eng/units.yml,2212
+12523,id_unit_name_brief_2_dot__Metaxas,,12581,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（2）,2. Metaxas,第2梅塔克萨斯军,base/localization/eng/units.yml,2227
+12531,id_unit_name_brief_2_dot__PL_Mtn,,12589,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,波兰第2山地旅,2. PL Mtn,2. PL Mtn,base/localization/eng/units.yml,2235
+12539,id_unit_name_brief_2_dot__PzgrD,,12597,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第2装甲掷弹兵师,2. PzgrD,第2装甲掷弹兵师,base/localization/eng/units.yml,2243
+12560,id_unit_name_brief_2_dot__US_Armd,,12618,英中,units,候选,0,2,4,,0,剧本编辑器初始化短名框。未见回填部队全称框。,美军第2装甲师,2. US Armd,美国第2装甲师,base/localization/eng/units.yml,2265
+12587,id_unit_name_brief_2e_Division_Blind_e,,12645,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,法国第2装甲师,2e Division Blindée,法国第2装甲师,base/localization/eng/units.yml,2294
+12590,id_unit_name_brief_2er_RTM,,12648,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,摩洛哥第2散兵团,2er RTM,摩洛哥第2散兵团,base/localization/eng/units.yml,2297
+12595,id_unit_name_brief_2nd_ID,,12653,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第2步兵师,2nd ID,第2步兵师,base/localization/eng/units.yml,2302
+12596,id_unit_name_brief_2nd_Independent_Para_Bde_dot_,,12654,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第2独立伞兵旅,2nd Independent Para Bde.,第2独立伞兵旅,base/localization/eng/units.yml,2303
+12598,id_unit_name_brief_2nd_RTR,,12656,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第2皇家坦克团,2nd RTR,第2皇家坦克团,base/localization/eng/units.yml,2305
+12618,id_unit_name_brief_307_dot__Rifle_Division,,12676,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第307步兵师,307. Rifle Division,第307步枪师,base/localization/eng/units.yml,2327
+12624,id_unit_name_brief_30__DF__singlequote_Sabauda_singlequote_,,12682,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第30“萨伏伊”步兵师,30ª DF 'Sabauda',第30“塞巴达”步兵师,base/localization/eng/units.yml,2333
+12629,id_unit_name_brief_30_dot__DI_Alp,,12687,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第30山地步兵师,30. DI Alp,第30山地步兵师,base/localization/eng/units.yml,2338
+12630,id_unit_name_brief_30_dot__DP,,12688,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第30波兰步兵师,30. DP,第30波兰步兵师,base/localization/eng/units.yml,2339
+12643,id_unit_name_brief_30_dot__Rifle_Bde_dot_,,12701,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第30步兵旅,30. Rifle Bde.,第30步枪旅,base/localization/eng/units.yml,2352
+12672,id_unit_name_brief_31__DF__singlequote_Calabria_singlequote_,,12730,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第31“卡拉布里亚”步兵师,31ª DF 'Calabria',第31“卡拉布里亚”步兵师,base/localization/eng/units.yml,2381
+12686,id_unit_name_brief_31_dot__Kosovska_Div_dot_,,12744,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第31科索沃步兵师,31. Kosovska Div.,第31科索沃步兵师,base/localization/eng/units.yml,2395
+12690,id_unit_name_brief_31_dot__Rifle_Bde_dot_,,12748,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第31步兵旅,31. Rifle Bde.,第31步枪旅,base/localization/eng/units.yml,2399
+12717,id_unit_name_brief_325_dot__Glider_Rgt,,12775,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第325滑翔步兵团,325. Glider Rgt,第325滑翔步兵团,base/localization/eng/units.yml,2426
+12744,id_unit_name_brief_32_dot__Army_Tank_Bde_dot_,,12802,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第32陆军坦克旅,32. Army Tank Bde.,第32军坦克旅,base/localization/eng/units.yml,2453
+12746,id_unit_name_brief_32_dot__DF__singlequote_Marche_singlequote_,,12804,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第32“马尔凯”步兵师,32. DF 'Marche',第32马尔什步兵师,base/localization/eng/units.yml,2455
+12748,id_unit_name_brief_32_dot__DI_Alp,,12806,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第32山地步兵师,32. DI Alp,第32山地步兵师,base/localization/eng/units.yml,2457
+12753,id_unit_name_brief_32_dot__ID__lparenthesis_KG_rparenthesis_,,12811,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第32步兵师（战斗群）,32. ID (KG),第32步兵师（战斗群）,base/localization/eng/units.yml,2462
+12783,id_unit_name_brief_333_dot__Rifle_Division,,12841,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第333步兵师,333. Rifle Division,第333步枪师,base/localization/eng/units.yml,2492
+12802,id_unit_name_brief_337_dot__VGD,,12860,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第337国民掷弹兵师,337. VGD,第337国民掷弹兵师,base/localization/eng/units.yml,2511
+12813,id_unit_name_brief_33_dot__CD,,12871,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第33骑兵师,33. CD,第33骑兵师,base/localization/eng/units.yml,2522
+12852,id_unit_name_brief_348_dot__ID,,12910,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第348步兵师,348. ID,第348步兵师,base/localization/eng/units.yml,2561
+12856,id_unit_name_brief_349_dot__GrD__lparenthesis_Ma_rparenthesis_,,12914,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第349掷弹兵师（主力）,349. GrD (Ma),第349掷弹兵师（主力）,base/localization/eng/units.yml,2565
+12857,id_unit_name_brief_349_dot__GrD__lparenthesis_Tle_rparenthesis_,,12915,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第349掷弹兵师（一部）,349. GrD (Tle),第349掷弹兵师（分支）,base/localization/eng/units.yml,2566
+12871,id_unit_name_brief_34_dot__RD,,12929,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第34步兵师,34. RD,第34步枪师,base/localization/eng/units.yml,2580
+12872,id_unit_name_brief_34_dot__Rifle_Bde_dot_,,12930,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第34步兵旅,34. Rifle Bde.,第34步枪旅,base/localization/eng/units.yml,2581
+12923,id_unit_name_brief_35_dot__Rifle_Bde_dot_,,12981,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第35步兵旅,35. Rifle Bde.,第35步枪旅,base/localization/eng/units.yml,2634
+12926,id_unit_name_brief_35_dot__SS_minus_Pol_minus_GrD,,12984,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军第35警察掷弹兵师,35. SS-Pol-GrD,党卫军第35警察掷弹兵师,base/localization/eng/units.yml,2637
+12951,id_unit_name_brief_367_dot__ID__lparenthesis_KG_rparenthesis_,,13009,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第367步兵师（战斗群）,367. ID (KG),第367步兵师（战斗群）,base/localization/eng/units.yml,2663
+12952,id_unit_name_brief_367_dot__ID__lparenthesis_Ma_rparenthesis_,,13010,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第367步兵师（主力）,367. ID (Ma),第367步兵师（主力）,base/localization/eng/units.yml,2664
+12980,id_unit_name_brief_36_dot__Rifle_Bde_dot_,,13038,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第36步兵旅,36. Rifle Bde.,第36步枪旅,base/localization/eng/units.yml,2693
+12982,id_unit_name_brief_36_dot__SS_minus_Pol_minus_GrD,,13040,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军第36警察掷弹兵师,36. SS-Pol-GrD,党卫军第36警察掷弹兵师,base/localization/eng/units.yml,2695
+12988,id_unit_name_brief_36_dot__WGrD_minus_SS,,13046,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军第36武装掷弹兵师,36. WGrD-SS,党卫军第36武装掷弹兵师,base/localization/eng/units.yml,2702
+13008,id_unit_name_brief_376_dot__ID__lparenthesis_Ma_rparenthesis_,,13066,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第376步兵师（主力）,376. ID (Ma),第376步兵师（主力）,base/localization/eng/units.yml,2722
+13015,id_unit_name_brief_379_dot__ID,,13073,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第379步兵师,379. ID,第379步兵师,base/localization/eng/units.yml,2729
+13093,id_unit_name_brief_390_dot__RD,,13151,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第390步兵师,390. RD,第390步枪师,base/localization/eng/units.yml,2808
+13114,id_unit_name_brief_396_dot__RD,,13172,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第396步兵师,396. RD,第396步枪师,base/localization/eng/units.yml,2829
+13121,id_unit_name_brief_397_dot__Sich,,13179,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第397警备师,397. Sich,第397警备师,base/localization/eng/units.yml,2836
+13123,id_unit_name_brief_398_dot__RD,,13181,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第398步兵师,398. RD,第398步枪师,base/localization/eng/units.yml,2838
+13131,id_unit_name_brief_39_dot__GRD,,13189,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第39步兵师,39. GRD,近卫第39步枪师,base/localization/eng/units.yml,2846
+13137,id_unit_name_brief_39_dot__KG,,13195,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第39战斗群,39. KG,第39战斗群,base/localization/eng/units.yml,2852
+13139,id_unit_name_brief_39_dot__RD,,13197,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第39步兵师,39. RD,第39步枪师,base/localization/eng/units.yml,2854
+13141,id_unit_name_brief_39_dot__Rifle_Bde_dot_,,13199,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第39步兵旅,39. Rifle Bde.,第39步枪旅,base/localization/eng/units.yml,2856
+13150,id_unit_name_brief_3_dot__Airborne_Brigade,,13208,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第3空降旅,3. Airborne Brigade,第3空降旅,base/localization/eng/units.yml,2865
+13169,id_unit_name_brief_3_dot__DI,,13227,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,法国第3步兵师,3. DI,法国第3步兵师,base/localization/eng/units.yml,2885
+13228,id_unit_name_brief_3_dot__Marine_Reg_dot_,,13286,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第3海军步兵团,3. Marine Reg.,第3海洋团,base/localization/eng/units.yml,2945
+13230,id_unit_name_brief_3_dot__Metaxas,,13288,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（3）,3. Metaxas,第3梅塔克萨斯军,base/localization/eng/units.yml,2947
+13242,id_unit_name_brief_3_dot__PzD__lparenthesis_KG_rparenthesis___lparenthesis_Ma_rparenthesis_,,13300,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第3装甲师战斗群（主力）,3. PzD (KG) (Ma),第3装甲师（战斗群）（主力）,base/localization/eng/units.yml,2959
+13243,id_unit_name_brief_3_dot__PzD__lparenthesis_KG_rparenthesis___lparenthesis_Tle_rparenthesis_,,13301,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第3装甲师战斗群（一部）,3. PzD (KG) (Tle),第3装甲师（战斗群）（分支）,base/localization/eng/units.yml,2961
+13254,id_unit_name_brief_3_dot__Rgt_dot__Brandenburg,,13312,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,勃兰登堡第3团,3. Rgt. Brandenburg,勃兰登堡第3团,base/localization/eng/units.yml,2973
+13259,id_unit_name_brief_3_dot__Sw_ID,,13317,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,瑞士第3步兵师,3. Sw ID,瑞士第3步兵师,base/localization/eng/units.yml,2978
+13272,id_unit_name_brief_3_dot__divisioona,,13330,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第3师,3. divisioona,第3师,base/localization/eng/units.yml,2992
+13274,id_unit_name_brief_3_dot__junk,,13332,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第3占位部队,3. junk,沿海第3师,base/localization/eng/units.yml,2994
+13284,id_unit_name_brief_3e_BFL,,13342,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第3自由法国旅,3e BFL,第3自由法国旅,base/localization/eng/units.yml,3004
+13295,id_unit_name_brief_3rd_ID,,13353,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第3步兵师,3rd ID,第3步兵师,base/localization/eng/units.yml,3015
+13296,id_unit_name_brief_400_dot__RD,,13354,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第400步兵师,400. RD,第400步枪师,base/localization/eng/units.yml,3016
+13300,id_unit_name_brief_404_dot__RD,,13358,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第404步兵师,404. RD,第404步枪师,base/localization/eng/units.yml,3020
+13325,id_unit_name_brief_40_dot__ID__lparenthesis_Rst_rparenthesis_,,13383,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第40步兵师（残部）,40. ID (Rst),第40步兵师（残部）,base/localization/eng/units.yml,3045
+13328,id_unit_name_brief_40_dot__Rifle_Bde_dot_,,13386,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第40步兵旅,40. Rifle Bde.,第40步枪旅,base/localization/eng/units.yml,3048
+13358,id_unit_name_brief_41_dot__Rifle_Bde_dot_,,13416,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第41步兵旅,41. Rifle Bde.,第41步枪旅,base/localization/eng/units.yml,3078
+13363,id_unit_name_brief_41e_RI,,13421,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,法国第41步兵团,41e RI,法国第41步兵团,base/localization/eng/units.yml,3083
+13381,id_unit_name_brief_42_dot__Rifle_Bde_dot_,,13439,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第42步兵旅,42. Rifle Bde.,第42步枪旅,base/localization/eng/units.yml,3101
+13393,id_unit_name_brief_43_dot__Rifle_Bde_dot_,,13451,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第43步兵旅,43. Rifle Bde.,第43步枪旅,base/localization/eng/units.yml,3113
+13396,id_unit_name_brief_43_dot__TD,,13454,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第43坦克师,43. TD,第43坦克师,base/localization/eng/units.yml,3116
+13407,id_unit_name_brief_44_dot__Army__lparenthesis_4_rparenthesis_,,13465,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第44集团军（4）,44. Army (4),第44军（4）,base/localization/eng/units.yml,3127
+13426,id_unit_name_brief_44_dot__VGrD,,13484,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第44国民掷弹兵师,44. VGrD,第44人民掷弹兵师,base/localization/eng/units.yml,3146
+13427,id_unit_name_brief_44th_Indian_Airborne,,13485,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,印度第44空降师,44. Indian Abn,印度第44空降师,base/localization/eng/units.yml,3147
+13445,id_unit_name_brief_45_dot__Rifle_Bde_dot_,,13503,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第45步兵旅,45. Rifle Bde.,第45步枪旅,base/localization/eng/units.yml,3165
+13476,id_unit_name_brief_46_dot__Rifle_Bde_dot_,,13534,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第46步兵旅,46. Rifle Bde.,第46步枪旅,base/localization/eng/units.yml,3196
+13529,id_unit_name_brief_48_dot___ampersand__71_dot__Naval_Bde,,13587,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第48和第71海军旅,48. & 71. Naval Bde,第48和第71海军旅,base/localization/eng/units.yml,3249
+13542,id_unit_name_brief_49_dot__Rifle_Bde_dot_,,13600,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第49步兵旅,49. Rifle Bde.,第49步枪旅,base/localization/eng/units.yml,3262
+13572,id_unit_name_brief_4_dot__DLM,,13630,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第4轻机械化师,4. DLM,第4轻装机械师,base/localization/eng/units.yml,3294
+13596,id_unit_name_brief_4_dot__Guards_DNO,,13654,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第4民兵师,4. Guards DNO,第4近卫民兵师,base/localization/eng/units.yml,3318
+13612,id_unit_name_brief_4_dot__Komp_dot__I_dot__slash_FjR1,,13670,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德国第1空降猎兵团第1营第4连,4. Komp. I./FjR1,德国第4连第1营/第1空降猎兵团,base/localization/eng/units.yml,3334
+13619,id_unit_name_brief_4_dot__Metaxas,,13677,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（4）,4. Metaxas,第4梅塔克萨斯军,base/localization/eng/units.yml,3341
+13667,id_unit_name_brief_4th_RTR,,13725,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第4皇家坦克团,4th RTR,第4皇家坦克团,base/localization/eng/units.yml,3391
+13673,id_unit_name_brief_504_dot__Parachute_Rgt,,13731,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第504伞兵团,504. Parachute Rgt,第504伞兵团,base/localization/eng/units.yml,3397
+13677,id_unit_name_brief_505_dot__Parachute_Rgt,,13735,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第505伞兵团,505. Parachute Rgt,第505伞兵团,base/localization/eng/units.yml,3401
+13697,id_unit_name_brief_50_dot__Rifle_Bde_dot_,,13755,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第50步兵旅,50. Rifle Bde.,第50步枪旅,base/localization/eng/units.yml,3422
+13705,id_unit_name_brief_517th_PRCT,,13763,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第517伞兵团战斗队,517th PRCT,第517伞兵团战斗队,base/localization/eng/units.yml,3430
+13719,id_unit_name_brief_51_dot__Rifle_Bde_dot_,,13777,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第51步兵旅,51. Rifle Bde.,第51步枪旅,base/localization/eng/units.yml,3444
+13721,id_unit_name_brief_526_dot__ID,,13779,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第526步兵师,526. ID,第526步兵师,base/localization/eng/units.yml,3446
+13750,id_unit_name_brief_53_dot__R_Bde_dot_,,13808,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第53步兵旅,53. Rifle Bde.,第53步枪旅,base/localization/eng/units.yml,3475
+13753,id_unit_name_brief_541_dot__GrD,,13811,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第541掷弹兵师,541. GrD,第541掷弹兵师,base/localization/eng/units.yml,3478
+13755,id_unit_name_brief_541_dot__GrD__lparenthesis_Tle_rparenthesis_,,13813,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第541掷弹兵师（一部）,541. GrD (Tle),第541掷弹兵师（分支）,base/localization/eng/units.yml,3480
+13773,id_unit_name_brief_548_dot__VGD,,13831,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第548国民掷弹兵师,548. VGD,第548国民掷弹兵师,base/localization/eng/units.yml,3498
+13775,id_unit_name_brief_549_dot__GrD__lparenthesis_Ma_rparenthesis_,,13833,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第549掷弹兵师（主力）,549. GrD (Ma),第549掷弹兵师（主力）,base/localization/eng/units.yml,3500
+13787,id_unit_name_brief_54_dot__Rifle_Bde_dot_,,13845,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第54步兵旅,54. Rifle Bde.,第54步枪旅,base/localization/eng/units.yml,3512
+13794,id_unit_name_brief_553_comma__275_ID__lparenthesis_Remnants_rparenthesis_,,13852,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第553、275步兵师（残部）,"553, 275 ID (Remnants)","第553,275步兵师（残部）",base/localization/eng/units.yml,3519
+13802,id_unit_name_brief_558_dot__GrD,,13860,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第558掷弹兵师,558. GrD,第558掷弹兵师,base/localization/eng/units.yml,3528
+13803,id_unit_name_brief_558_dot__GrD__lparenthesis_Ma_rparenthesis_,,13861,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第558掷弹兵师（主力）,558. GrD (Ma),第558掷弹兵师（主力）,base/localization/eng/units.yml,3529
+13804,id_unit_name_brief_558_dot__GrD__lparenthesis_Tle_rparenthesis_,,13862,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第558掷弹兵师（一部）,558. GrD (Tle),第558掷弹兵师（分支）,base/localization/eng/units.yml,3530
+13807,id_unit_name_brief_55__DF__singlequote_Savona_singlequote_,,13865,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第55“萨沃纳”步兵师,55ª DF 'Savona',第55“萨沃纳”步兵师,base/localization/eng/units.yml,3533
+13809,id_unit_name_brief_55_dot__A_bad,,13867,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第55集团军 bad,55. A bad,第55 A bad,base/localization/eng/units.yml,3535
+13814,id_unit_name_brief_55_dot__GRD,,13872,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第55步兵师,55. GRD,第55近卫步枪师,base/localization/eng/units.yml,3540
+13826,id_unit_name_brief_561_dot__GrD__lparenthesis_Ma_rparenthesis_,,13884,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第561掷弹兵师（主力）,561. GrD (Ma),第561掷弹兵师（主力）,base/localization/eng/units.yml,3552
+13827,id_unit_name_brief_561_dot__GrD__lparenthesis_Tle_rparenthesis_,,13885,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第561掷弹兵师（一部）,561. GrD (Tle),第561掷弹兵师（分支）,base/localization/eng/units.yml,3553
+13828,id_unit_name_brief_562_dot__GrD,,13886,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第562掷弹兵师,562. GrD,第562掷弹兵师,base/localization/eng/units.yml,3554
+13834,id_unit_name_brief_56__DF__singlequote_Casale_singlequote_,,13892,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第56“卡萨莱”步兵师,56ª DF 'Casale',第56“卡萨莱”步兵师,base/localization/eng/units.yml,3560
+13843,id_unit_name_brief_56_dot__ID__lparenthesis_Ma_rparenthesis_,,13901,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第56步兵师（主力）,56. ID (Ma),第56步兵师（主力）,base/localization/eng/units.yml,3569
+13844,id_unit_name_brief_56_dot__ID__lparenthesis_Tle_rparenthesis_,,13902,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第56步兵师（一部）,56. ID (Tle),第56步兵师（分支）,base/localization/eng/units.yml,3570
+13866,id_unit_name_brief_57_dot__R_Bde_dot_,,13924,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第57步兵旅,57. Rifle Bde.,第57步枪旅,base/localization/eng/units.yml,3592
+13874,id_unit_name_brief_58_dot__Army__lparenthesis_3_rparenthesis_,,13932,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第58集团军（3）,58. Army (3),第58军（3）,base/localization/eng/units.yml,3600
+13875,id_unit_name_brief_58_dot__Army__lparenthesis_4_rparenthesis_,,13933,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第58集团军（4）,58. Army (4),第58军（4）,base/localization/eng/units.yml,3601
+13884,id_unit_name_brief_58_dot__Rifle_Bde_dot_,,13942,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第58步兵旅,58. Rifle Bde.,第58步枪旅,base/localization/eng/units.yml,3610
+13895,id_unit_name_brief_59_dot__R_Bde_dot_,,13953,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第59步兵旅,59. Rifle Bde.,第59步枪旅,base/localization/eng/units.yml,3621
+13902,id_unit_name_brief_5_dot__Airborne_Brigade,,13960,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第5空降旅,5. Airborne Brigade,第5空降旅,base/localization/eng/units.yml,3628
+13906,id_unit_name_brief_5_dot__CC_dot_NN_dot__Legion__singlequote_Luigi_Razza_singlequote_,,13964,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第5“路易吉·拉扎”黑衫军团,5. CC.NN. Legion 'Luigi Razza',第5“路易吉·拉扎”黑衫军团,base/localization/eng/units.yml,3632
+13930,id_unit_name_brief_5_dot__GRD,,13988,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第5步兵师,5. GRD,近卫第5步枪师,base/localization/eng/units.yml,3657
+13946,id_unit_name_brief_5_dot__Hadoszt_ly_,,14004,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,匈牙利第5师,5. Hadosztály ,匈牙利第5师 ,base/localization/eng/units.yml,3673
+13950,id_unit_name_brief_5_dot__Indian_Brigade,,14008,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,印度第5旅,5. Indian Brigade,印度第5旅,base/localization/eng/units.yml,3677
+13957,id_unit_name_brief_5_dot__LD,,14015,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德国第5轻型师,5. LD,德国第5轻型装甲师,base/localization/eng/units.yml,3684
+13988,id_unit_name_brief_5_dot__UR,,14046,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第5筑垒地域,5. UR,第5筑防区,base/localization/eng/units.yml,3715
+14000,id_unit_name_brief_5th_Armd_CCA,,14058,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第5装甲师A战斗群,5th Armd CCA,第5装甲师A战斗指挥部,base/localization/eng/units.yml,3727
+14001,id_unit_name_brief_5th_Armd_CCB,,14059,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第5装甲师B战斗群,5th Armd CCB,第5装甲师B战斗指挥部,base/localization/eng/units.yml,3728
+14005,id_unit_name_brief_606_dot__Sich,,14063,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第606警备师,606. Sich,第606警备师,base/localization/eng/units.yml,3732
+14010,id_unit_name_brief_60_dot__Army__lparenthesis_4_rparenthesis_,,14068,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第60集团军（4）,60. Army (4),第60军（4）,base/localization/eng/units.yml,3737
+14021,id_unit_name_brief_60_dot__RC,,14079,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第60步兵军,60. RC,步兵第60军,base/localization/eng/units.yml,3749
+14073,id_unit_name_brief_63_dot__Army__lparenthesis_4_rparenthesis_,,14131,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第63集团军（4）,63. Army (4),第63军（4）,base/localization/eng/units.yml,3801
+14081,id_unit_name_brief_63_dot__RD__lparenthesis_Mtn_dot__rparenthesis_,,14139,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第63步兵师（山地）,63. RD (Mtn.),第63步枪师（山脉）,base/localization/eng/units.yml,3809
+14093,id_unit_name_brief_64_dot__DdM,,14151,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第64法国行军步兵师,64. DdM,第64法国行军步兵师,base/localization/eng/units.yml,3823
+14106,id_unit_name_brief_65_dot__Army__lparenthesis_4_rparenthesis_,,14164,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第65集团军（4）,65. Army (4),第65军（4）,base/localization/eng/units.yml,3836
+14108,id_unit_name_brief_65_dot__DdM,,14166,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第65法国行军步兵师,65. DdM,第65法国行军步兵师,base/localization/eng/units.yml,3839
+14124,id_unit_name_brief_66_dot__DdM,,14182,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第66法国行军步兵师,66. DdM,第66法国行军步兵师,base/localization/eng/units.yml,3855
+14167,id_unit_name_brief_6_dot_GRC,,14225,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第6步兵军,6.GRC,第6近卫步枪军团,base/localization/eng/units.yml,3898
+14169,id_unit_name_brief_6_dot__Army__lparenthesis_2_rparenthesis_,,14227,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6集团军（2）,6. Army (2),第6军（2）,base/localization/eng/units.yml,3900
+14171,id_unit_name_brief_6_dot__Army__lparenthesis_4_rparenthesis_,,14229,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6集团军（4）,6. Army (4),第6军（4）,base/localization/eng/units.yml,3902
+14172,id_unit_name_brief_6_dot__Army__lparenthesis_5_rparenthesis_,,14230,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6集团军（5）,6. Army (5),第6军（5）,base/localization/eng/units.yml,3903
+14173,id_unit_name_brief_6_dot__Australian_Div_dot_,,14231,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,澳大利亚第6师,6. Australian Div.,澳大利亚第6师,base/localization/eng/units.yml,3904
+14189,id_unit_name_brief_6_dot__Divizija,,14247,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,克罗地亚第6师,6. Divizija,克罗地亚第6师,base/localization/eng/units.yml,3920
+14205,id_unit_name_brief_6_dot__Gebirgs_dot_,,14263,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6山地师,6. Gebirgs.,第6Gebirgs.,base/localization/eng/units.yml,3936
+14224,id_unit_name_brief_6_dot__J_ger,,14282,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6猎兵师,6. Jäger,第6猎兵,base/localization/eng/units.yml,3956
+14230,id_unit_name_brief_6_dot__Metaxas,,14288,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（6）,6. Metaxas,第6梅塔克萨斯军,base/localization/eng/units.yml,3962
+14239,id_unit_name_brief_6_dot__PzD__lparenthesis_Tle_rparenthesis_,,14297,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6装甲师（一部）,6. PzD (Tle),第6装甲师（分支）,base/localization/eng/units.yml,3971
+14251,id_unit_name_brief_6_dot__T_bori_H,,14309,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,匈牙利第6野战补充步兵师,6. Tábori H,匈牙利第6骑兵团,base/localization/eng/units.yml,3983
+14256,id_unit_name_brief_6_dot__VGrD,,14314,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6国民掷弹兵师,6. VGrD,第6人民掷弹兵师,base/localization/eng/units.yml,3988
+14259,id_unit_name_brief_6_dot__divisioona,,14317,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6师,6. divisioona,第6师,base/localization/eng/units.yml,3991
+14260,id_unit_name_brief_6_dot__divisjon,,14318,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6师,6. divisjon,第6师,base/localization/eng/units.yml,3992
+14261,id_unit_name_brief_6_dot__junk,,14319,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6占位部队,6. junk,沿海第6师,base/localization/eng/units.yml,3993
+14266,id_unit_name_brief_6e_REI,,14324,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6外籍步兵团,6e REI,第6外籍步兵团,base/localization/eng/units.yml,3998
+14269,id_unit_name_brief_6th_Armd_CCA,,14327,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6装甲师A战斗群,6th Armd CCA,第6装甲师A战斗指挥部,base/localization/eng/units.yml,4001
+14270,id_unit_name_brief_6th_Armd_CCB,,14328,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6装甲师B战斗群,6th Armd CCB,第6装甲师B战斗指挥部,base/localization/eng/units.yml,4002
+14271,id_unit_name_brief_6th_RTR,,14329,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第6皇家坦克团,6th RTR,第6皇家坦克团,base/localization/eng/units.yml,4003
+14276,id_unit_name_brief_708_dot__ID__lparenthesis_bo_dot__rparenthesis_,,14334,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第708步兵师（固定守备）,708. ID (bo.),第708步兵师（当地）,base/localization/eng/units.yml,4008
+14296,id_unit_name_brief_712_dot__ID__lparenthesis_KG_rparenthesis_,,14354,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第712步兵师（战斗群）,712. ID (KG),第712步兵师（战斗群）,base/localization/eng/units.yml,4028
+14297,id_unit_name_brief_712_dot__ID__lparenthesis_Ma_rparenthesis_,,14355,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第712步兵师（主力）,712. ID (Ma),第712步兵师（主力）,base/localization/eng/units.yml,4029
+14315,id_unit_name_brief_71_dot__Navy_Bde_dot_,,14373,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第71海军旅,71. Navy Bde.,第71海军旅,base/localization/eng/units.yml,4047
+14324,id_unit_name_brief_71e_RI,,14382,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,法国第71步兵团,71e RI,法国第71步兵团,base/localization/eng/units.yml,4056
+14332,id_unit_name_brief_72_dot__RD,,14390,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第72步兵师,72. RD,第72步枪师,base/localization/eng/units.yml,4064
+14337,id_unit_name_brief_73_dot__ID__lparenthesis_Rst_rparenthesis_,,14395,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第73步兵师（残部）,73. ID (Rst),第73步兵师（残部）,base/localization/eng/units.yml,4069
+14406,id_unit_name_brief_78_dot__UR,,14464,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第78筑垒地域,78. UR,第78筑防区,base/localization/eng/units.yml,4138
+14409,id_unit_name_brief_79_dot__GRD,,14467,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第79步兵师,79. GRD,近卫第79步枪师,base/localization/eng/units.yml,4141
+14420,id_unit_name_brief_7__CC_dot_NN_dot___singlequote_F_dot__Battisti_singlequote_,,14478,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第7“F. 巴蒂斯蒂”黑衫军团,7ª CC.NN. 'F. Battisti',第7“F浸信会”黑衫军团,base/localization/eng/units.yml,4152
+14423,id_unit_name_brief_7_dot__AD,,14481,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第7装甲师,7. AD,第7装甲师,base/localization/eng/units.yml,4156
+14443,id_unit_name_brief_7_dot__Divizija,,14501,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,克罗地亚第7师,7. Divizija,克罗地亚第7师,base/localization/eng/units.yml,4178
+14482,id_unit_name_brief_7_dot__Metaxas,,14540,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（7）,7. Metaxas,第7梅塔克萨斯军,base/localization/eng/units.yml,4217
+14483,id_unit_name_brief_7_dot__Mot_dot__Bde_dot_,,14541,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第7摩托化旅,7. Mot. Bde.,第7摩托化旅,base/localization/eng/units.yml,4218
+14513,id_unit_name_brief_7_dot__junk,,14571,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第7占位部队,7. junk,沿海第7师,base/localization/eng/units.yml,4248
+14522,id_unit_name_brief_7th_Armored,,14580,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,第7装甲师,7th Armored,第7装甲师,base/localization/eng/units.yml,4257
+14523,id_unit_name_brief_7th_RTR,,14581,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第7皇家坦克团,7th RTR,第7皇家坦克团,base/localization/eng/units.yml,4258
+14544,id_unit_name_brief_81_dot__Naval_RBr,,14602,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第81海军步兵旅,81. Naval RBr,第81海军步枪旅,base/localization/eng/units.yml,4279
+14568,id_unit_name_brief_83_dot__ID__lparenthesis_Ma_rparenthesis_,,14626,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第83步兵师（主力）,83. ID (Ma),第83步兵师（主力）,base/localization/eng/units.yml,4303
+14570,id_unit_name_brief_83_dot__ID__lparenthesis_Tle_rparenthesis_,,14628,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第83步兵师（一部）,83. ID (Tle),第83步兵师（分支）,base/localization/eng/units.yml,4305
+14575,id_unit_name_brief_83_dot__Naval_Infantry_Bde,,14633,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第83海军步兵旅,83. Naval Infantry Bde,第83海军步兵旅,base/localization/eng/units.yml,4312
+14585,id_unit_name_brief_84_dot__Navy_Bde_dot_,,14643,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第84海军旅,84. Navy Bde.,第84海军旅,base/localization/eng/units.yml,4322
+14622,id_unit_name_brief_88_dot__GRD,,14680,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,近卫第88步兵师,88. GRD,近卫第88步枪师,base/localization/eng/units.yml,4359
+14653,id_unit_name_brief_8_dot__DIC,,14711,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,殖民地第8步兵师,8. DIC,殖民地第8步兵师,base/localization/eng/units.yml,4392
+14656,id_unit_name_brief_8_dot__Division,,14714,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第8师,8. Division,第8师,base/localization/eng/units.yml,4395
+14657,id_unit_name_brief_8_dot__Division__lparenthesis_Geb_rparenthesis_,,14715,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第8师（山地）,8. Division (Geb),第8师（山地）,base/localization/eng/units.yml,4396
+14678,id_unit_name_brief_8_dot__JD,,14736,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第8猎兵师,8. JD,第8猎兵师,base/localization/eng/units.yml,4417
+14694,id_unit_name_brief_8_dot__R_Bde_dot_,,14752,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第8步兵旅,8. Rifle Bde.,第8步枪旅,base/localization/eng/units.yml,4433
+14701,id_unit_name_brief_8_dot__Sw_ID,,14759,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,瑞士第8步兵师,8. Sw ID,瑞士第8步兵师,base/localization/eng/units.yml,4441
+14733,id_unit_name_brief_91_dot__ID,,14791,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第91步兵师,91. ID,第91步兵师,base/localization/eng/units.yml,4476
+14751,id_unit_name_brief_93_dot__ID__lparenthesis_Ma_rparenthesis_,,14809,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第93步兵师（主力）,93. ID (Ma),第93步兵师（主力）,base/localization/eng/units.yml,4494
+14753,id_unit_name_brief_93_dot__ID__lparenthesis_Tle_rparenthesis_,,14811,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第93步兵师（一部）,93. ID (Tle),第93步兵师（分支）,base/localization/eng/units.yml,4496
+14754,id_unit_name_brief_93_dot__RC,,14812,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第93步兵军,93. RC,步兵第93军,base/localization/eng/units.yml,4497
+14760,id_unit_name_brief_94_dot__ID__lparenthesis_1_slash_2_rparenthesis_,,14818,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第94步兵师（1/2）,94. ID (1/2),第94步兵师（1/2）,base/localization/eng/units.yml,4503
+14761,id_unit_name_brief_94_dot__ID__lparenthesis_weakened_rparenthesis_,,14819,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第94步兵师（已削弱）,94. ID (weakened),第94步兵师（已削弱）,base/localization/eng/units.yml,4504
+14788,id_unit_name_brief_97_dot__Rifle_Corps,,14846,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第97步兵军,97. Rifle Corps,第97步枪军,base/localization/eng/units.yml,4531
+14808,id_unit_name_brief_9_dot__Army__lparenthesis_3_rparenthesis_,,14866,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第9集团军（3）,9. Army (3),第9军（3）,base/localization/eng/units.yml,4552
+14809,id_unit_name_brief_9_dot__Army__lparenthesis_4_rparenthesis_,,14867,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第9集团军（4）,9. Army (4),第9军（4）,base/localization/eng/units.yml,4553
+14814,id_unit_name_brief_9_dot__CDN_ID,,14872,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,加拿大第9步兵师,9. CDN ID,加拿大第9步兵师,base/localization/eng/units.yml,4558
+14821,id_unit_name_brief_9_dot__Division,,14879,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第9师,9. Division,第9师,base/localization/eng/units.yml,4565
+14825,id_unit_name_brief_9_dot__Fjg,,14883,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第9空降猎兵师,9. Fjg,第9伞兵师,base/localization/eng/units.yml,4569
+14828,id_unit_name_brief_9_dot__GH,,14886,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第9匈牙利步兵师,9. GH,第9匈牙利步兵师,base/localization/eng/units.yml,4572
+14839,id_unit_name_brief_9_dot__Gyalogdand_r,,14897,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,匈牙利第9步兵旅,9. Gyalogdandár,第9匈牙利步兵旅,base/localization/eng/units.yml,4583
+14852,id_unit_name_brief_9_dot__Metaxas,,14910,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,梅塔克萨斯防线（9）,9. Metaxas,第9梅塔克萨斯军,base/localization/eng/units.yml,4596
+14862,id_unit_name_brief_9_dot__R_Bde_dot_,,14920,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第9步兵旅,9. Rifle Bde.,第9步枪旅,base/localization/eng/units.yml,4608
+14869,id_unit_name_brief_9_dot__Sw_ID,,14927,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,瑞士第9步兵师,9. Sw ID,瑞士第9步兵师,base/localization/eng/units.yml,4615
+14883,id_unit_name_brief_9_dot__divisioona,,14941,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第9师,9. divisioona,第9师,base/localization/eng/units.yml,4629
+14884,id_unit_name_brief_9_dot__junk,,14942,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第9占位部队,9. junk,沿海第9师,base/localization/eng/units.yml,4630
+14897,id_unit_name_brief_Abs_dot__Buhse,,14955,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,布斯防区,Abs. Buhse,布斯区,base/localization/eng/units.yml,4646
+14898,id_unit_name_brief_Abs_dot__Nord,,14956,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,北部防区,Abs. Nord,Abs. Nord,base/localization/eng/units.yml,4647
+14938,id_unit_name_brief_BR_128_dot__Bde,,14996,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,英国第128旅,BR 128. Bde,英国第128旅,base/localization/eng/units.yml,4689
+14939,id_unit_name_brief_BR_138_dot__Bde,,14997,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,英国第138旅,BR 138. Bde,英国第138旅,base/localization/eng/units.yml,4690
+14940,id_unit_name_brief_BR_139_dot__Bde,,14998,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,英国第139旅,BR 139. Bde,英国第139旅,base/localization/eng/units.yml,4691
+14942,id_unit_name_brief_BR_2__ampersand__1_Abn_Bde,,15000,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,英国第2及第1空降旅,BR 2 & 1 Abn Bde,英国第1&第2空降旅,base/localization/eng/units.yml,4693
+14944,id_unit_name_brief_BR_38_dot__Bde,,15002,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,英国第38旅,BR 38. Bde,英国第38旅,base/localization/eng/units.yml,4695
+14961,id_unit_name_brief_Bde_dot__Ormo_,,15019,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,奥莫日旅,Bde. Ormož,奥莫日旅,base/localization/eng/units.yml,4712
+14971,id_unit_name_brief_Boka_Kotorska,,15029,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,科托尔湾,Boka Kotorska,科托尔湾,base/localization/eng/units.yml,4722
+15003,id_unit_name_brief_Brig_dot__Komski,,15061,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,康斯基旅,Brig. Komski,康斯基旅,base/localization/eng/units.yml,4760
+15014,id_unit_name_brief_Brig_dot__Vlasinski,,15072,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,弗拉辛斯基旅,Brig. Vlasinski,弗拉辛斯基旅,base/localization/eng/units.yml,4771
+15037,id_unit_name_brief_CAMIIONETA,,15095,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,CAMIIONETA,CAMIIONETA,CAMIIONETA,base/localization/eng/units.yml,4795
+15042,id_unit_name_brief_CSH,,15100,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,CSH部队,CSH,CSH,base/localization/eng/units.yml,4800
+15062,id_unit_name_brief_Centauro,,15120,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“半人马”,Centauro,半人马,base/localization/eng/units.yml,4824
+15063,id_unit_name_brief_Centauro__lparenthesis_parts_rparenthesis_,,15121,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,半人马（一部）,Centauro (parts),半人马（零件）,base/localization/eng/units.yml,4825
+15065,id_unit_name_brief_Che_mska_Bde,,15123,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,切姆斯卡旅,Chełmska Bde,切姆斯卡旅,base/localization/eng/units.yml,4827
+15099,id_unit_name_brief_DivGr_Hannibal,,15157,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“汉尼拔”师级战斗群,DivGr Hannibal,“汉尼拔”师级战斗群,base/localization/eng/units.yml,4862
+15112,id_unit_name_brief_Div_dot__402,,15170,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第402师,Div. 402,第402师,base/localization/eng/units.yml,4875
+15143,id_unit_name_brief_Divisi_n__doublequote_Azul_doublequote_,,15201,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“蓝色”师,"División ""Azul""",“蓝色”师团,base/localization/eng/units.yml,4906
+15146,id_unit_name_brief_Division_464,,15204,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第464师,Division 464,第464师,base/localization/eng/units.yml,4909
+15153,id_unit_name_brief_Division_z_dot_b_dot_V_dot__606,,15211,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第606特遣师,Division z.b.V. 606,第606特遣师,base/localization/eng/units.yml,4916
+15290,id_unit_name_brief_Eastern_Mobile_Groups,,15348,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,东部各机动群,Eastern Mobile Groups,东部机动组,base/localization/eng/units.yml,5058
+15294,id_unit_name_brief_Escarpment_Force,,15352,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,陡崖部队,Escarpment Force,断崖部队,base/localization/eng/units.yml,5062
+15295,id_unit_name_brief_Escarpment_Force_II,,15353,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,陡崖第2部队,Escarpment Force II,断崖部队II,base/localization/eng/units.yml,5063
+15299,id_unit_name_brief_FB_Bde,,15357,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,元首护卫旅,FB Bde,贝尔福要塞旅,base/localization/eng/units.yml,5067
+15316,id_unit_name_brief_FGr_Bde,,15374,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,元首掷弹兵旅,FGr Bde,FGr Bde,base/localization/eng/units.yml,5084
+15317,id_unit_name_brief_FJR_1,,15375,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1空降猎兵团,FJR 1,第1空降猎兵团,base/localization/eng/units.yml,5085
+15318,id_unit_name_brief_FJR_2,,15376,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第2空降猎兵团,FJR 2,第2空降猎兵团,base/localization/eng/units.yml,5086
+15319,id_unit_name_brief_FJR_3,,15377,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第3空降猎兵团,FJR 3,第3空降猎兵团,base/localization/eng/units.yml,5087
+15325,id_unit_name_brief_FJ_minus_Reg_dot__2,,15383,英中,units,候选,0,2,3,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第2空降猎兵团,FJ-Reg. 2,第2空降猎兵团,base/localization/eng/units.yml,5093
+15331,id_unit_name_brief_FPB,,15389,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,FPB部队,FPB,FPB,base/localization/eng/units.yml,5100
+15340,id_unit_name_brief_FR_Mozyr,,15398,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,莫济里筑垒地域,FR Mozyr,莫济里驻防军,base/localization/eng/units.yml,5109
+15342,id_unit_name_brief_FR_Polotsk,,15400,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,波洛茨克筑垒地域,FR Polotsk,波洛茨克驻防军,base/localization/eng/units.yml,5111
+15346,id_unit_name_brief_FR_Sebezh,,15404,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,谢别日筑垒地域,FR Sebezh,谢别日驻防军,base/localization/eng/units.yml,5115
+15356,id_unit_name_brief_FR_XIX_Corps,,15414,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,法国第19军,FR XIX Corps,法国第19军,base/localization/eng/units.yml,5125
+15366,id_unit_name_brief_Fallschirmj_ger_Regiment,,15424,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,空降猎兵团,Fallschirmjäger Rgt.,空降猎兵团,base/localization/eng/units.yml,5135
+15379,id_unit_name_brief_Festung_Lorient,,15437,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,洛里昂要塞,Festung Lorient,洛里昂要塞,base/localization/eng/units.yml,5148
+15380,id_unit_name_brief_Festung_Lorient_II,,15438,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,洛里昂要塞II,Festung Lorient II,洛里昂要塞II,base/localization/eng/units.yml,5149
+15385,id_unit_name_brief_Festung_St_minus_Nazaire,,15443,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,圣纳泽尔要塞,Festung St-Nazaire,圣纳泽尔要塞,base/localization/eng/units.yml,5154
+15386,id_unit_name_brief_Festung_St_minus_Nazaire_II,,15444,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,圣纳泽尔要塞II,Festung St-Nazaire II,圣纳泽尔要塞II,base/localization/eng/units.yml,5155
+15389,id_unit_name_brief_Festungstruppen_1,,15447,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1要塞部队,Festungstruppen 1,第1要塞军,base/localization/eng/units.yml,5158
+15390,id_unit_name_brief_Festungstruppen_2,,15448,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第2要塞部队,Festungstruppen 2,第2要塞军,base/localization/eng/units.yml,5159
+15391,id_unit_name_brief_Festungstruppen_3,,15449,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第3要塞部队,Festungstruppen 3,第3要塞军,base/localization/eng/units.yml,5160
+15401,id_unit_name_brief_Fjg_minus_PzD__singlequote_HG_1_dot__singlequote_,,15459,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,赫尔曼·戈林第1伞兵装甲师,Fjg-PzD 'HG 1.',赫尔曼·戈林第1伞兵装甲师,base/localization/eng/units.yml,5171
+15404,id_unit_name_brief_Fjg_minus_PzGrD__Hermann_G_ring___lparenthesis_Ma_rparenthesis_,,15462,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“赫尔曼·戈林”伞兵装甲掷弹兵师（主力）,Fjg-PzGrD HG (Ma),“赫尔曼·戈林”伞兵装甲掷弹兵师（主力）,base/localization/eng/units.yml,5176
+15419,id_unit_name_brief_Flak_minus_Reg_dot__78,,15477,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第78高射炮团,Flak-Reg. 78,第78高射炮团,base/localization/eng/units.yml,5193
+15427,id_unit_name_brief_Fort_Alrente,,15485,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,阿伦特堡驻军,Fort Alrente,阿伦特堡驻军,base/localization/eng/units.yml,5201
+15428,id_unit_name_brief_Fort_Pilastrino,,15486,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,皮拉斯特里诺堡驻军,Fort Pilastrino,皮拉斯特里诺堡驻军,base/localization/eng/units.yml,5202
+15442,id_unit_name_brief_GG_dot_FF_dot_,,15500,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,法西斯青年部队,GG.FF.,年轻的法西斯军,base/localization/eng/units.yml,5216
+15483,id_unit_name_brief_Gr_dot__B_hme,,15541,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,伯赫梅集群,Gr. Böhme,伯赫梅战斗群,base/localization/eng/units.yml,5258
+15487,id_unit_name_brief_Gr_dot__Becker,,15545,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,贝克尔集群,Gr. Becker,贝克尔战斗群,base/localization/eng/units.yml,5262
+15490,id_unit_name_brief_Gr_dot__Berlin,,15548,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,柏林集群,Gr. Berlin,柏林战斗群,base/localization/eng/units.yml,5265
+15492,id_unit_name_brief_Gr_dot__Braun,,15550,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,布劳恩集群,Gr. Braun,布劳恩战斗群,base/localization/eng/units.yml,5267
+15496,id_unit_name_brief_Gr_dot__Decker,,15554,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德克尔集群,Gr. Decker,德克尔战斗群,base/localization/eng/units.yml,5272
+15504,id_unit_name_brief_Gr_dot__Gerecke,,15562,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,格勒克集群,Gr. Gerecke,格勒克战斗群,base/localization/eng/units.yml,5280
+15507,id_unit_name_brief_Gr_dot__Gumbe,,15565,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,古姆贝集群,Gr. Gumbe,甘贝战斗群,base/localization/eng/units.yml,5283
+15511,id_unit_name_brief_Gr_dot__Kil,,15569,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,基尔集群,Gr. Kil,基里战斗群,base/localization/eng/units.yml,5287
+15514,id_unit_name_brief_Gr_dot__Kleres,,15572,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,克莱雷斯集群,Gr. Kleres,克莱雷斯战斗群,base/localization/eng/units.yml,5290
+15521,id_unit_name_brief_Gr_dot__Krosigk,,15579,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,克罗西克集群,Gr. Krosigk,克罗西克战斗群,base/localization/eng/units.yml,5297
+15567,id_unit_name_brief_Gr_dot__Spui,,15625,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,斯普伊集群,Gr. Spui,斯普伊战斗群,base/localization/eng/units.yml,5343
+15584,id_unit_name_brief_Gr_dot___singlequote_Lang_singlequote_,,15642,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,朗集群,Gr. 'Lang',朗战斗群,base/localization/eng/units.yml,5360
+15585,id_unit_name_brief_Gr_dot___singlequote_Neapel_singlequote_,,15643,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,那不勒斯集群,Gr. 'Neapel',那不勒斯战斗群,base/localization/eng/units.yml,5361
+15588,id_unit_name_brief_Gr_dot___singlequote_Reimann_singlequote_,,15646,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,黎曼集群,Gr. 'Reimann',黎曼战斗群,base/localization/eng/units.yml,5364
+15592,id_unit_name_brief_Gr_dot___singlequote_Witzig_singlequote_,,15650,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,维齐希集群,Gr. 'Witzig',维齐希战斗群,base/localization/eng/units.yml,5368
+15615,id_unit_name_brief_Gro_deutschland_Div_dot_,,15673,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“大德意志”装甲掷弹兵师,Großdeutschland Div.,大德意志师,base/localization/eng/units.yml,5392
+15621,id_unit_name_brief_Grpt_De_Langle,,15679,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德朗格尔集群,Grpt De Langle,Grpt De Langle,base/localization/eng/units.yml,5399
+15649,id_unit_name_brief_HG_Cheltenham,,15707,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,切尔滕纳姆本土防卫队,HG Cheltenham,HG切尔滕纳姆,base/localization/eng/units.yml,5428
+15659,id_unit_name_brief_HG_Lincoln,,15717,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,林肯本土防卫队,HG Lincoln,HG林肯,base/localization/eng/units.yml,5438
+15666,id_unit_name_brief_HG_London_VI,,15724,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,伦敦本土防卫队VI,HG London VI,伦敦国土警卫队VI,base/localization/eng/units.yml,5445
+15685,id_unit_name_brief_Hermann_G_ring,,15743,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,赫尔曼·戈林,Hermann Göring,赫尔曼·戈林,base/localization/eng/units.yml,5464
+15702,id_unit_name_brief_ID__Jahn_,,15760,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“雅恩”步兵师,ID ‘Jahn’,“雅恩”步兵师,base/localization/eng/units.yml,5481
+15735,id_unit_name_brief_IR_104__lparenthesis_mot_dot__rparenthesis_,,15793,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第104步兵团（摩托化）,IR 104 (mot.),第104步兵团（摩托化）,base/localization/eng/units.yml,5516
+15747,id_unit_name_brief_IR_dot__159,,15805,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第159步兵团,IR. 159,第159步兵团,base/localization/eng/units.yml,5528
+15787,id_unit_name_brief_IV_dot__AK,,15845,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第4军,IV. AK,第4军团,base/localization/eng/units.yml,5568
+15788,id_unit_name_brief_IV_dot__AK__lparenthesis_Remnants_rparenthesis_,,15846,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第4军（残部）,IV. AK (Remnants),第4军团（残部）,base/localization/eng/units.yml,5569
+15807,id_unit_name_brief_Infanterie_minus_Reg_dot__200,,15865,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第200步兵团,Infanterie-Reg. 200,第200步兵团,base/localization/eng/units.yml,5588
+15808,id_unit_name_brief_Infanterie_minus_Reg_dot__382,,15866,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第382步兵团,Infanterie-Reg. 382,第382步兵团,base/localization/eng/units.yml,5589
+15809,id_unit_name_brief_Infanterie_minus_Reg_dot__433,,15867,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第433步兵团,Infanterie-Reg. 433,第433步兵团,base/localization/eng/units.yml,5590
+15815,id_unit_name_brief_Italian_Elements,,15873,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,意大利部队的一部,Italian Elements,意大利元素,base/localization/eng/units.yml,5596
+15821,id_unit_name_brief_Jg_dot__10,,15879,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第10猎兵部队,Jg. 10,第10猎兵师,base/localization/eng/units.yml,5604
+15822,id_unit_name_brief_Jg_dot__10__lparenthesis_KG_rparenthesis_,,15880,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第10猎兵战斗群,Jg. 10 (KG),第10猎兵师（战斗群）,base/localization/eng/units.yml,5605
+15823,id_unit_name_brief_Jg_dot__28,,15881,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第28猎兵师,Jg. 28,第28猎兵师,base/localization/eng/units.yml,5606
+15824,id_unit_name_brief_KB_Komovi,,15882,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,科莫维骑兵（KB）,KB Komovi,KB科莫维,base/localization/eng/units.yml,5607
+15837,id_unit_name_brief_KG_Gabes,,15895,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,加贝斯战斗群,KG Gabes,加贝斯战斗群,base/localization/eng/units.yml,5620
+15860,id_unit_name_brief_KG_Remer,,15918,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,雷默战斗群,KG Remer,雷默战斗群,base/localization/eng/units.yml,5644
+15869,id_unit_name_brief_KG_Schmalz,,15927,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,施马茨战斗群,KG Schmalz,施马茨战斗群,base/localization/eng/units.yml,5658
+15893,id_unit_name_brief_KG__singlequote_Burkhardt_singlequote_,,15951,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,布克哈特战斗群,KG 'Burkhardt',布克哈特战斗群,base/localization/eng/units.yml,5685
+15897,id_unit_name_brief_KG__singlequote_Eisen_singlequote_,,15955,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,爱森战斗群,KG 'Eisen',爱森战斗群,base/localization/eng/units.yml,5689
+15898,id_unit_name_brief_KG__singlequote_Granit_singlequote_,,15956,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,花岗岩战斗群,KG 'Granit',花岗岩战斗群,base/localization/eng/units.yml,5690
+15899,id_unit_name_brief_KG__singlequote_H_bner_singlequote_,,15957,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,许布纳战斗群,KG 'Hübner',许布纳战斗群,base/localization/eng/units.yml,5691
+15900,id_unit_name_brief_KG__singlequote_Hecker_singlequote_,,15958,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,赫克尔战斗群,KG 'Hecker',赫克尔战斗群,base/localization/eng/units.yml,5692
+15902,id_unit_name_brief_KG__singlequote_Kroh_singlequote_,,15960,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,克罗战斗群,KG 'Kroh',克罗战斗群,base/localization/eng/units.yml,5694
+15912,id_unit_name_brief_KG__singlequote_Regina_singlequote_,,15970,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,王后战斗群,KG 'Regina',里贾纳战斗群,base/localization/eng/units.yml,5704
+15918,id_unit_name_brief_KG__singlequote_Stahl_singlequote_,,15976,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,斯塔尔战斗群,KG 'Stahl',斯塔尔战斗群,base/localization/eng/units.yml,5710
+15921,id_unit_name_brief_KG__singlequote_Stumpffeld_singlequote_,,15979,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,斯坦普菲尔德战斗群,KG 'Stumpffeld',斯坦普菲尔德战斗群,base/localization/eng/units.yml,5713
+15924,id_unit_name_brief_KG__singlequote_von_der_Heydte_singlequote_,,15982,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,冯·德·海特战斗群,KG 'von der Heydte',冯·德·海特战斗群,base/localization/eng/units.yml,5716
+15927,id_unit_name_brief_KG_dot___singlequote_Audorff_singlequote_,,15985,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,奥多夫战斗群,KG. 'Audorff',奥多夫战斗群,base/localization/eng/units.yml,5719
+15928,id_unit_name_brief_KG_dot___singlequote_Eder_singlequote_,,15986,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,埃德战斗群,KG. 'Eder',埃德战斗群,base/localization/eng/units.yml,5720
+15929,id_unit_name_brief_KG_dot___singlequote_Holzinger_singlequote_,,15987,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,霍尔津格战斗群,KG. 'Holzinger',霍尔津格战斗群,base/localization/eng/units.yml,5721
+15930,id_unit_name_brief_KG_dot___singlequote_Koch_singlequote_,,15988,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,科赫战斗群,KG. 'Koch',科赫战斗群,base/localization/eng/units.yml,5722
+15932,id_unit_name_brief_KG_dot___singlequote_Schmid_singlequote_,,15990,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,施密德战斗群,KG. 'Schmid',施密德战斗群,base/localization/eng/units.yml,5724
+15935,id_unit_name_brief_KODAT,,15993,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德阿部队指挥部,KODAT,科达特,base/localization/eng/units.yml,5727
+15937,id_unit_name_brief_K_dot__Abt_dot__A,,15995,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,A军级集群,K. Abt. A,A军级集群,base/localization/eng/units.yml,5729
+15963,id_unit_name_brief_Kor_ck_1021,,16021,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1021后方地区指挥部,Korück 1021,第1021后方地区指挥部,base/localization/eng/units.yml,5755
+15978,id_unit_name_brief_LI_dot__AK,,16036,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第51军,LI. AK,第51军团,base/localization/eng/units.yml,5772
+15979,id_unit_name_brief_LL_Sturm_Reg,,16037,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,机降突击团,LL Sturm Reg,空降突击团,base/localization/eng/units.yml,5773
+16014,id_unit_name_brief_Lwf_minus_J_ger_minus_Brig_dot__1,,16072,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德国空军第1猎兵旅,Lwf-Jäger-Brig. 1,第1德国空军猎兵旅,base/localization/eng/units.yml,5810
+16024,id_unit_name_brief_March_Division__singlequote_Mathenet_singlequote_,,16082,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“马特内”行军师,March Division 'Mathenet',“马赛奈特”突进师,base/localization/eng/units.yml,5820
+16026,id_unit_name_brief_Massaua_Garrison,,16084,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,马萨瓦驻军,Massaua Garrison,马萨瓦驻军,base/localization/eng/units.yml,5823
+16044,id_unit_name_brief_Moyale_Garrison,,16102,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,摩亚雷驻军,Moyale Garrison,摩亚雷驻军,base/localization/eng/units.yml,5841
+16074,id_unit_name_brief_Ost_btl_dot__391,,16132,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第391东部营,Ost btl. 391,第391东部营,base/localization/eng/units.yml,5875
+16077,id_unit_name_brief_Ost_btl_dot__602,,16135,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第602东部营,Ost btl. 602,第602东部营,base/localization/eng/units.yml,5878
+16078,id_unit_name_brief_Ost_btl_dot__635,,16136,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第635东部营,Ost btl. 635,第635东部营,base/localization/eng/units.yml,5879
+16109,id_unit_name_brief_Peel_Div_dot_,,16167,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,皮尔师,Peel Div.,皮尔师,base/localization/eng/units.yml,5911
+16124,id_unit_name_brief_Pomorska_Bde,,16182,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,波莫尔斯卡旅,Pomorska Bde,波莫尔斯卡旅,base/localization/eng/units.yml,5926
+16132,id_unit_name_brief_Prague_Uprising,,16190,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,布拉格起义军,Prague Uprising,布拉格起义军,base/localization/eng/units.yml,5934
+16161,id_unit_name_brief_PzGrD__Brandenburg___lparenthesis_Ma_rparenthesis_,,16219,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“勃兰登堡”装甲掷弹兵师（主力）,PzGrD ‘Brandenburg’ (Ma),“勃兰登堡”装甲掷弹兵师（主力）,base/localization/eng/units.yml,5965
+16177,id_unit_name_brief_PzJg_minus_Br_dot__E,,16235,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,坦克歼击旅E,PzJg-Br. E,坦克歼击旅E,base/localization/eng/units.yml,5985
+16180,id_unit_name_brief_PzJg_minus_Br_dot__K,,16238,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,坦克歼击旅K,PzJg-Br. K,坦克歼击旅K,base/localization/eng/units.yml,5988
+16183,id_unit_name_brief_PzJg_minus_Br_dot___Feldherrnhalle_,,16241,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“统帅堂”坦克歼击旅,PzJg-Br. ‘Feldherrnhalle’,“统帅堂”坦克歼击旅,base/localization/eng/units.yml,5991
+16192,id_unit_name_brief_Pz_dot__Gr_dot__Werthern,,16250,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“韦特恩”装甲集群,Pz. Gr. Werthern,“韦特恩”装甲集群,base/localization/eng/units.yml,6000
+16199,id_unit_name_brief_Pz_minus_Br_dot__103,,16257,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第103装甲旅,Pz-Br. 103,第103装甲旅,base/localization/eng/units.yml,6009
+16200,id_unit_name_brief_Pzgr_Reg_115,,16258,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第115装甲掷弹兵团,Pzgr Reg 115,第115装甲掷弹兵团,base/localization/eng/units.yml,6010
+16207,id_unit_name_brief_Pzgr_minus_Reg_dot__160,,16265,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第160装甲掷弹兵团,Pzgr-Reg. 160,第160装甲掷弹兵团,base/localization/eng/units.yml,6018
+16220,id_unit_name_brief_Pzgr_minus_Reg_dot__47,,16278,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第47装甲掷弹兵团,Pzgr-Reg. 47,第47装甲掷弹兵团,base/localization/eng/units.yml,6035
+16253,id_unit_name_brief_RGP__singlequote_Bechi_singlequote_,,16311,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,贝基集群,RGP 'Bechi',“贝奇”部队,base/localization/eng/units.yml,6070
+16254,id_unit_name_brief_RGP__singlequote_Camosso_singlequote_,,16312,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,卡莫索集群,RGP 'Camosso',“卡莫索”部队,base/localization/eng/units.yml,6071
+16256,id_unit_name_brief_RGP__singlequote_Ruspoli_singlequote_,,16314,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,鲁斯波利集群,RGP 'Ruspoli',“鲁斯波利”部队,base/localization/eng/units.yml,6073
+16258,id_unit_name_brief_RGP__singlequote_Tantillo_singlequote_,,16316,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,坦蒂洛集群,RGP 'Tantillo',“坦蒂略”部队,base/localization/eng/units.yml,6075
+16299,id_unit_name_brief_Reg_dot__Tosstal,,16357,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,托斯塔尔团,Reg. Tosstal,托斯塔尔团,base/localization/eng/units.yml,6116
+16300,id_unit_name_brief_Reg_dot___singlequote_Barenthin_singlequote_,,16358,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,巴伦廷团,Reg. 'Barenthin',巴瑞信团,base/localization/eng/units.yml,6117
+16331,id_unit_name_brief_Reval_Selbstschutz,,16389,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,塔林自卫队,Reval Selbstschutz,塔林民兵,base/localization/eng/units.yml,6148
+16332,id_unit_name_brief_Rgp_dot__sahariano__singlequote_Mannerini_singlequote_,,16390,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“曼内里尼”撒哈拉集群,Rgp. sahariano 'Mannerini',“曼内里尼”撒哈拉军团,base/localization/eng/units.yml,6149
+16346,id_unit_name_brief_Ryhm__Oinonen,,16404,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,奥伊诺宁集群,Ryhmä Oinonen,卡累利阿军团,base/localization/eng/units.yml,6164
+16350,id_unit_name_brief_SF_3,,16408,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第3设防区,SF 3,第3特种部队,base/localization/eng/units.yml,6168
+16351,id_unit_name_brief_SF_4,,16409,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第4设防区,SF 4,第4特种部队,base/localization/eng/units.yml,6169
+16358,id_unit_name_brief_SF_Escaut,,16416,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,斯海尔德河设防区,SF Escaut,SF埃斯科特,base/localization/eng/units.yml,6176
+16362,id_unit_name_brief_SF_Jura,,16420,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,汝拉设防区,SF Jura,SF汝拉,base/localization/eng/units.yml,6180
+16363,id_unit_name_brief_SF_Maubeuge,,16421,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,莫伯日设防区,SF Maubeuge,SF莫伯日,base/localization/eng/units.yml,6181
+16378,id_unit_name_brief_SS_Br_dot__1,,16436,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军第1旅,SS Br. 1,党卫军第1旅,base/localization/eng/units.yml,6196
+16388,id_unit_name_brief_SS_Pz_minus_Rgt_dot__16,,16446,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军第16装甲团,SS Pz-Rgt. 16,党卫军第16装甲团,base/localization/eng/units.yml,6208
+16399,id_unit_name_brief_SS__Nordland___lparenthesis_Ma_rparenthesis_,,16457,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军第11“北欧”志愿装甲掷弹兵师（主力）,SS ‘Nordland’ (Ma),党卫军第11“北欧”志愿装甲掷弹兵师（主力）,base/localization/eng/units.yml,6223
+16418,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote___lparenthesis_Tle_dot__rparenthesis_,,16476,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军“帝国”装甲掷弹兵师（一部）,SS 'Das Reich' (Tle.),党卫军“帝国”（分支）,base/localization/eng/units.yml,6253
+16428,id_unit_name_brief_SS__singlequote_LSSAH_singlequote___lparenthesis_Tle_dot__rparenthesis_,,16486,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军“阿道夫·希特勒警卫旗队”装甲掷弹兵师（一部）,SS 'LSSAH' (Tle.),党卫军“阿道夫·希特勒警卫旗队”（分支）,base/localization/eng/units.yml,6267
+16439,id_unit_name_brief_SS__singlequote_Totenkopf_singlequote___lparenthesis_Tle_dot__rparenthesis_,,16497,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军“骷髅”装甲掷弹兵师（一部）,SS 'Totenkopf' (Tle.),党卫军第3“骷髅”装甲师（分支）,base/localization/eng/units.yml,6282
+16443,id_unit_name_brief_SS_minus_Br_dot___Charlemagne___lparenthesis_Rst_rparenthesis_,,16501,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军“查理曼大帝”旅（残部）,SS-Br. ‘Charlemagne’ (Rst),党卫军“查理曼大帝”旅（残部）,base/localization/eng/units.yml,6287
+16450,id_unit_name_brief_SS_minus_Br_dot___Wallonien___lparenthesis_Tle_rparenthesis_,,16508,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,党卫军第5“瓦隆”志愿突击旅（一部）,SS-Br. ‘Wallonien’ (Tle),党卫军“瓦隆人”旅（分支）,base/localization/eng/units.yml,6298
+16463,id_unit_name_brief_SVB_286,,16521,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第286特遣部队,SVB 286,第286特遗部队,base/localization/eng/units.yml,6313
+16464,id_unit_name_brief_SVB_287,,16522,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第287特遣部队,SVB 287,第287特遗部队,base/localization/eng/units.yml,6314
+16469,id_unit_name_brief_Saida_Sector_III,,16527,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,赛达分区III,Saida Sector III,赛达分区III,base/localization/eng/units.yml,6319
+16472,id_unit_name_brief_Sch_tzen_Reg_104,,16530,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第104步兵团,Schützen Reg 104,第104步枪团,base/localization/eng/units.yml,6322
+16478,id_unit_name_brief_Sch_tzen_minus_Reg_dot__200,,16536,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第200步兵团,Schützen-Reg. 200,第200步枪团,base/localization/eng/units.yml,6328
+16501,id_unit_name_brief_Sicherungstruppen,,16559,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,警备部队,Sicherungstruppen,警卫部队,base/localization/eng/units.yml,6354
+16504,id_unit_name_brief_Sollum,,16562,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,索鲁姆,Sollum,索鲁姆,base/localization/eng/units.yml,6357
+16515,id_unit_name_brief_Sperrgr_dot__Weidling,,16573,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,魏德林阻击群,Sperrgr. Weidling,魏德林阻击特遣队,base/localization/eng/units.yml,6368
+16521,id_unit_name_brief_St_tzpunkt_206,,16579,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,206号据点,Stützpunkt 206,第206基地军,base/localization/eng/units.yml,6374
+16522,id_unit_name_brief_St_tzpunkt_208,,16580,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,208号据点,Stützpunkt 208,第208基地军,base/localization/eng/units.yml,6375
+16523,id_unit_name_brief_St_tzpunkt_Halfaya_I,,16581,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,哈法雅第I据点,Stützpunkt Halfaya I,哈法雅基地军I,base/localization/eng/units.yml,6376
+16524,id_unit_name_brief_St_tzpunkt_Halfaya_II,,16582,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,哈法雅第II据点,Stützpunkt Halfaya II,哈法雅基地军II,base/localization/eng/units.yml,6377
+16525,id_unit_name_brief_St_tzpunkt_Sollum,,16583,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,索鲁姆据点,Stützpunkt Sollum,索鲁姆基地军,base/localization/eng/units.yml,6378
+16531,id_unit_name_brief_Stra_en_minus_Bau_1,,16589,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第1修路部队,Straßen-Bau 1,第1修路部队,base/localization/eng/units.yml,6384
+16537,id_unit_name_brief_Sturmgruppe__doublequote_Marmor_doublequote_,,16595,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,“大理石”突击群,"Sturmgruppe ""Marmor""",“大理石”风暴团,base/localization/eng/units.yml,6391
+16540,id_unit_name_brief_Superga,,16598,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,苏佩尔加,Superga,苏佩尔加,base/localization/eng/units.yml,6394
+16545,id_unit_name_brief_TANCAZO,,16603,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,TANCAZO,TANCAZO,TANCAZO,base/localization/eng/units.yml,6399
+16555,id_unit_name_brief_TF_Chamberlain,,16613,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,张伯伦特遣队,TF Chamberlain,张伯伦特遣队,base/localization/eng/units.yml,6409
+16567,id_unit_name_brief_TF_Riley,,16625,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,莱利特遣队,TF Riley,莱利特遣队,base/localization/eng/units.yml,6421
+16577,id_unit_name_brief_TF__singlequote_Welvert_singlequote_,,16635,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,韦尔韦尔特特遣队,TF 'Welvert',沃特斯特遣队,base/localization/eng/units.yml,6431
+16592,id_unit_name_brief_Trebinjski,,16650,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,特雷比涅斯基,Trebinjski,特雷比涅斯基,base/localization/eng/units.yml,6446
+16597,id_unit_name_brief_US_11th_Airborne,,16655,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,美国第11空降师,11. US Abn,美国第11空降师,base/localization/eng/units.yml,6451
+16598,id_unit_name_brief_US_13th_Airborne,,16656,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,美国第13空降师,13. US Abn,美国第13空降师,base/localization/eng/units.yml,6452
+16599,id_unit_name_brief_US_Amphibious_RCT,,16657,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,美国两栖团战斗队,US Amphibious RCT,美国两栖战斗队,base/localization/eng/units.yml,6453
+16602,id_unit_name_brief_VIII_dot__AK,,16660,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第8军,VIII. AK,第8军团,base/localization/eng/units.yml,6456
+16612,id_unit_name_brief_V_dot__AK__lparenthesis_Remnants_rparenthesis_,,16670,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第5军（残部）,V. AK (Remnants),第5军团（残部）,base/localization/eng/units.yml,6471
+16632,id_unit_name_brief_Volkssturm_M_nster,,16690,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,明斯特国民突击队,Volkssturm Münster,明斯特国民突击队,base/localization/eng/units.yml,6491
+16646,id_unit_name_brief_Welvert,,16704,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,韦尔韦尔特,Welvert,沃特斯,base/localization/eng/units.yml,6507
+16648,id_unit_name_brief_Wesenberg_Selbstschutz,,16706,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,韦森贝格自卫队,Wesenberg Selbstschutz,韦森贝格民兵,base/localization/eng/units.yml,6509
+16650,id_unit_name_brief_Western_Mobile_Groups,,16708,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,西部各机动群,Western Mobile Groups,西部机动组,base/localization/eng/units.yml,6511
+16658,id_unit_name_brief_Wiek_Selbstschutz,,16716,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,维克自卫队,Wiek Selbstschutz,维克民兵,base/localization/eng/units.yml,6519
+16669,id_unit_name_brief_Workers_Btls_dot___lparenthesis_8_rparenthesis_,,16727,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,工人营（8）,Workers Btls. (8),工人营（8）,base/localization/eng/units.yml,6537
+16676,id_unit_name_brief_XIII_dot__Corps,,16734,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第13军,XIII. Corps,第13军,base/localization/eng/units.yml,6546
+16683,id_unit_name_brief_XIV_dot__PzK,,16741,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第14装甲军,XIV. PzK,第14装甲军,base/localization/eng/units.yml,6553
+16687,id_unit_name_brief_XI_dot__AK,,16745,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第11军,XI. AK,第11军团,base/localization/eng/units.yml,6557
+16694,id_unit_name_brief_XVIII_dot__Brigata_coloniale,,16752,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第18殖民地旅,XVIII. Brigata coloniale,第18殖民地旅,base/localization/eng/units.yml,6564
+16697,id_unit_name_brief_XVII_dot__Brigata_coloniale,,16755,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第17殖民地旅,XVII. Brigata coloniale,第17殖民地旅,base/localization/eng/units.yml,6567
+16703,id_unit_name_brief_XXIII_dot__Brigata_coloniale,,16761,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第23殖民地旅,XXIII. Brigata coloniale,第23殖民地旅,base/localization/eng/units.yml,6573
+16704,id_unit_name_brief_XXII_dot__Brigata_coloniale,,16762,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第22殖民地旅,XXII. Brigata coloniale,第22殖民地旅,base/localization/eng/units.yml,6574
+16716,id_unit_name_brief_X_dot__Brigate_coloniale,,16774,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,第10殖民地旅,X. Brigate coloniale,第10殖民地旅,base/localization/eng/units.yml,6587
+16724,id_unit_name_brief__apljinski,,16782,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,查普利纳部队,Čapljinski,乔阿普金斯基,base/localization/eng/units.yml,6599
+16730,id_unit_name_brief__ibenik,,16788,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,西比尼克,Šibenik,西比尼克,base/localization/eng/units.yml,6606
+16741,id_unit_name_brief_aaa,,16799,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,aaa,aaa,aaa,base/localization/eng/units.yml,6624
+16742,id_unit_name_brief_allied_unit_1,,16800,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,盟军部队1,allied unit 1,盟军部队1,base/localization/eng/units.yml,6625
+16743,id_unit_name_brief_allied_unit_2,,16801,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,盟军部队2,allied unit 2,盟军部队2,base/localization/eng/units.yml,6626
+16744,id_unit_name_brief_allied_unit_3,,16802,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,盟军部队3,allied unit 3,盟军部队3,base/localization/eng/units.yml,6627
+16745,id_unit_name_brief_allied_unit_4,,16803,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,盟军部队4,allied unit 4,盟军部队4,base/localization/eng/units.yml,6628
+16746,id_unit_name_brief_allied_unit_5,,16804,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,盟军部队5,allied unit 5,盟军部队5,base/localization/eng/units.yml,6629
+16747,id_unit_name_brief_allied_unit_6,,16805,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,盟军部队6,allied unit 6,盟军部队6,base/localization/eng/units.yml,6630
+16748,id_unit_name_brief_allied_unit_7,,16806,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,盟军部队7,allied unit 7,盟军部队7,base/localization/eng/units.yml,6631
+16749,id_unit_name_brief_allied_unit_8,,16807,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,盟军单位8,allied unit 8,盟军部队8,base/localization/eng/units.yml,6632
+16750,id_unit_name_brief_cro_underscore_inf_underscore_44,,16808,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,cro_inf_44,cro_inf_44,cro_inf_44,base/localization/eng/units.yml,6633
+16751,id_unit_name_brief_german_unit_5,,16809,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德军部队5,german unit 5,德军部队5,base/localization/eng/units.yml,6634
+16752,id_unit_name_brief_german_unit_6,,16810,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德军部队6,german unit 6,德军部队6,base/localization/eng/units.yml,6635
+16753,id_unit_name_brief_german_unit_7,,16811,英中,units,候选,0,2,1,,0,剧本编辑器初始化短名框。未见回填部队全称框。,德军部队7,german unit 7,德军部队7,base/localization/eng/units.yml,6636
+16754,id_unit_name_brief_hun,,16812,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,匈牙利,hun,匈牙利,base/localization/eng/units.yml,6637
+16759,id_unit_name_brief_unit_underscore_13,,16817,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,单位_13,unit_13,单位_13,base/localization/eng/units.yml,6642
+16760,id_unit_name_brief_unit_underscore_19,,16818,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,单位_19,unit_19,单位_19,base/localization/eng/units.yml,6643
+16761,id_unit_name_brief_unit_underscore_2,,16819,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,单位_2,unit_2,单位_2,base/localization/eng/units.yml,6644
+16762,id_unit_name_brief_unit_underscore_20,,16820,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,单位_20,unit_20,单位_20,base/localization/eng/units.yml,6645
+16763,id_unit_name_brief_unit_underscore_21,,16821,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,单位_21,unit_21,单位_21,base/localization/eng/units.yml,6646
+16764,id_unit_name_brief_unit_underscore_22,,16822,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,单位_22,unit_22,单位_22,base/localization/eng/units.yml,6647
+16765,id_unit_name_brief_unit_underscore_23,,16823,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,单位_23,unit_23,单位_23,base/localization/eng/units.yml,6648
+16766,id_unit_name_brief_unit_underscore_24,,16824,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,单位_24,unit_24,单位_24,base/localization/eng/units.yml,6649
+16767,id_unit_name_brief_unit_underscore_25,,16825,英中,units,未定位,0,0,0,,0,当前 Build 未找到可靠的调用证据，保留待查,单位_25,unit_25,单位_25,base/localization/eng/units.yml,6650
+16768,id_unit_name_brief_unit_underscore_28,,16826,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,单位_28,unit_28,单位_28,base/localization/eng/units.yml,6651
+16769,id_unit_name_brief_unit_underscore_52,,16827,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,单位_52,unit_52,单位_52,base/localization/eng/units.yml,6652
+16770,id_unit_name_brief_unit_underscore_54,,16828,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,单位_54,unit_54,单位_54,base/localization/eng/units.yml,6653
+16771,id_unit_name_brief_unit_underscore_55,,16829,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,单位_55,unit_55,单位_55,base/localization/eng/units.yml,6654
+16772,id_unit_name_brief_unit_underscore_56,,16830,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,单位_56,unit_56,单位_56,base/localization/eng/units.yml,6655
+16773,id_unit_name_brief_unit_underscore_57,,16831,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,单位_57,unit_57,单位_57,base/localization/eng/units.yml,6656
+16774,id_unit_name_brief_unit_underscore_58,,16832,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,单位_58,unit_58,单位_58,base/localization/eng/units.yml,6657
+16775,id_unit_name_brief_unit_underscore_59,,16833,英中,units,候选,0,2,2,,0,剧本编辑器初始化短名框。未见回填部队全称框。,单位_59,unit_59,单位_59,base/localization/eng/units.yml,6658
+16782,id_unit_name_full_10_dot__Panzer_minus_Division,,16840,英中,units,仅引用,0,0,3,,0,名册全名没有直接显示证据，不借用部队短名面板,第10装甲师,10. Panzer-Division,第10装甲师,base/localization/eng/units.yml,6665
+16783,id_unit_name_full_1_dot__Armoured_Division,,16841,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,第1装甲师,1. Armoured Division,第1装甲师,base/localization/eng/units.yml,6666
+16784,id_unit_name_full_1_dot__Divisione_fanteria__singlequote_Superga_singlequote_,,16842,英中,units,仅引用,0,0,3,,0,名册全名没有直接显示证据，不借用部队短名面板,第1“苏佩尔加”步兵师,1. Divisione fanteria 'Superga',第1“苏佩尔加”步兵师,base/localization/eng/units.yml,6667
+16785,id_unit_name_full_1_dot__US_Armoured_Division,,16843,英中,units,仅引用,0,0,3,,0,名册全名没有直接显示证据，不借用部队短名面板,美国第1装甲师,1. US Armoured Division,美国第1装甲师,base/localization/eng/units.yml,6669
+16786,id_unit_name_full_1st_British_Airborne_Brigade,,16844,英中,units,仅引用,0,0,3,,0,名册全名没有直接显示证据，不借用部队短名面板,英国第1空降旅,1st British Airborne Brigade,英国第1空降旅,base/localization/eng/units.yml,6670
+16787,id_unit_name_full_2_dot__DC,,16845,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,法国第2骑兵师,2. DC,法国第2骑兵师,base/localization/eng/units.yml,6671
+16788,id_unit_name_full_2_dot__Divisione_Granatieri__singlequote_Littorio_singlequote_,,16846,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,第2“利托里奥”掷弹兵师,2. Divisione Granatieri 'Littorio',第2“利托里奥”师,base/localization/eng/units.yml,6672
+16789,id_unit_name_full_2nd_US_Armored_Division__singlequote_Hell_on_Wheels_singlequote_,,16847,英中,units,仅引用,0,0,3,,0,名册全名没有直接显示证据，不借用部队短名面板,美国第2装甲师“地狱之轮”,2nd US Armored Division 'Hell on Wheels',美国第2装甲师“轮胎上的地狱”,base/localization/eng/units.yml,6674
+16790,id_unit_name_full_334_dot__ID,,16848,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,第334步兵师,334. ID,第334步兵师,base/localization/eng/units.yml,6676
+16791,id_unit_name_full_3rd_US_Infantry_Division__singlequote_Marne_singlequote_,,16849,英中,units,仅引用,0,0,3,,0,名册全名没有直接显示证据，不借用部队短名面板,美国第3步兵师“马恩”,3rd US Infantry Division 'Marne',美国第3步兵师“马恩”,base/localization/eng/units.yml,6677
+16792,id_unit_name_full_45_dot__US_Infantry_Division,,16850,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,美国第45步兵师,45. US Infantry Division,美国第45步兵师,base/localization/eng/units.yml,6679
+16793,id_unit_name_full_4__Divisione_alpina__doublequote_Monterosa_doublequote_,,16851,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,第4山地师“蒙特罗萨”,"4ª Divisione alpina ""Monterosa""",第4山地师“蒙特罗萨”,base/localization/eng/units.yml,6680
+16794,id_unit_name_full_6th_British_Armoured_Division,,16852,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,英国第6装甲师,6th British Armoured Division,英国第6装甲师,base/localization/eng/units.yml,6682
+16795,id_unit_name_full_7_dot__Armoured_Division__singlequote_Desert_Rats_singlequote_,,16853,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,第7装甲师“沙漠之鼠”,7. Armoured Division 'Desert Rats',第7装甲师“沙漠之鼠”,base/localization/eng/units.yml,6683
+16796,id_unit_name_full_9th_US_Infantry_Division__singlequote_Old_Reliables_singlequote_,,16854,英中,units,仅引用,0,0,3,,0,名册全名没有直接显示证据，不借用部队短名面板,美军第9步兵师“老可靠”,9th US Infantry Division 'Old Reliables',美国第9步兵师“可靠之极”,base/localization/eng/units.yml,6685
+16797,id_unit_name_full_Corpo_Italiano_di_Liberazione,,16855,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,意大利解放军团,Corpo Italiano di Liberazione,意大利解放军,base/localization/eng/units.yml,6687
+16798,id_unit_name_full_Division_Hermann_G_ring,,16856,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,赫尔曼·戈林师,Division Hermann Göring,赫尔曼·戈林师,base/localization/eng/units.yml,6688
+16799,id_unit_name_full_Division_von_Broich,,16857,英中,units,仅引用,0,0,3,,0,名册全名没有直接显示证据，不借用部队短名面板,布罗伊希师,Division von Broich,布罗伊希师,base/localization/eng/units.yml,6689
+16800,id_unit_name_full_Fallschirmj_ger_minus_Regiment__singlequote_Barenthin_singlequote_,,16858,英中,units,仅引用,0,0,3,,0,名册全名没有直接显示证据，不借用部队短名面板,巴伦廷空降猎兵团,Fallschirmjäger-Regiment 'Barenthin',巴瑞信空降猎兵团,base/localization/eng/units.yml,6690
+16801,id_unit_name_full_Festung_St_minus_Nazaire,,16859,英中,units,仅引用,0,0,1,,0,名册全名没有直接显示证据，不借用部队短名面板,圣纳泽尔要塞,Festung St-Nazaire,圣纳泽尔要塞,base/localization/eng/units.yml,6692
+16802,id_unit_name_full_Mazagan_Garrison,,16860,英中,units,仅引用,0,0,3,,0,名册全名没有直接显示证据，不借用部队短名面板,马萨干驻军,Mazagan Garrison,马萨干驻军,base/localization/eng/units.yml,6693
+16803,id_unit_name_full_NULL,,16861,英中,units,仅引用,0,0,353,,0,名册全名没有直接显示证据，不借用部队短名面板,NULL_STR,NULL_STR,NULL_STR,base/localization/eng/units.yml,6694
+16804,id_unit_name_full_NULL_underscore_STR,,16862,英中,units,仅引用,0,0,251,,0,名册全名没有直接显示证据，不借用部队短名面板,NULL_STR,NULL_STR,NULL_STR,base/localization/eng/units.yml,6695
+16805,id_unit_name_full_Superga,,16863,英中,units,仅引用,0,0,2,,0,名册全名没有直接显示证据，不借用部队短名面板,苏佩尔加,Superga,苏佩尔加,base/localization/eng/units.yml,6696
