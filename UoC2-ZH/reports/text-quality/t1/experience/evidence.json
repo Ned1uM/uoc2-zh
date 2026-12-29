@@ -1,0 +1,3362 @@
+{
+  "actual_save": false,
+  "build": 25892462,
+  "combat": {
+    "boundaries": [
+      {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          20,
+          40
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.1,
+          "xp": [
+            20,
+            40
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [
+          2
+        ],
+        "probability": 0.1,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          0,
+          0
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          20,
+          40
+        ]
+      },
+      {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          119,
+          139
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.1,
+          "xp": [
+            20,
+            40
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [
+          2
+        ],
+        "probability": 0.1,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          99,
+          99
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          20,
+          40
+        ]
+      },
+      {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          110,
+          100
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.1,
+          "xp": [
+            10,
+            0
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [
+          2
+        ],
+        "probability": 0.1,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          100,
+          100
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          10,
+          0
+        ]
+      },
+      {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          209,
+          199
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.1,
+          "xp": [
+            10,
+            0
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [
+          2
+        ],
+        "probability": 0.1,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          199,
+          199
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          10,
+          0
+        ]
+      },
+      {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          205,
+          200
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.1,
+          "xp": [
+            5,
+            0
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [
+          2
+        ],
+        "probability": 0.1,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          200,
+          200
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          5,
+          0
+        ]
+      },
+      {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          304,
+          299
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.1,
+          "xp": [
+            5,
+            0
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [
+          2
+        ],
+        "probability": 0.1,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          299,
+          299
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          5,
+          0
+        ]
+      },
+      {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          301,
+          300
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.1,
+          "xp": [
+            1,
+            0
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [
+          2
+        ],
+        "probability": 0.1,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          300,
+          300
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          1,
+          0
+        ]
+      },
+      {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          399,
+          399
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.1,
+          "xp": [
+            1,
+            0
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [
+          2
+        ],
+        "probability": 0.1,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          399,
+          399
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          1,
+          0
+        ]
+      }
+    ],
+    "ordinary_and_special": {
+      "above": {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          70,
+          70
+        ],
+        "flag": false,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": false,
+          "probability": 0.1,
+          "xp": [
+            20,
+            20
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [],
+        "probability": 0.1,
+        "roll": 0.95,
+        "route": true,
+        "start": [
+          50,
+          50
+        ],
+        "stragglers": [
+          0,
+          0
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          20,
+          20
+        ]
+      },
+      "attacker_kia": {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          50,
+          110
+        ],
+        "flag": false,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": false,
+          "probability": 0.0,
+          "xp": [
+            40,
+            60
+          ]
+        },
+        "kia": [
+          true,
+          false
+        ],
+        "lost": [
+          3,
+          0
+        ],
+        "moved": [],
+        "probability": 0.0,
+        "roll": 0.95,
+        "route": true,
+        "start": [
+          50,
+          50
+        ],
+        "stragglers": [
+          0,
+          0
+        ],
+        "strength": [
+          3,
+          6
+        ],
+        "suppressed": [
+          0,
+          2
+        ],
+        "xp": [
+          40,
+          60
+        ]
+      },
+      "cornered": {
+        "cornered": true,
+        "elastic": false,
+        "end": [
+          70,
+          90
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.1,
+          "xp": [
+            20,
+            40
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [],
+        "probability": 0.1,
+        "roll": 0.05,
+        "route": false,
+        "start": [
+          50,
+          50
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          20,
+          40
+        ]
+      },
+      "defender_kia": {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          90,
+          50
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.5,
+          "xp": [
+            40,
+            40
+          ]
+        },
+        "kia": [
+          false,
+          true
+        ],
+        "lost": [
+          1,
+          2
+        ],
+        "moved": [],
+        "probability": 0.5,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          50,
+          50
+        ],
+        "stragglers": [
+          1,
+          2
+        ],
+        "strength": [
+          5,
+          2
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          40,
+          40
+        ]
+      },
+      "elastic": {
+        "cornered": false,
+        "elastic": true,
+        "end": [
+          90,
+          120
+        ],
+        "flag": false,
+        "inner": {
+          "attacker": 2,
+          "defender": 1,
+          "flag": true,
+          "probability": 0.7,
+          "xp": [
+            20,
+            40
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          2,
+          0
+        ],
+        "moved": [],
+        "probability": 0.0,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          50,
+          100
+        ],
+        "stragglers": [
+          2,
+          0
+        ],
+        "strength": [
+          6,
+          4
+        ],
+        "suppressed": [
+          0,
+          1
+        ],
+        "xp": [
+          40,
+          20
+        ]
+      },
+      "elastic_no_check": {
+        "cornered": false,
+        "elastic": true,
+        "end": [
+          50,
+          120
+        ],
+        "flag": false,
+        "inner": {
+          "attacker": 2,
+          "defender": 1,
+          "flag": false,
+          "probability": 0.7,
+          "xp": [
+            20,
+            0
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          2,
+          0
+        ],
+        "moved": [],
+        "probability": 0.0,
+        "roll": 0.95,
+        "route": true,
+        "start": [
+          50,
+          100
+        ],
+        "stragglers": [
+          0,
+          0
+        ],
+        "strength": [
+          6,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          0,
+          20
+        ]
+      },
+      "equal": {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          70,
+          70
+        ],
+        "flag": false,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": false,
+          "probability": 0.1,
+          "xp": [
+            20,
+            20
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [],
+        "probability": 0.1,
+        "roll": 0.1,
+        "route": true,
+        "start": [
+          50,
+          50
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          20,
+          20
+        ]
+      },
+      "retreat": {
+        "cornered": false,
+        "elastic": false,
+        "end": [
+          70,
+          90
+        ],
+        "flag": true,
+        "inner": {
+          "attacker": 1,
+          "defender": 2,
+          "flag": true,
+          "probability": 0.1,
+          "xp": [
+            20,
+            40
+          ]
+        },
+        "kia": [
+          false,
+          false
+        ],
+        "lost": [
+          1,
+          1
+        ],
+        "moved": [
+          2
+        ],
+        "probability": 0.1,
+        "roll": 0.05,
+        "route": true,
+        "start": [
+          50,
+          50
+        ],
+        "stragglers": [
+          1,
+          1
+        ],
+        "strength": [
+          5,
+          4
+        ],
+        "suppressed": [
+          0,
+          0
+        ],
+        "xp": [
+          20,
+          40
+        ]
+      }
+    }
+  },
+  "inputs": {
+    "_packages/base/config/game.yml": "acbb649e7153dddb2510e8b2a329c3bac76463d636e29d1dcfcab18a77ee6e72",
+    "_packages/base/config/terrain/terrain.yml": "97298ae3aa1cf279a3f637acf3a19e933aa8497953f728653b286dfb9eee44f3",
+    "_packages/base/config/ui/yml/tooltip_sheet.yml": "a0525d2bf54c8b742b8a98842bcf4eb7016169341c6e9ace6bb13a5267b8f4cd",
+    "_packages/base/data/entity_types/factions.yml": "4500a9fdc1d252d51f7150864527b4fc69da74728bf8847021a5158da19c7118",
+    "_packages/base/data/entity_types/unit_types/ger_geb_41.yml": "72f48262e4fb2e0a3d029179860f15b063d2be133d7fdca9df59e064d0922bb7",
+    "_packages/base/data/entity_types/unit_types/ger_inf_42.yml": "37cb3aaac1864c2a438e7a1bdbba7cc389c824134e5e2ec603329532d54aa8d1",
+    "_packages/base/data/entity_types/unit_types/us_arm_42.yml": "f8300ebe6a1c903c5aabd1cca0f3593970b2a97073c0c32656b253acc4062432",
+    "_packages/base/data/entity_types/unit_types/us_inf_42.yml": "e1f0c91fc5f763f583aa2bd77b976f868cfa333896b2447f8e500ff023fcfad6",
+    "_packages/base/data/entity_types/unit_types/yug_inf_41.yml": "c1d85bbc46e71d4cf7afbb6915f0391a859383ba83bbc41ec15b165d509cb0c5",
+    "_packages/base/data/maps/europe_10/game_data/terrain.npz": "f748df703af7b270425884c6bf81d3936647b66cac1ed0f75bf99ba307eb7cf0",
+    "_packages/base/localization/eng/tooltips.yml": "c8d3772495e4b568d5ae7eebd366ef00fa55802df15dd9b105985d67b7ad54a2",
+    "_packages/dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_25/main.yml": "a4172be3c69c54096ae36f95fd6dfb250909638b4e897461a208e3e15c47ae8b",
+    "_packages/dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_25/units.yml": "924d81a5609beafbdf59351db73023fd9e50a2c83d9c6dfc43271aac9961b973",
+    "_packages/dlc1/data/campaigns/blitzkrieg.usc/units.yml": "449f82424b4c3ad1bf05ff2ef5b19e1196d1d2b2cb4cb8b2f299ecb1860a9062",
+    "lib/uoc2/common/tooltips.pyc": "35ff21e5d04735722b006a86d89a0f506cece2540185d895ed03b5415eefb615",
+    "lib/uoc2/game_world/ctrl.pyc": "627bfd2875afd01e7ae9e1239d377fbf8fd9db24eed02541ecdc1ab37cb2fee9",
+    "lib/uoc2/state/constants.pyc": "e2349648ec7009018746a33ee96b74df17d1eaa5c1c3395b9c5f1337c4723fff",
+    "lib/uoc2/state/entities/unit.pyc": "b821468cfa15fe666a2179ac9d834d28b0f2e139ef7172b3cfdaf687bc8eb8fa",
+    "lib/uoc2/state/entities_view/unit.pyc": "6df9ef8d0d0e74399e03647bb3464b010ac72d6cf8501a352b78c7fd4d6d7434",
+    "lib/uoc2/state/game/actions/combat.pyc": "c16cbd77067e4368a2d80e3b7bf9658c3e0dbb61c41ea83c798e7cb6306e4a5b",
+    "lib/uoc2/state/game/actions/hq_unit.pyc": "aa2482cda2cc5548e91dc79c84a2af0392f2536738a4d082656def148939d831",
+    "lib/uoc2/state/game/actions/move.pyc": "573218e96875e8c158746904dc2e5ea9bcd19305b5ac624e3a164a58e2f97648",
+    "lib/uoc2/state/game/actions/theater_assets.pyc": "1f11cdcc4ff492808a81a4ddec421e4596b9d6327981d3b5f859d47c56d0c893",
+    "lib/uoc2/state/game/actions/turn.pyc": "c4b20b55b99a199e71b0da4b7a10e8bd050cc4a3475f5449ed720f7a1bd491af",
+    "lib/uoc2/state/game/combat.pyc": "732610916d66bf468b484783284e3683e8d135a804a0be5f179db6f0050eea84",
+    "lib/uoc2/state/game/game.pyc": "5786c31e62d79e3f9096ecaf7bbbe1ef0826911204aa3e8f8e7f7fed7af40e21",
+    "lib/uoc2/state/gamelike/gamelike.pyc": "2ae78af74197e82aa7affc05792e5be85bc0b52475dc0b0169d9719188ec34b7",
+    "working/localization/chi/strings.yml": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+  },
+  "live_game": false,
+  "source": {
+    "8344": {
+      "en": "Unit gains +20 XP for every KIA/SUP loss inflicted in attack, plus +20 XP\nfor every combat where it doesn't retreat.\n",
+      "key": "id_super_tooltip_sheet_items_exp_green",
+      "text": "单位攻击时每造成1点损失或压制获得20经验值，\n每次战斗未撤退再获得20经验值。\n"
+    },
+    "8345": {
+      "en": "When in supply, the unit recovers 1 step per turn (0 in mountains).\nWhen out of supply for 2 turns, 3 steps are suppressed at start of turn.\n",
+      "key": "id_super_tooltip_sheet_items_exp_green_details",
+      "text": "补给正常时每回合恢复1个兵力点（山地为0）。\n缺乏补给2回合时，回合开始有3个兵力点受压制。\n"
+    }
+  },
+  "supply": {
+    "examples": {
+      "air": {
+        "after": {
+          "active": 7,
+          "ap": 3,
+          "by": 2,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 0
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 1,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "air",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 3,
+        "roll": null,
+        "router_disruption": null,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "clear": {
+        "after": {
+          "active": 5,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 2
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 1,
+        "roll": null,
+        "router_disruption": 0,
+        "terrain": "CLR",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "eligible": {
+        "after": {
+          "active": 7,
+          "ap": 3,
+          "by": 1,
+          "mp": 3,
+          "spec": [
+            true
+          ],
+          "supply": 3,
+          "suppressed": 0
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [
+            false
+          ],
+          "supply": 1,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "hq",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 3,
+        "roll": null,
+        "router_disruption": null,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "hq": {
+        "after": {
+          "active": 7,
+          "ap": 3,
+          "by": 1,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 0
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 1,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "hq",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 3,
+        "roll": null,
+        "router_disruption": null,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "missed": {
+        "after": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 2,
+          "suppressed": 3
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 0,
+        "roll": 20,
+        "router_disruption": 20,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "mixed": {
+        "after": {
+          "active": 7,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [
+            true
+          ],
+          "supply": 3,
+          "suppressed": 0
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [
+            false
+          ],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 3,
+        "roll": null,
+        "router_disruption": 0,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "mountain_type": {
+        "after": {
+          "active": 5,
+          "ap": 3,
+          "by": 0,
+          "mp": 4,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 2
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "ger_geb_41",
+        "phase": 0,
+        "recovered": 1,
+        "roll": null,
+        "router_disruption": 0,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 2,
+        "xp": 90
+      },
+      "normal_mixed": {
+        "after": {
+          "active": 5,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [
+            false
+          ],
+          "supply": 3,
+          "suppressed": 2
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [
+            false
+          ],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 1,
+        "roll": null,
+        "router_disruption": 0,
+        "terrain": "CLR",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "p1_initial": {
+        "after": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "ger_inf_42",
+        "phase": 0,
+        "recovered": 0,
+        "roll": null,
+        "router_disruption": 0,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "p1_next": {
+        "after": {
+          "active": 7,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 0
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "ger_inf_42",
+        "phase": 0,
+        "recovered": 3,
+        "roll": null,
+        "router_disruption": 0,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 2,
+        "xp": 90
+      },
+      "p2_failure": {
+        "after": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 2,
+          "suppressed": 3
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 0,
+        "roll": null,
+        "router_disruption": null,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "p2_success": {
+        "after": {
+          "active": 7,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 0
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 3,
+        "roll": null,
+        "router_disruption": 0,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "reached": {
+        "after": {
+          "active": 7,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 0
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 3,
+        "roll": 21,
+        "router_disruption": 20,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "regular": {
+        "after": {
+          "active": 5,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 2
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 1,
+        "roll": null,
+        "router_disruption": 0,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 100
+      },
+      "returning": {
+        "after": {
+          "active": 7,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 0
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 1,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 3,
+        "roll": null,
+        "router_disruption": 0,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "second": {
+        "after": {
+          "active": 1,
+          "ap": 0,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 1,
+          "suppressed": 6
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 2,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": -3,
+        "roll": null,
+        "router_disruption": null,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "short": {
+        "after": {
+          "active": 0,
+          "ap": 0,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 1,
+          "suppressed": 5
+        },
+        "before": {
+          "active": 2,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 2,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": -2,
+        "roll": null,
+        "router_disruption": null,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "specialist_first": {
+        "after": {
+          "active": 2,
+          "ap": 0,
+          "by": 0,
+          "mp": 3,
+          "spec": [
+            false
+          ],
+          "supply": 1,
+          "suppressed": 5
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [
+            true
+          ],
+          "supply": 2,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": -2,
+        "roll": null,
+        "router_disruption": null,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "stored": {
+        "after": {
+          "active": 7,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 0
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 3,
+          "suppressed": 3
+        },
+        "consumed_dump": true,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 3,
+        "roll": null,
+        "router_disruption": null,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "third": {
+        "after": {
+          "active": 0,
+          "ap": 0,
+          "by": 0,
+          "mp": 2,
+          "spec": [],
+          "supply": 0,
+          "suppressed": 7
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [],
+          "supply": 1,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "start",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": -4,
+        "roll": null,
+        "router_disruption": null,
+        "terrain": "MTN",
+        "tow": false,
+        "turn": 1,
+        "xp": 90
+      },
+      "towed": {
+        "after": {
+          "active": 7,
+          "ap": 3,
+          "by": 1,
+          "mp": 3,
+          "spec": [
+            false
+          ],
+          "supply": 3,
+          "suppressed": 0
+        },
+        "before": {
+          "active": 4,
+          "ap": 3,
+          "by": 0,
+          "mp": 3,
+          "spec": [
+            false
+          ],
+          "supply": 1,
+          "suppressed": 3
+        },
+        "consumed_dump": false,
+        "input_branch": "hq",
+        "kind": "yug_inf_41",
+        "phase": 1,
+        "recovered": 3,
+        "roll": null,
+        "router_disruption": null,
+        "terrain": "MTN",
+        "tow": true,
+        "turn": 1,
+        "xp": 90
+      }
+    },
+    "fields": [
+      "xp",
+      "type",
+      "terrain",
+      "sup_st",
+      "budget",
+      "recovered"
+    ],
+    "grid": [
+      [
+        0,
+        "ger_inf_42",
+        "CLR",
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        "ger_inf_42",
+        "CLR",
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        "ger_inf_42",
+        "CLR",
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        "ger_inf_42",
+        "CLR",
+        4,
+        1,
+        1
+      ],
+      [
+        0,
+        "ger_inf_42",
+        "MTN",
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        "ger_inf_42",
+        "MTN",
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        "ger_inf_42",
+        "MTN",
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        "ger_inf_42",
+        "MTN",
+        4,
+        0,
+        4
+      ],
+      [
+        0,
+        "ger_geb_41",
+        "CLR",
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        "ger_geb_41",
+        "CLR",
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        "ger_geb_41",
+        "CLR",
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        "ger_geb_41",
+        "CLR",
+        4,
+        1,
+        1
+      ],
+      [
+        0,
+        "ger_geb_41",
+        "MTN",
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        "ger_geb_41",
+        "MTN",
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        "ger_geb_41",
+        "MTN",
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        "ger_geb_41",
+        "MTN",
+        4,
+        1,
+        1
+      ],
+      [
+        99,
+        "ger_inf_42",
+        "CLR",
+        0,
+        1,
+        0
+      ],
+      [
+        99,
+        "ger_inf_42",
+        "CLR",
+        1,
+        1,
+        1
+      ],
+      [
+        99,
+        "ger_inf_42",
+        "CLR",
+        2,
+        1,
+        1
+      ],
+      [
+        99,
+        "ger_inf_42",
+        "CLR",
+        4,
+        1,
+        1
+      ],
+      [
+        99,
+        "ger_inf_42",
+        "MTN",
+        0,
+        0,
+        0
+      ],
+      [
+        99,
+        "ger_inf_42",
+        "MTN",
+        1,
+        0,
+        1
+      ],
+      [
+        99,
+        "ger_inf_42",
+        "MTN",
+        2,
+        0,
+        2
+      ],
+      [
+        99,
+        "ger_inf_42",
+        "MTN",
+        4,
+        0,
+        4
+      ],
+      [
+        99,
+        "ger_geb_41",
+        "CLR",
+        0,
+        1,
+        0
+      ],
+      [
+        99,
+        "ger_geb_41",
+        "CLR",
+        1,
+        1,
+        1
+      ],
+      [
+        99,
+        "ger_geb_41",
+        "CLR",
+        2,
+        1,
+        1
+      ],
+      [
+        99,
+        "ger_geb_41",
+        "CLR",
+        4,
+        1,
+        1
+      ],
+      [
+        99,
+        "ger_geb_41",
+        "MTN",
+        0,
+        1,
+        0
+      ],
+      [
+        99,
+        "ger_geb_41",
+        "MTN",
+        1,
+        1,
+        1
+      ],
+      [
+        99,
+        "ger_geb_41",
+        "MTN",
+        2,
+        1,
+        1
+      ],
+      [
+        99,
+        "ger_geb_41",
+        "MTN",
+        4,
+        1,
+        1
+      ],
+      [
+        100,
+        "ger_inf_42",
+        "CLR",
+        0,
+        2,
+        0
+      ],
+      [
+        100,
+        "ger_inf_42",
+        "CLR",
+        1,
+        2,
+        1
+      ],
+      [
+        100,
+        "ger_inf_42",
+        "CLR",
+        2,
+        2,
+        2
+      ],
+      [
+        100,
+        "ger_inf_42",
+        "CLR",
+        4,
+        2,
+        2
+      ],
+      [
+        100,
+        "ger_inf_42",
+        "MTN",
+        0,
+        1,
+        0
+      ],
+      [
+        100,
+        "ger_inf_42",
+        "MTN",
+        1,
+        1,
+        1
+      ],
+      [
+        100,
+        "ger_inf_42",
+        "MTN",
+        2,
+        1,
+        1
+      ],
+      [
+        100,
+        "ger_inf_42",
+        "MTN",
+        4,
+        1,
+        1
+      ],
+      [
+        100,
+        "ger_geb_41",
+        "CLR",
+        0,
+        2,
+        0
+      ],
+      [
+        100,
+        "ger_geb_41",
+        "CLR",
+        1,
+        2,
+        1
+      ],
+      [
+        100,
+        "ger_geb_41",
+        "CLR",
+        2,
+        2,
+        2
+      ],
+      [
+        100,
+        "ger_geb_41",
+        "CLR",
+        4,
+        2,
+        2
+      ],
+      [
+        100,
+        "ger_geb_41",
+        "MTN",
+        0,
+        2,
+        0
+      ],
+      [
+        100,
+        "ger_geb_41",
+        "MTN",
+        1,
+        2,
+        1
+      ],
+      [
+        100,
+        "ger_geb_41",
+        "MTN",
+        2,
+        2,
+        2
+      ],
+      [
+        100,
+        "ger_geb_41",
+        "MTN",
+        4,
+        2,
+        2
+      ],
+      [
+        199,
+        "ger_inf_42",
+        "CLR",
+        0,
+        2,
+        0
+      ],
+      [
+        199,
+        "ger_inf_42",
+        "CLR",
+        1,
+        2,
+        1
+      ],
+      [
+        199,
+        "ger_inf_42",
+        "CLR",
+        2,
+        2,
+        2
+      ],
+      [
+        199,
+        "ger_inf_42",
+        "CLR",
+        4,
+        2,
+        2
+      ],
+      [
+        199,
+        "ger_inf_42",
+        "MTN",
+        0,
+        1,
+        0
+      ],
+      [
+        199,
+        "ger_inf_42",
+        "MTN",
+        1,
+        1,
+        1
+      ],
+      [
+        199,
+        "ger_inf_42",
+        "MTN",
+        2,
+        1,
+        1
+      ],
+      [
+        199,
+        "ger_inf_42",
+        "MTN",
+        4,
+        1,
+        1
+      ],
+      [
+        199,
+        "ger_geb_41",
+        "CLR",
+        0,
+        2,
+        0
+      ],
+      [
+        199,
+        "ger_geb_41",
+        "CLR",
+        1,
+        2,
+        1
+      ],
+      [
+        199,
+        "ger_geb_41",
+        "CLR",
+        2,
+        2,
+        2
+      ],
+      [
+        199,
+        "ger_geb_41",
+        "CLR",
+        4,
+        2,
+        2
+      ],
+      [
+        199,
+        "ger_geb_41",
+        "MTN",
+        0,
+        2,
+        0
+      ],
+      [
+        199,
+        "ger_geb_41",
+        "MTN",
+        1,
+        2,
+        1
+      ],
+      [
+        199,
+        "ger_geb_41",
+        "MTN",
+        2,
+        2,
+        2
+      ],
+      [
+        199,
+        "ger_geb_41",
+        "MTN",
+        4,
+        2,
+        2
+      ],
+      [
+        200,
+        "ger_inf_42",
+        "CLR",
+        0,
+        3,
+        0
+      ],
+      [
+        200,
+        "ger_inf_42",
+        "CLR",
+        1,
+        3,
+        1
+      ],
+      [
+        200,
+        "ger_inf_42",
+        "CLR",
+        2,
+        3,
+        2
+      ],
+      [
+        200,
+        "ger_inf_42",
+        "CLR",
+        4,
+        3,
+        3
+      ],
+      [
+        200,
+        "ger_inf_42",
+        "MTN",
+        0,
+        2,
+        0
+      ],
+      [
+        200,
+        "ger_inf_42",
+        "MTN",
+        1,
+        2,
+        1
+      ],
+      [
+        200,
+        "ger_inf_42",
+        "MTN",
+        2,
+        2,
+        2
+      ],
+      [
+        200,
+        "ger_inf_42",
+        "MTN",
+        4,
+        2,
+        2
+      ],
+      [
+        200,
+        "ger_geb_41",
+        "CLR",
+        0,
+        3,
+        0
+      ],
+      [
+        200,
+        "ger_geb_41",
+        "CLR",
+        1,
+        3,
+        1
+      ],
+      [
+        200,
+        "ger_geb_41",
+        "CLR",
+        2,
+        3,
+        2
+      ],
+      [
+        200,
+        "ger_geb_41",
+        "CLR",
+        4,
+        3,
+        3
+      ],
+      [
+        200,
+        "ger_geb_41",
+        "MTN",
+        0,
+        3,
+        0
+      ],
+      [
+        200,
+        "ger_geb_41",
+        "MTN",
+        1,
+        3,
+        1
+      ],
+      [
+        200,
+        "ger_geb_41",
+        "MTN",
+        2,
+        3,
+        2
+      ],
+      [
+        200,
+        "ger_geb_41",
+        "MTN",
+        4,
+        3,
+        3
+      ],
+      [
+        299,
+        "ger_inf_42",
+        "CLR",
+        0,
+        3,
+        0
+      ],
+      [
+        299,
+        "ger_inf_42",
+        "CLR",
+        1,
+        3,
+        1
+      ],
+      [
+        299,
+        "ger_inf_42",
+        "CLR",
+        2,
+        3,
+        2
+      ],
+      [
+        299,
+        "ger_inf_42",
+        "CLR",
+        4,
+        3,
+        3
+      ],
+      [
+        299,
+        "ger_inf_42",
+        "MTN",
+        0,
+        2,
+        0
+      ],
+      [
+        299,
+        "ger_inf_42",
+        "MTN",
+        1,
+        2,
+        1
+      ],
+      [
+        299,
+        "ger_inf_42",
+        "MTN",
+        2,
+        2,
+        2
+      ],
+      [
+        299,
+        "ger_inf_42",
+        "MTN",
+        4,
+        2,
+        2
+      ],
+      [
+        299,
+        "ger_geb_41",
+        "CLR",
+        0,
+        3,
+        0
+      ],
+      [
+        299,
+        "ger_geb_41",
+        "CLR",
+        1,
+        3,
+        1
+      ],
+      [
+        299,
+        "ger_geb_41",
+        "CLR",
+        2,
+        3,
+        2
+      ],
+      [
+        299,
+        "ger_geb_41",
+        "CLR",
+        4,
+        3,
+        3
+      ],
+      [
+        299,
+        "ger_geb_41",
+        "MTN",
+        0,
+        3,
+        0
+      ],
+      [
+        299,
+        "ger_geb_41",
+        "MTN",
+        1,
+        3,
+        1
+      ],
+      [
+        299,
+        "ger_geb_41",
+        "MTN",
+        2,
+        3,
+        2
+      ],
+      [
+        299,
+        "ger_geb_41",
+        "MTN",
+        4,
+        3,
+        3
+      ],
+      [
+        300,
+        "ger_inf_42",
+        "CLR",
+        0,
+        3,
+        0
+      ],
+      [
+        300,
+        "ger_inf_42",
+        "CLR",
+        1,
+        3,
+        1
+      ],
+      [
+        300,
+        "ger_inf_42",
+        "CLR",
+        2,
+        3,
+        2
+      ],
+      [
+        300,
+        "ger_inf_42",
+        "CLR",
+        4,
+        3,
+        3
+      ],
+      [
+        300,
+        "ger_inf_42",
+        "MTN",
+        0,
+        2,
+        0
+      ],
+      [
+        300,
+        "ger_inf_42",
+        "MTN",
+        1,
+        2,
+        1
+      ],
+      [
+        300,
+        "ger_inf_42",
+        "MTN",
+        2,
+        2,
+        2
+      ],
+      [
+        300,
+        "ger_inf_42",
+        "MTN",
+        4,
+        2,
+        2
+      ],
+      [
+        300,
+        "ger_geb_41",
+        "CLR",
+        0,
+        3,
+        0
+      ],
+      [
+        300,
+        "ger_geb_41",
+        "CLR",
+        1,
+        3,
+        1
+      ],
+      [
+        300,
+        "ger_geb_41",
+        "CLR",
+        2,
+        3,
+        2
+      ],
+      [
+        300,
+        "ger_geb_41",
+        "CLR",
+        4,
+        3,
+        3
+      ],
+      [
+        300,
+        "ger_geb_41",
+        "MTN",
+        0,
+        3,
+        0
+      ],
+      [
+        300,
+        "ger_geb_41",
+        "MTN",
+        1,
+        3,
+        1
+      ],
+      [
+        300,
+        "ger_geb_41",
+        "MTN",
+        2,
+        3,
+        2
+      ],
+      [
+        300,
+        "ger_geb_41",
+        "MTN",
+        4,
+        3,
+        3
+      ],
+      [
+        399,
+        "ger_inf_42",
+        "CLR",
+        0,
+        3,
+        0
+      ],
+      [
+        399,
+        "ger_inf_42",
+        "CLR",
+        1,
+        3,
+        1
+      ],
+      [
+        399,
+        "ger_inf_42",
+        "CLR",
+        2,
+        3,
+        2
+      ],
+      [
+        399,
+        "ger_inf_42",
+        "CLR",
+        4,
+        3,
+        3
+      ],
+      [
+        399,
+        "ger_inf_42",
+        "MTN",
+        0,
+        2,
+        0
+      ],
+      [
+        399,
+        "ger_inf_42",
+        "MTN",
+        1,
+        2,
+        1
+      ],
+      [
+        399,
+        "ger_inf_42",
+        "MTN",
+        2,
+        2,
+        2
+      ],
+      [
+        399,
+        "ger_inf_42",
+        "MTN",
+        4,
+        2,
+        2
+      ],
+      [
+        399,
+        "ger_geb_41",
+        "CLR",
+        0,
+        3,
+        0
+      ],
+      [
+        399,
+        "ger_geb_41",
+        "CLR",
+        1,
+        3,
+        1
+      ],
+      [
+        399,
+        "ger_geb_41",
+        "CLR",
+        2,
+        3,
+        2
+      ],
+      [
+        399,
+        "ger_geb_41",
+        "CLR",
+        4,
+        3,
+        3
+      ],
+      [
+        399,
+        "ger_geb_41",
+        "MTN",
+        0,
+        3,
+        0
+      ],
+      [
+        399,
+        "ger_geb_41",
+        "MTN",
+        1,
+        3,
+        1
+      ],
+      [
+        399,
+        "ger_geb_41",
+        "MTN",
+        2,
+        3,
+        2
+      ],
+      [
+        399,
+        "ger_geb_41",
+        "MTN",
+        4,
+        3,
+        3
+      ]
+    ]
+  },
+  "tooltip": [
+    {
+      "green": true,
+      "requested": [
+        "id_tooltip_sheet_items_exp_green",
+        "id_super_tooltip_sheet_items_exp_green",
+        "id_super_tooltip_sheet_items_exp_green_details",
+        "id_super_tooltip_sheet_items_exp_green_post",
+        "id_footer_auto"
+      ],
+      "xp": 0
+    },
+    {
+      "green": true,
+      "requested": [
+        "id_tooltip_sheet_items_exp_green",
+        "id_super_tooltip_sheet_items_exp_green",
+        "id_super_tooltip_sheet_items_exp_green_details",
+        "id_super_tooltip_sheet_items_exp_green_post",
+        "id_footer_auto"
+      ],
+      "xp": 99
+    },
+    {
+      "green": false,
+      "requested": [
+        "id_tooltip_sheet_items_exp_regular",
+        "id_super_tooltip_sheet_items_exp_regular",
+        "id_super_tooltip_sheet_items_exp_regular_details",
+        "id_super_tooltip_sheet_items_exp_regular_post",
+        "id_footer_auto"
+      ],
+      "xp": 100
+    },
+    {
+      "green": false,
+      "requested": [
+        "id_tooltip_sheet_items_exp_regular",
+        "id_super_tooltip_sheet_items_exp_regular",
+        "id_super_tooltip_sheet_items_exp_regular_details",
+        "id_super_tooltip_sheet_items_exp_regular_post",
+        "id_footer_auto"
+      ],
+      "xp": 199
+    },
+    {
+      "green": false,
+      "requested": [
+        "id_tooltip_sheet_items_exp_veteran",
+        "id_super_tooltip_sheet_items_exp_veteran",
+        "id_super_tooltip_sheet_items_exp_veteran_details",
+        "id_super_tooltip_sheet_items_exp_veteran_post",
+        "id_footer_auto"
+      ],
+      "xp": 200
+    },
+    {
+      "green": false,
+      "requested": [
+        "id_tooltip_sheet_items_exp_veteran",
+        "id_super_tooltip_sheet_items_exp_veteran",
+        "id_super_tooltip_sheet_items_exp_veteran_details",
+        "id_super_tooltip_sheet_items_exp_veteran_post",
+        "id_footer_auto"
+      ],
+      "xp": 299
+    },
+    {
+      "green": false,
+      "requested": [
+        "id_tooltip_sheet_items_exp_elite",
+        "id_super_tooltip_sheet_items_exp_elite",
+        "id_super_tooltip_sheet_items_exp_elite_details",
+        "id_super_tooltip_sheet_items_exp_elite_post",
+        "id_footer_auto"
+      ],
+      "xp": 300
+    },
+    {
+      "green": false,
+      "requested": [
+        "id_tooltip_sheet_items_exp_elite",
+        "id_super_tooltip_sheet_items_exp_elite",
+        "id_super_tooltip_sheet_items_exp_elite_details",
+        "id_super_tooltip_sheet_items_exp_elite_post",
+        "id_footer_auto"
+      ],
+      "xp": 399
+    }
+  ],
+  "unit_snapshot": {
+    "kind": "yug_inf_41",
+    "name": "第32特里格拉夫斯基步兵师",
+    "phase": 1,
+    "record": {
+      "act_st": 4,
+      "entr": 0,
+      "hq_id": 37,
+      "id": 599,
+      "name_brief": "id_unit_name_brief_32_dot__Triglavski_Div_dot_",
+      "specs": [],
+      "sup_st": 3,
+      "supply": 3,
+      "uv": [
+        209,
+        215
+      ],
+      "xp": 90
+    },
+    "scenario": "unternehmen_25",
+    "tile": 22
+  },
+  "xp_grid": {
+    "cases": [
+      [
+        0,
+        false,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        false,
+        1,
+        0,
+        0,
+        2,
+        40,
+        20
+      ],
+      [
+        0,
+        false,
+        0,
+        2,
+        1,
+        0,
+        20,
+        40
+      ],
+      [
+        0,
+        false,
+        1,
+        1,
+        2,
+        1,
+        60,
+        40
+      ],
+      [
+        0,
+        true,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ],
+      [
+        0,
+        true,
+        1,
+        0,
+        0,
+        2,
+        40,
+        40
+      ],
+      [
+        0,
+        true,
+        0,
+        2,
+        1,
+        0,
+        20,
+        60
+      ],
+      [
+        0,
+        true,
+        1,
+        1,
+        2,
+        1,
+        60,
+        60
+      ],
+      [
+        99,
+        false,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        99,
+        false,
+        1,
+        0,
+        0,
+        2,
+        40,
+        20
+      ],
+      [
+        99,
+        false,
+        0,
+        2,
+        1,
+        0,
+        20,
+        40
+      ],
+      [
+        99,
+        false,
+        1,
+        1,
+        2,
+        1,
+        60,
+        40
+      ],
+      [
+        99,
+        true,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ],
+      [
+        99,
+        true,
+        1,
+        0,
+        0,
+        2,
+        40,
+        40
+      ],
+      [
+        99,
+        true,
+        0,
+        2,
+        1,
+        0,
+        20,
+        60
+      ],
+      [
+        99,
+        true,
+        1,
+        1,
+        2,
+        1,
+        60,
+        60
+      ],
+      [
+        100,
+        false,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        100,
+        false,
+        1,
+        0,
+        0,
+        2,
+        20,
+        0
+      ],
+      [
+        100,
+        false,
+        0,
+        2,
+        1,
+        0,
+        10,
+        0
+      ],
+      [
+        100,
+        false,
+        1,
+        1,
+        2,
+        1,
+        30,
+        0
+      ],
+      [
+        100,
+        true,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        100,
+        true,
+        1,
+        0,
+        0,
+        2,
+        20,
+        0
+      ],
+      [
+        100,
+        true,
+        0,
+        2,
+        1,
+        0,
+        10,
+        0
+      ],
+      [
+        100,
+        true,
+        1,
+        1,
+        2,
+        1,
+        30,
+        0
+      ],
+      [
+        199,
+        false,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        199,
+        false,
+        1,
+        0,
+        0,
+        2,
+        20,
+        0
+      ],
+      [
+        199,
+        false,
+        0,
+        2,
+        1,
+        0,
+        10,
+        0
+      ],
+      [
+        199,
+        false,
+        1,
+        1,
+        2,
+        1,
+        30,
+        0
+      ],
+      [
+        199,
+        true,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        199,
+        true,
+        1,
+        0,
+        0,
+        2,
+        20,
+        0
+      ],
+      [
+        199,
+        true,
+        0,
+        2,
+        1,
+        0,
+        10,
+        0
+      ],
+      [
+        199,
+        true,
+        1,
+        1,
+        2,
+        1,
+        30,
+        0
+      ],
+      [
+        200,
+        false,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        200,
+        false,
+        1,
+        0,
+        0,
+        2,
+        10,
+        0
+      ],
+      [
+        200,
+        false,
+        0,
+        2,
+        1,
+        0,
+        5,
+        0
+      ],
+      [
+        200,
+        false,
+        1,
+        1,
+        2,
+        1,
+        15,
+        0
+      ],
+      [
+        200,
+        true,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        200,
+        true,
+        1,
+        0,
+        0,
+        2,
+        10,
+        0
+      ],
+      [
+        200,
+        true,
+        0,
+        2,
+        1,
+        0,
+        5,
+        0
+      ],
+      [
+        200,
+        true,
+        1,
+        1,
+        2,
+        1,
+        15,
+        0
+      ],
+      [
+        299,
+        false,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        299,
+        false,
+        1,
+        0,
+        0,
+        2,
+        10,
+        0
+      ],
+      [
+        299,
+        false,
+        0,
+        2,
+        1,
+        0,
+        5,
+        0
+      ],
+      [
+        299,
+        false,
+        1,
+        1,
+        2,
+        1,
+        15,
+        0
+      ],
+      [
+        299,
+        true,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        299,
+        true,
+        1,
+        0,
+        0,
+        2,
+        10,
+        0
+      ],
+      [
+        299,
+        true,
+        0,
+        2,
+        1,
+        0,
+        5,
+        0
+      ],
+      [
+        299,
+        true,
+        1,
+        1,
+        2,
+        1,
+        15,
+        0
+      ],
+      [
+        300,
+        false,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        300,
+        false,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        300,
+        false,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        300,
+        false,
+        1,
+        1,
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        300,
+        true,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        300,
+        true,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        300,
+        true,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        300,
+        true,
+        1,
+        1,
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        399,
+        false,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        399,
+        false,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        399,
+        false,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        399,
+        false,
+        1,
+        1,
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        399,
+        true,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        399,
+        true,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        399,
+        true,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        399,
+        true,
+        1,
+        1,
+        2,
+        1,
+        3,
+        0
+      ]
+    ],
+    "fields": [
+      "xp",
+      "retreat",
+      "att_loss",
+      "att_sup",
+      "dfe_loss",
+      "dfe_sup",
+      "att_gain",
+      "dfe_gain"
+    ]
+  }
+}

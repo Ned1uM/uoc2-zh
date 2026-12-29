@@ -1,0 +1,1067 @@
+{
+  "achievements": {
+    "campaign": [
+      {
+        "all_gold": false,
+        "calls": [
+          "VICTORY_IN_THE_WEST"
+        ],
+        "gold_count": 4,
+        "score": 6999
+      },
+      {
+        "all_gold": true,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "GOLDEN_STAR"
+        ],
+        "gold_count": 4,
+        "score": 6999
+      },
+      {
+        "all_gold": false,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST"
+        ],
+        "gold_count": 5,
+        "score": 6999
+      },
+      {
+        "all_gold": true,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST",
+          "GOLDEN_STAR"
+        ],
+        "gold_count": 5,
+        "score": 6999
+      },
+      {
+        "all_gold": false,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST"
+        ],
+        "gold_count": 6,
+        "score": 6999
+      },
+      {
+        "all_gold": true,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST",
+          "GOLDEN_STAR"
+        ],
+        "gold_count": 6,
+        "score": 6999
+      },
+      {
+        "all_gold": false,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 4,
+        "score": 7000
+      },
+      {
+        "all_gold": true,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "GOLDEN_STAR",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 4,
+        "score": 7000
+      },
+      {
+        "all_gold": false,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 5,
+        "score": 7000
+      },
+      {
+        "all_gold": true,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST",
+          "GOLDEN_STAR",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 5,
+        "score": 7000
+      },
+      {
+        "all_gold": false,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 6,
+        "score": 7000
+      },
+      {
+        "all_gold": true,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST",
+          "GOLDEN_STAR",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 6,
+        "score": 7000
+      },
+      {
+        "all_gold": false,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 4,
+        "score": 7001
+      },
+      {
+        "all_gold": true,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "GOLDEN_STAR",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 4,
+        "score": 7001
+      },
+      {
+        "all_gold": false,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 5,
+        "score": 7001
+      },
+      {
+        "all_gold": true,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST",
+          "GOLDEN_STAR",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 5,
+        "score": 7001
+      },
+      {
+        "all_gold": false,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 6,
+        "score": 7001
+      },
+      {
+        "all_gold": true,
+        "calls": [
+          "VICTORY_IN_THE_WEST",
+          "OPERATIONAL_ARTIST",
+          "GOLDEN_STAR",
+          "FIVE_STAR_GENERAL"
+        ],
+        "gold_count": 6,
+        "score": 7001
+      }
+    ],
+    "scenario_win": [
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE"
+        ],
+        "enemy_present": true,
+        "last_hex": "taken",
+        "last_objective": "miss",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE",
+          "FULL_MARKS"
+        ],
+        "enemy_present": true,
+        "last_hex": "taken",
+        "last_objective": "taken",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE",
+          "FULL_MARKS"
+        ],
+        "enemy_present": true,
+        "last_hex": "taken",
+        "last_objective": "end",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE",
+          "WIPEOUT"
+        ],
+        "enemy_present": false,
+        "last_hex": "taken",
+        "last_objective": "miss",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE",
+          "FULL_MARKS",
+          "WIPEOUT"
+        ],
+        "enemy_present": false,
+        "last_hex": "taken",
+        "last_objective": "taken",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE",
+          "FULL_MARKS",
+          "WIPEOUT"
+        ],
+        "enemy_present": false,
+        "last_hex": "taken",
+        "last_objective": "end",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START"
+        ],
+        "enemy_present": true,
+        "last_hex": "enemy",
+        "last_objective": "miss",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "FULL_MARKS"
+        ],
+        "enemy_present": true,
+        "last_hex": "enemy",
+        "last_objective": "taken",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "FULL_MARKS"
+        ],
+        "enemy_present": true,
+        "last_hex": "enemy",
+        "last_objective": "end",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "WIPEOUT"
+        ],
+        "enemy_present": false,
+        "last_hex": "enemy",
+        "last_objective": "miss",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "FULL_MARKS",
+          "WIPEOUT"
+        ],
+        "enemy_present": false,
+        "last_hex": "enemy",
+        "last_objective": "taken",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "FULL_MARKS",
+          "WIPEOUT"
+        ],
+        "enemy_present": false,
+        "last_hex": "enemy",
+        "last_objective": "end",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE"
+        ],
+        "enemy_present": true,
+        "last_hex": "masked",
+        "last_objective": "miss",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE",
+          "FULL_MARKS"
+        ],
+        "enemy_present": true,
+        "last_hex": "masked",
+        "last_objective": "taken",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE",
+          "FULL_MARKS"
+        ],
+        "enemy_present": true,
+        "last_hex": "masked",
+        "last_objective": "end",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE",
+          "WIPEOUT"
+        ],
+        "enemy_present": false,
+        "last_hex": "masked",
+        "last_objective": "miss",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE",
+          "FULL_MARKS",
+          "WIPEOUT"
+        ],
+        "enemy_present": false,
+        "last_hex": "masked",
+        "last_objective": "taken",
+        "tutorial": false
+      },
+      {
+        "calls": [
+          "OFF_TO_A_GOOD_START",
+          "OPERATION_OBSSESSIVE",
+          "FULL_MARKS",
+          "WIPEOUT"
+        ],
+        "enemy_present": false,
+        "last_hex": "masked",
+        "last_objective": "end",
+        "tutorial": false
+      },
+      {
+        "calls": [],
+        "enemy_present": true,
+        "last_hex": "taken",
+        "last_objective": "miss",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": true,
+        "last_hex": "taken",
+        "last_objective": "taken",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": true,
+        "last_hex": "taken",
+        "last_objective": "end",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": false,
+        "last_hex": "taken",
+        "last_objective": "miss",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": false,
+        "last_hex": "taken",
+        "last_objective": "taken",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": false,
+        "last_hex": "taken",
+        "last_objective": "end",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": true,
+        "last_hex": "enemy",
+        "last_objective": "miss",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": true,
+        "last_hex": "enemy",
+        "last_objective": "taken",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": true,
+        "last_hex": "enemy",
+        "last_objective": "end",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": false,
+        "last_hex": "enemy",
+        "last_objective": "miss",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": false,
+        "last_hex": "enemy",
+        "last_objective": "taken",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": false,
+        "last_hex": "enemy",
+        "last_objective": "end",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": true,
+        "last_hex": "masked",
+        "last_objective": "miss",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": true,
+        "last_hex": "masked",
+        "last_objective": "taken",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": true,
+        "last_hex": "masked",
+        "last_objective": "end",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": false,
+        "last_hex": "masked",
+        "last_objective": "miss",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": false,
+        "last_hex": "masked",
+        "last_objective": "taken",
+        "tutorial": true
+      },
+      {
+        "calls": [],
+        "enemy_present": false,
+        "last_hex": "masked",
+        "last_objective": "end",
+        "tutorial": true
+      }
+    ]
+  },
+  "build": 25892462,
+  "cards": {
+    "artillery_flag": true,
+    "cp_before_after": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        9
+      ]
+    ],
+    "files": {
+      "base/data/entity_types/card_reskins/air_attack_fox.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "sha": "95f746ccf0243a4f2ef58bd35e9251d677410e9f7a58156e3fcaad07f6d17e00",
+        "subtitle": "id_card_BOMBER",
+        "title": "id_card_SM"
+      },
+      "base/data/entity_types/card_reskins/air_attack_uk.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "sha": "350c6b4cd3e414a5c0784fc4d80b5b3a9608664fa2fccd5a385d1fa961052edb",
+        "subtitle": "id_card_BOMBER",
+        "title": "id_card_Blenheim"
+      },
+      "base/data/entity_types/card_reskins/long_range_recon_uk.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "sha": "581a0f983045f12d3371dfcf8277f9992781fe8db9542e92e4f30e8962a19b8c",
+        "subtitle": "id_card_AIR_RECON",
+        "title": "id_card_Spitfire_PR"
+      },
+      "base/data/entity_types/card_reskins/naval_bombardment_axis_fox.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "sha": "21be71f5a8fc86a1936acf2d9135f85ab2ed343a8e3ebdf9008f6f0b6d421305",
+        "subtitle": "id_card_NAVAL_BOMBARDMENT",
+        "title": "id_card_Littorio_Class_BB"
+      },
+      "base/data/entity_types/card_reskins/power_hq_fox.yml": {
+        "sha": "ad5f3629acd15b7ee5d28217a26a49f0d9e7041c4041c87b6ae44ce6196d19dd",
+        "title": "id_card_rommel"
+      },
+      "base/data/entity_types/card_reskins/sabotage_uk.yml": {
+        "description": "id_card_damage_bridge_or_supply_hub",
+        "sha": "50945cca3e2d7676a764f6a39ab1a5a93c6300023403876b902b80ec87c209ca",
+        "subtitle": "id_card_SABOTAGE",
+        "title": "id_card_LRDG"
+      },
+      "base/data/entity_types/card_reskins/saturation_strike_uk.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "sha": "ed9668b47c15fb8ad2426d90b98bb6e69e64963ad852d5c47507a9f10d04dbea",
+        "subtitle": "id_card_SATURATION_STRIKE",
+        "title": "id_card_Desert_Air_Force"
+      },
+      "base/data/entity_types/card_reskins/store_fox.yml": {
+        "description": "id_card_STORE",
+        "sha": "621961913797238a32669d6d4c40bfed2f323ef6c39a25b3deb9a5cdeb51f912",
+        "subtitle": "id_card_ELITE_REPLACEMENTS",
+        "title": "id_card_OB_SUD"
+      },
+      "base/data/entity_types/card_reskins/store_uk.yml": {
+        "description": "id_card_STORE",
+        "sha": "435251624598ddd3843043384ba09ac5f6755a35fc21906f8bd29c2a9d550722",
+        "subtitle": "id_card_ELITE_REPLACEMENTS",
+        "title": "id_card_Middle_East_Cmd"
+      },
+      "base/data/entity_types/card_reskins/truck_uk.yml": {
+        "description": "id_card_supply_transport_or_HQ_motor_pool",
+        "sha": "138e47618de90dd1537c9259b5bc9a4ebab9178f837ff0f9825431166cbd1eb5",
+        "subtitle": "id_card_TRANSPORT",
+        "title": "id_card_Bedford"
+      },
+      "base/data/entity_types/cards/air_attack_allies.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "air_attack",
+        "persistent": false,
+        "recoup": 20,
+        "reward": "asset_1",
+        "sha": "30f4a08849059befbe46743129da4e1d492ecc3d24a98a2bc7ac41d7723f9003",
+        "subtitle": "id_card_BOMBER",
+        "theater_asset": "air_attack",
+        "title": "id_card_B_minus_26"
+      },
+      "base/data/entity_types/cards/air_attack_axis.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "air_attack",
+        "persistent": false,
+        "recoup": 20,
+        "reward": "asset_1",
+        "sha": "fd86fc462c9c9470773c8810403c0e9a68d610c5e75c4333467662afd0ace66c",
+        "subtitle": "id_card_BOMBER",
+        "theater_asset": "air_attack",
+        "title": "id_card_He_111"
+      },
+      "base/data/entity_types/cards/air_attack_soviet.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "air_attack",
+        "persistent": false,
+        "recoup": 20,
+        "reward": "asset_1",
+        "sha": "cd97e09e5ad4c31b0b43990212f47f515f62b379fa83ba34e5a3203a22a52755",
+        "subtitle": "id_card_BOMBER",
+        "theater_asset": "air_attack",
+        "title": "id_card_il2"
+      },
+      "base/data/entity_types/cards/air_fleet_axis.yml": {
+        "description": "id_card_air_attack_flying_arty",
+        "meta_type": "air_fleet",
+        "persistent": false,
+        "recoup": 30,
+        "reward": "asset_1",
+        "reward_2": "uses_1",
+        "sha": "b1574c97fbf2fd7e41c58c6eb242b8a0d6f9dd42b3e092b26fa5585412a5f5e7",
+        "subtitle": "id_card_Fliegerleitoffiziere",
+        "theater_asset": "air_attack",
+        "theater_asset_2": "flying_artillery",
+        "title": "id_card_air_fleet"
+      },
+      "base/data/entity_types/cards/air_hq_axis.yml": {
+        "description": "id_card_flying_arty_recon",
+        "meta_type": "air_hq",
+        "persistent": false,
+        "recoup": 25,
+        "reward": "uses_1",
+        "reward_2": "uses_3",
+        "sha": "952dc049cbf7e00e1aced1ed9972395c2fb17d670f1d504ac1fc0a2c4428ea6a",
+        "subtitle": "id_card_Afrika",
+        "theater_asset": "flying_artillery",
+        "theater_asset_2": "long_range_recon",
+        "title": "id_card_Fliegerf_hrer"
+      },
+      "base/data/entity_types/cards/air_supply_allies.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "air_supply",
+        "persistent": false,
+        "recoup": 15,
+        "reward": "uses_3",
+        "sha": "6cd2da1eea5847f169e11e6632c0ee79a00ffd91791227f96d1a16582a562286",
+        "subtitle": "id_card_AIR_SUPPLY",
+        "theater_asset": "air_supply",
+        "title": "id_card_C_minus_47"
+      },
+      "base/data/entity_types/cards/air_supply_axis.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "air_supply",
+        "persistent": false,
+        "recoup": 15,
+        "reward": "uses_3",
+        "sha": "5c46ca6a83545e2b3317b29a0bc84d87a2994cbf15514d229f7b73c0ee2937f1",
+        "subtitle": "id_card_AIR_SUPPLY",
+        "theater_asset": "air_supply",
+        "title": "id_card_Ju_52"
+      },
+      "base/data/entity_types/cards/air_supply_soviet.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "air_supply",
+        "persistent": false,
+        "recoup": 15,
+        "reward": "uses_3",
+        "sha": "ebef008711b1fceba787e12d075f9fe66167ce289dadfe481c3e66adeec1860d",
+        "subtitle": "id_card_AIR_SUPPLY",
+        "theater_asset": "air_supply",
+        "title": "id_card_Li_2"
+      },
+      "base/data/entity_types/cards/arty_prep_soviet.yml": {
+        "description": "id_card_arty_prep_no_AP",
+        "meta_type": "arty_prep",
+        "persistent": true,
+        "recoup": 10,
+        "reward": "immediate",
+        "sha": "02cf0ac420a596da5b91999496f83ec3431b7a51a104333c080cb0ec88179eb2",
+        "subtitle": "id_card_arty_prep_2",
+        "theater_asset": "sabotage",
+        "title": "id_card_arty_prep_1"
+      },
+      "base/data/entity_types/cards/divisional_para_allies_1.yml": {
+        "description": "id_card_player_keeps_card_if_unit_survives",
+        "meta_type": "divisional_para",
+        "persistent": true,
+        "recoup": 50,
+        "reward": "immediate",
+        "sha": "c508b0be3b2c3f8ed9f4c564c1164eb381016f8c12b46070d2a216e893db40fc",
+        "subtitle": "id_card_Red_Devils",
+        "theater_asset": "divisional_para",
+        "title": "id_card_1st_Airborne"
+      },
+      "base/data/entity_types/cards/divisional_para_allies_101.yml": {
+        "description": "id_card_player_keeps_card_if_unit_survives",
+        "meta_type": "divisional_para",
+        "persistent": true,
+        "recoup": 50,
+        "reward": "immediate",
+        "sha": "2c4ca62dbd59ee89548c3de24d60f38c91a93c758730687588fee653c9a1ead3",
+        "subtitle": "id_card_Screaming_Eagles",
+        "theater_asset": "divisional_para",
+        "title": "id_card_101st_Airborne"
+      },
+      "base/data/entity_types/cards/divisional_para_allies_82.yml": {
+        "description": "id_card_player_keeps_card_if_unit_survives",
+        "meta_type": "divisional_para",
+        "persistent": true,
+        "recoup": 50,
+        "reward": "immediate",
+        "sha": "171e94ecc9ab5cdb8795e179c5de49712b29a8edf4764d627d37efd5ef4711c0",
+        "subtitle": "id_card_All_American",
+        "theater_asset": "divisional_para",
+        "title": "id_card_82nd_Airborne"
+      },
+      "base/data/entity_types/cards/espionage_allies.yml": {
+        "description": "id_card_remove_fog_of_war_during_player_turn",
+        "meta_type": "espionage",
+        "persistent": true,
+        "recoup": 15,
+        "reward": "immediate",
+        "sha": "279d8b8933d15a25408894f2885c25aaaca2655b0d323a39a9c6909173413a8b",
+        "subtitle": "id_card_INTELLIGENCE",
+        "theater_asset": "espionage",
+        "title": "id_card_ULTRA"
+      },
+      "base/data/entity_types/cards/espionage_soviet.yml": {
+        "description": "id_card_remove_fog_of_war_during_player_turn",
+        "meta_type": "espionage",
+        "persistent": true,
+        "recoup": 15,
+        "reward": "immediate",
+        "sha": "447bf202691d4c02a2261dd5b363be4992225aa0c49ac6faf981e0ee655690b7",
+        "subtitle": "id_card_INTELLIGENCE",
+        "theater_asset": "espionage",
+        "title": "id_card_SMERSH"
+      },
+      "base/data/entity_types/cards/flying_artillery_axis.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "flying_artillery",
+        "persistent": false,
+        "recoup": 20,
+        "reward": "uses_1",
+        "sha": "1467e24c570c504db9138be5b012aa85c0f11ad1edff9faf1539fc2af6494464",
+        "subtitle": "id_card_FLYING_ARTILLERY",
+        "theater_asset": "flying_artillery",
+        "title": "id_card_VIII_Fliegerkorps"
+      },
+      "base/data/entity_types/cards/long_range_recon_allies.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "long_range_recon",
+        "persistent": false,
+        "recoup": 5,
+        "reward": "uses_3",
+        "sha": "c11bc5379ff3594c1a590442bd0c1e6221cc8d13010db6947bf0ed0a4587dfa0",
+        "subtitle": "id_card_AIR_RECON",
+        "theater_asset": "long_range_recon",
+        "title": "id_card_MOSQUITO_PR"
+      },
+      "base/data/entity_types/cards/long_range_recon_axis.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "long_range_recon",
+        "persistent": false,
+        "recoup": 5,
+        "reward": "uses_3",
+        "sha": "d3da7633e148b8ecc127d043ad37c35066cdc8ba818a959a113702c30f890ef6",
+        "subtitle": "id_card_AIR_RECON",
+        "theater_asset": "long_range_recon",
+        "title": "id_card_Bf_109"
+      },
+      "base/data/entity_types/cards/long_range_recon_soviet.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "long_range_recon",
+        "persistent": false,
+        "recoup": 5,
+        "reward": "uses_3",
+        "sha": "0a5ac5c87cf047d5713caead74d4cb2c36d5f72e926c1f7441f98365bd97a746",
+        "subtitle": "id_card_AIR_RECON",
+        "theater_asset": "long_range_recon",
+        "title": "id_card_Yak_2"
+      },
+      "base/data/entity_types/cards/naval_bombardment_allies.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "naval_bombardment",
+        "persistent": false,
+        "recoup": 20,
+        "reward": "uses_3",
+        "sha": "1af082323ef387a1d677f6810ccff11d1296495e19537b841b581cb26e7b4426",
+        "subtitle": "id_card_NAVAL_BOMBARDMENT",
+        "theater_asset": "naval_bombardment",
+        "title": "id_card_QE_minus_class_BB"
+      },
+      "base/data/entity_types/cards/naval_bombardment_axis.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "naval_bombardment",
+        "persistent": false,
+        "recoup": 20,
+        "reward": "uses_3",
+        "sha": "1e8b6e2f2439f44c455bcfe3c5c8bccb6c85d8f701fbd16bcd13d1cc9af114eb",
+        "subtitle": "id_card_NAVAL_BOMBARDMENT",
+        "theater_asset": "naval_bombardment",
+        "title": "id_card_DEUTSCHLAND"
+      },
+      "base/data/entity_types/cards/power_hq_axis.yml": {
+        "description": "id_card_refill_cp",
+        "meta_type": "power_hq",
+        "persistent": true,
+        "recoup": 10,
+        "reward": "store",
+        "sha": "f281885a75f1f28e4eebc23da45d797bd10646e4837fb5cdb8f159a639196519",
+        "subtitle": "id_card_mobile_command",
+        "theater_asset": null,
+        "title": "id_card_blitzkrieg"
+      },
+      "base/data/entity_types/cards/precision_bombing_axis.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "precision_bombing",
+        "persistent": false,
+        "recoup": 25,
+        "reward": "uses_3",
+        "sha": "8f1dbfeca36b2c4f1b1c9dbe6cf566b3abefb88a924d1501b5b556c0a165d883",
+        "subtitle": "id_card_PRECISION_BOMBING",
+        "theater_asset": "precision_bombing",
+        "title": "id_card_Ju_87"
+      },
+      "base/data/entity_types/cards/sabotage_allies.yml": {
+        "description": "id_card_damage_bridge_or_supply_hub",
+        "meta_type": "sabotage",
+        "persistent": false,
+        "recoup": 10,
+        "reward": "immediate",
+        "sha": "e9a7f08eab13aa9671e379e6fc3725e2719ad77b8b5d584ba1b0bde6974b06c8",
+        "subtitle": "id_card_SABOTAGE",
+        "theater_asset": "sabotage",
+        "title": "id_card_SOE"
+      },
+      "base/data/entity_types/cards/sabotage_axis.yml": {
+        "description": "id_card_damage_bridge_or_supply_hub",
+        "meta_type": "sabotage",
+        "persistent": true,
+        "recoup": 10,
+        "reward": "immediate",
+        "sha": "06f757d78d1aacbe3410e7df13f20be021697c03d0eaff34c581ab0089ac06e5",
+        "subtitle": "id_card_SABOTAGE",
+        "theater_asset": "sabotage",
+        "title": "id_card_Brandenburger"
+      },
+      "base/data/entity_types/cards/sabotage_soviet.yml": {
+        "description": "id_card_damage_bridge_or_supply_hub",
+        "meta_type": "sabotage",
+        "persistent": true,
+        "recoup": 10,
+        "reward": "immediate",
+        "sha": "ef0fbe456ab88d1e6bac0186ab4973830df99dc074f0c3b719409f733cbd7049",
+        "subtitle": "id_card_SABOTAGE",
+        "theater_asset": "sabotage",
+        "title": "id_card_Razvedchiki"
+      },
+      "base/data/entity_types/cards/saturation_strike_allies.yml": {
+        "description": "id_card_THEATER_ASSET",
+        "meta_type": "saturation_strike",
+        "persistent": false,
+        "recoup": 20,
+        "reward": "uses_1",
+        "sha": "d4205615b1d5f5d0d61ce88ea348aeea93a5208f72be89a29c46a96cdd11f34e",
+        "subtitle": "id_card_SATURATION_STRIKE",
+        "theater_asset": "saturation_strike",
+        "title": "id_card_AVRO_LANCASTER"
+      },
+      "base/data/entity_types/cards/store_allies.yml": {
+        "description": "id_card_STORE",
+        "meta_type": "store",
+        "persistent": true,
+        "recoup": 10,
+        "reward": "store",
+        "sha": "c819845150e55913b1f46032817c919ae00db04eeac6409eb1b00e37f32bf5ac",
+        "subtitle": "id_card_ELITE_REPLACEMENTS",
+        "theater_asset": null,
+        "title": "id_card_AFHQ_slash_SHAEF"
+      },
+      "base/data/entity_types/cards/store_axis.yml": {
+        "description": "id_card_STORE",
+        "meta_type": "store",
+        "persistent": true,
+        "recoup": 10,
+        "reward": "store",
+        "sha": "65ea47c1f27d6919ecd4b111847e7ccfca3febb4cb90567779f3e5cfbfaeb6a2",
+        "subtitle": "id_card_ELITE_REPLACEMENTS",
+        "theater_asset": null,
+        "title": "id_card_OKW"
+      },
+      "base/data/entity_types/cards/store_soviet.yml": {
+        "description": "id_card_STORE",
+        "meta_type": "store",
+        "persistent": true,
+        "recoup": 10,
+        "reward": "store",
+        "sha": "2828ab9aac9cf0084f599071376b9de369f5a6d9188492376c8aa3626593b212",
+        "subtitle": "id_card_ELITE_REPLACEMENTS",
+        "theater_asset": null,
+        "title": "id_card_STAVKA"
+      },
+      "base/data/entity_types/cards/tactical_naval_assault_uk.yml": {
+        "description": "id_card_player_keeps_card_if_unit_survives",
+        "meta_type": "tactical_naval_assault",
+        "persistent": true,
+        "recoup": 25,
+        "reward": "immediate",
+        "sha": "4a889bf0022a45db01a2c832f43fc5ab5290da0dd1bc3474086114c18808a06a",
+        "subtitle": "id_card_NAVAL_LANDING",
+        "theater_asset": "tactical_naval_assault",
+        "title": "id_card_Commando_Bde_dot_"
+      },
+      "base/data/entity_types/cards/tactical_naval_assault_us.yml": {
+        "description": "id_card_player_keeps_card_if_unit_survives",
+        "meta_type": "tactical_naval_assault",
+        "persistent": true,
+        "recoup": 25,
+        "reward": "immediate",
+        "sha": "928bc030c9a4cd6d062f14cc1161602caf2ed8e131fb68134e2c806e0647b8aa",
+        "subtitle": "id_card_NAVAL_LANDING",
+        "theater_asset": "tactical_naval_assault",
+        "title": "id_card_US_Amph_dot__RCT"
+      },
+      "base/data/entity_types/cards/tactical_para_german.yml": {
+        "description": "id_card_player_keeps_card_if_unit_survives",
+        "meta_type": "tactical_para",
+        "persistent": true,
+        "recoup": 30,
+        "reward": "immediate",
+        "sha": "ae39a830f879a01e3a5546f9db4b662edf0292045e3e26650812f9b6929cadae",
+        "subtitle": "id_card_PARA_DROP",
+        "theater_asset": "tactical_para",
+        "title": "id_card_Fallschirmj_ger"
+      },
+      "base/data/entity_types/cards/tactical_para_polish.yml": {
+        "description": "id_card_player_keeps_card_if_unit_survives",
+        "meta_type": "tactical_para",
+        "persistent": true,
+        "recoup": 30,
+        "reward": "immediate",
+        "sha": "8d16b134e6fe949ecda709cf2a382456b347d9683f63eb2d1976b2b1f1dd0654",
+        "subtitle": "id_card_PARA_DROP",
+        "theater_asset": "tactical_para",
+        "title": "id_card_1st_Polish"
+      },
+      "base/data/entity_types/cards/tactical_para_soviet.yml": {
+        "description": "id_card_player_keeps_card_if_unit_survives",
+        "meta_type": "tactical_para",
+        "persistent": true,
+        "recoup": 30,
+        "reward": "immediate",
+        "sha": "1205cfa5d48978feee9796ad1ec7216caab6ca826dce4afab5148be9daddf2cc",
+        "subtitle": "id_card_PARA_DROP",
+        "theater_asset": "tactical_para",
+        "title": "id_unit_name_brief_204_dot__Abn_dot__Bde_dot_"
+      },
+      "base/data/entity_types/cards/tactical_para_uk.yml": {
+        "description": "id_card_player_keeps_card_if_unit_survives",
+        "meta_type": "tactical_para",
+        "persistent": true,
+        "recoup": 30,
+        "reward": "immediate",
+        "sha": "07f4bc87f700a54dbc4dfc469efb4c52b21be372b1501e7b5a106aa6fcecd644",
+        "subtitle": "id_card_PARA_DROP",
+        "theater_asset": "tactical_para",
+        "title": "id_card_2nd_Para_Bde_dot_"
+      },
+      "base/data/entity_types/cards/tactical_para_us.yml": {
+        "description": "id_card_player_keeps_card_if_unit_survives",
+        "meta_type": "tactical_para",
+        "persistent": true,
+        "recoup": 30,
+        "reward": "immediate",
+        "sha": "c759526753f8bab4236ea5070daab325d2fa2df3a9b99d5a97c86d3810ca2382",
+        "subtitle": "id_card_PARA_DROP",
+        "theater_asset": "tactical_para",
+        "title": "id_card_517th_PRCT"
+      },
+      "base/data/entity_types/cards/truck_allies.yml": {
+        "description": "id_card_supply_transport_or_HQ_motor_pool",
+        "meta_type": "truck",
+        "persistent": false,
+        "recoup": 10,
+        "reward": "truck",
+        "sha": "871a95c727d7f8b40db69994a87a146a2c62c71b3e2860401a600261d241b4e0",
+        "subtitle": "id_card_TRANSPORT",
+        "theater_asset": null,
+        "title": "id_card_GMC_CCKW"
+      },
+      "base/data/entity_types/cards/truck_axis.yml": {
+        "description": "id_card_supply_transport",
+        "meta_type": "truck",
+        "persistent": false,
+        "recoup": 10,
+        "reward": "truck",
+        "sha": "9e1e3dafe3183ca00f10d541637abceae5c78fd48654883ea4568f36409c4acf",
+        "subtitle": "id_card_TRANSPORT",
+        "theater_asset": null,
+        "title": "id_card_opel_blitz"
+      },
+      "base/data/entity_types/cards/truck_soviet.yml": {
+        "description": "id_card_supply_transport",
+        "meta_type": "truck",
+        "persistent": false,
+        "recoup": 10,
+        "reward": "truck",
+        "sha": "7012aa6b84ad56008db9e13911feb4a2c4d9146d1a9ef9f893a46a1eb87658c0",
+        "subtitle": "id_card_TRANSPORT",
+        "theater_asset": null,
+        "title": "id_card_zis_5"
+      }
+    },
+    "recoup_from_100": [
+      {
+        "prestige_after": 110,
+        "used": false
+      },
+      {
+        "prestige_after": 100,
+        "used": true
+      }
+    ],
+    "rewards": {
+      "air_fleet_axis": [
+        [
+          "air_attack",
+          1,
+          false
+        ],
+        [
+          "flying_artillery",
+          1,
+          true
+        ]
+      ],
+      "air_hq_axis": [
+        [
+          "flying_artillery",
+          1,
+          true
+        ],
+        [
+          "long_range_recon",
+          3,
+          true
+        ]
+      ]
+    }
+  },
+  "game_launched": false,
+  "modules": {
+    "game_world/ctrl": "627bfd2875afd01e7ae9e1239d377fbf8fd9db24eed02541ecdc1ab37cb2fee9",
+    "main_screen/campaign_ctrl": "9ac7f7c256c3ac5861618c5b7fcdad0b5891af1341343dacfd45349a46f3c56d",
+    "state/campaign/campaign": "0c0c6fb770af899705b8378877f33c5520a979985d9df353d88562c6068ad560",
+    "state/game/actions/card": "f643e20c595e91117bd3bd14212a44bda9be4426b1120a0c815a21e6ed1098fe",
+    "state/game/actions/combat": "c16cbd77067e4368a2d80e3b7bf9658c3e0dbb61c41ea83c798e7cb6306e4a5b",
+    "state/game/actions/hq_combat": "52bb5d0ad686453c6ec89840788cf9df6a0dec6916b5d29009a49203bcf7289a",
+    "state/game/game": "5786c31e62d79e3f9096ecaf7bbbe1ef0826911204aa3e8f8e7f7fed7af40e21",
+    "state/gamelike/gamelike": "2ae78af74197e82aa7affc05792e5be85bc0b52475dc0b0169d9719188ec34b7",
+    "state/proxy/game_proxy": "ab385050ab961f0f690c3e329fc26599080e9355439bc2ecbd9a8253b479f6dd"
+  },
+  "save_access": false,
+  "steam_called": false
+}

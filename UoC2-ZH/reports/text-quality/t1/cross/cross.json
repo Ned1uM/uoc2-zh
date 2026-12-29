@@ -1,0 +1,763 @@
+{
+  "build": 25892462,
+  "hq_pool": [
+    {
+      "armor": 2,
+      "occupied": [],
+      "placed": [],
+      "pool_cleared": true,
+      "regular": 5,
+      "specialist": 1,
+      "total": 0
+    },
+    {
+      "armor": 2,
+      "occupied": [
+        0
+      ],
+      "placed": [
+        3
+      ],
+      "pool_cleared": true,
+      "regular": 5,
+      "specialist": 1,
+      "total": 3
+    },
+    {
+      "armor": 2,
+      "occupied": [
+        2
+      ],
+      "placed": [
+        1
+      ],
+      "pool_cleared": true,
+      "regular": 5,
+      "specialist": 1,
+      "total": 1
+    },
+    {
+      "armor": 2,
+      "occupied": [
+        3
+      ],
+      "placed": [],
+      "pool_cleared": true,
+      "regular": 5,
+      "specialist": 1,
+      "total": 0
+    },
+    {
+      "armor": 2,
+      "occupied": [
+        0,
+        0
+      ],
+      "placed": [
+        3,
+        2
+      ],
+      "pool_cleared": true,
+      "regular": 5,
+      "specialist": 1,
+      "total": 5
+    },
+    {
+      "armor": 2,
+      "occupied": [
+        1,
+        2
+      ],
+      "placed": [
+        2,
+        1
+      ],
+      "pool_cleared": true,
+      "regular": 5,
+      "specialist": 1,
+      "total": 3
+    },
+    {
+      "armor": 2,
+      "occupied": [
+        3,
+        3
+      ],
+      "placed": [],
+      "pool_cleared": true,
+      "regular": 5,
+      "specialist": 1,
+      "total": 0
+    },
+    {
+      "armor": 2,
+      "occupied": [
+        0,
+        0,
+        0
+      ],
+      "placed": [
+        3,
+        2
+      ],
+      "pool_cleared": true,
+      "regular": 5,
+      "specialist": 1,
+      "total": 5
+    }
+  ],
+  "hq_upgrades": {
+    "conference": {
+      "branch": 2,
+      "deck_size": 1,
+      "fixed_range": 9,
+      "max_cp": 6,
+      "trucks": 3,
+      "variable_range": [
+        10,
+        11
+      ]
+    },
+    "gates": {
+      "action_add_branch_level": [
+        "Conference action is not possible in standalone game!",
+        "Campaign has to be in a conference for conference action!",
+        "add_branch_level"
+      ],
+      "action_add_truck": [
+        "Conference action is not possible in standalone game!",
+        "Campaign has to be in a conference for conference action!",
+        "add_truck"
+      ],
+      "action_buy_card": [
+        "Conference action is not possible in standalone game!",
+        "Campaign has to be in a conference for conference action!",
+        "buy_card"
+      ]
+    },
+    "in_game": {
+      "cp_upgrade": {
+        "branch": 1,
+        "costs": [
+          3,
+          3
+        ],
+        "cp": 7,
+        "max_cp": 7,
+        "prestige_spent": 50,
+        "trucks": 2
+      },
+      "free_specialization": {
+        "branch": 1,
+        "costs": [
+          3,
+          2
+        ],
+        "cp": 6,
+        "max_cp": 6,
+        "prestige_spent": 0,
+        "trucks": 2
+      },
+      "paid_specialization": {
+        "branch": 1,
+        "costs": [
+          2,
+          3
+        ],
+        "cp": 6,
+        "max_cp": 6,
+        "prestige_spent": 20,
+        "trucks": 2
+      }
+    }
+  },
+  "live_game": false,
+  "protected_sample": 31,
+  "sha256": {
+    "_packages/base/config/terrain/t_CLR.yml": "b48a2e256b560c094b483898f1f8effc1de2baaf146f61a21361bfabf77e936e",
+    "_packages/base/config/terrain/t_CTY.yml": "9ebe6b8f8561ce44f4e98f298ffd2bd9003967a0b19ddc693317b5f578cc4af6",
+    "_packages/base/config/terrain/t_FOR.yml": "266f73f575c8486710d585f19a0935a9ac020cbdaf5cb4de02561cca858885ea",
+    "_packages/base/config/terrain/t_SWP.yml": "d091595248b99ee126e2e6b013cac877d64093fa2e16e4d830474f700da7c723",
+    "_packages/base/config/tutorials/tutorial_92.yml": "03d2cbbfcd8b640bae67604449a533d1838eccd7ec460e20ac677a2f42d2ec16",
+    "_packages/base/data/maps/louisiana/game_data/rail.npz": "d75a7fc6b2516c2ff03d874307c6d008aa2decb807fdc55917e3ebe680505f07",
+    "_packages/base/data/maps/louisiana/game_data/rivers.npz": "e0253a6adad80d215735903c749af698fb3d86ac2430487c24f88e9ab83d15ba",
+    "_packages/base/data/maps/louisiana/game_data/roads.npz": "69a281dd78cc6aa70a54317aacf489c0a77bfd90ecee5912adecd1ebd2f92f24",
+    "_packages/base/data/maps/louisiana/game_data/terrain.npz": "5e0920e04767fad27c629ec301a0ea6e6ec3cd2380c2d0d3bad61b791f5f5999",
+    "_packages/base/data/scenarios/tutorial_92.usc/scenarios/tutorial_92/bridges.yml": "2d9018f772200d90e56ab1ea2d6eee8eecb543bcf7be9a40df7cc0a679016da8",
+    "_packages/base/data/scenarios/tutorial_92.usc/scenarios/tutorial_92/main.yml": "0a3b5ed7c9f53ebec603342513d923181f857529db3c7dfef64db8515df4ea14",
+    "_packages/base/data/scenarios/tutorial_92.usc/scenarios/tutorial_92/objectives.yml": "405e2b3428d6b11c6d24b9a69a58b08cf4adb0cc7418f4a9ea51a74171b7485d",
+    "_packages/base/data/scenarios/tutorial_92.usc/scenarios/tutorial_92/own.npz": "d5ee1f071a98e0c441e49bd08e6ccbc0c1c8d57e766d6210d9f3c9ea62f13b92",
+    "_packages/base/data/scenarios/tutorial_92.usc/scenarios/tutorial_92/supply_sources.yml": "c6a786fbeddbcdf6eeee4a99c4287f21f337809ede48eea27b14197584479344",
+    "_packages/base/data/scenarios/tutorial_92.usc/scenarios/tutorial_92/units.yml": "4e1de47bf20fdf5e42832182a25ae825cb2638e97f114c0715f9e65496cb63e1",
+    "lib/tools/map/hexmap.pyc": "433bba0b5c7bb027b9badf61bb069cdaa7c0351f2c5eb6d1d78e3605e8af3aff",
+    "lib/uoc2/common/gamelike_view.pyc": "5d9b2b779b73b845cd7b5a338f89498118570e9a8a07b7c7eebe7f15d34f5104",
+    "lib/uoc2/main_screen/campaign_ctrl.pyc": "9ac7f7c256c3ac5861618c5b7fcdad0b5891af1341343dacfd45349a46f3c56d",
+    "lib/uoc2/state/campaign/campaign.pyc": "0c0c6fb770af899705b8378877f33c5520a979985d9df353d88562c6068ad560",
+    "lib/uoc2/state/campaign/conference_actions.pyc": "9ad9539dbeb6d7718318f9ef54bffebf9e6f20158a000f13cb524388a6bfba15",
+    "lib/uoc2/state/entities/hq.pyc": "f1953576281ac6003341450793c8c47e5bbbe144915572c2d4182bb9df5940ef",
+    "lib/uoc2/state/entities/objective.pyc": "d82974d5c4864e1a0bcf2942aae3884f91ac4f825f40792c5d77f90c1e5eaf2c",
+    "lib/uoc2/state/entities/objective_models.pyc": "cae7be7a5c90d1b3744e5c81d16b2124652602854058206dc58d5842cc4220ff",
+    "lib/uoc2/state/entities/objective_rewards.pyc": "52bc3f860008d5f4f40bd9384b642a564ecdac1137511eb4e4b56a5d5403aabb",
+    "lib/uoc2/state/game/actions/data_changes/stragglers_changes.pyc": "94eec2057e9893a9fc8d2508e61aa8536b6d2a27a3ef8fcc840978692906f49d",
+    "lib/uoc2/state/game/actions/hq_action.pyc": "b533fd7b15d0a83ac66ee0fee0233c0bde7cc2e5ed68fcf7947a14613347d9da",
+    "lib/uoc2/state/game/router_supply.pyc": "12c6b85f1a8e89fdd1ac32198b5cba692a340f9e9ecc9910fe7ecfd4b1037462"
+  },
+  "shared_inputs": {
+    "_packages/base/config/game.yml": "acbb649e7153dddb2510e8b2a329c3bac76463d636e29d1dcfcab18a77ee6e72",
+    "_packages/base/config/terrain/terrain.yml": "97298ae3aa1cf279a3f637acf3a19e933aa8497953f728653b286dfb9eee44f3",
+    "_packages/base/config/ui/yml/tooltip_sheet.yml": "a0525d2bf54c8b742b8a98842bcf4eb7016169341c6e9ace6bb13a5267b8f4cd",
+    "_packages/base/data/entity_types/factions.yml": "4500a9fdc1d252d51f7150864527b4fc69da74728bf8847021a5158da19c7118",
+    "_packages/base/data/entity_types/unit_types/ger_geb_41.yml": "72f48262e4fb2e0a3d029179860f15b063d2be133d7fdca9df59e064d0922bb7",
+    "_packages/base/data/entity_types/unit_types/ger_inf_42.yml": "37cb3aaac1864c2a438e7a1bdbba7cc389c824134e5e2ec603329532d54aa8d1",
+    "_packages/base/data/entity_types/unit_types/us_arm_42.yml": "f8300ebe6a1c903c5aabd1cca0f3593970b2a97073c0c32656b253acc4062432",
+    "_packages/base/data/entity_types/unit_types/us_inf_42.yml": "e1f0c91fc5f763f583aa2bd77b976f868cfa333896b2447f8e500ff023fcfad6",
+    "_packages/base/data/entity_types/unit_types/yug_inf_41.yml": "c1d85bbc46e71d4cf7afbb6915f0391a859383ba83bbc41ec15b165d509cb0c5",
+    "_packages/base/data/maps/europe_10/game_data/terrain.npz": "f748df703af7b270425884c6bf81d3936647b66cac1ed0f75bf99ba307eb7cf0",
+    "_packages/base/localization/eng/tooltips.yml": "c8d3772495e4b568d5ae7eebd366ef00fa55802df15dd9b105985d67b7ad54a2",
+    "_packages/dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_25/main.yml": "a4172be3c69c54096ae36f95fd6dfb250909638b4e897461a208e3e15c47ae8b",
+    "_packages/dlc1/data/campaigns/blitzkrieg.usc/scenarios/unternehmen_25/units.yml": "924d81a5609beafbdf59351db73023fd9e50a2c83d9c6dfc43271aac9961b973",
+    "_packages/dlc1/data/campaigns/blitzkrieg.usc/units.yml": "449f82424b4c3ad1bf05ff2ef5b19e1196d1d2b2cb4cb8b2f299ecb1860a9062",
+    "lib/uoc2/common/tooltips.pyc": "35ff21e5d04735722b006a86d89a0f506cece2540185d895ed03b5415eefb615",
+    "lib/uoc2/game_world/ctrl.pyc": "627bfd2875afd01e7ae9e1239d377fbf8fd9db24eed02541ecdc1ab37cb2fee9",
+    "lib/uoc2/state/constants.pyc": "e2349648ec7009018746a33ee96b74df17d1eaa5c1c3395b9c5f1337c4723fff",
+    "lib/uoc2/state/entities/unit.pyc": "b821468cfa15fe666a2179ac9d834d28b0f2e139ef7172b3cfdaf687bc8eb8fa",
+    "lib/uoc2/state/entities_view/unit.pyc": "6df9ef8d0d0e74399e03647bb3464b010ac72d6cf8501a352b78c7fd4d6d7434",
+    "lib/uoc2/state/game/actions/combat.pyc": "c16cbd77067e4368a2d80e3b7bf9658c3e0dbb61c41ea83c798e7cb6306e4a5b",
+    "lib/uoc2/state/game/actions/hq_unit.pyc": "aa2482cda2cc5548e91dc79c84a2af0392f2536738a4d082656def148939d831",
+    "lib/uoc2/state/game/actions/move.pyc": "573218e96875e8c158746904dc2e5ea9bcd19305b5ac624e3a164a58e2f97648",
+    "lib/uoc2/state/game/actions/theater_assets.pyc": "1f11cdcc4ff492808a81a4ddec421e4596b9d6327981d3b5f859d47c56d0c893",
+    "lib/uoc2/state/game/actions/turn.pyc": "c4b20b55b99a199e71b0da4b7a10e8bd050cc4a3475f5449ed720f7a1bd491af",
+    "lib/uoc2/state/game/combat.pyc": "732610916d66bf468b484783284e3683e8d135a804a0be5f179db6f0050eea84",
+    "lib/uoc2/state/game/game.pyc": "5786c31e62d79e3f9096ecaf7bbbe1ef0826911204aa3e8f8e7f7fed7af40e21",
+    "lib/uoc2/state/gamelike/gamelike.pyc": "2ae78af74197e82aa7affc05792e5be85bc0b52475dc0b0169d9719188ec34b7",
+    "working/localization/chi/strings.yml": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+  },
+  "support_sha256": "764a7927093bee00e434b054b5a517a600a8bb92bb56ace56a7cad4df0215d35",
+  "tutorial92": {
+    "controlled": 0,
+    "counterfactual": 10,
+    "hub": {
+      "connected_path": [
+        [
+          57,
+          49
+        ],
+        [
+          57,
+          48
+        ],
+        [
+          56,
+          48
+        ],
+        [
+          55,
+          47
+        ],
+        [
+          54,
+          47
+        ],
+        [
+          53,
+          46
+        ],
+        [
+          52,
+          46
+        ],
+        [
+          51,
+          45
+        ],
+        [
+          50,
+          45
+        ]
+      ],
+      "dry_cost_model": [
+        {
+          "estimated_cells": 45,
+          "mp": 5,
+          "nonzero": [],
+          "trucks": 1
+        },
+        {
+          "estimated_cells": 89,
+          "mp": 8,
+          "nonzero": [
+            [
+              [
+                45,
+                47
+              ],
+              10
+            ],
+            [
+              [
+                46,
+                47
+              ],
+              10
+            ],
+            [
+              [
+                47,
+                47
+              ],
+              10
+            ],
+            [
+              [
+                48,
+                48
+              ],
+              10
+            ]
+          ],
+          "trucks": 2
+        }
+      ]
+    },
+    "initial_unit": {
+      "supply": 2,
+      "xp": 0
+    },
+    "raw_supply": 90,
+    "start_after_reward": 100
+  },
+  "unit_rolls": [
+    {
+      "consumed": 0,
+      "failed": 30,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 30,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 25,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 2,
+      "xp": 0
+    },
+    {
+      "consumed": 25,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 2,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 20,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 1,
+      "xp": 0
+    },
+    {
+      "consumed": 20,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 1,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 15,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 0,
+      "xp": 0
+    },
+    {
+      "consumed": 15,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 0,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 30,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 3,
+      "xp": 299
+    },
+    {
+      "consumed": 30,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 3,
+      "xp": 299
+    },
+    {
+      "consumed": 0,
+      "failed": 25,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 2,
+      "xp": 299
+    },
+    {
+      "consumed": 25,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 2,
+      "xp": 299
+    },
+    {
+      "consumed": 0,
+      "failed": 20,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 1,
+      "xp": 299
+    },
+    {
+      "consumed": 20,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 1,
+      "xp": 299
+    },
+    {
+      "consumed": 0,
+      "failed": 15,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 0,
+      "xp": 299
+    },
+    {
+      "consumed": 15,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 0,
+      "xp": 299
+    },
+    {
+      "consumed": 0,
+      "failed": 20,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 3,
+      "xp": 300
+    },
+    {
+      "consumed": 20,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 3,
+      "xp": 300
+    },
+    {
+      "consumed": 0,
+      "failed": 15,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 2,
+      "xp": 300
+    },
+    {
+      "consumed": 15,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 2,
+      "xp": 300
+    },
+    {
+      "consumed": 0,
+      "failed": 10,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 1,
+      "xp": 300
+    },
+    {
+      "consumed": 10,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 1,
+      "xp": 300
+    },
+    {
+      "consumed": 0,
+      "failed": 5,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 0,
+      "xp": 300
+    },
+    {
+      "consumed": 5,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 0,
+      "xp": 300
+    },
+    {
+      "consumed": 0,
+      "failed": 20,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 3,
+      "xp": 399
+    },
+    {
+      "consumed": 20,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 3,
+      "xp": 399
+    },
+    {
+      "consumed": 0,
+      "failed": 15,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 2,
+      "xp": 399
+    },
+    {
+      "consumed": 15,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 2,
+      "xp": 399
+    },
+    {
+      "consumed": 0,
+      "failed": 10,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 1,
+      "xp": 399
+    },
+    {
+      "consumed": 10,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 1,
+      "xp": 399
+    },
+    {
+      "consumed": 0,
+      "failed": 5,
+      "input": "open",
+      "raw": 30,
+      "stock": false,
+      "supply": 0,
+      "xp": 399
+    },
+    {
+      "consumed": 5,
+      "failed": 0,
+      "input": "open",
+      "raw": 30,
+      "stock": true,
+      "supply": 0,
+      "xp": 399
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "open",
+      "raw": 10,
+      "stock": false,
+      "supply": 3,
+      "xp": 300
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "open",
+      "raw": 10,
+      "stock": true,
+      "supply": 3,
+      "xp": 300
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "open",
+      "raw": 15,
+      "stock": false,
+      "supply": 2,
+      "xp": 300
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "open",
+      "raw": 15,
+      "stock": true,
+      "supply": 2,
+      "xp": 300
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "open",
+      "raw": 0,
+      "stock": false,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "open",
+      "raw": 0,
+      "stock": true,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 100,
+      "input": "open",
+      "raw": null,
+      "stock": false,
+      "supply": 0,
+      "xp": 300
+    },
+    {
+      "consumed": 100,
+      "failed": 0,
+      "input": "open",
+      "raw": null,
+      "stock": true,
+      "supply": 0,
+      "xp": 300
+    },
+    {
+      "consumed": 0,
+      "failed": 100,
+      "input": "open",
+      "raw": null,
+      "stock": false,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 100,
+      "failed": 0,
+      "input": "open",
+      "raw": null,
+      "stock": true,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "source",
+      "raw": 30,
+      "stock": false,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "source",
+      "raw": 30,
+      "stock": true,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "rail",
+      "raw": 30,
+      "stock": false,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "rail",
+      "raw": 30,
+      "stock": true,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "hub",
+      "raw": 30,
+      "stock": false,
+      "supply": 3,
+      "xp": 0
+    },
+    {
+      "consumed": 0,
+      "failed": 0,
+      "input": "hub",
+      "raw": 30,
+      "stock": true,
+      "supply": 3,
+      "xp": 0
+    }
+  ]
+}

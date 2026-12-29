@@ -1,0 +1,125 @@
+{
+  "additional_glyph_gaps": 0,
+  "advance_only": [
+    4995,
+    5001,
+    5280,
+    9751,
+    9835,
+    9836,
+    9837,
+    9947,
+    10048,
+    10087,
+    10101
+  ],
+  "build": 25892462,
+  "counts": {
+    "仅几何上界": 3,
+    "仅文字进位": 11,
+    "仅文字进位、离线回放": 2,
+    "入口待证，仅查参考字形": 7,
+    "条件模型": 1,
+    "条件模型、离线回放": 2,
+    "离线回放": 122
+  },
+  "grid": {
+    "100": {
+      "base": {
+        "count": 151,
+        "increased_lines": 38,
+        "new_or_worse": 0,
+        "quality": {
+          "advance": 13,
+          "bound": 5,
+          "model": 7,
+          "replay": 126
+        }
+      },
+      "enhanced": {
+        "count": 151,
+        "increased_lines": 38,
+        "new_or_worse": 0,
+        "quality": {
+          "advance": 13,
+          "bound": 5,
+          "model": 7,
+          "replay": 126
+        }
+      }
+    },
+    "150": {
+      "base": {
+        "count": 151,
+        "increased_lines": 38,
+        "new_or_worse": 0,
+        "quality": {
+          "advance": 13,
+          "bound": 5,
+          "model": 7,
+          "replay": 126
+        }
+      },
+      "enhanced": {
+        "count": 151,
+        "increased_lines": 38,
+        "new_or_worse": 0,
+        "quality": {
+          "advance": 13,
+          "bound": 5,
+          "model": 7,
+          "replay": 126
+        }
+      }
+    },
+    "200": {
+      "base": {
+        "count": 151,
+        "increased_lines": 38,
+        "new_or_worse": 0,
+        "quality": {
+          "advance": 13,
+          "bound": 5,
+          "model": 7,
+          "replay": 126
+        }
+      },
+      "enhanced": {
+        "count": 151,
+        "increased_lines": 38,
+        "new_or_worse": 0,
+        "quality": {
+          "advance": 13,
+          "bound": 5,
+          "model": 7,
+          "replay": 126
+        }
+      }
+    }
+  },
+  "line_edge_alerts": [],
+  "live_game_tested": false,
+  "no_confirmed_position": [
+    8042,
+    8043,
+    8067,
+    9190,
+    9191,
+    9192,
+    9338
+  ],
+  "proposals": 148,
+  "score_150": [
+    {
+      "gap": 126,
+      "n": 9927,
+      "points": 9999
+    },
+    {
+      "gap": 163,
+      "n": 9928,
+      "points": -9999
+    }
+  ],
+  "source": "ce001bfcb9fecf6487d67ad18e1f68427fb511d8b8d79bb60bd17d13c456a32c"
+}

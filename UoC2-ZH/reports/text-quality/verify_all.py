@@ -1,0 +1,101 @@
+"""Read-only T0/T1 checks. All outputs are compared in place. No application or display launch."""
+from concurrent.futures import ThreadPoolExecutor
+from hashlib import sha256
+import csv
+import json
+import re
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+
+ROOT = Path(__file__).resolve().parent
+PROJECT = ROOT.parents[1]
+GAME = "E:/Steam/steamapps/common/Unity of Command 2"
+PY = (sys.executable, "-B", "-X", "utf8")
+JOBS = [
+    ("baseline.py",), ("t1/events.py",), ("t1/lessons.py",),
+    ("t1/milestones.py",), ("t1/milestones/decide.py",),
+    ("t1/sample.py",), ("t1/experience/replay.py",),
+    ("t1/field/replay_field.py",), ("t1/cross/cross.py",),
+    ("t1/hold/hold.py",), ("t1/armor/armor.py",),
+    ("t1/interface/context.py","--complete"),
+    ("t1/interface/supply_probe.py","--game",GAME),
+    ("t1/interface/extra/probe.py","--game",GAME),
+    ("t1/tooltips/collect.py",), ("t1/tooltips/replay_supply.py",),
+    ("t1/tooltips/replay_combat.py",), ("t1/reorg/replay.py",),
+    ("t1/compile_review.py",), ("t1/layout/replay.py",), ("t1/build_view.py",),
+    ("t1/test_view.cjs",), ("../../tools/project_status.py",),
+    ("../../tools/check_queue.py","--complete","--summary")
+]
+
+
+def check_inputs():
+    pins = json.loads((ROOT/"t0/summary.json").read_text(encoding="utf8"))["inputs"]
+    for p, digest in pins.items():
+        if sha256((PROJECT/p).read_bytes()).hexdigest()!=digest:
+            raise ValueError("项目底稿或历史证据有变化 "+p)
+    print(f"已核 {len(pins)} 份冻结输入，含 {sum(p.startswith('reviews/') for p in pins)} 份复核分片。",flush=True)
+
+
+def cross_check():
+    state = json.loads((PROJECT.parent/"PROJECT_STATUS.json").read_text(encoding="utf8"))["text_quality_review"]
+    check = state["t1"]
+    summary = json.loads((ROOT/"t1/summary.json").read_text(encoding="utf8"))
+    layout = json.loads((ROOT/"t1/layout/summary.json").read_text(encoding="utf8"))
+    def records(file):
+        with (ROOT/file).open(encoding="utf-8-sig",newline="") as stream:
+            return list(csv.DictReader(stream))
+    audit=records("t1/decisions.csv")
+    entries={int(r["n"]):r for r in audit}
+    proposals=records("t1/proposals.csv")
+    keys={int(r["n"]) for r in proposals}
+    protected={int(r["n"]) for r in records("t0/inventory.csv") if r["protected"]=="1"}
+    fields={"保留":"retained","保护样本":"protected","沿用":"prior_evidence","待补证":"pending_evidence",
+            "暂缓":"deferred","建议修改":"proposed"}
+    if any(summary["totals"][k]!=check[f] or sum(x["decision"]==k for x in audit)!=check[f]
+           for k,f in fields.items()):
+        raise ValueError("逐条统计不一致")
+    if not (state["review_only"] and state["font_adaptation_paused"] and not state["merge_authorized"]
+            and not check["in_game_tested"] and check["proposals_applied"]==0
+            and len(entries)==check["coverage"]==check["scope"]==len(audit)==2905
+            and len(keys)==len(proposals)==layout["proposals"]==check["proposed"]
+            and keys=={n for n,v in entries.items() if v["decision"]=="建议修改"}
+            and len(protected)==50 and protected.isdisjoint(keys)
+            and set(check["protected_counterexamples"])=={8368,8641}
+            and set(check["linked_proposals_on_hold"])=={8370,8744}
+            and summary["priorities"]==check["priorities"]
+            and not layout["line_edge_alerts"] and not layout["live_game_tested"]
+            and sum(v["count"] for s in layout["grid"].values() for v in s.values())==906):
+        raise ValueError("复核范围、联动或排版统计有变化")
+    for p in ROOT.rglob("*.md"):
+        for url in re.findall(r"\[[^\]\n]*\]\(([^)]+)\)",p.read_text(encoding="utf8")):
+            if not url.startswith(("#","https://")) and not (p.parent/url.split("#")[0]).exists():
+                raise ValueError(f"链接缺失 {p.name} {url}")
+    print("范围、建议、保护样本、排版统计和报告路径一致。",flush=True)
+
+
+def check_one(args):
+    runner = (shutil.which("node"),) if args[0].endswith(".cjs") else PY
+    if not runner[0]:
+        raise RuntimeError("交互测试需要本地 Node.js")
+    proc = subprocess.run([*runner,*args],cwd=ROOT,capture_output=True,encoding="utf8",errors="replace")
+    if proc.returncode:
+        raise RuntimeError(f"{args[0]} 失败\n{proc.stdout}\n{proc.stderr}")
+    print("OK",args[0],flush=True)
+
+
+if __name__=="__main__":
+    if sys.version_info[:2]!=(3,14):
+        raise RuntimeError("请使用匹配此 Build 的 CPython 3.14")
+    if not (ROOT/"t1/layout/replay.json").is_file():
+        raise RuntimeError("缺原始排版证据")
+    check_inputs()
+    cross_check()
+    try:
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            list(pool.map(check_one,JOBS))
+    finally:
+        check_inputs()
+    print(f"{len(JOBS)} 项复验通过。未启动游戏，未合并。")

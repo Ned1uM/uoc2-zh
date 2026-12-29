@@ -1,0 +1,721 @@
+{
+  "build": 25892462,
+  "data": {
+    "actions": {
+      "bridge_create": 2,
+      "deploy": 0,
+      "pindown": 2,
+      "reorg": 1,
+      "supply_emergency": 3
+    },
+    "chapter_data": [
+      {
+        "objectives": [
+          [
+            "前进接敌",
+            true
+          ],
+          [
+            "纳基托什",
+            false
+          ],
+          [
+            "保护侧翼",
+            false
+          ]
+        ],
+        "turns": 5,
+        "tutorial": 5,
+        "units": [
+          [
+            3,
+            "美军第33步兵师",
+            6,
+            0,
+            0
+          ],
+          [
+            4,
+            "美军第5步兵师",
+            6,
+            0,
+            0
+          ],
+          [
+            5,
+            "美军第35步兵师",
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            "美军第1装甲师",
+            6,
+            0,
+            0
+          ],
+          [
+            11,
+            "美军第43步兵师",
+            2,
+            0,
+            0
+          ],
+          [
+            12,
+            "美军第32步兵师",
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "objectives": [
+          [
+            "切断点",
+            false
+          ],
+          [
+            "摧毁单位",
+            false
+          ],
+          [
+            "防御点",
+            true
+          ],
+          [
+            "最后夺取",
+            true
+          ]
+        ],
+        "turns": 7,
+        "tutorial": 6,
+        "units": [
+          [
+            2,
+            "美军第27步兵师",
+            0,
+            6,
+            100
+          ],
+          [
+            4,
+            "美军第5步兵师",
+            6,
+            0,
+            0
+          ],
+          [
+            9,
+            "美军第31步兵师",
+            2,
+            1,
+            300
+          ]
+        ]
+      },
+      {
+        "objectives": [
+          [
+            "俘获敌军",
+            false
+          ],
+          [
+            "第2前哨",
+            true
+          ],
+          [
+            "第1前哨",
+            true
+          ]
+        ],
+        "turns": 5,
+        "tutorial": 7,
+        "units": [
+          [
+            1,
+            "美军第6步兵师",
+            6,
+            0,
+            100
+          ],
+          [
+            3,
+            "美军第33步兵师",
+            4,
+            0,
+            100
+          ],
+          [
+            4,
+            "美军第5步兵师",
+            4,
+            0,
+            100
+          ],
+          [
+            5,
+            "美军第35步兵师",
+            2,
+            0,
+            100
+          ],
+          [
+            7,
+            "美军第2装甲师A战斗群",
+            4,
+            0,
+            100
+          ],
+          [
+            8,
+            "美军第2装甲师B战斗群",
+            4,
+            0,
+            200
+          ],
+          [
+            12,
+            "美军第32步兵师",
+            2,
+            0,
+            0
+          ],
+          [
+            15,
+            "美军第2步兵师",
+            4,
+            0,
+            0
+          ],
+          [
+            17,
+            "美军第45步兵师",
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "objectives": [
+          [
+            "强渡",
+            false
+          ],
+          [
+            "渡河",
+            false
+          ],
+          [
+            "机动制胜",
+            false
+          ],
+          [
+            "亚历山大",
+            true
+          ],
+          [
+            "第1控制区",
+            false
+          ],
+          [
+            "第2控制区",
+            false
+          ]
+        ],
+        "turns": 3,
+        "tutorial": 8,
+        "units": [
+          [
+            2,
+            "美军第27步兵师",
+            6,
+            0,
+            100
+          ],
+          [
+            3,
+            "美军第33步兵师",
+            6,
+            0,
+            100
+          ],
+          [
+            4,
+            "美军第5步兵师",
+            6,
+            0,
+            100
+          ],
+          [
+            5,
+            "美军第35步兵师",
+            6,
+            0,
+            200
+          ],
+          [
+            6,
+            "美军第1装甲师",
+            6,
+            0,
+            100
+          ],
+          [
+            7,
+            "美军第2装甲师A战斗群",
+            4,
+            0,
+            100
+          ],
+          [
+            8,
+            "美军第2装甲师B战斗群",
+            4,
+            0,
+            100
+          ],
+          [
+            9,
+            "美军第31步兵师",
+            7,
+            0,
+            100
+          ],
+          [
+            11,
+            "美军第43步兵师",
+            0,
+            1,
+            0
+          ],
+          [
+            12,
+            "美军第32步兵师",
+            2,
+            0,
+            100
+          ],
+          [
+            13,
+            "美军第34步兵师",
+            3,
+            0,
+            100
+          ],
+          [
+            14,
+            "美军第37步兵师",
+            3,
+            0,
+            0
+          ],
+          [
+            15,
+            "美军第2步兵师",
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "objectives": [
+          [
+            "利斯维尔",
+            true
+          ],
+          [
+            "抢渡大桥",
+            false
+          ]
+        ],
+        "turns": 3,
+        "tutorial": 91,
+        "units": [
+          [
+            1,
+            "美军第6步兵师",
+            6,
+            0,
+            100
+          ],
+          [
+            2,
+            "美军第27步兵师",
+            6,
+            0,
+            100
+          ],
+          [
+            3,
+            "美军第33步兵师",
+            6,
+            0,
+            100
+          ],
+          [
+            4,
+            "美军第5步兵师",
+            6,
+            0,
+            100
+          ],
+          [
+            5,
+            "美军第35步兵师",
+            6,
+            0,
+            200
+          ],
+          [
+            6,
+            "美军第1装甲师",
+            6,
+            0,
+            100
+          ],
+          [
+            7,
+            "美军第2装甲师A战斗群",
+            4,
+            0,
+            100
+          ],
+          [
+            8,
+            "美军第2装甲师B战斗群",
+            3,
+            0,
+            100
+          ],
+          [
+            9,
+            "美军第31步兵师",
+            4,
+            0,
+            100
+          ],
+          [
+            11,
+            "美军第43步兵师",
+            4,
+            0,
+            100
+          ],
+          [
+            12,
+            "美军第32步兵师",
+            4,
+            0,
+            100
+          ],
+          [
+            13,
+            "美军第34步兵师",
+            7,
+            0,
+            100
+          ],
+          [
+            14,
+            "美军第37步兵师",
+            7,
+            0,
+            100
+          ],
+          [
+            15,
+            "美军第2步兵师",
+            4,
+            0,
+            100
+          ],
+          [
+            16,
+            "美军第36步兵师",
+            4,
+            0,
+            100
+          ],
+          [
+            17,
+            "美军第45步兵师",
+            4,
+            0,
+            100
+          ]
+        ]
+      },
+      {
+        "objectives": [
+          [
+            "补给",
+            false
+          ],
+          [
+            "重新占领",
+            false
+          ],
+          [
+            "温菲尔德",
+            true
+          ],
+          [
+            "最后夺取",
+            false
+          ],
+          [
+            "新枢纽",
+            true
+          ],
+          [
+            "机场",
+            true
+          ]
+        ],
+        "turns": 5,
+        "tutorial": 92,
+        "units": [
+          [
+            1,
+            "美军第6步兵师",
+            6,
+            0,
+            0
+          ],
+          [
+            2,
+            "美军第27步兵师",
+            6,
+            0,
+            0
+          ],
+          [
+            4,
+            "美军第5步兵师",
+            6,
+            0,
+            200
+          ],
+          [
+            5,
+            "美军第35步兵师",
+            6,
+            0,
+            100
+          ],
+          [
+            17,
+            "美军第45步兵师",
+            3,
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "existing_references": {
+      "links": {
+        "9383": 6122,
+        "9394": 6150,
+        "9422": 5628,
+        "9480": 5368,
+        "9502": 5371,
+        "9544": 6220,
+        "9549": 5404,
+        "9560": 5369,
+        "9561": 5372,
+        "9563": 5404,
+        "9564": 5404,
+        "9565": 5404,
+        "9566": 5404,
+        "9609": 5982,
+        "9619": 5535,
+        "9629": 5535,
+        "9655": 6332,
+        "9660": 6157,
+        "9663": 5390,
+        "9664": 6680,
+        "9670": 6523,
+        "9678": 6523,
+        "9679": 5574,
+        "9681": 5574,
+        "9689": 6523
+      },
+      "widgets": {
+        "9359": 8022,
+        "9374": 5022,
+        "9398": 8022,
+        "9403": 7999,
+        "9417": 5022,
+        "9418": 7999,
+        "9421": 8010,
+        "9443": 8008,
+        "9484": 8222,
+        "9499": 8052,
+        "9509": 8018,
+        "9511": 8019,
+        "9518": 8202,
+        "9535": 7996,
+        "9555": 7998,
+        "9559": 7996,
+        "9591": 8053,
+        "9616": 8053,
+        "9620": 8050,
+        "9621": 8053,
+        "9641": 8008,
+        "9682": 8000,
+        "9701": 8028,
+        "9703": 8033,
+        "9706": 403
+      }
+    },
+    "extra_step_cost": 0,
+    "files": {
+      "base/data/scenarios/tutorial_5.usc/scenarios/tutorial_5/hqs.yml": "d2ea485d5b27f44d75b96cc19e0eac117920a9701a2050ea579485a5db429f67",
+      "base/data/scenarios/tutorial_5.usc/scenarios/tutorial_5/main.yml": "dfd7102e4bf31fbefb1a32c35fa38b17aa871da0ba8b2a30adf41958668ce487",
+      "base/data/scenarios/tutorial_5.usc/scenarios/tutorial_5/objectives.yml": "5186216375f713eb4106347df3ad0b8c934ddfc71c52a77379be45a29679d37e",
+      "base/data/scenarios/tutorial_5.usc/scenarios/tutorial_5/units.yml": "2daf3a9bdf58bd7c436ec713833d241f2e5a20f4ec0188f8c0909780084ae9b6",
+      "base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/hqs.yml": "ec31031d27af5e93c75a93983fb6add71ca31cd6127647f436f68c4453434755",
+      "base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/main.yml": "e6969420e3ef90104faf4120bf5e3648c822ed1d71754ebd64f8e77f2c4e0f1b",
+      "base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml": "8c66f28b579914d5cbd4e2fd3adf00a75f718319c3a05a6506b958081cb356dd",
+      "base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/units.yml": "4274a6699a4fa3055e930ef2f1cd4d6b109a4884478731acfa4935ab6fc476e1",
+      "base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml": "dfec77c7bdbdb70a56aef672f8f54132b0f86c84e419404d0f9bfe55f6cbab45",
+      "base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/main.yml": "ddeba798edb1b9f3b46fdf4ecb9b2eba74da22a81c3987c3af7bed5b77543b9f",
+      "base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/objectives.yml": "0a60a1c884024b2f75eb745acc62f74fdd11b32ff553a15e488f220c13499d50",
+      "base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/units.yml": "bdc743eedf13690081a31c0994de5909e73658e97c7192799c3de7871d79727e",
+      "base/data/scenarios/tutorial_8.usc/scenarios/tutorial_8/hqs.yml": "409f931072accb9f6bc1257d2933ab9dac29004bb7bbec6124aeea4821c45359",
+      "base/data/scenarios/tutorial_8.usc/scenarios/tutorial_8/main.yml": "b8d7f92cd97f1d4e8870a13fb3c5d954821ad41be3cdc6718a0aba325d3b9427",
+      "base/data/scenarios/tutorial_8.usc/scenarios/tutorial_8/objectives.yml": "5c545af6d9852b8608fec44e16822759fdfe46a4b4b62650da4fcf344ce60f8d",
+      "base/data/scenarios/tutorial_8.usc/scenarios/tutorial_8/units.yml": "749748770fc6edf5664686c4c91d2c68f6772a66849ae4cbaaea250988d22b52",
+      "base/data/scenarios/tutorial_91.usc/scenarios/tutorial_91/hqs.yml": "cddcea071eafcb6fd7b1c6140418f7d2f08d07d50a9570b1e3ed191e2d529e94",
+      "base/data/scenarios/tutorial_91.usc/scenarios/tutorial_91/main.yml": "90c6f11611848db3bdc0bc8691ad58b92c5c8ebf9ad7b48b19c56f63257ec92f",
+      "base/data/scenarios/tutorial_91.usc/scenarios/tutorial_91/objectives.yml": "5f4dc1e32a8398989ba37e34ff3a56bad2607e74ceff68a257191e5079054beb",
+      "base/data/scenarios/tutorial_91.usc/scenarios/tutorial_91/units.yml": "b161718b276849e7195adf0a3a28ea88f344abc6c022b9c754d982b2337f4884",
+      "base/data/scenarios/tutorial_92.usc/scenarios/tutorial_92/hqs.yml": "ee0c0b7f21371ab1a4fb4de71ffc99bea197420ac9894b7e0999f291b1068023",
+      "base/data/scenarios/tutorial_92.usc/scenarios/tutorial_92/main.yml": "0a3b5ed7c9f53ebec603342513d923181f857529db3c7dfef64db8515df4ea14",
+      "base/data/scenarios/tutorial_92.usc/scenarios/tutorial_92/objectives.yml": "405e2b3428d6b11c6d24b9a69a58b08cf4adb0cc7418f4a9ea51a74171b7485d",
+      "base/data/scenarios/tutorial_92.usc/scenarios/tutorial_92/units.yml": "4e1de47bf20fdf5e42832182a25ae825cb2638e97f114c0715f9e65496cb63e1"
+    },
+    "hq_max_cp": 8
+  },
+  "dictionary": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696",
+  "engine": {
+    "game_world/ctrl": "627bfd2875afd01e7ae9e1239d377fbf8fd9db24eed02541ecdc1ab37cb2fee9",
+    "main_screen/campaign_ctrl": "9ac7f7c256c3ac5861618c5b7fcdad0b5891af1341343dacfd45349a46f3c56d",
+    "state/campaign/campaign": "0c0c6fb770af899705b8378877f33c5520a979985d9df353d88562c6068ad560",
+    "state/entities/hq": "f1953576281ac6003341450793c8c47e5bbbe144915572c2d4182bb9df5940ef",
+    "state/entities/unit": "b821468cfa15fe666a2179ac9d834d28b0f2e139ef7172b3cfdaf687bc8eb8fa",
+    "state/game/actions/card": "f643e20c595e91117bd3bd14212a44bda9be4426b1120a0c815a21e6ed1098fe",
+    "state/game/actions/combat": "c16cbd77067e4368a2d80e3b7bf9658c3e0dbb61c41ea83c798e7cb6306e4a5b",
+    "state/game/actions/data_changes/ownership_changes": "c4d4935586ab71789f6f44ff04486fc303f664c564b2c88189a785a732b5dcc5",
+    "state/game/actions/hq_action": "b533fd7b15d0a83ac66ee0fee0233c0bde7cc2e5ed68fcf7947a14613347d9da",
+    "state/game/actions/hq_combat": "52bb5d0ad686453c6ec89840788cf9df6a0dec6916b5d29009a49203bcf7289a",
+    "state/game/actions/move": "573218e96875e8c158746904dc2e5ea9bcd19305b5ac624e3a164a58e2f97648",
+    "state/game/actions/supply_hubs": "9b1a5c59ea1584d5f13882eb6006eeca589b5590a547d31d012564a237ec42af",
+    "state/game/game": "5786c31e62d79e3f9096ecaf7bbbe1ef0826911204aa3e8f8e7f7fed7af40e21",
+    "state/gamelike/gamelike": "2ae78af74197e82aa7affc05792e5be85bc0b52475dc0b0169d9719188ec34b7",
+    "state/proxy/game_proxy": "ab385050ab961f0f690c3e329fc26599080e9355439bc2ecbd9a8253b479f6dd"
+  },
+  "examples": {
+    "experience": [
+      [
+        0,
+        0
+      ],
+      [
+        99,
+        0
+      ],
+      [
+        100,
+        1
+      ],
+      [
+        199,
+        1
+      ],
+      [
+        200,
+        2
+      ],
+      [
+        299,
+        2
+      ],
+      [
+        300,
+        3
+      ],
+      [
+        399,
+        3
+      ]
+    ],
+    "hq_move_cp": [
+      8,
+      0
+    ],
+    "hq_upgrade_events": [
+      {
+        "assumed_target": 100,
+        "delta": 1,
+        "offer": null,
+        "xp_before": 97
+      },
+      {
+        "assumed_target": 100,
+        "delta": 1,
+        "offer": null,
+        "xp_before": 98
+      },
+      {
+        "assumed_target": 100,
+        "delta": 1,
+        "offer": "offer",
+        "xp_before": 99
+      }
+    ],
+    "trucks": [
+      {
+        "in_supply": true,
+        "turns": 1
+      },
+      {
+        "in_supply": false,
+        "turns": 2
+      }
+    ],
+    "undo": [
+      {
+        "allowed": true,
+        "condition": "clear"
+      },
+      {
+        "allowed": false,
+        "condition": "marker"
+      },
+      {
+        "allowed": false,
+        "condition": "explore"
+      },
+      {
+        "allowed": false,
+        "condition": "intel"
+      },
+      {
+        "allowed": false,
+        "condition": "objective"
+      },
+      {
+        "allowed": false,
+        "condition": "hq"
+      }
+    ]
+  },
+  "live_game_tested": false
+}

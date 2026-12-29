@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>游戏机制与操作 · 统一指挥 II 简体中文复核</title>
+<style>
+:root{--ink:#162e36;--soft:#50656a;--teal:#00685c;--red:#9d3d1d;--line:#d6dcd7;--paper:#f6f5ef}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif}
+header{background:#102e36;color:#f4f1e9;border-top:5px solid #ebaf63;padding:28px 0 24px}main,header>div{width:min(1120px,93%);margin:auto}
+h1{font:700 clamp(27px,4.8vw,43px)/1.3 "Songti SC","SimSun",serif;margin:10px 0}h1+p{margin:0;color:#d4e5e2}
+small,.key,.hint,summary,#count{font-size:14px;color:var(--soft)}header small{letter-spacing:1.6px;color:#e9c286}a{color:var(--teal)}
+section{padding-top:20px}.filters,nav,.actions,.labels{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button,input,select{font:inherit;border:1px solid #b8c4bf;color:inherit;background:white;border-radius:6px;padding:8px 12px}
+button,select,summary{cursor:pointer}button:hover{border-color:var(--teal);color:var(--teal)}
+button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+button:disabled{opacity:.47;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e6a749;outline-offset:2px}
+input{flex:1;min-width:min(245px,100%)}select{max-width:100%}nav{margin:0 0 12px}nav button{font-size:15px;padding:7px 12px}
+.actions{margin-top:12px}.actions button{font-size:14px;padding:4px 10px;background:transparent;border-color:#ccd4ce}
+.line{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0 8px}
+#cards{padding:0}article{margin-bottom:16px;padding:18px 22px;background:white;border-radius:8px;border:1px solid var(--line)}
+article[data-held=true]{border-left:5px solid #c37341}h2{font-size:17px;margin:0 6px 0 0}
+.tag{font-size:13px;border-radius:4px;padding:2px 7px;background:#e7eeef}.draft{background:#e1f1e9;color:var(--teal)}
+.warn{background:#f9ecdb;color:var(--red)}.zh{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(350px,100%),1fr));gap:12px;margin:10px 0}
+.block{padding:12px 14px;background:#f0f3f2;border-radius:5px}.block.ins{background:#eaf6ef}
+h3{font-size:13px;margin:0 0 5px;color:var(--soft)}.ins h3{color:var(--teal)}
+.txt,.key,details{white-space:pre-wrap;overflow-wrap:anywhere}.txt{line-height:1.75}
+.en{font:15px/1.5 Georgia,serif;color:var(--soft);margin-top:11px}.why{margin:8px 0;line-height:1.65}
+.note{font-size:15px;color:#743619;border-left:3px solid #c17d44;background:#fff5e7;padding:8px 13px;margin-top:10px}
+details{font-size:14px;color:var(--soft);border-top:1px solid #e6eae6;padding-top:8px}
+.key{font-family:Consolas,monospace}summary{color:var(--teal)}footer{font-size:14px;color:var(--soft);padding:12px 0 36px}
+@media(max-width:600px){article{padding:14px}nav{gap:6px}nav button{font-size:14px;padding:6px 9px}.filters>*{flex:1}input{flex-basis:100%}}
+</style>
+<header><div><small>统一指挥 II　/　简体中文精校　·　T1</small>
+<h1>游戏机制与操作复核</h1>
+<p>左侧为现行工作稿，绿色为建议稿。所有建议均未合并。证据限于本地资料与离线验证。</p>
+</div></header>
+<main>
+<section aria-label="复核筛选">
+<nav id="tabs" aria-label="按结论查看"></nav>
+<div class="filters"><input type="search" id="query" placeholder="搜编号、中文、英文或词条键" aria-label="搜索">
+<select id="area" aria-label="模块"><option value="">全部模块</option></select>
+<select id="level" aria-label="优先级"><option value="">全部优先级</option><option value="P1">P1 影响判断</option><option value="P2">P2 用词与一致性</option><option value="P3">P3 文句</option></select>
+<button id="clear">重置</button></div>
+<div class="actions" id="quick"><span class="hint">重点查看</span></div>
+<div class="line"><div id="count" role="status"></div><div class="actions" id="top"></div></div>
+</section>
+<section id="cards" aria-label="逐条对照"></section>
+<div class="line"><a href="#tabs">回到筛选</a><div class="actions" id="bottom"></div></div>
+<footer>Build 25892462　·　工作稿 3aaed7a　·　只读离线页　·　<a href="README.md">验收报告</a>　·　<a href="proposals.csv">建议表</a>　·　<a href="decisions.csv">全部结论</a><br>
+编号按冻结快照排列。局部排版测量无法验证遮挡或游戏中的实际触发。“沿用”指已有依据的短标签。待补证和暂缓不计通过。</footer>
+</main>
+<script id="dataset" type="application/json">__ROWS__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), rows=JSON.parse($("dataset").textContent);
+const modules={achievements:"成就",cards:"卡牌",in_world:"地图浮字",menus:"菜单",reminders:"提醒",tooltips:"提示",tutorial:"教程",ui:"界面"};
+const tabs=["建议修改","待补证","保护样本","暂缓","保留","沿用","全部"];
+let current=tabs[0], page=0, limit=20;
+function field(tag,t="",cls=""){const x=document.createElement(tag);x.textContent=t;if(cls)x.className=cls;return x}
+function button(t,f){const b=field("button",t);b.type="button";b.onclick=f;return b}
+function tag(t,c=""){return field("span",t,"tag "+c)}
+function block(t,text,mode=""){const b=field("div","","block "+mode);b.append(field("h3",t),field("div",text,"txt"));return b}
+function card(r){
+ const art=field("article"), head=field("div","","labels");art.dataset.held=String(Boolean(r.hold));
+ head.append(field("h2","#"+r.n+"　"+(r.batch==="milestones"?"里程碑":modules[r.module])),tag(r.decision,r.text?"draft":""));
+ if(r.priority)head.append(tag(r.priority,r.priority==="P1"?"warn":""));
+ if(r.focus)head.append(tag("基线 · "+r.focus));if(r.followup)head.append(tag(r.followup,"warn"));art.append(head);
+ if(r.hold)art.append(field("div",r.hold,"note"));
+ art.append(field("div",r.en,"txt en"));
+ const box=field("div","","zh");box.append(block("当前工作稿",r.before));
+ if(r.text)box.append(block("建议稿 · 未合并",r.text,"ins"));art.append(box);
+ art.append(field("p",r.reason,"why"));
+ const det=field("details");det.append(field("summary","查看依据与词条位置"),field("div",r.k+"　·　工作词典第 "+r.working_line+" 行","key"));
+ if(r.layout)det.append(field("div",r.layout,"why"));
+ det.append(field("div",r.evidence.split("；").join("\n")));art.append(det);return art
+}
+const nf=n=>n.toLocaleString("zh-CN");
+function selectRows(){
+ const q=$("query").value.trim().toLowerCase(), m=$("area").value, p=$("level").value;
+ const nums=/^#?\d+([ ,，、]+#?\d+)*$/.test(q)?new Set(q.match(/\d+/g)):null;
+ return rows.filter(r=>(current==="全部"||r.decision===current)&&(!m||r.module===m)&&(!p||r.priority===p)&&
+ (!q||(nums?nums.has(String(r.n)):[r.k,r.before,r.text,r.en,r.reason,r.followup].join(" ").toLowerCase().includes(q))))
+}
+function draw(move=false){
+ const group=selectRows(), max=Math.max(1,Math.ceil(group.length/limit));
+ page=Math.min(page,max-1);
+ for(const b of $("tabs").children)b.setAttribute("aria-pressed",String(b.value===current));
+ $("count").textContent="共 "+nf(group.length)+" 条　·　第 "+(page+1)+" / "+max+" 页";
+ $("cards").replaceChildren(...group.slice(page*limit,page*limit+limit).map(card));
+ if(!group.length)$("cards").append(field("p","未找到符合条件的记录。可切换到“全部”或重置筛选。"));
+ for(const id of ["top","bottom"]){
+  const prev=button("上一页",()=>{page--;draw(true)}), next=button("下一页",()=>{page++;draw(true)});
+  prev.disabled=page===0;next.disabled=page+1===max;$(id).replaceChildren(prev,next)
+ }
+ if(move)$("tabs").scrollIntoView()
+}
+function jump(q=""){
+ $("query").value=q;$("area").value="";$("level").value="";current=q?"全部":tabs[0];page=0;draw()
+}
+for(const t of tabs){const n=t==="全部"?rows.length:rows.filter(r=>r.decision===t).length;
+ const tab=button(t+" "+nf(n),()=>{current=t;page=0;draw()});tab.value=t;$("tabs").append(tab)}
+for(const [key,name] of Object.entries(modules)){const opt=field("option",name);opt.value=key;$("area").append(opt)}
+for(const [label,q] of [["两处原句与关联提示","8368 8370 8641 8744"],["经验与压制","8344 8345"],["坚守阵地","5001 8051 8093 8234 8334 8814 10048 10087"],["卡车归还","8281 8611 8615"],["里程碑","8902 8956 9088"],["计分","9927 9928"]])$("quick").append(button(label,()=>jump(q)));
+$("query").oninput=()=>{if($("query").value.trim())current="全部";page=0;draw()};
+for(const id of ["area","level"])$(id).onchange=()=>{page=0;draw()};
+$("clear").onclick=()=>jump();
+jump(location.hash.match(/^#\d+$/)?location.hash.slice(1):"");
+</script></html>

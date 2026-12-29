@@ -63,7 +63,7 @@
       8345
     ]
   },
-  "next_action": "工作稿合并完毕，未发版。先复核并冻结相关译名，再集中适配 D1 并按最终词典复验。v1.7.0、v1.8.0 按原计划补查同类问题。正式配套仍为精校 v1.5.3 与增强 v1.1.0。D3 试装等待用户确认。",
+  "next_action": "T0 已建基线。T1 已复核 2,905 条，148 条建议未合并，273 条待补证，10 条暂缓。保留 8368、8641 原文，8370、8744 暂不交付。后续按方案转 T2 军事专名。暂停新增字体适配，D3 等待安装确认。",
   "evidence": "v1.5.3-stable-acceptance.md",
   "enhancement": {
     "version": "v1.1.0",
@@ -263,5 +263,54 @@
     "d1_compatible": false,
     "d1_risk": "配增强 v1.1.0，150% 波兰第21和第22山地步兵师标题与模型重叠超出阈值。内存试验未纳入配套。",
     "font_policy": "复核并冻结相关译文后集中适配，改名期间按影响范围检测。"
+  },
+  "text_quality_review": {
+    "plan": "UoC2-ZH/reports/text-quality/PLAN.md",
+    "base_commit": "3aaed7a4ff7a713725b010119a7f6c635f4c6669",
+    "stage": "T1",
+    "review_only": true,
+    "merge_authorized": false,
+    "font_adaptation_paused": true,
+    "t0": {
+      "indexed": 16852,
+      "priority": 565,
+      "english": 16805,
+      "chinese_only": 36,
+      "supplementary_keys": 11,
+      "summary": "UoC2-ZH/reports/text-quality/t0/summary.json",
+      "state": "indexed"
+    },
+    "t1": {
+      "scope": 2905,
+      "priority": 103,
+      "state": "reviewed_with_open_items",
+      "coverage": 2905,
+      "retained": 2185,
+      "prior_evidence": 268,
+      "protected": 21,
+      "proposed": 148,
+      "priorities": {
+        "P1": 98,
+        "P2": 40,
+        "P3": 10
+      },
+      "pending_evidence": 273,
+      "narratives_for_t4": 135,
+      "deferred": 10,
+      "protected_counterexamples": [
+        8368,
+        8641
+      ],
+      "linked_proposals_on_hold": [
+        8370,
+        8744
+      ],
+      "proposals_applied": 0,
+      "in_game_tested": false,
+      "report": "UoC2-ZH/reports/text-quality/t1/README.md",
+      "summary": "UoC2-ZH/reports/text-quality/t1/summary.json",
+      "layout": "UoC2-ZH/reports/text-quality/t1/layout/summary.json"
+    },
+    "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
   }
 }

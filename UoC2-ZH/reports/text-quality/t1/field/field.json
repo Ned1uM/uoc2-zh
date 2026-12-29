@@ -1,0 +1,487 @@
+{
+  "9542": [
+    [
+      -2,
+      -1,
+      0,
+      5
+    ],
+    [
+      -2,
+      -1
+    ],
+    [
+      -2,
+      -1
+    ],
+    [
+      -1
+    ]
+  ],
+  "9545": [
+    {
+      "exerts_zoc": false,
+      "ordinary": 2,
+      "retreated": 0,
+      "total": 2,
+      "weak": true
+    },
+    {
+      "exerts_zoc": false,
+      "ordinary": 2,
+      "retreated": 0,
+      "total": 3,
+      "weak": true
+    },
+    {
+      "exerts_zoc": true,
+      "ordinary": 3,
+      "retreated": 0,
+      "total": 3,
+      "weak": false
+    },
+    {
+      "exerts_zoc": false,
+      "ordinary": 3,
+      "retreated": 1,
+      "total": 3,
+      "weak": true
+    },
+    {
+      "exerts_zoc": false,
+      "ordinary": 4,
+      "retreated": 2,
+      "total": 4,
+      "weak": true
+    }
+  ],
+  "9592": {
+    "odds_probability_reduction": [
+      [
+        -3.0,
+        0.25,
+        0
+      ],
+      [
+        -2.0,
+        0.5,
+        0
+      ],
+      [
+        -1.0,
+        0.75,
+        0
+      ],
+      [
+        0.0,
+        1.0,
+        1
+      ],
+      [
+        1.0,
+        1.0,
+        1
+      ]
+    ],
+    "tutorial": [
+      {
+        "attack": 21,
+        "defense": 13,
+        "engineers": 0,
+        "index": 5,
+        "odds": 2.309578689065889,
+        "probability": 1.0,
+        "reduction": 1,
+        "roll": 0,
+        "shifts": {
+          "engineer": 2,
+          "entr": -1,
+          "exp": 1
+        },
+        "terrain": {
+          "CTY": -1
+        }
+      },
+      {
+        "attack": 21,
+        "defense": 13,
+        "engineers": 0,
+        "index": 5,
+        "odds": 2.309578689065889,
+        "probability": 1.0,
+        "reduction": 1,
+        "roll": 0.999999,
+        "shifts": {
+          "engineer": 2,
+          "entr": -1,
+          "exp": 1
+        },
+        "terrain": {
+          "CTY": -1
+        }
+      }
+    ]
+  },
+  "9596": [
+    {
+      "after_move": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "attack_order": [
+        0,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null
+      ],
+      "defense": [
+        8,
+        14
+      ],
+      "defense_order": [
+        null,
+        null,
+        0,
+        1,
+        null,
+        null,
+        null,
+        null
+      ],
+      "initially_active": true,
+      "reactivated": true,
+      "removed": false,
+      "supply": 3,
+      "tracked": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "after_move": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "attack_order": [
+        0,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null
+      ],
+      "defense": [
+        8,
+        8
+      ],
+      "defense_order": [
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "initially_active": true,
+      "reactivated": false,
+      "removed": false,
+      "supply": 2,
+      "tracked": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "after_move": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "attack_order": [
+        0,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null
+      ],
+      "defense": [
+        8,
+        8
+      ],
+      "defense_order": [
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "initially_active": true,
+      "reactivated": false,
+      "removed": false,
+      "supply": 1,
+      "tracked": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "after_move": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "attack_order": [
+        0,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null
+      ],
+      "defense": [
+        8,
+        8
+      ],
+      "defense_order": [
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "initially_active": true,
+      "reactivated": false,
+      "removed": false,
+      "supply": 0,
+      "tracked": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "after_move": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "attack_order": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "defense": [
+        8,
+        8
+      ],
+      "defense_order": [
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "initially_active": false,
+      "reactivated": false,
+      "removed": false,
+      "supply": 3,
+      "tracked": []
+    },
+    {
+      "after_move": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "attack_order": [
+        0,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null
+      ],
+      "defense": [
+        8,
+        8
+      ],
+      "defense_order": [
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "initially_active": true,
+      "reactivated": false,
+      "removed": true,
+      "supply": 3,
+      "tracked": [
+        [
+          3,
+          1
+        ]
+      ]
+    }
+  ],
+  "9630": [
+    {
+      "defense": false,
+      "engineers_active": true,
+      "engineers_lost": true,
+      "move": false,
+      "order": [
+        0,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null
+      ],
+      "remaining": 6
+    },
+    {
+      "defense": false,
+      "engineers_active": true,
+      "engineers_lost": true,
+      "move": true,
+      "order": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1
+      ],
+      "remaining": 6
+    },
+    {
+      "defense": true,
+      "engineers_active": true,
+      "engineers_lost": false,
+      "move": false,
+      "order": [
+        null,
+        null,
+        0,
+        1,
+        null,
+        null,
+        null,
+        null
+      ],
+      "remaining": 5
+    },
+    {
+      "defense": false,
+      "engineers_active": false,
+      "engineers_lost": false,
+      "move": false,
+      "order": [
+        null,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        0
+      ],
+      "remaining": 5
+    }
+  ],
+  "build": 25892462,
+  "experience_replay_sha256": "764a7927093bee00e434b054b5a517a600a8bb92bb56ace56a7cad4df0215d35",
+  "input_sha256": {
+    "config/tutorials/tutorial_8.yml": "0457e4cd4f0aff454890f5287b7941a5411eead8627beb120a95371a87c8ba4b",
+    "config/tutorials/tutorial_91.yml": "fbb945e32cf5d23d6ba9fee812bdce928e914ca5c88c84a9940977f2cc366fbc",
+    "data/entity_types/specialists/us_armx_42.yml": "56a7b9acadd44cca3410054e04845168e76ed1c2429db940b475ee1ec86c0a4d",
+    "data/entity_types/specialists/us_eng_42.yml": "50fecce024a9d7b001a4c78e9a2830e3992917079cfb15aa6e6bb96e75d4a90f",
+    "data/entity_types/specialists/us_recon_42.yml": "66751578e62367740d402f6a65925f855dc099c4a9250436d7d155ba0e4ba3cf",
+    "data/entity_types/specialists/us_towed_arty_42.yml": "971f3765ceac7126a50a9c776dff7a74ac8bc3c39ffb4da57273f68cf39f4819",
+    "data/maps/louisiana/game_data/rivers.npz": "e0253a6adad80d215735903c749af698fb3d86ac2430487c24f88e9ab83d15ba",
+    "data/maps/louisiana/game_data/terrain.npz": "5e0920e04767fad27c629ec301a0ea6e6ec3cd2380c2d0d3bad61b791f5f5999",
+    "data/scenarios/tutorial_8.usc/scenarios/tutorial_8/main.yml": "b8d7f92cd97f1d4e8870a13fb3c5d954821ad41be3cdc6718a0aba325d3b9427",
+    "data/scenarios/tutorial_8.usc/scenarios/tutorial_8/units.yml": "749748770fc6edf5664686c4c91d2c68f6772a66849ae4cbaaea250988d22b52",
+    "data/scenarios/tutorial_8.usc/units.yml": "04d95ed388c3f58770018a79c54cd93a94c0d1c8042697248a11be48ca5b956a",
+    "data/scenarios/tutorial_91.usc/scenarios/tutorial_91/main.yml": "90c6f11611848db3bdc0bc8691ad58b92c5c8ebf9ad7b48b19c56f63257ec92f",
+    "data/scenarios/tutorial_91.usc/scenarios/tutorial_91/units.yml": "b161718b276849e7195adf0a3a28ea88f344abc6c022b9c754d982b2337f4884",
+    "data/scenarios/tutorial_91.usc/units.yml": "04d95ed388c3f58770018a79c54cd93a94c0d1c8042697248a11be48ca5b956a"
+  },
+  "live_game": false,
+  "scope": "tutorial_8, tutorial_91"
+}

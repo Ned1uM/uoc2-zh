@@ -1,0 +1,375 @@
+﻿n,k,before,text,priority
+15,id_ach_FULL_MARKS_description,完美通关一次（达成全部主要目标和额外目标）。,在非教程关卡中获胜，并达成全部主要目标和额外目标。,P1
+16,id_ach_DRILL_INSTRUCTOR_description,将一个司令部升级至拥有 9 个指挥点。,在非教程关卡中，将一个司令部的指挥点上限升至 9。,P1
+17,id_ach_WIPEOUT_description,在一关中消灭全部敌方单位。,在非教程关卡中消灭全部敌方单位并获胜。,P1
+18,id_ach_OPERATION_OBSSESSIVE_description,占领地图上的所有六角格。,在非教程关卡中获胜，且可玩陆地上不再有敌方控制的格子。,P1
+19,id_ach_BOSS_FIGHT_description,消灭一个敌方精英单位。,在非教程关卡中进攻并消灭一个敌方精英单位。,P1
+20,id_ach_OFF_TO_A_GOOD_START_description,赢得一关。,在教程以外赢得一关。,P1
+528,id_card_NAVAL_BOMBARDMENT,舰炮支援,舰炮轰击,P2
+529,id_card_NAVAL_LANDING,两栖登陆,海上登陆,P2
+565,id_card_Yak_2,雅克-2轰炸机,雅克-2,P2
+4995,id_msg_combat_overrun,突破！,遭突破！,P2
+5001,id_msg_combat_no_retreat,不能撤退,坚守阵地,P1
+5134,id_use_system_mouse,使用系统鼠标,使用系统鼠标指针,P2
+5280,id_dont_show_tips_on_startup,不要在开始时显示小贴士,启动时不显示小贴士,P3
+8042,id_tooltip_hq_bar_store,部署付费兵力点,部署付费增援,P2
+8043,id_tooltip_hq_bar_elite_store,部署精锐兵力点,部署精锐增援,P2
+8051,id_tooltip_hq_bar_no_retreat,不能撤退,坚守阵地,P1
+8067,id_tooltip_hq_bar_motor_pool_plus,为所有单位启用车辆调度场,为本部单位启用车辆调度场,P1
+8093,id_tooltip_sheet_items_special_defense_no_retreat,不能撤退,坚守阵地,P1
+8234,id_tooltip_game_hq_upgrade_no_retreat_label,专精“不能撤退”,专精坚守阵地,P2
+8257,id_tooltip_campaign_hq_upgrade_truck_fixed_range,卡车支援（仅移动）,卡车支援（仅移动力）,P2
+8258,id_tooltip_campaign_hq_upgrade_truck_fixed_movement,卡车支援（仅范围）,卡车支援（仅指挥范围）,P2
+8277,id_super_tooltip_gamebar_supply,"补给从补给源输送到单位的途中若受阻，
+这一初始值可能降低。补给值不为100%的单位
+无法自动获得补给，须在回合开始时进行补给判定。
+天气、某些地形、失散官兵，
+以及补给枢纽未设在铁路线上，
+都可能导致补给受阻。
+","补给从补给源输送到单位的途中若受阻，
+这一初始值可能降低。回合开始时，
+按单位修正后的受阻概率判定补给。
+天气、某些地形、失散官兵，
+以及补给枢纽未设在铁路线上，
+都可能导致补给受阻。
+",P1
+8282,id_super_tooltip_gamebar_undo,"每次撤销一项行动，次数不限。凡是涉及战斗或
+揭示战争迷雾下隐藏信息的行动，都无法撤销。
+","每次撤销一项行动，可连续撤销记录中允许撤销的行动。
+战斗、揭示迷雾下的信息或触发部分目标及司令部状态变化的行动无法撤销。
+",P2
+8334,id_super_tooltip_current_losses_ignored,不能撤退：撤退判定不计此前损失。,坚守阵地：撤退判定不计此前损失。,P1
+8344,id_super_tooltip_sheet_items_exp_green,"单位攻击时每造成1点损失或压制获得20经验值，
+每次战斗未撤退再获得20经验值。
+","进攻或防守时，每造成 1 点损失或压制，获得 20 点经验值。
+本单位被判定应撤退时，另获 20 点经验值。
+",P1
+8345,id_super_tooltip_sheet_items_exp_green_details,"补给正常时每回合恢复1个兵力点（山地为0）。
+缺乏补给2回合时，回合开始有3个兵力点受压制。
+","回合开始时获得补给，可解除 1 个兵力点的压制。非山地部队在山地则解除全部压制。
+连续缺乏补给的第 2 回合开始时，最多有 3 个可战兵力点受压制。
+",P1
+8348,id_super_tooltip_sheet_items_exp_regular_details,"补给正常时，每回合可解除2个兵力点的压制。山地减为1个，山地部队不受此限。
+","补给正常时，每回合最多恢复 2 个受压制的兵力点（含配属兵力点）。非山地部队在山地时最多恢复 1 个。
+",P2
+8349,id_super_tooltip_sheet_items_exp_regular_post,"连续缺乏补给2回合时，回合开始时有2个兵力点受压制。
+","连续缺乏补给的第 2 回合开始时，最多压制 2 个兵力点（含配属兵力点）。
+",P1
+8351,id_super_tooltip_sheet_items_exp_veteran_details,"补给正常时，每回合可解除3个兵力点的压制。山地减为2个，山地部队不受此限。
+","补给正常时，每回合最多恢复 3 个受压制的兵力点（含配属兵力点）。非山地部队在山地时最多恢复 2 个。
+",P2
+8352,id_super_tooltip_sheet_items_exp_veteran_post,"连续缺乏补给2回合时，回合开始时有1个兵力点受压制。
+","连续缺乏补给的第 2 回合开始时，压制 1 个兵力点（含配属兵力点）。
+",P1
+8354,id_super_tooltip_sheet_items_exp_elite_details,"补给正常时，每回合可解除3个兵力点的压制。山地减为2个，山地部队不受此限。
+","补给正常时，每回合最多恢复 3 个受压制的兵力点（含配属兵力点）。非山地部队在山地时最多恢复 2 个。
+",P2
+8355,id_super_tooltip_sheet_items_exp_elite_post,"连续缺乏补给2回合时，回合开始时有1个兵力点受压制。
+","连续缺乏补给的第 2 回合开始时，压制 1 个兵力点（含配属兵力点）。
+",P1
+8361,id_super_tooltip_sheet_items_supply_1_details,"无行动点。回合开始时，部分兵力点受压制，数量视经验而定。
+","无行动点。回合开始按经验压制部分兵力点（含配属）。
+",P2
+8366,id_super_tooltip_sheet_items_supply_0_details,"从连续缺乏补给的第 4 回合起，每回合开始时损失 3 个兵力点。损失的人员转为失散官兵，本格容纳不下的则阵亡。
+","从连续缺乏补给的第 4 回合起，每回合开始最多损失 3 个兵力点，配属也计算在内。损失的普通兵力点转为失散官兵，本格容纳不下的则阵亡。
+",P1
+8370,id_super_tooltip_sheet_items_dfe_loss_details,"每损失 1 个兵力点，相应人员就会阵亡或失散。
+配属分队也是如此。
+","普通兵力点损失可能导致阵亡，也可能产生失散官兵。
+损失的配属分队不会转为失散官兵。
+",P1
+8379,id_super_tooltip_sheet_items_shift_armor_denied,"装甲单位跨越河流、峭壁或山脊发起攻击，或攻击城市、
+废墟、山地、森林、沙丘、泥沼或沼泽（冰冻沼泽除外）
+中的目标时，无法发挥预期的震慑效果。
+","装甲偏移显示为 0。双方装甲相抵或差距很小时都可能如此。
+河流、峭壁、山脊、城市、废墟、山地、森林、沙丘、泥沼、
+未冰冻的沼泽和完好的固定工事也可能限制装甲优势。
+",P1
+8389,id_super_tooltip_sheet_items_shift_river_denied,"工兵或两栖特种部队已在河上架桥。
+","工兵或两栖特种部队抵消了本次攻击的河流偏移。
+",P1
+8397,id_super_tooltip_sheet_items_shift_beach,"在海滩格防守时，防御偏移为-4。若攻击方有工兵
+或两栖特种部队，防御偏移则为-2。
+","抵御海上登陆时，海滩格提供 -4 防御偏移。
+若攻击方有工兵或两栖特种部队，则为 -2。
+",P1
+8440,id_super_tooltip_sheet_items_TUN_bullet_3_3,• 火力压制的效果减弱,• 守方有工事时，火力压制的效果减弱,P1
+8451,id_super_tooltip_sheet_items_BOC_bullet_3_2,• 火力压制的效果减弱,• 守方有工事时，火力压制的效果减弱,P1
+8463,id_super_tooltip_sheet_items_SWP_bullet_3_2,• 火力压制的效果减弱,• 守方有工事时，火力压制的效果减弱,P1
+8479,id_super_tooltip_sheet_items_FOR_bullet_3_3,• 火力压制的效果减弱,• 守方有工事时，火力压制的效果减弱,P1
+8518,id_super_tooltip_sheet_items_CTY_bullet_3_3,• 火力压制的效果减弱,• 守方有工事时，火力压制的效果减弱,P1
+8525,id_super_tooltip_sheet_items_terrain_FSWP,"降雪时，沼泽格视为冰冻沼泽，
+适用不同的战斗和移动规则。
+","冰雪天气下，沼泽格视为冰冻沼泽，
+适用不同的战斗和移动规则。
+",P2
+8542,id_super_tooltip_sheet_items_terrain_CDES_bullet_2_3,• 火力压制的效果大幅减弱,• 火力压制的效果减弱（守方无工事时减幅更大）,P1
+8550,id_super_tooltip_sheet_items_hexside_river,"大河河面宽阔。单位必须使用司令部的“渡河”或“强渡”行动，
+才能跨河移动或攻击。
+","大河是宽阔的水道。没有可通行的桥梁时，单位须使用司令部的
+“渡河”或“强渡”行动，才能跨河移动或攻击。
+",P1
+8551,id_super_tooltip_sheet_items_hexside_river_details_1,"回合开始时就紧邻小河的单位可以渡河。
+渡河后，行动点锁定，行动点图标变灰。
+","小河无可通行的桥时，单位须在回合开始时紧邻河岸才能渡河。
+渡河时，若行动点仍满，就会锁定并显示为灰色。
+",P2
+8554,id_super_tooltip_sheet_items_hexside_river_bullet_2_2,• 攻击方有工兵配属分队时，河流偏移为0,• 工兵或两栖特种部队可抵消河流偏移,P1
+8557,id_super_tooltip_sheet_items_hexside_river_bullet_3_1,• 无法佯攻,• 通常无法跨河佯攻，两栖特种部队可跨小河,P1
+8563,id_super_tooltip_sheet_items_hexside_wadi_bullet_1_2,• 攻击方有工兵配属分队时，河流偏移为0,• 工兵或两栖特种部队可抵消河流偏移,P1
+8571,id_super_tooltip_sheet_items_hexside_esc_ridge_details_1,"若有公路穿过峭壁，单位便可通行，
+甚至可以沿公路攻击。战斗效果如下：
+","有公路穿过峭壁时，单位可沿路通行，峭壁不另耗移动力。
+单位也可沿路攻击，战斗效果如下：
+",P2
+8589,id_super_tooltip_sheet_items_hexside_bridge_pontoon,"没有固定桥梁的地方都可以架设浮桥。
+浮桥会造成一定程度的补给受阻，
+其他方面与固定桥梁相同。
+","可在尚无桥梁的河流格边架设浮桥。
+浮桥会造成一定程度的补给受阻，
+通行规则与固定桥梁相同。
+",P1
+8608,id_super_tooltip_sheet_items_supply_legend_supply_hub,"补给枢纽可以建立在有补给的铁路格，
+或距离该铁路格不超过5点移动力的公路格。
+","有补给的铁路格及铁路、港口、卡车补给源所在格可设枢纽，
+也可沿公路或铁路从这些位置延伸最多 5 格设置。
+",P1
+8611,id_super_tooltip_sheet_items_supply_legend_supply_hub_details_3,"敌军占领补给枢纽后，枢纽即从地图上移除，
+所用卡车延迟 3 回合归还。枢纽周围 1 辆卡车
+所能覆盖的范围内，所有敌军单位均获得补给。
+","敌军占领枢纽后，枢纽移除。此后按原属阵营的回合计，
+先行动方在第 4 回合开始时收回卡车，后行动方在第 3 回合开始时收回。
+枢纽周围 1 辆卡车可覆盖范围内的敌军单位获得补给。
+",P1
+8615,id_super_tooltip_sheet_items_supply_legend_supply_hub_out_of_supply_details_3,"敌军占领补给枢纽后，枢纽即从地图上移除，
+所用卡车延迟 3 回合归还。枢纽周围 1 辆卡车
+所能覆盖的范围内，所有敌军单位均获得补给。
+","敌军占领枢纽后，枢纽移除。此后按原属阵营的回合计，
+先行动方在第 4 回合开始时收回卡车，后行动方在第 3 回合开始时收回。
+枢纽周围 1 辆卡车可覆盖范围内的敌军单位获得补给。
+",P1
+8625,id_super_tooltip_sheet_items_supply_legend_supplied_details_2,"下回合开始时，位于该格的任何单位都有这一概率遭遇补给受阻，
+从而无法获得该回合的补给。
+","下回合开始时，位于该格的单位按各自修正后的概率判定补给受阻，
+受阻时将无法从补给网络获得该回合的补给。
+",P1
+8628,id_super_tooltip_sheet_items_supply_legend_supplied_not_details_1,"下回合开始时，位于该格的任何单位
+都无法获得该回合的补给。
+","下回合开始时，位于该格的单位
+都无法从补给网络获得补给。
+",P1
+8629,id_super_tooltip_sheet_items_supply_legend_supplied_units,"不在补给网络范围内、
+下回合开始时无法获得补给的单位。
+","该单位不在补给网络范围内。
+下回合开始时，它无法从补给网络获得补给。
+",P1
+8630,id_super_tooltip_sheet_items_supply_legend_supplied_units_details_1,"根据红色感叹号是否出现及其标示，
+可以判断该单位目前是否缺乏补给，以及已持续多少回合。
+","红色感叹号显示单位是否已经缺乏补给，
+并区分已缺乏补给 1、2 或至少 3 回合。
+",P1
+8633,id_super_tooltip_sheet_items_supply_legend_supplied_units_bullet_2_2,• 第 2 回合：无行动点，1至3个兵力点受压制,• 第 2 回合：无行动点，按经验压制 1 至 3 个兵力点（含配属，限可战兵力）,P1
+8635,id_super_tooltip_sheet_items_supply_legend_supplied_units_details_3,"第 4 回合起，每回合再损失 3 个兵力点。
+详见手册第 3.4 节“补给对单位的影响”。
+","第 4 回合起，每回合最多再损失 3 个兵力点（含配属兵力点）。
+详见手册第 3.4 节“补给对单位的影响”。
+",P1
+8644,id_super_tooltip_sheet_items_supply_legend_hub_deployable_details_1,"这些位置是补给正常的铁路格，
+或距该铁路格不超过5点移动力的公路格。
+","包括有补给的铁路格及铁路、港口、卡车补给源所在格，
+以及从上述位置沿公路或铁路延伸最多 5 格的可部署格。
+",P1
+8655,id_super_tooltip_sheet_items_weather_legend_mud_details_3,"补给受阻：单位与最近补给枢纽之间每有一个泥泞格，
+该单位补给受阻概率增加6%。
+","补给受阻：单位与最近补给枢纽之间的补给路线每经过一个泥泞格，
+该单位补给受阻概率便增加 6 个百分点。
+",P1
+8664,id_super_tooltip_sheet_items_weather_legend_snow_details_3,"补给受阻：单位与最近补给枢纽之间每有一个雪地格，
+该单位补给受阻概率增加4%。
+","补给受阻：单位与最近补给枢纽之间的补给路线每经过一个雪地格，
+该单位补给受阻概率便增加 4 个百分点。
+",P1
+8682,id_super_tooltip_campaign_bar_end_conference,"只有在战役会议期间才能升级司令部和购买支援卡牌。
+确认一切准备就绪后，
+点击此处开始关卡。
+","司令部分支升级和支援卡牌只能在战役会议购买。
+确认一切准备就绪后，
+点击此处开始关卡。
+",P1
+8684,id_super_tooltip_campaign_bar_end_campaign,"你胜利了，战役所有关卡均已完成。
+如果不打算重玩最后一个关卡，
+点击这里查看完成后的战役地图。
+","胜利！这条战役路线已完成。
+如果不想重玩最后一关，
+点此查看通关后的战役地图。
+",P2
+8723,id_super_tooltip_card_text_arty_prep,"使用火力压制时，攻击方不消耗行动点（AP），
+其炮兵兵力点也不会受到压制。效果持续 1 回合。
+","使用火力压制时，攻击方不消耗行动点（AP），
+其炮兵配属分队也不会受到压制。效果持续 1 回合。
+",P1
+8734,id_super_tooltip_hq_sheet_prisoners,"司令部会统计战俘人数。达到目标人数后，
+战争迷雾中的情报标记就会显现。
+","司令部会累计战俘数。达到所需数量后，
+将揭示战争迷雾中的情报标记。
+",P2
+8744,id_super_tooltip_hq_sheet_hq_icon_0,"已连续 3 回合缺乏补给。所有指挥点受压制，
+预备兵力池中的人员已成为失散官兵。
+若下回合仍缺乏补给，司令部将被摧毁。
+","已连续 3 回合缺乏补给，所有指挥点受压制。
+预备兵力池清空，能安置的兵力转为失散官兵。
+若下回合仍缺乏补给，司令部将被摧毁。
+",P1
+8788,id_super_tooltip_hq_bar_recon_in_force_bullet_4, • 机动单位入格消耗须小于 2 点移动力, • 按机动类型计算，目标格消耗不得超过 2 点移动力,P1
+8789,id_super_tooltip_hq_bar_recon_in_force_bullet_5, • 滑雪配属分队：仅限冰雪天气，步兵入格消耗须小于 3 点移动力, • 滑雪配属分队：目标格须为冰雪，且按步兵类型计算的消耗不得超过 3 点移动力,P1
+8803,id_super_tooltip_hq_bar_set_piece_attack_bullet_3, • 步兵单位须有未受压制的炮兵配属分队, • 步兵单位须有可战炮兵配属分队。所属司令部允许时，可用可战工兵配属分队代替。,P1
+8806,id_super_tooltip_hq_bar_details_pindown,"无法跨河佯攻。
+","通常无法跨河佯攻，但有两栖特种部队时可跨小河佯攻。
+",P1
+8810,id_super_tooltip_hq_bar_details_2_pindown,"攻击方受到 1 点压制并消耗行动点，但保留自身的堑壕等级。
+","攻击方消耗行动点，保留堑壕等级。另有 1 个兵力点受到压制，也可能是配属兵力点。
+",P2
+8814,id_super_tooltip_hq_bar_details_2_no_retreat,"命令有效至敌方下一回合结束。
+若单位遇袭并撤退，命令提前失效。
+","命令有效至敌方下一回合结束。
+若单位撤退或变为虚弱，命令会提前失效。
+",P1
+8816,id_super_tooltip_hq_bar_suppressive_fire_bullet_2, • 单位既非虚弱也非新兵, • 非新兵，且须有行动点,P1
+8818,id_super_tooltip_hq_bar_details_2_suppressive_fire,"此行动消耗攻击单位的行动点，但保留其堑壕等级。
+","此行动通常消耗攻击单位的行动点，但保留其堑壕等级。炮火准备生效时不消耗行动点。
+",P1
+8833,id_super_tooltip_hq_bar_river_crossing_bullet_4, • 单位须保有全部移动力和行动点, • 单位须保有全部移动力,P1
+8842,id_super_tooltip_hq_bar_details_security_unit,"单位可部署在司令部指挥范围内的任意位置。部署时兵力点未受压制，
+但单位既无行动点也无移动力。关卡结束时，单位会自动整编。
+","单位可部署在司令部指挥范围内没有单位的格子。部署时兵力点可战，
+但无行动点和移动力。关卡结束时，单位会自动整编。
+",P2
+8844,id_super_tooltip_hq_bar_details_kampfgruppe,"单位可部署在司令部指挥范围内的任意位置。部署时兵力点未受压制，
+但单位既无行动点也无移动力。关卡结束时，单位会自动整编。
+","单位可部署在司令部指挥范围内没有单位的格子。部署时兵力点可战，
+但无行动点和移动力。关卡结束时，单位会自动整编。
+",P2
+8856,id_super_tooltip_theater_air_attack_bullet_3, • 目标位于山地、森林或城市时 -1, • 目标位于山地、森林、城市或泥沼时 -1,P1
+8863,id_super_tooltip_theater_saturation_strike_bullet_3, • 目标位于山地、森林或城市时 -1, • 目标位于山地、森林、城市或泥沼时 -1,P1
+8868,id_super_tooltip_theater_naval_bombardment_bullet_3, • 目标位于山地、森林或城市时 -1, • 目标位于山地、森林、城市或泥沼时 -1,P1
+8876,id_super_tooltip_theater_flying_artillery_bullet_3, • 目标位于山地、森林或城市时 -1, • 目标位于山地、森林、城市或泥沼时 -1,P1
+8902,id_super_tooltip_milestone_west_fall_of_rome,"在第4次卡西诺战役关卡中占领罗马。
+","赢得第4次卡西诺战役。
+",P1
+8914,id_super_tooltip_milestone_west_success_90,"在不占领阿纳姆的情况下完成“市场花园行动”关卡。
+","赢得“市场花园行动”关卡，但未达成“阿纳姆”目标。
+",P1
+8956,id_super_tooltip_milestone_blitzkrieg_rot_scheint_die_sonne,"在“水星行动”关卡中占领马莱迈。
+","在“水星行动”关卡中获胜。
+",P1
+8968,id_super_tooltip_milestone_barbarossa_less_rotten_than_expected,"在不占领诺金斯克的情况下完成莫斯科大门关卡
+","在莫斯科大门关卡中获胜，但未达成“诺金斯克”目标
+",P1
+8974,id_super_tooltip_milestone_barbarossa_the_guards_reborn,"在未守住叶尔尼亚的情况下完成叶尔尼亚关卡
+","在叶尔尼亚关卡中获胜，但未守住叶尔尼亚
+",P1
+9010,id_super_tooltip_milestone_stalingrad_weinacht_im_kesel,"未能达成“冬季风暴行动”的会合目标
+","赢得“冬季风暴行动”关卡，但未达成“会合”目标
+",P1
+9012,id_super_tooltip_milestone_stalingrad_friends_like_these,"保全匈牙利军
+","在顿河大劫关卡中获胜，并达成“保全匈牙利军”目标
+",P1
+9036,id_super_tooltip_milestone_desert_hellfire_pass,"在“战斧行动”关卡中不占领哈法雅山口
+","在“战斧行动”关卡中获胜，但未达成“哈法雅山口”目标
+",P1
+9082,id_super_tooltip_milestone_fox_full_monty,"在阿拉曼的灾难关卡中未达成限制装甲损失的“轴心国装甲”目标
+","在阿拉曼的灾难关卡中获胜，但未达成限制装甲损失的“轴心国装甲”目标
+",P1
+9088,id_super_tooltip_milestone_fox_beyond_the_pass,"在卡塞林隘口战役关卡中占领泰贝萨
+","在卡塞林隘口战役关卡中获胜
+",P1
+9153,id_super_tooltip_milestone_kursk_no_cats_in_our_neighborhood_details,"红军从第聂伯河柳季日和布克林弯曲部桥头堡突围时遇
+到一些困难，但随后迅速且相对顺利地解放基辅，
+德军引以为傲的黑豹防线也迅速崩溃。
+这标志着艰难但最终大获成功的 1943 年战役结束，
+也为红军开启了一个崭新篇章，成长为昔日无人料想的强大力量。
+","红军从第聂伯河的柳季日和布克林河湾两处桥头堡
+突围时遇到一些困难，但随后迅速且相对顺利地解放基辅，
+德军引以为傲的黑豹防线也迅速崩溃。
+这标志着艰难但最终大获成功的 1943 年战役结束，
+也为红军开启了一个崭新篇章，成长为昔日无人料想的强大力量。
+",P2
+9156,id_super_tooltip_milestone_zitadelle_unceremonious_and_desperate,"在未按时占领普罗霍罗夫卡的情况下完成“堡垒行动南线”关卡
+","赢得“堡垒行动南线”关卡，但未按时占领普罗霍罗夫卡
+",P1
+9167,id_super_tooltip_milestone_zitadelle_return_to_sender_details,"红军在柳捷日渡过第聂伯河，突破基辅以北德军阵地，
+形成一直延伸至科罗斯坚和日托米尔的突出部。
+第4装甲集团军司令劳斯随后
+将装甲增援投入多次缺乏明确目标的小规模进攻。
+随着当地德军预备队耗尽，重新夺取柳捷日或基辅等地仍遥不可及。
+","红军在柳季日渡过第聂伯河，突破基辅以北德军阵地，
+形成一直延伸至科罗斯坚和日托米尔的突出部。
+第4装甲集团军司令劳斯随后
+将装甲增援投入多次缺乏明确目标的小规模进攻。
+随着当地德军预备队耗尽，重新夺取柳季日或基辅等地仍遥不可及。
+",P2
+9190,id_super_tooltip_campaign_hq_upgrade_intel_level_1_label,"回合开始时，可看清战争迷雾内 2 格范围的情况。
+俘获 3 名战俘后可揭示情报标记。
+","回合开始时，可看清战争迷雾内 2 格范围的情况。
+战俘数累计达到 3 时，揭示情报标记。
+",P1
+9191,id_super_tooltip_campaign_hq_upgrade_intel_level_2_label,"回合开始时揭示 1 格范围内的情报标记。
+需要 2 名战俘才能扩展情报标记。
+","回合开始时揭示 1 格范围内的情报标记。
+战俘数累计达到 2 时，扩大情报标记的揭示范围。
+",P1
+9192,id_super_tooltip_campaign_hq_upgrade_intel_level_3_label,"回合开始时揭示敌方防御标记。
+每俘获一人，就会扩展情报标记。
+","回合开始时揭示敌方防御标记。
+战俘数每增加 1，便会扩大情报标记的揭示范围。
+",P1
+9209,id_super_tooltip_spec_flags_engineers_bullet_2, • 抵消堑壕偏移（+1）, • 减轻堑壕偏移（+1）,P2
+9210,id_super_tooltip_spec_flags_engineers_bullet_3, • 抵消河流／海滩偏移（+2）, • 减轻河流／海滩偏移（+2）,P1
+9213,id_super_tooltip_spec_flags_recon_bullet_2, • 单位移动时，取得沿途相邻格的控制权, • 单位移动时，可取得沿途符合占领条件的相邻格控制权,P2
+9221,id_super_tooltip_spec_flags_lci_special_bullet_2, • 抵消河流／海滩偏移（+2）, • 减轻河流／海滩偏移（+2）,P1
+9224,id_super_tooltip_spec_flags_lci_engineers_bullet_2, • 抵消堑壕偏移（+1）, • 减轻堑壕偏移（+1）,P2
+9225,id_super_tooltip_spec_flags_lci_engineers_bullet_3, • 抵消河流／海滩偏移（+2）, • 减轻河流／海滩偏移（+2）,P1
+9305,id_super_tooltip_edit_bb_pp_timeout,可在目标 UV 坐标使用海军防御火力的回合数。,海军防御火力在目标 UV 坐标生效的回合数。,P2
+9308,id_super_tooltip_edit_lci_pp_timeout,时限结束后，步兵登陆艇单位进入在途状态，可部署到目标 UV 坐标。,时限结束后，登陆部队转为在途单位，可部署到目标 UV 坐标。,P2
+9338,id_super_tooltip_entity_edit_menu_supply,"补给增加 10%。
+","补给增加 10 个百分点，最高达到 100%。
+",P1
+9349,id_t_tutorial_5_turn_1_main_1d_1,注意，只要单位一移动，撤销按钮就会变绿。,注意，这一步移动完成后，撤销按钮会变绿。,P3
+9350,id_t_tutorial_5_turn_1_main_1d_2,同一单位可以移动多次，这些移动也都可以撤销。试试看吧！,同一单位可以移动多次。在这里试着移动几次，再逐步撤销吧！,P1
+9374,id_t_tutorial_5_turn_1_orders_1,熟悉这些控制，然后按“下一步”继续。,熟悉操作后，按“下一步”继续。,P3
+9379,id_t_tutorial_5_turn_1_orders_2,点击资料页中的各个目标可以在地图上显示相应的位置。,依次点击目标面板中的各个目标，查看它们在地图上的位置。,P2
+9448,id_t_tutorial_6_turn_3_main_1_1,缺乏补给达 2 回合时，单位会失去行动点，无法进攻。部分兵力点也会受压制，数量取决于单位的经验等级。,连续缺乏补给的第 2 回合，单位失去行动点，无法进攻。部分兵力点（含配属兵力点）会受压制，数量取决于经验等级。,P2
+9453,id_t_tutorial_6_turn_4_tips_1,注意每缺乏补给一回合，感叹号图标都会变得更醒目。,注意，缺乏补给的头 3 个回合，感叹号会逐渐变得更醒目。此后图标保持不变。,P1
+9454,id_t_tutorial_6_turn_5_main_1,单位连续缺乏补给时，从第4回合起每回合损失3个兵力点，直至全军覆没。损失的人员会成为失散官兵，本格容纳不下的则阵亡。,连续缺乏补给时，从第 4 回合起每回合最多损失 3 个兵力点，配属也计算在内，直至全军覆没。损失的普通兵力点转为失散官兵，本格容纳不下的则阵亡。,P1
+9481,id_t_tutorial_7_turn_1_main_12_1,你不可能直接越过河道攻击。我们需要架设一座浮桥渡河，只有这样才能发动攻击。,这里不能隔着大河直接进攻。我们得先架设浮桥，渡河后再攻击。,P1
+9510,id_t_tutorial_7_turn_2_main_6_1,如果你会在战斗中获得新单位，这些单位会列于此处。,如果本关有增援单位，它们都会列在这里。,P3
+9530,id_t_tutorial_8_turn_1_main_2_2,除非使用司令部行动，否则单位既不能隔着大河（粗线）进攻，也不能渡过大河。,没有桥梁时，除非使用司令部行动，否则单位既不能隔着大河（粗线）进攻，也不能渡过大河。,P1
+9542,id_t_tutorial_8_turn_1_main_11,配属侦察分队的单位穿过敌方领土时会占领相邻格。,启用侦察后，单位若有可战的侦察分队，穿过敌方领土时还能占领沿途符合条件的相邻格。,P1
+9545,id_t_tutorial_8_turn_1_main_12,虚弱单位（带减号图标）没有控制区。本回合撤退过，或可战兵力点不足 3 个的单位，都会被标记为虚弱。,虚弱单位没有控制区，图标上带有减号。本回合撤退过，或可战的普通兵力点不足 3 个，单位就会变为虚弱。配属分队不计入这 3 点。,P1
+9562,id_t_tutorial_8_turn_1_orders_11,将美军第1装甲师移动到箭头指示的网格上。,将美军第1装甲师移到箭头所指的格子。,P3
+9563,id_t_tutorial_8_turn_1_orders_12,让美军第2装甲师A战斗指挥部沿铁路前进，越过那支薄弱的部队，进入亚历山大。,让美军第2装甲师A战斗指挥部沿铁路前进，绕过那支虚弱单位，进入亚历山大。,P2
+9573,id_t_tutorial_8_turn_1_tips_14,按住Z键进入移动视图。这里还会看到“无敌方单位”标记。,按住 Z 键查看移动视图。这里也能看到“无敌方单位”标记。,P3
+9584,id_t_tutorial_91_turn_1_main_9,美军第6步兵师配有强大的火炮配属分队：105毫米M2A1。,美军第6步兵师配有一支强大的炮兵分队，装备105毫米M2A1榴弹炮。,P3
+9586,id_t_tutorial_91_turn_1_main_9_2,南面的另一支敌军已在城市里掘壕固守，火炮对它不起作用。,南面的另一支敌军已在城中掘壕。这次进攻无法获得火炮偏移。,P2
+9590,id_t_tutorial_91_turn_1_main_12_2,城市仍然难攻，装甲和火炮在那里都派不上用场。我们能用司令部行动扭转局势吗？,这座城市仍然难攻。进攻时既没有装甲偏移，也没有火炮偏移。能否用司令部行动扭转局势？,P2
+9592,id_t_tutorial_91_turn_1_main_14_1,砰！战斗结果难以预料，但有一点可以肯定，敌军的堑壕等级一定会降低。,砰！战斗结果难以预料，但这次进攻一定能降低敌军的堑壕等级。,P2
+9596,id_t_tutorial_91_turn_1_main_17,牵引式火炮配属分队随所属单位移动时会受压制，到了敌方回合便会恢复并参与防御。,牵引式火炮分队随所属单位移动时会受压制。若补给正常，敌方回合开始时便会解除这次移动造成的压制，分队可参与防御。,P1
+9630,id_t_tutorial_91_turn_1_tips_20,为什么不早点让美军第33步兵师进攻？因为一旦遭受损失，最先损失的就是宝贵的工兵配属分队。,为何不让美军第33步兵师先攻？因为该师进攻时一旦遭受损失，就会先损失这支宝贵的工兵分队。,P1
+9632,id_t_tutorial_92_turn_1_main_1,铁路以外的补给输送并非总有保障。图标中的红色部分表示补给受阻概率。,铁路沿线以外的补给输送并非总有保障。图标中的红色部分表示该格的基础补给受阻概率。,P1
+9633,id_t_tutorial_92_turn_1_main_1_1,每回合开始时，这类格子都有可能发生补给受阻，导致格内单位在该回合缺乏补给。,每回合开始时，这些格子的补给都可能受阻。如果输送失败，单位又没有备用补给点，本回合就会缺乏补给。,P1
+9645,id_t_tutorial_92_turn_2_main_1_1,在补给视图中确认新枢纽覆盖范围内的补给受阻概率为零（图标没有红色部分）。,请在补给视图中查看新枢纽附近的图标。没有红色部分，表示该格的基础受阻率为零。,P1
+9651,id_t_tutorial_92_turn_2_main_3c,恭喜！你获得了一张卡牌的奖励。将卡牌拖动到屏幕中央即可使用。,恭喜！你获得了一张卡牌。将它拖到屏幕中央即可使用。,P3
+9657,id_t_tutorial_92_turn_2_main_6_1,例如，当战区补给为 90% 时，补给在源头就有 10% 的概率受阻。,例如，战区补给为 90% 时，从补给源送出的补给就带有 10% 的基础受阻率。,P1
+9691,id_t_campaign_conference_turn_1_main_1_1,战役会议结束后，你会继续游玩几个关卡（战斗）。,会议结束后，你将接连指挥几场战斗。,P3
+9697,id_t_campaign_conference_turn_1_orders_3,使用左下方的按钮显示/隐藏卡牌组。,点击左下角的按钮可显示或隐藏卡牌组。,P3
+9702,id_t_campaign_conference_turn_1_main_5,只有在战役会议期间才能升级司令部和购买支援卡牌。,司令部分支升级和支援卡牌只能在战役会议购买。,P1
+9751,id_deploy_now,立刻部署,可立即部署,P2
+9835,id_naval_unit_was_kia,海军单位已被歼灭,登陆部队已被歼灭,P1
+9836,id_para_unit_was_kia_card,空降单位已被摧毁（卡牌丢失）,空降单位已被歼灭（卡牌丢失）,P2
+9837,id_naval_unit_was_kia_card,海军单位已被摧毁（卡牌丢失）,登陆部队已被歼灭（卡牌丢失）,P1
+9927,id_sheet_result_prisoners,战俘数,俘获失散官兵得分,P1
+9928,id_sheet_result_casualties,伤亡数,兵力损失扣分,P1
+9947,id_terrain_fort_intact,堡垒（被毁）,固定工事（被毁）,P2
+10048,id_combat_sheet_no_retreat,不能撤退,坚守阵地,P1
+10087,id_no_retreat_view,不能撤退,坚守阵地,P1
+10101,id_para_drop_view,空降单位,投放空降部队,P2

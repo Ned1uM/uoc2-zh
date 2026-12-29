@@ -1,0 +1,330 @@
+{
+  "10110": {
+    "config_files_checked": 388,
+    "config_references": [],
+    "direct_literals_found": [],
+    "pyc_files_checked": 367,
+    "samples": [
+      {
+        "card": "long_range_recon_axis",
+        "prestige_delta": 5,
+        "recoup": 5,
+        "slot_removed": true,
+        "used": false
+      },
+      {
+        "card": "long_range_recon_axis",
+        "prestige_delta": 0,
+        "recoup": 5,
+        "slot_removed": true,
+        "used": true
+      },
+      {
+        "card": "naval_bombardment_axis",
+        "prestige_delta": 20,
+        "recoup": 20,
+        "slot_removed": true,
+        "used": false
+      },
+      {
+        "card": "naval_bombardment_axis",
+        "prestige_delta": 0,
+        "recoup": 20,
+        "slot_removed": true,
+        "used": true
+      },
+      {
+        "card": "air_fleet_axis",
+        "prestige_delta": 30,
+        "recoup": 30,
+        "slot_removed": true,
+        "used": false
+      },
+      {
+        "card": "air_fleet_axis",
+        "prestige_delta": 0,
+        "recoup": 30,
+        "slot_removed": true,
+        "used": true
+      }
+    ]
+  },
+  "10359": {
+    "assets_requested": [
+      "tips_chi/tip_02_text",
+      "tips/tip_02"
+    ],
+    "localized_labels": [
+      [
+        "id_select",
+        [
+          139,
+          144
+        ],
+        1
+      ],
+      [
+        "id_deselect",
+        [
+          139,
+          523
+        ],
+        1
+      ],
+      [
+        "id_move",
+        [
+          555,
+          424
+        ],
+        1
+      ],
+      [
+        "id_extended_move",
+        [
+          826,
+          179
+        ],
+        1
+      ]
+    ],
+    "stored": [
+      "tips_chi/tip_02_text"
+    ]
+  },
+  "9913": {
+    "allowed": [
+      "aa",
+      "at",
+      "engineers",
+      "no_retreat",
+      "recon",
+      "towed",
+      "arty",
+      "special",
+      "lci",
+      "ski"
+    ],
+    "crossing_flags": [
+      "aa",
+      "at",
+      "arty"
+    ],
+    "definitions": 375,
+    "flags": {
+      "arty": 102,
+      "at": 106,
+      "engineers": 35,
+      "lci": 20,
+      "recon": 38,
+      "ski": 2,
+      "special": 32,
+      "towed": 104
+    },
+    "flak_41_examples": {
+      "ger_towed_at_42": [
+        "towed",
+        "at"
+      ],
+      "ger_towed_at_dlc4_opt": [
+        "towed",
+        "at"
+      ]
+    }
+  },
+  "9968": [
+    {
+      "base_cost": 1,
+      "destination": "empty",
+      "route_result": [
+        1,
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": 1,
+      "destination": "enemy_hq",
+      "route_result": [
+        3,
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": 1,
+      "destination": "visible_stragglers",
+      "route_result": [
+        3,
+        false,
+        0,
+        3
+      ]
+    },
+    {
+      "base_cost": 1,
+      "destination": "hidden_stragglers",
+      "route_result": [
+        1,
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": 2,
+      "destination": "empty",
+      "route_result": [
+        2,
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": 2,
+      "destination": "enemy_hq",
+      "route_result": [
+        3,
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": 2,
+      "destination": "visible_stragglers",
+      "route_result": [
+        3,
+        false,
+        0,
+        3
+      ]
+    },
+    {
+      "base_cost": 2,
+      "destination": "hidden_stragglers",
+      "route_result": [
+        2,
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": 4,
+      "destination": "empty",
+      "route_result": [
+        4,
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": 4,
+      "destination": "enemy_hq",
+      "route_result": [
+        3,
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": 4,
+      "destination": "visible_stragglers",
+      "route_result": [
+        3,
+        false,
+        0,
+        3
+      ]
+    },
+    {
+      "base_cost": 4,
+      "destination": "hidden_stragglers",
+      "route_result": [
+        4,
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": "A",
+      "destination": "empty",
+      "route_result": [
+        "A",
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": "A",
+      "destination": "enemy_hq",
+      "route_result": [
+        "A",
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": "A",
+      "destination": "visible_stragglers",
+      "route_result": [
+        "A",
+        false,
+        0,
+        3
+      ]
+    },
+    {
+      "base_cost": "A",
+      "destination": "hidden_stragglers",
+      "route_result": [
+        "A",
+        false,
+        0,
+        0
+      ]
+    },
+    {
+      "base_cost": null,
+      "destination": "empty",
+      "route_result": null
+    },
+    {
+      "base_cost": null,
+      "destination": "enemy_hq",
+      "route_result": null
+    },
+    {
+      "base_cost": null,
+      "destination": "visible_stragglers",
+      "route_result": null
+    },
+    {
+      "base_cost": null,
+      "destination": "hidden_stragglers",
+      "route_result": null
+    }
+  ],
+  "build": 25892462,
+  "pyc_sha256": {
+    "common/deck_ctrl": "34d0dd37f907aad09ece982077ef6cf28fa336c02413ff22488bae575870089b",
+    "common/sheets/unit_sheet": "af87b3afad34a94f80ebafeb43761aaef3ee08ed6efaa00dc9a17ab907feadb6",
+    "common/tips": "86c065f4d7f015c8e548f74a2ac8f4b7adb164a34c2d66cb89bf26f4739e3c87",
+    "game_world/ctrl": "627bfd2875afd01e7ae9e1239d377fbf8fd9db24eed02541ecdc1ab37cb2fee9",
+    "main_screen/campaign_ctrl": "9ac7f7c256c3ac5861618c5b7fcdad0b5891af1341343dacfd45349a46f3c56d",
+    "state/campaign/campaign": "0c0c6fb770af899705b8378877f33c5520a979985d9df353d88562c6068ad560",
+    "state/entity_types/specialist_types": "670749aca80ddac52cd555cd2fca1cb76bc64b4baf7a2d98b02c0a4615af5f45",
+    "state/game/game": "5786c31e62d79e3f9096ecaf7bbbe1ef0826911204aa3e8f8e7f7fed7af40e21",
+    "state/game/router_units": "efdc3f3d57eea3cef218810bfbdecd1994c9143fd5aecee245c83a67b1b3149a"
+  },
+  "runtime_game_tested": false
+}

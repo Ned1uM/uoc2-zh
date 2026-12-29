@@ -1,0 +1,465 @@
+{"n":1,"decision":"保留","note":"战役名与 11–14、375、6842 一致，标题不代替通关条件。","evidence":["t1/events.json#achievements","lib/uoc2/main_screen/campaign_ctrl.pyc:974–1008"]}
+{"n":2,"decision":"保留","note":"五星对应成就名，12 的门槛是累计分数，不能按星数改写标题。","evidence":["t1/events.json#achievements","lib/uoc2/main_screen/campaign_ctrl.pyc:974–1008"]}
+{"n":3,"decision":"保留","note":"保留战役艺术这一军语，区别 13 计数的是获金星的关卡。","evidence":["t1/events.json#achievements","lib/uoc2/main_screen/campaign_ctrl.pyc:974–1008"]}
+{"n":4,"decision":"保留","note":"与 14 的每关金星对应，保留简短徽章名。","evidence":["t1/events.json#achievements","lib/uoc2/main_screen/campaign_ctrl.pyc:974–1008"]}
+{"n":5,"decision":"保留","note":"标题“满分”可误指积分，15 的实际条件是所有目标。先以解释文本明确目标全取。","evidence":["t1/events.json#achievements","lib/uoc2/game_world/ctrl.pyc:3091–3105"]}
+{"n":6,"decision":"保留","note":"题名是教官称号，未断言只能在教程中达成，16 另核升级事件。","evidence":["t1/events.json#achievements","lib/uoc2/game_world/ctrl.pyc:4562–4566"]}
+{"n":7,"decision":"保留","note":"全歼与 17 的敌方单位无幸存者相符，不是占领全图。","evidence":["t1/events.json#achievements","lib/uoc2/game_world/ctrl.pyc:3091–3105"]}
+{"n":8,"decision":"保留","note":"代号标题保留原作玩笑，按游戏的 OBSSESSIVE 拼写检索，不能改键。","evidence":["t1/events.json#achievements","lib/uoc2/game_world/ctrl.pyc:3091–3105"]}
+{"n":9,"decision":"保留","note":"19 以精英单位为触发对象，标题保留“首领战”的比喻。","evidence":["t1/events.json#achievements","lib/uoc2/state/game/actions/combat.pyc:395–396"]}
+{"n":10,"decision":"保留","note":"题名与 20 的关卡获胜对应，没有额外的分数限制。","evidence":["t1/events.json#achievements","lib/uoc2/game_world/ctrl.pyc:3091–3105"]}
+{"n":11,"decision":"保留","note":"west 且未失败的段结束入口另查 can_get_victory_achivement，不能把任何一关胜利当完成战役。","evidence":["t1/events.json#achievements","lib/uoc2/main_screen/campaign_ctrl.pyc:974–1008"]}
+{"n":12,"decision":"保留","note":"以 west 末段为前提，6999 未触发，7000 和 7001 触发，保留“至少”。","evidence":["t1/events.json#achievements","lib/uoc2/main_screen/campaign_ctrl.pyc:974–1008"]}
+{"n":13,"decision":"保留","note":"用四、五、六个金星关验证下界。实测的是计数返回值送入原判断，未读取个人进度。","evidence":["t1/events.json#achievements","lib/uoc2/main_screen/campaign_ctrl.pyc:974–1008"]}
+{"n":14,"decision":"保留","note":"逐关金星的布尔条件独立于 5 关计数；即使达到 5 也不能推定全金星。","evidence":["t1/events.json#achievements","lib/uoc2/main_screen/campaign_ctrl.pyc:974–1008"]}
+{"n":15,"decision":"建议修改","note":"胜利页仅在非教程分支发成就，目标逐项允许 captured 或 end_game_captured，失一项即不发。","evidence":["t1/events.json#achievements","lib/uoc2/game_world/ctrl.pyc:3091–3105","lib/uoc2/state/proxy/game_proxy.pyc:1005–1014"],"priority":"P2","text":"在非教程关卡中获胜，并达成全部主要目标和额外目标。"}
+{"n":16,"decision":"建议修改","note":"升级对话框在非教程、cp_upgrade 后核对 max_cp 等于 9，当前可用余额与上限不同。","evidence":["t1/events.json#achievements","lib/uoc2/game_world/ctrl.pyc:4562–4566","lib/uoc2/state/proxy/game_proxy.pyc:1005–1014"],"priority":"P2","text":"在非教程关卡中，将一个司令部的指挥点上限升至 9。"}
+{"n":17,"decision":"建议修改","note":"单位表按阵营和 kia 查幸存者，胜利分支且不在教程时才登记。只杀光敌军仍缺获胜条件。","evidence":["t1/events.json#achievements","lib/uoc2/game_world/ctrl.pyc:3091–3105","lib/uoc2/state/proxy/game_proxy.pyc:1005–1014"],"priority":"P2","text":"在非教程关卡中消灭全部敌方单位并获胜。"}
+{"n":18,"decision":"建议修改","note":"胜利页判断可玩范围内排除海面后的掩码。掩码外的敌占格不阻止成就，原句易让玩家误查海面和边界。","evidence":["t1/events.json#achievements","lib/uoc2/game_world/ctrl.pyc:3091–3105","lib/uoc2/state/proxy/game_proxy.pyc:1005–1014"],"priority":"P1","text":"在非教程关卡中获胜，且可玩陆地上不再有敌方控制的格子。"}
+{"n":19,"decision":"建议修改","note":"普通战斗的事件来源要求 phase=0、原守方经验档 3 且阵亡，教程会跳过成就登记。触发场景按此限定，不推论第三方脚本。","evidence":["t1/events.json#achievements","lib/uoc2/state/game/actions/combat.pyc:395–396"],"priority":"P2","text":"在非教程关卡中进攻并消灭一个敌方精英单位。"}
+{"n":20,"decision":"建议修改","note":"普通胜利会请求成就，教程胜利不会。现译容易让玩家在训练关期待解锁。","evidence":["t1/events.json#achievements","lib/uoc2/game_world/ctrl.pyc:3091–3105"],"priority":"P2","text":"在教程以外赢得一关。"}
+{"n":502,"decision":"保留","note":"与 540“啸鹰”同一张师级空降牌，101 为番号。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":503,"decision":"保留","note":"与 534“红魔鬼”同牌，区别于 505 的旅级单位。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":504,"decision":"保留","note":"tactical_para_polish 给出旅级，保留波兰国别，与 505 的同类牌区分。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":505,"decision":"保留","note":"英国战术空降的 1st Para Bde. 不与 503 的第1空降师混用。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":506,"decision":"保留","note":"PRCT 保留团战斗队建制，517 不改写为师番号。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":507,"decision":"保留","note":"德军战术空降牌用了兵种称呼，未补原文没有的番号。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":508,"decision":"保留","note":"与 515“全美”同牌，82 为师番号。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":509,"decision":"保留","note":"盟军商店牌并列两段司令部名称，保留分隔号。E1 仅有卡面上界提醒，不能证明裁切。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":510,"decision":"保留","note":"轴心商店牌 OKW 区分于 511 的战区司令部。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":511,"decision":"保留","note":"store_fox 覆盖商店标题，未改成 510 的最高统帅部。核对换肤字段，未验证出现时机。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":512,"decision":"保留","note":"三方远程侦察牌的副题与教程 9551、9565 同名。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":513,"decision":"保留","note":"空中补给牌的行动与 9672、9680 同名，区别于 9652 的机场补给源。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":514,"decision":"保留","note":"饱和打击牌的飞机名称和制造商组合，实际功能由副题标明。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":515,"decision":"保留","note":"与第82空降师同牌，作为绰号阅读，不能当成通用美国阵营标记。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":516,"decision":"保留","note":"空袭牌副题为机种分类，未扩大到舰炮或空中补给。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":517,"decision":"保留","note":"盟军空袭牌机型 B-26 保留连字符。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":518,"decision":"保留","note":"轴心空袭牌的 He 111 保留字母大小写及型号空格。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":519,"decision":"保留","note":"air_attack_fox 另有 SM.82 绰号，保持机型与“袋鼠”同列。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":520,"decision":"保留","note":"C-47 在空中补给牌出现，保留飞机编号。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":521,"decision":"保留","note":"Ju 52 是轴心补给牌标题，保留机型不加次数。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":522,"decision":"保留","note":"英国两栖登陆牌的旅级队名，对应 529 行动。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":523,"decision":"保留","note":"商店副题用“精锐补充兵”，不与 19 的精英经验等级混同。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":524,"decision":"保留","note":"卡车牌保留 GMC CCKW 型号，运输功能另由 542、548 说明。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":525,"decision":"保留","note":"两方情报牌的类别，局部效果由 547 限定。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":526,"decision":"保留","note":"盟军远程侦察机标题保留 PR 的侦察用途。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":527,"decision":"保留","note":"轴心侦察牌保持 Bf 109 E-5 的子型号。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":528,"decision":"保留","note":"舰炮支援对应海上战区资产，区别于 529 登陆。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":529,"decision":"保留","note":"两栖登陆用于海军突击牌，保留动作类别。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":530,"decision":"保留","note":"三方战术伞兵牌副题是空降动作，未与补给空投混写。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":531,"decision":"保留","note":"QE-class BB 为舰级，标题与 528 同牌。E1 的上界提示不等于发生裁切。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":532,"decision":"保留","note":"轴心舰炮牌采用单舰名，保留书名式引号与“号”。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":533,"decision":"保留","note":"naval_bombardment_axis_fox 为舰级换肤，不能照 532 加单舰“号”。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":534,"decision":"保留","note":"第1空降师的副题是绰号，不把两段合成另一支部队。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":535,"decision":"保留","note":"三方破坏牌共用动作，不能据共用标题推定回收规则相同。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":536,"decision":"保留","note":"盟军单次饱和打击对应 514，避免与普通轰炸机类别混淆。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":537,"decision":"保留","note":"盟军破坏牌执行机构保留全称，E1 提示上界风险，按文字暂留。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":538,"decision":"保留","note":"轴心破坏牌用勃兰登堡称号，未因名称与地名一致而增加地理方向。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":539,"decision":"保留","note":"商店牌说明对应商店用途。与 523 合看，未将卡牌费用写成每次部署费用。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":540,"decision":"保留","note":"第101空降师绰号，对应 502，不能用第82师绰号替换。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":541,"decision":"保留","note":"多种战区支援共用类别，不在共用说明中承诺相同使用次数。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":542,"decision":"保留","note":"运输是卡车牌类别，具体可用方向由 548、549 区分。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":543,"decision":"保留","note":"情报牌使用 ULTRA 名称及 547 所述效果，保留专名，不概括全部情报。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":544,"decision":"保留","note":"两栖团级战斗队保留美军、团级和 RCT 含义。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":545,"decision":"保留","note":"桥梁与枢纽为二选一，保留双斜线。破坏牌持久性因阵营有别。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":546,"decision":"保留","note":"十张单位牌共用该条件，持久牌标记已用，阵亡关联牌另从战役牌组移除。保留幸存条件。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":547,"decision":"保留","note":"核对双方间谍牌与 Espionage.apply 清除本方迷雾。限定己方回合，未延长为整关。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":548,"decision":"保留","note":"盟军与英国换肤运输牌保留补给运输和司令部车辆调度场二选一，司令部要通过可用性检查。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":549,"decision":"保留","note":"轴心及苏军卡面只写运输，未据共用行动类擅自补入另一种用途。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":550,"decision":"保留","note":"轴心卡车牌的欧宝闪电为车型，与 559 战役术语不同。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":551,"decision":"保留","note":"俯冲轰炸机牌副题为精准轰炸，不能与 536 饱和打击混用。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":552,"decision":"保留","note":"保持 Ju 87 型号，配套 551。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":553,"decision":"保留","note":"空中炮击是独立战区支援，区别于普通空袭和火力压制。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":554,"decision":"保留","note":"航空军罗马数字 VIII 对应第8，空中炮击牌保留该层级。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":555,"decision":"保留","note":"空中编队卡标题与 556 联读，未与第8航空军归并。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":556,"decision":"保留","note":"联络官为航空舰队牌副题，没有新造单位番号。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":557,"decision":"保留","note":"双项原生回放得到 air_attack 的一项长期额度和 flying_artillery 的一次使用额，译文区分“项”与“次”。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":558,"decision":"保留","note":"原生回放为一次空中炮击和三次远程空中侦察，斜线两侧次序正确。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":559,"decision":"保留","note":"轴心移动指挥牌标题“闪电战”，不能与车辆“闪电”混用。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":560,"decision":"保留","note":"与 561 配套，名称不决定用途，效果由补满指挥点说明。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":561,"decision":"保留","note":"PowerHQ.apply 把 cp 设置为 current_max_cp。多个上限复跑均为补满，未提升指挥点上限。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":562,"decision":"保留","note":"苏军运输卡用型号吉斯-5，车型与 542 的运输类别分栏。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":563,"decision":"保留","note":"伊尔-2 属空袭牌，标题给机型任务，516 是共用类别，未增加数值承诺。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":564,"decision":"保留","note":"里-2 出现在空中补给牌，保留运输机用途。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":565,"decision":"建议修改","note":"原文仅 Yak-2，本牌为 long_range_recon_soviet，副题是空中侦察。中文自行加“轰炸机”会使玩家误认空袭牌，按原文留型号。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"],"priority":"P2","text":"雅克-2"}
+{"n":566,"decision":"保留","note":"苏军情报机构与 525、547 联读保留功能。E1 上界疑点单列。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":567,"decision":"保留","note":"苏军破坏牌的侦察兵题名不改变行动类型为破坏。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":568,"decision":"保留","note":"苏军商店牌的最高统帅部与 510 国别明确区分。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":569,"decision":"保留","note":"核对 ArtyPrep.apply 设标记、Combat._apply_combat 跳过 AP 清零和 Game.start_turn_clear 复位。保留一回合与双斜线。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv","lib/uoc2/state/game/actions/card.pyc"]}
+{"n":570,"decision":"保留","note":"同牌标题和 571 合读“炮火准备”，不独立改成另一行动的“火力压制”。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":571,"decision":"保留","note":"同牌副题承接 570，准备为名词，不加动作指令。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":572,"decision":"保留","note":"air_attack_uk 的布伦海姆型号 Mk.IV 与 517 同槽换肤。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":573,"decision":"保留","note":"truck_uk 保留 QL，配合 548 的两种运输用途。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":574,"decision":"保留","note":"long_range_recon_uk 与 526 同样解释 PR 为侦察型。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":575,"decision":"保留","note":"saturation_strike_uk 使用部队称号，副题仍标饱和打击。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":576,"decision":"保留","note":"sabotage_uk 用 LRDG 组织名，不替换破坏行动。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":577,"decision":"保留","note":"store_uk 中东司令部独立于 511 的换肤。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":578,"decision":"保留","note":"power_hq_fox 只覆盖标题，隆美尔不会替换 561 的补满效果。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":579,"decision":"保留","note":"与 580 同牌，保留航空指挥官称谓，558 另列用途。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":580,"decision":"保留","note":"副题给出非洲范围；未擅加具体军团或番号。","evidence":["t1/events.json#cards.files","reports/layout-e1/bindings.csv"]}
+{"n":9342,"decision":"保留","note":"鼠标按住地面拖动，动作与 9387 键盘平移为两种方式。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9343,"decision":"保留","note":"旋转需 Ctrl 配合横向拖动；复位用 Ctrl+N，保留两个操作。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9344,"decision":"保留","note":"缩放是 Ctrl 加滚轮，区别 9352 的扩展移动滚轮。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9345,"decision":"保留","note":"教程 5 的 3 号单位为美军第33步兵师，编号与 9360 对应。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9346,"decision":"保留","note":"橙色线为当回合可移动范围，未误写为控制区。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9347,"decision":"保留","note":"图标在右侧单位资料页，悬停查看，区别 9357 目标面板。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9348,"decision":"保留","note":"在当前练习的线内选落点，未指示点击线外。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9349,"decision":"建议修改","note":"“只要”容易与 9392 的揭雾不可撤销冲突。限定当前这一步的绿色提示。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"],"priority":"P3","text":"注意，这一步移动完成后，撤销按钮会变绿。"}
+{"n":9350,"decision":"建议修改","note":"移动撤销还受揭雾、情报、目标及司令部状态限制。限定当前练习，避免把所有移动写成总能撤销。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"],"priority":"P1","text":"同一单位可以移动多次。在这里试着移动几次，再逐步撤销吧！"}
+{"n":9351,"decision":"保留","note":"说明扩展移动的额外范围。双重“移动”不影响理解，暂不因偏好改写。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9352,"decision":"保留","note":"滚轮或空格两种等价入口，区别 Ctrl 缩放。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9353,"decision":"保留","note":"攻击限制在使用扩展移动的同一回合，时间条件明确。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9354,"decision":"保留","note":"教程 5 的 6 号单位为美军第1装甲师，保留出动口吻。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9355,"decision":"保留","note":"同时讲推进战线与揭雾，灰区未误译为敌方控制区。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9356,"decision":"保留","note":"承接战线，先找本关目标，未增加攻击指令。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9357,"decision":"保护样本","note":"确认样本。官方任务表确有 1 主 2 额外，保留面板称呼。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9358,"decision":"保留","note":"靠近主要目标与尽可能扩展移动两条指令并存。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9359,"decision":"保留","note":"“等所有单位都移动过后”是本关命令。结束回合按钮与 8022 对应。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9360,"decision":"保留","note":"与 9345 的同一 33 US ID 一致，未误把 ID 解为编号。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9361,"decision":"保护样本","note":"确认样本。教程兵表 3 号 act_st=6，空心点与后文区分。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9362,"decision":"保留","note":"绿色 X 是等级，不是阵营颜色；与 8344 新兵提示同名。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9363,"decision":"保留","note":"普通兵下界为 100。原等级计算中 99 为 0，100 为 1。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9364,"decision":"保留","note":"只限定当前步兵及所示河段，不推为任何单位都不得涉水。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9365,"decision":"保留","note":"保持初始 3 MP 和空地每格 1 MP，两个数值未交换。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9366,"decision":"保留","note":"保留过渡鼓动语气，不强化为立刻攻击。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9367,"decision":"保留","note":"“应该接近”保留玩家此前走法造成的差异。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9368,"decision":"保留","note":"揭雾时碰敌导致停在目标前，对应 9397 无自动战斗。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9369,"decision":"保留","note":"这里讲单位常规攻击只对相邻单位，不引入支援射程。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9370,"decision":"保留","note":"先选己方、再点敌方；未写成拖拽操作。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9371,"decision":"保留","note":"多支单位攻击后占领该地点，目标和敌军对象可分。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9372,"decision":"保留","note":"本关结束条件与下句的回合上限合读，不能推广为胜利需所有额外目标。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9373,"decision":"保护样本","note":"确认样本。教程 5 base_num_turns=5，提前结束仍有限定。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9374,"decision":"建议修改","note":"“熟悉这些控制”是生硬直译。改“熟悉这些操作”，按键仍与 5022 相同。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"],"priority":"P3","text":"熟悉这些操作后，按“下一步”继续。"}
+{"n":9375,"decision":"保留","note":"点击选中，区别 9390 右键取消选择。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9376,"decision":"保留","note":"移动和撤销依次做，对应 9349 的本步演示。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9377,"decision":"保留","note":"先给出目标河岸，撤销既有走法是按需提示。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9378,"decision":"保留","note":"箭头指坦克的落点，未误写为攻击目标。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9379,"decision":"建议修改","note":"9357 已称“目标面板”。这里用“资料页”易让人误查 9347 的单位资料页。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"],"priority":"P2","text":"依次点击目标面板中的各个目标，查看它们在地图上的位置。"}
+{"n":9380,"decision":"保留","note":"先移动全部单位再结束回合，保留教程的执行顺序。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9381,"decision":"保留","note":"H 为切换键，在本步要求开启；9391 另述隐藏。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9382,"decision":"保留","note":"区分“移动”和“移动力”的两处图标。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9383,"decision":"保留","note":"正式关卡目标 6122 的“前进接敌”与操作文字逐字相同。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9384,"decision":"保留","note":"简明祈使句，承接选定目标的指令。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9385,"decision":"保留","note":"向其余目标移动，限定消灭行进路线上阻拦者。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9386,"decision":"保留","note":"本训练要求完成关卡，不附加新的胜利条件。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9387,"decision":"保留","note":"WASD 为平移备选，与 9342 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9388,"decision":"保留","note":"Q/E 为旋转入口，区别平移和缩放。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9389,"decision":"保留","note":"U/I 的功能是缩放，不替换 Ctrl 滚轮入口。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9390,"decision":"保留","note":"原文重复 to 不必译出；保留右键取消选择。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9391,"decision":"保留","note":"按格移动、H 显隐两项含义完整。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9392,"decision":"保留","note":"新可通行格的迷雾变化阻止撤销。与 9349、9350 的练习例外配合。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.undo"]}
+{"n":9393,"decision":"保留","note":"主要目标全部完成才能胜利，不要求全部额外目标。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9394,"decision":"保留","note":"纳基托什与 6150 及本关目标表一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9395,"decision":"保留","note":"悬停经验和兵力点两个图标，对应 9361–9363。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9396,"decision":"保留","note":"保留按住 T 而非点按，河流、桥梁和地形三类图标齐全。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9397,"decision":"保留","note":"碰敌停步不自动伏击，与 9368 的行动结果一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9398,"decision":"保留","note":"结束回合与 8022 同名，再次要求先移动所有单位。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9399,"decision":"保留","note":"保留格言与后半句自嘲语气，不改成教程规则。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9400,"decision":"保留","note":"本教程先介绍正常补给网络，后文 9433 补充占领枢纽的临时特例。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9401,"decision":"保留","note":"“可能”保留断补需持续多个回合才会全损。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9402,"decision":"保留","note":"开启补给视图说明本步目的，与 9403 退出操作成对。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9403,"decision":"保留","note":"补给图标替代单位，右键与第二次按 7999 都能退出。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9404,"decision":"保留","note":"箭头指本关铁路补给源，区别 9652 机场补给。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9405,"decision":"保留","note":"连续铁路与绿色油桶对应，断线条件保留。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9406,"decision":"保留","note":"本演示的相邻 1 格横条与其他红点分别解释，未概括为全部补给方式。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9407,"decision":"保留","note":"枢纽通过卡车延伸距离，区别于铁路源。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9408,"decision":"保留","note":"蓝色油桶标可新建位置，并不表示已建成。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9409,"decision":"保留","note":"图标显示已分配数量，1 辆为本次例子。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9410,"decision":"保留","note":"示例枢纽 1 辆卡车、5 格范围，不改成固定所有地形的半径。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9411,"decision":"保留","note":"从枢纽操作转到断补后果，范围仍是单位。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9412,"decision":"保留","note":"两方都要查看，空心圆点表示受压制。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9413,"decision":"保留","note":"受压制仍属编制，补给正常后可能恢复，与永久损失区分。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9414,"decision":"保留","note":"教程 6 兵表 4 号美军第5步兵师执行断补，保留跨回合观察。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9415,"decision":"保留","note":"断的是敌军与补给源的联系。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9416,"decision":"保留","note":"断线时点不是缺补状态立即出现的时点，保留下回合开始。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9417,"decision":"保留","note":"下一步按钮与 5022 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9418,"decision":"保留","note":"右上角入口与 7999 相符。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9419,"decision":"保留","note":"8009 完整悬浮标题为“补给网络：创建新枢纽”，步骤用动作段可辨。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9420,"decision":"保留","note":"点击箭头所指铁路格，未误指已有枢纽。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9421,"decision":"保留","note":"确认键和按钮保留二选一，引用 8010。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9422,"decision":"保留","note":"目标 5628 与教程 6 的切断点一致，必须扩展移动。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9423,"decision":"保留","note":"按住 V 提示为临时查看，区别 9403 的切换。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9424,"decision":"保留","note":"沿公路离铁路最远 5 格，不等同 9410 的枢纽供给范围。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9425,"decision":"保留","note":"滚轮和空格两种扩展移动方法与 9352 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9426,"decision":"保留","note":"上一回合断线、此回合显示红色感叹号，时序与 9416 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9427,"decision":"保留","note":"“也”对应我方第5步兵师同样缺补，保留敌军北侧位置。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9428,"decision":"保留","note":"本例第一次失供 supply=2，不进行回合恢复。首轮仍可移动，后文再讲惩罚。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9429,"decision":"保留","note":"敌方教程 6 单位 9 初始 sup_st=1，延续上回合情境。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9430,"decision":"保留","note":"红色感叹号表缺补，菱形表网络不可达，图标未混淆。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9431,"decision":"保留","note":"第27步兵师在此视图无断补标记，不能由此推出部队消失。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9432,"decision":"保留","note":"教程 6 单位 2 的 XP=100、sup_st=6。普通兵正常供给标准额度 2，局限于本例。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9433,"decision":"保留","note":"占领枢纽恢复这回合的补给，非永久联网。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9434,"decision":"保留","note":"保留“暂时”并与补给网络覆盖分开。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9435,"decision":"保留","note":"承接临时补给问题的过渡句。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9436,"decision":"保留","note":"扩大的是现有枢纽范围，未误解为新建枢纽。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9437,"decision":"保留","note":"滚轮增减与上下键相互替代。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9438,"decision":"保留","note":"第5步兵师靠近断补单位，动作目的为后续观察。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9439,"decision":"保留","note":"战损预测左我右敌，与 9577 一致，不把数字译成胜率。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9440,"decision":"保留","note":"新兵处境不利，建议等待，非系统禁攻。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9441,"decision":"保留","note":"按住 V，与 9423 同一操作。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9442,"decision":"保留","note":"Overrun 在此指占领补给枢纽，不沿用作战飘字“遭突破”。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9443,"decision":"保留","note":"与 8008 补给网络入口一致，随后选择已有枢纽。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9444,"decision":"保留","note":"本例 5 辆为上限，回车确认。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9445,"decision":"保留","note":"移近但不攻击，保留禁止条件。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9446,"decision":"保留","note":"不进攻直接结束回合，与 9445 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9447,"decision":"保留","note":"同时取决于经验和缺补时长。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9448,"decision":"建议修改","note":"第 2 次失供的压制可先落在活动配属分队，且受可用兵力限制。与 8345、8633 一起说明。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"],"priority":"P2","text":"连续缺乏补给的第 2 回合，单位失去行动点，无法进攻。部分兵力点（含配属兵力点）会受压制，数量取决于经验等级。"}
+{"n":9449,"decision":"保留","note":"指示观察效果，不发动战斗。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9450,"decision":"保留","note":"对象是本回合预测结果，不承诺战果。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9451,"decision":"保留","note":"第 3 次失供无行动点、全压制，尚未进入流失阶段。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9452,"decision":"保留","note":"supply=0 时移动所有权仅取终点；核准稿已区分沿途，保留不能渡河限定。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"]}
+{"n":9453,"decision":"建议修改","note":"第 3 次失供后 supply 归零。第 4 次仍为第 3 档，没有更强提示，须限定上限。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json","t1/interface/supply_probe.py"],"priority":"P1","text":"注意，缺乏补给的头 3 个回合，感叹号会逐渐变得更醒目。此后图标保持不变。"}
+{"n":9454,"decision":"建议修改","note":"第 4 次起才流失，低余量上限为现有兵力，配属亦可能损失。不能把配属损失也说成能收拢的失散官兵。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/tooltips/supply-evidence.json"],"priority":"P1","text":"连续缺乏补给时，从第 4 回合起每回合最多损失 3 个兵力点（含配属兵力点），直至全军覆没。损失的普通兵力点会转为失散官兵，本格容纳不下的则阵亡。"}
+{"n":9455,"decision":"保留","note":"对称提示维护己方与破坏敌方补给网，保留总结口吻。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9456,"decision":"保留","note":"收尾祝语，与后续训练结尾相同。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9457,"decision":"保留","note":"占领最后目标结束本次训练。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9458,"decision":"保留","note":"地图旗框标志的是司令部，单位隶属关系与 9459 相接。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9459,"decision":"保留","note":"选中时勾勒指挥范围，虚线不代表移动范围。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9460,"decision":"保留","note":"红色短线标当前选中司令部范围外的下属，保留选择条件。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9461,"decision":"保留","note":"白色感叹号也表示超范围，区别在取消选择后仍显示。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9462,"decision":"保留","note":"从范围转向司令部本身的提示，不增加操作。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9463,"decision":"保留","note":"教程 7 的指挥部配置有工兵、后勤、作战、情报及预备兵力池五分支。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9464,"decision":"保留","note":"架设浮桥是分支内行动，例子不暗示各分支均能架桥。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9465,"decision":"保留","note":"指挥点按回合开始获得，具体额度由本关示例承接。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9466,"decision":"保留","note":"教程 7 第 1 号第2集团军司令部 max_cp 为 8，解说的开局样例尚未花费。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9467,"decision":"保留","note":"该司令部 supply_emergency 的 cost 为 3，与 9494 两条操作路径同价。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9468,"decision":"保留","note":"美军第6步兵师初始 supply=1，所属第2集团军。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9469,"decision":"保留","note":"指令先移入范围，限定本步的应急补给，区别 9491 的战斗惩罚。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9470,"decision":"保留","note":"选中与可操作分开。入范围后栏才启用。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9471,"decision":"保留","note":"两种入口在后两条分别演示，只核该补给行动可由司令部或单位发起。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9472,"decision":"保留","note":"顺序为司令部、应急补给、目标单位，动作与 9486 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9473,"decision":"保留","note":"先撤回上一步再由单位发起，末句明确不要选司令部。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9474,"decision":"保留","note":"失散官兵为失去建制但仍在地图上的人员，术语准确。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9475,"decision":"保留","note":"朝收拢点移动的教学概述，保留司令部或枢纽两种去向，不写成当场入池。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9476,"decision":"保留","note":"限定本关第2集团军预备兵力池等级 2 的自动整编，保留每点 1 CP。与 9862 零消耗不冲突。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9477,"decision":"保留","note":"在移动经过时收俘失散官兵，与计分页 9927 的统计来源相符。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9478,"decision":"保留","note":"本例战俘带来情报标记，并未承诺每俘获一次都出标记。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9479,"decision":"保留","note":"关卡标记仅揭示此前未知的步兵单位，保留兵种。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9480,"decision":"保留","note":"第1前哨与 5368 同名，此处为大河。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9481,"decision":"建议修改","note":"下关 9531 教强渡，本句需限定此处和当前可用手段。教程 7 工兵分支只有架桥。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"],"priority":"P2","text":"这里不能隔着大河直接进攻。我们得先架设浮桥，渡河后再攻击。"}
+{"n":9482,"decision":"保留","note":"等待一个回合与结束回合操作相接，限定本关架桥。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9483,"decision":"保留","note":"与兵表 hqs 第 1 号名称一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9484,"decision":"保留","note":"引用 8222“显示司令部栏”逐字一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9485,"decision":"保留","note":"第6步兵师入范围是应急补给的前一步。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9486,"decision":"保留","note":"补给对象与 9468 一致，无新消耗数值。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9487,"decision":"保留","note":"攻击箭头下方目标但不能移动坦克，两条并列限制完整。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9488,"decision":"保留","note":"与 9477 俘获语境相同，不译成释放己方战俘。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9489,"decision":"保留","note":"架设桥梁按钮与本关 bridge_create 相符。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9490,"decision":"保留","note":"入口在右侧选择器，未把该操作与旗框混淆。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9491,"decision":"保留","note":"超范围不能使用部分司令部行动，不等同直接战斗惩罚。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9492,"decision":"保留","note":"把行动少限定为训练司令部，不推广到第2集团军其他剧本。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9493,"decision":"保留","note":"可用但暂时不要点击，保留否定和等待。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9494,"decision":"保留","note":"操作选择不同，供给行动仍扣 3 点，与配置吻合。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9495,"decision":"保留","note":"按住 T，红色在这里表示桥不可通行，不是缺补。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9496,"decision":"保留","note":"能渡河不意味着适宜发起攻击，对比清楚。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9497,"decision":"保留","note":"先削弱敌军，再主攻，与 9498 佯攻衔接。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9498,"decision":"保留","note":"第2集团军作战分支的 pindown 名称为佯攻，与 8052 对应。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9499,"decision":"保留","note":"先按佯攻再点敌军，按钮文字与 8052 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9500,"decision":"保留","note":"本次压制 1 个兵力点，提问是否可重复，未把结果写成保证。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9501,"decision":"保留","note":"坦克接常规攻击；本回合夺取仅在可行时。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9502,"decision":"保留","note":"第2前哨名称与 5371 一致，reduced strength 没有误写为受压制。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9503,"decision":"保留","note":"超出指挥范围阻止当前增援。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9504,"decision":"保留","note":"离岗是战术顾虑，译文保留“不想”。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9505,"decision":"保留","note":"换成移动司令部，守军留原地。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9506,"decision":"保留","note":"HQState.move 原生回放中移动后 cp=0，不影响永久上限。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9507,"decision":"保留","note":"教程 7 当前行动表中 deploy 费用为 0，明确本例零点仍可用。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9508,"decision":"保留","note":"预备兵力池 infantry 为 4，守军为第2前哨的单位。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9509,"decision":"保留","note":"在途单位入口与 8018 同名，右上角位置与 6824 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9510,"decision":"建议修改","note":"原句“如果你会在战斗中获得”生硬。保留条件并明确在此列出增援。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"],"priority":"P3","text":"如果本关有增援单位，它们都会列在这里。"}
+{"n":9511,"decision":"保留","note":"在途司令部与 8019 同名，区别上一步的单位列表。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9512,"decision":"保留","note":"同格与 Tab 切换衔接，未写成 Tab 可在任意两单位间切换。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9513,"decision":"保留","note":"选中单位为黑色，选中司令部为金色，颜色归属清楚。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9514,"decision":"保留","note":"教程结束承接 9515 的关卡收尾，提示结束不等于关卡自动结束。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9515,"decision":"保留","note":"条件为还有目标未取，先占领再结束。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9516,"decision":"保留","note":"选择第2集团军并悬停佯攻，未误写成直接执行。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9517,"decision":"保留","note":"过河后目标为敌军相邻格，未指示占领敌军所在格。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9518,"decision":"保留","note":"先按与 8202 对应的移动司令部，再过河。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9519,"decision":"保留","note":"“部署兵力点”与本关 0 消耗动作对应，美军步兵为池内兵种。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9520,"decision":"保留","note":"在途美军第1装甲师的橙色部署位置，未误写成移动范围。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9521,"decision":"保留","note":"后续装甲军司令部与 9520 同格，验证 9512 的操作。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9522,"decision":"保留","note":"悬停敌军上使用滚轮打开作战菜单，区别无目标时扩展移动。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9523,"decision":"保留","note":"本次部署点受压制。添“这次”可避免读成所有增援必定受压制，但本页上下文已限定。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9524,"decision":"保留","note":"Ctrl+1 的数字与修饰键保留，未写成修改系统缩放。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/hqs.yml"]}
+{"n":9525,"decision":"保护样本","note":"确认样本。初次定义 Specialist step 用配属兵力点。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9526,"decision":"保护样本","note":"确认样本。盟军上限 3，数字上限按配属兵力点计。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9527,"decision":"保留","note":"此处指本单位牵引火炮分队，移动受压制，后文 9596 有恢复限制。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9528,"decision":"保留","note":"方位关系北大河南小河与 9529–9532 对应。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9529,"decision":"保留","note":"区分隔河进攻与渡河移动，保留回合开始已在岸边、过河即停。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9530,"decision":"建议修改","note":"未架桥大河适用。明确“没有桥梁”以免和 9482 成桥后可过河矛盾。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"],"priority":"P2","text":"没有桥梁时，除非使用司令部行动，否则单位既不能隔着大河（粗线）进攻，也不能渡过大河。"}
+{"n":9531,"decision":"保留","note":"强渡针对对岸有敌军的进攻，与下一项无阻渡河区分。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9532,"decision":"保留","note":"无敌方阻挡时渡河，保持与强渡不同的按钮名称。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9533,"decision":"保留","note":"失散官兵集中才影响移动，不能理解为俘获数量。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9534,"decision":"保留","note":"保留至少 3 MP，未把下限写成固定费用。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9535,"decision":"保留","note":"移动视图按钮核对 7996。ZoC 通称控制区，保留缩写。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9536,"decision":"保留","note":"进入控制区用尽本次剩余移动力，下一条指出在敌方领土的范围。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9537,"decision":"保留","note":"保留只延伸到相邻的敌方领土，不能跨前线。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9538,"decision":"保留","note":"机动目的为避开沼泽敌军，未要求攻击。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9539,"decision":"保留","note":"本次占格清除了该格控制，非一次移除所有相邻控制区。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9540,"decision":"保留","note":"需要多个单位是可能情况，限定沿途。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9541,"decision":"保留","note":"用剩余单个装甲单位进入敌后，数量与前文一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9542,"decision":"建议修改","note":"需开启侦察且分队可战，附近格还受实体、控制区、格边等筛选。保留条件，不保证夺下所有相邻格。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/field/README.md#9542"],"priority":"P1","text":"启用侦察后，单位若有可战的侦察分队，穿过敌方领土时还能占领沿途符合条件的相邻格。"}
+{"n":9543,"decision":"保留","note":"提示观察额外格，与 9542 的有条件占领相接。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9544,"decision":"保留","note":"“机动制胜”目标与 6220 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9545,"decision":"建议修改","note":"原生判断只数 act_st，不含可战配属。2 个普通点加 1 支配属仍虚弱，3 点未退才有控制区。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/field/README.md#9545"],"priority":"P1","text":"虚弱单位（带减号图标）没有控制区。本回合撤退过，或可战的普通兵力点不足 3 个，单位就会被标记为虚弱。配属分队不计入这 3 点。"}
+{"n":9546,"decision":"保留","note":"沿铁路绕过箭头所指虚弱单位，与 9563 同一名词。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9547,"decision":"保留","note":"隔河控制区在本例不延伸，保留对岸不受影响的判断。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9548,"decision":"保留","note":"遭遇雾中敌军，与 9368 的停步语境相符。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9549,"decision":"保留","note":"不在亚历山大城内但控制区阻路，位置区分清楚。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9550,"decision":"保留","note":"扩展移动不能进入控制区，即使仍有 MP 也不能继续。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9551,"decision":"保留","note":"左上角空中侦察为战区支援，目标选格，不要求点击敌军。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9552,"decision":"保留","note":"目标格和临格侦察，“无敌方单位”标记仅说明本次结果。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9553,"decision":"保留","note":"前线外 6 格为本练习给出的空降上限，不外推其他设置。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9554,"decision":"保留","note":"先占齐目标再结束回合，非暗示单按结束即可通关。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9555,"decision":"保留","note":"地形视图与 7998 同名。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9556,"decision":"保留","note":"强渡使用第35步兵师，与 9531 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9557,"decision":"保留","note":"渡河使用第5步兵师，与 9532 一致，兵种与上一步不同。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9558,"decision":"保留","note":"第33步兵师入失散官兵格，与 9533 费用说明相接。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9559,"decision":"保留","note":"移动视图按钮和按住 Z 两种操作，与 7996 对应。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9560,"decision":"保留","note":"美军第27步兵师到第1控制区目标，引用 5369。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9561,"decision":"保留","note":"第2装甲师 B 战斗指挥部的目标是第2控制区 5372，勿与 9563 的 A 混用。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9562,"decision":"建议修改","note":"“网格”易理解为整层格网，箭头只指向一个格子，改用单格措辞。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"],"priority":"P3","text":"将美军第1装甲师移到箭头所指的格子。"}
+{"n":9563,"decision":"建议修改","note":"weak 已在 8091 与 9545 定名为“虚弱”。沿铁路绕行，不是穿过那支部队。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"],"priority":"P2","text":"让美军第2装甲师A战斗指挥部沿铁路前进，绕过那支虚弱单位，进入亚历山大。"}
+{"n":9564,"decision":"保留","note":"按下一步继续，改道不放弃亚历山大目标，目标名与 5404 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9565,"decision":"保留","note":"侦察先选战区支援再点亚历山大，目标名与 5404 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9566,"decision":"保留","note":"投放对象是第6步兵师，地点与 5404 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9567,"decision":"保留","note":"具体分队属性用“配属分队”，与 9525 计数用语不同。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9568,"decision":"保留","note":"按住 T 与 9495 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9569,"decision":"保留","note":"Esc 退出地图视图，未写成退出关卡。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9570,"decision":"保留","note":"渡河后仍可进攻但不能继续移动，保留两个后果。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9571,"decision":"保留","note":"强调控制区不越过前线，突出本作规则。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9572,"decision":"保留","note":"按住 Z 检查控制区移除，与 9559 同一快捷键。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9573,"decision":"建议修改","note":"与前一句统一按住 Z 的表达，保留移动视图也能看到标记。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"],"priority":"P3","text":"按住 Z 键查看移动视图。这里也能看到“无敌方单位”标记。"}
+{"n":9574,"decision":"保留","note":"敌方司令部所在格不能空降，限定敌方。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9575,"decision":"保留","note":"重新引入兵力点，人员和装备含义与 9361 确认样本一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9576,"decision":"保留","note":"空心点不能参与战斗，“应”保留条件，未把压制写成阵亡。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9577,"decision":"保留","note":"2:1 是预计损失，左我右敌，不等于 9581 的战斗比。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9578,"decision":"保留","note":"战斗预测在屏幕右侧的作战页，区别单位资料页。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9579,"decision":"保留","note":"顶行按两个参战单位列出战斗力，未误译成当前兵力数。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9580,"decision":"保留","note":"第一组以普通步兵对比，公式保留教学简化，不外推到配属、偏移和所有实际预测。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9581,"decision":"保留","note":"战斗力相等时初始战斗比 1:1，与 9577 预计损失区分。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9582,"decision":"保留","note":"防守方利用山丘掩护，负号和 1 级保留。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9583,"decision":"保留","note":"偏移 −1 的本例从 1:1 到约 0.7:1，保留“约”。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9584,"decision":"建议修改","note":"联查 3633、3634 的长短名，教程第一次引入的 M2A1 补出榴弹炮更具体。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"],"priority":"P3","text":"美军第6步兵师配有一支火力强大的炮兵分队，装备105毫米M2A1榴弹炮。"}
+{"n":9585,"decision":"保留","note":"火炮偏移为 +3，指本次增益，不写成损失增加三点。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9586,"decision":"建议修改","note":"下文只讨论本次进攻偏移。用“火炮对它不起作用”容易误读为无法用炮火压制城市。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"],"priority":"P2","text":"南面的另一支敌军已在城中掘壕固守。这次进攻无法获得火炮偏移。"}
+{"n":9587,"decision":"保留","note":"负偏移、预测不利、禁止攻击三项齐全。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9588,"decision":"保留","note":"老兵第35步兵师带火炮和装甲各一支，保留两类各一的数量。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9589,"decision":"保留","note":"保留“近乎”与开阔地形，未把预测当作必然全歼。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9590,"decision":"建议修改","note":"与 9586 配合，只指城市内这次攻击没有装甲与火炮偏移，明确范围以免理解为兵种禁用。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"],"priority":"P2","text":"这座城市仍然难攻。进攻时既没有装甲偏移，也没有火炮偏移。能否用司令部行动扭转局势？"}
+{"n":9591,"decision":"保留","note":"城市敌军的预备攻击，与 8053 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9592,"decision":"建议修改","note":"35 师和该城守军在本例两个极端抽值都降低 1 级堑壕，不能推广到其他预备攻击。限定本次。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/field/README.md#9592"],"priority":"P2","text":"砰！战斗结果难以预料，但这次进攻一定能降低敌军的堑壕等级。"}
+{"n":9593,"decision":"保留","note":"红框用来解释损失后撤退概率上升，并非自动撤退。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9594,"decision":"保留","note":"撤退偏移 +1，未把正偏移写成守军受益。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9595,"decision":"保留","note":"正负偏移的攻守方向相符，限定这段战斗预测语境。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9596,"decision":"建议修改","note":"原生移动与转回合对照，牵引炮需本次移动受压制、尚存在且供给状态为 3 才恢复；原句缺少条件。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/field/README.md#9596"],"priority":"P1","text":"牵引式火炮分队随所属单位移动时会受压制。若补给正常，分队会在敌方回合开始时解除这次移动造成的压制，参与防御。"}
+{"n":9597,"decision":"保留","note":"眼下不能用于进攻，与敌方回合可能恢复并不冲突。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9598,"decision":"保留","note":"工兵针对堑壕和跨河进攻，悬停看作战页，不改变选中单位。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9599,"decision":"保留","note":"暂缓攻击而非不能攻击，保留“先别”。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9600,"decision":"保留","note":"跨河无装甲偏移，图标列出阻断地形，区别装甲单位无法攻击。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9601,"decision":"保留","note":"当前火炮不是牵引式，移动后仍可用，与 9596 成对。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9602,"decision":"保留","note":"保留“也”和否定，承接前一步。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9603,"decision":"保留","note":"承接坦克所属的火炮分队，提问如何避免直接渡河攻击。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9604,"decision":"保留","note":"先查是否已完全压制，再决定是否追加空袭，未把支援写成必选。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9605,"decision":"保留","note":"最后用第33步兵师进攻，保留占领目标的动作。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9606,"decision":"保留","note":"目标为沿铁路线阻路的单位，不预设其兵种。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9607,"decision":"保留","note":"明确 2 级堑壕对应筑垒，未套用到固定防御工事参数。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9608,"decision":"保留","note":"工兵配属与预备攻击相配，未写成单有工兵即必定攻破。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9609,"decision":"保留","note":"另一个坦克接近利斯维尔，和 5982 同名，保留尽量靠近的程度。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9610,"decision":"保留","note":"选择第27步兵师，不在此步下达攻击命令。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9611,"decision":"保留","note":"南面敌军只悬停，不发起战斗，否定保留。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9612,"decision":"保留","note":"按住 X 固定作战页后再悬停，不能简化成点按。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9613,"decision":"保留","note":"目标位于东南，与 9611 的南面目标区分。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9614,"decision":"保留","note":"只要求悬停在箭头下方的单位。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9615,"decision":"保留","note":"附近多个敌人均可查看，未缩成仅某一个。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9616,"decision":"保留","note":"第35步兵师使用 8053 预备攻击，与本次城防示例对应。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9617,"decision":"保留","note":"选择刚受到攻击的敌军，操作主体准确。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9618,"decision":"保留","note":"第33步兵师移到桥旁，不等同于渡过桥。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9619,"decision":"保留","note":"B 战斗指挥部向南 1 格，随后悬停目标 5535，步骤顺序正确。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9620,"decision":"保留","note":"从作战分支发起火力压制，与 8050 同名。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9621,"decision":"保留","note":"第5步兵师对阻路敌军发动 8053 预备攻击。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9622,"decision":"保留","note":"先占铁路格消除控制区，给另一个单位开路。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9623,"decision":"保留","note":"先悬停再按住 X，与 9612 相同功能，不指示永久锁定。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9624,"decision":"保留","note":"3:0 为损失，圈中 2 为受压制数量，两项保留。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9625,"decision":"保留","note":"回答是否可行，接“下一步”，保留与提问的对应。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9626,"decision":"保留","note":"炮击有概率产生废墟，不译为必定破坏城市。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9627,"decision":"保留","note":"敌方尚未撤退才追加预备攻击，条件准确。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9628,"decision":"保留","note":"按住 X，与 9612 和 9623 同一操作。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9629,"decision":"保留","note":"L 仅暂时隐藏标签，保留目标 5535 的“抢渡大桥”。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9630,"decision":"建议修改","note":"本关 3 号单位可战工兵在进攻队列居首、防守第三，原文无条件“最先”容易误用到防守或受压制状态。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/field/README.md#9630"],"priority":"P1","text":"为什么刚才不让美军第33步兵师先攻？因为该师进攻时一旦遭受损失，就会先损失这支宝贵的工兵分队。"}
+{"n":9631,"decision":"保留","note":"尚未完成时可在下回合收尾，不表示下一回合自动完成。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9632,"decision":"建议修改","note":"图标红色部分是地点基础概率，单位实际受阻还可能有经验等修正，需与 8625 一起说明。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/cross/"],"priority":"P2","text":"铁路沿线以外的补给输送并非总有保障。图标中的红色部分表示该格的基础补给受阻概率。"}
+{"n":9633,"decision":"建议修改","note":"受阻不必然进入缺补。若还有备用补给点会优先消费；原句把两步合成一个必然后果。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/cross/"],"priority":"P1","text":"每回合开始时，这些格子的补给都可能受阻。如果输送失败，单位又没有备用补给点，本回合就会缺乏补给。"}
+{"n":9634,"decision":"保留","note":"卡车用于建枢纽和扩范围，两种用途齐全。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9635,"decision":"保留","note":"计数器为当回合可部署车辆，与随后 3 回合队列区分。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9636,"decision":"保留","note":"三处数字对应随后三个回合的可用增量，已避免只说回收车辆。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.trucks"]}
+{"n":9637,"decision":"保留","note":"滚轮调整枢纽车辆数量，与 9437 相符。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9638,"decision":"保留","note":"减至零完全移除，与撤出一辆但仍保留枢纽区分。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.trucks"]}
+{"n":9639,"decision":"保留","note":"正常连接且在行动阶段撤回的基础延迟为 1。另列部署阶段和断线例外，限定刚撤回的这批车。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.trucks"]}
+{"n":9640,"decision":"保留","note":"开启补给视图，不混同补给网络编辑。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9641,"decision":"保留","note":"进入补给网络、移除枢纽、回车确认。8008 同名。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9642,"decision":"保留","note":"按住 V 与 9423、9441 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9643,"decision":"保留","note":"上、下键替代滚轮，两种方法相斥仅限本次练习要求。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9644,"decision":"保留","note":"靠铁路可减轻受阻，未承诺所有经铁路的末端零受阻。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9645,"decision":"建议修改","note":"本关按单枢纽条件模型，卡车从 1 辆加至 2 辆后，部分远端格仍可能有 10% 受阻。只说明图例含义，不要求整片必为零。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/cross/"],"priority":"P2","text":"在补给视图中查看新枢纽附近的图标。没有红色部分，表示该格的基础受阻率为零。"}
+{"n":9646,"decision":"保留","note":"桥旁红色图标对应枢纽与主网络失联，区别单位缺补感叹号。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9647,"decision":"保留","note":"断线时不能输送，补给网络中查看状态。另有储备不改变枢纽本身断线。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9648,"decision":"保留","note":"普通行动回收 1 回合，断线回收 2 回合，因此“额外延迟1回合”正确。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.trucks"]}
+{"n":9649,"decision":"保留","note":"额外目标奖励种类不唯一，卡牌只是例子。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9650,"decision":"保留","note":"卡车卡给 1 辆车，可扩容或新建；此处讲补给用途。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9651,"decision":"建议修改","note":"本次卡牌拖到屏幕中央，避免生硬的“一张卡牌的奖励”。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"],"priority":"P3","text":"恭喜！你获得了一张卡牌。将它拖到屏幕中央即可使用。"}
+{"n":9652,"decision":"保留","note":"本例空中补给源对应飞机图标，区分 9672 空中补给战区支援。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9653,"decision":"保留","note":"机场来源不可通过枢纽延长，与公路来源相对照。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9654,"decision":"保留","note":"公路源为卡车图标，可用枢纽扩展。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9655,"decision":"保留","note":"“重新占领”是本关目标 6332，建的是枢纽。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9656,"decision":"保留","note":"箭头示例 100%，海上入侵只是可能降低的情形。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9657,"decision":"建议修改","note":"90% 对应 10% 基础受阻率，不能误读为站在来源格也要掷骰。与 9669 的豁免对应。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/cross/"],"priority":"P2","text":"例如，战区补给为 90% 时，从补给源送出的补给就带有 10% 的基础受阻率。"}
+{"n":9658,"decision":"保留","note":"沿途风险有天气与失散官兵，保留手册 3.4 引用。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9659,"decision":"保留","note":"桥旁格的控制条件保留，不改成必须修桥才有所有权。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9660,"decision":"保留","note":"“新枢纽”是本关位置名称 6157，与新建动作区分。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9661,"decision":"保留","note":"撤回断线枢纽的唯一卡车，呼应 9648 的延迟。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/lessons.json#examples.trucks"]}
+{"n":9662,"decision":"保留","note":"步兵攻占 6332 重新占领，未改为单纯查看。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9663,"decision":"保留","note":"目标 5390 为机场，只需定位。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9664,"decision":"保留","note":"目标 6680 为温菲尔德，地名与正式目标一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9665,"decision":"保留","note":"修复桥梁由第2集团军司令部执行，区别 9489 新架桥。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9666,"decision":"保留","note":"结束回合，未误写为结束关卡。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9667,"decision":"保留","note":"C 切换卡牌组显隐，与 9697 对应。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9668,"decision":"保留","note":"公路补给源把铁路近似视为公路，未变成可接入铁路网。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9669,"decision":"保留","note":"按 UnitState.calc_is_unit_supplied 核对源、接通铁路、有补给枢纽对干扰的豁免，不能套用到失联枢纽。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/cross/"]}
+{"n":9670,"decision":"保留","note":"本教学的“补给”目标 6523 被敌军占领，90% 限定当前事件。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9671,"decision":"保留","note":"提升 10 个百分点使 90% 回到 100%，避免写成相对提高一成得到 99%。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9672,"decision":"保留","note":"战区支援空中补给用于深入敌后的单位，区别固定机场。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9673,"decision":"保留","note":"“并非总是可用”保留限制，未写成必然缺失。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9674,"decision":"保留","note":"it 指图边补给源，与 9673 支援资产不同；前次复查已辨明，此次核对代词仍清楚。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9675,"decision":"保留","note":"两处铁路补给源为此关敌方设置，不推广到所有地图。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9676,"decision":"保留","note":"提醒查看实际关卡设置，避免由固定位置猜测。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9677,"decision":"保留","note":"核对敌方补给视图，与 9682 的按钮名称一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9678,"decision":"保留","note":"第5步兵师夺回 6523，可能需要两个回合，不是硬性期限。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9679,"decision":"保留","note":"“最后夺取”与本关目标 5574 一致，只需定位。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9680,"decision":"保留","note":"使用空中补给的对象为第35步兵师。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9681,"decision":"保留","note":"先占 5574 再开视图，两步动作顺序正确。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9682,"decision":"保留","note":"敌方补给视图与 8000 同名。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9683,"decision":"保留","note":"按住 B 看敌方，区别 V 看己方。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9684,"decision":"保留","note":"用步兵重新占领目标，承接该节奖励提示。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9685,"decision":"保留","note":"提高 10 个百分点的说法与 9671 一致，奖励作用于战区补给。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9686,"decision":"保留","note":"课程包含 5、6、7、8、91、92 六个剧本，未把教程战役计为第七课。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9687,"decision":"保留","note":"建议进入教程战役，没有设成强制任务。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9688,"decision":"保留","note":"课程收尾祝语，与 9456 一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9689,"decision":"保留","note":"定位 6523 的“补给”目标，与 9670、9678 关联。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9690,"decision":"保留","note":"战役会议用声望作决策，未写成关卡作战指挥点。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9691,"decision":"建议修改","note":"“继续游玩几个关卡（战斗）”较生硬，改为自然的会议后作战安排，不写死关数。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"],"priority":"P3","text":"会议结束后，你将接连指挥几场战斗。"}
+{"n":9692,"decision":"保留","note":"会议与关卡交替，保留结束条件。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9693,"decision":"保留","note":"persistent 的含义是跨关保留，不写成不可摧毁。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9694,"decision":"保留","note":"“T部队”照 4469 原名，不能误作快捷键 T。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9695,"decision":"保留","note":"购买的是作战分支第 2 级，未写成增加两个等级。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9696,"decision":"保留","note":"承接作战分支的能力对首个任务有用。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9697,"decision":"建议修改","note":"与 9667 的显示或隐藏统一，左下角按钮不引入新快捷键。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"],"priority":"P3","text":"点击左下角的按钮可显示或隐藏卡牌组。"}
+{"n":9698,"decision":"保留","note":"可在会议上购买、供以后关卡使用，不表示卡牌只能购买获得。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9699,"decision":"保留","note":"两张任选，分别拖至空槽。未指示拖往使用位置。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9700,"decision":"保留","note":"一次性撤销本次会议的花费，范围不含此前关卡。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9701,"decision":"保留","note":"按钮“重置战役会议（撤销）”与 8028 相同，返回本次会议起点。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9702,"decision":"建议修改","note":"会议购买的是分支等级。战斗经验也能触发司令部升级窗口，原译把一切升级都限定在会议内，与 8682 同步收窄。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md","t1/cross/","lib/uoc2/state/entities/hq.pyc:752–759","lib/uoc2/main_screen/campaign_ctrl.pyc:515–540,688–690"],"priority":"P1","text":"只有在战役会议期间，才能购买司令部分支升级和支援卡牌。"}
+{"n":9703,"decision":"保留","note":"“结束战役会议”按钮与 8033 保持一致。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9704,"decision":"保留","note":"战区地图展示地中海战区关卡，未误写成单关地图。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9705,"decision":"保留","note":"可选范围为当前标为可玩的关卡，其他仍待解锁。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9706,"decision":"保留","note":"按钮“开始关卡”与 403 同名。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}
+{"n":9707,"decision":"保留","note":"结束祝语对应开始关卡前的独立提示。","evidence":["t1/lessons.json#data","reports/recheck-152/exec.md"]}

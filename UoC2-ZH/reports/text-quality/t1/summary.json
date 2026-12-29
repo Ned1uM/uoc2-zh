@@ -1,0 +1,90 @@
+{
+  "applied": 0,
+  "baseline": "3aaed7a4ff7a713725b010119a7f6c635f4c6669",
+  "batches": {
+    "experience": {
+      "建议修改": 2
+    },
+    "interface": {
+      "保护样本": 4,
+      "保留": 896,
+      "建议修改": 14,
+      "待补证": 135,
+      "暂缓": 5
+    },
+    "lead": {
+      "保护样本": 5,
+      "保留": 422,
+      "建议修改": 38
+    },
+    "milestones": {
+      "保留": 152,
+      "建议修改": 13,
+      "待补证": 135
+    },
+    "tooltips": {
+      "保护样本": 12,
+      "保留": 715,
+      "建议修改": 81,
+      "待补证": 3,
+      "暂缓": 5,
+      "沿用": 268
+    }
+  },
+  "build": 25892462,
+  "entries": 2905,
+  "focus": {
+    "保留": 87,
+    "建议修改": 15,
+    "待补证": 1
+  },
+  "focus_pending": [
+    9862
+  ],
+  "followup": {
+    "T4 叙事连读": 135,
+    "位置或触发待核": 116,
+    "同名入口待核": 3,
+    "旧入口暂缓": 5,
+    "确认样本有反例": 2,
+    "移动耗费边界待核": 4,
+    "编辑器暂缓": 5,
+    "联动 8368，暂不交付": 1,
+    "联动 8641，暂不交付": 1,
+    "语义待核": 15
+  },
+  "fonts_modified": false,
+  "linked_hold": [
+    8370,
+    8744
+  ],
+  "live_game_tested": false,
+  "new_format_errors": 0,
+  "pilot_interface": 29,
+  "pilot_tooltips": 29,
+  "priorities": {
+    "P1": 98,
+    "P2": 40,
+    "P3": 10
+  },
+  "protected_examples": [
+    8368,
+    8641
+  ],
+  "repeated_groups": 15,
+  "repeated_rows": 45,
+  "retained_interface_sample": 63,
+  "totals": {
+    "保护样本": 21,
+    "保留": 2185,
+    "建议修改": 148,
+    "待补证": 273,
+    "暂缓": 10,
+    "沿用": 268
+  },
+  "tutorial_comparisons": {
+    "links": 25,
+    "widgets": 25
+  },
+  "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+}

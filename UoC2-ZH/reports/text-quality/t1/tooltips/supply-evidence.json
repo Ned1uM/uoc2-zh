@@ -1,0 +1,524 @@
+{
+  "build": "25892462",
+  "live_game_tested": false,
+  "native_sha256": {
+    "state/entities/unit.pyc": "b821468cfa15fe666a2179ac9d834d28b0f2e139ef7172b3cfdaf687bc8eb8fa",
+    "state/entities/hq.pyc": "f1953576281ac6003341450793c8c47e5bbbe144915572c2d4182bb9df5940ef",
+    "state/game/actions/move.pyc": "573218e96875e8c158746904dc2e5ea9bcd19305b5ac624e3a164a58e2f97648",
+    "state/constants.pyc": "e2349648ec7009018746a33ee96b74df17d1eaa5c1c3395b9c5f1337c4723fff",
+    "state/gamelike/gamelike.pyc": "2ae78af74197e82aa7affc05792e5be85bc0b52475dc0b0169d9719188ec34b7",
+    "state/game/actions/turn.pyc": "c4b20b55b99a199e71b0da4b7a10e8bd050cc4a3475f5449ed720f7a1bd491af",
+    "state/game/router_units.pyc": "efdc3f3d57eea3cef218810bfbdecd1994c9143fd5aecee245c83a67b1b3149a"
+  },
+  "unit_supply": {
+    "columns": [
+      "supply",
+      "active_steps",
+      "active_specialist",
+      "MP",
+      "AP_status",
+      "shed_calls"
+    ],
+    "rows": {
+      "green / steps only": [
+        [
+          2,
+          4,
+          0,
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1
+        ]
+      ],
+      "green / with specialist": [
+        [
+          2,
+          4,
+          1,
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1
+        ]
+      ],
+      "regular / steps only": [
+        [
+          2,
+          4,
+          0,
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1
+        ]
+      ],
+      "regular / with specialist": [
+        [
+          2,
+          4,
+          1,
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1
+        ]
+      ],
+      "veteran / steps only": [
+        [
+          2,
+          4,
+          0,
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1
+        ]
+      ],
+      "veteran / with specialist": [
+        [
+          2,
+          4,
+          1,
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1
+        ]
+      ],
+      "elite / steps only": [
+        [
+          2,
+          4,
+          0,
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1
+        ]
+      ],
+      "elite / with specialist": [
+        [
+          2,
+          4,
+          1,
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "shedding": {
+    "units=2 space=False": {
+      "loss": 2,
+      "new_stragglers": 0
+    },
+    "units=4 space=False": {
+      "loss": 3,
+      "new_stragglers": 0
+    },
+    "units=2 space=True": {
+      "loss": 2,
+      "new_stragglers": 1
+    },
+    "units=4 space=True": {
+      "loss": 3,
+      "new_stragglers": 1
+    }
+  },
+  "movement": {
+    "supply=0 recon=False": [
+      [
+        3,
+        1
+      ]
+    ],
+    "supply=0 recon=True": [
+      [
+        3,
+        1
+      ]
+    ],
+    "supply=1 recon=False": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "supply=1 recon=True": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "supply=3 recon=False": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "supply=3 recon=True": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  "hq": {
+    "columns": [
+      "supply",
+      "force_pool_shed_flag",
+      "reorg_calls"
+    ],
+    "rows": [
+      [
+        2,
+        0,
+        []
+      ],
+      [
+        1,
+        0,
+        []
+      ],
+      [
+        0,
+        -1,
+        []
+      ],
+      [
+        0,
+        -1,
+        [
+          true
+        ]
+      ]
+    ],
+    "turn": 7,
+    "turn_disbanded": 6
+  },
+  "recovery": {
+    "exp=0 movement=infantry terrain=plain": 1,
+    "exp=0 movement=infantry terrain=mountain": 4,
+    "exp=0 movement=mountain terrain=mountain": 1,
+    "exp=1 movement=infantry terrain=plain": 2,
+    "exp=1 movement=infantry terrain=mountain": 1,
+    "exp=1 movement=mountain terrain=mountain": 2,
+    "exp=2 movement=infantry terrain=plain": 3,
+    "exp=2 movement=infantry terrain=mountain": 2,
+    "exp=2 movement=mountain terrain=mountain": 3,
+    "exp=3 movement=infantry terrain=plain": 3,
+    "exp=3 movement=infantry terrain=mountain": 2,
+    "exp=3 movement=mountain terrain=mountain": 3
+  },
+  "backup_supply": {
+    "False": {
+      "supplied": false,
+      "spent": []
+    },
+    "True": {
+      "supplied": true,
+      "spent": [
+        1
+      ]
+    }
+  },
+  "recon_bounds": {
+    "recon=True, weather=dry": {
+      "cost_basis": [
+        "mobile"
+      ],
+      "accepted_costs": [
+        2
+      ]
+    },
+    "recon=False, weather=snow": {
+      "cost_basis": [
+        "infantry"
+      ],
+      "accepted_costs": [
+        2,
+        3
+      ]
+    },
+    "recon=False, weather=dry": {
+      "cost_basis": [],
+      "accepted_costs": []
+    }
+  },
+  "trucks_after_capture": {
+    "0": {
+      "initial_queue": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "owner_turn_starts": [
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          2
+        ]
+      ]
+    },
+    "1": {
+      "initial_queue": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "owner_turn_starts": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          2
+        ]
+      ]
+    }
+  },
+  "min_three_terrain": {
+    "1": {
+      "clear": 1,
+      "enemy_hq": 3,
+      "stragglers": 3
+    },
+    "4": {
+      "clear": 4,
+      "enemy_hq": 3,
+      "stragglers": 3
+    },
+    "A": {
+      "clear": "A",
+      "enemy_hq": "A",
+      "stragglers": "A"
+    },
+    "None": {
+      "clear": null,
+      "enemy_hq": null,
+      "stragglers": null
+    }
+  }
+}

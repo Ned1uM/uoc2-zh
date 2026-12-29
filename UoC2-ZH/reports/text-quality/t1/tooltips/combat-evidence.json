@@ -1,0 +1,171 @@
+{
+  "build": "25892462",
+  "live_game_tested": false,
+  "native_sha256": {
+    "state/entities/unit.pyc": "b821468cfa15fe666a2179ac9d834d28b0f2e139ef7172b3cfdaf687bc8eb8fa",
+    "state/entities/hq.pyc": "f1953576281ac6003341450793c8c47e5bbbe144915572c2d4182bb9df5940ef",
+    "state/game/combat.pyc": "732610916d66bf468b484783284e3683e8d135a804a0be5f179db6f0050eea84",
+    "state/entities/objective_models.pyc": "cae7be7a5c90d1b3744e5c81d16b2124652602854058206dc58d5842cc4220ff",
+    "state/campaign/campaign.pyc": "0c0c6fb770af899705b8378877f33c5520a979985d9df353d88562c6068ad560",
+    "state/entities/objective_rewards.pyc": "52bc3f860008d5f4f40bd9384b642a564ecdac1137511eb4e4b56a5d5403aabb",
+    "state/proxy/game_proxy.pyc": "ab385050ab961f0f690c3e329fc26599080e9355439bc2ecbd9a8253b479f6dd",
+    "state/game/actions/theater_asset_attacks.pyc": "faaef5fef1b5fedd4b8300fb297071c94c55f1e6a110ecc2e57fbd14326cdb84",
+    "state/entities_view/unit.pyc": "6df9ef8d0d0e74399e03647bb3464b010ac72d6cf8501a352b78c7fd4d6d7434"
+  },
+  "losses_kia_sup_stragglers": {
+    "step": [
+      1,
+      0,
+      1
+    ],
+    "specialist": [
+      1,
+      0,
+      0
+    ],
+    "mixed": [
+      2,
+      0,
+      1
+    ]
+  },
+  "naval_bombardment_inputs": {
+    "preview_type": "saturation_strike",
+    "action_type": "saturation_strike",
+    "attack_neighbours": false
+  },
+  "strike_shifts": {
+    "air_attack": {
+      "CLR/0": 0,
+      "CLR/1": -1,
+      "MTN/0": -1,
+      "FOR/0": -1,
+      "CTY/0": -1,
+      "TUN/0": -1,
+      "SWP/0": 0
+    },
+    "saturation_strike": {
+      "CLR/0": 0,
+      "CLR/1": 0,
+      "MTN/0": -1,
+      "FOR/0": -1,
+      "CTY/0": -1,
+      "TUN/0": -1,
+      "SWP/0": 0
+    },
+    "naval_bombardment": {
+      "CLR/0": 0,
+      "CLR/1": 0,
+      "MTN/0": -1,
+      "FOR/0": -1,
+      "CTY/0": -1,
+      "TUN/0": -1,
+      "SWP/0": 0
+    },
+    "flying_artillery": {
+      "CLR/0": 0,
+      "CLR/1": -1,
+      "MTN/0": -1,
+      "FOR/0": -1,
+      "CTY/0": -1,
+      "TUN/0": -1,
+      "SWP/0": 0
+    }
+  },
+  "hq_action_requirements": {
+    "set_piece_arty_False": [],
+    "set_piece_engineers_False": [
+      "requires_active_artillery_specialists"
+    ],
+    "set_piece_engineers_True": [],
+    "suppress_weak=True_exp=1_ap_used=False": true,
+    "suppress_weak=False_exp=0_ap_used=False": false,
+    "suppress_weak=False_exp=1_ap_used=True": false,
+    "cross_and_assault_ap=0": [
+      true,
+      false
+    ],
+    "cross_and_assault_ap=3": [
+      true,
+      true
+    ]
+  },
+  "feint_sup_and_suppressive_fire_chance": {
+    "CLR/dry/entr=0/ruined=False": [
+      2,
+      0.5
+    ],
+    "TUN/dry/entr=0/ruined=False": [
+      1,
+      0.5
+    ],
+    "TUN/dry/entr=1/ruined=False": [
+      1,
+      0.4
+    ],
+    "SWP/dry/entr=1/ruined=False": [
+      1,
+      0.4
+    ],
+    "SWP/snow/entr=1/ruined=False": [
+      1,
+      0.5
+    ],
+    "MTN/dry/entr=0/ruined=False": [
+      1,
+      0.35
+    ],
+    "CTY/dry/entr=0/ruined=True": [
+      1,
+      0.35
+    ],
+    "CTY/dry/entr=1/ruined=True": [
+      1,
+      0.4
+    ]
+  },
+  "objective_thresholds": {
+    "loss": [
+      "open",
+      "fail",
+      "fail"
+    ],
+    "destroy": [
+      "open",
+      "fail",
+      "fail"
+    ],
+    "prisoners": [
+      "open",
+      "success",
+      "success"
+    ]
+  },
+  "intel_per_prisoner_counts": {
+    "1": [
+      0,
+      0,
+      1
+    ],
+    "2": [
+      0,
+      1,
+      0
+    ],
+    "3": [
+      1,
+      1,
+      1
+    ]
+  },
+  "supply_rewards_before_after": {
+    "40": [
+      40,
+      50
+    ],
+    "96": [
+      96,
+      100
+    ]
+  }
+}

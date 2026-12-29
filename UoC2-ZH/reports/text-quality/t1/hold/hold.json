@@ -1,0 +1,1062 @@
+{
+  "build": 25892462,
+  "controls": {
+    "damage_with": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 200,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": true,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "id_msg_combat_no_retreat",
+        "idp_msg_combat_kia"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 0,
+      "probability": 0.0,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.95,
+      "rolled": false,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": false
+    },
+    "damage_without": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 200,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {},
+      "losses": 1,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": false,
+      "overrun": false,
+      "prior": 0,
+      "probability": 0.3,
+      "remaining": [
+        4,
+        0
+      ],
+      "retreat_shift": {},
+      "roll": 0.95,
+      "rolled": false,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": false
+    },
+    "equal": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": true,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "id_msg_combat_no_retreat",
+        "idp_msg_combat_kia"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.1,
+      "rolled": false,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": false
+    },
+    "flag_only": {
+      "active": 5,
+      "actual": true,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        3,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": false,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "set_piece": false,
+      "static": true,
+      "suppressed": 0,
+      "weak": true
+    },
+    "flag_stay": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": false,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.1,
+      "rolled": false,
+      "route": null,
+      "set_piece": false,
+      "static": true,
+      "suppressed": 0,
+      "weak": false
+    },
+    "inactive_flag": {
+      "active": 5,
+      "actual": true,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        3,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {},
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": false,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.7,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "losses": 1
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "set_piece": false,
+      "static": false,
+      "suppressed": 0,
+      "weak": true
+    },
+    "no_order": {
+      "active": 5,
+      "actual": true,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        3,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {},
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": false,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.7,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "losses": 1
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "no_order_blocked": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": true,
+      "cost": 1,
+      "edge": "river",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {},
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia",
+        "id_msg_combat_cornered"
+      ],
+      "order": false,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.7,
+      "remaining": [
+        0,
+        3
+      ],
+      "retreat_shift": {
+        "losses": 1
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "prior_zero": {
+      "active": 5,
+      "actual": true,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        3,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {},
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": false,
+      "overrun": false,
+      "prior": 0,
+      "probability": 0.5,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {},
+      "roll": 0.05,
+      "rolled": true,
+      "route": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "protected_zero": {
+      "active": 5,
+      "actual": true,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        3,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 0,
+      "probability": 0.1,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "suppressed": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": true,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 0,
+      "messages": [
+        "id_msg_combat_no_retreat",
+        "idp_msg_combat_sup"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.5,
+      "remaining": [
+        3,
+        2
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.95,
+      "rolled": false,
+      "route": null,
+      "set_piece": true,
+      "static": null,
+      "suppressed": 2,
+      "weak": false
+    },
+    "suppressed_retreat": {
+      "active": 5,
+      "actual": true,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        3,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 0,
+      "messages": [
+        "idp_msg_combat_sup",
+        "id_msg_combat_overrun"
+      ],
+      "order": true,
+      "overrun": true,
+      "prior": 1,
+      "probability": 0.5,
+      "remaining": [
+        3,
+        2
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "set_piece": true,
+      "static": null,
+      "suppressed": 2,
+      "weak": true
+    },
+    "suppressed_weak": {
+      "active": 4,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 0,
+      "messages": [
+        "idp_msg_combat_sup"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 0,
+      "probability": 0.7,
+      "remaining": [
+        1,
+        3
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.95,
+      "rolled": false,
+      "route": null,
+      "set_piece": true,
+      "static": null,
+      "suppressed": 3,
+      "weak": true
+    },
+    "weakened": {
+      "active": 4,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.3,
+      "remaining": [
+        2,
+        0
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.95,
+      "rolled": false,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    }
+  },
+  "eligibility": {
+    "green": false,
+    "other_order": false,
+    "regular": true,
+    "supply": false,
+    "weak": false
+  },
+  "hidden_forecast": {
+    "hq": {
+      "loss": {},
+      "retreat": {
+        "losses": 1
+      }
+    },
+    "specialist": {
+      "loss": {
+        "no_retreat": 1
+      },
+      "retreat": {
+        "no_retreat": -2
+      }
+    }
+  },
+  "inputs": {
+    "common/animations/combat": "6e09d391798b9149f599e328aa1204189dc137c60e7c069387c508796fa8685f",
+    "common/animations/common": "4841fe44883c86cf9bc6a798d40b9ac30849f23f51a3df0d9ceb65144c972250",
+    "common/sheets/combat_sheet": "5ff51d1cc952bdfcfe841c671fd437bff861e930048692046dbad9c63cfbafab",
+    "common/sheets/unit_sheet": "af87b3afad34a94f80ebafeb43761aaef3ee08ed6efaa00dc9a17ab907feadb6",
+    "state/entity_types/specialist_types": "670749aca80ddac52cd555cd2fca1cb76bc64b4baf7a2d98b02c0a4615af5f45",
+    "state/game/actions/action": "a1f18dc7445151c4e97633c399a27562f764e7cf576fbfd98be2f40184d5a8d6",
+    "state/game/route_positions": "301a9955e18e31e3bfdc109e2249eb2c207670923e6efe132beea40927720a8a",
+    "state/game/router_units": "efdc3f3d57eea3cef218810bfbdecd1994c9143fd5aecee245c83a67b1b3149a"
+  },
+  "live_game": false,
+  "routes": {
+    "blocked": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": true,
+      "cost": 1,
+      "edge": "blocked",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia",
+        "id_msg_combat_cornered"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        0,
+        3
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "bridge": {
+      "active": 5,
+      "actual": true,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "bridge",
+      "final_uv": [
+        3,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "clear": {
+      "active": 5,
+      "actual": true,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "clear",
+      "final_uv": [
+        3,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "enemy": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": true,
+      "cost": 1,
+      "edge": "enemy",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia",
+        "id_msg_combat_cornered"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        0,
+        3
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "front": {
+      "active": 5,
+      "actual": true,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 1,
+      "edge": "front",
+      "final_uv": [
+        3,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "occupied": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": true,
+      "cost": 1,
+      "edge": "occupied",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia",
+        "id_msg_combat_cornered"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        0,
+        3
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "river": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": true,
+      "cost": 1,
+      "edge": "river",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia",
+        "id_msg_combat_cornered"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        0,
+        3
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "road": {
+      "active": 5,
+      "actual": true,
+      "attack_xp": 300,
+      "cornered": false,
+      "cost": 3,
+      "edge": "road",
+      "final_uv": [
+        3,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        3,
+        0
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "rough": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": true,
+      "cost": 3,
+      "edge": "rough",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia",
+        "id_msg_combat_cornered"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        0,
+        3
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    },
+    "wall": {
+      "active": 5,
+      "actual": false,
+      "attack_xp": 300,
+      "cornered": true,
+      "cost": 1,
+      "edge": "wall",
+      "final_uv": [
+        2,
+        0
+      ],
+      "flag_after": false,
+      "loss_shift": {
+        "no_retreat": 1
+      },
+      "losses": 2,
+      "messages": [
+        "idp_msg_combat_kia",
+        "id_msg_combat_cornered"
+      ],
+      "order": true,
+      "overrun": false,
+      "prior": 1,
+      "probability": 0.1,
+      "remaining": [
+        0,
+        3
+      ],
+      "retreat_shift": {
+        "no_retreat": -2
+      },
+      "roll": 0.05,
+      "rolled": true,
+      "route": null,
+      "set_piece": false,
+      "static": null,
+      "suppressed": 0,
+      "weak": true
+    }
+  },
+  "shared_fixture_sha256": "764a7927093bee00e434b054b5a517a600a8bb92bb56ace56a7cad4df0215d35",
+  "specialists": {
+    "allowed": [
+      "aa",
+      "at",
+      "engineers",
+      "no_retreat",
+      "recon",
+      "towed",
+      "arty",
+      "special",
+      "lci",
+      "ski"
+    ],
+    "definitions": 375,
+    "hash": "bc9a24688cbc4abf32f15443ac62d56f83ade064396a653fa19150a3ba49feb5",
+    "matching": []
+  },
+  "synthetic_messages": [
+    "id_msg_combat_no_retreat",
+    "id_msg_combat_cornered"
+  ]
+}
