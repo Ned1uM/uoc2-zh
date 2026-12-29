@@ -1,0 +1,110 @@
+{
+  "auxiliary_scales": [
+    100,
+    200
+  ],
+  "base": "v1.5.3",
+  "build": 25892462,
+  "coverage": {
+    "added_controls": 91,
+    "attempted_samples": 358,
+    "by_scale": {
+      "100": 22243,
+      "150": 22243,
+      "200": 22243
+    },
+    "confirmed_controls": 1080,
+    "controls_by_status": {
+      "仅参数串测宽": 56,
+      "仅同排占位": 2,
+      "仅条件模型": 6,
+      "仅沿用第一阶段净宽": 1,
+      "有净宽回放": 94,
+      "本阶段未回放": 918,
+      "随内容扩展": 3
+    },
+    "either": {
+      "branches": 2203,
+      "controls": 95,
+      "keys": 2185,
+      "pairs": 3749
+    },
+    "first_stage": {
+      "branches": 931,
+      "controls": 4,
+      "keys": 931,
+      "pairs": 931
+    },
+    "formatted_samples": 358,
+    "groups": {
+      "combined": 153,
+      "hq": 6,
+      "notifications": 126,
+      "panels": 65124,
+      "unit": 990,
+      "windows": 330
+    },
+    "layout_rows": 66729,
+    "measurement_controls": 77,
+    "measurement_samples": 298,
+    "measurements": 1077,
+    "observed_controls": 105,
+    "sampled": {
+      "branches": 2148,
+      "controls": 94,
+      "keys": 2130,
+      "pairs": 3694
+    }
+  },
+  "enhanced": "v1.1.0",
+  "full_text_measured": false,
+  "ignore_system_ui_scaling": true,
+  "language": "chi",
+  "live_game_tested": false,
+  "modified_game": false,
+  "parameters": {
+    "branches": 240,
+    "combined_paths": 236,
+    "evidence": {
+      "model": 148,
+      "resource": 210,
+      "unresolved": 4
+    },
+    "key_basis": {
+      "model": 74,
+      "resource": 107,
+      "unresolved": 4
+    },
+    "keys": 185,
+    "missing_paths": [
+      "id_sheet_hold_until_turn",
+      "id_sheet_take_hold_turns",
+      "id_tactical_unit_name_brief",
+      "id_tactical_unit_name_full"
+    ],
+    "native_paths": 181,
+    "native_results": {
+      "en": {
+        "ok": 355,
+        "unused": 3
+      },
+      "official": {
+        "ok": 355,
+        "unused": 3
+      },
+      "text": {
+        "ok": 355,
+        "unused": 3
+      }
+    },
+    "nested_samples": 83,
+    "probe_only_paths": 55,
+    "probes": 110,
+    "samples": 362,
+    "typed_branch_examples": 74
+  },
+  "reference_ui_scale": 150,
+  "shipped_changes": false,
+  "stage": "E1-2",
+  "viewer_keys": 6645
+}

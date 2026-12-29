@@ -45,6 +45,8 @@ D1 部队标题和 D2 目标与计分已完成基本开发目标。两项已随�
 
 ## 查询词条
 
+[下载 E1 动态排版证据索引](https://github.com/Ned1uM/uoc2-zh/raw/refs/heads/main/UoC2-ZH/reports/layout-e1/phase2/动态宽度与参数.html) 后用浏览器离线打开。可切换基础与增强，查询同排图标、奖励、期限、分值和参数展开。试查 `9341`、`5947`、`8849`。详见[第二阶段离线验收](UoC2-ZH/reports/layout-e1/phase2/ACCEPTANCE.md)。
+
 [下载 v1.5.3 排版索引](https://github.com/Ned1uM/uoc2-zh/raw/refs/heads/main/UoC2-ZH/reports/layout-e1/排版索引.html)，用浏览器离线打开。按序号、名称或控件查询正式译文、共用位置和排版参数。E1 第一阶段已登记 16,851 个分支，15,719 个至少定位到一处。查阅[覆盖范围与未决项](UoC2-ZH/reports/layout-e1/)了解证据边界。
 
 [下载离线词条索引](https://github.com/Ned1uM/uoc2-zh/raw/refs/heads/main/UoC2-ZH/reports/localization-trace/汉化词条索引.html) 后用浏览器打开，输入序号、名称或关卡即可查来源和共用位置。索引保留 v1.5.2 预览，另列 v1.5.3-rc.1 的改译、补缺和候选行号。该候选词典与 v1.5.3 完全一致，使用时无需安装 Mod。详见[使用说明和离线证据](UoC2-ZH/reports/localization-trace/)。
