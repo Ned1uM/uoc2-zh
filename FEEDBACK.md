@@ -1,6 +1,6 @@
 # 简中 Mod 使用反馈
 
-当前配套为[精校 v1.5.3 正式版](UoC2-ZH/reports/v1.5.3-stable-acceptance.md)和[界面增强 v1.1.0 正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)。已在原配套上[实测](UoC2-ZH/reports/v1.5.3-game-test.md)代表性名称、点击与部署、翻面卡牌结算。D1 和 D2 已完成基本开发目标。六关实测和三关整包撤回抽查通过。UI-03 已有离线研究。UI-04、UI-07 暂缓，UI-09 仅登记。[22 条历史暂译](UoC2-ZH/release/v1.5.3/后续版本待校对.csv)单独跟踪。
+当前配套为[精校 v1.5.3 正式版](UoC2-ZH/reports/v1.5.3-stable-acceptance.md)和[界面增强 v1.1.0 正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)。已在原配套上[实测](UoC2-ZH/reports/v1.5.3-game-test.md)代表性名称、点击与部署、翻面卡牌结算。D1 和 D2 已完成基本开发目标。六关实测和三关整包撤回抽查通过。UI-03 已有离线研究。UI-04、UI-07 暂缓，UI-09 已有独立离线原型，尚未实机。[22 条历史暂译](UoC2-ZH/release/v1.5.3/后续版本待校对.csv)单独跟踪。
 
 ## 发布后离线复查
 
@@ -10,7 +10,7 @@
 
 [修订表](UoC2-ZH/reports/recheck-152/changes.csv)中的 118 条已全部纳入 v1.5.3。按原版结算逻辑订正了 [9247 卡牌页脚](UoC2-ZH/reports/recheck-152/runtime.md#背面朝上的卡牌)，已用的翻面牌可弃掉腾槽，不返还声望。已核实并订正[墨索里尼之死、卡昂全城解放时间及科涅夫的方面军番号](UoC2-ZH/reports/recheck-152/README.md#史实订正)。第 9893 条应包含截止回合，第 9329–9331 条的损失或摧毁数必须严格小于上限。相关关卡见[机制核验](UoC2-ZH/reports/recheck-152/runtime.md)。另有 [10 处原版缺文](UoC2-ZH/reports/recheck-152/runtime.md#原版既有缺键及运行时边界)已在 v1.5.3 补齐。编辑器重新确认纯中文短名仍有同名风险。本轮又修订 [179 条军事专名](UoC2-ZH/reports/v1.5.3-military.md)，13556 保留 Buffs，13654 不增称号，11914 展开猎兵称号，11431 保守留译。部队名合计 203 个改动键。
 
-[调用核查](UoC2-ZH/reports/localization-trace/汉化逆向笔记.md)另发现编辑器添加单位时先写入 `Select Nationality`，后续事件可能改用 10216。另有四个补给控件提示仅能推得键名。尚无持续可见的漏译证据，均不扩入现有补缺清单。编辑器初始英文、UI-04 动态参数及 UI-09 程序拼接列入 [R1 证据范围](ROADMAP.md#r1-深层汉化可行性研究)，维持现有反馈状态。
+[调用核查](UoC2-ZH/reports/localization-trace/汉化逆向笔记.md)另发现编辑器添加单位时先写入 `Select Nationality`，后续事件可能改用 10216。另有四个补给控件提示仅能推得键名。尚无持续可见的漏译证据，均不扩入现有补缺清单。编辑器初始英文、UI-04 动态参数及 UI-09 程序模板仍列入 [R1 证据范围](ROADMAP.md#r1-深层汉化可行性研究)。
 
 ## D1 Alpha 7 联装初验
 
@@ -44,7 +44,7 @@
 | UI-06 | v1.5.0-rc.2 起 / 25892462 | 部队面板顶部。瓦迪阿卡利特 10379、10848，联查 10375、10845、10386 和[冬季风暴行动](#rc2-部队长名称补充反馈) | 白字读 `unit.name_brief`，兵种读 `unit.type_brief`。标题越界、番号裁切。允许轻微覆盖模型边缘，需保留全名、清晰的兵种行及可辨的模型 | 官方中文亦有超界。用户反馈 Alpha 5 长名单行偏高，Alpha 6 统一单行纵向位移，少量极长名分行 | P2 | D1 基本目标已完成，转入维护。[代表长名、增援显示和部署](UoC2-ZH/reports/v1.5.3-game-test.md)已在 Alpha 7 联装确认 | [原组合](#d1-alpha-7-联装初验)沿用完整名称。[增强 v1.0.0 同场景对照](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)通过 |
 | UI-07 | v1.5.0 正式版反馈 / 25892462（截图时界面缩放未核验） | 司令部详情面板→英军第1集团军→右侧将领姓名。3977 `id_uk_anderson_brief`，关联集团军短/全名 4302、4596 | “安德森”显示于标题下方，文字下沿贴近并疑似被面板分隔线裁切；期望姓名完整可读 | 用户确认原版也有姓名下沿截断。3977 官方与 Mod 均为“安德森”。标题行高度、字体和内边距可能影响显示，具体原因未单独验证 | P2 | 原版亦有，暂缓 | 用户决定暂不处理。保留 3977“安德森”，不缩写姓名或改布局 |
 | UI-08 | v1.5.1-rc.2 / 25892462 | 斯大林格勒 → 冬季风暴行动，7895 形势说明、7894 德军电报 | “不太可能实现”后留白，“斯大林格勒”拆行 | 用户截图。各保留六个源换行，控件依空白分词。按 666 px 连写试排均由 6 行变 5 行，414 px 侧栏 7895 仍为 8 行 | P2 | 列入 v1.6.0 E2 | [分别检查](ROADMAP.md#长篇文本换行与排版优化)战役侧栏与开场电报。独立剧本弹窗还须确认实际入口。保留语义分段 |
-| UI-09 | v1.5.2 / 25892462 | 选项改为“追踪分数”，查消灭或保存单位目标。例 5361、6413、5375 | 计分面板在中文短名前后拼接 `Destroy` 或 `Keep … Alive` | [20 份目标表、26 条记录、24 个短名键](UoC2-ZH/reports/localization-trace/计分面板英文拼接.csv)，原函数离线重放。塔曼分数页实见两条“Destroy 消灭…”重复，塔林完成态也保留 `Destroy`，Keep 模板未实测 | P2 | 程序固定英文，仅登记 | 保留其他面板共用的动作和短名，D2 另验宽度。若官方提供可译模板，再按常规词条处理 |
+| UI-09 | v1.5.2 / 25892462 | 选项改为“追踪分数”，查消灭或保存单位目标。例 5361、6413、5375 | 计分面板在中文短名前后拼接 `Destroy` 或 `Keep … Alive` | [20 份目标表、26 条记录、24 个短名键](UoC2-ZH/reports/localization-trace/计分面板英文拼接.csv)，原函数离线重放。塔曼分数页实见两条“Destroy 消灭…”重复，塔林完成态也保留 `Destroy`，Keep 模板未实测 | P2 | [资源原型](https://github.com/Ned1uM/uoc2-zh/blob/1408807449d4ba2e33819023ed37efc46870f152/UoC2-ZH/reports/dynamic-font-feasibility/fixed-english/README.md)已离线验证，未实机 | 正式版未改。计分 24 种整句已验证，库尔兰原文另计两个入口。未改程序模板、共用短名或目标判定 |
 
 撤回增强后仍可见退出确认标题 `CONFIRMATION`。原版 `config/ui/yml/save_changes.yml` 使用固定英文，另归 R1 跟踪，未计入上述 26 条计分目标。
 

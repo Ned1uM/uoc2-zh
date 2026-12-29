@@ -40,7 +40,7 @@
 
 ### 留作界面适配研究
 
-基础包只改词典，包含有依据的正文断行。增强包按控件选择资源。普通窗口优先使用中文专用 CSS，直接绘制的面板通过各自的 YAML 指定字体等字段，整名规则按控件和字体的实际共用关系维护。D1 字体独立，D3 在 D2 额外目标粗体的派生副本上追加规则。先判定问题来源，再选最小改动。固定英文和程序传入的原始值单独登记。
+基础包只改词典，包含有依据的正文断行。增强包按控件选择资源。普通窗口优先使用中文专用 CSS，直接绘制的面板通过各自的 YAML 指定字体等字段，整名规则按控件和字体的实际共用关系维护。D1 字体独立，D3 在 D2 额外目标粗体的派生副本上追加规则。先判定问题来源，再选最小改动。固定英文和程序传入的原始值分开追踪。按[真实场景小样和依赖复验](MAINTENANCE.md#先验证改进再扩大回归)判断是否值得扩展，试验与发行分开决定。
 
 三个专项共用[实测基准](#界面适配与实测)。[增强分支](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/ROADMAP.md)记录试验和回退条件。字体分工、证据和验收口径见[增强开发规范](https://github.com/Ned1uM/uoc2-zh/blob/D1/enhanced-dynamic-font/DEVELOPMENT.md)。
 
@@ -50,12 +50,15 @@
 | D2 目标与计分（UI-01） | [Alpha 4](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0-rc.1/UoC2-ZH/reports/dynamic-font-feasibility/d2/a4/live-test.md)已实测页眉、完成划线与地图图例。保留 5947 全称。地图有目标时 5947 可覆盖城市键 1667，里程碑 8990 独立 | 按[正式验收](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)回归目标、期限、分值、图例和整包撤回。共享字体变化须回归普通与划线状态。固定英文归 UI-09 |
 | D3 司令部（UI-03） | [D3 Alpha 3](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d3-alpha3/UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md) 在 D2 额外目标粗体副本上适配 35 种超宽标题。253 种正常标题保留原效果 | 仅在用户确认后试装，按[UI 150% 清单](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d3-alpha3/UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/TESTS.md)核对名称、将领、指挥点、选择器与增援 |
 
+### 固定英文资源原型
+
+**UI-09 已完成[独立离线原型](https://github.com/Ned1uM/uoc2-zh/blob/1408807449d4ba2e33819023ed37efc46870f152/UoC2-ZH/reports/dynamic-font-feasibility/fixed-english/README.md)。** [26 条计分目标](UoC2-ZH/reports/localization-trace/计分面板英文拼接.csv)的 24 种完整输入只在计分字库副本显示中文。另查《库尔兰包围圈》的原文，计分及额外目标两处可适配。保留基础译文和程序行为。未安装、未实机，是否独立试装待定。未列入 D3 或任何发行版本。
+
 ### 暂缓与仅登记项
 
 - **任务目标与编辑器。** 编辑器控件适配、塔曼的截止回合及摩拉维亚-布拉格战役恰好 135 战俘的实战判定一并延期。保留[实机记录](UoC2-ZH/reports/v1.5.3-game-test.md)中的显示限制和复测条件。
 - **UI-04 暂缓。** 保留 9984 的两个动态参数，不写死工事名称或隐藏参数。
 - **UI-07 暂缓。** 用户确认原版也会截断指挥官姓名下沿。保留“安德森”。
-- **UI-09 仅登记。** [26 条计分目标](UoC2-ZH/reports/localization-trace/计分面板英文拼接.csv)的英文由程序拼接。保留原短名和动作含义，D2 只核查相应布局。
 
 原始场景见[反馈台账](FEEDBACK.md)。纳入 R1 评估不改变反馈状态，暂缓或仅登记的反馈不计为已修复。
 
@@ -133,7 +136,7 @@ R1 是独立的长期研究规划。只保存[现有证据](UoC2-ZH/reports/loca
 
 | 研究问题 | 当前依据与处理边界 |
 |---|---|
-| 计分英文拼接 | UI-09 涉及 20 份目标表、26 条记录、24 个短名键。程序拼出 `Destroy` 或 `Keep … Alive`，保留其他窗口共用译文。D2 只处理排版 |
+| 计分英文拼接 | UI-09 涉及 20 份目标表、26 条记录、24 个短名键。程序拼出 `Destroy` 或 `Keep … Alive`，共用译文保留。[离线原型](#固定英文资源原型)仅改变排字，模板本地化仍归 R1 规划 |
 | 工事参数 | UI-04 中 9984 直接接收 `entr` 或 `fort`。保留两个参数，继续暂缓改动 |
 | 编辑器初始英文 | 添加单位时曾写入 `Select Nationality`，后续事件可能改用 10216。先确认玩家最终所见，不新增补缺 |
 | 运行时字号 | D1 按已知完整标题预选字形，尚未发现普通资源包可按实时剩余宽度选字号的接口 |
