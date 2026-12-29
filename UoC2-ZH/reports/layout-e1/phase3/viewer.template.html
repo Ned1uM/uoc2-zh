@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>统一指挥 II · 排版风险对照</title>
+<style>
+:root {
+  color-scheme:light; --ink:#192c30; --muted:#506565; --paper:#fffefa; --desk:#f2f3eb; --line:#d5ddd7;
+  --navy:#193437; --pine:#165b4b; --green:#e5f0e8; --amber:#794712; --warm:#fbefda;
+  --red:#923625; --blush:#fbe9e3; --mono:Consolas,"Cascadia Mono",monospace;
+  --sans:"Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;
+}
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+body { margin:0; background:var(--desk); color:var(--ink); font:14px/1.62 var(--sans) }
+h1,h2,h3,p,dl,dd,pre { margin:0 }
+button,input,select { color:inherit; font:inherit; min-width:0 }
+button,summary,select { cursor:pointer }
+button:disabled { opacity:.45; cursor:default }
+:focus-visible { outline:2px solid #247a70; outline-offset:2px }
+.shell { width:min(1470px,calc(100% - 54px)); margin-inline:auto }
+header { color:#fbfcf8; background:var(--navy); border-bottom:3px solid #498470 }
+header .shell,.spread,.line,.bar,.pager,.badges,.examples { display:flex; align-items:center; gap:8px; flex-wrap:wrap }
+header .shell,.spread,.bar { justify-content:space-between }
+header .shell { padding-block:21px 24px; gap:18px }
+.eyebrow { color:#c5d9cf; font-weight:600; font-size:12px }
+h1 { font-size:clamp(26px,2.65vw,37px); line-height:1.25; margin:5px 0 7px }
+.sub { color:#d5e5dc; font-size:13px }
+.totals { display:flex; flex-wrap:wrap; gap:clamp(12px,2.5vw,36px) }
+.totals div { border-left:1px solid #648378; padding-left:12px }
+.totals dt { color:#c5d9cf; font-size:12px }
+.totals dd { font:600 clamp(20px,2.5vw,30px)/1.25 var(--mono); color:#fff2d4 }
+main { padding-block:16px 24px }
+.card { background:var(--paper); border:1px solid var(--line); border-radius:8px }
+.tools { padding:13px 15px 10px; margin-bottom:13px }
+.fields { display:grid; grid-template-columns:minmax(210px,1fr) minmax(150px,.32fr) auto auto; align-items:end; gap:10px }
+.field { display:grid; min-width:0; gap:4px; color:var(--muted); font-weight:600; font-size:12px }
+.field input,.field select,.quiet,.scale { min-height:38px; background:white; border:1px solid #b9c9c2; border-radius:5px }
+.field input,.field select { width:100%; padding:6px 8px; color:var(--ink); font-size:14px; font-weight:400 }
+.field input::placeholder { color:#687b77 }
+.scale { display:flex; padding:2px; background:#edf2eb }
+.scale button { background:transparent; border:0; font-size:13px; border-radius:3px; padding:4px 11px; white-space:nowrap }
+.scale button[aria-pressed="true"] { color:#fff; background:var(--pine) }
+.quiet { padding:4px 10px; white-space:nowrap; color:var(--pine); font-size:13px; font-weight:600 }
+.quiet:hover:not(:disabled) { background:var(--green); border-color:#78a496 }
+.guide { margin-top:9px; font-size:13px; color:var(--muted) }
+.guide summary { font-weight:600 }
+.guide p { margin-top:5px }
+.link { padding:1px 3px; color:var(--pine); background:transparent; border:none; text-decoration:underline; text-underline-offset:3px; font-size:13px; overflow-wrap:anywhere }
+.grid { display:grid; grid-template-columns:minmax(240px,.7fr) minmax(0,1.62fr); gap:14px; align-items:start }
+.list { position:sticky; top:10px; overflow:hidden }
+.bar { padding:9px 11px; background:#edf2eb; font-size:12px; color:var(--muted) }
+h2 { font-size:16px; color:var(--ink) }
+h3 { font-size:14px }
+.bar h2 { font-size:14px }
+.pager { gap:6px }
+.pager button { min-height:30px; padding:3px 8px }
+.results { max-height:min(70vh,780px); overflow:auto; overscroll-behavior:contain; border-block:1px solid var(--line) }
+.item { display:grid; gap:4px; width:100%; padding:9px 11px; border:0; border-bottom:1px solid #e2e8e1; text-align:left; background:transparent }
+.item:last-child { border-bottom:none }
+.item:hover { background:#f0f5ef }
+.item[aria-current="true"] { background:#e1eee6; box-shadow:inset 4px 0 0 var(--pine) }
+.item:focus-visible { outline-offset:-3px }
+.preview { overflow-wrap:anywhere; white-space:normal; font-size:14px; font-weight:600 }
+.meta,.empty,footer { color:var(--muted); font-size:12px }
+.empty { padding:13px }
+.mono,.num,.identity,.raw { font-family:var(--mono); overflow-wrap:anywhere }
+.identity { color:#405955; font-size:12px; display:block; margin:2px 0 6px }
+.tags,.badges { display:flex; align-items:center; gap:5px; flex-wrap:wrap }
+.tag { background:#e9efed; color:#3d5555; border-radius:4px; display:inline-block; font-size:12px; line-height:1.55; font-weight:500; padding:1px 6px; overflow-wrap:anywhere }
+.hot { background:var(--blush); color:var(--red) }
+.caution { background:var(--warm); color:var(--amber) }
+.calm { background:var(--green); color:var(--pine) }
+.detail { padding:15px; min-width:0; overflow-wrap:anywhere; scroll-margin-top:10px }
+.detail h2 { font-size:18px; margin:4px 0; white-space:pre-wrap }
+.detail h3 { margin-block:7px 4px }
+.fold { border-radius:5px; padding:5px 9px; background:#f3f6f1; margin-top:7px; font-size:13px }
+.fold summary { color:#345754; font-weight:600 }
+.text,.raw,.facts dd { white-space:pre-wrap; overflow-wrap:anywhere }
+.text { line-height:1.6 }
+.raw { font-size:12px; padding:7px; background:white; margin-top:5px; max-height:380px; overflow:auto }
+.facts { display:grid; grid-template-columns:minmax(5.5em,auto) minmax(0,1fr); gap:4px 12px; font-size:13px; margin:7px 0 }
+.facts dt { color:var(--muted) }
+.run-heading { border-top:1px solid var(--line); padding-top:10px; margin-top:12px }
+.select-small { max-width:min(400px,100%); padding:5px 8px; background:#fff; border:1px solid #b9c9c2; border-radius:4px; font-size:13px }
+.run { border:1px solid var(--line); border-radius:6px; margin-top:9px; overflow:hidden }
+.run > summary { padding:8px 10px; font-size:13px }
+.run > summary:hover,.run[open] > summary { background:#edf3ef }
+.run[open] > summary { border-bottom:1px solid var(--line) }
+.caption { display:inline-grid; gap:4px; width:calc(100% - 1.5em); vertical-align:top }
+.content { padding:10px }
+.table-wrap { overflow-x:auto }
+table { border-collapse:collapse; table-layout:fixed; width:100%; font-size:13px; margin-bottom:6px }
+th,td { padding:7px 5px; text-align:left; vertical-align:top; border-bottom:1px solid #e1e7df; overflow-wrap:anywhere }
+thead th { font-size:12px; color:var(--muted); font-weight:500 }
+th:first-child { width:6em }
+th:nth-child(3),th:nth-child(4),th:nth-child(5) { width:4em }
+th:last-child { width:6.2em }
+.num,th.num { text-align:right; font-variant-numeric:tabular-nums }
+.deficit { font-weight:700; color:var(--red) }
+tbody tr:nth-child(3) { background:#fbf7ed }
+tbody tr:last-child { background:#f1f7f3 }
+.hint { color:var(--muted); font-size:12px; margin-block:5px }
+.run-pages { margin-top:10px }
+footer { padding:0 0 20px }
+@media(max-width:1100px) {
+  .shell { width:calc(100% - 30px) }
+  .grid { grid-template-columns:minmax(235px,.58fr) minmax(0,1.35fr); gap:10px }
+  .detail { padding:11px }
+}
+@media(max-width:950px) {
+  .fields { grid-template-columns:minmax(160px,1fr) auto auto }
+  .search { grid-column:1 / -1 }
+  table { min-width:540px }
+}
+@media(max-width:760px) {
+  .grid { grid-template-columns:1fr }
+  .list { position:static }
+  .results { max-height:28vh }
+  .detail { scroll-margin-top:7px }
+  header .shell { padding-block:16px }
+}
+@media(max-width:550px) {
+  .shell { width:calc(100% - 20px) }
+  .fields { grid-template-columns:minmax(100px,1fr) auto }
+  .scale { grid-column:1 / -1; grid-row:3 }
+  .scale button { flex:1 }
+  .totals { gap:10px }
+  .totals div { padding-left:8px }
+  .guide .spread { gap:5px }
+  .examples { gap:5px }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="shell">
+    <div><p class="eyebrow">统一指挥 II · 简中精校 v1.5.3 · E1 第三阶段</p>
+      <h1>排版风险对照</h1>
+      <p class="sub">同一位置与条件下对照英文、官方简中、精校及增强 v1.1.0</p></div>
+    <dl class="totals" aria-label="分支计数">
+      <div><dt>全部分支</dt><dd id="total">—</dd></div>
+      <div><dt>精校新增或加重</dt><dd id="revision">—</dd></div>
+      <div><dt>增强后仍有或新增</dt><dd id="remaining">—</dd></div>
+    </dl>
+  </div>
+</header>
+<main class="shell" id="main" aria-busy="true">
+  <section class="card tools" aria-label="检索">
+    <div class="fields">
+      <label class="field search">搜索分支<input id="query" type="search" autocomplete="off" spellcheck="false" placeholder="序号、键名、控件、中英文原文或译文"></label>
+      <label class="field">本档标记<select id="flag"><option value="">全部 · 重点优先</option><option value="priority">重点复核</option></select></label>
+      <div class="scale" role="group" aria-label="界面比例">
+        <button type="button" data-scale="150" aria-pressed="true">150% 主档</button>
+        <button type="button" data-scale="100" aria-pressed="false">100%</button>
+        <button type="button" data-scale="200" aria-pressed="false">200%</button>
+      </div>
+      <button type="button" id="reset" class="quiet">清除检索</button>
+    </div>
+    <div class="spread guide">
+      <div class="examples">示例
+        <button class="link" type="button" data-query="9341">#9341 指挥范围</button>
+        <button class="link" type="button" data-query="5947">#5947 目标</button>
+        <button class="link" type="button" data-query="4197">#4197 司令部</button>
+        <button class="link" type="button" data-query="9986">#9986 压制原因</button>
+      </div>
+      <details><summary>如何判断与复核</summary>
+        <p>顶栏按当前比例统计词典分支，标记可重叠。列表默认优先展示增强未解决的新增或加重问题，再看增强新增与其他风险。筛选命中分支后，可在详情比较同一分支的其他状态。</p>
+        <p>“精校”对照官方简中，“增强”对照精校基础。负余量表示占用超过本条限宽。多行还应核对真实分行、截行与孤立标点。仅进位、仅上界、条件模型、探针与未测均有适用限制。</p>
+        <p>仅上界表示按内框或画布估算，未超上界仍需核查图标、模型与遮挡。条件模型只适用于列出的假设。“增强消除”仅指该记录在增强组合下不再触发提示。增强 v1.1.0 不含 D3。</p>
+        <p>同一排的名称和期限可能指向同一次冲突。组合文本可以从多个键查到，记录数不能直接相加作为问题数。页面字体只用于阅读，表中像素来自离线数据。</p>
+      </details>
+    </div>
+  </section>
+  <div class="grid">
+    <aside class="card list" aria-label="检索结果">
+      <div class="bar"><h2 id="list-title">分支列表</h2><span id="count" aria-live="polite">读取索引中</span></div>
+      <div class="results" id="results"></div>
+      <div class="bar"><span id="page"></span><div class="pager">
+        <button type="button" class="quiet" id="prev" disabled>上一页</button>
+        <button type="button" class="quiet" id="next" disabled>下一页</button>
+      </div></div>
+    </aside>
+    <article id="detail" tabindex="-1" class="card detail" aria-label="分支与测量记录"><p class="empty">正在读取本页内嵌的离线索引。</p></article>
+  </div>
+  <noscript>请启用 JavaScript 读取本地索引。</noscript>
+</main>
+<footer class="shell">Steam Build 25892462 · 离线排版扫描。实际遮挡、裁切、显示效果及交互仍需游戏内核查。</footer>
+<script>
+"use strict";
+const packed=/*P3_DATA*/;
+const $ = id => document.getElementById(id);
+const formatter = new Intl.NumberFormat("zh-CN");
+const count = n => formatter.format(n);
+const versions = {en:"英文", official:"官方简中", base:"精校基础", enhanced:"精校增强"};
+const evidence = {replay:"离线回放",bound:"仅上界",model:"条件模型",advance:"仅进位",probe:"仅探针"};
+const flags = ["精校新增","精校加重","增强新增","增强仍有风险","原版已有","精校减轻","精校消除","增强消除",
+  "归因待定","仅英文风险","超宽","截行","孤立标点","条件模型","仅上界","仅进位","未测","未见异常",
+  "超出上界","未超上界","精校后未超上界","增强后未超上界"];
+const hot = ["精校新增","精校加重","增强新增","增强仍有风险","超宽","超出上界","截行","孤立标点"];
+const revisions = ["精校新增","精校加重"];
+const unresolved = ["增强新增","增强仍有风险"];
+const listSize=24, recordSize=6;
+const fieldNames = {scene:"场景",level:"难度",turn:"回合",deadline:"期限",faction:"阵营",rank:"行序",model:"目标模型",
+  case_id:"参数样本",args:"输入参数",strike:"删除线",group_occurrences:"组内样本数",objective_key:"同行目标",
+  replaces_case:"修正的历史样本号",alignment_span:"居中跨度",group_start:"组左沿",group_end:"组右沿",member_keys:"名单用键",
+  shared_with:"同行控件",groups:"组合",branch:"分支",lines:"分行结果",clipped_lines:"截去的行",line_widths:"各行进位宽",
+  award:"威望",award_px:"威望宽",rail:"图标与数值栏",side:"同行附文",side_px:"同行附文宽",name:"同行名称",name_px:"同行名称宽",
+  value:"同行数值",value_px:"同行数值宽",icon_px:"图标宽",row_width:"行宽",reserved:"预留",px:"字号",family:"字体",
+  height:"高度",line_limit:"分配行数",line_height:"行高",peers:"同排项目",reason:"原因",note:"备注",source:"来源",
+  sample_key:"样本键",prefix_key:"前缀键",suffix_key:"后缀键",companion_key:"同组键",occurrences:"同类出现数"};
+function el(tag, text, css) {
+  const node=document.createElement(tag);
+  if (css) node.className=css;
+  if (text != null) node.textContent=String(text);
+  return node;
+}
+function btn(title, fn, css="quiet") {
+  const node=el("button",title,css);
+  node.type="button"; node.addEventListener("click",fn);
+  return node;
+}
+function tag(text) {
+  const css=hot.includes(text) ? "hot" :
+    ["条件模型","仅上界","归因待定","原版已有","仅英文风险","仅候选","仅探针"].includes(text) ? "caution" :
+    ["增强消除","精校消除","精校减轻","离线回放"].includes(text) ? "calm" : "";
+  return el("span", text, "tag "+css);
+}
+function own(obj,key) { return obj && Object.hasOwn(obj,key) ? obj[key] : undefined; }
+function value(x) {
+  if (x==null) return "未记录";
+  if (typeof x==="boolean") return x ? "是" : "否";
+  if (typeof x==="object") return JSON.stringify(x,null,2);
+  return x==="" ? "空字符串" : String(x);
+}
+function facts(entries) {
+  const root=el("dl",null,"facts");
+  for (const [k,v] of entries) {
+    if (v===undefined || v===null) continue;
+    root.append(el("dt",own(fieldNames,k)||k),el("dd",value(v)));
+  }
+  return root;
+}
+function fold(title, build, css="fold", open=false) {
+  const box=el("details",null,css), head=el("summary");
+  if (typeof title==="string") head.textContent=title; else head.append(title);
+  box.append(head);
+  let built=false;
+  function display() {
+    if (box.open && !built) { built=true; box.append(build()); }
+  }
+  box.addEventListener("toggle",display);
+  if (open) { box.open=true; display(); }
+  return box;
+}
+function raw(title, obj) {
+  return fold(title,()=>el("pre", JSON.stringify(obj,null,2), "raw"));
+}
+function textNode(text) {
+  const body=el("div",value(text),"text");
+  if (typeof text!=="string" || (text.length<230 && text.split("\n").length<=5)) return body;
+  return fold(text.trim().slice(0,72)+"… 展开全文",()=>body);
+}
+function normal(x) { return String(x??"").normalize("NFKC").toLowerCase().replaceAll("\\","/").trim(); }
+function hasAny(labels, options) { return options.some(v=>labels.includes(v)); }
+function labelsFor(row,scale) { return row.flags?.[String(scale)] || []; }
+function priority(labels) {
+  const fixed=hasAny(labels,["增强消除","增强后未超上界"]), left=hasAny(labels,unresolved);
+  if (hasAny(labels,revisions) && (left || !fixed)) return 0;
+  if (labels.includes("增强新增")) return 1;
+  if (left) return 2;
+  if (fixed) return 3;
+  if (hasAny(labels,["原版已有","精校减轻","归因待定","超宽","超出上界","截行","孤立标点"])) return 4;
+  if (hasAny(labels,["仅英文风险","精校消除","精校后未超上界"])) return 5;
+  return 6;
+}
+function priorityOrder(a,b) {
+  return a.rank-b.rank || a.basis-b.basis || (a.row.n??Infinity)-(b.row.n??Infinity) || a.pos-b.pos;
+}
+function makeIndex(index) {
+  return index.rows.map((row,pos)=>{
+    const names=[row.path,row.key,...(row.controls||[]),...(row.candidates||[])].map(normal);
+    const hay=[...names,normal(row.module),normal(row.text),normal(row.official),normal(row.en)].join("\n");
+    return {row,pos,hay,names};
+  });
+}
+function filterRows(items,query,filter) {
+  const q=normal(query), fields=q.split(/\s+/);
+  const byNumber=/^#?\d+$/.test(q) ? Number(q.replace("#","")) : null;
+  const matched=items.filter(item=>{
+    if (filter==="priority" ? item.rank>2 : filter && !item.labels.includes(filter)) return false;
+    if (byNumber!==null) return item.row.n===byNumber;
+    return !q || fields.every(part=>item.hay.includes(part));
+  });
+  if (q && byNumber===null) {
+    // A complete key or control name precedes a longer substring match.
+    const score=item=>item.names[0]===q ? 0 : item.names.includes(q) ? 1 : 2;
+    matched.sort((a,b)=>score(a)-score(b)||priorityOrder(a,b));
+  }
+  return matched;
+}
+async function unpack(input) {
+  if (typeof input!=="string" || !input.length) throw new Error("缺少压缩数据");
+  const binary=atob(input), bytes=new Uint8Array(binary.length);
+  for (let i=0;i<bytes.length;i++) bytes[i]=binary.charCodeAt(i);
+  const data=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return new Response(data).json();
+}
+function recordReader(data,decode=unpack) {
+  const cache=new Map();
+  if (!Number.isSafeInteger(data.size) || data.size<1 || !Array.isArray(data.blocks)) throw new Error("分块索引无效");
+  function block(number) {
+    let promise=cache.get(number);
+    if (promise) cache.delete(number);
+    else {
+      promise=decode(data.blocks[number]).catch(error=>{
+        if (cache.get(number)===promise) cache.delete(number);
+        throw error;
+      });
+    }
+    cache.set(number,promise);
+    if (cache.size>8) cache.delete(cache.keys().next().value);
+    return promise;
+  }
+  return async function read(ids,current) {
+    const chunks=new Map(), found=[];
+    for (const id of new Set(ids)) {
+      if (!Number.isSafeInteger(id) || id<0 || id>=data.blocks.length*data.size) throw new Error("记录编号无效");
+      const n=Math.floor(id/data.size);
+      if (!chunks.has(n)) chunks.set(n,[]);
+      chunks.get(n).push(id);
+    }
+    for (const [n, subset] of chunks) {
+      if (!current()) return null;
+      const entries=await block(n);
+      if (!current()) return null;
+      for (const id of subset) {
+        const row=entries[id%data.size];
+        if (!row || (row.id!=null && row.id!==id)) throw new Error("记录与分块编号不符");
+        found.push({row,id});
+      }
+    }
+    return found;
+  };
+}
+function tableFor(record) {
+  const wrap=el("div",null,"table-wrap"), table=el("table");
+  table.setAttribute("aria-label","四版本对照，列单位为像素");
+  const header=el("thead"), titles=el("tr"), body=el("tbody");
+  ["版本","实际入框文本","占用","限宽","余量","判读"].forEach((text,i)=>{
+    const cell=el("th",text,i>=2 && i<=4?"num":"");
+    cell.setAttribute("scope","col"); titles.append(cell);
+  });
+  header.append(titles);
+  for (const [profile,caption] of Object.entries(versions)) {
+    const m=record.metrics?.[profile];
+    const line=el("tr"), head=el("th",caption), text=el("td");
+    head.setAttribute("scope","row");
+    if (m?.text!=null) text.append(textNode(m.text));
+    else text.append(el("span",m?.reason||"缺少本版本结果","meta"));
+    if (m?.lines?.length) {
+      text.append(fold("分行结果 · "+m.lines.length+" 行",()=>{
+        const rows=el("div");
+        m.lines.forEach((s,i)=>{
+          const w=m.line_widths?.[i];
+          rows.append(el("div", (i+1)+"  ·  "+(w==null?"":w+" px"),"meta"),textNode(s));
+        });
+        if (m.line_limit!=null) rows.append(el("div","分配行数 "+m.line_limit,"meta"));
+        return rows;
+      }));
+    }
+    line.append(head,text);
+    for (const key of ["used","limit","gap"]) {
+      const n=m?.[key];
+      const number=Number.isFinite(n) ? (key==="gap" && n>0?"+":"")+String(n) : "—";
+      line.append(el("td",number,"num"+(n<0?" deficit":"")));
+    }
+    const result=el("td"); result.append(tag(m?.issue || "未测")); line.append(result); body.append(line);
+  }
+  table.append(header,body); wrap.append(table);
+  return wrap;
+}
+function recordContent(row,controls,jump) {
+  const content=el("div",null,"content");
+  const compare=el("div",null,"line");
+  compare.append(el("span","精校相对官方简中","meta"),tag(row.origin||"未测"),
+                 el("span","增强相对精校基础","meta"),tag(row.change||"未测"));
+  content.append(compare,el("p","单位为物理像素。多行项请同时核对分行结果与可用行数。","hint"),tableFor(row));
+  if (row.detail) content.append(el("p",row.detail,"text"));
+  if (row.template_only) content.append(el("p","仅为模板探测，未确认实际场景触发。","hint"));
+  if (row.paths?.length>1) {
+    const links=el("div",null,"line");
+    links.append(el("span","组合词条","meta"));
+    for (const path of row.paths) links.append(btn(path,()=>jump(path),"link"));
+    content.append(links);
+  }
+  const keys=["scene","level","turn","deadline","faction","rank","case_id","args","objective_key","strike"];
+  const entries=keys.filter(k=>row[k]!=null).map(k=>[k,row[k]]);
+  content.append(facts([...entries,["source",row.source]]));
+  content.append(fold("同排占位与其他证据字段",()=>{
+    const more=el("div");
+    const common=Object.entries(row).filter(([k])=>!keys.includes(k) &&
+      !["metrics","source","detail","key","control","evidence","state","scale","paths","path","origin","change"].includes(k));
+    if (common.length) more.append(facts(common));
+    for (const [key,caption] of Object.entries(versions)) {
+      const info=Object.entries(row.metrics?.[key]||{}).filter(([k])=>!["text","used","limit","gap","issue"].includes(k));
+      if (info.length) more.append(el("h3",caption),facts(info));
+    }
+    more.append(raw("完整记录",row));
+    return more;
+  }));
+  const control=own(controls,row.control);
+  if (control) content.append(raw("第一阶段控件参考 · "+row.control,control));
+  return content;
+}
+function caseView(item,controls,jump,open) {
+  const {row,id}=item, caption=el("span",null,"caption");
+  const top=el("span",null,"spread"), bottom=el("span",null,"badges");
+  top.append(el("strong",row.state),el("span","记录 "+id,"meta"));
+  bottom.append(tag(own(evidence,row.evidence)||row.evidence));
+  if (row.conditional && row.evidence!=="model") bottom.append(tag("条件模型"));
+  if (row.candidate) bottom.append(tag("仅候选"));
+  bottom.append(tag(row.origin||"未测"),tag(row.change||"未测"));
+  caption.append(top,el("span",row.control,"mono"),bottom);
+  return fold(caption,()=>recordContent(row,controls,jump),"run",open);
+}
+function gallery(target,entries,scale,filter,index,jump,query) {
+  const all=entries.filter(item=>Number(item.row.scale)===scale);
+  if (!all.length) {
+    target.append(el("p","本档没有可对照的记录，不能据此判定适配。","empty"));
+    return;
+  }
+  const controls=[...new Set(all.map(item=>item.row.control))].sort();
+  const head=el("div",null,"spread run-heading"), name=el("h3");
+  const select=el("select",null,"select-small");
+  select.setAttribute("aria-label","仅看本分支内的指定控件");
+  for (const c of ["",...controls]) {
+    const opt=el("option",c||"全部控件 · "+controls.length);
+    opt.value=c; select.append(opt);
+  }
+  select.value=controls.find(c=>normal(c)===normal(query))||"";
+  head.append(name);
+  if (controls.length>1) head.append(select);
+  const evidenceList=el("div"), pages=el("div",null,"spread run-pages");
+  target.append(head,evidenceList,pages);
+  let page=0;
+  function rank(item) {
+    const r=item.row, signature=[r.origin,r.change,own(evidence,r.evidence),
+      ...Object.values(r.metrics||{}).map(m=>m?.issue)];
+    if (r.conditional) signature.push("条件模型");
+    if (r.candidate) signature.push("仅候选");
+    const penalty=filter && filter!=="priority" && !signature.includes(filter) ? 80 : 0;
+    const type={replay:0,model:1,bound:2,advance:3,probe:4};
+    return penalty+priority(signature)*5+(own(type,r.evidence)??4)+(r.candidate?35:0);
+  }
+  const ranks=new Map(all.map(i=>[i.id,rank(i)]));
+  all.sort((a,b)=>ranks.get(a.id)-ranks.get(b.id)||a.id-b.id);
+  function show() {
+    const matches=select.value?all.filter(x=>x.row.control===select.value):all;
+    name.textContent=scale+"% · "+count(matches.length)+" 条记录";
+    const total=Math.ceil(matches.length/recordSize);
+    const slice=matches.slice(page*recordSize,(page+1)*recordSize);
+    evidenceList.replaceChildren(...slice.map((x,i)=>caseView(x,index.controls,jump,i===0)));
+    pages.replaceChildren();
+    if (total>1) {
+      const turn=delta=>{page+=delta; show(); head.scrollIntoView({block:"start"});};
+      const prev=btn("上一组",()=>turn(-1)), next=btn("下一组",()=>turn(1));
+      prev.disabled=!page; next.disabled=page+1>=total;
+      pages.append(prev,el("span","记录第 "+(page+1)+" / "+total+" 页","meta"),next);
+    }
+  }
+  select.addEventListener("change",()=>{ page=0; show(); });
+  show();
+}
+function branchHeader(item,index,jump) {
+  const {row,labels}=item;
+  const box=el("div"), top=el("div",null,"spread");
+  top.append(el("strong",identifier(row)+" · "+(row.module||"未分组")),
+             el("span","第一阶段 · "+(row.state||"无状态"),"meta"));
+  const caption=String(row.text||row.en||row.key);
+  box.append(top,el("h2",caption.length>120?caption.slice(0,120)+"…":caption),
+             el("span",row.path||row.key,"identity"));
+  const summary=el("div",null,"tags");
+  if (item.scope) summary.append(el("span","本档最强依据 · "+item.scope,"meta"));
+  for (const t of labels) summary.append(tag(t));
+  box.append(summary);
+  if (row.reason) box.append(el("p",row.reason,"hint"));
+  box.append(fold("词典原文、译文与定位依据",()=>{
+    const body=el("div");
+    body.append(facts([["英文",row.en],["官方简中",row.official],["精校",row.text],["分支",row.branch||"单值"]]));
+    for (const [caption,ids] of [["已定位控件",row.controls],["候选控件 · 未确证",row.candidates]]) {
+      if (!ids?.length) continue;
+      body.append(el("h3",caption));
+      for (const cid of ids) {
+        const field=el("div",null,"line");
+        field.append(btn(cid,()=>jump(cid),"link"));
+        const cfg=own(index.controls,cid);
+        if (cfg) field.append(raw("查看原始样式",cfg));
+        body.append(field);
+      }
+    }
+    return body;
+  },"fold",!row.ids?.length));
+  return box;
+}
+function identifier(row) { return row.n==null ? "无序号" : "#"+row.n; }
+let viewerActivity=Promise.resolve();
+function createViewer(index,reader) {
+  const list=$("results"), query=$("query"), filter=$("flag"), detail=$("detail");
+  const items=makeIndex(index), scaleButtons=[...document.querySelectorAll("[data-scale]")];
+  let scale=150, matched=[], selected=null, page=0, seq=0, timer=0;
+  $("total").textContent=count(items.length);
+  const possible=new Set(flags);
+  for (const item of items) for (const labels of Object.values(item.row.flags||{})) for (const t of labels) possible.add(t);
+  for (const key of possible) {
+    const opt=el("option",key); opt.value=key; filter.append(opt);
+  }
+  function rankAll() {
+    let revised=0, left=0;
+    for (const item of items) {
+      const labels=labelsFor(item.row,scale);
+      item.labels=labels;
+      item.scope=item.row.scope?.[String(scale)];
+      item.basis=own({"净宽回放":0,"条件模型":1,"仅上界":2,"仅进位":3,"仅探针":4,"仅候选":5,"未测":6},item.scope)??6;
+      item.rank=priority(labels)+(["仅候选","仅探针"].includes(item.scope)?7:0);
+      if (hasAny(labels,revisions)) revised++;
+      if (hasAny(labels,unresolved)) left++;
+    }
+    items.sort(priorityOrder);
+    $("revision").textContent=count(revised);
+    $("remaining").textContent=count(left);
+    $("list-title").textContent=scale+"% 分支列表";
+    for (const b of scaleButtons) b.setAttribute("aria-pressed",String(Number(b.dataset.scale)===scale));
+  }
+  function jump(q) {
+    query.value=q; filter.value=""; refilter(false);
+  }
+  function choose(item,scroll) {
+    selected=item;
+    const token=++seq, current=()=>token===seq;
+    showList();
+    if (!item) {
+      detail.replaceChildren(el("p","没有匹配的分支。可清除检索或切换比例。","empty"));
+      detail.setAttribute("aria-busy","false");
+      viewerActivity=Promise.resolve(); return;
+    }
+    const section=el("div"), loading=el("p","读取本分支的离线记录…","empty");
+    detail.replaceChildren(branchHeader(item,index,jump),loading,section);
+    detail.setAttribute("aria-busy","true");
+    if (scroll && window.matchMedia("(max-width: 760px)").matches) detail.scrollIntoView({block:"start"});
+    viewerActivity=reader(item.row.ids||[],current).then(records=>{
+      if (!current()) return;
+      loading.hidden=true;
+      gallery(section,records,scale,filter.value,index,jump,query.value);
+    }).catch(error=>{
+      if (!current()) return;
+      loading.hidden=false;
+      loading.textContent="本分支的数据块无法读取。可切换到其他分支，或重新打开完整单文件。";
+      console.error(error);
+    }).finally(()=>{ if (current()) detail.setAttribute("aria-busy","false"); });
+  }
+  function showList() {
+    const total=Math.ceil(matched.length/listSize);
+    $("count").textContent=count(matched.length)+" 个分支";
+    $("page").textContent=total?"第 "+(page+1)+" / "+total+" 页":"无结果";
+    $("prev").disabled=!page; $("next").disabled=page+1>=total;
+    list.replaceChildren();
+    if (!total) list.append(el("p","没有符合条件的分支。","empty"));
+    for (const item of matched.slice(page*listSize,(page+1)*listSize)) {
+      const {row,labels}=item;
+      const b=btn("",()=>choose(item,true),"item");
+      b.setAttribute("aria-current",String(item===selected));
+      const head=el("span",null,"spread");
+      head.append(el("span",identifier(row)+" · "+(row.module||row.state||"词条"),"meta"));
+      const pills=el("span",null,"badges");
+      const marked=filter.value && labels.includes(filter.value) ? [filter.value] : [];
+      const ordered=[...new Set([...marked,...hot.filter(k=>labels.includes(k)),...labels])];
+      for (const t of ordered.slice(0,2)) pills.append(tag(t));
+      head.append(pills);
+      const caption=String(row.text||row.en||row.key).replace(/\s+/g," ");
+      b.append(head,el("span",caption.length>60 ? caption.slice(0,60)+"…" : caption,"preview"),
+               el("span",row.path||row.key,"identity"));
+      list.append(b);
+    }
+  }
+  function refilter(keep) {
+    clearTimeout(timer);
+    matched=filterRows(items,query.value,filter.value);
+    const at=keep?matched.indexOf(selected):-1;
+    page=at<0?0:Math.floor(at/listSize);
+    list.scrollTop=0;
+    choose(matched[at<0 ? 0 : at],false);
+  }
+  function turn(delta) {
+    const start=(page+delta)*listSize;
+    if (start<0 || start>=matched.length) return;
+    page+=delta; list.scrollTop=0; choose(matched[start],false);
+  }
+  $("prev").addEventListener("click",()=>turn(-1));
+  $("next").addEventListener("click",()=>turn(1));
+  $("reset").addEventListener("click",()=>{ jump(""); query.focus(); });
+  query.addEventListener("input",()=>{
+    clearTimeout(timer); ++seq;
+    timer=setTimeout(()=>refilter(false),100);
+  });
+  query.addEventListener("change",()=>refilter(false));
+  filter.addEventListener("change",()=>refilter(false));
+  for (const b of scaleButtons) b.addEventListener("click",()=>{
+    scale=Number(b.dataset.scale); rankAll(); refilter(true);
+  });
+  for (const b of document.querySelectorAll("[data-query]")) b.addEventListener("click",()=>jump(b.dataset.query));
+  rankAll(); refilter(false);
+  $("main").setAttribute("aria-busy","false");
+  return viewerActivity;
+}
+async function load() {
+  const index=await unpack(packed.index);
+  return createViewer(index,recordReader(packed));
+}
+const viewerBoot=load().catch(error=>{
+  $("detail").replaceChildren(el("h2","离线索引未能解包"),
+    el("p","请使用支持 gzip 解包的浏览器，打开生成后的完整 HTML 单文件。","hint"));
+  $("count").textContent="读取失败";
+  $("main").setAttribute("aria-busy","false");
+  console.error(error);
+});
+</script>
+</body>
+</html>

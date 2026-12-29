@@ -14,12 +14,12 @@
   "paused": [
     "22 条暂译待补证，详见 UoC2-ZH/release/v1.5.3/后续版本待校对.csv",
     "UI-04、UI-07 暂缓，UI-09 固定英文归 R1",
-    "v1.6.0 已完成 E1 建表和动态净宽与参数研究。全量风险扫描、E2–E4 和后续基础版本尚未启动。v2.0.0 为长期目标",
+    "v1.6.0 已完成 E1 第三阶段离线扫描。部分位置仅有上界或缺少可验证净宽，E2–E4 和后续基础版本尚未启动。v2.0.0 为长期目标",
     "R1 仅规划独立可行性研究，不开发运行时补丁，不阻塞两包发版",
     "H1 史实指挥官补全与考证仅存档方案评估，暂不立项，未排期，见 ROADMAP.md",
     "编辑器布局与任务目标判定一起延期。后续核对塔曼截止回合、摩拉维亚-布拉格战役战俘数恰好达到 135 的结算。"
   ],
-  "next_action": "精校 v1.5.3 与增强 v1.1.0 保持正式配套。E1 第二阶段离线研究完成，建议下一步按可验证控件进行三套文本比较，优先复核 9341 的末括号换行，待授权。D3 Alpha 3 等待用户确认试装，尚未实机。",
+  "next_action": "精校 v1.5.3 与增强 v1.1.0 保持正式配套。建议继续离线核对 509、537 等卡面和 9341 等续行标点，待授权。D3 Alpha 3 试装包未安装，等待确认后再实机。",
   "evidence": "v1.5.3-stable-acceptance.md",
   "enhancement": {
     "version": "v1.1.0",
@@ -94,13 +94,13 @@
   },
   "layout_e1": {
     "target": "v1.6.0",
-    "phase": 2,
-    "stage": "dynamic_width_and_arguments_verified",
+    "phase": 3,
+    "stage": "risk_scan_verified",
     "baseline": "v1.5.3",
     "enhanced": "v1.1.0",
-    "report": "UoC2-ZH/reports/layout-e1/phase2/ACCEPTANCE.md",
-    "index": "UoC2-ZH/reports/layout-e1/phase2/动态宽度与参数.html",
-    "summary": "UoC2-ZH/reports/layout-e1/phase2/summary.json",
+    "report": "UoC2-ZH/reports/layout-e1/phase3/ACCEPTANCE.md",
+    "index": "UoC2-ZH/reports/layout-e1/phase3/排版风险扫描.html",
+    "summary": "UoC2-ZH/reports/layout-e1/phase3/summary.json",
     "branches": 16851,
     "keys": 16796,
     "by_branch": {
@@ -141,6 +141,63 @@
       ],
       "evidence": "offline",
       "pixel_comparison": false
+    },
+    "phase2": {
+      "index": "UoC2-ZH/reports/layout-e1/phase2/动态宽度与参数.html",
+      "summary": "UoC2-ZH/reports/layout-e1/phase2/summary.json",
+      "report": "UoC2-ZH/reports/layout-e1/phase2/ACCEPTANCE.md"
+    },
+    "full_inventory_scanned": true,
+    "risk_scan": {
+      "records": 149253,
+      "reference_ui_scale": 150,
+      "ignore_system_ui_scaling": true,
+      "branches_by_strongest_evidence_150": {
+        "仅上界": 6139,
+        "仅候选": 839,
+        "仅探针": 55,
+        "仅进位": 3917,
+        "净宽回放": 5121,
+        "未测": 302,
+        "条件模型": 478
+      },
+      "candidate_branch_pairs": 1772,
+      "branches_with_alert_by_profile_150": {
+        "replay": {
+          "base": 284,
+          "en": 74,
+          "enhanced": 142,
+          "official": 228
+        },
+        "model": {
+          "base": 11,
+          "en": 4,
+          "enhanced": 1,
+          "official": 7
+        },
+        "bound": {
+          "base": 488,
+          "en": 25,
+          "enhanced": 4,
+          "official": 433
+        },
+        "any_basis": {
+          "base": 775,
+          "en": 101,
+          "enhanced": 147,
+          "official": 664
+        }
+      },
+      "enhanced_replay_150": {
+        "孤立标点": 102,
+        "截行": 0,
+        "超出上界": 0,
+        "超宽": 40
+      },
+      "enhanced_new_or_worse_150": 88,
+      "evidence": "offline",
+      "full_pixel_comparison": false,
+      "d3_enabled": false
     }
   }
 }

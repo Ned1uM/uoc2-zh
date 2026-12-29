@@ -20,8 +20,9 @@ python -B -X utf8 tools/project_status.py
 - **复验**　按[正式版验收](reports/v1.5.3-stable-acceptance.md)与[补缺规则](../MAINTENANCE.md#按清单加入缺键)操作。`check_release_153.py` 核验来源候选。另比对正式 ZIP 和两份 CSV 的实际指纹。历史 118 条通过 `check_revisions_152.py --historical` 重放。新改译见[专项表](reports/v1.5.3-military.csv)。不要用旧版 adjudicate.py 或 check_units.py 重写分片。
 - **增强进度**　[增强 v1.1.0](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md) 从 v1.1.0-rc.1 原样转正，六关实测、三关撤回抽查和塔林完成态通过。D1、D2 转入维护与回归。[D3 Alpha 3](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d3-alpha3/UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md) 试装包已通过离线验收，待确认安装。不得把试装样式并入 E1 正式配套。
 - **排版**　[E1 第一阶段](reports/layout-e1/)已完成建表及复现检查。查询正式分支、参数与共用位置先用新索引，旧调用索引保留溯源。1,132 个分支尚无确认位置。
-- **动态净宽与参数**　[E1 第二阶段](reports/layout-e1/phase2/)已离线复现。358 组带类型实参，4 个键待查。按条件核对净宽和组合文本，保留 9341 在途浮窗末括号换行的离线证据。尚未按三套文本全库判定。
-- **边界**　UI-04、UI-07 暂缓，UI-09 仅登记。E1 全量测宽、E2–E4 和后续基础版本尚未启动。R1 仅规划，H1 仅存档评估。以[路线图](../ROADMAP.md)和[台账](../FEEDBACK.md)为准。
+- **动态净宽与参数**　[E1 第二阶段](reports/layout-e1/phase2/)已离线复现。358 组带类型实参，4 个键待查。战斗信息样本 13、14 和居中跨度按[第三阶段修订](reports/layout-e1/phase3/ACCEPTANCE.md)解释。
+- **风险核对**　[E1 第三阶段](reports/layout-e1/phase3/)已将全部 16,851 个分支列入扫描。先看 150% 下的同一控件与状态，再核对两档辅助比例。保留 9341 的末括号证据，卡面和司令部详情按各自入口判断。上界和候选均不能证明适配。
+- **边界**　UI-04、UI-07 暂缓，UI-09 仅登记。E1 尚有证据缺口。E2–E4 和后续基础版本尚未启动。R1 仅规划，H1 仅存档评估。以[路线图](../ROADMAP.md)和[台账](../FEEDBACK.md)为准。
 
 ## 技能调用
 

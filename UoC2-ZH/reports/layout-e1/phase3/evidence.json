@@ -1,0 +1,1437 @@
+{
+  "groups": {
+    "direct": {
+      "badge_sha256": "3aa047c08d5f7ecff01327f7e5e4de5a8c53f39dd5acc9b311866671cf4119f3",
+      "combat_modules": {
+        "lib/uoc2/common/sheets/combat_sheet.pyc": "5ff51d1cc952bdfcfe841c671fd437bff861e930048692046dbad9c63cfbafab",
+        "lib/uoc2/state/game/combat.pyc": "732610916d66bf468b484783284e3683e8d135a804a0be5f179db6f0050eea84"
+      },
+      "combat_revisions": {
+        "13": [
+          "id_combat_sheet_attacker_loss_shift",
+          "+1",
+          "veteran",
+          "常规攻击，老兵修正 +1"
+        ],
+        "14": [
+          "id_combat_sheet_attacker_loss_shift_elastic_defense",
+          "-1",
+          "green",
+          "弹性防御，交换前守方为新兵且装甲修正为 1，交换后取负"
+        ]
+      },
+      "counts": {
+        "hq_sheet#general_name": 825,
+        "hq_sheet#hq_name": 1155,
+        "sheet:combat#condition": 57,
+        "sheet:combat#info_font": 147,
+        "sheet:combat#title_font": 24,
+        "sheet:legend#subtitle_font": 18,
+        "sheet:legend#title_font": 3,
+        "sheet:objective#subtitle_font": 3,
+        "sheet:objective#title_font": 828,
+        "sheet:score#subtitle_font": 3,
+        "sheet:score#title_font": 828
+      },
+      "draw_sha256": "1bd5d4587f4a778d77d8f359ffa2c38ba1db4a4b9c5d5b69e0a38a66e4f8ecfe",
+      "hq_modules": {
+        "d3/d3_cp.py": "0e6b173258a01a9fd72601135e99c618ab961726f00508d35d075e46ec70e4ab",
+        "d3/d3_css.py": "16e1bc219ff9de778647c3ba38bc5dbcee45f35b3f5f9605efe68a3bfade9116",
+        "d3/d3_layout.py": "f4a4de6e8d535b9c18b28ddd7d9945d7364f38f541c26ccc0992cd8acc06a503"
+      }
+    },
+    "multiline": {
+      "bullet_replay": {
+        "fixture_gaps": {},
+        "instances": 51,
+        "official_image_headers": {
+          "_packages/base/assets/surfaces/nationality/us/hq_menu_flag.png": "098e6d485283345d85a51960b55a07a37ef41cb3ebda31f48a84924241d10e24"
+        },
+        "replay_profiles": {
+          "base": 747,
+          "en": 747,
+          "official": 747
+        }
+      },
+      "by_profile": {
+        "base": {
+          "原生尾空白超宽": 106,
+          "尾标点": 348,
+          "样本": 10395,
+          "裁切": 0,
+          "非空文字超宽": 0
+        },
+        "en": {
+          "原生尾空白超宽": 0,
+          "尾标点": 0,
+          "样本": 10392,
+          "裁切": 0,
+          "非空文字超宽": 0
+        },
+        "enhanced": {
+          "原生尾空白超宽": 106,
+          "尾标点": 348,
+          "样本": 10395,
+          "裁切": 0,
+          "非空文字超宽": 0
+        },
+        "official": {
+          "原生尾空白超宽": 1,
+          "尾标点": 412,
+          "样本": 10392,
+          "裁切": 0,
+          "非空文字超宽": 0
+        }
+      },
+      "controls": 88,
+      "english_image_headers": {
+        "_packages/base/assets/surfaces/campaign/sidebar_current.png": "f7bad539fe8d4166fae9c6a5aa33af38eb15666037241fb1b5ebfe85aea8206b",
+        "_packages/base/assets/surfaces/campaign/sidebar_locked.png": "f7bad539fe8d4166fae9c6a5aa33af38eb15666037241fb1b5ebfe85aea8206b",
+        "_packages/base/assets/surfaces/campaign/sidebar_strategic.png": "38f7024d8e52118c82d314f104c1bbe3ce3fdedaf8dee719530cf41a1f68084d",
+        "_packages/base/assets/surfaces/levels/libela_h_bg_neutral.png": "b01a7e30c37e15c185ec45fbedd3b727f5da4767b4f79fbcea0810ed6341ef84",
+        "_packages/base/assets/surfaces/milestones/west/a_third_front/sash.png": "7710e72b05245b61d8a7a43d10a37b39f294a751fc10fa660246deb3cfc0762c",
+        "_packages/base/assets/surfaces/nationality/polish/hq_menu_flag.png": "098e6d485283345d85a51960b55a07a37ef41cb3ebda31f48a84924241d10e24",
+        "_packages/base/assets/surfaces/nationality/us/hq_menu_flag.png": "098e6d485283345d85a51960b55a07a37ef41cb3ebda31f48a84924241d10e24"
+      },
+      "keys": 2836,
+      "layout_source_sha256": {
+        "_packages/base/config/ui/css/reminder.css": "2faf39f24c5f957be9364458771ae0273a6852afccf2d2441b899e61a653c22d",
+        "_packages/base/config/ui/css/tooltip_hq_action.css": "739b49bfc437e243e3980ff0dfacbf2f680857b98f0e44d41820a459514620e6",
+        "_packages/base/config/ui/css/tooltip_hq_menu_spec.css": "30daed35f4e57e581f60d8ae0e3682d7fc13c6983f902230ad498a7cdf5f0779",
+        "_packages/base/config/ui/css/tooltip_legend.css": "4a958afeea4e55e3b1148dede2ccb12b97f1ddd6133e080f5dbab91d7ed3e845",
+        "_packages/base/config/ui/css/tooltip_sheet.css": "739b49bfc437e243e3980ff0dfacbf2f680857b98f0e44d41820a459514620e6",
+        "_packages/base/config/ui/yml/reminder.yml": "54b14156f4c50fe36b523f6397d636068c69eb63ecde1e30bfe22dc99e9c7dc5",
+        "_packages/base/config/ui/yml/tooltip_hq_action.yml": "8e97aa3c34f8cbafb5cec107788abe62f8bcacbc2109f5487431f4274a7b0530",
+        "_packages/base/config/ui/yml/tooltip_hq_menu_spec.yml": "67607fc69f61de71159c95717ff4feb52f15c903ba164135bf49fec7fc1afb72",
+        "_packages/base/config/ui/yml/tooltip_legend.yml": "c4971fddc5d721fd3e58f3ac5ba0a37a957ad514a132b2685b2f140a24b16b1c",
+        "_packages/base/config/ui/yml/tooltip_sheet.yml": "a0525d2bf54c8b742b8a98842bcf4eb7016169341c6e9ace6bb13a5267b8f4cd",
+        "_packages/base/config/ui/yml/tooltip_theater.yml": "aca2698895b4f7a79f1723c15620e0700abf8fd83bb66542a8ac5940d4084153",
+        "_packages/dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml": "f160daea3ba1b2b028f92815a48c9591c830786e43a8a9b67be0e79d2957f72f",
+        "_packages/dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/units.yml": "1310133a5c78734db047fa6a8fd86d1c5f47b4d0e14df738d733a6fcf94b8a57",
+        "d3_css.py": "16e1bc219ff9de778647c3ba38bc5dbcee45f35b3f5f9605efe68a3bfade9116",
+        "d3_layout.py": "f4a4de6e8d535b9c18b28ddd7d9945d7364f38f541c26ccc0992cd8acc06a503",
+        "lib/engine/ui/widgets/multiline.pyc": "82c89f923b720c63d5b02712d8ae17ae290740fd4ffcd1b114d799b10db6d09a",
+        "lib/uoc2/common/tooltips.pyc": "35ff21e5d04735722b006a86d89a0f506cece2540185d895ed03b5415eefb615",
+        "lib/uoc2/game_world/ctrl.pyc": "627bfd2875afd01e7ae9e1239d377fbf8fd9db24eed02541ecdc1ab37cb2fee9",
+        "lib/uoc2/game_world/hq_ctrl.pyc": "d78e6320b34fcdf22e12ad3c3da18f4f25a285cf3aafa38ee657ee236b763a00",
+        "lib/uoc2/game_world/theater_ctrl.pyc": "e177540706a4eb920db2b3931793462e057e6fa50707746c22a8bb2bf0fad5bd",
+        "lib/uoc2/main_screen/campaign_ctrl.pyc": "9ac7f7c256c3ac5861618c5b7fcdad0b5891af1341343dacfd45349a46f3c56d"
+      },
+      "live_game_tested": false,
+      "missing_profiles": {
+        "base": {},
+        "en": {
+          "此语言版本无完整可试排原值": 3
+        },
+        "enhanced": {},
+        "official": {
+          "此语言版本无完整可试排原值": 3
+        }
+      },
+      "profile_scope": "口径为原生分词与窗口本地宽度，屏幕边缘、渲染图层及整页实际位置待核。",
+      "records": 10395,
+      "reminder_replay": {
+        "fixture_gaps": {},
+        "records": 15
+      },
+      "resolved_chinese": 246,
+      "resolved_english": 246,
+      "unmeasured": {
+        "参数样本缺已确认窗口净宽": [
+          [
+            "id_command_points_turn",
+            "tooltip_enroute_hq#text_cp"
+          ],
+          [
+            "id_super_tooltip_difficulty_bullet_deck_size",
+            "tooltip_difficulty#bullet"
+          ],
+          [
+            "id_super_tooltip_difficulty_bullet_extra_prestige",
+            "tooltip_difficulty#bullet"
+          ],
+          [
+            "id_super_tooltip_difficulty_bullet_free_cards",
+            "tooltip_difficulty#bullet"
+          ],
+          [
+            "id_super_tooltip_difficulty_bullet_hq_range",
+            "tooltip_difficulty#bullet"
+          ],
+          [
+            "id_super_tooltip_difficulty_bullet_turns_objectives",
+            "tooltip_difficulty#bullet"
+          ],
+          [
+            "id_super_tooltip_difficulty_bullet_turns_scenario",
+            "tooltip_difficulty#bullet"
+          ],
+          [
+            "id_tooltip_eq_infantry_1",
+            "tooltip_hq_menu_eq_infantry#text_1"
+          ],
+          [
+            "id_tooltip_eq_infantry_2",
+            "tooltip_hq_menu_eq_infantry#text_2"
+          ]
+        ],
+        "片段需完整组句": [
+          [
+            "id_afhq",
+            "briefing#adjustment"
+          ],
+          [
+            "id_afhq",
+            "briefing#kia"
+          ],
+          [
+            "id_commando_supremo",
+            "briefing#adjustment"
+          ],
+          [
+            "id_commando_supremo",
+            "briefing#kia"
+          ],
+          [
+            "id_dak",
+            "briefing#adjustment"
+          ],
+          [
+            "id_dak",
+            "briefing#kia"
+          ],
+          [
+            "id_ghq",
+            "briefing#adjustment"
+          ],
+          [
+            "id_ghq",
+            "briefing#kia"
+          ],
+          [
+            "id_hq_name_brief_11_dot__SS_minus_PzAOK",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_1_dot__SS_PzK",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_1st_Tank",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_1st_Ukrainian",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_2_dot__Hadsereg",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_2nd_Tank",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_2nd_Ukrainian",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_3_dot__Hadsereg",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_3rd_Guards_Tank",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_4th_Tank",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_5th_Guards_Tank",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_6_dot__Armee",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_6th_Tank",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_8_dot__Armata",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_AOK_10",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_AOK_11",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_AOK_17",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_AOK_6",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_AOK_7",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_AOK_9",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Arm_e_B",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Armata_3",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Aunuksen_Ryhm_",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Belorussian",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_British_2nd",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_British_8th",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Bryansk_Front",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Canadian_1st",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Central_Front",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Comando_Eritrea",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_DAK",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_East_Africa",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_French_1st",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_HG_A",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_HG_B",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_HG_Mitte",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_HG_Nord",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_HG_S_d",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_II_dot__SS_minus_PzK",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Kalinin",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Kannaksen_Ryhm_",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Leningrad",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Northwestern",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_OKH",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_PzAOK_4",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_PzAOK_5",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_PzAOK_6",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_PzG_1",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_PzG_2",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_PzG_3",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_PzG_4",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_PzG_Kleist",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Pz_minus_AOK_1",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Pz_minus_AOK_4",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_STAVKA_Reserves",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Sonderk_dot__Syrien",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_South_Front",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Southern",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Southwestern",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Stalingrad",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Steppe_Front",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Sudan_",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_T_Force",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_US_1st",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_US_3rd",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_US_5th",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_US_7th",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_US_9th",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_US_II_dot_",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Volkhov",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Voronezh",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Voronezh_Front",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_West_Front",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Western",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_Western_Desert",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_XIII_Corps",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_XXI_Corpo",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_XXX_Corps",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_XX_Corpo__lparenthesis_M_rparenthesis_",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_X_Corpo",
+            "reminder#item_notification"
+          ],
+          [
+            "id_hq_name_brief_X_Corps",
+            "reminder#item_notification"
+          ],
+          [
+            "id_mec",
+            "briefing#adjustment"
+          ],
+          [
+            "id_mec",
+            "briefing#kia"
+          ],
+          [
+            "id_ob_sud",
+            "briefing#adjustment"
+          ],
+          [
+            "id_ob_sud",
+            "briefing#kia"
+          ],
+          [
+            "id_okh",
+            "briefing#adjustment"
+          ],
+          [
+            "id_okh",
+            "briefing#kia"
+          ],
+          [
+            "id_okw",
+            "briefing#adjustment"
+          ],
+          [
+            "id_okw",
+            "briefing#kia"
+          ],
+          [
+            "id_shaef",
+            "briefing#adjustment"
+          ],
+          [
+            "id_shaef",
+            "briefing#kia"
+          ]
+        ]
+      }
+    },
+    "other": {
+      "by_type": {
+        "advance": 71187,
+        "bound": 468,
+        "model": 4809,
+        "probe": 213
+      },
+      "gaps": {
+        "无可用显示串": 6,
+        "未获得正确类型的参数": 2,
+        "缺少可验证字体": 12
+      },
+      "template": {
+        "controls": 129,
+        "eligible": 531,
+        "image_headers": {
+          "_packages/base/assets/surfaces/campaign/dialog_chip_allies_1.png": "7710e72b05245b61d8a7a43d10a37b39f294a751fc10fa660246deb3cfc0762c",
+          "_packages/base/assets/surfaces/campaign/dialog_lost.png": "7710e72b05245b61d8a7a43d10a37b39f294a751fc10fa660246deb3cfc0762c",
+          "_packages/base/assets/surfaces/campaign/sidebar_current.png": "f7bad539fe8d4166fae9c6a5aa33af38eb15666037241fb1b5ebfe85aea8206b",
+          "_packages/base/assets/surfaces/campaign/sidebar_locked.png": "f7bad539fe8d4166fae9c6a5aa33af38eb15666037241fb1b5ebfe85aea8206b",
+          "_packages/base/assets/surfaces/campaign/sidebar_strategic.png": "38f7024d8e52118c82d314f104c1bbe3ce3fdedaf8dee719530cf41a1f68084d",
+          "_packages/base/assets/surfaces/levels/libela_h_bg_neutral.png": "b01a7e30c37e15c185ec45fbedd3b727f5da4767b4f79fbcea0810ed6341ef84",
+          "_packages/base/assets/surfaces/levels/libela_v_bg_neutral.png": "f590ee3d23cca79c1e5fe57bd35d1232494c9abf7ba560ccc2a2b048f606dad0",
+          "_packages/base/assets/surfaces/nationality/german/hq_menu_flag.png": "098e6d485283345d85a51960b55a07a37ef41cb3ebda31f48a84924241d10e24",
+          "_packages/base/assets/surfaces/nationality/polish/hq_menu_flag.png": "098e6d485283345d85a51960b55a07a37ef41cb3ebda31f48a84924241d10e24",
+          "_packages/base/assets/surfaces/nationality/us/hq_menu_flag.png": "098e6d485283345d85a51960b55a07a37ef41cb3ebda31f48a84924241d10e24",
+          "_packages/base/assets/surfaces/sheet/obj_specialist.png": "42f1ca2ef82259a5d486c0f6e42e47a1bbbfabe792e3fc132ed8ef73e76ef7ec",
+          "_packages/base/assets/surfaces/steps/eq_armor.png": "098e6d485283345d85a51960b55a07a37ef41cb3ebda31f48a84924241d10e24",
+          "_packages/base/assets/surfaces/steps/eq_step.png": "098e6d485283345d85a51960b55a07a37ef41cb3ebda31f48a84924241d10e24",
+          "_packages/base/assets/surfaces/tips/tip_01_text.png": "571c8c8004ba3cbbbd0da9077460fa9ce40191381814fb5e56c4df587a43033f",
+          "_packages/base/assets/surfaces/ui/victory_3_star.png": "7256041e2d75968389ada067271a2f92d19b157cf942d7ac6dc7802b47aa14cf"
+        },
+        "missing": {
+          "模板没有对应节点": [
+            "banner#large_text@action",
+            "banner#small_text@action",
+            "transient_ding#text_content@positive"
+          ],
+          "随内容伸缩或不可见": [
+            "ai_hints#@0.16",
+            "ai_hints#@0.18",
+            "ai_hints#@0.2",
+            "ai_hints#attack",
+            "ai_hints#beam",
+            "ai_hints#cancel",
+            "ai_hints#capture",
+            "ai_hints#classic",
+            "ai_hints#conquer",
+            "ai_hints#delete_ai_hint",
+            "ai_hints#easy",
+            "ai_hints#edit_ai_hint",
+            "ai_hints#front_line",
+            "ai_hints#full_static",
+            "ai_hints#hard",
+            "ai_hints#kill",
+            "ai_hints#move_empty",
+            "ai_hints#normal",
+            "ai_hints#ok",
+            "ai_hints#on_way",
+            "ai_hints#place",
+            "ai_hints#static",
+            "ai_hints#wait",
+            "army_text#title",
+            "banner#large_text",
+            "banner#small_text",
+            "briefing#@1.3.0.0",
+            "briefing#@1.3.1.0",
+            "briefing#scenario_len",
+            "briefing#scenario_name",
+            "briefing#scenario_name_desc",
+            "campaign_bar_conference#difficulty_label",
+            "campaign_bar_conference#main_map",
+            "campaign_bar_conference#menu",
+            "campaign_bar_conference#mode_label",
+            "campaign_bar_conference#score_label",
+            "campaign_bar_conference#undo_space_bottom",
+            "campaign_bar_conference#undo_space_top",
+            "campaign_bar_conference#view_front",
+            "campaign_bar_segment#difficulty_label",
+            "campaign_bar_segment#main_map",
+            "campaign_bar_segment#menu",
+            "campaign_bar_segment#score_label",
+            "campaign_bar_segment#view_front",
+            "campaign_hq_upgrade#@2.0.0",
+            "campaign_hq_upgrade#@2.1.0",
+            "campaign_hq_upgrade#@2.2.0",
+            "campaign_hq_upgrade#close",
+            "campaign_hq_upgrade#engineering_branch_heading_label",
+            "campaign_hq_upgrade#force_pool_branch_heading_label",
+            "campaign_hq_upgrade#intel_branch_heading_label",
+            "campaign_hq_upgrade#logistics_branch_heading_label",
+            "campaign_hq_upgrade#operations_branch_heading_label",
+            "campaign_hq_upgrade#range_heading_label",
+            "campaign_hq_upgrade#range_heading_label_fixed",
+            "campaign_hq_upgrade#range_heading_label_sub",
+            "campaign_hqs#hq_button",
+            "campaign_hqs#label_subgroup",
+            "campaign_hqs#title",
+            "campaign_sidebar_front#front_status_title",
+            "campaign_sidebar_front#objective_desc",
+            "campaign_sidebar_game#hq_name_label",
+            "campaign_sidebar_game#objective_desc",
+            "campaign_sidebar_game#objective_desc_strategic_objectives_list",
+            "campaign_sidebar_game#restart",
+            "campaign_sidebar_game#scenario_status_title",
+            "campaign_sidebar_game#view_history",
+            "campaign_sidebar_strategic#objective_desc",
+            "campaign_sidebar_strategic#strategic_status_title",
+            "continue#continue",
+            "continue#end",
+            "continue#title_label",
+            "defeat#button",
+            "defeat#star_text",
+            "defeat#title",
+            "dialog#cancel",
+            "dialog#label",
+            "dialog#ok",
+            "dialog_confirm#cancel",
+            "dialog_confirm#cancel@observer",
+            "dialog_confirm#confirmation_required",
+            "dialog_confirm#confirmation_required@observer",
+            "dialog_confirm#ok",
+            "dialog_confirm#ok@observer",
+            "edit_campaign#@0.0",
+            "edit_campaign#@0.14",
+            "edit_campaign#@0.16",
+            "edit_campaign#@0.2",
+            "edit_campaign#@0.4",
+            "edit_campaign#@0.7",
+            "edit_campaign#add_campaign_hq",
+            "edit_campaign#add_campaign_unit",
+            "edit_campaign#campaign_unit_type",
+            "edit_campaign#cancel",
+            "edit_campaign#delete_campaign_hq",
+            "edit_campaign#delete_campaign_unit",
+            "edit_campaign#ok",
+            "edit_campaign#set_hq_nationality",
+            "edit_cities_name#cancel",
+            "edit_cities_name#label",
+            "edit_cities_name#map_editor_label",
+            "edit_cities_name#ok",
+            "edit_env#add_env",
+            "edit_env#delete_env",
+            "edit_env#edit_current_env",
+            "edit_env#ok",
+            "edit_env#reset_env",
+            "edit_env#save_env",
+            "edit_env#set_env",
+            "edit_hq#@0.0.0.1",
+            "edit_hq#@0.0.0.13",
+            "edit_hq#@0.0.0.3",
+            "edit_hq#@0.0.0.5",
+            "edit_hq#@0.0.0.7",
+            "edit_hq#@0.0.0.9",
+            "edit_hq#@0.0.1.12",
+            "edit_hq#@0.0.1.2",
+            "edit_hq#@0.0.1.3",
+            "edit_hq#@0.0.1.5",
+            "edit_hq#add_to_fp",
+            "edit_hq#cancel",
+            "edit_hq#delete_eq_spec",
+            "edit_hq#hq_is_enroute",
+            "edit_hq#ok",
+            "edit_hq#open_yml",
+            "edit_hq#set_fp_eq_spec",
+            "edit_hq#set_fp_nationality",
+            "edit_hq#set_general",
+            "edit_hq#set_hq_type",
+            "edit_lci#@0.2",
+            "edit_lci#@0.4",
+            "edit_lci#@0.6",
+            "edit_lci#@0.8",
+            "edit_lci#cancel",
+            "edit_lci#ok",
+            "edit_objective#@0.1.0",
+            "edit_objective#@0.10.0",
+            "edit_objective#@0.11.0",
+            "edit_objective#@0.12.0",
+            "edit_objective#@0.17.0",
+            "edit_objective#@0.18.0",
+            "edit_objective#@0.19.0",
+            "edit_objective#@0.2.0",
+            "edit_objective#@0.3.0",
+            "edit_objective#@0.9.0",
+            "edit_objective#cancel",
+            "edit_objective#delete",
+            "edit_objective#m_equipment",
+            "edit_objective#m_nationality",
+            "edit_objective#m_spec_type",
+            "edit_objective#model",
+            "edit_objective#next_objective",
+            "edit_objective#ok",
+            "edit_objective#open_yml",
+            "edit_objective#primary",
+            "edit_objective#r_card_type",
+            "edit_objective#r_spec_type",
+            "edit_objective#reward",
+            "edit_para_plane#@0.3",
+            "edit_para_plane#@0.5",
+            "edit_para_plane#@0.7",
+            "edit_para_plane#cancel",
+            "edit_para_plane#ok",
+            "edit_para_plane#set_skin",
+            "edit_scenario#@0.0",
+            "edit_scenario#@0.10.0",
+            "edit_scenario#@0.11.0",
+            "edit_scenario#@0.12.0",
+            "edit_scenario#@0.15",
+            "edit_scenario#@0.2",
+            "edit_scenario#@0.24",
+            "edit_scenario#@0.4",
+            "edit_scenario#add_variant",
+            "edit_scenario#cancel",
+            "edit_scenario#change_variant",
+            "edit_scenario#delete_variant",
+            "edit_scenario#deployment_0",
+            "edit_scenario#deployment_1",
+            "edit_scenario#ok",
+            "edit_scenario#set_playable_area",
+            "edit_scenario#workshop_upload",
+            "edit_supply_source#@0.1",
+            "edit_supply_source#cancel",
+            "edit_supply_source#ok",
+            "edit_supply_source#open_yml",
+            "edit_supply_source#set_faction",
+            "edit_theater_assets#cancel",
+            "edit_theater_assets#ok",
+            "edit_unit#@0.1",
+            "edit_unit#@0.12",
+            "edit_unit#@0.14",
+            "edit_unit#@0.17",
+            "edit_unit#@0.3",
+            "edit_unit#cancel",
+            "edit_unit#ok",
+            "edit_unit#open_yml",
+            "edit_unit#set_unit_defense",
+            "edit_unit#set_unit_entrenched",
+            "edit_unit#set_unit_hq",
+            "edit_unit#set_unit_level",
+            "edit_unit#set_unit_spec_0",
+            "edit_unit#set_unit_spec_1",
+            "edit_unit#set_unit_spec_2",
+            "edit_unit#unit_is_enroute",
+            "edit_unit#unit_motorized",
+            "edit_unit#unit_spec_active_0",
+            "edit_unit#unit_spec_active_1",
+            "edit_unit#unit_spec_active_2",
+            "edit_unit#unit_supply_dump",
+            "env_fog#@1.1",
+            "env_fog#@1.3",
+            "env_fog#@1.5",
+            "env_fog#@1.7",
+            "env_fog#@1.9",
+            "env_fog#title",
+            "env_post#@1.1",
+            "env_post#@1.11",
+            "env_post#@1.13",
+            "env_post#@1.3",
+            "env_post#@1.5",
+            "env_post#@1.7",
+            "env_post#@1.9",
+            "env_post#title",
+            "env_sun#@1.1",
+            "env_sun#@1.11",
+            "env_sun#@1.13",
+            "env_sun#@1.3",
+            "env_sun#@1.5",
+            "env_sun#@1.7",
+            "env_sun#@1.9",
+            "env_sun#title",
+            "env_water#@1.1",
+            "env_water#@1.11",
+            "env_water#@1.13",
+            "env_water#@1.15",
+            "env_water#@1.3",
+            "env_water#@1.5",
+            "env_water#@1.7",
+            "env_water#@1.9",
+            "env_water#title",
+            "exit_game#@0.0",
+            "exit_game#no",
+            "exit_game#yes",
+            "exit_game_campaign#@0.0",
+            "exit_game_campaign#yes",
+            "game_hq_upgrade#later",
+            "game_hq_upgrade#title",
+            "game_tips#close",
+            "game_tips#dont_show_on_startup",
+            "gamebar#@0.2.0.0",
+            "gamebar#date",
+            "gamebar#menu",
+            "gamebar#supply_title",
+            "gamebar#transport_title",
+            "gamebar_deployment#@0.2.0.0",
+            "gamebar_deployment#date",
+            "gamebar_deployment#menu",
+            "gamebar_deployment#mode_label",
+            "gamebar_deployment#supply_title",
+            "gamebar_deployment#transport_title",
+            "gamebar_history#@0.2.0.0",
+            "gamebar_history#date",
+            "gamebar_history#menu",
+            "gamebar_history#mode_label",
+            "gamebar_nonphasing#@0.2.0.0",
+            "gamebar_nonphasing#date",
+            "gamebar_nonphasing#menu",
+            "gamebar_nonphasing#playback_text_1",
+            "gamebar_nonphasing#playback_text_2",
+            "hotseat_turn_dialog#continue",
+            "hotseat_turn_dialog#turn",
+            "hq_bar#engineering_branch_name",
+            "hq_bar#force_pool_branch_name",
+            "hq_bar#intel_branch_name",
+            "hq_bar#logistics_branch_name",
+            "hq_bar#operations_branch_name",
+            "hq_menu_titled_allies#label_subgroup",
+            "hq_menu_titled_allies#titlebar_label_1",
+            "hq_menu_titled_allies#titlebar_label_2",
+            "hq_menu_titled_axis#label_subgroup",
+            "hq_menu_titled_axis#titlebar_label_1",
+            "hq_menu_titled_axis#titlebar_label_2",
+            "hq_menu_titled_brass#label_subgroup",
+            "hq_menu_titled_brass#titlebar_label_1",
+            "hq_menu_titled_brass#titlebar_label_2",
+            "hq_menu_titled_neutral#label_subgroup",
+            "hq_menu_titled_neutral#titlebar_label_1",
+            "hq_menu_titled_neutral#titlebar_label_2",
+            "hq_menu_titled_soviet#label_subgroup",
+            "hq_menu_titled_soviet#titlebar_label_1",
+            "hq_menu_titled_soviet#titlebar_label_2",
+            "main_dialog_new_campaign#cancel",
+            "main_dialog_new_campaign#ok",
+            "main_dialog_new_game#ai",
+            "main_dialog_new_game#cancel",
+            "main_dialog_new_game#hotseat",
+            "main_dialog_new_game#ok",
+            "main_dialog_new_map#cancel",
+            "main_dialog_new_map#ok",
+            "main_dialog_new_scenario#cancel",
+            "main_dialog_new_scenario#ok",
+            "main_screen_selector_base#back_button",
+            "options_bg#reset",
+            "options_bg#title",
+            "options_general#@1.0.11.0",
+            "options_general#@1.0.5.0",
+            "options_general#@1.0.5.4",
+            "options_general#@1.0.6.0",
+            "options_general#@1.0.7.0",
+            "options_general#apply_resolution",
+            "options_general#colorblind_menu",
+            "options_general#fps_limit",
+            "options_general#fps_limit_title",
+            "options_general#language_menu",
+            "options_video#@1.0.0.0",
+            "options_video#@1.0.3.0",
+            "options_video#@1.0.4.0",
+            "options_video#@1.0.5.0",
+            "options_video#@1.0.6.0",
+            "options_video#@1.0.7.0",
+            "options_video#preset_menu",
+            "options_video#shadow_quality_menu",
+            "options_video#smoothing_menu",
+            "options_video#terrain_quality_menu",
+            "options_video#texture_quality_menu",
+            "progress#label",
+            "reminder#cancel",
+            "reminder#end_turn",
+            "reminder#scenario_name",
+            "save_changes#cancel",
+            "save_changes#no",
+            "save_changes#yes",
+            "sc_add_unit#unit_type",
+            "scbar#menu",
+            "scenario_editor_toolbox#add_campaign_hq",
+            "scenario_editor_toolbox#add_campaign_unit",
+            "scenario_editor_toolbox#campaign",
+            "scenario_editor_toolbox#cycle_entities_on_hex",
+            "scenario_editor_toolbox#delete_selected_entity",
+            "scenario_editor_toolbox#edit_ai_hints",
+            "scenario_editor_toolbox#edit_bridges",
+            "scenario_editor_toolbox#edit_campaign",
+            "scenario_editor_toolbox#edit_env",
+            "scenario_editor_toolbox#edit_playable_area",
+            "scenario_editor_toolbox#edit_scenario",
+            "scenario_editor_toolbox#edit_selected_entity",
+            "scenario_editor_toolbox#edit_theater_assets",
+            "scenario_editor_toolbox#live_faction",
+            "scenario_editor_toolbox#package",
+            "scenario_editor_toolbox#paint",
+            "scenario_editor_toolbox#place_bb",
+            "scenario_editor_toolbox#place_lci",
+            "scenario_editor_toolbox#place_objective",
+            "scenario_editor_toolbox#place_para_plane",
+            "scenario_editor_toolbox#place_stragglers",
+            "scenario_editor_toolbox#place_supply",
+            "scenario_editor_toolbox#place_supply_source",
+            "scenario_editor_toolbox#propagate_to_variants",
+            "scenario_editor_toolbox#quit",
+            "scenario_editor_toolbox#redo",
+            "scenario_editor_toolbox#save",
+            "scenario_editor_toolbox#scenario",
+            "scenario_editor_toolbox#set_camera_position",
+            "scenario_editor_toolbox#undo",
+            "scenario_editor_toolbox#variant",
+            "tooltip#tooltip_text",
+            "tooltip_hq_menu_spec#@0.1.0",
+            "tooltip_hq_menu_spec#@0.2.0",
+            "tooltip_hq_menu_spec#@0.3.0",
+            "tooltip_hq_menu_spec#@0.4.0",
+            "tooltip_hq_menu_step#armor_text",
+            "tooltip_hq_menu_step#infantry_text",
+            "transient_message#text_content",
+            "tutorial_bg#next",
+            "tutorial_bg#next@campaign",
+            "tutorial_bg#title",
+            "tutorial_bg#title@campaign",
+            "victory#@1.0.2.0",
+            "victory#@1.2.0",
+            "victory#@1.3.0",
+            "victory#@1.4.0",
+            "victory#button",
+            "victory#comment_units",
+            "victory#enemy_kia_text",
+            "victory#enemy_prisoners_text",
+            "victory#save",
+            "victory#score_text",
+            "victory#star_text",
+            "victory#supply_text",
+            "victory#title",
+            "victory#victory_text",
+            "warning_dialog#ok",
+            "workshop_item_create#@0.0",
+            "workshop_item_create#@0.2",
+            "workshop_item_create#@0.5",
+            "workshop_item_create#cancel",
+            "workshop_item_create#item_visibility",
+            "workshop_item_create#ok",
+            "workshop_item_create#steam_legal"
+          ]
+        },
+        "stable_frames": 774,
+        "windows": 80
+      }
+    },
+    "panels": {
+      "checks_before_grouping": 235206,
+      "checks_by_control": {
+        "sheet:objective#bonus_description_font": 32802,
+        "sheet:objective#bonus_font": 3,
+        "sheet:objective#bonus_name_font": 32316,
+        "sheet:objective#deadline": 6624,
+        "sheet:objective#objective_font": 58413,
+        "sheet:score#campaign_total": 9,
+        "sheet:score#objective_font": 90723,
+        "sheet:score#objective_font_turns": 14187,
+        "sheet:score#result": 48,
+        "sheet:score#total_font": 81
+      },
+      "conditional_inputs": {
+        "conditional_samples": {
+          "失败": 5872,
+          "完成": 24849,
+          "未完成": 34801
+        },
+        "distinct_key_events": 30244,
+        "effective_rows": 2810,
+        "excluded_sources": [],
+        "literals": {
+          "Rout Army Group North": "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml#5"
+        },
+        "scenes": 411,
+        "source_rows": 2093,
+        "variants": 108,
+        "visible_by_level": {
+          "classic": 2810,
+          "easy": 2810,
+          "hard": 2810,
+          "normal": 2810
+        },
+        "visible_sources": 2093
+      },
+      "controls": 10,
+      "equivalent_occurrences": 508587,
+      "groups": 34257,
+      "keys": 1377,
+      "methods": [
+        "phase2/p2_panels.py · _rows/_events",
+        "phase2/p2_panel_replay.py · Presenter",
+        "lib/uoc2/common/sheets/objective_sheet.pyc:125–331,337–402",
+        "lib/uoc2/common/sheets/score_sheet.pyc:110–158,175–262",
+        "lib/uoc2/state/entities/objective_models.pyc:185–216,422–429,472–492",
+        "lib/tools/draw.pyc:291–309,312–370",
+        "lib/engine/gl/scratch.pyc:219–230"
+      ],
+      "pairs": 2925,
+      "profile_checks": 940824,
+      "profiles": {
+        "100": {
+          "literals": {
+            "Rout Army Group North": {
+              "objective_min": {
+                "base": -1,
+                "en": 20,
+                "enhanced": 13,
+                "official": -1
+              },
+              "samples": 24,
+              "score_min": {
+                "base": 6,
+                "en": 30,
+                "enhanced": 14,
+                "official": 6
+              },
+              "source": "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml#5"
+            }
+          },
+          "ranges_checked": 5846,
+          "versions": {
+            "base": {
+              "award_max_px": 18,
+              "award_x": 28,
+              "bonus_rect": 48,
+              "icon_gap_min": 1,
+              "native_traces": 1316,
+              "rail": 55,
+              "row": 224
+            },
+            "en": {
+              "award_max_px": 16,
+              "award_x": 28,
+              "bonus_rect": 48,
+              "icon_gap_min": 1,
+              "native_traces": 1316,
+              "rail": 55,
+              "row": 224
+            },
+            "enhanced": {
+              "award_max_px": 18,
+              "award_x": 28,
+              "bonus_rect": 48,
+              "icon_gap_min": 1,
+              "native_traces": 1316,
+              "rail": 55,
+              "row": 232
+            },
+            "official": {
+              "award_max_px": 18,
+              "award_x": 28,
+              "bonus_rect": 48,
+              "icon_gap_min": 1,
+              "native_traces": 1316,
+              "rail": 55,
+              "row": 224
+            }
+          },
+          "witnesses": 11572
+        },
+        "150": {
+          "literals": {
+            "Rout Army Group North": {
+              "objective_min": {
+                "base": 1,
+                "en": 31,
+                "enhanced": 21,
+                "official": 1
+              },
+              "samples": 24,
+              "score_min": {
+                "base": 16,
+                "en": 53,
+                "enhanced": 28,
+                "official": 16
+              },
+              "source": "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml#5"
+            }
+          },
+          "ranges_checked": 5846,
+          "versions": {
+            "base": {
+              "award_max_px": 28,
+              "award_x": 42,
+              "bonus_rect": 72,
+              "icon_gap_min": 1,
+              "native_traces": 1316,
+              "rail": 82,
+              "row": 337
+            },
+            "en": {
+              "award_max_px": 24,
+              "award_x": 42,
+              "bonus_rect": 72,
+              "icon_gap_min": 1,
+              "native_traces": 1316,
+              "rail": 82,
+              "row": 337
+            },
+            "enhanced": {
+              "award_max_px": 28,
+              "award_x": 42,
+              "bonus_rect": 72,
+              "icon_gap_min": 1,
+              "native_traces": 1316,
+              "rail": 82,
+              "row": 349
+            },
+            "official": {
+              "award_max_px": 28,
+              "award_x": 42,
+              "bonus_rect": 72,
+              "icon_gap_min": 1,
+              "native_traces": 1316,
+              "rail": 82,
+              "row": 337
+            }
+          },
+          "witnesses": 11569
+        },
+        "200": {
+          "literals": {
+            "Rout Army Group North": {
+              "objective_min": {
+                "base": -1,
+                "en": 39,
+                "enhanced": 26,
+                "official": -1
+              },
+              "samples": 24,
+              "score_min": {
+                "base": 10,
+                "en": 60,
+                "enhanced": 26,
+                "official": 10
+              },
+              "source": "dlc9/data/campaigns/berlin.usc/scenarios/kurland_pocket/objectives.yml#5"
+            }
+          },
+          "ranges_checked": 5846,
+          "versions": {
+            "base": {
+              "award_max_px": 37,
+              "award_x": 56,
+              "bonus_rect": 96,
+              "icon_gap_min": 2,
+              "native_traces": 1316,
+              "rail": 110,
+              "row": 448
+            },
+            "en": {
+              "award_max_px": 32,
+              "award_x": 56,
+              "bonus_rect": 96,
+              "icon_gap_min": 2,
+              "native_traces": 1316,
+              "rail": 110,
+              "row": 448
+            },
+            "enhanced": {
+              "award_max_px": 37,
+              "award_x": 56,
+              "bonus_rect": 96,
+              "icon_gap_min": 2,
+              "native_traces": 1316,
+              "rail": 110,
+              "row": 464
+            },
+            "official": {
+              "award_max_px": 37,
+              "award_x": 56,
+              "bonus_rect": 96,
+              "icon_gap_min": 2,
+              "native_traces": 1316,
+              "rail": 110,
+              "row": 448
+            }
+          },
+          "witnesses": 11560
+        }
+      },
+      "records": 34701,
+      "records_by_control": {
+        "sheet:objective#bonus_description_font": 196,
+        "sheet:objective#bonus_font": 3,
+        "sheet:objective#bonus_name_font": 7788,
+        "sheet:objective#deadline": 28,
+        "sheet:objective#objective_font": 8176,
+        "sheet:score#campaign_total": 3,
+        "sheet:score#objective_font": 18391,
+        "sheet:score#objective_font_turns": 38,
+        "sheet:score#result": 24,
+        "sheet:score#total_font": 54
+      },
+      "research_dependencies": [
+        "d2/d2_cases.py",
+        "d2/a4/a4.json"
+      ],
+      "semantics": [
+        "四套同场景同条件测量。可用宽减实际字串进宽为余量，未附加人工留白。",
+        "呈现逻辑及算分使用第二阶段原生命令与状态代表点。只涵盖常规回合，未重放游戏进度。",
+        "完成、失败、阈值邻域与非零分值样例为条件模型。计数时按原生说明模板取值，未穷举对局。",
+        "token 图的实选字母未知，按 A–Z 图中最宽外框验证。图标与威望都在同一固定左栏内。",
+        "期限行反向引用同排名，不可将二者作为两次独立碰撞。余量是字串进宽指标，未判断像素遮挡。",
+        "保留各版本最紧样本、越界组合与同时超宽时的增减关系。各组次数在组内代表行重复给出。",
+        "同语种的基础、增强净宽端点与第二阶段逐键逐控件对照，英文和官方简中独立取相邻串。"
+      ]
+    },
+    "units": {
+      "by_evidence": {
+        "bound": 22839,
+        "model": 36,
+        "replay": 714
+      },
+      "counts": {
+        "enroute_unit_conditional_pairs": 234,
+        "enroute_unit_direct_pairs": 1499,
+        "enroute_unit_frozen_pairs": 1733,
+        "enroute_unit_titles": 1505,
+        "enroute_unit_type_catalogue_only": 1,
+        "enroute_unit_type_keys": 111,
+        "unit_after_deployment_pairs": 374,
+        "unit_after_deployment_titles": 365,
+        "unit_conditional_pairs": 1262,
+        "unit_direct_pairs": 7231,
+        "unit_frozen_pairs": 8493,
+        "unit_titles": 5480,
+        "unit_type_keys": 149
+      },
+      "d1_keys_with_only_candidate_unit_title": 554,
+      "effective_deployment_rows": {
+        "enroute_units.yml": 2965,
+        "prepositioned_assets.yml": 244,
+        "units.yml": 25910
+      },
+      "frozen_conditional_pairs": 1300,
+      "frozen_direct_pairs": 9331,
+      "frozen_keys": 6399,
+      "frozen_pairs": 10631,
+      "frozen_titles": 5412,
+      "historical_d1_scales": {
+        "100": {
+          "frame_gap": 2,
+          "line_gap": 2,
+          "marker_gap": 2,
+          "max_single_model": 0.03971281130805474,
+          "pairs": 10631,
+          "subtitle_gap": 2,
+          "titles": 5412
+        },
+        "150": {
+          "frame_gap": 4,
+          "line_gap": 3,
+          "marker_gap": 3,
+          "max_single_model": 0.03976784178847807,
+          "pairs": 10631,
+          "subtitle_gap": 5,
+          "titles": 5412
+        },
+        "200": {
+          "frame_gap": 5,
+          "line_gap": 4,
+          "marker_gap": 4,
+          "max_single_model": 0.03926345609065156,
+          "pairs": 10631,
+          "subtitle_gap": 6,
+          "titles": 5412
+        }
+      },
+      "pins": {
+        "d2/a4/a4.json": "eb76ef3ce05b50f6c495fb0956d4dca7bc6fbbe5ec4b3d44d575ed6acb47a7ea",
+        "rc11/acceptance.json": "27e8823d4d833da714803fbda2887b336a589fba140bfc10583c7313f8c5f796",
+        "stage2/d1-a7-candidate-pairs.csv": "fdd8f5d2e4d5b4f603f7adbb5447b0711adcf73aba03e6b1037c61daf265f8a3",
+        "stage2/d1-a7-positions.csv": "9cd5615a2dcfd674d319e0b3552d65c1527895575cd2df1a73b03ace2a36e2aa",
+        "stage2/d1-a7.json": "546eccb5ffbbe180927c7900e87cccfa6cd912a2e726bd0070c44fe29fb96230"
+      },
+      "records": 23589,
+      "stage3_pairs": 10226,
+      "status": {
+        "enroute_unit_experience_fixtures": 40,
+        "enroute_unit_movement_fixtures": 4,
+        "enroute_unit_supply_fixtures": 5,
+        "phase2_experience_matches": 618,
+        "unit_experience_fixtures": 64,
+        "unit_movement_fixtures": 12,
+        "unit_supply_fixtures": 5
+      }
+    }
+  },
+  "inputs": {
+    "english_fonts": "0f40eb95bb9ea340859634db845c42ac81fa80e6bc6d96a5b949fd394d0d0849",
+    "phase1": {
+      "dll": {
+        "SDL2.dll": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4",
+        "SDL2_ttf.dll": "86febaf2ca137e417808a646b5920cdd10d7093b30a2071abde40b012c923c3d"
+      },
+      "e1": "65f6521ff41198f24f0cef5303e4f59b0b0cc393",
+      "e1_manifest": "7cd6257533efb9f5729dd94a59e566735e8e971eaecef0fcefc21f8736207299",
+      "game": {
+        "build": 25892462,
+        "config": {
+          "count": 295,
+          "sha256": "23ac1aeec522a931e2f5d0db42d75b15dba0a33e17575be8c5388b91b1e0961c"
+        },
+        "data": {
+          "count": 14372,
+          "sha256": "bebf1dfe8b1658a9132519c567f748a2227ddd882b28f6a998a74cb91cb21378"
+        },
+        "fonts": {
+          "count": 6,
+          "sha256": "20041fe9fc8920c049154493e8b093021aa5f21f31e3f6874136ff572f9bb7bc"
+        },
+        "locales": {
+          "count": 40,
+          "sha256": "10e12c7daa849995d2e712781a089479b3a695ec0d6cc5d95583ddd6f5385f7f"
+        },
+        "logic": {
+          "count": 476,
+          "sha256": "8770f3b292243941369e11147b2090a7f5a806225735fce0789a216524e3e5c8"
+        },
+        "ui": {
+          "count": 93,
+          "sha256": "53a7fbe6946e4342d7bbbabf64ca1224d030363927eb4bae6439ca3d065e1283"
+        }
+      },
+      "packages": {
+        "base": "11ebf224287d56c62ed394a22938b6cf8b906e1340b4305163c9d13568604217",
+        "enhanced": "96702128dbbb4d33a4c5a80a0ae1c5c05d4377f652f2698a5badbe7204d0fd90",
+        "yaml": "01b97d45ed1a0b8a4522fa87e75c200dd3c19beaf01dc75818d554757e93389e"
+      },
+      "research": {
+        "d2/a4/a4.json": "eb76ef3ce05b50f6c495fb0956d4dca7bc6fbbe5ec4b3d44d575ed6acb47a7ea",
+        "d2/d2_cases.py": "a3572bfe2ccfa0de27aaf532239ece75eecd0caf1b83cb77bccbf78b1f31a343",
+        "d2/d2_inventory.py": "f1eeb2680ec721709256c94077371920eb3b28daefa911d5af2b49f1b7f3e341",
+        "d3/a3/cold-load.json": "f0315e1f973f391206c3965783c6d074419a17393b4a4edaae7d6788566f57d6",
+        "d3/a3/render.json": "b745b7ccfa6dcb3368145fc5ef6c1b2a36ba477e6d6f4f238a4812619edb3a2d",
+        "d3/d3_roster.py": "a57cd8e5eab3bcb6f51c189937e77c1d8cd7d2e4ab3275c1b0bc52ff16da53e3",
+        "rc11/acceptance.json": "27e8823d4d833da714803fbda2887b336a589fba140bfc10583c7313f8c5f796",
+        "stage2/d1-a7.json": "546eccb5ffbbe180927c7900e87cccfa6cd912a2e726bd0070c44fe29fb96230"
+      }
+    },
+    "phase2": "07d00b90b14bdde30cccb863f394abf3a8dd3f76",
+    "phase2_hash": "8ec3f32ffcdf1ec3faea475fce9ad690cf04f0d7b512bfa00ec786783d95d8ed"
+  },
+  "latin": {
+    "Courier-Bold.ttf": "1e1614afc64d47283b07144bb8c455f648b42c99d92161ac0da6326ca9f8e639",
+    "Courier-Bolditalic.ttf": "e4dcf9aeb43003a2a12c1ef2710645a0c2ce4713ead98ee9fae9bcdc92c8dfe8",
+    "Courier-Italic.ttf": "899ddc54a95430db80db98af4a207d6b75ce5f7137522d10781b6d5489989098",
+    "Courier-Normal.ttf": "28e13961a104975ee64c021e179b9950f7e406030dd386258467d1a69faf7e4a",
+    "LiberationMono-Bold.ttf": "6072ba14b4b3550fee968d7eb95f9aaa86942796bd81007a356512f4a28cf392",
+    "LiberationMono-BoldItalic.ttf": "209554033d88761d1c881ab3ffc40d13fb8622ca9f9d6decb034094dbfb7629e",
+    "LiberationMono-Italic.ttf": "84c1265158b406c1b59cadc722b0aa87e614dc9c83496e90c05d12cbb8f672f1",
+    "LiberationMono-Regular.ttf": "64fbf41c290fdec5b89decbd1b2e3a2985a35b6c1d167a141c99673cdf789d31",
+    "LiberationSans-Bold.ttf": "8722e92675bdd29df4acff46376f426783d02a65f4e787ea2740d628d800eea8",
+    "LiberationSans-BoldItalic.ttf": "f07f571458b6c732df32d477fa52d6c70d27a6ff2e10e9d13e4f03c6974c0220",
+    "LiberationSans-Italic.ttf": "8fcfe1b1844169d7b787065e29532b55d43e31f0130f15bf7ed46d3760c9e7f3",
+    "LiberationSans-Regular.ttf": "635cad720d495e28ac802e793bd17d09e82ff7fd062d83928f6baa50c3e46cd6",
+    "LiberationSerif-Bold.ttf": "5ec11554b51d01557876b4f6f0bf7cd9d967b3445ac1f4aec1c2d2d3214de738",
+    "LiberationSerif-BoldItalic.ttf": "c572eff99db80bf76544d121714035acb93c35fd1e2e04ec10724068edb5531b",
+    "LiberationSerif-Italic.ttf": "6cd42c35b874fcc02d5c0c438ac3a93f625393d52883ffc50df49bb2d7cf748e",
+    "LiberationSerif-Regular.ttf": "fd197db2ee4823ae3697f03bc2a82d6cd561d572014c4c54135666263edbcbd8"
+  }
+}

@@ -45,6 +45,8 @@ D1 部队标题和 D2 目标与计分已完成基本开发目标。两项已随�
 
 ## 查询词条
 
+[下载 E1 排版风险对照页](https://github.com/Ned1uM/uoc2-zh/raw/refs/heads/main/UoC2-ZH/reports/layout-e1/phase3/排版风险扫描.html) 后离线打开。可在同一控件和状态下比较英文、官方简中、精校及正式增强组合的余量和分行。试查 4197、9341、537。查看[第三阶段验收](UoC2-ZH/reports/layout-e1/phase3/ACCEPTANCE.md)了解哪些位置只有几何上界，哪些仍缺依据。
+
 [下载 E1 动态排版证据索引](https://github.com/Ned1uM/uoc2-zh/raw/refs/heads/main/UoC2-ZH/reports/layout-e1/phase2/动态宽度与参数.html) 后用浏览器离线打开。可切换基础与增强，查询同排图标、奖励、期限、分值和参数展开。试查 `9341`、`5947`、`8849`。详见[第二阶段离线验收](UoC2-ZH/reports/layout-e1/phase2/ACCEPTANCE.md)。
 
 [下载 v1.5.3 排版索引](https://github.com/Ned1uM/uoc2-zh/raw/refs/heads/main/UoC2-ZH/reports/layout-e1/排版索引.html)，用浏览器离线打开。按序号、名称或控件查询正式译文、共用位置和排版参数。E1 第一阶段已登记 16,851 个分支，15,719 个至少定位到一处。查阅[覆盖范围与未决项](UoC2-ZH/reports/layout-e1/)了解证据边界。

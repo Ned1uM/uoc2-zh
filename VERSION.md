@@ -19,7 +19,7 @@
 
 专项进度另见[增强包版本计划](ROADMAP.md#增强包版本计划)。D1、D2 的基本目标已完成。增强 v1.1.0 已正式发布。[D3 Alpha 3](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-d3-alpha3/UoC2-ZH/reports/dynamic-font-feasibility/d3/a3/README.md) 试装包已通过离线验收，未安装、未实机。
 
-基础包 v1.6.0 已完成 [E1 第一阶段建表](UoC2-ZH/reports/layout-e1/)和[第二阶段动态宽度与参数研究](UoC2-ZH/reports/layout-e1/phase2/)。尚未开展全量风险扫描或新版本实测。正式译文和两包制品不变，未制作新候选。
+基础包 v1.6.0 规划中的 [E1 建表](UoC2-ZH/reports/layout-e1/)、[动态宽度与参数](UoC2-ZH/reports/layout-e1/phase2/)及[第三阶段排版风险扫描](UoC2-ZH/reports/layout-e1/phase3/)已完成离线验收。另列证据缺口，未完成全库净宽与像素验证，未实机。正式译文及两包制品不变，未制作新候选。
 
 ## 来源候选 v1.5.3-rc.1 与 D1 Alpha 7
 

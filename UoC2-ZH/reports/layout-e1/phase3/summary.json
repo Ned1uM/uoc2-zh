@@ -1,0 +1,5967 @@
+{
+  "base": "v1.5.3",
+  "branch_states": {
+    "仅引用": 122,
+    "候选": 839,
+    "已定位": 15719,
+    "未定位": 171
+  },
+  "branches": 16851,
+  "build": 25892462,
+  "candidate_pairs": 1772,
+  "confirmed_controls": 1080,
+  "confirmed_pairs": 38921,
+  "controls150": {
+    "all_confirmed": {
+      "仅上界": 130,
+      "仅进位": 699,
+      "净宽回放": 106,
+      "未测": 13,
+      "条件模型": 132
+    },
+    "previous_95": {
+      "仅上界": 1,
+      "净宽回放": 91,
+      "条件模型": 3
+    },
+    "previous_without_replay": {
+      "briefing#adjustment": "条件模型",
+      "briefing#kia": "条件模型",
+      "sheet:combat#info_font": "仅上界",
+      "sheet:score#campaign_total": "条件模型"
+    }
+  },
+  "enhanced": "v1.1.0",
+  "groups": {
+    "direct": 3891,
+    "multiline": 10395,
+    "other": 76677,
+    "panels": 34701,
+    "units": 23589
+  },
+  "ignore_system_ui_scaling": true,
+  "keys": 16796,
+  "language": "chi",
+  "live_game_tested": false,
+  "modified_game": false,
+  "position_basis": {
+    "仅上界": 7828,
+    "仅探针": 71,
+    "仅进位": 21837,
+    "净宽回放": 7563,
+    "未测": 14,
+    "条件模型": 1608
+  },
+  "records": 149253,
+  "reference_ui_scale": 150,
+  "rendering": "离线字体和布局，未做全量像素对照",
+  "scales": {
+    "100": {
+      "any_basis": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 148,
+            "keys": 148,
+            "positions": 160,
+            "records": 161
+          },
+          "增强后未超上界": {
+            "branches": 539,
+            "keys": 539,
+            "positions": 678,
+            "records": 678
+          },
+          "增强消除": {
+            "branches": 146,
+            "keys": 146,
+            "positions": 180,
+            "records": 259
+          },
+          "未见异常": {
+            "branches": 164,
+            "keys": 164,
+            "positions": 175,
+            "records": 183
+          },
+          "未超上界": {
+            "branches": 68,
+            "keys": 68,
+            "positions": 82,
+            "records": 82
+          }
+        },
+        "new_or_worse": {
+          "branches": 428,
+          "keys": 428,
+          "positions": 523,
+          "records": 593
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 49,
+            "keys": 49,
+            "positions": 51,
+            "records": 54
+          },
+          "原版已有": {
+            "branches": 373,
+            "keys": 373,
+            "positions": 458,
+            "records": 466
+          },
+          "精校减轻": {
+            "branches": 33,
+            "keys": 33,
+            "positions": 38,
+            "records": 39
+          },
+          "精校加重": {
+            "branches": 162,
+            "keys": 162,
+            "positions": 210,
+            "records": 246
+          },
+          "精校后未超上界": {
+            "branches": 60,
+            "keys": 60,
+            "positions": 73,
+            "records": 73
+          },
+          "精校新增": {
+            "branches": 288,
+            "keys": 288,
+            "positions": 324,
+            "records": 347
+          },
+          "精校消除": {
+            "branches": 124,
+            "keys": 124,
+            "positions": 135,
+            "records": 138
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 833,
+              "keys": 833,
+              "positions": 1018,
+              "records": 1098
+            },
+            "孤立标点": {
+              "branches": 103,
+              "keys": 103,
+              "positions": 115,
+              "records": 116
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 543,
+              "keys": 543,
+              "positions": 682,
+              "records": 682
+            },
+            "超宽": {
+              "branches": 187,
+              "keys": 187,
+              "positions": 221,
+              "records": 300
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 106,
+              "keys": 106,
+              "positions": 115,
+              "records": 137
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 26,
+              "keys": 26,
+              "positions": 34,
+              "records": 34
+            },
+            "超宽": {
+              "branches": 80,
+              "keys": 80,
+              "positions": 81,
+              "records": 103
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 148,
+              "keys": 148,
+              "positions": 160,
+              "records": 161
+            },
+            "孤立标点": {
+              "branches": 103,
+              "keys": 103,
+              "positions": 115,
+              "records": 116
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 4
+            },
+            "超宽": {
+              "branches": 41,
+              "keys": 41,
+              "positions": 41,
+              "records": 41
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 749,
+              "keys": 749,
+              "positions": 910,
+              "records": 962
+            },
+            "孤立标点": {
+              "branches": 127,
+              "keys": 127,
+              "positions": 139,
+              "records": 139
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 493,
+              "keys": 493,
+              "positions": 620,
+              "records": 620
+            },
+            "超宽": {
+              "branches": 129,
+              "keys": 129,
+              "positions": 151,
+              "records": 203
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 88,
+          "keys": 88,
+          "positions": 96,
+          "records": 97
+        },
+        "total": {
+          "branches": 1062,
+          "keys": 1062,
+          "positions": 1271,
+          "records": 1363
+        }
+      },
+      "bound": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 4,
+            "keys": 4,
+            "positions": 4,
+            "records": 4
+          },
+          "增强后未超上界": {
+            "branches": 539,
+            "keys": 539,
+            "positions": 678,
+            "records": 678
+          },
+          "未超上界": {
+            "branches": 68,
+            "keys": 68,
+            "positions": 82,
+            "records": 82
+          }
+        },
+        "new_or_worse": {
+          "branches": 201,
+          "keys": 201,
+          "positions": 256,
+          "records": 256
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 8,
+            "keys": 8,
+            "positions": 9,
+            "records": 9
+          },
+          "原版已有": {
+            "branches": 315,
+            "keys": 315,
+            "positions": 394,
+            "records": 394
+          },
+          "精校减轻": {
+            "branches": 27,
+            "keys": 27,
+            "positions": 32,
+            "records": 32
+          },
+          "精校加重": {
+            "branches": 91,
+            "keys": 91,
+            "positions": 121,
+            "records": 121
+          },
+          "精校后未超上界": {
+            "branches": 60,
+            "keys": 60,
+            "positions": 73,
+            "records": 73
+          },
+          "精校新增": {
+            "branches": 110,
+            "keys": 110,
+            "positions": 135,
+            "records": 135
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 543,
+              "keys": 543,
+              "positions": 682,
+              "records": 682
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 543,
+              "keys": 543,
+              "positions": 682,
+              "records": 682
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 26,
+              "keys": 26,
+              "positions": 34,
+              "records": 34
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 26,
+              "keys": 26,
+              "positions": 34,
+              "records": 34
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 4
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 4
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 493,
+              "keys": 493,
+              "positions": 620,
+              "records": 620
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 493,
+              "keys": 493,
+              "positions": 620,
+              "records": 620
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 2,
+          "keys": 2,
+          "positions": 2,
+          "records": 2
+        },
+        "total": {
+          "branches": 611,
+          "keys": 611,
+          "positions": 764,
+          "records": 764
+        }
+      },
+      "branches": {
+        "仅上界": 6139,
+        "仅候选": 839,
+        "仅探针": 55,
+        "仅进位": 3917,
+        "净宽回放": 5121,
+        "未测": 302,
+        "条件模型": 478
+      },
+      "by_module": {
+        "direct": {
+          "change": {
+            "增强仍有风险": {
+              "branches": 40,
+              "keys": 40,
+              "positions": 40,
+              "records": 40
+            },
+            "增强消除": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 2,
+              "records": 2
+            },
+            "未见异常": {
+              "branches": 49,
+              "keys": 49,
+              "positions": 49,
+              "records": 49
+            }
+          },
+          "new_or_worse": {
+            "branches": 7,
+            "keys": 7,
+            "positions": 7,
+            "records": 7
+          },
+          "origin": {
+            "仅英文风险": {
+              "branches": 35,
+              "keys": 35,
+              "positions": 35,
+              "records": 35
+            },
+            "原版已有": {
+              "branches": 29,
+              "keys": 29,
+              "positions": 30,
+              "records": 30
+            },
+            "精校减轻": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 5
+            },
+            "精校新增": {
+              "branches": 7,
+              "keys": 7,
+              "positions": 7,
+              "records": 7
+            },
+            "精校消除": {
+              "branches": 14,
+              "keys": 14,
+              "positions": 14,
+              "records": 14
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 41,
+                "keys": 41,
+                "positions": 42,
+                "records": 42
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 41,
+                "keys": 41,
+                "positions": 42,
+                "records": 42
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 43,
+                "keys": 43,
+                "positions": 43,
+                "records": 43
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 43,
+                "keys": 43,
+                "positions": 43,
+                "records": 43
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 40,
+                "keys": 40,
+                "positions": 40,
+                "records": 40
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 40,
+                "keys": 40,
+                "positions": 40,
+                "records": 40
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 48,
+                "keys": 48,
+                "positions": 49,
+                "records": 49
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 48,
+                "keys": 48,
+                "positions": 49,
+                "records": 49
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 7,
+            "keys": 7,
+            "positions": 7,
+            "records": 7
+          },
+          "total": {
+            "branches": 90,
+            "keys": 90,
+            "positions": 91,
+            "records": 91
+          }
+        },
+        "multiline": {
+          "change": {
+            "增强仍有风险": {
+              "branches": 103,
+              "keys": 103,
+              "positions": 115,
+              "records": 116
+            },
+            "未见异常": {
+              "branches": 102,
+              "keys": 102,
+              "positions": 110,
+              "records": 110
+            }
+          },
+          "new_or_worse": {
+            "branches": 78,
+            "keys": 78,
+            "positions": 86,
+            "records": 87
+          },
+          "origin": {
+            "原版已有": {
+              "branches": 25,
+              "keys": 25,
+              "positions": 29,
+              "records": 29
+            },
+            "精校新增": {
+              "branches": 78,
+              "keys": 78,
+              "positions": 86,
+              "records": 87
+            },
+            "精校消除": {
+              "branches": 102,
+              "keys": 102,
+              "positions": 110,
+              "records": 110
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 103,
+                "keys": 103,
+                "positions": 115,
+                "records": 116
+              },
+              "孤立标点": {
+                "branches": 103,
+                "keys": 103,
+                "positions": 115,
+                "records": 116
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 103,
+                "keys": 103,
+                "positions": 115,
+                "records": 116
+              },
+              "孤立标点": {
+                "branches": 103,
+                "keys": 103,
+                "positions": 115,
+                "records": 116
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 127,
+                "keys": 127,
+                "positions": 139,
+                "records": 139
+              },
+              "孤立标点": {
+                "branches": 127,
+                "keys": 127,
+                "positions": 139,
+                "records": 139
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 78,
+            "keys": 78,
+            "positions": 86,
+            "records": 87
+          },
+          "total": {
+            "branches": 205,
+            "keys": 205,
+            "positions": 225,
+            "records": 226
+          }
+        },
+        "other": {
+          "change": {
+            "增强仍有风险": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 5
+            },
+            "未超上界": {
+              "branches": 2,
+              "keys": 2,
+              "positions": 2,
+              "records": 2
+            }
+          },
+          "new_or_worse": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 3,
+            "records": 3
+          },
+          "origin": {
+            "原版已有": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "精校减轻": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "精校加重": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "精校后未超上界": {
+              "branches": 2,
+              "keys": 2,
+              "positions": 2,
+              "records": 2
+            },
+            "精校新增": {
+              "branches": 2,
+              "keys": 2,
+              "positions": 2,
+              "records": 2
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 4,
+                "keys": 4,
+                "positions": 4,
+                "records": 4
+              },
+              "超宽": {
+                "branches": 1,
+                "keys": 1,
+                "positions": 1,
+                "records": 1
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 4,
+                "keys": 4,
+                "positions": 4,
+                "records": 4
+              },
+              "超宽": {
+                "branches": 1,
+                "keys": 1,
+                "positions": 1,
+                "records": 1
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 3,
+            "records": 3
+          },
+          "total": {
+            "branches": 7,
+            "keys": 7,
+            "positions": 7,
+            "records": 7
+          }
+        },
+        "panels": {
+          "change": {
+            "增强消除": {
+              "branches": 145,
+              "keys": 145,
+              "positions": 178,
+              "records": 257
+            },
+            "未见异常": {
+              "branches": 13,
+              "keys": 13,
+              "positions": 16,
+              "records": 24
+            }
+          },
+          "new_or_worse": {
+            "branches": 141,
+            "keys": 141,
+            "positions": 173,
+            "records": 242
+          },
+          "origin": {
+            "仅英文风险": {
+              "branches": 6,
+              "keys": 6,
+              "positions": 7,
+              "records": 10
+            },
+            "原版已有": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 5,
+              "records": 13
+            },
+            "精校减轻": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 2
+            },
+            "精校加重": {
+              "branches": 71,
+              "keys": 71,
+              "positions": 89,
+              "records": 125
+            },
+            "精校新增": {
+              "branches": 92,
+              "keys": 92,
+              "positions": 95,
+              "records": 117
+            },
+            "精校消除": {
+              "branches": 8,
+              "keys": 8,
+              "positions": 11,
+              "records": 14
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 145,
+                "keys": 145,
+                "positions": 178,
+                "records": 257
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 145,
+                "keys": 145,
+                "positions": 178,
+                "records": 257
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 37,
+                "keys": 37,
+                "positions": 38,
+                "records": 60
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 37,
+                "keys": 37,
+                "positions": 38,
+                "records": 60
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 81,
+                "keys": 81,
+                "positions": 102,
+                "records": 154
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 81,
+                "keys": 81,
+                "positions": 102,
+                "records": 154
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 0,
+            "keys": 0,
+            "positions": 0,
+            "records": 0
+          },
+          "total": {
+            "branches": 155,
+            "keys": 155,
+            "positions": 190,
+            "records": 281
+          }
+        },
+        "units": {
+          "change": {
+            "增强后未超上界": {
+              "branches": 539,
+              "keys": 539,
+              "positions": 678,
+              "records": 678
+            },
+            "未超上界": {
+              "branches": 66,
+              "keys": 66,
+              "positions": 80,
+              "records": 80
+            }
+          },
+          "new_or_worse": {
+            "branches": 199,
+            "keys": 199,
+            "positions": 254,
+            "records": 254
+          },
+          "origin": {
+            "仅英文风险": {
+              "branches": 8,
+              "keys": 8,
+              "positions": 9,
+              "records": 9
+            },
+            "原版已有": {
+              "branches": 314,
+              "keys": 314,
+              "positions": 393,
+              "records": 393
+            },
+            "精校减轻": {
+              "branches": 26,
+              "keys": 26,
+              "positions": 31,
+              "records": 31
+            },
+            "精校加重": {
+              "branches": 90,
+              "keys": 90,
+              "positions": 120,
+              "records": 120
+            },
+            "精校后未超上界": {
+              "branches": 58,
+              "keys": 58,
+              "positions": 71,
+              "records": 71
+            },
+            "精校新增": {
+              "branches": 109,
+              "keys": 109,
+              "positions": 134,
+              "records": 134
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 539,
+                "keys": 539,
+                "positions": 678,
+                "records": 678
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 539,
+                "keys": 539,
+                "positions": 678,
+                "records": 678
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 26,
+                "keys": 26,
+                "positions": 34,
+                "records": 34
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 26,
+                "keys": 26,
+                "positions": 34,
+                "records": 34
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 488,
+                "keys": 488,
+                "positions": 615,
+                "records": 615
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 488,
+                "keys": 488,
+                "positions": 615,
+                "records": 615
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 0,
+            "keys": 0,
+            "positions": 0,
+            "records": 0
+          },
+          "total": {
+            "branches": 605,
+            "keys": 605,
+            "positions": 758,
+            "records": 758
+          }
+        }
+      },
+      "evidence": {
+        "advance": 23729,
+        "bound": 7845,
+        "model": 6525,
+        "probe": 71,
+        "replay": 11586
+      },
+      "hq_titles": {
+        "base": {
+          "branches": 39,
+          "distinct": 288,
+          "over": 35
+        },
+        "en": {
+          "branches": 40,
+          "distinct": 353,
+          "over": 40
+        },
+        "enhanced": {
+          "branches": 39,
+          "distinct": 288,
+          "over": 35
+        },
+        "official": {
+          "branches": 46,
+          "distinct": 315,
+          "over": 43
+        }
+      },
+      "model": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 1,
+            "keys": 1,
+            "positions": 1,
+            "records": 1
+          },
+          "增强消除": {
+            "branches": 10,
+            "keys": 10,
+            "positions": 11,
+            "records": 43
+          },
+          "未见异常": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 3,
+            "records": 6
+          }
+        },
+        "new_or_worse": {
+          "branches": 7,
+          "keys": 7,
+          "positions": 7,
+          "records": 34
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 1,
+            "keys": 1,
+            "positions": 1,
+            "records": 3
+          },
+          "原版已有": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 4,
+            "records": 8
+          },
+          "精校减轻": {
+            "branches": 1,
+            "keys": 1,
+            "positions": 1,
+            "records": 2
+          },
+          "精校加重": {
+            "branches": 2,
+            "keys": 2,
+            "positions": 2,
+            "records": 19
+          },
+          "精校新增": {
+            "branches": 6,
+            "keys": 6,
+            "positions": 6,
+            "records": 15
+          },
+          "精校消除": {
+            "branches": 2,
+            "keys": 2,
+            "positions": 2,
+            "records": 3
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 11,
+              "keys": 11,
+              "positions": 12,
+              "records": 44
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 11,
+              "keys": 11,
+              "positions": 12,
+              "records": 44
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 19
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 19
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 7,
+              "keys": 7,
+              "positions": 9,
+              "records": 32
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 7,
+              "keys": 7,
+              "positions": 9,
+              "records": 32
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 1,
+          "keys": 1,
+          "positions": 1,
+          "records": 1
+        },
+        "total": {
+          "branches": 12,
+          "keys": 12,
+          "positions": 14,
+          "records": 50
+        }
+      },
+      "outcomes": {
+        "advance": {
+          "base": {
+            "仅进位": 23729
+          },
+          "en": {
+            "仅进位": 23716,
+            "未测": 13
+          },
+          "enhanced": {
+            "仅进位": 23729
+          },
+          "official": {
+            "仅进位": 23716,
+            "未测": 13
+          }
+        },
+        "bound": {
+          "base": {
+            "未超上界": 7163,
+            "超出上界": 682
+          },
+          "en": {
+            "未超上界": 7811,
+            "超出上界": 34
+          },
+          "enhanced": {
+            "未超上界": 7841,
+            "超出上界": 4
+          },
+          "official": {
+            "未超上界": 7225,
+            "超出上界": 620
+          }
+        },
+        "model": {
+          "base": {
+            "未见异常": 6481,
+            "超宽": 44
+          },
+          "en": {
+            "未见异常": 6506,
+            "超宽": 19
+          },
+          "enhanced": {
+            "未见异常": 6524,
+            "超宽": 1
+          },
+          "official": {
+            "未见异常": 6493,
+            "超宽": 32
+          }
+        },
+        "probe": {
+          "base": {
+            "仅进位": 71
+          },
+          "en": {
+            "仅进位": 71
+          },
+          "enhanced": {
+            "仅进位": 71
+          },
+          "official": {
+            "仅进位": 71
+          }
+        },
+        "replay": {
+          "base": {
+            "孤立标点": 116,
+            "未见异常": 11214,
+            "超宽": 256
+          },
+          "en": {
+            "未测": 1,
+            "未见异常": 11501,
+            "超宽": 84
+          },
+          "enhanced": {
+            "孤立标点": 116,
+            "未见异常": 11430,
+            "超宽": 40
+          },
+          "official": {
+            "孤立标点": 139,
+            "未测": 1,
+            "未见异常": 11275,
+            "超宽": 171
+          }
+        }
+      },
+      "records": 49756,
+      "replay": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 143,
+            "keys": 143,
+            "positions": 155,
+            "records": 156
+          },
+          "增强消除": {
+            "branches": 145,
+            "keys": 145,
+            "positions": 179,
+            "records": 216
+          },
+          "未见异常": {
+            "branches": 163,
+            "keys": 163,
+            "positions": 174,
+            "records": 177
+          }
+        },
+        "new_or_worse": {
+          "branches": 226,
+          "keys": 226,
+          "positions": 266,
+          "records": 303
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 41,
+            "keys": 41,
+            "positions": 42,
+            "records": 42
+          },
+          "原版已有": {
+            "branches": 58,
+            "keys": 58,
+            "positions": 64,
+            "records": 64
+          },
+          "精校减轻": {
+            "branches": 5,
+            "keys": 5,
+            "positions": 5,
+            "records": 5
+          },
+          "精校加重": {
+            "branches": 71,
+            "keys": 71,
+            "positions": 89,
+            "records": 106
+          },
+          "精校新增": {
+            "branches": 177,
+            "keys": 177,
+            "positions": 188,
+            "records": 197
+          },
+          "精校消除": {
+            "branches": 123,
+            "keys": 123,
+            "positions": 134,
+            "records": 135
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 288,
+              "keys": 288,
+              "positions": 334,
+              "records": 372
+            },
+            "孤立标点": {
+              "branches": 103,
+              "keys": 103,
+              "positions": 115,
+              "records": 116
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 185,
+              "keys": 185,
+              "positions": 219,
+              "records": 256
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 77,
+              "keys": 77,
+              "positions": 78,
+              "records": 84
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 77,
+              "keys": 77,
+              "positions": 78,
+              "records": 84
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 143,
+              "keys": 143,
+              "positions": 155,
+              "records": 156
+            },
+            "孤立标点": {
+              "branches": 103,
+              "keys": 103,
+              "positions": 115,
+              "records": 116
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 40,
+              "keys": 40,
+              "positions": 40,
+              "records": 40
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 255,
+              "keys": 255,
+              "positions": 289,
+              "records": 310
+            },
+            "孤立标点": {
+              "branches": 127,
+              "keys": 127,
+              "positions": 139,
+              "records": 139
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 128,
+              "keys": 128,
+              "positions": 150,
+              "records": 171
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 85,
+          "keys": 85,
+          "positions": 93,
+          "records": 94
+        },
+        "total": {
+          "branches": 449,
+          "keys": 449,
+          "positions": 505,
+          "records": 549
+        }
+      }
+    },
+    "150": {
+      "any_basis": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 147,
+            "keys": 147,
+            "positions": 159,
+            "records": 160
+          },
+          "增强后未超上界": {
+            "branches": 484,
+            "keys": 484,
+            "positions": 618,
+            "records": 618
+          },
+          "增强消除": {
+            "branches": 144,
+            "keys": 144,
+            "positions": 176,
+            "records": 251
+          },
+          "未见异常": {
+            "branches": 157,
+            "keys": 157,
+            "positions": 167,
+            "records": 173
+          },
+          "未超上界": {
+            "branches": 59,
+            "keys": 59,
+            "positions": 73,
+            "records": 73
+          }
+        },
+        "new_or_worse": {
+          "branches": 422,
+          "keys": 422,
+          "positions": 515,
+          "records": 584
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 48,
+            "keys": 48,
+            "positions": 50,
+            "records": 50
+          },
+          "原版已有": {
+            "branches": 322,
+            "keys": 322,
+            "positions": 402,
+            "records": 408
+          },
+          "精校减轻": {
+            "branches": 32,
+            "keys": 32,
+            "positions": 37,
+            "records": 37
+          },
+          "精校加重": {
+            "branches": 144,
+            "keys": 144,
+            "positions": 186,
+            "records": 214
+          },
+          "精校后未超上界": {
+            "branches": 51,
+            "keys": 51,
+            "positions": 64,
+            "records": 64
+          },
+          "精校新增": {
+            "branches": 304,
+            "keys": 304,
+            "positions": 341,
+            "records": 370
+          },
+          "精校消除": {
+            "branches": 118,
+            "keys": 118,
+            "positions": 127,
+            "records": 132
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 775,
+              "keys": 775,
+              "positions": 953,
+              "records": 1029
+            },
+            "孤立标点": {
+              "branches": 102,
+              "keys": 102,
+              "positions": 114,
+              "records": 115
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 488,
+              "keys": 488,
+              "positions": 622,
+              "records": 622
+            },
+            "超宽": {
+              "branches": 185,
+              "keys": 185,
+              "positions": 217,
+              "records": 292
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 101,
+              "keys": 101,
+              "positions": 109,
+              "records": 127
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 25,
+              "keys": 25,
+              "positions": 32,
+              "records": 32
+            },
+            "超宽": {
+              "branches": 76,
+              "keys": 76,
+              "positions": 77,
+              "records": 95
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 147,
+              "keys": 147,
+              "positions": 159,
+              "records": 160
+            },
+            "孤立标点": {
+              "branches": 102,
+              "keys": 102,
+              "positions": 114,
+              "records": 115
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 4
+            },
+            "超宽": {
+              "branches": 41,
+              "keys": 41,
+              "positions": 41,
+              "records": 41
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 664,
+              "keys": 664,
+              "positions": 813,
+              "records": 855
+            },
+            "孤立标点": {
+              "branches": 122,
+              "keys": 122,
+              "positions": 134,
+              "records": 135
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 433,
+              "keys": 433,
+              "positions": 555,
+              "records": 555
+            },
+            "超宽": {
+              "branches": 109,
+              "keys": 109,
+              "positions": 124,
+              "records": 165
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 88,
+          "keys": 88,
+          "positions": 96,
+          "records": 97
+        },
+        "total": {
+          "branches": 989,
+          "keys": 989,
+          "positions": 1190,
+          "records": 1275
+        }
+      },
+      "bound": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 4,
+            "keys": 4,
+            "positions": 4,
+            "records": 4
+          },
+          "增强后未超上界": {
+            "branches": 484,
+            "keys": 484,
+            "positions": 618,
+            "records": 618
+          },
+          "未超上界": {
+            "branches": 59,
+            "keys": 59,
+            "positions": 73,
+            "records": 73
+          }
+        },
+        "new_or_worse": {
+          "branches": 197,
+          "keys": 197,
+          "positions": 252,
+          "records": 252
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 8,
+            "keys": 8,
+            "positions": 9,
+            "records": 9
+          },
+          "原版已有": {
+            "branches": 265,
+            "keys": 265,
+            "positions": 339,
+            "records": 339
+          },
+          "精校减轻": {
+            "branches": 26,
+            "keys": 26,
+            "positions": 31,
+            "records": 31
+          },
+          "精校加重": {
+            "branches": 91,
+            "keys": 91,
+            "positions": 121,
+            "records": 121
+          },
+          "精校后未超上界": {
+            "branches": 51,
+            "keys": 51,
+            "positions": 64,
+            "records": 64
+          },
+          "精校新增": {
+            "branches": 106,
+            "keys": 106,
+            "positions": 131,
+            "records": 131
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 488,
+              "keys": 488,
+              "positions": 622,
+              "records": 622
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 488,
+              "keys": 488,
+              "positions": 622,
+              "records": 622
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 25,
+              "keys": 25,
+              "positions": 32,
+              "records": 32
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 25,
+              "keys": 25,
+              "positions": 32,
+              "records": 32
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 4
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 4
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 433,
+              "keys": 433,
+              "positions": 555,
+              "records": 555
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 433,
+              "keys": 433,
+              "positions": 555,
+              "records": 555
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 2,
+          "keys": 2,
+          "positions": 2,
+          "records": 2
+        },
+        "total": {
+          "branches": 547,
+          "keys": 547,
+          "positions": 695,
+          "records": 695
+        }
+      },
+      "branches": {
+        "仅上界": 6139,
+        "仅候选": 839,
+        "仅探针": 55,
+        "仅进位": 3917,
+        "净宽回放": 5121,
+        "未测": 302,
+        "条件模型": 478
+      },
+      "by_module": {
+        "direct": {
+          "change": {
+            "增强仍有风险": {
+              "branches": 40,
+              "keys": 40,
+              "positions": 40,
+              "records": 40
+            },
+            "增强消除": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 2,
+              "records": 2
+            },
+            "未见异常": {
+              "branches": 49,
+              "keys": 49,
+              "positions": 49,
+              "records": 49
+            }
+          },
+          "new_or_worse": {
+            "branches": 7,
+            "keys": 7,
+            "positions": 7,
+            "records": 7
+          },
+          "origin": {
+            "仅英文风险": {
+              "branches": 35,
+              "keys": 35,
+              "positions": 35,
+              "records": 35
+            },
+            "原版已有": {
+              "branches": 29,
+              "keys": 29,
+              "positions": 30,
+              "records": 30
+            },
+            "精校减轻": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 5
+            },
+            "精校新增": {
+              "branches": 7,
+              "keys": 7,
+              "positions": 7,
+              "records": 7
+            },
+            "精校消除": {
+              "branches": 14,
+              "keys": 14,
+              "positions": 14,
+              "records": 14
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 41,
+                "keys": 41,
+                "positions": 42,
+                "records": 42
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 41,
+                "keys": 41,
+                "positions": 42,
+                "records": 42
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 43,
+                "keys": 43,
+                "positions": 43,
+                "records": 43
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 43,
+                "keys": 43,
+                "positions": 43,
+                "records": 43
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 40,
+                "keys": 40,
+                "positions": 40,
+                "records": 40
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 40,
+                "keys": 40,
+                "positions": 40,
+                "records": 40
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 48,
+                "keys": 48,
+                "positions": 49,
+                "records": 49
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 48,
+                "keys": 48,
+                "positions": 49,
+                "records": 49
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 7,
+            "keys": 7,
+            "positions": 7,
+            "records": 7
+          },
+          "total": {
+            "branches": 90,
+            "keys": 90,
+            "positions": 91,
+            "records": 91
+          }
+        },
+        "multiline": {
+          "change": {
+            "增强仍有风险": {
+              "branches": 102,
+              "keys": 102,
+              "positions": 114,
+              "records": 115
+            },
+            "未见异常": {
+              "branches": 98,
+              "keys": 98,
+              "positions": 106,
+              "records": 107
+            }
+          },
+          "new_or_worse": {
+            "branches": 78,
+            "keys": 78,
+            "positions": 86,
+            "records": 87
+          },
+          "origin": {
+            "原版已有": {
+              "branches": 24,
+              "keys": 24,
+              "positions": 28,
+              "records": 28
+            },
+            "精校新增": {
+              "branches": 78,
+              "keys": 78,
+              "positions": 86,
+              "records": 87
+            },
+            "精校消除": {
+              "branches": 98,
+              "keys": 98,
+              "positions": 106,
+              "records": 107
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 102,
+                "keys": 102,
+                "positions": 114,
+                "records": 115
+              },
+              "孤立标点": {
+                "branches": 102,
+                "keys": 102,
+                "positions": 114,
+                "records": 115
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 102,
+                "keys": 102,
+                "positions": 114,
+                "records": 115
+              },
+              "孤立标点": {
+                "branches": 102,
+                "keys": 102,
+                "positions": 114,
+                "records": 115
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 122,
+                "keys": 122,
+                "positions": 134,
+                "records": 135
+              },
+              "孤立标点": {
+                "branches": 122,
+                "keys": 122,
+                "positions": 134,
+                "records": 135
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 78,
+            "keys": 78,
+            "positions": 86,
+            "records": 87
+          },
+          "total": {
+            "branches": 200,
+            "keys": 200,
+            "positions": 220,
+            "records": 222
+          }
+        },
+        "other": {
+          "change": {
+            "增强仍有风险": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 5
+            },
+            "未超上界": {
+              "branches": 2,
+              "keys": 2,
+              "positions": 2,
+              "records": 2
+            }
+          },
+          "new_or_worse": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 3,
+            "records": 3
+          },
+          "origin": {
+            "原版已有": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "精校减轻": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "精校加重": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "精校后未超上界": {
+              "branches": 2,
+              "keys": 2,
+              "positions": 2,
+              "records": 2
+            },
+            "精校新增": {
+              "branches": 2,
+              "keys": 2,
+              "positions": 2,
+              "records": 2
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 4,
+                "keys": 4,
+                "positions": 4,
+                "records": 4
+              },
+              "超宽": {
+                "branches": 1,
+                "keys": 1,
+                "positions": 1,
+                "records": 1
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 4,
+                "keys": 4,
+                "positions": 4,
+                "records": 4
+              },
+              "超宽": {
+                "branches": 1,
+                "keys": 1,
+                "positions": 1,
+                "records": 1
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 3,
+            "records": 3
+          },
+          "total": {
+            "branches": 7,
+            "keys": 7,
+            "positions": 7,
+            "records": 7
+          }
+        },
+        "panels": {
+          "change": {
+            "增强消除": {
+              "branches": 143,
+              "keys": 143,
+              "positions": 174,
+              "records": 249
+            },
+            "未见异常": {
+              "branches": 10,
+              "keys": 10,
+              "positions": 12,
+              "records": 17
+            }
+          },
+          "new_or_worse": {
+            "branches": 139,
+            "keys": 139,
+            "positions": 169,
+            "records": 237
+          },
+          "origin": {
+            "仅英文风险": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 6,
+              "records": 6
+            },
+            "原版已有": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 5,
+              "records": 11
+            },
+            "精校减轻": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "精校加重": {
+              "branches": 53,
+              "keys": 53,
+              "positions": 65,
+              "records": 93
+            },
+            "精校新增": {
+              "branches": 112,
+              "keys": 112,
+              "positions": 116,
+              "records": 144
+            },
+            "精校消除": {
+              "branches": 6,
+              "keys": 6,
+              "positions": 7,
+              "records": 11
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 143,
+                "keys": 143,
+                "positions": 174,
+                "records": 249
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 143,
+                "keys": 143,
+                "positions": 174,
+                "records": 249
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 33,
+                "keys": 33,
+                "positions": 34,
+                "records": 52
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 33,
+                "keys": 33,
+                "positions": 34,
+                "records": 52
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 61,
+                "keys": 61,
+                "positions": 75,
+                "records": 116
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 61,
+                "keys": 61,
+                "positions": 75,
+                "records": 116
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 0,
+            "keys": 0,
+            "positions": 0,
+            "records": 0
+          },
+          "total": {
+            "branches": 151,
+            "keys": 151,
+            "positions": 183,
+            "records": 266
+          }
+        },
+        "units": {
+          "change": {
+            "增强后未超上界": {
+              "branches": 484,
+              "keys": 484,
+              "positions": 618,
+              "records": 618
+            },
+            "未超上界": {
+              "branches": 57,
+              "keys": 57,
+              "positions": 71,
+              "records": 71
+            }
+          },
+          "new_or_worse": {
+            "branches": 195,
+            "keys": 195,
+            "positions": 250,
+            "records": 250
+          },
+          "origin": {
+            "仅英文风险": {
+              "branches": 8,
+              "keys": 8,
+              "positions": 9,
+              "records": 9
+            },
+            "原版已有": {
+              "branches": 264,
+              "keys": 264,
+              "positions": 338,
+              "records": 338
+            },
+            "精校减轻": {
+              "branches": 25,
+              "keys": 25,
+              "positions": 30,
+              "records": 30
+            },
+            "精校加重": {
+              "branches": 90,
+              "keys": 90,
+              "positions": 120,
+              "records": 120
+            },
+            "精校后未超上界": {
+              "branches": 49,
+              "keys": 49,
+              "positions": 62,
+              "records": 62
+            },
+            "精校新增": {
+              "branches": 105,
+              "keys": 105,
+              "positions": 130,
+              "records": 130
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 484,
+                "keys": 484,
+                "positions": 618,
+                "records": 618
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 484,
+                "keys": 484,
+                "positions": 618,
+                "records": 618
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 25,
+                "keys": 25,
+                "positions": 32,
+                "records": 32
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 25,
+                "keys": 25,
+                "positions": 32,
+                "records": 32
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 428,
+                "keys": 428,
+                "positions": 550,
+                "records": 550
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 428,
+                "keys": 428,
+                "positions": 550,
+                "records": 550
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 0,
+            "keys": 0,
+            "positions": 0,
+            "records": 0
+          },
+          "total": {
+            "branches": 541,
+            "keys": 541,
+            "positions": 689,
+            "records": 689
+          }
+        }
+      },
+      "evidence": {
+        "advance": 23729,
+        "bound": 7845,
+        "model": 6526,
+        "probe": 71,
+        "replay": 11582
+      },
+      "hq_titles": {
+        "base": {
+          "branches": 39,
+          "distinct": 288,
+          "over": 35
+        },
+        "en": {
+          "branches": 40,
+          "distinct": 353,
+          "over": 40
+        },
+        "enhanced": {
+          "branches": 39,
+          "distinct": 288,
+          "over": 35
+        },
+        "official": {
+          "branches": 46,
+          "distinct": 315,
+          "over": 43
+        }
+      },
+      "model": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 1,
+            "keys": 1,
+            "positions": 1,
+            "records": 1
+          },
+          "增强消除": {
+            "branches": 10,
+            "keys": 10,
+            "positions": 11,
+            "records": 43
+          },
+          "未见异常": {
+            "branches": 2,
+            "keys": 2,
+            "positions": 3,
+            "records": 5
+          }
+        },
+        "new_or_worse": {
+          "branches": 7,
+          "keys": 7,
+          "positions": 7,
+          "records": 36
+        },
+        "origin": {
+          "原版已有": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 4,
+            "records": 7
+          },
+          "精校减轻": {
+            "branches": 1,
+            "keys": 1,
+            "positions": 1,
+            "records": 1
+          },
+          "精校加重": {
+            "branches": 2,
+            "keys": 2,
+            "positions": 2,
+            "records": 16
+          },
+          "精校新增": {
+            "branches": 7,
+            "keys": 7,
+            "positions": 7,
+            "records": 20
+          },
+          "精校消除": {
+            "branches": 2,
+            "keys": 2,
+            "positions": 3,
+            "records": 5
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 11,
+              "keys": 11,
+              "positions": 12,
+              "records": 44
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 11,
+              "keys": 11,
+              "positions": 12,
+              "records": 44
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 16
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 16
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 7,
+              "keys": 7,
+              "positions": 9,
+              "records": 29
+            },
+            "孤立标点": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 2
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 6,
+              "keys": 6,
+              "positions": 8,
+              "records": 27
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 1,
+          "keys": 1,
+          "positions": 1,
+          "records": 1
+        },
+        "total": {
+          "branches": 12,
+          "keys": 12,
+          "positions": 14,
+          "records": 49
+        }
+      },
+      "outcomes": {
+        "advance": {
+          "base": {
+            "仅进位": 23729
+          },
+          "en": {
+            "仅进位": 23716,
+            "未测": 13
+          },
+          "enhanced": {
+            "仅进位": 23729
+          },
+          "official": {
+            "仅进位": 23716,
+            "未测": 13
+          }
+        },
+        "bound": {
+          "base": {
+            "未超上界": 7223,
+            "超出上界": 622
+          },
+          "en": {
+            "未超上界": 7813,
+            "超出上界": 32
+          },
+          "enhanced": {
+            "未超上界": 7841,
+            "超出上界": 4
+          },
+          "official": {
+            "未超上界": 7290,
+            "超出上界": 555
+          }
+        },
+        "model": {
+          "base": {
+            "未见异常": 6482,
+            "超宽": 44
+          },
+          "en": {
+            "未见异常": 6510,
+            "超宽": 16
+          },
+          "enhanced": {
+            "未见异常": 6525,
+            "超宽": 1
+          },
+          "official": {
+            "孤立标点": 2,
+            "未见异常": 6497,
+            "超宽": 27
+          }
+        },
+        "probe": {
+          "base": {
+            "仅进位": 71
+          },
+          "en": {
+            "仅进位": 71
+          },
+          "enhanced": {
+            "仅进位": 71
+          },
+          "official": {
+            "仅进位": 71
+          }
+        },
+        "replay": {
+          "base": {
+            "孤立标点": 115,
+            "未见异常": 11219,
+            "超宽": 248
+          },
+          "en": {
+            "未测": 1,
+            "未见异常": 11502,
+            "超宽": 79
+          },
+          "enhanced": {
+            "孤立标点": 115,
+            "未见异常": 11427,
+            "超宽": 40
+          },
+          "official": {
+            "孤立标点": 133,
+            "未测": 1,
+            "未见异常": 11310,
+            "超宽": 138
+          }
+        }
+      },
+      "records": 49753,
+      "replay": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 142,
+            "keys": 142,
+            "positions": 154,
+            "records": 155
+          },
+          "增强消除": {
+            "branches": 142,
+            "keys": 142,
+            "positions": 174,
+            "records": 208
+          },
+          "未见异常": {
+            "branches": 156,
+            "keys": 156,
+            "positions": 166,
+            "records": 168
+          }
+        },
+        "new_or_worse": {
+          "branches": 224,
+          "keys": 224,
+          "positions": 262,
+          "records": 296
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 40,
+            "keys": 40,
+            "positions": 41,
+            "records": 41
+          },
+          "原版已有": {
+            "branches": 56,
+            "keys": 56,
+            "positions": 62,
+            "records": 62
+          },
+          "精校减轻": {
+            "branches": 5,
+            "keys": 5,
+            "positions": 5,
+            "records": 5
+          },
+          "精校加重": {
+            "branches": 52,
+            "keys": 52,
+            "positions": 64,
+            "records": 77
+          },
+          "精校新增": {
+            "branches": 197,
+            "keys": 197,
+            "positions": 209,
+            "records": 219
+          },
+          "精校消除": {
+            "branches": 117,
+            "keys": 117,
+            "positions": 126,
+            "records": 127
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 284,
+              "keys": 284,
+              "positions": 328,
+              "records": 363
+            },
+            "孤立标点": {
+              "branches": 102,
+              "keys": 102,
+              "positions": 114,
+              "records": 115
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 182,
+              "keys": 182,
+              "positions": 214,
+              "records": 248
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 74,
+              "keys": 74,
+              "positions": 75,
+              "records": 79
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 74,
+              "keys": 74,
+              "positions": 75,
+              "records": 79
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 142,
+              "keys": 142,
+              "positions": 154,
+              "records": 155
+            },
+            "孤立标点": {
+              "branches": 102,
+              "keys": 102,
+              "positions": 114,
+              "records": 115
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 40,
+              "keys": 40,
+              "positions": 40,
+              "records": 40
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 228,
+              "keys": 228,
+              "positions": 255,
+              "records": 271
+            },
+            "孤立标点": {
+              "branches": 121,
+              "keys": 121,
+              "positions": 133,
+              "records": 133
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 107,
+              "keys": 107,
+              "positions": 122,
+              "records": 138
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 85,
+          "keys": 85,
+          "positions": 93,
+          "records": 94
+        },
+        "total": {
+          "branches": 439,
+          "keys": 439,
+          "positions": 492,
+          "records": 531
+        }
+      }
+    },
+    "200": {
+      "any_basis": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 149,
+            "keys": 149,
+            "positions": 161,
+            "records": 162
+          },
+          "增强后未超上界": {
+            "branches": 539,
+            "keys": 539,
+            "positions": 678,
+            "records": 678
+          },
+          "增强消除": {
+            "branches": 175,
+            "keys": 175,
+            "positions": 215,
+            "records": 295
+          },
+          "未见异常": {
+            "branches": 160,
+            "keys": 160,
+            "positions": 171,
+            "records": 179
+          },
+          "未超上界": {
+            "branches": 70,
+            "keys": 70,
+            "positions": 84,
+            "records": 84
+          }
+        },
+        "new_or_worse": {
+          "branches": 457,
+          "keys": 457,
+          "positions": 558,
+          "records": 629
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 50,
+            "keys": 50,
+            "positions": 51,
+            "records": 54
+          },
+          "原版已有": {
+            "branches": 374,
+            "keys": 374,
+            "positions": 459,
+            "records": 467
+          },
+          "精校减轻": {
+            "branches": 33,
+            "keys": 33,
+            "positions": 38,
+            "records": 39
+          },
+          "精校加重": {
+            "branches": 163,
+            "keys": 163,
+            "positions": 211,
+            "records": 246
+          },
+          "精校后未超上界": {
+            "branches": 60,
+            "keys": 60,
+            "positions": 73,
+            "records": 73
+          },
+          "精校新增": {
+            "branches": 322,
+            "keys": 322,
+            "positions": 358,
+            "records": 383
+          },
+          "精校消除": {
+            "branches": 121,
+            "keys": 121,
+            "positions": 132,
+            "records": 136
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 863,
+              "keys": 863,
+              "positions": 1054,
+              "records": 1135
+            },
+            "孤立标点": {
+              "branches": 104,
+              "keys": 104,
+              "positions": 116,
+              "records": 117
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 543,
+              "keys": 543,
+              "positions": 682,
+              "records": 682
+            },
+            "超宽": {
+              "branches": 216,
+              "keys": 216,
+              "positions": 256,
+              "records": 336
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 108,
+              "keys": 108,
+              "positions": 117,
+              "records": 139
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 28,
+              "keys": 28,
+              "positions": 36,
+              "records": 36
+            },
+            "超宽": {
+              "branches": 80,
+              "keys": 80,
+              "positions": 81,
+              "records": 103
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 149,
+              "keys": 149,
+              "positions": 161,
+              "records": 162
+            },
+            "孤立标点": {
+              "branches": 104,
+              "keys": 104,
+              "positions": 116,
+              "records": 117
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 4
+            },
+            "超宽": {
+              "branches": 41,
+              "keys": 41,
+              "positions": 41,
+              "records": 41
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 748,
+              "keys": 748,
+              "positions": 909,
+              "records": 961
+            },
+            "孤立标点": {
+              "branches": 125,
+              "keys": 125,
+              "positions": 137,
+              "records": 138
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 493,
+              "keys": 493,
+              "positions": 620,
+              "records": 620
+            },
+            "超宽": {
+              "branches": 130,
+              "keys": 130,
+              "positions": 152,
+              "records": 203
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 88,
+          "keys": 88,
+          "positions": 96,
+          "records": 97
+        },
+        "total": {
+          "branches": 1090,
+          "keys": 1090,
+          "positions": 1305,
+          "records": 1398
+        }
+      },
+      "bound": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 4,
+            "keys": 4,
+            "positions": 4,
+            "records": 4
+          },
+          "增强后未超上界": {
+            "branches": 539,
+            "keys": 539,
+            "positions": 678,
+            "records": 678
+          },
+          "未超上界": {
+            "branches": 70,
+            "keys": 70,
+            "positions": 84,
+            "records": 84
+          }
+        },
+        "new_or_worse": {
+          "branches": 201,
+          "keys": 201,
+          "positions": 256,
+          "records": 256
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 10,
+            "keys": 10,
+            "positions": 11,
+            "records": 11
+          },
+          "原版已有": {
+            "branches": 315,
+            "keys": 315,
+            "positions": 394,
+            "records": 394
+          },
+          "精校减轻": {
+            "branches": 27,
+            "keys": 27,
+            "positions": 32,
+            "records": 32
+          },
+          "精校加重": {
+            "branches": 91,
+            "keys": 91,
+            "positions": 121,
+            "records": 121
+          },
+          "精校后未超上界": {
+            "branches": 60,
+            "keys": 60,
+            "positions": 73,
+            "records": 73
+          },
+          "精校新增": {
+            "branches": 110,
+            "keys": 110,
+            "positions": 135,
+            "records": 135
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 543,
+              "keys": 543,
+              "positions": 682,
+              "records": 682
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 543,
+              "keys": 543,
+              "positions": 682,
+              "records": 682
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 28,
+              "keys": 28,
+              "positions": 36,
+              "records": 36
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 28,
+              "keys": 28,
+              "positions": 36,
+              "records": 36
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 4
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 4,
+              "records": 4
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 493,
+              "keys": 493,
+              "positions": 620,
+              "records": 620
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 493,
+              "keys": 493,
+              "positions": 620,
+              "records": 620
+            },
+            "超宽": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 2,
+          "keys": 2,
+          "positions": 2,
+          "records": 2
+        },
+        "total": {
+          "branches": 613,
+          "keys": 613,
+          "positions": 766,
+          "records": 766
+        }
+      },
+      "branches": {
+        "仅上界": 6139,
+        "仅候选": 839,
+        "仅探针": 55,
+        "仅进位": 3917,
+        "净宽回放": 5121,
+        "未测": 302,
+        "条件模型": 478
+      },
+      "by_module": {
+        "direct": {
+          "change": {
+            "增强仍有风险": {
+              "branches": 40,
+              "keys": 40,
+              "positions": 40,
+              "records": 40
+            },
+            "增强消除": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 2,
+              "records": 2
+            },
+            "未见异常": {
+              "branches": 49,
+              "keys": 49,
+              "positions": 49,
+              "records": 49
+            }
+          },
+          "new_or_worse": {
+            "branches": 7,
+            "keys": 7,
+            "positions": 7,
+            "records": 7
+          },
+          "origin": {
+            "仅英文风险": {
+              "branches": 35,
+              "keys": 35,
+              "positions": 35,
+              "records": 35
+            },
+            "原版已有": {
+              "branches": 29,
+              "keys": 29,
+              "positions": 30,
+              "records": 30
+            },
+            "精校减轻": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 5
+            },
+            "精校新增": {
+              "branches": 7,
+              "keys": 7,
+              "positions": 7,
+              "records": 7
+            },
+            "精校消除": {
+              "branches": 14,
+              "keys": 14,
+              "positions": 14,
+              "records": 14
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 41,
+                "keys": 41,
+                "positions": 42,
+                "records": 42
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 41,
+                "keys": 41,
+                "positions": 42,
+                "records": 42
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 43,
+                "keys": 43,
+                "positions": 43,
+                "records": 43
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 43,
+                "keys": 43,
+                "positions": 43,
+                "records": 43
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 40,
+                "keys": 40,
+                "positions": 40,
+                "records": 40
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 40,
+                "keys": 40,
+                "positions": 40,
+                "records": 40
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 48,
+                "keys": 48,
+                "positions": 49,
+                "records": 49
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 48,
+                "keys": 48,
+                "positions": 49,
+                "records": 49
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 7,
+            "keys": 7,
+            "positions": 7,
+            "records": 7
+          },
+          "total": {
+            "branches": 90,
+            "keys": 90,
+            "positions": 91,
+            "records": 91
+          }
+        },
+        "multiline": {
+          "change": {
+            "增强仍有风险": {
+              "branches": 104,
+              "keys": 104,
+              "positions": 116,
+              "records": 117
+            },
+            "未见异常": {
+              "branches": 99,
+              "keys": 99,
+              "positions": 107,
+              "records": 108
+            }
+          },
+          "new_or_worse": {
+            "branches": 78,
+            "keys": 78,
+            "positions": 86,
+            "records": 87
+          },
+          "origin": {
+            "原版已有": {
+              "branches": 26,
+              "keys": 26,
+              "positions": 30,
+              "records": 30
+            },
+            "精校新增": {
+              "branches": 78,
+              "keys": 78,
+              "positions": 86,
+              "records": 87
+            },
+            "精校消除": {
+              "branches": 99,
+              "keys": 99,
+              "positions": 107,
+              "records": 108
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 104,
+                "keys": 104,
+                "positions": 116,
+                "records": 117
+              },
+              "孤立标点": {
+                "branches": 104,
+                "keys": 104,
+                "positions": 116,
+                "records": 117
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 104,
+                "keys": 104,
+                "positions": 116,
+                "records": 117
+              },
+              "孤立标点": {
+                "branches": 104,
+                "keys": 104,
+                "positions": 116,
+                "records": 117
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 125,
+                "keys": 125,
+                "positions": 137,
+                "records": 138
+              },
+              "孤立标点": {
+                "branches": 125,
+                "keys": 125,
+                "positions": 137,
+                "records": 138
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 78,
+            "keys": 78,
+            "positions": 86,
+            "records": 87
+          },
+          "total": {
+            "branches": 203,
+            "keys": 203,
+            "positions": 223,
+            "records": 225
+          }
+        },
+        "other": {
+          "change": {
+            "增强仍有风险": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 5
+            },
+            "未超上界": {
+              "branches": 2,
+              "keys": 2,
+              "positions": 2,
+              "records": 2
+            }
+          },
+          "new_or_worse": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 3,
+            "records": 3
+          },
+          "origin": {
+            "原版已有": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "精校减轻": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "精校加重": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "精校后未超上界": {
+              "branches": 2,
+              "keys": 2,
+              "positions": 2,
+              "records": 2
+            },
+            "精校新增": {
+              "branches": 2,
+              "keys": 2,
+              "positions": 2,
+              "records": 2
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 4,
+                "keys": 4,
+                "positions": 4,
+                "records": 4
+              },
+              "超宽": {
+                "branches": 1,
+                "keys": 1,
+                "positions": 1,
+                "records": 1
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 4,
+                "keys": 4,
+                "positions": 4,
+                "records": 4
+              },
+              "超宽": {
+                "branches": 1,
+                "keys": 1,
+                "positions": 1,
+                "records": 1
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 5,
+                "keys": 5,
+                "positions": 5,
+                "records": 5
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 3,
+            "records": 3
+          },
+          "total": {
+            "branches": 7,
+            "keys": 7,
+            "positions": 7,
+            "records": 7
+          }
+        },
+        "panels": {
+          "change": {
+            "增强消除": {
+              "branches": 174,
+              "keys": 174,
+              "positions": 213,
+              "records": 293
+            },
+            "未见异常": {
+              "branches": 12,
+              "keys": 12,
+              "positions": 15,
+              "records": 22
+            }
+          },
+          "new_or_worse": {
+            "branches": 170,
+            "keys": 170,
+            "positions": 208,
+            "records": 278
+          },
+          "origin": {
+            "仅英文风险": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 8
+            },
+            "原版已有": {
+              "branches": 4,
+              "keys": 4,
+              "positions": 5,
+              "records": 13
+            },
+            "精校减轻": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 2
+            },
+            "精校加重": {
+              "branches": 72,
+              "keys": 72,
+              "positions": 90,
+              "records": 125
+            },
+            "精校新增": {
+              "branches": 126,
+              "keys": 126,
+              "positions": 129,
+              "records": 153
+            },
+            "精校消除": {
+              "branches": 8,
+              "keys": 8,
+              "positions": 11,
+              "records": 14
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 174,
+                "keys": 174,
+                "positions": 213,
+                "records": 293
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 174,
+                "keys": 174,
+                "positions": 213,
+                "records": 293
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 37,
+                "keys": 37,
+                "positions": 38,
+                "records": 60
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 37,
+                "keys": 37,
+                "positions": 38,
+                "records": 60
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 82,
+                "keys": 82,
+                "positions": 103,
+                "records": 154
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 82,
+                "keys": 82,
+                "positions": 103,
+                "records": 154
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 0,
+            "keys": 0,
+            "positions": 0,
+            "records": 0
+          },
+          "total": {
+            "branches": 183,
+            "keys": 183,
+            "positions": 224,
+            "records": 315
+          }
+        },
+        "units": {
+          "change": {
+            "增强后未超上界": {
+              "branches": 539,
+              "keys": 539,
+              "positions": 678,
+              "records": 678
+            },
+            "未超上界": {
+              "branches": 68,
+              "keys": 68,
+              "positions": 82,
+              "records": 82
+            }
+          },
+          "new_or_worse": {
+            "branches": 199,
+            "keys": 199,
+            "positions": 254,
+            "records": 254
+          },
+          "origin": {
+            "仅英文风险": {
+              "branches": 10,
+              "keys": 10,
+              "positions": 11,
+              "records": 11
+            },
+            "原版已有": {
+              "branches": 314,
+              "keys": 314,
+              "positions": 393,
+              "records": 393
+            },
+            "精校减轻": {
+              "branches": 26,
+              "keys": 26,
+              "positions": 31,
+              "records": 31
+            },
+            "精校加重": {
+              "branches": 90,
+              "keys": 90,
+              "positions": 120,
+              "records": 120
+            },
+            "精校后未超上界": {
+              "branches": 58,
+              "keys": 58,
+              "positions": 71,
+              "records": 71
+            },
+            "精校新增": {
+              "branches": 109,
+              "keys": 109,
+              "positions": 134,
+              "records": 134
+            }
+          },
+          "profiles": {
+            "base": {
+              "any": {
+                "branches": 539,
+                "keys": 539,
+                "positions": 678,
+                "records": 678
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 539,
+                "keys": 539,
+                "positions": 678,
+                "records": 678
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "en": {
+              "any": {
+                "branches": 28,
+                "keys": 28,
+                "positions": 36,
+                "records": 36
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 28,
+                "keys": 28,
+                "positions": 36,
+                "records": 36
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "enhanced": {
+              "any": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            },
+            "official": {
+              "any": {
+                "branches": 488,
+                "keys": 488,
+                "positions": 615,
+                "records": 615
+              },
+              "孤立标点": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "截行": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              },
+              "超出上界": {
+                "branches": 488,
+                "keys": 488,
+                "positions": 615,
+                "records": 615
+              },
+              "超宽": {
+                "branches": 0,
+                "keys": 0,
+                "positions": 0,
+                "records": 0
+              }
+            }
+          },
+          "still_new_or_worse": {
+            "branches": 0,
+            "keys": 0,
+            "positions": 0,
+            "records": 0
+          },
+          "total": {
+            "branches": 607,
+            "keys": 607,
+            "positions": 760,
+            "records": 760
+          }
+        }
+      },
+      "evidence": {
+        "advance": 23729,
+        "bound": 7845,
+        "model": 6525,
+        "probe": 71,
+        "replay": 11574
+      },
+      "hq_titles": {
+        "base": {
+          "branches": 39,
+          "distinct": 288,
+          "over": 35
+        },
+        "en": {
+          "branches": 40,
+          "distinct": 353,
+          "over": 40
+        },
+        "enhanced": {
+          "branches": 39,
+          "distinct": 288,
+          "over": 35
+        },
+        "official": {
+          "branches": 46,
+          "distinct": 315,
+          "over": 43
+        }
+      },
+      "model": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 1,
+            "keys": 1,
+            "positions": 1,
+            "records": 1
+          },
+          "增强消除": {
+            "branches": 10,
+            "keys": 10,
+            "positions": 11,
+            "records": 43
+          },
+          "未见异常": {
+            "branches": 4,
+            "keys": 4,
+            "positions": 4,
+            "records": 8
+          }
+        },
+        "new_or_worse": {
+          "branches": 7,
+          "keys": 7,
+          "positions": 7,
+          "records": 34
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 1,
+            "keys": 1,
+            "positions": 1,
+            "records": 3
+          },
+          "原版已有": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 4,
+            "records": 8
+          },
+          "精校减轻": {
+            "branches": 1,
+            "keys": 1,
+            "positions": 1,
+            "records": 2
+          },
+          "精校加重": {
+            "branches": 2,
+            "keys": 2,
+            "positions": 2,
+            "records": 19
+          },
+          "精校新增": {
+            "branches": 6,
+            "keys": 6,
+            "positions": 6,
+            "records": 15
+          },
+          "精校消除": {
+            "branches": 3,
+            "keys": 3,
+            "positions": 3,
+            "records": 5
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 11,
+              "keys": 11,
+              "positions": 12,
+              "records": 44
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 11,
+              "keys": 11,
+              "positions": 12,
+              "records": 44
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 19
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 5,
+              "keys": 5,
+              "positions": 5,
+              "records": 19
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 1
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 8,
+              "keys": 8,
+              "positions": 10,
+              "records": 34
+            },
+            "孤立标点": {
+              "branches": 1,
+              "keys": 1,
+              "positions": 1,
+              "records": 2
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 7,
+              "keys": 7,
+              "positions": 9,
+              "records": 32
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 1,
+          "keys": 1,
+          "positions": 1,
+          "records": 1
+        },
+        "total": {
+          "branches": 13,
+          "keys": 13,
+          "positions": 15,
+          "records": 52
+        }
+      },
+      "outcomes": {
+        "advance": {
+          "base": {
+            "仅进位": 23729
+          },
+          "en": {
+            "仅进位": 23716,
+            "未测": 13
+          },
+          "enhanced": {
+            "仅进位": 23729
+          },
+          "official": {
+            "仅进位": 23716,
+            "未测": 13
+          }
+        },
+        "bound": {
+          "base": {
+            "未超上界": 7163,
+            "超出上界": 682
+          },
+          "en": {
+            "未超上界": 7809,
+            "超出上界": 36
+          },
+          "enhanced": {
+            "未超上界": 7841,
+            "超出上界": 4
+          },
+          "official": {
+            "未超上界": 7225,
+            "超出上界": 620
+          }
+        },
+        "model": {
+          "base": {
+            "未见异常": 6481,
+            "超宽": 44
+          },
+          "en": {
+            "未见异常": 6506,
+            "超宽": 19
+          },
+          "enhanced": {
+            "未见异常": 6524,
+            "超宽": 1
+          },
+          "official": {
+            "孤立标点": 2,
+            "未见异常": 6491,
+            "超宽": 32
+          }
+        },
+        "probe": {
+          "base": {
+            "仅进位": 71
+          },
+          "en": {
+            "仅进位": 71
+          },
+          "enhanced": {
+            "仅进位": 71
+          },
+          "official": {
+            "仅进位": 71
+          }
+        },
+        "replay": {
+          "base": {
+            "孤立标点": 117,
+            "未见异常": 11165,
+            "超宽": 292
+          },
+          "en": {
+            "未测": 1,
+            "未见异常": 11489,
+            "超宽": 84
+          },
+          "enhanced": {
+            "孤立标点": 117,
+            "未见异常": 11417,
+            "超宽": 40
+          },
+          "official": {
+            "孤立标点": 136,
+            "未测": 1,
+            "未见异常": 11266,
+            "超宽": 171
+          }
+        }
+      },
+      "records": 49744,
+      "replay": {
+        "change": {
+          "增强仍有风险": {
+            "branches": 144,
+            "keys": 144,
+            "positions": 156,
+            "records": 157
+          },
+          "增强消除": {
+            "branches": 174,
+            "keys": 174,
+            "positions": 214,
+            "records": 252
+          },
+          "未见异常": {
+            "branches": 158,
+            "keys": 158,
+            "positions": 169,
+            "records": 171
+          }
+        },
+        "new_or_worse": {
+          "branches": 255,
+          "keys": 255,
+          "positions": 301,
+          "records": 339
+        },
+        "origin": {
+          "仅英文风险": {
+            "branches": 40,
+            "keys": 40,
+            "positions": 40,
+            "records": 40
+          },
+          "原版已有": {
+            "branches": 59,
+            "keys": 59,
+            "positions": 65,
+            "records": 65
+          },
+          "精校减轻": {
+            "branches": 5,
+            "keys": 5,
+            "positions": 5,
+            "records": 5
+          },
+          "精校加重": {
+            "branches": 72,
+            "keys": 72,
+            "positions": 90,
+            "records": 106
+          },
+          "精校新增": {
+            "branches": 211,
+            "keys": 211,
+            "positions": 222,
+            "records": 233
+          },
+          "精校消除": {
+            "branches": 119,
+            "keys": 119,
+            "positions": 130,
+            "records": 131
+          }
+        },
+        "profiles": {
+          "base": {
+            "any": {
+              "branches": 318,
+              "keys": 318,
+              "positions": 370,
+              "records": 409
+            },
+            "孤立标点": {
+              "branches": 104,
+              "keys": 104,
+              "positions": 116,
+              "records": 117
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 214,
+              "keys": 214,
+              "positions": 254,
+              "records": 292
+            }
+          },
+          "en": {
+            "any": {
+              "branches": 78,
+              "keys": 78,
+              "positions": 79,
+              "records": 84
+            },
+            "孤立标点": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 78,
+              "keys": 78,
+              "positions": 79,
+              "records": 84
+            }
+          },
+          "enhanced": {
+            "any": {
+              "branches": 144,
+              "keys": 144,
+              "positions": 156,
+              "records": 157
+            },
+            "孤立标点": {
+              "branches": 104,
+              "keys": 104,
+              "positions": 116,
+              "records": 117
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 40,
+              "keys": 40,
+              "positions": 40,
+              "records": 40
+            }
+          },
+          "official": {
+            "any": {
+              "branches": 253,
+              "keys": 253,
+              "positions": 287,
+              "records": 307
+            },
+            "孤立标点": {
+              "branches": 124,
+              "keys": 124,
+              "positions": 136,
+              "records": 136
+            },
+            "截行": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超出上界": {
+              "branches": 0,
+              "keys": 0,
+              "positions": 0,
+              "records": 0
+            },
+            "超宽": {
+              "branches": 129,
+              "keys": 129,
+              "positions": 151,
+              "records": 171
+            }
+          }
+        },
+        "still_new_or_worse": {
+          "branches": 85,
+          "keys": 85,
+          "positions": 93,
+          "records": 94
+        },
+        "total": {
+          "branches": 474,
+          "keys": 474,
+          "positions": 536,
+          "records": 580
+        }
+      }
+    }
+  },
+  "stage": "E1-3"
+}
