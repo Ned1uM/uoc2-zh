@@ -63,7 +63,7 @@
       8345
     ]
   },
-  "next_action": "T1、T2 已有 339 条拟译，含四条已核准订正。T3 按战时通行地名联查地图、目标、关名与简报。先复核，不合并，暂停字体适配和 D3 安装。",
+  "next_action": "T1 至 T3 共 400 条拟译，含 6 条联动建议。T4 按战役联查 1,246 条战史、简报、字幕和 T1 的 135 条里程碑详情。先复核，不合并，暂停新增字体适配和 D3 安装。",
   "evidence": "v1.5.3-stable-acceptance.md",
   "enhancement": {
     "version": "v1.1.0",
@@ -267,7 +267,7 @@
   "text_quality_review": {
     "plan": "UoC2-ZH/reports/text-quality/PLAN.md",
     "base_commit": "3aaed7a4ff7a713725b010119a7f6c635f4c6669",
-    "stage": "T3",
+    "stage": "T4",
     "review_only": true,
     "merge_authorized": false,
     "font_adaptation_paused": true,
@@ -348,7 +348,7 @@
     },
     "t3": {
       "scope": 3990,
-      "state": "in_progress",
+      "state": "reviewed_with_open_items",
       "approved_place_name": {
         "name": "但泽",
         "ids": [
@@ -356,7 +356,38 @@
           5633
         ]
       },
-      "policy": "优先战时通行名称，地图、目标和简报尽量统一。共用键和架空路线逐处判断。"
+      "policy": "优先战时通行名称，地图、目标和简报尽量统一。共用键和架空路线逐处判断。",
+      "retained": 1662,
+      "prior_evidence": 2246,
+      "proposed": 55,
+      "pending_evidence": 25,
+      "protected": 2,
+      "priorities": {
+        "P2": 54,
+        "P3": 1
+      },
+      "linked_to_t1_t2": [
+        8912,
+        8926,
+        8970,
+        14906,
+        15655,
+        16657
+      ],
+      "drafts_through_t3": 400,
+      "d1_150_risk_titles": [
+        15655
+      ],
+      "d2_new_overflow_count": 0,
+      "proposals_applied": 0,
+      "in_game_tested": false,
+      "report": "UoC2-ZH/reports/text-quality/t3/README.md",
+      "summary": "UoC2-ZH/reports/text-quality/t3/summary.json"
+    },
+    "t4": {
+      "scope": 1246,
+      "state": "in_progress",
+      "linked_milestone_texts_in_t1": 135
     }
   }
 }

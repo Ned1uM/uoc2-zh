@@ -1,4 +1,4 @@
-"""Read-only T0–T2 checks. All outputs are compared in place. No application or display launch."""
+"""Read-only T0–T3 checks. All outputs are compared in place. No application or display launch."""
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import csv
@@ -15,7 +15,7 @@ PROJECT = ROOT.parents[1]
 GAME = "E:/Steam/steamapps/common/Unity of Command 2"
 PY = (sys.executable, "-B", "-X", "utf8")
 JOBS = [
-    ("baseline.py",), ("t1/events.py",), ("t1/lessons.py",),
+    ("test_guard.py",), ("baseline.py",), ("t1/events.py",), ("t1/lessons.py",),
     ("t1/milestones.py",), ("t1/milestones/decide.py",),
     ("t1/sample.py",), ("t1/experience/replay.py",),
     ("t1/field/replay_field.py",), ("t1/cross/cross.py",),
@@ -31,6 +31,11 @@ JOBS = [
     ("t2/hqs/context.py","--complete","--game",GAME), ("t2/hqs/context.py","--combos","--game",GAME),
     ("t2/units_focus/review.py",), ("t2/compile_t2.py",), ("t2/measure.py",),
     ("t2/measure_d1.py",), ("t2/accept.py",), ("t2/view.py",), ("t2/test_view.cjs",),
+    ("t3/cities/context.py","--complete","--game",GAME),
+    ("t3/objectives/review.py",), ("t3/objectives/review.py","--findings"), ("t3/objectives/native_routes.py",),
+    ("t3/scenario_data/inspect_scenarios.py",), ("t3/places.py",), ("t3/compile_t3.py",),
+    ("t3/concordance.py",), ("t3/check_layout.py","e1"), ("t3/check_layout.py","d1"),
+    ("t3/panel_probe.py",), ("t3/accept.py",), ("t3/view.py",), ("t3/test_view.cjs",),
     ("../../tools/project_status.py",),
     ("../../tools/check_queue.py","--complete","--summary")
 ]
@@ -84,6 +89,16 @@ def cross_check():
             and metrics["reviewed_drafts"]==check["proposed"]+t2["proposed"]==339
             and not t2["proposals_applied"] and not t2["in_game_tested"]):
         raise ValueError("T2 与基线不一致")
+    third=json.loads((ROOT/"t3/summary.json").read_text(encoding="utf8"))
+    audit3=json.loads((ROOT/"t3/acceptance.json").read_text(encoding="utf8"))
+    t3=state["t3"]
+    if any(third["totals"][k]!=t3[f] for k,f in fields.items() if k!="暂缓"):
+        raise ValueError("T3 分类统计与项目状态不符")
+    if not (third["entries"]==t3["scope"]==3990 and third["priorities"]==t3["priorities"]
+            and audit3["proposed_total"]==t3["drafts_through_t3"]==400
+            and audit3["linked"]==t3["linked_to_t1_t2"] and audit3["d1_watch"]==t3["d1_150_risk_titles"]
+            and not t3["proposals_applied"] and not t3["in_game_tested"]):
+        raise ValueError("T3 与基线不一致")
     for p in ROOT.rglob("*.md"):
         for url in re.findall(r"\[[^\]\n]*\]\(([^)]+)\)",p.read_text(encoding="utf8")):
             if not url.startswith(("#","https://")) and not (p.parent/url.split("#")[0]).exists():

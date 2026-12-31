@@ -1,0 +1,75 @@
+{
+  "after_equal": 797,
+  "associations": 1530,
+  "before_equal": 784,
+  "changed": [
+    [
+      802,
+      5382
+    ],
+    [
+      1005,
+      5869
+    ],
+    [
+      1162,
+      5917
+    ],
+    [
+      1212,
+      5639
+    ],
+    [
+      1226,
+      5649
+    ],
+    [
+      1227,
+      5634
+    ],
+    [
+      1647,
+      5934
+    ],
+    [
+      1679,
+      5954
+    ],
+    [
+      2000,
+      6168
+    ],
+    [
+      2069,
+      6214
+    ],
+    [
+      2142,
+      6259
+    ],
+    [
+      2431,
+      6498
+    ],
+    [
+      2572,
+      6606
+    ]
+  ],
+  "danzig": {
+    "city": 1206,
+    "city_draft": "但泽",
+    "conditions": "label+name_brief",
+    "files": "base/data/campaigns/west.usc/scenarios/unthinkable/objectives.yml#4 | dlc1/data/campaigns/blitzkrieg.usc/scenarios/danzig_corridor/objectives.yml#1 | dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/objectives.yml#6 | dlc9/data/campaigns/berlin.usc/scenarios/east_pommern/objectives.yml#3",
+    "maps": "europe_10@237,154",
+    "objective": 5633,
+    "objective_draft": "但泽",
+    "old_city": "格但斯克",
+    "old_objective": "格但斯克",
+    "reason": "同文",
+    "scenes": "danzig_corridor east_pommern sonnenwende unthinkable",
+    "sites": 4
+  },
+  "open_pairs": [],
+  "total": 898
+}

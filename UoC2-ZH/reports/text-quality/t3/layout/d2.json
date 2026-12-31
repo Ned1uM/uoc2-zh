@@ -1,0 +1,2005 @@
+{
+  "bonus_masks": {
+    "added": [
+      "俘获中央集团军群部队",
+      "克卢日",
+      "克雷姆斯卡亚",
+      "卡拉苏巴扎尔",
+      "卡斯托尔诺耶",
+      "塞伊特列尔",
+      "打通斯海尔德河",
+      "阿迪乌格里"
+    ],
+    "common": 845,
+    "draft": 853,
+    "dropped": [
+      "下戈尔斯基",
+      "俘获中央集团军群",
+      "克卢日-纳波卡",
+      "克雷姆斯克",
+      "卡拉萨巴沙",
+      "卡斯托尔诺",
+      "图昆斯",
+      "德罗亚",
+      "肃清斯海尔德河",
+      "门德费拉"
+    ],
+    "prior": 855,
+    "scales": {
+      "100": {
+        "after_sha": "015e51c6b71f026a2b6a2e71a7754aa355f0806178c0019ad1a46728f9739012",
+        "before_sha": "18b243e060cd1a2e0d89f7ae7575b40ffeaa8b0caad259f9cb7b8b5bef2d35f8",
+        "counts": {
+          "after": 1706,
+          "after_padded": 16,
+          "before": 1710,
+          "before_padded": 16,
+          "identical": 1690,
+          "identical_padded": 16
+        },
+        "exclusive": [
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "a69e6d9bdd543398f633cee7f71563133b54da2c79a524d806155953c271f3da",
+              "width": 70
+            },
+            "name": "下戈尔斯基",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "85a1073d9ca05fe8d4217ca9649d52114dce04a4ba2d938678c2cf5045a1ad08",
+              "width": 112
+            },
+            "name": "俘获中央集团军群",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "90065a1ccbc209759b52cf6536c2a0ca3812cd56dc0430e7348acfcfc92da2e3",
+              "width": 89
+            },
+            "name": "克卢日-纳波卡",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "d907e18d793d3d26d8232fd9dd6d45b132ff42bbf52f901f27dc1a52e634055b",
+              "width": 70
+            },
+            "name": "克雷姆斯克",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "bf58fe2ab7bc9550f5cb4f2d7e3967845c1cba2922577b91dcc6b8a95273f436",
+              "width": 72
+            },
+            "name": "卡拉萨巴沙",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "cb86f9f6ad644573333089f038b52d28a23f38208ba4acb69cddbbe00d4dceba",
+              "width": 70
+            },
+            "name": "卡斯托尔诺",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "77f886a4e326ea16c4d182190ca4ca71e42dc0f341f6dad59b1996ef376421f0",
+              "width": 42
+            },
+            "name": "图昆斯",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "1943ac73d4c82613b21917927cd4b6e089e34eb7b35de75f6079860855f8f94f",
+              "width": 42
+            },
+            "name": "德罗亚",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "cc2a1c9956e8ead4c90ad34cd55bca7a2f98c8d5a806683b35881bbb1ba98e4a",
+              "width": 98
+            },
+            "name": "肃清斯海尔德河",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "acd1642600ab156ca0e4ebc059908aa09e2c69913e88a315bc81b3adebab3ec6",
+              "width": 56
+            },
+            "name": "门德费拉",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "1242921c7bc78e0f5d6e0e3269adcf8692f08aad868dcdcee3c5968002256eaa",
+              "width": 140
+            },
+            "name": "俘获中央集团军群部队",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "76cc0d6127d4ac54d6d11db7df94003027fdd906c221fa8b4ad6375eb734c7cb",
+              "width": 42
+            },
+            "name": "克卢日",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "fa6915fc78f5dbdd91e66b8193ec5553c40cd1942a4e96a99f61f4de73ebb616",
+              "width": 84
+            },
+            "name": "克雷姆斯卡亚",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "6a361205462c13f94c8decb3ec5554a8e9c623cdc32ff25acb5f068e34fbddcc",
+              "width": 85
+            },
+            "name": "卡拉苏巴扎尔",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "13544ed455c9000f107b5fad7faa13c6e8aaed77bed90bc75241ce94b4a59db6",
+              "width": 84
+            },
+            "name": "卡斯托尔诺耶",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "c12ca3399280d780d39a4541eccb35bf0691efa1974ccd73e5e2c3c7997ac0b7",
+              "width": 71
+            },
+            "name": "塞伊特列尔",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "ddbf0e86adf8dc5bc34098ef087e6685a020bf9f826b4b434f4f84b2349dfe58",
+              "width": 98
+            },
+            "name": "打通斯海尔德河",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "5ed27b2e1389dc1ece10d07f35a8b36835193c6090628d4f1fe79185992e0455",
+              "width": 70
+            },
+            "name": "阿迪乌格里",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "2a299d614d38083c8c2c8cad2a361ef751f0105a65b7e877918673ad3e98910d",
+              "width": 70
+            },
+            "name": "下戈尔斯基",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "2f8381e990b2d582a8233167b052684d6df0fa09598be5b5944efd2595e4a1aa",
+              "width": 112
+            },
+            "name": "俘获中央集团军群",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "070f8cb3fc1321d0ad2c9b13e2a8bfdab15212c141788b6109cb7613982dd06b",
+              "width": 89
+            },
+            "name": "克卢日-纳波卡",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "dc7075e24c28c5e10cc1ef48dc6f5bd6e014be40a71db70bf1cbe56d07fe042e",
+              "width": 70
+            },
+            "name": "克雷姆斯克",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "79c25c5004994017f23f14e9ddb560b5dd9f9ab09a2b58fd6b862f681e296780",
+              "width": 72
+            },
+            "name": "卡拉萨巴沙",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "f59bd0ac298c78d2e33645364f447497482853ad2d093f2cbc9a1d338ef2e587",
+              "width": 70
+            },
+            "name": "卡斯托尔诺",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "260715dc92d2c8e4ace9863ec42ba15aa884deb3afe54905cd4a77f8f1ab671f",
+              "width": 42
+            },
+            "name": "图昆斯",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "e36df18791d51b9dea3a8188b696872d6a11bf04952dc8498dd84c5459d23008",
+              "width": 42
+            },
+            "name": "德罗亚",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "838b5889708046ffef3cebdc192231ca79412f2c04dc31cead0e73473ceb6508",
+              "width": 98
+            },
+            "name": "肃清斯海尔德河",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "99f8bd0b77bccbc21dbcabd46dee6561120638c22cca57f30d2d7b1b5ac5f2f2",
+              "width": 56
+            },
+            "name": "门德费拉",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "cab59128c28371ec92c3de9fceb3fa0a82df8014cf0d670e455b682ce29e139e",
+              "width": 140
+            },
+            "name": "俘获中央集团军群部队",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "3ec3b363ed4b127ca2a1d43692194c77008b5a9bdfe977b57f94099e004ee543",
+              "width": 42
+            },
+            "name": "克卢日",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "05b56296ec1de30137c48dbdc23fe958014fa432440e743afc45feae0bfe59f4",
+              "width": 84
+            },
+            "name": "克雷姆斯卡亚",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "411cdc3f6596817c4cea1932b6e1d696f988bd3a1b255f4a224857161a29e824",
+              "width": 85
+            },
+            "name": "卡拉苏巴扎尔",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "3064d9810cf9ea2cc95f440ac4d0cd48ddf0278e470b808dba645e39fc3131e7",
+              "width": 84
+            },
+            "name": "卡斯托尔诺耶",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "11286f195b5bbe51565ff6676c352d81eb82065e30e56617a9bf0767a6a32479",
+              "width": 71
+            },
+            "name": "塞伊特列尔",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "a6f0a72ccf096ee80eeafe4cf63b2d492afe83e797fa8d294efd3b1e28ed1336",
+              "width": 98
+            },
+            "name": "打通斯海尔德河",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 21,
+              "ink_y": [
+                4,
+                20
+              ],
+              "sha256": "c2c9e7ee84d30fddec1b2f49591ac421d63b182a6288506fdc0a5f654fd542f8",
+              "width": 70
+            },
+            "name": "阿迪乌格里",
+            "padded": false,
+            "strike": true
+          }
+        ],
+        "px": 14
+      },
+      "150": {
+        "after_sha": "99aa305de06c5193250eeab8391f774b389950920aea754fccc64dbe1be755c6",
+        "before_sha": "d9f0e62932f68ef29641eb1cfc8e3697b518185969d7564ec0396bbc8a0a127d",
+        "counts": {
+          "after": 1706,
+          "after_padded": 16,
+          "before": 1710,
+          "before_padded": 16,
+          "identical": 1690,
+          "identical_padded": 16
+        },
+        "exclusive": [
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "fe166f6e5a8047eb01a5993fbc6776bef0fc38422faedfc88c04c445e0c5c74d",
+              "width": 105
+            },
+            "name": "下戈尔斯基",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "307574b826eb9f7da835072706481b8d45614df89750282804e482ec2e8994d8",
+              "width": 168
+            },
+            "name": "俘获中央集团军群",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "0c749b679f4c5f01e338cbe12569cba76149382a3f8e7f3092869a09a9c4baa2",
+              "width": 133
+            },
+            "name": "克卢日-纳波卡",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "5af266ad3659ead2e51d0de75ffbda988ae42eeeb3b3098cf7a2987f3ca871c3",
+              "width": 105
+            },
+            "name": "克雷姆斯克",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "fb30696e989790398b0f78efc6dbad5eff99a3d7ec12de451c563a4dbb5d29bc",
+              "width": 107
+            },
+            "name": "卡拉萨巴沙",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "da2dd64dd7b0c2295af8c8e99d8066046a4e5c1614ccab0234f207455e342797",
+              "width": 105
+            },
+            "name": "卡斯托尔诺",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "51125e2befec4339fea45c39cdd7e7f7383f346b89aab3b0d51efaea1f854955",
+              "width": 63
+            },
+            "name": "图昆斯",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "06d382c48ab2285455cfae7fedb80a2b930b237b630af48b829d58a155b5e5c3",
+              "width": 63
+            },
+            "name": "德罗亚",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "829e03574299d3f7bfa2651d0c1beff0ae823f2b9b6a1141cbf491bdb22ea50d",
+              "width": 147
+            },
+            "name": "肃清斯海尔德河",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "aadc95b9ce44882523c7e45681244adcd6769b1a8cf178a27a55abfcaa08af6c",
+              "width": 84
+            },
+            "name": "门德费拉",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "1768e5cef0da20b7d5dfa16b3534c8829839c6a5d411144d27f5a9721ee5c427",
+              "width": 210
+            },
+            "name": "俘获中央集团军群部队",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "04b97fcaa6b1d35b69c5003d766c9abbc3edf652ca8d6f0ae98dac0974cf75b0",
+              "width": 63
+            },
+            "name": "克卢日",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "86238c084c4375ad855341da8987787a6f2b026b67afc9ffc4697a115e79fac8",
+              "width": 126
+            },
+            "name": "克雷姆斯卡亚",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "b2d3e6d4b266b33eee654185384226c4d32eed4e5039ed2e80536671503e35d5",
+              "width": 127
+            },
+            "name": "卡拉苏巴扎尔",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "85edfb58d1da20d1e6b7ec98ceac2fac928d056818231bb7138f74afaa50e2b2",
+              "width": 126
+            },
+            "name": "卡斯托尔诺耶",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "dc81ebe30dda3fdcf71386be99850a938304621ae574c7aac3ec876aa598141f",
+              "width": 106
+            },
+            "name": "塞伊特列尔",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "ed21cf9e332a0a782c6ebf5f68067e876436d0b6fd93acb0bc594154cfffc640",
+              "width": 147
+            },
+            "name": "打通斯海尔德河",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "d56a5f988c3c3fe02e3e023981ccff6cec56ec5e3d4e6ca37040391d34f4959c",
+              "width": 105
+            },
+            "name": "阿迪乌格里",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "992a483a9a725124fe7e50e3d2dd3c79c2dccdb047410b96886b587ec3a47868",
+              "width": 105
+            },
+            "name": "下戈尔斯基",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "1e34f840a1fdc7ff3bf34a0088f0d3c305afecda66fefa48382469993b3d1f8c",
+              "width": 168
+            },
+            "name": "俘获中央集团军群",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "ad123a6878ef28fc2455264bf04be84e8937bbe12c9968cf7e212d606eee9901",
+              "width": 133
+            },
+            "name": "克卢日-纳波卡",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "0851442c954d682abf74351e8ca7cf5d5621a3fc5afdbc3ede0d64d3543ac00f",
+              "width": 105
+            },
+            "name": "克雷姆斯克",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "185e7a152ae3a490eec37c59d06fea248de84c7118afd108fced45a489402acc",
+              "width": 107
+            },
+            "name": "卡拉萨巴沙",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "86f206335e24ac9ecd6e7412e033a9795ff571602993136e694b5230991b7e9c",
+              "width": 105
+            },
+            "name": "卡斯托尔诺",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "d31405337f400ec059e1dcab671beacdd3af825229850f9f8a6f82cce65ab21e",
+              "width": 63
+            },
+            "name": "图昆斯",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "9cd6547a944c5abcbb02417c62a3c637b02a4bbef966ccb63a7312e83f653ed3",
+              "width": 63
+            },
+            "name": "德罗亚",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "75956ca7a231ec1a1fc2ba5cd4f52f414e5771b98a5e364ad05ecc31f2761725",
+              "width": 147
+            },
+            "name": "肃清斯海尔德河",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "0572a70f4b22441dea7736140de4881694c782ad0db18f76ffb23942c47ec039",
+              "width": 84
+            },
+            "name": "门德费拉",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "27b020f7796c20a03c1a5de1654b0d7c391cb1a550dd410770315da84396f6fd",
+              "width": 210
+            },
+            "name": "俘获中央集团军群部队",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "500756f0203e7d0dd6018d668833fe3d25375addf0453510c10a5abe323fd81c",
+              "width": 63
+            },
+            "name": "克卢日",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "bac4f2d2c713de26aef4e12ab9c735b265133555b21197c09e9cf14290158b2d",
+              "width": 126
+            },
+            "name": "克雷姆斯卡亚",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                6,
+                28
+              ],
+              "sha256": "7151f7fb0d84a4df2e6a307ccd94363de97b8bf6a4bb41d5b9e4b833884ecb1c",
+              "width": 127
+            },
+            "name": "卡拉苏巴扎尔",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "747acbe04470ecc8d18c222d45c34216d28ad41e5ec46a2d4af344672b9628c8",
+              "width": 126
+            },
+            "name": "卡斯托尔诺耶",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "7fbda3bdc6ebe42143803cf32d4ec2f8337531dd64e6dae745d1d0345bdad4eb",
+              "width": 106
+            },
+            "name": "塞伊特列尔",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "34f6435db998805c2c49fa4b6dbe3ae6dc8403da00556a269b9d948b47106c68",
+              "width": 147
+            },
+            "name": "打通斯海尔德河",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 31,
+              "ink_y": [
+                7,
+                28
+              ],
+              "sha256": "484be9ce6867180f69856bdd6f1c050a1cb91a7d0c496951d4d8f8d343a71302",
+              "width": 105
+            },
+            "name": "阿迪乌格里",
+            "padded": false,
+            "strike": true
+          }
+        ],
+        "px": 21
+      },
+      "200": {
+        "after_sha": "15362450e46cc93847bd4af76c8bce13e027a7cad153bab391c148030539a98c",
+        "before_sha": "3f28c7f4647d59ab472d5d75a6b91324e2e60d9e7635417c4e579a5c7ff39670",
+        "counts": {
+          "after": 1706,
+          "after_padded": 16,
+          "before": 1710,
+          "before_padded": 16,
+          "identical": 1690,
+          "identical_padded": 16
+        },
+        "exclusive": [
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "3a3b5402566fcf5030d48984f1f81787ca7b6792032365c26cea1aa89254f055",
+              "width": 140
+            },
+            "name": "下戈尔斯基",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "00b8ddd1aa224e6ff6d691e66ecb0d1bf5a1ed1b81f1a1dc73bddcac99e5e25e",
+              "width": 224
+            },
+            "name": "俘获中央集团军群",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                7,
+                36
+              ],
+              "sha256": "add862b343ccdde2b6ccd052a7f903927ae206b88d48e46f77ac4a7d34ecd061",
+              "width": 178
+            },
+            "name": "克卢日-纳波卡",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "f46339a97725e5e6d529e92bdc2b40093dbd522553f62ce3bdf9e4d1c356e6ef",
+              "width": 140
+            },
+            "name": "克雷姆斯克",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "e8e78cee9d9c42acd85f54ae034626629e81397730425506b6b01cca3da364bb",
+              "width": 143
+            },
+            "name": "卡拉萨巴沙",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "bf565fcdbdbf099db206c2e68ebb8b04b501beec61eb9203388151ad44f0af8f",
+              "width": 140
+            },
+            "name": "卡斯托尔诺",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "d147709a48aae8790863c8931d9a6e5c611233d6c849b83a71399a2bf3ef373e",
+              "width": 84
+            },
+            "name": "图昆斯",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "6716fe0a81e22ec54ea3d5f831a3ca5f6e3bf9526033a35fca7096c0c4aac013",
+              "width": 84
+            },
+            "name": "德罗亚",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "5e0432a918b7545a96c13a53540c2b1feb6d7e207c5ac9314d11c90323200551",
+              "width": 196
+            },
+            "name": "肃清斯海尔德河",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "0df37b1d322b35420e63ffc3227bb35c30e40d245fc6f7375c56642f48e36aa7",
+              "width": 112
+            },
+            "name": "门德费拉",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                7,
+                36
+              ],
+              "sha256": "5b1e90f622a4041223f74f9891d426afa2c46af723d143edd505ce374d106a44",
+              "width": 280
+            },
+            "name": "俘获中央集团军群部队",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "875012fb0483827e3483143a2fa880b6f8a22b8df74a590fbbb26791660d0e4a",
+              "width": 84
+            },
+            "name": "克卢日",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "4879a96d9ca9e9ddbd9d0bc20d1fe9bbb6707f3b2f2d08afd91a0c0687506810",
+              "width": 168
+            },
+            "name": "克雷姆斯卡亚",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "44f77e92d50c34bc31bacd86f63700a8dd2edb1b0574693e75fefeb4daf95308",
+              "width": 170
+            },
+            "name": "卡拉苏巴扎尔",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "8ac34b6ea5bdcbf5da2f160decd8e975c0223758c3dc103573eb925c37da4aea",
+              "width": 168
+            },
+            "name": "卡斯托尔诺耶",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "da4f3b1d824bbac0f8566a2096afbfaf5ff640b5868cf26552902452a96eb01d",
+              "width": 142
+            },
+            "name": "塞伊特列尔",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "662d72ed131636adee6300b409dcb967620ee433581b191c62c0f0756819eb52",
+              "width": 196
+            },
+            "name": "打通斯海尔德河",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "c17829393f339f9a08eb29902c295a29e887ba13429ab467aff939c53a6ca317",
+              "width": 140
+            },
+            "name": "阿迪乌格里",
+            "padded": false,
+            "strike": false
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "6d8654992986a3ac59ec92f344de947f8b5762914f09cc11254c9f29aee70f80",
+              "width": 140
+            },
+            "name": "下戈尔斯基",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "c0d4618c43c1a291450234a1bfa743e21128cb8b8454b2b2e723bedc826ebe82",
+              "width": 224
+            },
+            "name": "俘获中央集团军群",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                7,
+                36
+              ],
+              "sha256": "820d2ffc82e702a58365341d288799219e829ef0f6861ed6362e1e19fddb881f",
+              "width": 178
+            },
+            "name": "克卢日-纳波卡",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "ea2569fbf51731128ec52fca24b201b6d0364551a4b9605d7aca0ed2c8cfd93c",
+              "width": 140
+            },
+            "name": "克雷姆斯克",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "b3cf9f59e85a3af1b9b86c1c660c185439a01258661c9a1752ed430381528adb",
+              "width": 143
+            },
+            "name": "卡拉萨巴沙",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "d0143291ed508c92b45d104dfc9b85c5702979c5763f25e306710b0b064c9164",
+              "width": 140
+            },
+            "name": "卡斯托尔诺",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "27e0f6cbe265c8b1a75fad4229681519463e511cb6b2a64c6d5a9db911ee50ab",
+              "width": 84
+            },
+            "name": "图昆斯",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "ba90117629605106749653026665319c7cbd78f1f244f308c1e4bfe5f90375dc",
+              "width": 84
+            },
+            "name": "德罗亚",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "c6876036d37d2c7ea3192995ce3261795b67f97fede27ea4f7fa2eb871e09ae4",
+              "width": 196
+            },
+            "name": "肃清斯海尔德河",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "before",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "5f212e4a642b0ea94697e2804dbe8f8ad5850d1c5750e9809df0d33020bc01b4",
+              "width": 112
+            },
+            "name": "门德费拉",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                7,
+                36
+              ],
+              "sha256": "391a130b0d3be702929800aee6b700fb56f41ea29c29a1d6099a468b0ed9ebf9",
+              "width": 280
+            },
+            "name": "俘获中央集团军群部队",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "b4777b0f9ffbfffb58e7edbdd9ee3541584a28a389afbf39fb6ab696c1b137ca",
+              "width": 84
+            },
+            "name": "克卢日",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "83322159e9efd912a518e110a23612dbd4b092627bf2e19e7d8655f1511a7451",
+              "width": 168
+            },
+            "name": "克雷姆斯卡亚",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "33dd01e73c99686c18b07d61db1c8c1887e9aef78f023e75d181b55c9a761011",
+              "width": 170
+            },
+            "name": "卡拉苏巴扎尔",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "e930e6136efe63ca737891ed43fe458be88676681770fb7ceb28882f3a6b14d6",
+              "width": 168
+            },
+            "name": "卡斯托尔诺耶",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "58946b4c90bbb8bc17ab100a0e63502ebe598d84299897ef36de7d7a605dd275",
+              "width": 142
+            },
+            "name": "塞伊特列尔",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "d4d076aed40f65d79ea550f5ee754a25ed860d36ddfceb8999afc4a9606a03c8",
+              "width": 196
+            },
+            "name": "打通斯海尔德河",
+            "padded": false,
+            "strike": true
+          },
+          {
+            "group": "after",
+            "mask": {
+              "height": 41,
+              "ink_y": [
+                8,
+                36
+              ],
+              "sha256": "c3609b6ff4771edb521113e4cd2430a60af250d9ce2ddc5afa6c4162f51e0b43",
+              "width": 140
+            },
+            "name": "阿迪乌格里",
+            "padded": false,
+            "strike": true
+          }
+        ],
+        "px": 28
+      }
+    }
+  },
+  "enhanced": "v1.1.0",
+  "in_game": false,
+  "scales": {
+    "100": {
+      "affected": [
+        5382,
+        5571,
+        5610,
+        5611,
+        5633,
+        5652,
+        5805,
+        5869,
+        5882,
+        5927,
+        5954,
+        5964,
+        6166,
+        6391,
+        6498,
+        6606,
+        7219,
+        7232,
+        7241,
+        7283,
+        7313,
+        7319,
+        7330
+      ],
+      "coverage": {
+        "base": {
+          "header": {
+            "after_over": 2,
+            "before_over": 2,
+            "checks": 561,
+            "different": 14,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 3,
+            "before_over": 3,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 1630,
+            "before_over": 1630,
+            "checks": 78402,
+            "different": 669,
+            "new_over": 0,
+            "worse": 0
+          }
+        },
+        "enhanced": {
+          "header": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 561,
+            "different": 14,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 78402,
+            "different": 669,
+            "new_over": 0,
+            "worse": 0
+          }
+        }
+      },
+      "fixed_checks": 240,
+      "fixed_groups": 104,
+      "layout": {
+        "base": {
+          "award_max_px": 18,
+          "award_x": 28,
+          "bonus_rect": 48,
+          "icon_gap_min": 1,
+          "native_traces": 1316,
+          "rail": 55,
+          "row": 224
+        },
+        "enhanced": {
+          "award_max_px": 18,
+          "award_x": 28,
+          "bonus_rect": 48,
+          "icon_gap_min": 1,
+          "native_traces": 1316,
+          "rail": 55,
+          "row": 232
+        }
+      }
+    },
+    "150": {
+      "affected": [
+        5382,
+        5571,
+        5610,
+        5611,
+        5633,
+        5652,
+        5805,
+        5869,
+        5882,
+        5927,
+        5954,
+        5964,
+        6166,
+        6391,
+        6498,
+        6606,
+        7219,
+        7232,
+        7241,
+        7283,
+        7313,
+        7319,
+        7330
+      ],
+      "coverage": {
+        "base": {
+          "header": {
+            "after_over": 2,
+            "before_over": 2,
+            "checks": 561,
+            "different": 14,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 1601,
+            "before_over": 1601,
+            "checks": 78402,
+            "different": 669,
+            "new_over": 0,
+            "worse": 0
+          }
+        },
+        "enhanced": {
+          "header": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 561,
+            "different": 14,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 78402,
+            "different": 669,
+            "new_over": 0,
+            "worse": 0
+          }
+        }
+      },
+      "fixed_checks": 240,
+      "fixed_groups": 104,
+      "layout": {
+        "base": {
+          "award_max_px": 28,
+          "award_x": 42,
+          "bonus_rect": 72,
+          "icon_gap_min": 1,
+          "native_traces": 1316,
+          "rail": 82,
+          "row": 337
+        },
+        "enhanced": {
+          "award_max_px": 28,
+          "award_x": 42,
+          "bonus_rect": 72,
+          "icon_gap_min": 1,
+          "native_traces": 1316,
+          "rail": 82,
+          "row": 349
+        }
+      }
+    },
+    "200": {
+      "affected": [
+        5382,
+        5571,
+        5610,
+        5611,
+        5633,
+        5652,
+        5805,
+        5869,
+        5882,
+        5927,
+        5954,
+        5964,
+        6166,
+        6391,
+        6498,
+        6606,
+        7219,
+        7232,
+        7241,
+        7283,
+        7313,
+        7319,
+        7330
+      ],
+      "coverage": {
+        "base": {
+          "header": {
+            "after_over": 2,
+            "before_over": 2,
+            "checks": 561,
+            "different": 14,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 3,
+            "before_over": 3,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 1862,
+            "before_over": 1868,
+            "checks": 78402,
+            "different": 669,
+            "new_over": 0,
+            "worse": 0
+          }
+        },
+        "enhanced": {
+          "header": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 561,
+            "different": 14,
+            "new_over": 0,
+            "worse": 0
+          },
+          "literal": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 6,
+            "new_over": 0,
+            "worse": 0
+          },
+          "panel": {
+            "after_over": 0,
+            "before_over": 0,
+            "checks": 78402,
+            "different": 669,
+            "new_over": 0,
+            "worse": 0
+          }
+        }
+      },
+      "fixed_checks": 240,
+      "fixed_groups": 104,
+      "layout": {
+        "base": {
+          "award_max_px": 37,
+          "award_x": 56,
+          "bonus_rect": 96,
+          "icon_gap_min": 2,
+          "native_traces": 1316,
+          "rail": 110,
+          "row": 448
+        },
+        "enhanced": {
+          "award_max_px": 37,
+          "award_x": 56,
+          "bonus_rect": 96,
+          "icon_gap_min": 2,
+          "native_traces": 1316,
+          "rail": 110,
+          "row": 464
+        }
+      }
+    }
+  },
+  "ui09_prototype": false,
+  "working": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+}

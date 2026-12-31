@@ -1,0 +1,13 @@
+﻿n,k,before,text,priority,linked_to,note,evidence
+8912,id_super_tooltip_milestone_west_professionals_study_logistics,"在进军安特卫普关卡中肃清斯海尔德河。
+","在“进军安特卫普”关卡中打通斯海尔德河口。
+",P2,5610,和设在安特卫普进路的目标同文口径，保留关卡条件。,t1/milestones/triggers.csv#8912
+8926,id_super_tooltip_milestone_west_conquest_of_the_ruhr,"完成鲁尔突袭关卡。
+","赢得“鲁尔攻势”关卡。
+",P2,7319,按登记条件须获胜，与进军鲁尔分开。,t1/milestones/triggers.csv#8926
+8970,id_super_tooltip_milestone_barbarossa_charge_of_the_heavy_brigade,"在塞瓦斯托波尔突袭战关卡中占领塞瓦斯托波尔
+","在“强攻塞瓦斯托波尔”关卡中占领塞瓦斯托波尔
+",P2,7330,保留单独占领条件并与新关名同步。,t1/milestones/triggers.csv#8970
+14906,id_unit_name_brief_Adi_Ugri_Garrrison,门德费拉驻军,阿迪乌格里驻军,P2,5382,原版东非部署第 165 号与目标、城市同格，使用同一战时地名。,dlc6/data/campaigns/desert.usc/scenarios/amba_alagi/units.yml#165
+15655,id_unit_name_brief_HG_Grimsby,格里姆比本土防卫队,格里姆斯比本土防卫队,P2,1427,架空《米德兰兹闪电战》1940 年 9 月第 792 号单位。与英国沿海地图同一地名。,t2/units/contexts.csv#15655
+16657,id_unit_name_brief_Westwall_Saarlautern,萨尔路易斯西墙,萨尔劳滕西墙,P2,2282,1944 年《洛林》和《萨尔河谷-孚日山脉进攻战》的第 475 号单位。与同名地图、目标一致，保留西墙指称。,t2/units/contexts.csv#16657

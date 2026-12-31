@@ -15,7 +15,7 @@ python -B -X utf8 tools/project_status.py
 
 ## 当前工作与下一步
 
-- **本轮先看[文本复核方案](reports/text-quality/PLAN.md)。** 以 3aaed7a 工作词典为准。T0 已完成去重与归属核查，[T1 逐条判断](reports/text-quality/t1/README.md)已覆盖 2,905 条。先看主窗口结论和联动标记，不能用各组初稿覆盖。[四条订正](reports/text-quality/t1/confirmed.csv)已经核准，另联查三条教程。273 条待补证中有 135 条转 T4 连读，不重复计数。[T2](reports/text-quality/t2/README.md)已有 187 条建议。T3 地名优先战时通行称呼，按实体和语境逐处核对。机制争议按具体触发顺序查到回合、阵营、实参和结果。任何改译均留在本轮报告，未经许可不合并。暂停新增字体适配。
+- **本轮先看[文本复核方案](reports/text-quality/PLAN.md)。** 以 3aaed7a 工作词典为准。T0 已完成去重与归属核查，[T1 逐条判断](reports/text-quality/t1/README.md)已覆盖 2,905 条。先看主窗口结论和联动标记，不能用各组初稿覆盖。[四条订正](reports/text-quality/t1/confirmed.csv)已经核准，另联查三条教程。273 条待补证中有 135 条转 T4 连读，不重复计数。[T2](reports/text-quality/t2/README.md)已有 187 条建议。[T3 地名](reports/text-quality/t3/README.md)按战时名称和实体逐处核对。55 条建议另加[六条联动](reports/text-quality/t3/linked.csv)，回指原 T1、T2 记录，累计 400 条。新增 D1 风险为 #15655。T4 按战役联查介绍、形势、命令、里程碑、结局和字幕。机制争议按具体触发顺序查到回合、阵营、实参和结果。任何改译均留在本轮报告，未经许可不合并。暂停新增字体适配。
 
 - **当前配套**　[精校 v1.5.3 正式版](reports/v1.5.3-stable-acceptance.md)与[界面增强 v1.1.0 正式版](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.1.0/UoC2-ZH/reports/dynamic-font-feasibility/v110/README.md)。基础包晋升自 v1.5.3-rc.1，修订 297 条，另补 10 个无序号键。增强包整合 D1 部队标题与 D2 目标和计分排版，目录为 `UoC2-ZH-Enhanced`。16,805 个英文分支已复核，保留 36 个中文独有形式和 22 条暂译。
 - **验收范围**　[原组合实测](reports/v1.5.3-game-test.md)覆盖代表名称、两类增援边缘点击与部署及卡牌结算。增强 v1.0.0-rc.1 在 UI 150% 下通过[《北风行动》三项实机对照](https://github.com/Ned1uM/uoc2-zh/blob/enhanced-v1.0.0/UoC2-ZH/reports/dynamic-font-feasibility/stage2/enhanced-v1.0.0.md)后原样转正。任务目标判定和编辑器布局一并延期。

@@ -1,0 +1,38 @@
+{
+  "applied": 0,
+  "confirmed_sample_exceptions": [
+    8368,
+    8641
+  ],
+  "current": 61,
+  "d1_watch": [
+    15655
+  ],
+  "date_conflicts": 14,
+  "e1_examples": 1170,
+  "entries_through_t3": 15559,
+  "fonts_modified": false,
+  "in_memory_dictionary": 16852,
+  "linked": [
+    8912,
+    8926,
+    8970,
+    14906,
+    15655,
+    16657
+  ],
+  "panel_checks_per_profile": 235206,
+  "proposed_total": 400,
+  "reviewed_unit_names": {
+    "affected": {
+      "deployment": 463,
+      "prepositioned": 1,
+      "reinforcement": 50
+    },
+    "new_same_scenario_names": [],
+    "original_sets": 28871,
+    "proposed_sets": 28871
+  },
+  "t3_in_game": false,
+  "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+}

@@ -5,6 +5,7 @@ from collections import Counter, defaultdict
 from hashlib import sha256
 from io import StringIO
 import json
+import os
 from pathlib import Path
 import re
 import sys
@@ -13,6 +14,26 @@ HERE = Path(__file__).resolve().parent
 REPORTS = HERE.parent
 ZH = REPORTS.parent
 STAGE = HERE / "t0"
+def protect_review_files(event, args):
+    """Catch accidental writes from imports, including legacy import-time generators."""
+    if event == "open":
+        path, mode, flags = args
+        if not ((flags or 0) & (os.O_WRONLY | os.O_RDWR | os.O_CREAT | os.O_TRUNC | os.O_APPEND)):
+            return
+        paths = (path,)
+    elif event in ("os.remove", "os.rename"):
+        paths = args[:2] if event == "os.rename" else args[:1]
+    else:
+        return
+    for name in paths:
+        if isinstance(name, (str, bytes, os.PathLike)):
+            p = Path(os.fsdecode(name)).resolve()
+            if p.is_relative_to(ZH) and not p.is_relative_to(HERE):
+                raise PermissionError(f"文本复核工具不能改写报告目录以外的项目输入 {p}")
+
+
+if __name__ == "__main__" or (sys.argv[0] and Path(sys.argv[0]).resolve().is_relative_to(HERE)):
+    sys.addaudithook(protect_review_files)
 sys.path.insert(0, str(ZH / "tools"))
 from build_candidate import baseline
 from delta import parse, scan

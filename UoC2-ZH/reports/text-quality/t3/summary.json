@@ -1,0 +1,61 @@
+{
+  "approved_for_merge": false,
+  "batches": {
+    "cities": {
+      "保留": 271,
+      "建议修改": 31,
+      "待补证": 19,
+      "沿用": 1651
+    },
+    "objectives": {
+      "保护样本": 2,
+      "保留": 840,
+      "建议修改": 16,
+      "待补证": 6,
+      "沿用": 594
+    },
+    "scenario_data": {
+      "保留": 551,
+      "建议修改": 8,
+      "沿用": 1
+    }
+  },
+  "build": 25892462,
+  "entries": 3990,
+  "examples": {
+    "cities": 30,
+    "objectives": 29,
+    "scenario_data": 30
+  },
+  "focus": {
+    "保留": 18
+  },
+  "fonts_modified": false,
+  "live_game_tested": false,
+  "merged": 0,
+  "methods": {
+    "保护样本": 2,
+    "待补证": 25,
+    "沿用证据": 2246,
+    "规则复核": 943,
+    "逐条复核": 774
+  },
+  "priorities": {
+    "P2": 54,
+    "P3": 1
+  },
+  "samples": {
+    "cities": 179,
+    "objectives": 112,
+    "scenario_data": 10
+  },
+  "sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696",
+  "totals": {
+    "保护样本": 2,
+    "保留": 1662,
+    "建议修改": 55,
+    "待补证": 25,
+    "沿用": 2246
+  },
+  "working": "3aaed7a4ff7a713725b010119a7f6c635f4c6669"
+}
