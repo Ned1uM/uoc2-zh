@@ -1,0 +1,1448 @@
+﻿n,k,module,batch,focus,working_line,decision,method,priority,english,working,text,reason,evidence
+8895,id_super_tooltip_milestone_west_masters_of_the_north_african_shores_details,tooltips,milestones,,8915,保留,逐条复核,,"""The Tunisian campaign is over. All enemy resistance has ceased.
+We are masters of the North African shore."" Telegram sent by Harold Alexander
+to Winston Churchill on May the 13th 1943.
+","“突尼斯战役结束了。所有敌军抵抗均已停止。
+我们已成为北非海岸的主宰。”
+这是哈罗德·亚历山大于 1943 年 5 月 13 日发给温斯顿·丘吉尔的电报。
+",,电文用第一人称复数，“主宰”呼应标题 #369。战事终结与夺下突尼斯城是两个时间点，电文日未当作解锁条件。,base/data/campaigns/west.usc/main.yml#masters_of_the_north_african_shores / t1/milestones/triggers.csv#8894 / 标题 #369
+8897,id_super_tooltip_milestone_west_fascist_regime_details,tooltips,milestones,,8917,建议修改,逐条复核,P1,"After the Allies conquered Sicily, Benito Mussolini finally fell out of
+favor within his own country.
+He was arrested on July 25th and this spelled the end for his regime.
+He would later be rescued by German special forces and subsequently
+set up the ""Italian Social Republic"" in northern Italy.
+","盟军占领西西里岛后，
+贝尼托·墨索里尼终于在国内失势。
+他于 7 月 25 日被捕，
+政权也随之垮台。后来德国特种部队救出了他，
+他随后在意大利北部建立了“意大利社会共和国”。
+","盟军登陆西西里岛后，
+贝尼托·墨索里尼终于在国内失势。
+他于 7 月 25 日被捕，法西斯政权随之垮台。
+后来，德国特种部队将他救出。
+他随后在意大利北部建立了“意大利社会共和国”。
+",盟军开始登陆与全岛战事结束跨过墨索里尼被捕日。把英文 conquered 收窄为登陆，保留 7 月 25 日、获救和北方政权的先后。,base/data/campaigns/west.usc/main.yml#fascist_regime / t1/milestones/triggers.csv#8896 / 标题 #368 / 美军战史。西西里全岛作战至 8 月 17 日结束 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/ / 美军《史迪威的指挥难题》有关 7 月 25 日的记述 https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/S%20PDF/CMH_Pub_9-2.pdf?ver=6QIxkbFsKvJUReOvjlGecg%3D%3D#page=27
+8899,id_super_tooltip_milestone_west_slopes_of_st_benedict_details,tooltips,milestones,,8919,保留,逐条复核,,"Monte Cassino was the linchpin of the German Gustav Line. Historically it was taken
+by Polish forces in May 1944. “Slopes of St. Benedict” is a reference to the
+Benedictine Order that built the Abbey on Monte Cassino. (And a song by a certain metal band.)
+","卡西诺山是德军古斯塔夫防线的关键。历史上，
+波兰部队于 1944 年 5 月占领了这里。“圣本笃的山坡”
+指在卡西诺山修建修道院的本笃会。（也是某支金属乐队的一首歌。）
+",,修道院、波兰部队与本笃会三层准确。括号里的乐队典故保留，标题回指 #377。,base/data/campaigns/west.usc/main.yml#slopes_of_st_benedict / t1/milestones/triggers.csv#8898 / 标题 #377
+8901,id_super_tooltip_milestone_west_early_fall_of_rome_details,tooltips,milestones,,8921,建议修改,逐条复核,P1,"Historically Rome did not fall until the 5th of June 1944 - one
+day before the Allied landings in Normandy.
+","历史上，罗马直到 1944 年 6 月 5 日才被攻占，
+正好是盟军诺曼底登陆的前一天。
+","历史上，盟军直到 1944 年 6 月 4 日才攻占罗马，
+两天后便在诺曼底登陆。
+",美国陆军《罗马至阿诺河》区分 4 日入城和 5 日群众欢迎。此处讲历史上的陷落日，配合 #371 对比玩家提前拿下罗马的成就。,base/data/campaigns/west.usc/main.yml#early_fall_of_rome / t1/milestones/triggers.csv#8900 / 标题 #371 / 美国陆军 Rome-Arno 第 7 页。先头部队 4 日进入罗马，次日市民欢迎 https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/C%20Img/campaigns-wwii/pdf/33.pdf#page=7
+8903,id_super_tooltip_milestone_west_fall_of_rome_details,tooltips,milestones,,8923,建议修改,逐条复核,P1,"On June 5th 1944, Allied Forces took control of Rome - one
+day before the landings in Normandy.
+","1944 年 6 月 5 日，
+即诺曼底登陆的前一天，盟军控制了罗马。
+","1944 年 6 月 4 日，盟军占领罗马。
+两天后，盟军在诺曼底登陆。
+",同一进城事件在第4次卡西诺战役后回顾，保留与诺曼底登陆的相对日期。不能拿 5 日市民欢迎的时间当作攻占日。,base/data/campaigns/west.usc/main.yml#fall_of_rome / t1/milestones/triggers.csv#8902 / 标题 #370 / 美国陆军 Rome-Arno 第 7 页。先头部队 4 日进入罗马，次日市民欢迎 https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/C%20Img/campaigns-wwii/pdf/33.pdf#page=7
+8905,id_super_tooltip_milestone_west_a_second_front_details,tooltips,milestones,,8925,保留,逐条复核,,"For years Stalin impatiently awaited large scale Allied landings
+in Western Europe to ease the pressure on his own nation. These
+requested landings were often termed ""The Second Front"".
+","多年来，斯大林急切地等待盟军大规模登陆西欧，
+以减轻本国的压力。
+他所要求的登陆通常被称为“第二战场”。
+",,保留斯大林的要求和减压动机。与 #372、T3 #6840“第二战场”同义，地理范围是西欧。,base/data/campaigns/west.usc/main.yml#a_second_front / t1/milestones/triggers.csv#8904 / 标题 #372
+8909,id_super_tooltip_milestone_west_champagne_campaign_details,tooltips,milestones,,8929,保留,逐条复核,,"Operations in Southern France have at times been nicknamed ""The Champagne Campaign"".
+This due to the relative ease of the landings and a friendly local population that
+served plenty of drink to their liberators. (Term has no connection to the northern
+French region of Champagne).
+","法国南部的行动有时被戏称
+为“香槟战役”。登陆相对顺利，
+友好的当地居民还为解放者提供了大量酒水。
+（这个称呼与法国北部的香槟地区无关。）
+",,香槟指易于登陆和居民赠酒。括注分清酒与香槟地区，不误导为登陆地点在法国北部。,base/data/campaigns/west.usc/main.yml#champagne_campaign / t1/milestones/triggers.csv#8908 / 标题 #380
+8911,id_super_tooltip_milestone_west_not_much_of_a_gap_details,tooltips,milestones,,8931,建议修改,逐条复核,P3,"When travelling from the Balkans and into Austria, ""The Ljubljana Gap"" is truly not
+much of a ""gap"" in the mountainous terrain. It is probably best that this operation
+was historically left to theory.
+","从巴尔干半岛前往奥地利时可以看到，在山地中，
+“卢布尔雅那缺口”实在算不上什么“缺口”。
+历史上这项行动最终只停留在设想中，或许反倒是最好的结果。
+","从巴尔干半岛前往奥地利，沿途尽是山地。
+所谓的“卢布尔雅那缺口”，实在算不上多大的“缺口”。
+历史上，这次行动只停留在设想中。或许这样反倒最好。
+",前两句顺序不自然。保留两个缺口的双关与作者对未实行计划的调侃。,base/data/campaigns/west.usc/main.yml#not_much_of_a_gap / t1/milestones/triggers.csv#8910 / 标题 #376
+8913,id_super_tooltip_milestone_west_professionals_study_logistics_details,tooltips,milestones,,8933,保留,逐条复核,,"An old (and true) saying. Historically, the failure to focus on clearing the waterways
+leading into Antwerp was arguably one of the biggest and most costly mistakes made by
+the Western Allies.
+","这是一句老话，也确有道理。历史上，
+未能集中力量肃清通往安特卫普的水道，
+或许是西方盟军犯下的最重大、代价最惨重的错误之一。
+",,讲的是通往安特卫普的航道，符合 #5610 和 #8912 打通河口。保留作者“或许”的推断，未把历史评论当成游戏判定。,base/data/campaigns/west.usc/main.yml#professionals_study_logistics / t1/milestones/triggers.csv#8912 / 标题 #381
+8915,id_super_tooltip_milestone_west_success_90_details,tooltips,milestones,,8935,保留,逐条复核,,"After the failure of Operation Market Garden, Montgomery attempted to spin the situation
+by claiming a ""90% success"". A moot point in an operation that was a 100% failure.
+Furthermore it earned him little love from the Dutch that now faced starvation and
+harsh German reprisals. Prince Bernhard of The Netherlands would later state that:
+""My country can never again afford the luxury of another Montgomery success.""
+","“市场花园”行动失败后，蒙哥马利试图粉饰局面，
+宣称行动“成功了 90%”。但对于一场 100% 失败的行动，这种说法毫无意义。
+荷兰民众此时正面临饥荒和德军严厉的报复，
+这番说辞也没为他赢得多少好感。荷兰的伯恩哈德亲王后来表示：
+“我的国家再也承受不起蒙哥马利的又一次成功了。”
+",,90% 是蒙哥马利的说法，100% 是作者的反讽。保留荷兰方面的评价，两数均不解释成战斗概率。,base/data/campaigns/west.usc/main.yml#success_90 / t1/milestones/triggers.csv#8914 / 标题 #379
+8917,id_super_tooltip_milestone_west_fortress_buster_details,tooltips,milestones,,8937,保留,逐条复核,,"During the latter stages of the war Hitler many times designated important regions,
+towns or cities as ""Festungs"" (fortresses). Areas such as these were to be held to the
+last man. Their success varied considerably.
+","战争后期，希特勒多次将重要地区、城镇或
+城市指定为“要塞”，要求这些地方的守军战斗
+到最后一人。各处坚守的成效差异很大。
+",,典型要塞命令与实际成效的区别仍在。未把历史上的死守要求添加为玩家不可撤退的条件。,base/data/campaigns/west.usc/main.yml#fortress_buster / t1/milestones/triggers.csv#8916 / 标题 #385
+8919,id_super_tooltip_milestone_west_viennese_waltz_details,tooltips,milestones,,8939,保留,逐条复核,,"Historically Vienna fell to the Soviets in mid April 1945.
+","历史上，维也纳于 1945 年 4 月中旬被苏军占领。
+",,维也纳和四月中旬均对应苏军的历史路线，玩家的西方盟军路线没有回写进史实段落。,base/data/campaigns/west.usc/main.yml#viennese_waltz / t1/milestones/triggers.csv#8918 / 标题 #390
+8921,id_super_tooltip_milestone_west_oath_of_kufra_details,tooltips,milestones,,8941,保留,逐条复核,,"After the battle of Kufra in 1941, Phillipe Leclerc swore his men into what became
+known as ""serment de Koufra"" (The Oath of Kufra). ""Swear not to lay down arms until
+our colours, our beautiful colours, fly over Strasbourg Cathedral."" More than three
+years later the 2nd French Armored Division (commanded by Leclerc) would liberate Strasbourg.
+","1941 年库夫拉战役后，菲利普·勒克莱尔让部下宣誓，
+后来被称为“库夫拉的誓言”：“宣誓吧，决不放下武器，
+直到我们的旗帜，我们美丽的旗帜，在斯特拉斯堡大教堂上空飘扬。”
+三年多后，勒克莱尔指挥的法国第2装甲师解放了斯特拉斯堡。
+",,誓言发生在库夫拉，兑现地点在斯特拉斯堡。与 #373、#6785 一并核对，未把目标地误换成起誓地。,base/data/campaigns/west.usc/main.yml#oath_of_kufra / t1/milestones/triggers.csv#8920 / 标题 #373
+8923,id_super_tooltip_milestone_west_I_ll_be_dam_med_details,tooltips,milestones,,8943,建议修改,逐条复核,P1,"The Roer Dams were a highly prized target for the Allies as their destruction would cause
+floodings that could severely impede offensive operations in the area. Historically
+the Germans succeeded in blowing the dams and thus caused a two week delay in operations␠
+for the US 9th Army.
+","罗尔河大坝是盟军非常重视的目标，
+因为大坝被毁引发的洪水可能严重妨碍
+该地区的进攻。历史上德军成功炸毁大坝，
+使美军第9集团军的行动推迟了两周。
+","盟军十分重视罗尔河上的几座水坝，
+因为一旦洪水泛滥，当地的攻势就会受阻。
+历史上，德军炸毁了水坝的泄水阀，
+洪水使美军第9集团军的行动推迟了两周。
+",美军工兵战史指德军炸毁泄水阀，施瓦门奥尔大坝坝体仍在。保留洪水与美军第9集团军推迟两周的因果。,base/data/campaigns/west.usc/main.yml#I_ll_be_dam_med / t1/milestones/triggers.csv#8922 / 标题 #382 / 美军工兵战史。坝体与泄水阀 https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/C%20Pdf/corps-war-against-germany.pdf#page=509 / 美国陆军出版社。第9集团军渡河 https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-books/FromtheRoerToTheElbe.pdf#page=29
+8925,id_super_tooltip_milestone_west_nuts_details,tooltips,milestones,,8945,建议修改,逐条复核,P2,"On December 22nd 1944, German general von Lüttwitz offered surrender terms to the US 101st
+Airborne which was surrounded in Bastogne. ""Nuts!"" was the full extent of the reply sent
+back by besieged general Anthony McAuliffe.
+","1944 年 12 月 22 日，德国将军冯·吕特维茨
+向被围困在巴斯通的美军第101空降师提出投降条件。
+受围的安东尼·麦考利夫将军只回了一句：“胡扯！”
+","1944 年 12 月 22 日，德军将领冯·吕特维茨
+向被围在巴斯通的美军第101空降师提出投降条件。
+安东尼·麦考利夫将军只答：“去你的！”
+",#374 与此处均是麦考利夫对劝降的同一句答复。统一短句并保留拒绝口气。,base/data/campaigns/west.usc/main.yml#nuts / t1/milestones/triggers.csv#8924 / 标题 #374
+8927,id_super_tooltip_milestone_west_conquest_of_the_ruhr_details,tooltips,milestones,,8947,保留,逐条复核,,"The Ruhr is the largest resource and industrial center in Germany. Losing this area
+means losing the war for them.
+","鲁尔是德国最大的资源和工业中心。
+对德国而言，失去这一地区就意味着输掉战争。
+",,工业区对德国的重要性是作者的概括，保留鲁尔地区与 #7319 标题之间的区别。,base/data/campaigns/west.usc/main.yml#conquest_of_the_ruhr / t1/milestones/triggers.csv#8926 / 标题 #384
+8929,id_super_tooltip_milestone_west_bohemia_details,tooltips,milestones,,8949,建议修改,逐条复核,P1,"Historically modern day Czechia suffered a cruel fate during World War 2. Abandoned
+by the French and British in 1938 during the Munich conference. Then fully occupied
+as a “protectorate” by Germany in 1939. Finally liberated by the Red Army in April/May
+1945 only to become a de facto Soviet puppet state.
+","二战期间，今天的捷克地区命运坎坷：1938 年慕尼黑会议上被法国
+和英国抛弃，1939 年又被德国完全占领，
+成为“保护国”。1945 年 4 月至 5 月，
+红军终于解放了这里，但它随后事实上沦为苏联的傀儡国家。
+","今天的捷克地区命运坎坷。1938 年，英法在慕尼黑抛弃了捷克斯洛伐克。
+1939 年，德国占领捷克剩余地区，设立波希米亚和摩拉维亚保护国。
+1945 年 4 月至 5 月，红军解放了大部分地区，美军也解放了西部多地。
+然而，战后重建的捷克斯洛伐克后来事实上沦为苏联的傀儡国家。
+",原作笼统写成保护国和红军解放区。1939 年保护国限定为波希米亚和摩拉维亚，西部的比尔森由美军解放。战后评价保留原作立场。,base/data/campaigns/west.usc/main.yml#bohemia / t1/milestones/triggers.csv#8928 / 标题 #388 / 美国陆军。1945 年 5 月 6 日第3集团军解放比尔森 https://www.army.mil/article/220137/festival_remembers_sacrifices_of_american_soldiers_decades_later
+8931,id_super_tooltip_milestone_west_to_the_moon_details,tooltips,milestones,,8951,保留,逐条复核,,"After the war, both east and west scrambled to capture high ranking German scientists.
+The most well known of these went on to work for the National Aeronautics and Space Administration.
+Which in turn was heavily influenced by German rocket scientists during the moon race.
+","战后，东西方都争相搜罗德国高级科学家。
+其中最有名的一批后来进入美国国家航空航天局工作。
+在登月竞赛期间，德国火箭科学家对该机构产生了重大影响。
+",,东西方争夺科学家及其在美国航天计划中的作用均准确传达。架空关名 #7190 与 #7414 的任务代号保持一致。,base/data/campaigns/west.usc/main.yml#to_the_moon / t1/milestones/triggers.csv#8930 / 标题 #387
+8933,id_super_tooltip_milestone_west_le_sang_vert_details,tooltips,milestones,,8953,保留,逐条复核,,"French Alpine Troops (Chasseurs Alpins) are said to have ""Green Blood"".
+","据说法国山地猎兵（Chasseurs Alpins）流淌着“绿色血液”。
+",,带“据说”的山地猎兵典故与 #386 同文，不把法语标题直解成实际血液颜色。,base/data/campaigns/west.usc/main.yml#le_sang_vert / t1/milestones/triggers.csv#8932 / 标题 #386
+8935,id_super_tooltip_milestone_west_victory_in_the_west_details,tooltips,milestones,,8955,建议修改,逐条复核,P2,"When the German Army routed French and British forces from the Continent in 1940, German
+propaganda called the event ""Sieg Im Westen"". As it turned out this was a slightly
+premature conclusion.
+","1940 年，德军将英法部队逐出欧洲大陆时，
+德国宣传将其称为“西线胜利”。
+事实证明，这个结论下得有些早。
+","1940 年，德军将英法部队逐出欧洲大陆时，
+德国的宣传口号是“西线大捷”。
+事实证明，这个结论下得有些早。
+",与 #375 标题及 #8967 统一同一宣传说法。保留作者对过早庆祝的讽刺。,base/data/campaigns/west.usc/main.yml#victory_in_the_west / t1/milestones/triggers.csv#8934 / 标题 #375
+8937,id_super_tooltip_milestone_west_unter_den_linden_details,tooltips,milestones,,8957,保留,逐条复核,,"Historically the Western Allies decided not to make any attempts at advancing on
+Berlin as it lay deep inside the agreed upon Soviet zone of occupation.
+","历史上，西方盟军决定不尝试向柏林进军，
+因为柏林位于双方商定的苏联占领区深处。
+",,深入苏占区是本段给出的理由。历史路线与玩家进入柏林的架空任务有意相反。,base/data/campaigns/west.usc/main.yml#unter_den_linden / t1/milestones/triggers.csv#8936 / 标题 #389
+8939,id_super_tooltip_milestone_west_a_third_front_details,tooltips,milestones,,8959,保留,逐条复核,,"Historically Operation Unthinkable was the aptly named British contingency plan(s) in
+the event of a war between the Soviet Union and the Western Allies after the collapse
+of the Third Reich.
+","历史上，“不可思议行动”是英国
+为第三帝国崩溃后苏联与西方盟国可能发生战争
+而制定的应急计划，其名称倒是恰如其分。
+",,恰如其分的命名指向不可思议。条件是假设西方盟国与苏联在德国崩溃后开战，未写成史实。,base/data/campaigns/west.usc/main.yml#a_third_front / t1/milestones/triggers.csv#8938 / 标题 #383
+8941,id_super_tooltip_milestone_blitzkrieg_modlin_details,tooltips,milestones,,8961,保留,逐条复核,,"Historically the fortress of Modlin was one of the last Polish positions to surrender.
+After more than two weeks of heroic resistance, its defenders lay down their arms on
+the 29th of September 1939.
+","莫德林要塞是波兰最后投降的阵地之一。
+经过两个多星期的英勇抵抗，
+守军于 1939 年 9 月 29 日放下武器。
+",,莫德林属最后投降的阵地之一。守军坚持时间与 9 月 29 日放下武器未互换，也未写成波兰最后一个据点。,dlc1/data/campaigns/blitzkrieg.usc/main.yml#modlin / t1/milestones/triggers.csv#8940 / 标题 #357
+8943,id_super_tooltip_milestone_blitzkrieg_well_be_back_details,tooltips,milestones,,8963,建议修改,逐条复核,P1,"During the invasion of Poland, the city of Lwów was surrounded by German units. But
+according to the Molotov-Ribbentrop pact, the area was to be handed over to the Soviets
+after the end of hostilities. As such the Wehrmacht opted out of launching an assault
+upon the city itself.
+","入侵波兰期间，德军包围了利沃夫。
+但根据《苏德互不侵犯条约》，
+战事结束后该地区将移交苏联，
+因此德军选择不直接进攻这座城市。
+","入侵波兰期间，德军一度企图突入利沃夫，
+遭到波军击退，随后转入围攻。
+按照苏德两国秘密划定的势力范围，利沃夫划归苏方，
+德军最终撤走。
+",波兰国家记忆研究院记载德军 9 月 12 日已向城内突击并被击退。区分初次攻击与后来撤离，和 #8965 对读。,dlc1/data/campaigns/blitzkrieg.usc/main.yml#well_be_back / t1/milestones/triggers.csv#8942 / 标题 #358 / 波兰国家记忆研究院。9 月 12 日德军突入利沃夫未成 https://ipn.gov.pl/download/1/1341918/ObronaLwowainternet.pdf#page=14
+8945,id_super_tooltip_milestone_blitzkrieg_baedekers_guide_to_norway_details,tooltips,milestones,,8965,保留,逐条复核,,"The German invasion of Norway was so rushed that commanding general Von Falkenhorst
+was forced to use a tourist guide while planning the operation.
+","德国入侵挪威的准备十分仓促，以至于负责指挥的冯·法尔肯霍斯特
+将军在制定计划时不得不使用一本旅游指南。
+",,旅游指南一例说明入侵挪威准备仓促，保留人物和原作叙事限制，不扩大为全军唯一的作战依据。,dlc1/data/campaigns/blitzkrieg.usc/main.yml#baedekers_guide_to_norway / t1/milestones/triggers.csv#8944 / 标题 #359
+8947,id_super_tooltip_milestone_blitzkrieg_sturmgruppe_granit_details,tooltips,milestones,,8967,建议修改,逐条复核,P2,"With just 70 men the Fallschirm-Pioniere of Sturmgruppe ""Granit"" managed to subdue the
+vast Belgian Fortress of Eben Emael. Landing in gliders and using revolutionary shaped
+charges it was one of the first major achievements of airborne troops. Although a
+spectacular feat of arms, the event itself proved of lesser importance as German
+troops crossed the Meuse and its canals in multiple other locations.
+","“花岗岩”突击队的伞兵工兵仅凭 70 人
+就攻克了比利时庞大的埃本埃马尔要塞。他们乘滑翔机着陆，
+使用革命性的聚能装药，取得了空降部队最早的重大成就之一。
+尽管战绩惊人，德军还在其他多处渡过默兹河
+及其运河，因此这次行动本身的意义较小。
+","“花岗岩”突击队的 70 名空降工兵乘滑翔机着陆，
+用新式聚能装药瘫痪了比利时庞大的埃本埃马尔要塞。
+这是空降部队早期的一大战绩。不过，
+德军还在其他多处渡过默兹河及沿线运河，
+因此这次行动本身的影响相对有限。
+",70 指第一波滑翔机突击者。美军战术研究指其迅速使要塞失去战斗效能，原稿攻克易与守军正式投降混淆。,dlc1/data/campaigns/blitzkrieg.usc/main.yml#sturmgruppe_granit / t1/milestones/triggers.csv#8946 / 标题 #360 / 美军战术研究。约 70 名滑翔机突击者使要塞失去作用 https://www.armyupress.army.mil/Journals/Military-Review/Online-Exclusive/2016-Online-Exclusive-Articles/German-Mission-Orders/
+8949,id_super_tooltip_milestone_blitzkrieg_evacuation_assistance_details,tooltips,milestones,,8969,保留,逐条复核,,"Historically the British, French and Belgian forces trapped near Dunkirk fought
+tenaciously and with great skill to cover the evacuation of their comrades in arms.
+In the end almost 340.000 troops were evacuated across the Channel.
+","历史上，被困在敦刻尔克附近的英、法、
+比军队顽强而熟练地作战，掩护战友撤退。
+最终近 34 万名军人撤过英吉利海峡。
+",,被困军队掩护撤退，近 34 万人是实际撤出的总量。未收窄成单指英军，保留不同国别。,dlc1/data/campaigns/blitzkrieg.usc/main.yml#evacuation_assistance / t1/milestones/triggers.csv#8948 / 标题 #361
+8951,id_super_tooltip_milestone_blitzkrieg_years_in_weeks_details,tooltips,milestones,,8971,保留,逐条复核,,"In the summer of 1940 the German army shocked the world by defeating the French
+in a mere 6 weeks. Something the army of the Kaiser had failed to do in 4 years
+in the previous world war.
+","1940 年夏天，德军仅用 6 周就击败法国，
+震惊了世界。在上一次世界大战中，
+德皇的军队花了 4 年也未能做到。
+",,6 周与上次大战 4 年的对比呼应 #362，明确是击败法国的速度。,dlc1/data/campaigns/blitzkrieg.usc/main.yml#years_in_weeks / t1/milestones/triggers.csv#8950 / 标题 #362
+8953,id_super_tooltip_milestone_blitzkrieg_monuments_of_stupidity_details,tooltips,milestones,,8973,保留,逐条复核,,"Although often ridiculed, the Maginot Line actually did what it was supposed to: it
+forced the Germans into an attack through Belgium and delayed their crossing of the
+Meuse. What truly failed was the French High Command's out of date communications
+network and its subsequent sluggish response to fast unfolding events. Regardless of
+this, once outflanked, the fortifications and its defenders were reduced to helpless
+bystanders.
+","马奇诺防线虽常遭嘲笑，实际上却完成了使命：
+迫使德军经比利时进攻，并延缓其渡过默兹河。
+真正失败的是法国最高统帅部过时的通信网络，
+以及面对迅速变化的局势时迟缓的反应。
+不过，一旦侧翼被绕过，
+工事及守军也只能束手旁观。
+",,论点是马奇诺防线的预期作用和被绕过后的局限，保留法国最高统帅部通信与反应两个批评。,dlc1/data/campaigns/blitzkrieg.usc/main.yml#monuments_of_stupidity / t1/milestones/triggers.csv#8952 / 标题 #363
+8955,id_super_tooltip_milestone_blitzkrieg_banker_buster_details,tooltips,milestones,,8975,保留,逐条复核,,"After the fall of France, Hitler threatened to invade Switzerland more than once.
+For their part, the Swiss devised a radical defence plan: if attacked, they would
+abandon their major cities and retreat to an “National Redoubt” in the Alps, with
+mountain fortresses equipped to hold out indefinitely.
+","法国陷落后，希特勒不止一次威胁入侵瑞士。
+瑞士制定了一项激进的防御计划：一旦遇袭，
+便放弃主要城市，退守阿尔卑斯山的“国家堡垒”，
+在那里依托山地要塞无限期坚守。
+",,作战设想含假设前提，放弃城市与退守阿尔卑斯两层仍在，未写成瑞士实际遭入侵。,dlc1/data/campaigns/blitzkrieg.usc/main.yml#banker_buster / t1/milestones/triggers.csv#8954 / 标题 #364
+8959,id_super_tooltip_milestone_blitzkrieg_taming_a_tiger_details,tooltips,milestones,,8979,保留,逐条复核,,"Historically Sweden managed to stay neutral throughout World War 2. It required
+very careful diplomacy to do so and Sweden made concessions to both the Axis and
+the Allies during the war. For peoples escaping from occupied Denmark, Sweden
+proved to be an irreplaceable safe-haven.
+","历史上，瑞典在整个二战期间保持中立。
+这需要极其谨慎的外交，瑞典在战争中
+对轴心国和盟国都作出过让步。对于
+从被占领的丹麦逃出的人们，瑞典是不可替代的避难所。
+",,瑞典在大战期间中立，按史实与游戏的假想入侵分开叙述，对交战双方的让步均保留。,dlc1/data/campaigns/blitzkrieg.usc/main.yml#taming_a_tiger / t1/milestones/triggers.csv#8958 / 标题 #366
+8961,id_super_tooltip_milestone_blitzkrieg_rule_britannia_details,tooltips,milestones,,8981,保留,逐条复核,,"For centuries the Royal Navy was the undisputed ruler of the waves. Not until mid
+World War 2 can it be said that it was truly surpassed by her Allies in the USN.
+All in all it is unthinkable that the Germans could have succeeded in a Cross
+Channel invasion - regardless of other factors.
+","几个世纪以来，英国皇家海军一直是无可争议的
+海上霸主。直到二战中期，盟友美国海军才真正超越它。
+总之，即使不考虑其他因素，
+也很难想象德军能成功跨海峡入侵。
+",,#7320 游戏可进军英格兰，作者怀疑跨海成功。保留对海军实力变化的说法及推测，不把怀疑改成行动限制。,dlc1/data/campaigns/blitzkrieg.usc/main.yml#rule_britannia / t1/milestones/triggers.csv#8960 / 标题 #367
+8963,id_super_tooltip_milestone_barbarossa_the_world_holds_its_breath_details,tooltips,milestones,,8983,保留,逐条复核,,"Before launching Barbarossa, Adolf Hitler is quoted as having said “The world will hold its breath”. The operation was the largest invasion in history and if the Wehrmacht could defeat the Soviet Union, this would leave the Third Reich as the undisputed ruler of the European continent. And so the world did indeed hold its breath…",据说阿道夫·希特勒发动“巴巴罗萨”前曾说：“世界将屏住呼吸。”这是历史上规模最大的入侵；若德军能够击败苏联，第三帝国将成为欧洲大陆无可争议的主宰。世界也的确屏住了呼吸……,,传言用“据说”保留。最后一句把击败苏联作为条件，避免把德军目标当作事实。,dlc2/data/campaigns/barbarossa.usc/main.yml#the_world_holds_its_breath / t1/milestones/triggers.csv#8962 / 标题 #344
+8965,id_super_tooltip_milestone_barbarossa_were_back_details,tooltips,milestones,,8985,保留,逐条复核,,"In 1939 the Soviet Union and the Third Reich destroyed the Polish state and split its territory between them. During the invasion German forces reached Lwow, but withdrew since the city lay within the agreed upon Soviet zone. Now it’s 1941 and the Wehrmacht returns. With no intention of withdrawals.",1939 年，苏联和第三帝国摧毁波兰国家，瓜分其领土。入侵期间德军抵达利沃夫，但因该城位于商定的苏联控制区内而撤退。现在是 1941 年，德军回来了，这次无意撤退。,,1939 年围攻后撤离与 1941 年再来形成对照，和 #8943 所述的进攻与后撤顺序相容。,dlc2/data/campaigns/barbarossa.usc/main.yml#were_back / t1/milestones/triggers.csv#8964 / 标题 #345 / 波兰国家记忆研究院。9 月 12 日德军突入利沃夫未成 https://ipn.gov.pl/download/1/1341918/ObronaLwowainternet.pdf#page=14
+8967,id_super_tooltip_milestone_barbarossa_sieg_im_osten_details,tooltips,milestones,,8987,建议修改,逐条复核,P2,"Having declared “Sieg im Westen” after the fall of France, the propaganda arm of the Third
+Reich had anticipated making a similar proclamation in the east before the end of 1941.
+","第三帝国的宣传部门在法国陷落后宣布了“西线胜利”，
+并期待在 1941 年底前在东线发表类似声明。
+","法国陷落后，第三帝国的宣传部门宣布“西线大捷”，
+还指望在 1941 年底前宣布东线也取得了同样的胜利。
+",宣传措辞回指 #375 和 #8935。1941 年底是预想的时点。,dlc2/data/campaigns/barbarossa.usc/main.yml#sieg_im_osten / t1/milestones/triggers.csv#8966 / 标题 #346
+8969,id_super_tooltip_milestone_barbarossa_less_rotten_than_expected_details,tooltips,milestones,,8989,保留,逐条复核,,"""We have only to kick in the door - and the whole rotten structure will come
+crashing down"". Although this quote is attributed to Hitler, thoughts along
+these lines were commonplace in German high command before the launch of Barbarossa.
+It turned out to be one of the biggest miscalculations of World War 2. The citizens of
+the Soviet Union would suffer hardships and defeats that beggars belief.
+But eventually the tide would turn.
+","“我们只需踹开大门，整座腐朽的建筑就会坍塌。”
+虽然这句话归于希特勒，但在“巴巴罗萨”
+开始前，德军高级指挥层普遍抱有类似想法。
+这被证明是二战中最大的误判之一。
+苏联人民将承受难以置信的苦难
+和失败，但局势最终会逆转。
+",,“踹开大门”是归于希特勒的一句话，后半段转向高级将领看法。保留出处的不确定性。,dlc2/data/campaigns/barbarossa.usc/main.yml#less_rotten_than_expected / t1/milestones/triggers.csv#8968 / 标题 #347
+8971,id_super_tooltip_milestone_barbarossa_charge_of_the_heavy_brigade_details,tooltips,milestones,,8991,保留,逐条复核,,"Historically Sevastopol held out heroically for nearly nine months, a thorn in the side of the
+Wehrmacht and a symbol of Soviet resistance. Take it ahead of the historically timeframe for
+this special commendation.
+","历史上，塞瓦斯托波尔英勇坚守近九个月，
+是德军的眼中钉，也是苏军抵抗的象征。
+比历史上更早攻占它，即可获得这项特别嘉奖。
+",,围城近九个月是史实背景。提前攻占的奖励说明联查 #8970 与 #7330，未把史实时间加成新通关条件。,dlc2/data/campaigns/barbarossa.usc/main.yml#charge_of_the_heavy_brigade / t1/milestones/triggers.csv#8970 / 标题 #348
+8973,id_super_tooltip_milestone_barbarossa_romanian_blitz_details,tooltips,milestones,,8993,建议修改,逐条复核,P2,"The Romanians siege of Odessa cost them some 92,000 casualties, and the fortress was only taken
+once the Soviets evacuated it. The Romanian Army never really recovered from such severe
+losses - though even these would pale at Stalingrad, where the Romanian Army was effectively
+destroyed.
+","罗马尼亚军围攻敖德萨时伤亡约 9.2 万人，
+直到苏军撤离后才占领该要塞。罗马尼亚军始终未从
+如此严重的损失中完全恢复；而斯大林格勒的损失更为惨重，
+罗马尼亚军在那里事实上被摧毁。
+","罗马尼亚军围攻敖德萨时损失约 9.2 万人，
+直到苏军撤离后才占领这座要塞。罗军始终未能
+从这次重创中完全恢复。到斯大林格勒时，损失更为惨重，
+在当地参战的罗军几乎全军覆没。
+",casualties 可能包含失踪，不能简单理解为死亡和受伤。沿用原作概数，收窄斯大林格勒的损失对象至参战部队。,dlc2/data/campaigns/barbarossa.usc/main.yml#romanian_blitz / t1/milestones/triggers.csv#8972 / 标题 #349 / 罗军总损失包含失踪人员。不同汇总口径存在差异，只沿用原作约数 https://www.researchgate.net/publication/359685292_Rolul_Armatei_Romane_in_actul_de_la_23_august_1944
+8975,id_super_tooltip_milestone_barbarossa_the_guards_reborn_details,tooltips,milestones,,8995,保留,逐条复核,,"Since its inception, the Red Army suffered under the intense politicization that mired every
+aspect of  Soviet society. But as the Wehrmacht swept aside all in its way, Stalin realized
+that the time for “communist purity” had passed. Instead he would appeal to Russian
+nationalism, pride and history. And so old tsarist terms like “Guards” were reborn. The first
+Soviet units to earn this honorary title were the divisions that took part in offensive
+operations near Smolensk.
+","红军自成立以来便受到高度政治化的困扰，
+而苏联社会的方方面面同样如此。但随着德军势如破竹，
+斯大林意识到追求“共产主义纯洁性”的时代已经过去，
+转而诉诸俄罗斯民族主义、自豪感和历史。于是“近卫”
+等沙俄时代的称谓重获新生。首批获得这一荣誉称号的苏军单位，
+是参加斯摩棱斯克附近进攻作战的几个师。
+",,首批近卫称号授予参加斯摩棱斯克附近战斗的师，不等于旧军制原封不动恢复。与 #8977 同段同译。,dlc2/data/campaigns/barbarossa.usc/main.yml#the_guards_reborn / t1/milestones/triggers.csv#8974 / 标题 #351
+8977,id_super_tooltip_milestone_barbarossa_red_guards_repulsed_details,tooltips,milestones,,8997,保留,逐条复核,,"Since its inception, the Red Army suffered under the intense politicization that mired every
+aspect of Soviet society. But as the Wehrmacht swept aside all in its way, Stalin realized
+that the time for “communist purity” had passed. Instead he would appeal to Russian
+nationalism, pride and history. And so old tsarist terms like “Guards” were reborn. The first
+Soviet units to earn this honorary title were the divisions that took part in offensive
+operations near Smolensk.
+","红军自成立以来便受到高度政治化的困扰，
+而苏联社会的方方面面同样如此。但随着德军势如破竹，
+斯大林意识到追求“共产主义纯洁性”的时代已经过去，
+转而诉诸俄罗斯民族主义、自豪感和历史。于是“近卫”
+等沙俄时代的称谓重获新生。首批获得这一荣誉称号的苏军单位，
+是参加斯摩棱斯克附近进攻作战的几个师。
+",,同一叶尔尼亚战斗的另一触发项，沿用 #8975 的近卫称号解释，不把两项解锁条件合并。,dlc2/data/campaigns/barbarossa.usc/main.yml#red_guards_repulsed / t1/milestones/triggers.csv#8976 / 标题 #352
+8979,id_super_tooltip_milestone_barbarossa_hakkaa_paalle_details,tooltips,milestones,,8999,保留,逐条复核,,"The Continuation War (Jatkosota), saw the Finnish Army advance deep into Ladoga
+Karelia. Seeing their mission as complete once they reached the borders of 1939, many
+Finnish soldiers initially refused to join this advance. But such protests were overruled
+as Finnish high command wanted to reach better defensive lines. The Finnish battle cry
+“hakkaa päälle pohjan poika”, roughly translates into “Hack them down, son(s) of the north”.
+Another memorable Finnish outburst was “tulta munille!” - “fire for the nuts!”.
+","继续战争（Jatkosota）期间，芬兰军深入拉多加卡累利阿。
+许多芬兰士兵认为抵达 1939 年边界就已完成使命，
+最初拒绝继续进攻。但芬兰最高指挥部希望抵达更有利的防线，否决了抗议。
+芬兰军的战斗口号“hakkaa päälle pohjan poika”
+大致意为“砍倒他们，北方之子”。
+另一句令人难忘的呐喊是“tulta munille!”——“朝卵蛋开火！”
+",,1939 年边界与芬兰统帅部的下一道防线有所区分。保留两句芬兰语及原文有意的粗俗口号。,dlc2/data/campaigns/barbarossa.usc/main.yml#hakkaa_paalle / t1/milestones/triggers.csv#8978 / 标题 #353
+8981,id_super_tooltip_milestone_barbarossa_the_900_days_details,tooltips,milestones,,9001,保留,逐条复核,,"The Siege of Leningrad was one of the longest and deadliest in human history. ""The cradle
+of the Revolution” would suffer untold horrors before finally being completely relieved in
+1944. Hitler never had any intentions of capturing the city, but instead planned to wipe it -
+and its population - off the face of the earth.
+","列宁格勒围城战是人类历史上持续最久、伤亡最惨重的围城之一。
+“革命的摇篮”经历了难以言表的恐怖，
+直到 1944 年才完全解围。希特勒从未打算占领
+这座城市，而是计划将它连同居民一起从地球上抹去。
+",,1944 年“完全解围”区别于 1943 年局部突破。保留作者对围城意图的评价。,dlc2/data/campaigns/barbarossa.usc/main.yml#the_900_days / t1/milestones/triggers.csv#8980 / 标题 #354
+8983,id_super_tooltip_milestone_barbarossa_a_bridge_way_too_far_details,tooltips,milestones,,9003,保留,逐条复核,,"In November 1941, a depleted and over-stretched 1st Panzer Army managed to take Rostov. Two small
+detachments even managed to seize bridges over the Don River, but the Germans were unable
+to reinforce these positions and they had to be given up. Within days, 1st Panzer Army was
+forced to abandon Rostov altogether and withdraw to their start lines on the Mius River.
+","1941 年 11 月，兵力损耗、部署过度延伸的第1装甲集团军攻占了罗斯托夫。
+两个小分队甚至夺取了顿河上的桥梁，
+但德军无力增援这些阵地，只得放弃。几天后，
+第1装甲集团军被迫完全撤出罗斯托夫，退回米乌斯河出发阵地。
+",,短暂夺桥、无法增援与全军退出罗斯托夫依次发生。两支小分队并未写成两个建制师。,dlc2/data/campaigns/barbarossa.usc/main.yml#a_bridge_way_too_far / t1/milestones/triggers.csv#8982 / 标题 #356
+8985,id_super_tooltip_milestone_barbarossa_south_by_southwest_details,tooltips,milestones,,9005,保留,逐条复核,,"The largest encirclement in military history occurred when two Panzer Groups launched a pincer
+attack on Russian troops defending Kiev and the Dnieper River in September 1941. Nearly the
+entire Soviet Southwestern Front was destroyed, with some 500,000 prisoners taken. The Front's
+commander, Gen. Mikhail Kirponos, was killed in action trying to break the encirclement.
+","1941 年 9 月，两个装甲集群夹击守卫基辅
+和第聂伯河的苏军，形成军事史上规模最大的包围圈。
+苏军西南方面军几乎全军覆没，约 50 万人被俘。
+方面军司令米哈伊尔·基尔波诺斯将军在试图突围时阵亡。
+",,基辅合围、被俘约数与司令突围阵亡均保留。未把战俘约数套到玩家可控部队数。,dlc2/data/campaigns/barbarossa.usc/main.yml#south_by_southwest / t1/milestones/triggers.csv#8984 / 标题 #355
+8987,id_super_tooltip_milestone_moscow_hero_of_the_soviet_union_details,tooltips,milestones,,9007,保留,逐条复核,,"Tikhvin was a key position on the “Road of Life”, which brought a trickle of supplies to the shores of Lake Ladoga,
+where it was shipped (or driven over an ice road) to the besieged city of Leningrad. It fell to the Germans in
+November 1941, but the Red Army rushed forces to the sector and were able to retake Tikhvin only one month later.
+The victory saved Leningrad from total starvation.
+","季赫温是“生命之路”的关键地点，少量补给经此运抵拉多加湖岸，
+再通过水路或冰上道路送往被围困的列宁格勒。
+1941 年 11 月德军占领季赫温，红军迅速调兵，
+仅一个月后便将其夺回。这场胜利使列宁格勒免于彻底断粮。
+",,水运或冰上运输按季节分开，德军 11 月占城后约一月被夺回。保留“生命之路”所指的运输路线。,dlc3/data/campaigns/moscow.usc/main.yml#hero_of_the_soviet_union / t1/milestones/triggers.csv#8986 / 标题 #339
+8989,id_super_tooltip_milestone_moscow_traces_in_the_snow_details,tooltips,milestones,,9009,保留,逐条复核,,"In their drive to encircle Moscow, German forces in the Tula sector found themselves
+dangerously overstretched. The Soviet winter offensive made its most impressive gains here,
+liberating much territory and relieving pressure on Tula. The German Second Panzer Army managed
+to extricate itself, but several German divisions were effectively destroyed in the fighting in this sector.
+","德军试图包围莫斯科时，图拉方向的兵力因战线过长陷入险境。
+苏军冬季进攻在此取得最显著的战果，解放大片领土
+并减轻了图拉的压力。德军第2装甲集团军成功脱身，
+但数个德军师在该地区的战斗中事实上被摧毁。
+",,险境是图拉方向战线拉长，几个师被打垮与第2装甲集团军成功脱身并不矛盾。,dlc3/data/campaigns/moscow.usc/main.yml#traces_in_the_snow / t1/milestones/triggers.csv#8988 / 标题 #340
+8991,id_super_tooltip_milestone_moscow_we_bring_you_bread_details,tooltips,milestones,,9011,保留,逐条复核,,"The Volkhov Front was created to relive Leningrad. It mounted repeated offensives to break the
+German siege, but none even approached success. It was not until 1944 that the siege was fully
+lifted. An estimated 800,000 civilians in Leningrad died of starvation, sickness,
+cold and frequent German bombardment.
+","沃尔霍夫方面军为解救列宁格勒而成立。
+它反复发动进攻，试图打破德军包围，却都远未成功。
+直到 1944 年，包围才被完全解除。
+估计有 80 万列宁格勒平民死于饥饿、疾病、严寒及德军频繁轰击。
+",,柳班进攻未能解除围困，1944 年才完全解围。保留平民死亡的估算语气，未读成战斗人员减员。,dlc3/data/campaigns/moscow.usc/main.yml#we_bring_you_bread / t1/milestones/triggers.csv#8990 / 标题 #341
+8993,id_super_tooltip_milestone_moscow_for_the_fallen_comrades_details,tooltips,milestones,,9013,保留,逐条复核,,"The Russian winter counteroffensive left a large German salient in the lines, anchored on the town
+of Rzhev. With no tactical subtlety, the Red Army struck again and again at the salient from 1942 to 1943.
+The Red Army suffered around a million combat casualties in the ""Rzhev Meat Grinder"", for
+no discernible gain. The Germans eventually abandoned Rzhev in 1943 to consolidate their lines and free up
+forces for the upcoming Kursk battle.
+","苏军冬季反攻后，德军战线出现了以勒热夫为支点的大型突出部。
+1942 年至 1943 年，红军缺乏精妙战术，
+反复攻击这一突出部，在“勒热夫绞肉机”中伤亡约百万人，
+却没有明显收获。德军最终于 1943 年放弃勒热夫，
+以缩短战线并为即将到来的库尔斯克战役腾出兵力。
+",,“绞肉机”保留原作批评语气，人数指伤亡合计，撤出突出部与库尔斯克战役的先后未颠倒。,dlc3/data/campaigns/moscow.usc/main.yml#for_the_fallen_comrades / t1/milestones/triggers.csv#8992 / 标题 #342
+8995,id_super_tooltip_milestone_moscow_at_the_mousetrap_shores_details,tooltips,milestones,,9015,保留,逐条复核,,"Soviet planning for the winter counteroffensive, from the Baltic to the Black Sea, was overly ambitious
+in all respects. The Southern Front was expected to reach the Dnieper and all isolate Axis forces in the
+Crimea and the Donbas. In reality, all that could be achieved was a limited breakthrough around Barvenkovo,
+which left three entire Soviet armies in untenable positions, where they were destroyed in the
+German spring offensive.
+","苏军从波罗的海到黑海的冬季反攻计划
+在各方面都过于雄心勃勃。南方面军原本要抵达第聂伯河，
+孤立克里米亚和顿巴斯的全部轴心国部队。实际上，
+苏军只在巴尔文科沃附近取得有限突破，三个集团军因
+而陷入难以固守的阵地，并在德军春季进攻中被摧毁。
+",,第聂伯河是原定推进目标，巴尔文科沃是实际突破地。保留计划与结果的反差。,dlc3/data/campaigns/moscow.usc/main.yml#at_the_mousetrap_shores / t1/milestones/triggers.csv#8994 / 标题 #343
+8997,id_super_tooltip_milestone_stalingrad_krimschild_details,tooltips,milestones,,9017,保留,逐条复核,,"For the offensive in the Kerch Peninsula and the subsequent assault on
+Sevastopol, German and Romanian forces employed artillery concentrations hitherto
+unseen in the theater. This use of overwhelming firepower proved decisive and
+after the successful conclusion of operations in the Crimea, the Wehrmacht would
+issue the ""Crimean Shield"" to most veterans of the campaign. This was a unique
+decoration worn on the upper left sleeve.
+","为了进攻刻赤半岛并随后突击塞瓦斯托波尔，
+德军和罗马尼亚军集中了该战区前所未见的炮兵火力。
+压倒性的火力发挥了决定性作用。
+克里米亚行动胜利结束后，德军
+向大多数参战老兵颁发了“克里米亚盾章”，
+这是一种佩戴在左上臂的特殊徽章。
+",,克里米亚盾章的颁发对象有“大多数”限定，左上臂佩戴与其前的作战介绍分开。,dlc4/data/campaigns/stalingrad.usc/main.yml#krimschild / t1/milestones/triggers.csv#8996 / 标题 #323
+8999,id_super_tooltip_milestone_stalingrad_two_out_of_four_details,tooltips,milestones,,9019,待补证,待补证,,"In terms of population, the modern day Ukrainian city of Kharkiv was the largest
+Soviet city captured by the Germans. It would suffer terribly during the war -
+even by Eastern Front standards. No less than four major battles were centered on
+the city which endured almost two years of brutal occupation.
+","按人口计算，今天乌克兰的哈尔科夫是德军占领过的最大苏联城市。
+它在战争中遭受了惨重苦难，即使以东线标准衡量
+也是如此。至少四场重大战役以该城为中心，
+它还经历了近两年的残酷占领。
+",,哈尔科夫与基辅的人口排序受基准年和统计范围影响。四场战役和占领总时长与城市人口名次分开，未据今日人口改写。,dlc4/data/campaigns/stalingrad.usc/main.yml#two_out_of_four / t1/milestones/triggers.csv#8998 / 标题 #324
+9001,id_super_tooltip_milestone_stalingrad_the_summer_german_details,tooltips,milestones,,9021,建议修改,逐条复核,P2,"During the war, Soviet soldiers would refer to the ""Winter German"" and the
+""Summer German"". Roughly speaking, the former was viewed as immobile and
+vulnerable prey, while the latter was deemed an almost unstoppable force.
+Although oversimplified, there was some truth to these sentiments. And the
+initial phases of Fall Blau truly came at the hands of ""the Summer German"".
+","战争期间，苏军士兵常谈论“冬季德军”和“夏季德军”。
+大致而言，前者被视为无法机动、易受攻击的猎物，
+后者则被视为几乎不可阻挡的力量。
+尽管过于简化，这种看法仍有些道理。“蓝色方案”
+初期的行动确实出自“夏季德军”之手。
+","战争期间，苏军士兵常谈论“冬季德军”和“夏季德军”。
+大致而言，前者被视为无法机动、易受攻击的猎物，
+后者则被视为几乎不可阻挡的力量。
+这种说法虽过于简单，倒也有几分道理。
+“蓝色行动”初期的进攻，确实出自“夏季德军”之手。
+",#7203、7383、7886 与本文均指 Fall Blau。统一用蓝色行动，保留冬夏两种德军形象的对比。,dlc4/data/campaigns/stalingrad.usc/main.yml#the_summer_german / t1/milestones/triggers.csv#9000 / 标题 #325
+9007,id_super_tooltip_milestone_stalingrad_priyut_11_details,tooltips,milestones,,9027,待补证,待补证,,"""Priyut 11"" is a mountain hut erected by the Soviets in 1929 on Mount Elbrus.
+Many war stories are connected to the hut, but few can be verified. What is
+known, is that Hitler was livid when he heard that elements of the 1. Gebirgs
+Division had ""detoured"" to plant the swastika on top of Mount Elbrus, which at
+5,642m is the highest peak in Europe. Although it made for great footage for the
+propaganda newsreels, it was an unnecessary waste of time by the elite
+mountaineers that were sorely needed elsewhere.
+","“11号避难所”是苏联于 1929 年
+在厄尔布鲁士山修建的山间小屋。
+许多战争故事与它有关，但很少能得到证实。
+已知的是，希特勒听说第1山地师部分人员“绕道”
+在海拔 5642 米的欧洲最高峰厄尔布鲁士山顶插上纳粹旗帜时大发雷霆。
+虽然这为宣传新闻片提供了精彩画面，
+却浪费了其他地方急需的精锐山地兵的时间。
+",,作者已给山间小屋轶事加了保留，但 1929 年初建、后续建筑和峰顶插旗属于不同事件。需核同一座设施的年代。,dlc4/data/campaigns/stalingrad.usc/main.yml#priyut_11 / t1/milestones/triggers.csv#9006 / 标题 #328
+9009,id_super_tooltip_milestone_stalingrad_pirates_of_the_caspian_details,tooltips,milestones,,9029,建议修改,逐条复核,P3,"In mid-September the German 16th Motorized Infantry Division set up a forward
+base near Khulkhuta in the Caspian Desert. From here it sent out detachments both
+towards the lower Volga and the Caspian Sea. Although these forces never saw the
+Caspian Sea, they did reach the Baku-Astrakhan railway. In the process they blew
+up an unfortunately timed Soviet freight train before quickly withdrawing from
+such an exposed position.
+","9 月中旬，德军第16摩托化步兵师
+在里海沙漠的胡尔胡塔附近设立前进基地，
+并从这里分别向伏尔加河下游和里海派出分队。
+这些部队虽从未看到里海，却抵达了巴库－阿斯特拉罕铁路。
+他们炸毁了一列不合时宜出现的苏联货运列车，
+随后迅速撤离这一暴露的阵地。
+","9 月中旬，德军第16摩托化步兵师在里海沿岸的沙漠中，
+靠近胡尔胡塔的地方设立了前进基地。
+该师从这里分头向伏尔加河下游和里海派出分队。
+他们虽未见到里海，却抵达了巴库至阿斯特拉罕的铁路，
+炸毁了一列偏巧在这时驶过的苏军货运列车，
+随后迅速撤离了这处暴露的阵地。
+",原来的“不合时宜出现”是对列车恰巧路过的调侃。保留派出分队、未看见里海却抵达铁路的差别。,dlc4/data/campaigns/stalingrad.usc/main.yml#pirates_of_the_caspian / t1/milestones/triggers.csv#9008 / 标题 #329
+9011,id_super_tooltip_milestone_stalingrad_weinacht_im_kesel_details,tooltips,milestones,,9031,保留,逐条复核,,"For several days the hopes of Axis troops trapped in Stalingrad rose as they
+could hear the guns of Hermann Hoth's 4th Panzer Army approaching from the
+Southwest. But as Christmas came and went these sounds would fade, and with them
+any hopes of rescue. Unbeknownst to the soldiers in the cauldron,
+""Wintergewitter"" had been called off by Manstein as the Axis frontline in the Don
+Bend collapsed.
+","有几天，被困斯大林格勒的轴心国部队听见赫尔曼·霍特第4装甲集团军
+从西南方向逼近的炮声，希望随之高涨。
+但圣诞节过去后，炮声渐渐消失，
+获救的希望也随之破灭。包围圈中的士兵
+并不知道，随着顿河湾轴心国防线崩溃，
+曼施坦因已取消“冬季风暴”。
+",,被围士兵听见炮火，希望升起又消逝。冬季风暴的取消是叙事者补充的背景，士兵当时并不知情。,dlc4/data/campaigns/stalingrad.usc/main.yml#weinacht_im_kesel / t1/milestones/triggers.csv#9010 / 标题 #330
+9013,id_super_tooltip_milestone_stalingrad_friends_like_these_details,tooltips,milestones,,9033,建议修改,逐条复核,P2,"Both during and after the war, much has been made of the ""uselessness"" of Axis
+allied armies in the east. In many cases these statements are overblown, if not
+just plain false. Romanian, Italian and Hungarian forces acquitted themselves
+well (and many times even superbly) during 1941-43. Problems would mostly only
+arise when they were faced with large quantities of Soviet medium or heavy armor.
+However the Hungarian 2nd Army specifically stands out as a truly terrible
+formation. It suffered from a lack of cohesion, experience, training, morale,
+transport, weapons... everything. Predictably, it quickly fell apart as it bore
+the brunt of the Soviet Ostrogozhsk–Rossosh Offensive (alongside the Italians).
+","战争期间及战后，许多人都大肆宣扬轴心国东线盟军的“无能”。
+这些说法很多言过其实，甚至完全错误。
+1941 至 1943 年，罗马尼亚、意大利
+和匈牙利部队表现良好，许多时候甚至非常出色。
+问题通常出现在面对大量苏军中型或重型装甲部队时。
+不过，匈牙利第2集团军确实是一支表现极差的部队：
+凝聚力、经验、训练、士气、运输工具、武器……样样欠缺。
+它与意军一起首当其冲地遭受苏军奥斯特罗戈日斯克－罗索什攻势，
+迅速崩溃，结果并不出人意料。
+","战争期间和战后，常有人指责德国在东线的盟国军队“无能”。
+这种说法往往言过其实，甚至完全错误。
+1941 至 1943 年间，罗马尼亚、意大利和匈牙利部队表现不差，
+有时甚至相当出色。他们往往是在面对苏军大批中型和重型坦克时
+才会陷入困境。不过，匈牙利第2集团军的表现确实很糟。
+凝聚力、经验、训练、士气、运输工具、武器……样样欠缺。
+苏军发起奥斯特罗戈日斯克－罗索什攻势时，
+这个集团军和意军首当其冲。
+它很快就溃散了，结果并不出人意料。
+",Axis allied armies 指德国的盟国军队。“轴心国东线盟军”容易与交战阵营混读。按 #117、7818 保留奥斯特罗戈日斯克方向和对匈军表现的评价。,dlc4/data/campaigns/stalingrad.usc/main.yml#friends_like_these / t1/milestones/triggers.csv#9012 / 标题 #331
+9015,id_super_tooltip_milestone_stalingrad_mansteins_miracle_1_details,tooltips,milestones,,9035,建议修改,逐条复核,P2,"To outside observers, it seemed that nothing could stop the Red Army as it
+pushed the Wehrmacht back beyond the positions from which it had launched Fall
+Blau the previous summer. But the Soviets were themselves overextended. And
+although much can be (and has been) said on Erich von Manstein's capabilities, it
+remains unquestionable that his organizational skill and operational experience
+lay at the heart of the Axis victory near Kharkov in February-March 1943.
+Interestingly this would prove to be the last ""true"" German victory of the war.
+Yet there remained for the Red Army a long and bloody road to Berlin...
+","在旁观者看来，似乎没有什么能阻止红军：
+红军把德军赶过前一年夏天发动“蓝色方案”
+时的出发阵地。但苏军自己的战线也已过度延伸。
+尽管埃里希·冯·曼施坦因的能力有许多可讨论之处，
+他的组织能力和战役经验无疑是轴心国 1943 年 2 月至 3 月
+在哈尔科夫附近获胜的核心。
+这也成为德军在战争中最后一次“真正”
+的胜利。而红军通往柏林的道路仍漫长而血腥……
+","在旁观者看来，红军的推进势不可挡。
+德军被一路赶过了前一年夏天发动“蓝色行动”时的出发阵地。
+但苏军战线也已拉得过长。
+埃里希·冯·曼施坦因的本领有不少可争论之处，
+但轴心国军队能在 1943 年 2 月至 3 月间于哈尔科夫一带取胜，
+无疑少不了他的组织才能和战役经验。
+这也成了德军在这场战争中最后一次“真正”的胜利。
+红军通往柏林的路依然漫长而血腥……
+",统一蓝色行动。德军被赶回出发线以西，未把主语误作红军退却。保留对最后一次“真正”胜利的引号。,dlc4/data/campaigns/stalingrad.usc/main.yml#mansteins_miracle_1 / t1/milestones/triggers.csv#9014 / 标题 #332
+9017,id_super_tooltip_milestone_stalingrad_mansteins_miracle_2_details,tooltips,milestones,,9037,建议修改,逐条复核,P2,"To outside observers, it seemed that nothing could stop the Red Army as it
+pushed the Wehrmacht back beyond the positions from which it had launched Fall
+Blau in the previous summer. But the Soviets were dangerously overextending. And
+although much can be (and has been) said on Erich Von Manstein's capabilities, it
+remains unquestionable that his organizational skill and operational experience
+lay at the heart of the successful Axis counterstroke in February-March 1943. It
+also remains speculative what would have happened if Winter Storm had succeeded
+and 6th Army had survived in some capacity... In all likelihood the outcome would
+not have been much better for the Axis.
+","在旁观者看来，似乎没有什么能阻止红军：
+红军把德军赶过前一年夏天发动“蓝色方案”
+时的出发阵地。但苏军战线也危险地过度延伸。
+尽管埃里希·冯·曼施坦因的能力有许多
+可讨论之处，他的组织能力
+和战役经验无疑是轴心国 1943 年 2 月至 3 月成功反击的核心。
+如果“冬季风暴”成功，第6集团军
+以某种形式幸存下来，结果又会如何，
+仍只能猜测……轴心国的结局很可能不会好多少。
+","在旁观者看来，红军的推进势不可挡。
+德军被一路赶过了前一年夏天发动“蓝色行动”时的出发阵地。
+但苏军战线也拉得太长，处境危险。
+埃里希·冯·曼施坦因的本领有不少可争论之处，
+但轴心国军队能在 1943 年 2 月至 3 月间反击得手，
+无疑少不了他的组织才能和战役经验。
+倘若“冬季风暴”取得成功，第6集团军得以保全一部分兵力，
+结果又会怎样？我们只能猜测……
+轴心国的结局很可能也好不到哪里去。
+",与 #9015 同一攻势的另一条路线，下半段保留冬季风暴成功的假设和怀疑，避免共用整段结局。,dlc4/data/campaigns/stalingrad.usc/main.yml#mansteins_miracle_2 / t1/milestones/triggers.csv#9016 / 标题 #333
+9019,id_super_tooltip_milestone_stalingrad_yes_we_khan_details,tooltips,milestones,,9039,建议修改,逐条复核,P2,"The ""Arkhangelsk-Astrakhan"" line was the specified goal of Barbarossa, so taking
+its southern terminus would have considerable PR value for Germany, as well as
+military benefits. Astrakhan was the crucial port on the Caspian Sea, and handled
+considerable amount of Lend-Lease material shipped north from Persia, as well as
+supplies from Central Asia. A raid by troops from the German 16. Motorized
+Division got to within 90 km of the city.
+","“阿尔汉格尔斯克－阿斯特拉罕”线是“巴巴罗萨”
+的既定目标，因此夺取南端既有军事价值，
+也有相当大的宣传价值。阿斯特拉罕是里海重要港口，
+接收大量从波斯北运的租借物资和来自中亚的补给。
+德军第16摩托化师一支部队曾突袭至距
+该城 90 公里处。
+","“阿尔汉格尔斯克－阿斯特拉罕”线是“巴巴罗萨”的既定目标。
+夺取这条线的南端，既有军事价值，也有很大的宣传价值。
+阿斯特拉罕是里海的重要港口，
+接收大量从波斯北运的租借物资和来自中亚的补给。
+德军第16摩托化步兵师的一支分队曾发动突袭，
+一度逼近到距该城仅 90 公里处。
+",与 #9009 的第16摩托化步兵师对齐。区分曾经接近和假设占领，不把 90 公里写成行军全程。,dlc4/data/campaigns/stalingrad.usc/main.yml#yes_we_khan / t1/milestones/triggers.csv#9018 / 标题 #334
+9021,id_super_tooltip_milestone_stalingrad_marea_romaniei_details,tooltips,milestones,,9041,保留,逐条复核,,"Despite heavy losses, the Soviet Black Sea Fleet was a constant thorn in the
+side of Axis armies in the South. It kept embattled coastal garrisons supplied,
+bombarded Axis positions, landed troops behind Axis lines, and interfered with
+enemy supply lines. The capture of the last Soviet ports on the Black Sea would
+have forced the scuttling of the remaining ships, and turned the Black Sea into a
+""Romanian lake"" safe for Axis shipping.
+","尽管损失惨重，苏联黑海舰队始终是南方轴心国军队的眼中钉。
+它为苦战中的沿海守军提供补给，炮击轴心国阵地，
+在敌后登陆部队并干扰敌军补给线。
+若苏联在黑海的最后港口被占领，
+剩余舰只将被迫自沉，黑海也会成为
+轴心国船只可以安全航行的“罗马尼亚湖”。
+",,黑海舰队的补给、炮击和登陆均为既有能力，失去最后港口后的自沉是条件推演。,dlc4/data/campaigns/stalingrad.usc/main.yml#marea_romaniei / t1/milestones/triggers.csv#9020 / 标题 #335
+9023,id_super_tooltip_milestone_stalingrad_took_the_scenic_route_details,tooltips,milestones,,9043,保留,逐条复核,,"Though it never came close to happening, armchair generals have often speculated
+on what might have happened had Rommel won in Egypt, and linked up with German
+forces moving south from the Caucasus. Given the extremely rough terrain and
+rudimentary infrastructure across much of Persia at the time, any such campaign
+might have resembled the German conquest of Greece, where remote roads through
+the mountains were used to outflank the enemy.
+","虽然这一情况远未实现，纸上谈兵的军事家
+仍常猜测：如果隆美尔在埃及获胜，
+并与从高加索南下的德军会合，会发生什么？
+考虑到当时波斯大部分地区地形极其崎岖、基础设施简陋，
+任何此类战役或许都会类似德军征服希腊的行动：
+利用偏远山路迂回包抄敌军。
+",,埃及与高加索会师只是纸上设想，波斯道路条件和征服希腊的类比未叙述成实际战果。,dlc4/data/campaigns/stalingrad.usc/main.yml#took_the_scenic_route / t1/milestones/triggers.csv#9022 / 标题 #336
+9025,id_super_tooltip_milestone_stalingrad_panzer_tough_mudder_details,tooltips,milestones,,9045,保留,逐条复核,,"The terrain across the Northern Caucasus was in many ways ideal for rapid panzer
+movements. Even so, from Krasnodar to the Caspian is about the same distance as
+from Paris to Munich. Covering that distance with stretched supply lines would
+have been a considerable accomplishment. Had they reached the Caspian, the
+Soviets would have lost a critical rail link from Baku to the rest of the
+country.
+","北高加索的地形在许多方面非常适合装甲部队快速移动。
+即便如此，从克拉斯诺达尔到里海的距离
+也大致相当于巴黎到慕尼黑。
+在补给线过长的情况下走完这段距离将是一项重大成就。
+德军若抵达里海，苏联便会失去巴库
+与全国其他地区之间的一条关键铁路连接。
+",,巴黎至慕尼黑是距离类比，巴库铁路受威胁是条件推断，与 #9009 分队到达铁路不同。,dlc4/data/campaigns/stalingrad.usc/main.yml#panzer_tough_mudder / t1/milestones/triggers.csv#9024 / 标题 #337
+9027,id_super_tooltip_milestone_stalingrad_beaucoup_baku_buckaroo_BBQ_details,tooltips,milestones,,9047,待补证,待补证,,"Baku was a center of Soviet oil production, and the ultimate goal of Germany's
+1942 offensive. It is not clear that its capture would have been all that
+decisive, though. The Soviet Union could and did expand oil production in
+Siberia. And the Western Allies would certainly have tried to destroy the oil
+facilities using heavy bombers based in the Middle East.
+","巴库是苏联石油生产中心，
+也是德国 1942 年进攻的最终目标。
+不过，占领它是否真能起决定性作用并不明确。
+苏联能够扩大西伯利亚的石油生产，也确实这样做了。
+西方盟军肯定还会尝试用驻扎中东的重型轰炸机摧毁石油设施。
+",,西伯利亚战时增产与伏尔加河－乌拉尔地区油源可能混淆。原文无具体油田、年份或产量，不改成另一个产区。,dlc4/data/campaigns/stalingrad.usc/main.yml#beaucoup_baku_buckaroo_BBQ / t1/milestones/triggers.csv#9026 / 标题 #338
+9029,id_super_tooltip_milestone_desert_gratitude_of_an_empire_details,tooltips,milestones,,9049,建议修改,逐条复核,P3,"""The whole Empire has been stirred by the achievement of the Indian forces in␠
+Eritrea,"" wrote Winston Churchill to the Viceroy of India shortly after the␠
+victory at Keren. Throughout World War 2, Indian troops were such a vital part of␠
+the British war effort it is hard to imagine Britain victorious without␠
+them. In light of this, the post-war British effort to stop Indian independence␠
+seems all the more shameful.
+","“印度部队在厄立特里亚的成就令整个帝国振奋。”
+克伦战役胜利后不久，温斯顿·丘吉尔
+在给印度总督的信中写道。整个二战期间，
+印度部队都是英国战争努力的重要组成部分，
+很难想象没有他们英国还能获胜。因此，
+英国在战后试图阻止印度独立，更显得可耻。
+","“印度部队在厄立特里亚的成就令整个帝国振奋。”
+克伦战役胜利后不久，温斯顿·丘吉尔
+在给印度总督的信中这样写道。整个二战期间，
+印度部队一直是英国作战的一支重要力量。
+很难想象英国离开他们还能获胜。正因如此，
+英国战后试图阻止印度独立的做法更显可耻。
+",消除“英国战争努力”的直译，区分丘吉尔引语和原作者战后评价。,dlc6/data/campaigns/desert.usc/main.yml#gratitude_of_an_empire / t1/milestones/triggers.csv#9028 / 标题 #311
+9031,id_super_tooltip_milestone_desert_end_of_an_empire_details,tooltips,milestones,,9051,保留,逐条复核,,"With the fall of Amba Alagi and surrender of the Duke of Aosta, Italian ambitions␠
+of an African empire were forever laid to rest. Smaller scale fighting in Ethiopia␠
+would continue for many months, but the outcome was never in question and most␠
+Allied troops could be redeployed to the Western Desert.
+","随着安巴阿拉吉陷落、奥斯塔公爵投降，
+意大利建立非洲帝国的野心彻底破灭。
+埃塞俄比亚的小规模战斗还会持续数月，但结果已无悬念，
+大部分盟军部队可以重新部署到西部沙漠。
+",,公爵投降与东非残余抵抗同时交代。准确保留“大部分”部队可以调走，符合 #7762 而非全军撤出。,dlc6/data/campaigns/desert.usc/main.yml#end_of_an_empire / t1/milestones/triggers.csv#9030 / 标题 #308
+9033,id_super_tooltip_milestone_desert_hms_terror_details,tooltips,milestones,,9053,待补证,待补证,,"Most naval ships have guns built to suit; the monitor HMS Terror was a pair of guns␠
+with a ship built to suit. Her single turret with dual 15-inch guns sat on a hull␠
+designed to provide the minimal practical stable naval firing platform for it. She␠
+provided outstanding fire support during Operation Compass, including at Bardia and␠
+Tobruk. She was scuttled off Derna during Rommel's first counteroffensive, following␠
+damage from mines and air raids.
+","大多数军舰的火炮是为舰艇设计的；浅水重炮舰“恐怖”号
+则是为一对火炮而建造。其单座炮塔装有两门 15 英寸炮，
+船体仅需提供尽可能小而实用的稳定海上射击平台。
+“罗盘行动”期间，包括巴迪亚和托布鲁克的战斗，
+它提供了出色的火力支援。隆美尔首次反攻期间，
+该舰受水雷和空袭损伤，在德尔纳外海自沉。
+",,恐怖号的受损、拖带、弃舰、沉没与隆美尔反攻时间需分辨。同期报告明确 2 月 24 日在德尔纳外海沉没，暂不据单份报告判定自沉方式。,dlc6/data/campaigns/desert.usc/main.yml#hms_terror / t1/milestones/triggers.csv#9032 / 标题 #321 / 美国财政部长同期日记所收英方战报，2 月 24 日沉没。未据此推断弃船与自沉的具体方式 https://fraser.stlouisfed.org/files/docs/historical/morgenthau/morgenthau-diaries-0502.pdf#page=177
+9035,id_super_tooltip_milestone_desert_benghazi_handicap_details,tooltips,milestones,,9055,保留,逐条复核,,"With typical stoicism and soldierly dark humor, the Aussie diggers would refer␠
+to the retreat from Cyrenaica to Tobruk as ""the Benghazi handicap"". The Germans␠
+would later attempt to insult the defenders by calling them rats, but the Australians␠
+heartily adopted this term and simply started calling themselves ""the Rats of Tobruk"".
+","澳大利亚士兵以典型的坚忍和军人式黑色幽默，
+将从昔兰尼加撤退到托布鲁克称为“班加西障碍赛”。
+德军后来称守军为老鼠，试图羞辱他们，
+澳大利亚人却欣然接受这个称呼，自称“托布鲁克之鼠”。
+",,两个绰号分别指撤退和守军，贬称被澳军反过来接纳的语气仍在。,dlc6/data/campaigns/desert.usc/main.yml#benghazi_handicap / t1/milestones/triggers.csv#9034 / 标题 #307
+9037,id_super_tooltip_milestone_desert_hellfire_pass_details,tooltips,milestones,,9057,建议修改,逐条复核,P1,"Operation Battleaxe saw ""Kampfgruppe Bach"" expel British and Indian troops from␠
+Halfaya Pass. The critical and heavily-contested pass earned the␠
+nickname ""hellfire pass"" during this battle.
+","“战斧行动”中，“巴赫战斗群”将英军
+和印军逐出哈法雅山口。这个重要且争夺激烈的山口
+在战斗中获得了“地狱火隘口”的绰号。
+","“战斧行动”期间，德军“巴赫战斗群”守住了哈法雅山口，
+击退了英军和印军的进攻。这个重要山口几经争夺，
+得了个绰号，叫作“地狱火隘口”。
+",英军战史区分此前夺取山口和战斧行动中阻止英印军夺回山口。原文混合两次作战，战斧期间德军是守方。,dlc6/data/campaigns/desert.usc/main.yml#hellfire_pass / t1/milestones/triggers.csv#9036 / 标题 #312 / 英国官方战史第二卷第八章。先丢失山口，后反攻失败 https://ibiblio.org/hyperwar/UN/UK/UK-Med-II/UK-Med-2-8.html
+9039,id_super_tooltip_milestone_desert_ochi_means_ochi_details,tooltips,milestones,,9059,建议修改,逐条复核,P1,"Prior to their declaration of war, the Italians produced a ludicrous ultimatum␠
+to Greek Prime Minister Ioannis Metaxas. The answer came in one simple word:␠
+""Óchi"" (no). From then on October 28th has been celebrated as ""No Day"" in Greece.
+","宣战前，意大利向希腊首相扬尼斯·梅塔克萨斯发出荒谬的最后通牒。
+他只回答了一个词：“Óchi”（不）。
+此后，希腊将 10 月 28 日作为“不”日纪念。
+","入侵希腊前，意大利向希腊首相扬尼斯·梅塔克萨斯发出荒谬的最后通牒。
+他拒绝了。希腊人用一个词概括这一答复：“Óchi”（不）。
+从此，希腊把 10 月 28 日定为“不”日。
+",希腊陆军记录的首相答复是一句法语。把 Óchi 作为后来概括拒绝的口号，保留纪念日和一个词的典故。,dlc6/data/campaigns/desert.usc/main.yml#ochi_means_ochi / t1/milestones/triggers.csv#9038 / 标题 #315 / 希腊陆军 1940 年 10 月 28 日记述。首相以法语表示拒绝 https://stelexi.army.gr/en/events/28-october-1940-the-beginning-of-the-greco-italian-war/
+9041,id_super_tooltip_milestone_desert_this_is_madness_details,tooltips,milestones,,9061,保留,逐条复核,,"Although an impressive effort, the Greek counteroffensive into Epirus and Albania␠
+failed in its goal to take the vital Italian port of Vlorë. Italian reinforcements␠
+and horrible weather simply proved too much for the resourceful Greeks.
+","尽管表现令人钦佩，希腊军队在伊庇鲁斯和阿尔巴尼亚的反攻
+仍未能达成占领意大利重要港口发罗拉的目标。
+意军增援和恶劣天气让足智多谋的希腊军队也难以应付。
+",,反攻未能拿下发罗拉，保留褒扬与失败并置的转折，未误写为轴心国港口失守。,dlc6/data/campaigns/desert.usc/main.yml#this_is_madness / t1/milestones/triggers.csv#9040 / 标题 #318
+9043,id_super_tooltip_milestone_desert_outpost_snipe_details,tooltips,milestones,,9063,建议修改,逐条复核,P2,"The defense of Outpost Snipe is one of the most legendary engagements in the long␠
+history of the British Army. On the 26-27th of October, the 2nd Rifle Btl. of the␠
+7th Motor Bde. held off concentric attacks by almost the entirety of the 15th␠
+Panzer Division. With only a dozen or so 6 pounder AT guns, this small force␠
+had a disproportionate effect on the battle of El Alamein. Lt-Col. Victor␠
+Turner was awarded the Victoria Cross for his actions during the fight.
+","斯奈普前哨防御战是英军漫长历史中最传奇的战斗之一。
+10 月 26 日至 27 日，
+第7摩托化旅第2步枪营抵挡了几乎整个第15装甲师
+发起的多路向心进攻。凭借仅十余门 6 磅反坦克炮，
+这支小部队对阿拉曼战役产生了极大的影响。
+维克托·特纳中校因战斗中的表现获颁维多利亚十字勋章。
+","斯奈普前哨防御战是英军历史上最富传奇色彩的战斗之一。
+10 月 26 日至 27 日，隶属第7摩托化旅的英军步枪旅第2营
+顶住了德军第15装甲师几乎倾巢而出的多路夹击。
+这个营只有十余门 6 磅反坦克炮，
+却对阿拉曼战役产生了极大影响。
+维克托·特纳中校因在这场战斗中的表现获颁维多利亚十字勋章。
+",特纳的授勋公报注明 Rifle Brigade 为部队专名，需区分同名的团级部队与作战上级摩托化旅。对齐 #316 斯奈普前哨。,dlc6/data/campaigns/desert.usc/main.yml#outpost_snipe / t1/milestones/triggers.csv#9042 / 标题 #316 / 伦敦公报。特纳的团属与授勋 https://www.thegazette.co.uk/London/issue/35790/supplement/5023/data.pdf#page=1
+9045,id_super_tooltip_milestone_desert_mersa_matruh_details,tooltips,milestones,,9065,保留,逐条复核,,"...How often do you folks at home
+Think of sandy graves without a stone,
+Where sleep our comrades brave and true,
+Out in the desert at Mersa Matruh....
+excerpt from the poem ""The Graves at Mersa Matruh"", author unknown.
+","……家乡的人们，你们是否常常想起
+沙中那些没有墓碑的坟茔，
+我们勇敢忠诚的战友长眠在那里，
+在马特鲁港的沙漠深处……
+摘自《马特鲁港的坟墓》，作者不详。
+",,诗句以家乡亲人和无碑坟墓相对照。马特鲁港地名、节选省略号和佚名标记保留。,dlc6/data/campaigns/desert.usc/main.yml#mersa_matruh / t1/milestones/triggers.csv#9044 / 标题 #319
+9047,id_super_tooltip_milestone_desert_nothing_will_stop_us_details,tooltips,milestones,,9067,保留,逐条复核,,"""Nothing has stopped us since the battle of Egypt began on 23rd October 1942.␠
+Nothing will stop us now. Some must stay back to begin with, but we will all␠
+be in the hunt eventually. ON TO TRIPOLI!"" -Bernard L. Montgomery, in a message␠
+to all Eighth Army troops, January 12th, 1943. (excerpt)
+","“自 1942 年 10 月 23 日埃及战役开始以来，
+没有什么阻止过我们。现在也不会有什么能阻止我们。
+有些人起初必须留下，但我们最终都会加入追击。向的黎波里前进！”
+——伯纳德·L·蒙哥马利于 1943 年 1 月 12 日发给第8集团军全体官兵的消息（节选）。
+",,前文追溯 1942 年开战日，末尾另署 1943 年发令日。“向的黎波里前进”仍作为引语。,dlc6/data/campaigns/desert.usc/main.yml#nothing_will_stop_us / t1/milestones/triggers.csv#9046 / 标题 #314
+9049,id_super_tooltip_milestone_desert_full_circle_details,tooltips,milestones,,9069,保留,逐条复核,,"More than 150 scenarios have been created since the opening scenario of the base game:␠
+""Wadi Akarit"". In the immortal words of Winston Churchill: ""Now this is not the␠
+end. It is not even the beginning of the end. But perhaps it is the␠
+end of the beginning.""
+","自本体游戏的开篇关卡“瓦迪阿卡利特”
+以来，我们已制作了 150 多个关卡。
+正如温斯顿·丘吉尔的不朽名言：“这不是结束，
+甚至不是结束的开始，但或许是开始的结束。”
+",,150 多个指游戏作者制作该内容时的累计数，不用本次扫描的 303 个基础场景回写。保留引语和元叙事。,dlc6/data/campaigns/desert.usc/main.yml#full_circle / t1/milestones/triggers.csv#9048 / 标题 #310
+9051,id_super_tooltip_milestone_desert_nigerian_blitz_details,tooltips,milestones,,9071,待补证,待补证,,"The 23rd Nigerian Brigade advanced from the border of Kenya to Mogadishu, continued␠
+up the ""Strada Imperiale"" to Harar, and finally dashed from Harar to Addis Ababa. All in all
+the brigade covered more than 2000km in just over 50 days. This remains the fastest military␠
+advance over such a distance in history.
+","尼日利亚第23旅从肯尼亚边境推进到摩加迪沙，
+沿“帝国公路”北上哈勒尔，最后从哈勒尔疾进亚的斯亚贝巴。
+全旅在 50 多天里行进了 2000 多公里，
+至今仍是历史上跨越如此距离最快的军事推进。
+",,推进起止、里程、时间和“至今最快”须按同一建制与行军路线核实。后一个历史最高级暂缺可比口径。,dlc6/data/campaigns/desert.usc/main.yml#nigerian_blitz / t1/milestones/triggers.csv#9050 / 标题 #313
+9053,id_super_tooltip_milestone_desert_the_evacuations_will_continue_details,tooltips,milestones,,9073,保留,逐条复核,,"During the later Battle for Crete, Admiral Andrew Cunningham was cautioned by the army␠
+that further evacuations might entail losing too many ships, to which he replied: ""It␠
+takes the Navy three years to build a ship. It will take three hundred years to build␠
+a new tradition. The evacuation will continue.""
+","随后的克里特岛战役期间，陆军警告海军上将安德鲁·坎宁安，
+继续撤离可能损失过多舰只。
+他答道：“海军建一艘船需要三年，
+建立一种新传统需要三百年。撤离将继续进行。”
+",,造舰三年和传统三百年的对举落在继续撤离的决定上。作为原作转述保留，未扩充引文。,dlc6/data/campaigns/desert.usc/main.yml#the_evacuations_will_continue / t1/milestones/triggers.csv#9052 / 标题 #317
+9055,id_super_tooltip_milestone_desert_ix_crusade_details,tooltips,milestones,,9075,待补证,待补证,,"Operation Crusader saw the first large scale employment of the new British ""Crusader"" tanks.␠
+Although an improvement over previous British cruiser tank models, it was not a game changing␠
+weapon. The 10th and final crusade in the Middle East occurred in October 1365 and␠
+was led by Peter I of Cyprus. It is also referred to as ""the sack of Alexandria"".
+","“十字军行动”首次大规模使用英国新型“十字军”坦克。
+它虽比以往的英国巡洋坦克有所改进，却并非能改变战局的武器。
+1365 年 10 月，塞浦路斯的彼得一世领导了中东地区第十次
+也是最后一次十字军东征，也称“洗劫亚历山大港”。
+",,坦克与中世纪远征构成双关。“第十次也是最后一次”涉及十字军东征分期，原文没有界定计数法。,dlc6/data/campaigns/desert.usc/main.yml#ix_crusade / t1/milestones/triggers.csv#9054 / 标题 #305
+9057,id_super_tooltip_milestone_desert_all_encompassing_details,tooltips,milestones,,9077,保留,逐条复核,,"With just over 35.000 men and for less than 2.000 casualties, the Western Desert␠
+Force killed or captured almost the entire 150.000-strong Italian 10th Army.␠
+Operation Compass was one of the most efficient victories of World War 2, and␠
+combined with Mussolini's bumbling offensive in Greece, it would forever doom the␠
+Italian Army to be a victim of (mostly) unjustified mean jokes.
+","西部沙漠部队仅凭 3.5 万余人、付出不到 2000 人的伤亡，
+就消灭或俘获了意大利第10集团军近 15 万人。
+“罗盘行动”是二战中效率最高的胜利之一；
+加上墨索里尼在希腊的拙劣进攻，意大利军队
+从此成了刻薄笑话的对象，尽管这些笑话大多并不公允。
+",,3.5 万余、不到 2000、近 15 万分别对应总兵力、己方伤亡和对方损失的原文概数，未混用。保留对刻薄笑话的批评。,dlc6/data/campaigns/desert.usc/main.yml#all_encompassing / t1/milestones/triggers.csv#9056 / 标题 #306
+9059,id_super_tooltip_milestone_desert_towards_a_second_front_details,tooltips,milestones,,9079,建议修改,逐条复核,P1,"Once Africa was secured, the British successfully pressured American leadership␠
+into an invasion of Italy. Several plans were proposed, and historically Operation␠
+Husky was chosen, while Operations Firebrand and Brimstone were both relegated to␠
+the ""what if"" bin of history.
+","北非得到控制后，英国成功说服美国高层入侵意大利。
+双方提出了若干计划，
+历史上选中的是“哈士奇行动”；“火把”
+和“硫磺”行动则都成了历史的假设。
+","北非战事尚未结束，英美就开始商议下一步向何处进攻。
+英国力主进攻意大利，盟军讨论了几套方案。
+最终选中的是进攻西西里岛的“哈士奇行动”，
+“火把”和“硫磺”两项计划则留给了后人去设想。
+",卡萨布兰卡会议已在北非战事结束前决定进攻西西里。保留两套未实行计划及游戏标题 #7210，火把与火炬为不同代号。,dlc6/data/campaigns/desert.usc/main.yml#towards_a_second_front / t1/milestones/triggers.csv#9058 / 标题 #309 / 美军战史。1943 年 1 月卡萨布兰卡会议决定进攻西西里岛 https://history.army.mil/portals/143/Images/Publications/catalog/6-2.pdf#page=22
+9061,id_super_tooltip_milestone_desert_uss_corsica_details,tooltips,milestones,,9081,建议修改,逐条复核,P1,"After the liberation of Corsica in September 1943, the Allies established no␠
+fewer than 17 airbases on the island, which was promptly dubbed ""USS Corsica"".␠
+These bases were used for strikes against Northern Italy and Southern France.␠
+Earlier seizure of Sardinia and Corsica might have enable the Allies to accelerate␠
+the Italian campaign.
+","1943 年 9 月解放科西嘉岛后，
+盟军在岛上建立了至少 17 座空军基地，
+岛屿很快被戏称为“科西嘉号航空母舰”。
+这些基地用于打击意大利北部和法国南部。若能更早夺取撒丁岛
+和科西嘉岛，盟军或许可以加快意大利战役的进程。
+","1943 年 10 月科西嘉岛解放后，
+盟军在岛上建立了至少 17 座空军基地，
+这座岛很快就被戏称为“科西嘉号”航空母舰。
+这些基地用于打击意大利北部和法国南部。如果能更早夺取
+撒丁岛和科西嘉岛，盟军或许可以加快意大利战役的进程。
+",科西嘉起义在 9 月，巴斯蒂亚与全岛解放在 10 月 4 日。与 #322 的航空母舰绰号同文，保留架空的提前占领。,dlc6/data/campaigns/desert.usc/main.yml#uss_corsica / t1/milestones/triggers.csv#9060 / 标题 #322 / 法国国防部。全岛解放日期为 10 月 4 日 https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/MC35.pdf#page=11
+9063,id_super_tooltip_milestone_desert_at_your_feet_details,tooltips,milestones,,9083,建议修改,逐条复核,P1,"""The African war is over. Mussolini's African Empire and Corporal Hitler's
+strategy are alike exploded."", said Winston Churchill, in his address to US␠
+Congress on May 18th, 1943. He would go on to state, ""The Hun is always␠
+either at your throat or at your feet.""
+","“非洲战争结束了。墨索里尼的非洲帝国
+和希特勒下士的战略都已破灭。”温斯顿·丘吉尔
+在 1943 年 5 月 18 日对美国国会的演讲中说道。
+他接着说：“德国佬不是掐着你的喉咙，就是趴在你的脚下。”
+","“非洲的战争结束了。墨索里尼的非洲帝国和希特勒下士的战略
+都已破灭。”温斯顿·丘吉尔在 1943 年 5 月 19 日
+向美国国会发表演说时这样说。他还说，
+“德国佬不是掐着你的喉咙，就是趴在你的脚下。”
+",与美国国会演说文本核对，两段话出自 1943 年 5 月 19 日的讲话。原英文早写了一天。,dlc6/data/campaigns/desert.usc/main.yml#at_your_feet / t1/milestones/triggers.csv#9062 / 标题 #320 / 演说全文及日期 https://www.ibiblio.org/pha/policy/1943/1943-05-19a.html / 国际丘吉尔学会。国会讲话 https://winstonchurchill.org/the-life-of-churchill/war-leader/1943-1945/churchills-fighting-speech-to-us-congress/
+9067,id_super_tooltip_milestone_fox_max_und_moritz_details,tooltips,milestones,,9087,待补证,待补证,,"By April 8th 1941, Rommel had captured three British generals along with their␠
+large command vehicles. He found a pair of sun-and-sand glasses in the one of␠
+them, stating: 'Booty permissible, I take it, even for a General'. These glasses␠
+became an inseparable part of Rommel's 'Desert Fox' image. He allocated one of the␠
+vehicles to Lt.Gen. Streich and kept two for his headquarters staff. These would be␠
+given the names 'Max' and 'Moritz' and stayed in use for the next two years.
+","截至 1941 年 4 月 8 日，隆美尔已俘获三名英军
+将领及其大型指挥车。他在其中一辆车里找到一副防沙太阳镜，
+说道：“我想，缴获战利品是允许的，即便对将军也是如此。”
+这副眼镜成了他的“沙漠之狐”形象不可分割的一部分。
+他将一辆车分配给施特赖希中将，另外两辆留给司令部人员使用，
+分别命名为“马克斯”和“莫里茨”，并在此后两年继续使用。
+",,三名将领与三辆指挥车的俘获事件未必一一对应，防沙眼镜和两辆车的绰号另有轶事。待查同时在场的人员和时间。,dlc7/data/campaigns/fox.usc/main.yml#max_und_moritz / t1/milestones/triggers.csv#9066 / 标题 #292
+9069,id_super_tooltip_milestone_fox_qui_cadde_invitto_details,tooltips,milestones,,9089,保留,逐条复核,,"""Here he fell. Undefeated."" Inscription on the memorial to Hans-Joachim Marseille.␠
+Arguably the greatest fighter pilot of all time, a total of 158 aerial victories␠
+were attributed to ""the Star of Africa"". He met his end near Sidi Abdel Rahman on␠
+the 30th of September 1942 due to an engine malfunction in his BF109-G2.
+","“他倒在这里，未曾被击败。”这是汉斯－约阿希姆·马尔塞尤纪念碑上的铭文。
+这位或许是有史以来最出色的战斗机飞行员被称为“非洲之星”，
+共取得 158 次空战胜利。1942 年 9 月 30 日，
+他的 Bf 109 G-2 发动机故障，令他在西迪阿卜杜勒拉赫曼附近丧生。
+",,158 次空战胜利与失事日期分开。保留“或许”的评价限度，未把发动机故障写成敌机击落。,dlc7/data/campaigns/fox.usc/main.yml#qui_cadde_invitto / t1/milestones/triggers.csv#9068 / 标题 #293
+9071,id_super_tooltip_milestone_fox_you_cant_have_that_brigade_details,tooltips,milestones,,9091,保留,逐条复核,,"...replied Australian General Morshead when asked by Auchinleck to detach a␠
+Brigade Group from the 9th Division during the early stages of the battles␠
+near el Alamein. ""Not if I give you orders?"", continued Auchinleck. ""Give me the␠
+orders and you'll see"" came the brusque reply.
+","……阿拉曼附近战斗初期，奥金莱克要求澳大利亚
+将军莫斯海德从第9师抽调一个旅级战斗群时，
+得到了上述答复。“如果我下命令呢？”奥金莱克继续问。
+“下命令试试就知道了。”对方生硬地回答。
+",,起首省略号承接里程碑标题里的答复。奥金莱克和莫斯海德一问一答，命令与假设语气未倒置。,dlc7/data/campaigns/fox.usc/main.yml#you_cant_have_that_brigade / t1/milestones/triggers.csv#9070 / 标题 #294
+9073,id_super_tooltip_milestone_fox_piccola_roma_details,tooltips,milestones,,9093,待补证,待补证,,"A year before Mussolini declared war upon the western Allies, just under 100.000␠
+people lived in Asmara. With its Italian architecture and more than 50.000 ethnic␠
+Italian ""settlers"" the city had become known as ""Piccola Roma"" (Little Rome). The␠
+total number of Italians in all of Eritrea was 75.000.
+","墨索里尼向西方盟国宣战的前一年，阿斯马拉有不到 10 万居民。
+意大利风格的建筑和 5 万多名意大利裔“定居者”，
+让这座城市被称为“小罗马”（Piccola Roma）。
+当时整个厄立特里亚共有 7.5 万名意大利人。
+",,阿斯马拉居民数、意大利裔和全厄立特里亚的数字使用不同地域分母。需核同一统计年的城市范围。,dlc7/data/campaigns/fox.usc/main.yml#piccola_roma / t1/milestones/triggers.csv#9072 / 标题 #295
+9075,id_super_tooltip_milestone_fox_mare_nostrum_details,tooltips,milestones,,9095,保留,逐条复核,,"A bizarrely grandiose goal of Mussolini and the Italian fascists was to create a␠
+new Roman Empire. In this fantasy the entire Mediterranean coastline would be under␠
+Italian control, thus turning the sea into an Italian lake... ""Mare Nostrum"" (Our sea)
+","墨索里尼和意大利法西斯的一个荒诞而宏大的目标是建立新的罗马帝国。
+他们幻想控制整个地中海沿岸，让地中海成为意大利的内湖……
+“我们的海”（Mare Nostrum）。
+",,我们的海是对意大利法西斯扩张目标的解释，未把控制整个地中海写成既成事实。,dlc7/data/campaigns/fox.usc/main.yml#mare_nostrum / t1/milestones/triggers.csv#9074 / 标题 #296
+9077,id_super_tooltip_milestone_fox_gazala_gallop_details,tooltips,milestones,,9097,建议修改,逐条复核,P1,"Rommel's breakthrough towards Tobruk in 1942 left British XXX Corps stranded in their␠
+positions near Gazala. A complete disaster was only averted due to the fluid lines␠
+during this stage of the battle: XXX Corps swung south into the desert and slipped␠
+through Axis lines relatively unscathed. This rather daring escape was␠
+coined ""the Gazala gallop"".
+","1942 年隆美尔向托布鲁克突破，
+使英军第30军滞留在加扎拉附近的阵地。
+由于此时战线变化不定，第30军向南转入沙漠，
+穿过轴心国防线且损失不大，才避免了彻底的灾难。
+这次大胆的撤退被称为“加扎拉疾驰”。
+","1942 年，隆美尔向托布鲁克突破，
+仍在加扎拉一线的英军第13军面临后路被截的危险。
+南非第1师沿海岸撤走，几乎完好无损。
+英军第50师则向东南突围，付出惨重代价，但保住了建制。
+这场撤退被称为“加扎拉疾驰”。
+",英军战报明确为第13军。南非第1师沿海撤出，第50师向东南穿越敌阵，损失不同。原文混用军号、路线与损失。,dlc7/data/campaigns/fox.usc/main.yml#gazala_gallop / t1/milestones/triggers.csv#9076 / 标题 #297 / 时任中东英军总司令奥金莱克的战报。第13军、两个师及撤退方向 https://www.ibiblio.org/hyperwar/UN/UK/LondonGazette/38177.pdf#page=17
+9081,id_super_tooltip_milestone_fox_totensonntag_details,tooltips,milestones,,9101,保留,逐条复核,,"On November 23rd, 1941, Rommel struck XXX Corps near Sidi Rezegh. The fighting saw␠
+some of the largest armored clashes in the Desert War so far, and by the end of the␠
+day the 5th South African Brigade was left all but destroyed. Coincidentally, the␠
+battle took place on ""Totensonntag"" (Sunday of the Dead), a protestant holiday in␠
+Germany where the dead are commemorated.
+","1941 年 11 月 23 日，
+隆美尔在西迪雷泽格附近攻击英军第30军。
+战斗中爆发了沙漠战争迄今规模最大的几场装甲交战；
+当天结束时，南非第5旅几乎全军覆没。巧合的是，
+这一天正是德国新教纪念逝者的“亡灵星期日”（Totensonntag）。
+",,11 月 23 日与宗教纪念日相合。南非第5旅损失限定为几乎全军覆没，未外推到整个第30军。,dlc7/data/campaigns/fox.usc/main.yml#totensonntag / t1/milestones/triggers.csv#9080 / 标题 #299
+9083,id_super_tooltip_milestone_fox_full_monty_details,tooltips,milestones,,9103,保留,逐条复核,,"""I want to impose on everyone that the bad times are over, they are finished! Our␠
+mandate from the Prime Minister is to destroy the Axis forces in North Africa... It␠
+can be done, and it will be done!"" -General B.L.Montgomery addressing his troops
+before the second battle of El Alamein.
+","“我要让每个人都明白，艰难的日子已经过去，
+结束了！首相给我们的任务是摧毁北非的轴心国部队……
+这是可以做到的，我们也一定会做到！”
+——伯纳德·蒙哥马利将军在第二次阿拉曼战役前对部队的讲话。
+",,受命摧毁的是北非的轴心国部队，讲话为进攻前的动员语气，与本关可能的架空结果分开。,dlc7/data/campaigns/fox.usc/main.yml#full_monty / t1/milestones/triggers.csv#9082 / 标题 #300
+9085,id_super_tooltip_milestone_fox_torched_details,tooltips,milestones,,9105,保留,逐条复核,,"The battle of Kasserine Pass was a shock to the green American army, but in truth the␠
+offensive didn’t get very far. Taking Oran would have been a huge setback to the␠
+Allied Torch landings.
+","卡塞林隘口之战令经验不足的美军震惊，
+但实际上这次进攻并未取得很大进展。
+如果占领奥兰，将给盟军“火炬”登陆造成重大挫折。
+",,卡塞林是实际战况，夺下奥兰则是假想后果。用“如果”保留玩家路线与历史的差别。,dlc7/data/campaigns/fox.usc/main.yml#torched / t1/milestones/triggers.csv#9084 / 标题 #301
+9087,id_super_tooltip_milestone_fox_supermarina_superior_details,tooltips,milestones,,9107,待补证,待补证,,"In the interwar period, the Royal Navy opted to establish its main Mediterranean base␠
+at Alexandria rather than Malta. Taking Alexandria would have effectively eliminated␠
+the Royal Navy from the Eastern Mediterranean, turning it into an Italian sea.
+","两次世界大战之间，英国皇家海军选择在亚历山大港
+而非马耳他建立地中海主基地。占领亚历山大港将有效地
+把皇家海军逐出东地中海，使那里成为意大利的海域。
+",,舰队集结、战时迁驻和正式主基地地位需要区分。仅凭本关占领亚历山大港的假设无法确认两次大战间的常设基地沿革。,dlc7/data/campaigns/fox.usc/main.yml#supermarina_superior / t1/milestones/triggers.csv#9086 / 标题 #302
+9091,id_super_tooltip_milestone_fox_fox_of_many_deserts_details,tooltips,milestones,,9111,保留,逐条复核,,"The possibility of Rommel’s army pushing across Egypt to the oilfields of the Middle East␠
+is one of the war’s more intriguing “what’s ifs”. Success would have interrupted a
+significant amount of Allied oil supplies.
+","隆美尔的军队穿过埃及、挺进中东油田的可能性，
+是这场战争中颇有意思的假设之一。
+一旦成功，将切断盟军相当一部分石油供应。
+",,由埃及进入中东油田是反事实设想，只说盟军相当一部分石油供应，未扩大为全部。,dlc7/data/campaigns/fox.usc/main.yml#fox_of_many_deserts / t1/milestones/triggers.csv#9090 / 标题 #303
+9093,id_super_tooltip_milestone_don_uncle_vanya_which_way_to_the_bridge_details,tooltips,milestones,,9113,待补证,待补证,,"During Operation Uranus a column of advancing Soviet tankers encountered two German␠
+soldiers and a peasant on a cart. After dispatching the German soldiers they asked the␠
+peasant: ""Uncle Vanya, which way to the bridge?"". The peasant pointed them in the right␠
+direction and they eventually reached the Kalach bridge on the Don - thus closing the␠
+ring around Stalingrad.
+","“天王星行动”期间，一列向前推进的苏联坦克兵遇
+到两名德国士兵和一名坐在车上的农民。
+解决德军后，他们问农民：“万尼亚大叔，
+去桥上怎么走？”农民为他们指明方向，
+他们最终抵达顿河上的卡拉奇大桥，完成了对斯大林格勒的合围。
+",,询路、突袭卡拉奇大桥和两支部队会合是不同动作。原文把夺桥与合围完成直接联系，需进一步核实先遣队和时间。,dlc5/data/campaigns/don.usc/main.yml#uncle_vanya_which_way_to_the_bridge / t1/milestones/triggers.csv#9092 / 标题 #286
+9095,id_super_tooltip_milestone_don_fly_away_far_away_details,tooltips,milestones,,9115,建议修改,逐条复核,P3,"Tatsinskaya Airfield was one of the main airfields used to supply the encircled German␠
+troops in Stalingrad. During Operation Little Saturn the 24th Soviet Tank Corps under␠
+general Badanov managed to raid the airfield. This severely disrupted the Luftwaffe’s␠
+ability to supply and support the beleaguered 6th Army. For its efforts, 24th Tank Corps␠
+was renamed as the ‘2nd Guards Tank Corps’.
+","塔特辛斯卡亚机场是为斯大林格勒被围德军提供补给的主要机场之一。
+“小土星行动”期间，巴达诺夫
+将军指挥的苏联第24坦克军突袭机场，
+严重削弱了德国空军补给和支援受困第6集团军的能力。
+为表彰战功，第24坦克军改称近卫第2坦克军。
+","塔特辛斯卡亚机场是向斯大林格勒包围圈内德军运送补给的主要机场之一。
+“小土星行动”期间，巴达诺夫将军指挥的
+苏军第24坦克军突袭了这座机场，
+严重削弱了德国空军向被围的第6集团军提供补给和支援的能力。
+为表彰战功，第24坦克军改称近卫第2坦克军。
+",机场补给对象与袭击者清楚，修正把巴达诺夫与军衔断开的换行，保留近卫番号。,dlc5/data/campaigns/don.usc/main.yml#fly_away_far_away / t1/milestones/triggers.csv#9094 / 标题 #287
+9097,id_super_tooltip_milestone_don_in_front_or_behind_you_details,tooltips,milestones,,9117,保留,逐条复核,,"As German Army Group A withdrew from the Caucasus, German High Command ordered the 17th␠
+Army to remain in the Kuban while 1st Panzer Army was to drive north into the Donbas␠
+through Rostov. The Soviets knew that if they reached Rostov before this move could be␠
+completed, the tanks of the 1st Panzer Army would play no role in the upcoming battles␠
+for the Donbas and beyond.
+","德军 A 集团军群撤出高加索时，
+德军最高指挥部命令第17集团军留在库班，
+第1装甲集团军则经罗斯托夫向北进入顿巴斯。
+苏军知道，若能在此行动完成前抵达罗斯托夫，
+第1装甲集团军的坦克便无法参加随后顿巴斯及更远地区的战斗。
+",,第17集团军留在库班，第1装甲集团军经罗斯托夫撤退。抢先占城是苏军想阻断的路线，主语和时限相符。,dlc5/data/campaigns/don.usc/main.yml#in_front_or_behind_you / t1/milestones/triggers.csv#9096 / 标题 #288
+9099,id_super_tooltip_milestone_don_as_far_as_the_map_goes_details,tooltips,milestones,,9119,保留,逐条复核,,"Disappointed in things not going as planned, Soviet general Vatutin proceeded to lay out␠
+even more ambitious goals: the failed attempt at outflanking the Mius River line was called␠
+off and replaced by a plan to advance all the way to the Dnieper. Had this move succeeded␠
+it would have completely isolated the majority of several Axis armies.
+","苏军将领瓦图京对进展未如计划感到失望，
+于是提出更宏大的目标：取消失败的米乌斯河防线迂回行动，
+改为一路推进到第聂伯河。若计划成功，
+数支轴心国集团军的主力将被完全孤立。
+",,从米乌斯河转向第聂伯河的命令对象清楚，孤立轴心国部队是计划成功后的假设。,dlc5/data/campaigns/don.usc/main.yml#as_far_as_the_map_goes / t1/milestones/triggers.csv#9098 / 标题 #289
+9101,id_super_tooltip_milestone_don_before_rasputitsa_takes_over_details,tooltips,milestones,,9121,建议修改,逐条复核,P2,"As winter turned to spring the infamous ‘rasputitsa’ slowly but surely put an end to maneuver␠
+warfare on the Eastern Front. Oceans of the particularly sticky mud formed from the black␠
+soils of Ukraine reminded both sides of an age-old truth: it is sheer stupidity to attempt␠
+large-scale operational warfare in Ukraine during spring.␠
+","冬去春来，臭名昭著的“泥泞季节”
+逐渐但必然地终结了东线机动战。
+乌克兰黑土形成的广阔黏稠泥海提醒双方一个古老的事实：
+试图在春季的乌克兰发动大规模战役行动十分愚蠢。
+","冬去春来，臭名昭著的“泥泞季节”
+让东线的机动作战逐渐停了下来。
+乌克兰的黑土化作一望无际的泥海。双方又一次领教了
+在乌克兰的春天发动大规模攻势有多愚蠢。
+",泥泞是季节限制，“终结了东线机动战”容易误解为此后再无机动作战。保留原作嘲讽。,dlc5/data/campaigns/don.usc/main.yml#before_rasputitsa_takes_over / t1/milestones/triggers.csv#9100 / 标题 #290
+9103,id_super_tooltip_milestone_balaton_szekely_tenacity_details,tooltips,milestones,,9123,保留,逐条复核,,"Among the territories Hungary acquired from Romania during the Second Vienna Award was the␠
+so-called ""Székely corner"", a enclave settled by Hungarian speakers and surrounded by␠
+majority-Romanian areas. Many Hungarian officers were Székely natives and during WW1,␠
+soldiers recruited in the region were known for their bravery and loyalty.
+","第二次维也纳仲裁中匈牙利从罗马尼亚获得的领土包括所谓“塞凯伊角”：
+一块由匈牙利语人口居住、周围多为罗马尼亚人的飞地。
+许多匈牙利军官来自塞凯伊地区，
+一战期间当地征募的士兵以勇敢忠诚闻名。
+",,土地归属、居民语言和军官征募来源分开，保留第二次维也纳仲裁与图尔达战役的时间差。,dlc9/data/campaigns/balaton.usc/main.yml#szekely_tenacity / t1/milestones/triggers.csv#9102 / 标题 #250
+9105,id_super_tooltip_milestone_balaton_saving_private_student_details,tooltips,milestones,,9125,保留,逐条复核,,"While attempts to relieve the garrison of Budapest were underway, situation inside the city␠
+quickly deteriorated. Intelligence on Soviet movements was spotty at best, and once telephone␠
+lines were cut, communication started to break down. In a desperate bid to stabilize the␠
+situation, the Hungarian authorities drafted university students into the army. Their␠
+casualties were catastrophically high.
+","外部部队尝试解救布达佩斯守军时，
+城内局势迅速恶化。关于苏军行动的情报零散不全，
+电话线切断后通信也开始中断。
+匈牙利当局为稳定局势孤注一掷，
+将大学生征召入伍。他们的伤亡极为惨重。
+",,外部解围部队和城内守军有所区分，大学生被征召与后续伤亡都指城内，未将其写成主动志愿参军。,dlc9/data/campaigns/balaton.usc/main.yml#saving_private_student / t1/milestones/triggers.csv#9104 / 标题 #251
+9107,id_super_tooltip_milestone_balaton_back_to_blitzkrieg_details,tooltips,milestones,,9127,保留,逐条复核,,"Since 1943, Axis offensive operations repeatedly ran into trouble when met with determined␠
+resistance. Lack of proper air support, experienced infantry, and low fuel and ammo reserves␠
+all severely hindered German combat capabilities. A swift long-distance advance like␠
+in 1940–42 operations, was not be something to be expected from the Axis by late 1944.
+","自 1943 年起，轴心国进攻遇到坚决抵抗时屡屡受挫。
+空中支援不足、缺乏经验丰富的步兵，以及燃料和弹药储备不足，
+严重削弱了德军战斗力。到 1944 年底，
+不能再指望轴心国像 1940 至 1942 年那样快速远距离推进。
+",,后期进攻条件与早期远距离突进做比较，空中支援、步兵、燃料和弹药四项均保留。,dlc9/data/campaigns/balaton.usc/main.yml#back_to_blitzkrieg / t1/milestones/triggers.csv#9106 / 标题 #252
+9109,id_super_tooltip_milestone_balaton_ides_of_march_details,tooltips,milestones,,9129,保留,逐条复核,,"Determined to keep the last minor Axis power in the fight and to retain control of the last␠
+oil fields at its disposal in the face of an imminent Red Army attack on Berlin, the German␠
+High Command approved the last major offensive the Wehrmacht and the SS carried out before␠
+the end of the war. Historically, that plan was doomed to fail and only led to the total␠
+annihilation of the Reich’s last panzer reserves.
+","面对即将到来的红军柏林进攻，德军最高指挥部决心让最
+后一个轴心国小盟友继续作战，并控制手中最后的油田，
+因此批准了德军和党卫军在战争结束前的最
+后一次大规模进攻。历史上，这个计划注定失败，
+只导致帝国最后的装甲预备队被彻底摧毁。
+",,原作写保持对油田的控制，符合 #21 的订正。保留作者对最后一场大规模进攻后果的评价。,dlc9/data/campaigns/balaton.usc/main.yml#ides_of_march / t1/milestones/triggers.csv#9108 / 标题 #253
+9111,id_super_tooltip_milestone_balaton_black_gold_fever_details,tooltips,milestones,,9131,待补证,待补证,,"During the period from 1941 to 1944, Romania served as Germany’s largest source of oil and␠
+its largest ally on the Eastern Front. With intensifying Allied bombing and mounting territorial␠
+losses for the Axis, this supplier became ever more critical to Berlin’s war effort. When␠
+Romania defected to the Allies, Germany desperately tried to reverse the unexpected betrayal␠
+with a counter-coup that ultimately failed.␠
+","1941 至 1944 年间，
+罗马尼亚是德国最大的石油来源，也是其东线最大的盟友。
+随着盟军轰炸加强和轴心国领土不断丧失，这一供应国
+对德国的战争努力愈发重要。罗马尼亚转投盟军后，
+德国拼命发动反政变，试图扭转这场意外的背叛，但最终失败。
+",,“最大的石油来源”需区分进口原油、国内石油和合成燃料，东线盟友大小也须具体统计口径。暂保留原文评述并记录。,dlc9/data/campaigns/balaton.usc/main.yml#black_gold_fever / t1/milestones/triggers.csv#9110 / 标题 #254
+9113,id_super_tooltip_milestone_berlin_no_help_now_or_ever_details,tooltips,milestones,,9133,建议修改,逐条复核,P3,"The concerted strikes by the 1st and 2nd Ukrainian Fronts to sever the German salient separating␠
+them put a definitive end not only to their efforts crossing the Dnieper that began in September␠
+1943, but also to the belief of the German soldier that an encirclement did not equate defeat,␠
+and that supplies and relief were certain to come.
+","乌克兰第1和第2方面军协同打击，切断了分隔两军的德军突出部。
+这不仅最终结束了苏军自 1943 年 9 月开始的渡过第聂伯河的努力，
+也打破了德军士兵相信被包围不等于失败、
+补给和救援必会到来的信念。
+","乌克兰第1、第2方面军协同出击，切断了横亘在两军之间的德军突出部。
+至此，苏军从 1943 年 9 月开始的渡过第聂伯河的作战告一段落。
+德军士兵原以为被包围并不意味着失败，
+补给和援军总会到来。这一仗打破了他们的信念。
+",现稿“结束了……努力”容易误读成苏军停止渡河尝试。改为渡河作战告一段落，保留德军心理变化。,dlc9/data/campaigns/berlin.usc/main.yml#no_help_now_or_ever / t1/milestones/triggers.csv#9112 / 标题 #255
+9115,id_super_tooltip_milestone_berlin_grand_waltz_for_57600_details,tooltips,milestones,,9135,建议修改,逐条复核,P1,"After a spell of failures in Belarus in late 1943 and early 1944, the Red Army came back with a␠
+massive and skilfully prepared blow with Operation Bagration that was so devastating to Army␠
+Group Centre that a massive parade of almost 60,000 prisoners, including 21 generals, had to␠
+take place in Moscow, in order to convince the allies that Germany’s worst land defeat in␠
+history indeed happened.
+","1943 年底至 1944 年初在白俄罗斯接连失利后，
+红军以规模庞大、精心准备的“巴格拉季昂行动”
+反击，给予中央集团军群毁灭性打击。
+为了让盟友相信德国历史上最惨重的陆战失败确实发生，
+莫斯科举行了近 6 万名战俘参加的大型游行，其中包括 21 名将军。
+","1943 年底至 1944 年初，红军在白俄罗斯接连失利。
+经过周密准备，红军发动规模浩大的“巴格拉季昂行动”，
+给了中央集团军群毁灭性打击。为让盟友相信
+德军确实遭到了有史以来最惨重的陆战失败，
+苏军押着近 6 万名战俘走过莫斯科街头，其中包括 19 名将军。
+","俄国历史学会记载莫斯科押解 57,600 名战俘，其中 19 名将军。保留近 6 万的概数并注明系押解，原文 21 改为 19。",dlc9/data/campaigns/berlin.usc/main.yml#grand_waltz_for_57600 / t1/milestones/triggers.csv#9114 / 标题 #256 / 俄罗斯历史学会。1944 年 7 月 17 日押解的总数与将军数 https://historyrussia.org/images/Books/RIO_voina_blok.pdf#page=47
+9117,id_super_tooltip_milestone_berlin_first_a_spark_now_a_fire_details,tooltips,milestones,,9137,待补证,待补证,,"Almost exactly a year after a monumental effort that finally broke through the encirclement of Leningrad␠
+during the Iskra (‘Spark’) Operation in January 1943, the Leningrad and Volkhov Fronts finally pushed the␠
+enemy away from the Soviet Union’s biggest industrial centre. Despite difficult tank-unfriendly terrain␠
+and winter conditions, the Red Army advanced as far as 180 kilometres in mere weeks.
+","1943 年 1 月“火花行动”终于突破列宁格勒包围圈，
+几乎整整一年后，列宁格勒和沃尔霍夫方面军终于将敌军从
+这座苏联最大工业中心附近赶走。尽管地形和冬季条件不利于坦克，
+红军仍在短短数周内推进了 180 公里。
+",,火花行动突破包围与一年后完全解围区分正确。列宁格勒是否为当时苏联最大工业中心取决于统计指标，保留疑点。,dlc9/data/campaigns/berlin.usc/main.yml#first_a_spark_now_a_fire / t1/milestones/triggers.csv#9116 / 标题 #257
+9119,id_super_tooltip_milestone_berlin_as_far_as_the_tanks_go_details,tooltips,milestones,,9139,保留,逐条复核,,"Like Bagration, the Vistula-Oder operation was major success of the Red Army concealing its␠
+preparations, and the powerful beginning of the offensive came as a stunning surprise for␠
+the Germans. Breaking out of the bridgeheads, Soviet mechanised formations advanced as␠
+far as 450 km in 3 weeks, crossing most of today’s Poland, only to be stopped after␠
+crossing the Oder, just 70 km away from Berlin.
+","与“巴格拉季昂行动”一样，
+维斯瓦河－奥得河战役也是红军隐蔽准备的重大成功。
+进攻开始时的强大打击令德军大吃一惊。苏军机械化部队从桥头堡出发，
+三周内推进多达 450 公里，穿过今天波兰的大部分地区，
+渡过奥得河后才被阻止，此时距柏林仅 70 公里。
+",,隐蔽准备、三周推进上限和距柏林的距离各有不同参照，四个地理阶段相互吻合。,dlc9/data/campaigns/berlin.usc/main.yml#as_far_as_the_tanks_go / t1/milestones/triggers.csv#9118 / 标题 #258
+9121,id_super_tooltip_milestone_berlin_pockets_pockets_everywhere_details,tooltips,milestones,,9141,建议修改,逐条复核,P3,"The Battle of Berlin is considered the crowning achievement of Red Army’s operational and␠
+strategic prowess, as it demonstrated its capacity to prepare a large and top-notch attacking␠
+force and effectively use it in battle, splitting, encircling, and crushing the main enemy␠
+force in the field, making sure that the main and difficult target, Berlin, is left relatively␠
+undefended and falls just two weeks after the operation starts.
+","柏林战役被视为红军战役与战略能力的巅峰：
+它展示了红军组织大规模精锐进攻力量
+并有效运用的能力。红军分割、包围
+并粉碎野战中的敌军主力，使主要且难攻的目标柏林
+防御相对薄弱，在行动开始两周后陷落。
+","柏林战役被视为红军战役指挥和战略运用的巅峰之作。
+红军集结了庞大的精锐突击力量，并充分发挥了它的威力。
+他们在野战中分割、包围并歼灭了敌军主力。
+这样一来，原本难以攻克的柏林，守备反而相对薄弱。
+战役开始约两周后，柏林陷落。
+",对战役组织能力的评论可简明表述。“主要且难攻的目标”修饰柏林，先野战后攻城的逻辑应连贯。,dlc9/data/campaigns/berlin.usc/main.yml#pockets_pockets_everywhere / t1/milestones/triggers.csv#9120 / 标题 #259
+9123,id_super_tooltip_milestone_berlin_return_to_liepaja_details,tooltips,milestones,,9143,保留,逐条复核,,"For a brief time in June 1941, the heavily fortified naval base in the city of Liepāja became␠
+one of the thorns the Germans found in their side as soon as they crossed the Soviet border.␠
+While less known than the Brest fortress, its defenders caused comparable amounts of trouble,␠␠
+did not end up a legendary last stand due to eventual orders to abandon the city. It was␠
+liberated only after the general capitulation of German forces, on 9 May 1945.
+","1941 年 6 月，防御坚固的利耶帕亚海军基地一度
+成为刚越过苏联边境的德军眼中钉。虽然
+不如布列斯特要塞有名，守军造成的麻烦却不相上下；
+由于最终奉命弃城，这里没有成为传奇的最后抵抗阵地。
+直到 1945 年 5 月 9 日德军全面投降后，该城才获解放。
+",,对比利耶帕亚与布列斯特要塞。奉命弃城和坚守到最后是不同结局，投降时间保留东线表述。,dlc9/data/campaigns/berlin.usc/main.yml#return_to_liepaja / t1/milestones/triggers.csv#9122 / 标题 #260
+9125,id_super_tooltip_milestone_berlin_war_is_for_the_young_details,tooltips,milestones,,9145,待补证,待补证,,"Starting the war as a colonel and tank division commander in 1941, Ivan Chernyakhovsky, became␠
+a rising star of the Red Army, commanding units in some of its earliest successes, like the␠
+1941 Soltsy Counteroffensive, and later through a sequence of its other victories, becoming␠
+the youngest commander of a front in 1944, at only 37. Chernyakhovsky died injured by a␠
+random artillery shell at Mehlsack, East Prussia, in February 1945.
+","伊万·切尔尼亚霍夫斯基 1941 年以上校和坦克师长身份参战，
+成为红军新星。他指挥部队取得红军最早的一些胜利，
+例如 1941 年索利齐反击，之后又赢得一系列胜利。1944 年，
+他年仅 37 岁便成为最年轻的方面军司令。1945 年 2 月，
+他在东普鲁士梅尔萨克被一枚偶然落下的炮弹击伤身亡。
+",,人名、方面军和东普鲁士均可定位。出生年份有不同说法，37 岁是否匹配任命日需按同一档案口径核算。,dlc9/data/campaigns/berlin.usc/main.yml#war_is_for_the_young / t1/milestones/triggers.csv#9124 / 标题 #261
+9127,id_super_tooltip_milestone_berlin_fueled_by_the_enemy_details,tooltips,milestones,,9147,保留,逐条复核,,"The Uman–Botoșani offensive marks a critical rise in the quality of Soviet tank armies, as␠
+they become highly flexible formations capable of rapidly advancing deep into enemy␠
+territory, promptly crossing obstacles, outflanking the opposing force, and improvising to␠
+achieve further success. Reaching the territory of Rumania went far beyond the initial offensive␠
+plans, enabled by a massive capture and quick reuse of fuel from the Germans.
+","乌曼－博托沙尼攻势标志着苏军坦克集团军的质量显著提高。
+它们已成为高度灵活的编队，能够迅速深入敌境、
+及时跨越障碍、迂回包抄并随机应变。
+苏军大量缴获并迅速使用德军燃料，
+得以抵达罗马尼亚，远远超出最初计划。
+",,横越障碍、绕击、临机处置和使用缴获燃料体现战役机动，未加成玩家可以直接缴油的机制。,dlc9/data/campaigns/berlin.usc/main.yml#fueled_by_the_enemy / t1/milestones/triggers.csv#9126 / 标题 #262
+9131,id_super_tooltip_milestone_berlin_the_9th_blow_details,tooltips,milestones,,9151,建议修改,逐条复核,P1,"“Stalin’s ten blows” is a term that describes the 10 decisive Soviet offensives in 1944 that led to
+the collapse of the Third Reich. The “9th blow” was the combined result of the strategic operation in
+the Carpathians, the campaigns in Slovakia and Romania, and ultimately, the liberation of Belgrade
+and Budapest.
+","“斯大林十次突击”指苏联 1944 年发动的十次决定性进攻，
+推动了第三帝国的崩溃。“第九次突击”
+是喀尔巴阡战略行动、斯洛伐克和罗马尼亚战役
+以及最终解放贝尔格莱德和布达佩斯的综合成果。
+","“斯大林十次突击”指苏军在 1944 年发动的十次决定性进攻，
+它们加速了第三帝国的崩溃。第九次突击涉及喀尔巴阡山区、
+斯洛伐克和罗马尼亚等地的战事。苏军及其盟军解放了贝尔格莱德，
+并向布达佩斯进军。直到 1945 年 2 月，布达佩斯才被攻克。
+",1944 年第九次突击与 1945 年 2 月布达佩斯陷落不能当作同年战果，明确战役延续。,dlc9/data/campaigns/berlin.usc/main.yml#the_9th_blow / t1/milestones/triggers.csv#9130 / 标题 #264 / 美国大屠杀纪念馆。布达佩斯解放日 https://encyclopedia.ushmm.org/content/en/article/budapest
+9133,id_super_tooltip_milestone_berlin_the_forgotten_south_details,tooltips,milestones,,9153,保留,逐条复核,,"Despite its major contribution to the liberation of Yugoslavia and the defeat of Germany in the␠
+Balkans and Hungary, Bulgaria’s contribution to the war effort is often overlooked. In fact, its␠
+operations freed Macedonia, Kosovo, and large parts of Serbia, tied down and partially trapped␠
+the German forces retreating from Greece, and prevented them from contributing to the battles
+at Belgrade and elsewhere on the front.
+","保加利亚对解放南斯拉夫和击败巴尔干
+及匈牙利的德军作出重大贡献，却常被忽视。
+其行动解放了马其顿、科索沃和塞尔维亚大部，
+牵制并部分围困了从希腊撤退的德军，
+阻止他们参加贝尔格莱德及其他前线的战斗。
+",,说明保加利亚在德军从希腊撤退时发挥的作用，未把贡献扩大成独力完成整个南斯拉夫的解放。,dlc9/data/campaigns/berlin.usc/main.yml#the_forgotten_south / t1/milestones/triggers.csv#9132 / 标题 #265
+9135,id_super_tooltip_milestone_berlin_final_orders_overturned_details,tooltips,milestones,,9155,建议修改,逐条复核,P1,"Fortress Breslau would become one of the better-known cities (alongside Poznan) whose entrenched␠
+German garrisons did not surrender until almost the end of the war, fulfilling Hitler’s orders to␠
+hold to the very end. It is, however, hard to say if an early fall of Breslau would have had any␠
+impact on the duration of the war itself.
+","布雷斯劳要塞与波兹南一样，是较为著名的坚守城市：
+据守的德军直到战争接近结束才投降，
+执行了希特勒坚守到底的命令。不过，
+很难说布雷斯劳若提早陷落，是否会影响战争持续时间。
+","布雷斯劳和波兹南都是以德军死守闻名的城市。
+波兹南的战斗在 2 月就已结束。布雷斯劳守军却奉希特勒之命
+一直坚守到 5 月，战争临近尾声时才投降。
+不过，即使布雷斯劳提前陷落，战争能否缩短也很难说。
+",波兹南战斗结束于 2 月，布雷斯劳至 5 月才投降。原句并列后将两城时间混在一起。保留提早攻陷对战争时长的疑问。,dlc9/data/campaigns/berlin.usc/main.yml#final_orders_overturned / t1/milestones/triggers.csv#9134 / 标题 #266 / 波兰国家记忆研究院。2 月 23 日波兹南战斗结束 https://poznan.ipn.gov.pl/pl7/aktualnosci/178381%2CWyklad-online-Wyzwolenie-Poznania-Obchody-23-lutego-w-PRL.html / 弗罗茨瓦夫市史。5 月 6 日守军签署投降书 https://www.wroclaw.pl/dla-mieszkanca/wroclawskie-bunkry-zobacz-pozostalosci-po-festung-breslau
+9137,id_super_tooltip_milestone_berlin_blossoms_of_may_details,tooltips,milestones,,9157,保留,逐条复核,,"On the 9th of May, one day after the official German surrender, Prague, the capital of Czechoslovakia,
+was finally freed by Soviet and Czechoslovak forces. The locals welcomed the liberators with flowers,␠
+including lilac blossoms, which later became associated with the end of WW2 in Czechoslovakia and its
+liberation by the Red Army.
+","5 月 9 日，即德国正式投降次日，
+捷克斯洛伐克首都布拉格终于被苏联和捷克斯洛伐克军队解放。
+当地居民献上鲜花欢迎解放者，其中包括丁香花。
+丁香花后来与捷克斯洛伐克的二战结束及红军解放联系在一起。
+",,5 月 9 日与德国在欧洲投降的次日属同一叙事口径。丁香花是当地纪念意象，未误作任务物品。,dlc9/data/campaigns/berlin.usc/main.yml#blossoms_of_may / t1/milestones/triggers.csv#9136 / 标题 #267
+9139,id_super_tooltip_milestone_kursk_not_decisive_but_big_details,tooltips,milestones,,9159,建议修改,逐条复核,P2,"The southern face of the Battle of Kursk was the site of an immense struggle of hundreds␠
+of thousands of people manning thousands of tanks, artillery pieces, and planes. It saw the␠
+Germans stumbling over prepared defences with poorly coordinated forces, and␠
+the Red Army desperately trying to handle the consequences of its defensive stance.␠
+Prokhorovka would prove to be the high water mark of Zitadelle after which new Soviet␠
+offensives and developments in Italy would see the Germans abandon their ultimately␠
+fruitless efforts.
+","库尔斯克战役南翼，
+数十万人操纵数千辆坦克、火炮和飞机激烈交战。
+德军协调不佳，在预设防御面前受阻；
+红军则竭力应付采取防御姿态带来的后果。
+普罗霍罗夫卡成为“堡垒行动”的顶点；
+随后苏军新攻势和意大利局势的发展迫
+使德军放弃最终徒劳的努力。
+","在库尔斯克战役南翼，
+数十万官兵和数以千计的坦克、火炮、飞机投入激战。
+德军各部配合不佳，受阻于苏军预设的防线。
+红军也在竭力应付转入防御所带来的种种困难。
+“堡垒行动”在普罗霍罗夫卡达到顶点。
+随后，苏军发动新的攻势，意大利局势也发生了变化，
+德军只得放弃这场终归徒劳的进攻。
+",车辆量词不能同时支配火炮和飞机。保留双方受阻及多方向影响的原文分析。,dlc8/data/campaigns/kursk.usc/main.yml#not_decisive_but_big / t1/milestones/triggers.csv#9138 / 标题 #278
+9143,id_super_tooltip_milestone_kursk_make_stavka_proud_details,tooltips,milestones,,9163,待补证,待补证,,"The offensives leading to Operation Suvorov are the only instance of Joseph Stalin personally␠
+visiting the frontline in the entire war, underscoring the strategic significance of this␠
+section of the front, and the extreme difficulty the Red Army faced defeating the enemy␠
+there for the past two years.
+","通向“苏沃洛夫行动”的进攻期间，
+约瑟夫·斯大林亲自视察前线，
+这是他整个战争中唯一一次前线视察，凸显了该地段的战略意义，
+也说明过去两年红军击败该处敌军所面临的巨大困难。
+",,“唯一一次”需区分前线部队、出发地、方面军司令部及最高统帅部活动。不以一种视察口径否定另一种。,dlc8/data/campaigns/kursk.usc/main.yml#make_stavka_proud / t1/milestones/triggers.csv#9142 / 标题 #280
+9145,id_super_tooltip_milestone_kursk_third_time_charm_details,tooltips,milestones,,9165,建议修改,逐条复核,P1,"Lost in October 1941, Kharkov was the goal of multiple attempts for liberation by the Red␠
+Army, leading to a disaster in May 1942 under Timoshenko, a bold, but unsuccessful advance␠
+by Vatutin in February 1943, and finally, a hard-earned success by Konev’s Steppe Front in␠
+August that same year.
+","哈尔科夫 1941 年 10 月失守后，红军多次试图解放该城：
+铁木辛哥 1942 年 5 月的行动以惨败告终，
+瓦图京 1943 年 2 月大胆推进但未成功，
+直到同年 8 月科涅夫的草原方面军才艰难取得胜利。
+","哈尔科夫在 1941 年 10 月失守后，红军多次试图收复这座城市。
+铁木辛哥在 1942 年 5 月遭到惨败。1943 年 2 月，
+戈利科夫指挥的部队一度收复哈尔科夫，但 3 月又告失守。
+直到同年 8 月，科涅夫的草原方面军才苦战夺回这座城市。
+",与 #83 及 1943 年 2 月战报相合。戈利科夫指挥的部队一度攻占哈尔科夫，3 月再失，8 月才最终解放。,dlc8/data/campaigns/kursk.usc/main.yml#third_time_charm / t1/milestones/triggers.csv#9144 / 标题 #281 / 苏军同期战报。戈利科夫指挥攻占哈尔科夫 https://nbdrx.ru/pdf/gazety_voyny/tash_kolhoz/g06194302.pdf#page=5 / 哈尔科夫地方纪念史。3 月再度失守与 8 月解放 https://memorial.kharkov.ua/kharkov_history
+9147,id_super_tooltip_milestone_kursk_looky_looky_priluki_details,tooltips,milestones,,9167,保留,逐条复核,,"General Chernyakhovsky, Red Army’s rising star and commander of the 60th Army, rapidly␠
+exploited his success in the Chernigov-Pripyat Operation, advancing 20 kilometres every day␠
+for weeks. While Nezhin was his primary target, he was daring enough to intrude into Voronezh␠
+Front’s sector, reaching Priluki in the south, and getting a bit of a dressing-down later.
+","红军新星、第60集团军司令切尔尼亚霍夫斯基将军迅速扩大战果，
+在切尔尼戈夫－普里皮亚季行动中连续数周每天推进 20 公里。
+他的主要目标是涅任，却大胆进入沃罗涅日方面军地段，
+向南抵达普里卢基，后来因此受到一番斥责。
+",,切尔尼戈夫至普里皮亚季方向与向南越界推进分清。斥责针对超出战区的行动，未改成对速度的批评。,dlc8/data/campaigns/kursk.usc/main.yml#looky_looky_priluki / t1/milestones/triggers.csv#9146 / 标题 #282
+9149,id_super_tooltip_milestone_kursk_when_guests_wont_leave_details,tooltips,milestones,,9169,保留,逐条复核,,"For half a year in 1943, the Taman peninsula became trouble for both sides, tying up significant␠
+forces and becoming a stage for bitter positional battles. In September, the Red Army finally␠
+achieved decisive success in the area, but failed to completely entrap this German exclave.
+","1943 年有半年时间，塔曼半岛对双方都是难题：
+它牵制大量兵力，成为艰苦阵地战的舞台。9 月红军终于
+在该地区取得决定性胜利，却未能完全包围这块德军飞地。
+",,9 月取得决定性战果与完全包围两件事已经分开。这里只审核叙事，不改塔曼关卡截止回合或目标判定。,dlc8/data/campaigns/kursk.usc/main.yml#when_guests_wont_leave / t1/milestones/triggers.csv#9148 / 标题 #283
+9155,id_super_tooltip_milestone_zitadelle_kleineres_stalingrad_details,tooltips,milestones,,9175,保留,逐条复核,,"As the 9th Army attempted to grind through the main Soviet defensive line,
+they eventually managed to fight their way into the small town of Ponyri. The
+fighting between the opposing infantry forces was reportedly so vicious that the
+soldiers nicknamed the battle “Little Stalingrad”
+","第9集团军试图攻破苏军主防线，
+最终苦战进入波内里小镇。
+据称双方步兵战斗异常惨烈，
+士兵将这场战斗称为“小斯大林格勒”。
+",,波内里巷战的比喻保留“据称”，未误写为另一个斯大林格勒关卡。,dlc8/data/campaigns/zitadelle.usc/main.yml#kleineres_stalingrad / t1/milestones/triggers.csv#9154 / 标题 #268
+9157,id_super_tooltip_milestone_zitadelle_unceremonious_and_desperate_details,tooltips,milestones,,9177,保留,逐条复核,,"Operation Roland was the last German effort to squeeze some success out of
+Operation Zitadelle once it became clear no additional forces would be allocated to the
+effort. Historically, the operation involving II. SS and III. Panzerkorps failed to
+reinvigorate the German advance on Prokhorovka.
+","得知不会再有增援后，德军发动“罗兰行动”，
+最后一次试图从“堡垒行动”中取得一些成果。
+历史上，参加行动的党卫军第2装甲军
+和第3装甲军未能重新推动德军向普罗霍罗夫卡进军。
+",,党卫军第2装甲军与第3装甲军的部队性质没有合并，最后一次尝试与未取得进展都有交代。,dlc8/data/campaigns/zitadelle.usc/main.yml#unceremonious_and_desperate / t1/milestones/triggers.csv#9156 / 标题 #269
+9159,id_super_tooltip_milestone_zitadelle_new_cat_debut_details,tooltips,milestones,,9179,待补证,待补证,,"Panther tanks made their first major Eastern Front appearance in the ranks of
+the Grossdeutschland division during Operation Zitadelle. Plagued by breakdowns
+and faulty parts, the grand opening of this big cat’s show was a bit of a flop.
+","“堡垒行动”期间，豹式坦克在“大德意志”
+师编制中首次大规模出现在东线。机械故障
+和有缺陷的零件不断带来麻烦，这只大猫的首次亮相并不成功。
+",,“大德意志”师与新配属的豹式部队之间涉及作战配属和固定编制的区别，待补战斗序列后改动。,dlc8/data/campaigns/zitadelle.usc/main.yml#new_cat_debut / t1/milestones/triggers.csv#9158 / 标题 #270
+9161,id_super_tooltip_milestone_zitadelle_nostalgia_trip_details,tooltips,milestones,,9181,保留,逐条复核,,"Tikhvin was captured and held by the Wehrmacht for a single month in 1941,
+until a counteroffensive by the Red Army evicted the Germans, marking it as one of
+the first important Soviet victories in the winter of 1941.
+","1941 年德军占领季赫温，
+仅坚守一个月便被红军反攻逐出。
+这是苏军 1941 年冬最早的重要胜利之一。
+",,整月时长与 #8987 的季赫温反攻对得上，未把冬季最早的胜利之一改成唯一的第一次。,dlc8/data/campaigns/zitadelle.usc/main.yml#nostalgia_trip / t1/milestones/triggers.csv#9160 / 标题 #271
+9163,id_super_tooltip_milestone_zitadelle_model_of_success_details,tooltips,milestones,,9183,保留,逐条复核,,"Field Marshal Model was certainly one of the most important commanders at the
+disposal of the Wehrmacht, able to prove himself many times as a defensive expert. His
+cautious approach relying on infantry to clear the way for armored units (similar to
+the Soviet deep battle doctrine perfected later) may have perhaps been more
+effective in a different area, such as Leningrad, but not at the Kursk salient.
+","莫德尔元帅无疑是德军最重要的指挥官之一，
+多次证明自己是防御专家。他谨慎地依靠步兵
+为装甲部队开路，类似后来完善的苏联纵深作战学说；
+这种方法在列宁格勒等其他地区或许更有效，
+在库尔斯克突出部却并非如此。
+",,对莫德尔步兵开路方式的评价保留反事实“或许”，没有改为对库尔斯克作战的明确肯定。,dlc8/data/campaigns/zitadelle.usc/main.yml#model_of_success / t1/milestones/triggers.csv#9162 / 标题 #272
+9165,id_super_tooltip_milestone_zitadelle_through_hells_gate_details,tooltips,milestones,,9185,保留,逐条复核,,"As relief attempts failed, it was evident that the forces inside the Korsun
+pocket would have to break out on their own. Their effort punctured the Soviet lines
+near Shenderovka and advanced towards Lisyanka. This corridor would be infamously
+known as the Hell’s Gate, as the Soviet artillery and cavalry units harassed the
+escaping Germans.
+","解围尝试失败后，
+科尔松包围圈内的部队显然只能自行突围。
+他们在申德罗夫卡附近突破苏军防线，
+向利相卡推进。由于苏军炮兵和骑兵袭扰撤逃德军，
+这条通道后来恶名昭著，被称为“地狱之门”。
+",,解围失败后自行突围，申德罗夫卡与利相卡方向未调换。“地狱之门”是撤退通道的称呼。,dlc8/data/campaigns/zitadelle.usc/main.yml#through_hells_gate / t1/milestones/triggers.csv#9164 / 标题 #273
+9169,id_super_tooltip_milestone_zitadelle_gutten_abend_messina_details,tooltips,milestones,,9189,保留,逐条复核,,"In September 1943, British troops crossed the straits of Messina and landed
+in Calabria. Mere months later, one can see the Sicilian coast and Reggio
+Calabria from mountain peaks, with no Allied soldiers in sight.␠
+","1943 年 9 月，英军跨越墨西拿海峡，
+在卡拉布里亚登陆。仅仅几个月后，从山顶便能看
+到西西里海岸和雷焦卡拉布里亚，却看不到盟军士兵。
+",,开头为 1943 年渡海的事实，随后切换到架空的玩家局势，未因与历史走向不符而改写。,dlc8/data/campaigns/zitadelle.usc/main.yml#gutten_abend_messina / t1/milestones/triggers.csv#9168 / 标题 #275
+9171,id_super_tooltip_milestone_zitadelle_royal_flush_details,tooltips,milestones,,9191,保留,逐条复核,,"The Italian co-belligerent government, supported by Italy’s king Vittorio
+Emanuele III, had its capital at Brindisi in Southern Italy. If the Germans ever
+managed to capture him, he would have surely been an exceptional prize for them.
+","意大利共同交战政府得到国王维托里奥·埃马努埃莱三世支持，
+首都设在意大利南部布林迪西。
+若德军能抓住国王，他无疑将是极有价值的俘虏。
+",,布林迪西是王国政府所在地，捉住国王属于架空推演。与意大利社会共和国在政治身份上分开。,dlc8/data/campaigns/zitadelle.usc/main.yml#royal_flush / t1/milestones/triggers.csv#9170 / 标题 #276
+9173,id_super_tooltip_milestone_zitadelle_giving_allies_das_boot_details,tooltips,milestones,,9193,待补证,待补证,,"When the Allies invaded Sicily, there was a real possibility of Zitadelle
+ending early, with the German tank forces sent to Italy as an emergency reserve.
+Historically, this did not happen, but the question still stands as to whether the Allies
+could have succeeded, had the Germans brought more forces to fight them off.
+","盟军入侵西西里时，“堡垒行动”确有提前结束的可能，
+德军坦克部队可能作为紧急预备队调往意大利。
+历史上这并未发生，但如果德军投入更多兵力抵抗，
+盟军是否还能成功仍是一个问题。
+",,原文对德军从东线调往意大利的假设与实际调动部分党卫军部队可能相交，需区别成建制装甲增援、人员调动和装备留置。,dlc8/data/campaigns/zitadelle.usc/main.yml#giving_allies_das_boot / t1/milestones/triggers.csv#9172 / 标题 #277
+9175,id_super_tooltip_milestone_ardennes_we_gamble_everything_details,tooltips,milestones,,9195,保留,逐条复核,,"""Soldiers of the West Front! Your great hour has arrived. Large attacking armies␠
+have started against the Anglo-Americans. I do not have to tell you anything more␠
+than that. You feel it yourselves: WE GAMBLE EVERYTHING! You carry with you the␠
+holy obligation to give everything to achieve things beyond human possibilities␠
+for our Fatherland and our Führer!"" - Gerd von Rundstedt, order of the day,␠
+December 16th, 1944.␠␠␠␠␠␠␠␠␠␠␠␠␠␠␠␠␠
+","“西线的士兵们！你们伟大的时刻到了。
+大规模进攻部队已开始向英美军队进攻。
+我不必再多说，你们自己也感受得到：我们赌上一切！
+你们肩负着神圣的义务，为我们的祖国和元首竭尽全力，
+完成超越人类能力的壮举！”——格尔德·冯·伦德施泰特，
+1944 年 12 月 16 日当日命令。
+",,引文为西线攻势前动员令，语气强烈，保留人物立场与署名，不把赌上一切写成机制提示。,dlc10/data/campaigns/ardennes.usc/main.yml#we_gamble_everything / t1/milestones/triggers.csv#9174 / 标题 #243
+9177,id_super_tooltip_milestone_ardennes_kampfgruppe_peiper_details,tooltips,milestones,,9197,建议修改,逐条复核,P1,"Intended as the spearhead of 6th Panzer Army, ""Kampfgruppe Peiper"" consisted of around␠
+4.000 men, 120 tanks and 800 vehicles. Col. Jochen Peiper, a veteran of the east, advanced with␠
+purpose and brutality, leaving a trail of warcrimes in his wake (the infamous Malmedy␠
+Massacre being only one of many). However, the lethargic advance of the rest of␠
+6th Panzer would soon see Peiper and his men cut off from supplies and starved of fuel. On␠
+December 24th, what remained of his force blew up their heavy equipment, and made their␠
+escape on foot. Peiper survived the war (and had a death sentence commuted), but was finally␠
+killed by French Communists on Bastille Day in 1976.␠␠␠
+","作为第6装甲集团军的先锋，“派普战斗群”
+约有 4000 人、120 辆坦克和 800 辆车辆。
+东线老兵约亨·派普上校目的明确而残暴地推进，
+沿途犯下大量战争罪行，臭名昭著的马尔梅迪大屠杀
+只是其中之一。但第6装甲集团军其余部队推进迟缓，
+派普部队很快被切断补给，燃料耗尽。12 月 24 日，
+残部炸毁重装备，徒步逃走。派普战后幸存，死刑获改判，
+但最终于 1976 年法国国庆日被法国共产党人杀害。
+","第6装甲集团军的先锋“派普战斗群”
+约有 4000 人、120 辆坦克和 800 辆车。
+在东线打过仗的约亨·派普中校率部猛进，手段残暴，
+沿途犯下多起战争罪行。臭名昭著的马尔梅迪大屠杀只是其中之一。
+第6装甲集团军其余部队进展迟缓，派普很快就被切断补给，耗尽了燃料。
+12 月 24 日，残部炸毁重装备，徒步突围。
+派普活到了战后，后来获准免于死刑。1976 年法国国庆日，
+他死于住所的一场纵火案，纵火者身份一直未能查明。
+",进攻时派普为中校。法国调查未查明纵火者身份，英文直接指控法国共产党人无充足依据。保留战争罪、减刑和遇害背景。,dlc10/data/campaigns/ardennes.usc/main.yml#kampfgruppe_peiper / t1/milestones/triggers.csv#9176 / 标题 #244 / 美国陆军工兵学校史。阿登战役中派普为中校 https://home.army.mil/wood/8416/4822/5176/essayons-the-origins-and-history-of-the-us-army-engineer-school.pdf#page=109 / 法国当地报纸对调查及当事人的回访。纵火者身份未获确认 https://www.estrepublicain.fr/faits-divers-justice/2026/07/12/meurtre-du-colonel-nazi-joachim-peiper-suspectes-il-y-a-50-ans-ils-temoignent
+9179,id_super_tooltip_milestone_ardennes_promises_kept_details,tooltips,milestones,,9199,保留,逐条复核,,"In their surrender demand on the 22nd of December, the Germans threatend the American␠
+defenders of Bastogne with annihilation by use of a whole artillery corps. But it was␠
+an empty threat as the heavy guns had already moved further west to support the continued␠
+advance of 5th Panzer Army.
+","12 月 22 日德军要求巴斯通美军守军投降时，
+威胁使用整整一个炮兵军将其歼灭。
+但这只是空话：重炮早已向西转移，
+支援第5装甲集团军继续推进。
+",,以整个炮兵军威胁守军和重炮已西调形成对照。接应 #8925 的劝降故事，保留第5装甲集团军番号。,dlc10/data/campaigns/ardennes.usc/main.yml#promises_kept / t1/milestones/triggers.csv#9178 / 标题 #245
+9181,id_super_tooltip_milestone_ardennes_we_shall_fight_on_beaches_details,tooltips,milestones,,9201,建议修改,逐条复核,P3,"No one back in 1940 could have imagined that a neutral Portugal would turn out to be the␠
+last battlefield of the war in western Europe. And no one could have seen in their wildest␠
+dreams that the beaches Britain’s prime minister talked about fighting on would be on the␠
+Atlantic shores of the Iberian Peninsula.
+","1940 年谁也无法想象中立的葡萄牙会成
+为西欧的最后战场，
+更无法想象英国首相所说要战斗的海滩会
+在伊比利亚半岛的大西洋海岸。
+","1940 年，谁能想到中立的葡萄牙
+竟会成为西欧的最后战场？
+又有谁能想到，英国首相口中誓死战斗的海滩，
+竟在伊比利亚半岛的大西洋岸边？
+",断开“成为”的行尾妨碍阅读。保留葡萄牙中立背景、英国首相的海滩典故及假设语气。,dlc10/data/campaigns/ardennes.usc/main.yml#we_shall_fight_on_beaches / t1/milestones/triggers.csv#9180 / 标题 #248
+9183,id_super_tooltip_milestone_ardennes_do_everything_right_still_fail_details,tooltips,milestones,,9203,保留,逐条复核,,"With the looming collapse of the Third Reich, the battle for Berlin was bound to result in␠
+the end of the war. The question was how soon and at what cost. You have done␠
+your best to hold off the enemy, but the hammer and sickle still flies over the Reichstag.
+","第三帝国即将崩溃，柏林之战注定会结束战争。
+问题只是需要多久、付出多大代价。你已尽力阻挡敌军，
+但镰刀锤子旗仍飘扬在国会大厦上空。
+",,轴心国末期战况与第二人称的失败结局衔接，保留“你已尽力”及国会大厦旗帜意象。,dlc10/data/campaigns/ardennes.usc/main.yml#do_everything_right_still_fail / t1/milestones/triggers.csv#9182 / 标题 #246
+9185,id_super_tooltip_milestone_ardennes_memento_audere_semper_details,tooltips,milestones,,9205,待补证,待补证,,"“Remember to always be bold!” Was the motto of the Italian La Decima. A special forces formation␠
+instrumental in many Italian successes and covert naval operations of the war. Their boldness and␠
+ruthless pursuit of victory on the battlefield would have spelled a nightmare for the Allies had␠
+these qualities spread among the rest of the RSI… Or maybe they already have...
+","“永远记得大胆行动！”这是意大利第十突击艇支队的座右铭。
+这支特种部队在战争中多次为意大利的胜利和秘密海上行动发挥关键作用。
+若意大利社会共和国的其他部队也具有他们的大胆和对胜利的无情追求，
+盟军便将面临一场噩梦……也许他们已经如此了……
+",,第十突击艇支队的名称在二战前期海上特战与意大利社会共和国时期的部队范围可能不同。保留座右铭及结局，核清时期后再定称呼。,dlc10/data/campaigns/ardennes.usc/main.yml#memento_audere_semper / t1/milestones/triggers.csv#9184 / 标题 #247
+9187,id_super_tooltip_milestone_ardennes_der_steiner_kommt_details,tooltips,milestones,,9207,保留,逐条复核,,"Nein! Nein! Nein!
+","不！不！不！
+",,三次否定与原文重复结构一致，保留独立短句和尾换行。,dlc10/data/campaigns/ardennes.usc/main.yml#der_steiner_kommt / t1/milestones/triggers.csv#9186 / 标题 #249

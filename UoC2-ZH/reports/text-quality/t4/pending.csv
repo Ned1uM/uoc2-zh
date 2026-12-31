@@ -1,0 +1,217 @@
+﻿n,k,module,batch,focus,working_line,decision,method,priority,english,working,text,reason,evidence
+60,id_hq_army_text_kursk_5_2,army_text,army,,60,待补证,待补证,,"The only Soviet front commander to have served as a staff officer in the Russian Imperial Army,␠
+Tolbukhin served in a series of top staff positions prior to his appointment as the commander␠
+of the South Front in March 1943. He comes with a sharp mind and ability to design complex battles,␠
+and is popular for the freedom he gives his subordinates and a genial personality.
+","托尔布欣是唯一曾在俄罗斯帝国陆军担任参谋的苏联方面军指挥官。
+他于1943年3月出任南方面军司令，
+此前担任过一系列高级参谋职务。他头脑敏锐，
+善于筹划复杂战斗，又因给予部下充分自由、性格和蔼而受到欢迎。
+",,英文的帝俄参谋经历及‘唯一’均未证实。能核准的是帝俄连营指挥和 штабс-капитан 军衔。履历未载参谋职务，不据此推断从未担任。,contexts.jsonl #60，C4，#59、3069，kursk 5。
+117,id_hq_army_text_stalingrad_8_2,army_text,army,待补证,117,待补证,待补证,,"Given this unpromising background, it is little surprise that the Second Army
+will be enveloped and crushed during the “Little Saturn” offensive. After
+Jány’s request to withdraw to more defensible lines is denied, the entire army
+will evaporate in less than two weeks, with nearly 90% losses.
+","鉴于当前局势不容乐观，第2集团军会在“小土星”
+行动期间被包围和击败也是必然的。
+亚尼曾要求撤离到更容易防守的战线，但遭到上级否决，
+因此整支军队会在两周内灰飞烟灭，损失将近90%的兵力。
+",,第2集团军司令为亚尼·古斯塔夫，匈军遭重创的是1943年1月奥斯特罗戈日斯克—罗索什攻势，并非1942年12月小土星行动。全军撤退意愿与第7军两师后撤请求不可混同。‘不足两周全军近90%’缺同口径证据，不能换用年度、给养或装备数字。little surprise 也弱于‘必然’。,contexts.jsonl #117，A6、A11、A12，#43、115、116、3379、7818、7822、7905、9013，T3 #7260、7293。
+213,id_plan_the_narrow_front_c_west_p_base,campaign,story,,213,待补证,待补证,,The Narrow Front,狭窄战线,,现译狭窄战线可对应英文缩窄攻势主轴，当前未找到本版确切计划入口，保留疑点。,base/localization/eng/campaign.yml:55
+214,id_plan_balkans_c_west_p_base,campaign,story,,214,待补证,待补证,,The Balkans,巴尔干半岛,,现译巴尔干半岛对应地区名，本版战役配置和 E1 未找到实际独立计划显示，待证。,base/localization/eng/campaign.yml:56
+215,id_plan_vienna_c_west_p_base,campaign,story,,215,待补证,待补证,,Beyond the Alps,越过阿尔卑斯山,,越过阿尔卑斯山保留计划意图，老键名含 Vienna 不足以证明可走维也纳分支，未得配置或控件确认。,base/localization/eng/campaign.yml:57
+350,id_milestone_out_on_a_limb,campaign,story,,350,待补证,待补证,,"Out on a Limb, in Winter",隆冬孤军深入,,指隆冬孤军深入，译出 Out on a Limb 的风险意象。已查 E1 和原版标准战役配置，未找到同名触发，保留待查。,base/localization/eng/campaign.yml:221
+460,id_campaign_name_c_desert_p_base,campaign_desert,story,,460,待补证,待补证,,Desert Rats,沙漠之鼠,,与 DLC #459 同词的基础包键现译一致；当前安装资源缺少该基础包键的可确认入口，保留待查。,base/localization/eng/campaign_desert.yml:2；#459
+588,id_the_soviets_are_defeated,cinematic,story,,588,待补证,待补证,,The Soviets are defeated,苏军战败,,字幕描述苏军战败，可能接在哈尔科夫反击之后。标准过场配置和 E1 无直绑定，现译符合单句，保留待查真实入口。,base/localization/eng/cinematic.yml:9；#585/#586
+590,id_november_19th_1942,cinematic,story,,590,待补证,待补证,,"November 19th, 1942",1942年11月19日,,1942年11月19日与天王星行动开局日期一致，但 E1 和配置无此日期键的直绑定，待核是否同用途旧资源。,base/localization/eng/cinematic.yml:11；#591/#662
+591,id_soviets_launch_operation_uranus,cinematic,story,,591,待补证,待补证,,Soviets launch Operation Uranus,苏军发动“天王星”行动,,天王星行动是苏军发动，现译术语和 #663 一致，实际过场的同一语义另有可见键，本键源显示待补证。,base/localization/eng/cinematic.yml:12；#590/#592/#663
+592,id_german_6th_army_is_surrounded,cinematic,story,,592,待补证,待补证,,German 6th Army is surrounded,德军第6集团军被围,,当前译文点明第6集团军被围，与 1942冬季战局语义相符，未发现该键直接字幕读取入口。,base/localization/eng/cinematic.yml:13；#591/#582
+613,id_0500_september_1st_1939,cinematic,story,,613,待补证,待补证,,"05:00, September 1st, 1939",1939年9月1日凌晨5点,,“凌晨5点”忠实转写 05:00；同帧把边境越境和战争爆发并叙，最早炮击、空袭或越境的时间口径不同，当前保留并避免替换成未经指定的一种事件时间。,base/localization/eng/cinematic.yml:35；dlc1/data/campaigns/blitzkrieg.usc/cinematics/c_39_09/cinematic_04.yml#text_germany_invades_poland；#614
+626,id_51_divisions_1920_tanks_910_aircraft,cinematic,story,,626,待补证,待补证,,"51 divisions, 1.920 tanks, 910 aircraft",51个师，1920辆坦克，910架飞机,,词典中 1.920 为千位点，现译数字正确。原版 Cinematic._load_text 把实配英文全文交给统一查词函数，回放确定原样返回；若传真正的 id_51_divisions_1920_tanks_910_aircraft 则返回现译。此处无词典改译建议，#626 其它读取入口待证。,"base/localization/eng/cinematic.yml:49；dlc2/data/campaigns/barbarossa.usc/cinematics/c_41_06/cinematic_03.yml；#625；text_elements.text_hgm.text_sub；对照 #624/#628 与 E1 过场第二行绑定；lib/uoc2/main_screen/cinematic.pyc:349–352,430–431；lib/tools/localization.pyc:208–210；evidence.jsonl#626 native"
+7398,id_designer_notes_s_tunis_c_west_p_base,scenarios,dispatch,,7410,待补证,待补证,,none,无,,《急取突尼斯》locale 对应 none 占位。译文“无”可表达没有设计者附注，但无 E1 确认可见出口，待核界面是否会显示或跳过此标记。,base/localization/eng/scenarios.yml:1 / base/data/campaigns/west.usc/scenarios/tunis/locale.yml:2 / reviews/R_SCENARIO_BRIEF01.jsonl:1 / 工作词典:7410
+7672,id_dispatch_s_race_to_the_meuse_v_werbomont_c_ardennes_p_base,scenarios_ardennes,dispatch,,7684,待补证,待补证,,"We have succeeded in puncturing the American lines and are now in their operational rear! You␠
+are ordered to hold Bastogne under siege while driving hard and fast for the Meuse. 6th Panzer␠
+Army has stalled and is sending what help it can our way. You may even be able to save KG Peiper
+that has floundered near Werbomont. But speed is of the essence: Allied reinforcements are pouring␠
+in, and you can expect some small scale counterattacks from the south and southwest. However, the␠
+enemy has yet to fully regain his cohesion and is therefore still operating on a regimental level.␠
+PLEASE NOTE: This scenario will last 5 turns and NOT end if all objectives are taken.
+","我们已击穿美军防线，进入敌人作战后方！你奉命继续围困巴斯通，
+同时全速向默兹河推进。第6装甲集团军已陷入停滞，
+正尽力派兵支援。你或许还能救出困在韦尔博蒙附近的派普战斗群。
+不过速度至关重要：盟军增援正大量涌来，
+预计敌人会从南方和西南方发起小规模反击。
+敌军尚未完全恢复组织，目前仍以团为单位作战。请注意：
+本关将持续5回合，即使占领所有目标也不会提前结束。
+",,词典专写韦尔博蒙变体，但实际变体 locale.yml 读取 #7671。变体需要先拿上关 werbomont token，已有场景及派普资源；仍须补证该专用命令能否被任何入口选取。维持单独词条和值。,base/localization/eng/scenarios_ardennes.yml:35 / dlc10/data/campaigns/ardennes.usc/scenarios/race_to_the_meuse/variants/werbomont/locale.yml:3 / dlc10/data/campaigns/ardennes.usc/scenarios/race_to_the_meuse/variants/werbomont/units.yml:1–14 / dlc10/data/campaigns/ardennes.usc/fronts/eur/segments/s_02_eur/data.yml:3–10 / reports/text-quality/t3/scenario_data/contexts.csv:168 · 现用 #7671 / 工作词典:7684
+8999,id_super_tooltip_milestone_stalingrad_two_out_of_four_details,tooltips,milestones,,9019,待补证,待补证,,"In terms of population, the modern day Ukrainian city of Kharkiv was the largest
+Soviet city captured by the Germans. It would suffer terribly during the war -
+even by Eastern Front standards. No less than four major battles were centered on
+the city which endured almost two years of brutal occupation.
+","按人口计算，今天乌克兰的哈尔科夫是德军占领过的最大苏联城市。
+它在战争中遭受了惨重苦难，即使以东线标准衡量
+也是如此。至少四场重大战役以该城为中心，
+它还经历了近两年的残酷占领。
+",,哈尔科夫与基辅的人口排序受基准年和统计范围影响。四场战役和占领总时长与城市人口名次分开，未据今日人口改写。,dlc4/data/campaigns/stalingrad.usc/main.yml#two_out_of_four / t1/milestones/triggers.csv#8998 / 标题 #324
+9007,id_super_tooltip_milestone_stalingrad_priyut_11_details,tooltips,milestones,,9027,待补证,待补证,,"""Priyut 11"" is a mountain hut erected by the Soviets in 1929 on Mount Elbrus.
+Many war stories are connected to the hut, but few can be verified. What is
+known, is that Hitler was livid when he heard that elements of the 1. Gebirgs
+Division had ""detoured"" to plant the swastika on top of Mount Elbrus, which at
+5,642m is the highest peak in Europe. Although it made for great footage for the
+propaganda newsreels, it was an unnecessary waste of time by the elite
+mountaineers that were sorely needed elsewhere.
+","“11号避难所”是苏联于 1929 年
+在厄尔布鲁士山修建的山间小屋。
+许多战争故事与它有关，但很少能得到证实。
+已知的是，希特勒听说第1山地师部分人员“绕道”
+在海拔 5642 米的欧洲最高峰厄尔布鲁士山顶插上纳粹旗帜时大发雷霆。
+虽然这为宣传新闻片提供了精彩画面，
+却浪费了其他地方急需的精锐山地兵的时间。
+",,作者已给山间小屋轶事加了保留，但 1929 年初建、后续建筑和峰顶插旗属于不同事件。需核同一座设施的年代。,dlc4/data/campaigns/stalingrad.usc/main.yml#priyut_11 / t1/milestones/triggers.csv#9006 / 标题 #328
+9027,id_super_tooltip_milestone_stalingrad_beaucoup_baku_buckaroo_BBQ_details,tooltips,milestones,,9047,待补证,待补证,,"Baku was a center of Soviet oil production, and the ultimate goal of Germany's
+1942 offensive. It is not clear that its capture would have been all that
+decisive, though. The Soviet Union could and did expand oil production in
+Siberia. And the Western Allies would certainly have tried to destroy the oil
+facilities using heavy bombers based in the Middle East.
+","巴库是苏联石油生产中心，
+也是德国 1942 年进攻的最终目标。
+不过，占领它是否真能起决定性作用并不明确。
+苏联能够扩大西伯利亚的石油生产，也确实这样做了。
+西方盟军肯定还会尝试用驻扎中东的重型轰炸机摧毁石油设施。
+",,西伯利亚战时增产与伏尔加河－乌拉尔地区油源可能混淆。原文无具体油田、年份或产量，不改成另一个产区。,dlc4/data/campaigns/stalingrad.usc/main.yml#beaucoup_baku_buckaroo_BBQ / t1/milestones/triggers.csv#9026 / 标题 #338
+9033,id_super_tooltip_milestone_desert_hms_terror_details,tooltips,milestones,,9053,待补证,待补证,,"Most naval ships have guns built to suit; the monitor HMS Terror was a pair of guns␠
+with a ship built to suit. Her single turret with dual 15-inch guns sat on a hull␠
+designed to provide the minimal practical stable naval firing platform for it. She␠
+provided outstanding fire support during Operation Compass, including at Bardia and␠
+Tobruk. She was scuttled off Derna during Rommel's first counteroffensive, following␠
+damage from mines and air raids.
+","大多数军舰的火炮是为舰艇设计的；浅水重炮舰“恐怖”号
+则是为一对火炮而建造。其单座炮塔装有两门 15 英寸炮，
+船体仅需提供尽可能小而实用的稳定海上射击平台。
+“罗盘行动”期间，包括巴迪亚和托布鲁克的战斗，
+它提供了出色的火力支援。隆美尔首次反攻期间，
+该舰受水雷和空袭损伤，在德尔纳外海自沉。
+",,恐怖号的受损、拖带、弃舰、沉没与隆美尔反攻时间需分辨。同期报告明确 2 月 24 日在德尔纳外海沉没，暂不据单份报告判定自沉方式。,dlc6/data/campaigns/desert.usc/main.yml#hms_terror / t1/milestones/triggers.csv#9032 / 标题 #321 / 美国财政部长同期日记所收英方战报，2 月 24 日沉没。未据此推断弃船与自沉的具体方式 https://fraser.stlouisfed.org/files/docs/historical/morgenthau/morgenthau-diaries-0502.pdf#page=177
+9051,id_super_tooltip_milestone_desert_nigerian_blitz_details,tooltips,milestones,,9071,待补证,待补证,,"The 23rd Nigerian Brigade advanced from the border of Kenya to Mogadishu, continued␠
+up the ""Strada Imperiale"" to Harar, and finally dashed from Harar to Addis Ababa. All in all
+the brigade covered more than 2000km in just over 50 days. This remains the fastest military␠
+advance over such a distance in history.
+","尼日利亚第23旅从肯尼亚边境推进到摩加迪沙，
+沿“帝国公路”北上哈勒尔，最后从哈勒尔疾进亚的斯亚贝巴。
+全旅在 50 多天里行进了 2000 多公里，
+至今仍是历史上跨越如此距离最快的军事推进。
+",,推进起止、里程、时间和“至今最快”须按同一建制与行军路线核实。后一个历史最高级暂缺可比口径。,dlc6/data/campaigns/desert.usc/main.yml#nigerian_blitz / t1/milestones/triggers.csv#9050 / 标题 #313
+9055,id_super_tooltip_milestone_desert_ix_crusade_details,tooltips,milestones,,9075,待补证,待补证,,"Operation Crusader saw the first large scale employment of the new British ""Crusader"" tanks.␠
+Although an improvement over previous British cruiser tank models, it was not a game changing␠
+weapon. The 10th and final crusade in the Middle East occurred in October 1365 and␠
+was led by Peter I of Cyprus. It is also referred to as ""the sack of Alexandria"".
+","“十字军行动”首次大规模使用英国新型“十字军”坦克。
+它虽比以往的英国巡洋坦克有所改进，却并非能改变战局的武器。
+1365 年 10 月，塞浦路斯的彼得一世领导了中东地区第十次
+也是最后一次十字军东征，也称“洗劫亚历山大港”。
+",,坦克与中世纪远征构成双关。“第十次也是最后一次”涉及十字军东征分期，原文没有界定计数法。,dlc6/data/campaigns/desert.usc/main.yml#ix_crusade / t1/milestones/triggers.csv#9054 / 标题 #305
+9067,id_super_tooltip_milestone_fox_max_und_moritz_details,tooltips,milestones,,9087,待补证,待补证,,"By April 8th 1941, Rommel had captured three British generals along with their␠
+large command vehicles. He found a pair of sun-and-sand glasses in the one of␠
+them, stating: 'Booty permissible, I take it, even for a General'. These glasses␠
+became an inseparable part of Rommel's 'Desert Fox' image. He allocated one of the␠
+vehicles to Lt.Gen. Streich and kept two for his headquarters staff. These would be␠
+given the names 'Max' and 'Moritz' and stayed in use for the next two years.
+","截至 1941 年 4 月 8 日，隆美尔已俘获三名英军
+将领及其大型指挥车。他在其中一辆车里找到一副防沙太阳镜，
+说道：“我想，缴获战利品是允许的，即便对将军也是如此。”
+这副眼镜成了他的“沙漠之狐”形象不可分割的一部分。
+他将一辆车分配给施特赖希中将，另外两辆留给司令部人员使用，
+分别命名为“马克斯”和“莫里茨”，并在此后两年继续使用。
+",,三名将领与三辆指挥车的俘获事件未必一一对应，防沙眼镜和两辆车的绰号另有轶事。待查同时在场的人员和时间。,dlc7/data/campaigns/fox.usc/main.yml#max_und_moritz / t1/milestones/triggers.csv#9066 / 标题 #292
+9073,id_super_tooltip_milestone_fox_piccola_roma_details,tooltips,milestones,,9093,待补证,待补证,,"A year before Mussolini declared war upon the western Allies, just under 100.000␠
+people lived in Asmara. With its Italian architecture and more than 50.000 ethnic␠
+Italian ""settlers"" the city had become known as ""Piccola Roma"" (Little Rome). The␠
+total number of Italians in all of Eritrea was 75.000.
+","墨索里尼向西方盟国宣战的前一年，阿斯马拉有不到 10 万居民。
+意大利风格的建筑和 5 万多名意大利裔“定居者”，
+让这座城市被称为“小罗马”（Piccola Roma）。
+当时整个厄立特里亚共有 7.5 万名意大利人。
+",,阿斯马拉居民数、意大利裔和全厄立特里亚的数字使用不同地域分母。需核同一统计年的城市范围。,dlc7/data/campaigns/fox.usc/main.yml#piccola_roma / t1/milestones/triggers.csv#9072 / 标题 #295
+9087,id_super_tooltip_milestone_fox_supermarina_superior_details,tooltips,milestones,,9107,待补证,待补证,,"In the interwar period, the Royal Navy opted to establish its main Mediterranean base␠
+at Alexandria rather than Malta. Taking Alexandria would have effectively eliminated␠
+the Royal Navy from the Eastern Mediterranean, turning it into an Italian sea.
+","两次世界大战之间，英国皇家海军选择在亚历山大港
+而非马耳他建立地中海主基地。占领亚历山大港将有效地
+把皇家海军逐出东地中海，使那里成为意大利的海域。
+",,舰队集结、战时迁驻和正式主基地地位需要区分。仅凭本关占领亚历山大港的假设无法确认两次大战间的常设基地沿革。,dlc7/data/campaigns/fox.usc/main.yml#supermarina_superior / t1/milestones/triggers.csv#9086 / 标题 #302
+9093,id_super_tooltip_milestone_don_uncle_vanya_which_way_to_the_bridge_details,tooltips,milestones,,9113,待补证,待补证,,"During Operation Uranus a column of advancing Soviet tankers encountered two German␠
+soldiers and a peasant on a cart. After dispatching the German soldiers they asked the␠
+peasant: ""Uncle Vanya, which way to the bridge?"". The peasant pointed them in the right␠
+direction and they eventually reached the Kalach bridge on the Don - thus closing the␠
+ring around Stalingrad.
+","“天王星行动”期间，一列向前推进的苏联坦克兵遇
+到两名德国士兵和一名坐在车上的农民。
+解决德军后，他们问农民：“万尼亚大叔，
+去桥上怎么走？”农民为他们指明方向，
+他们最终抵达顿河上的卡拉奇大桥，完成了对斯大林格勒的合围。
+",,询路、突袭卡拉奇大桥和两支部队会合是不同动作。原文把夺桥与合围完成直接联系，需进一步核实先遣队和时间。,dlc5/data/campaigns/don.usc/main.yml#uncle_vanya_which_way_to_the_bridge / t1/milestones/triggers.csv#9092 / 标题 #286
+9111,id_super_tooltip_milestone_balaton_black_gold_fever_details,tooltips,milestones,,9131,待补证,待补证,,"During the period from 1941 to 1944, Romania served as Germany’s largest source of oil and␠
+its largest ally on the Eastern Front. With intensifying Allied bombing and mounting territorial␠
+losses for the Axis, this supplier became ever more critical to Berlin’s war effort. When␠
+Romania defected to the Allies, Germany desperately tried to reverse the unexpected betrayal␠
+with a counter-coup that ultimately failed.␠
+","1941 至 1944 年间，
+罗马尼亚是德国最大的石油来源，也是其东线最大的盟友。
+随着盟军轰炸加强和轴心国领土不断丧失，这一供应国
+对德国的战争努力愈发重要。罗马尼亚转投盟军后，
+德国拼命发动反政变，试图扭转这场意外的背叛，但最终失败。
+",,“最大的石油来源”需区分进口原油、国内石油和合成燃料，东线盟友大小也须具体统计口径。暂保留原文评述并记录。,dlc9/data/campaigns/balaton.usc/main.yml#black_gold_fever / t1/milestones/triggers.csv#9110 / 标题 #254
+9117,id_super_tooltip_milestone_berlin_first_a_spark_now_a_fire_details,tooltips,milestones,,9137,待补证,待补证,,"Almost exactly a year after a monumental effort that finally broke through the encirclement of Leningrad␠
+during the Iskra (‘Spark’) Operation in January 1943, the Leningrad and Volkhov Fronts finally pushed the␠
+enemy away from the Soviet Union’s biggest industrial centre. Despite difficult tank-unfriendly terrain␠
+and winter conditions, the Red Army advanced as far as 180 kilometres in mere weeks.
+","1943 年 1 月“火花行动”终于突破列宁格勒包围圈，
+几乎整整一年后，列宁格勒和沃尔霍夫方面军终于将敌军从
+这座苏联最大工业中心附近赶走。尽管地形和冬季条件不利于坦克，
+红军仍在短短数周内推进了 180 公里。
+",,火花行动突破包围与一年后完全解围区分正确。列宁格勒是否为当时苏联最大工业中心取决于统计指标，保留疑点。,dlc9/data/campaigns/berlin.usc/main.yml#first_a_spark_now_a_fire / t1/milestones/triggers.csv#9116 / 标题 #257
+9125,id_super_tooltip_milestone_berlin_war_is_for_the_young_details,tooltips,milestones,,9145,待补证,待补证,,"Starting the war as a colonel and tank division commander in 1941, Ivan Chernyakhovsky, became␠
+a rising star of the Red Army, commanding units in some of its earliest successes, like the␠
+1941 Soltsy Counteroffensive, and later through a sequence of its other victories, becoming␠
+the youngest commander of a front in 1944, at only 37. Chernyakhovsky died injured by a␠
+random artillery shell at Mehlsack, East Prussia, in February 1945.
+","伊万·切尔尼亚霍夫斯基 1941 年以上校和坦克师长身份参战，
+成为红军新星。他指挥部队取得红军最早的一些胜利，
+例如 1941 年索利齐反击，之后又赢得一系列胜利。1944 年，
+他年仅 37 岁便成为最年轻的方面军司令。1945 年 2 月，
+他在东普鲁士梅尔萨克被一枚偶然落下的炮弹击伤身亡。
+",,人名、方面军和东普鲁士均可定位。出生年份有不同说法，37 岁是否匹配任命日需按同一档案口径核算。,dlc9/data/campaigns/berlin.usc/main.yml#war_is_for_the_young / t1/milestones/triggers.csv#9124 / 标题 #261
+9143,id_super_tooltip_milestone_kursk_make_stavka_proud_details,tooltips,milestones,,9163,待补证,待补证,,"The offensives leading to Operation Suvorov are the only instance of Joseph Stalin personally␠
+visiting the frontline in the entire war, underscoring the strategic significance of this␠
+section of the front, and the extreme difficulty the Red Army faced defeating the enemy␠
+there for the past two years.
+","通向“苏沃洛夫行动”的进攻期间，
+约瑟夫·斯大林亲自视察前线，
+这是他整个战争中唯一一次前线视察，凸显了该地段的战略意义，
+也说明过去两年红军击败该处敌军所面临的巨大困难。
+",,“唯一一次”需区分前线部队、出发地、方面军司令部及最高统帅部活动。不以一种视察口径否定另一种。,dlc8/data/campaigns/kursk.usc/main.yml#make_stavka_proud / t1/milestones/triggers.csv#9142 / 标题 #280
+9159,id_super_tooltip_milestone_zitadelle_new_cat_debut_details,tooltips,milestones,,9179,待补证,待补证,,"Panther tanks made their first major Eastern Front appearance in the ranks of
+the Grossdeutschland division during Operation Zitadelle. Plagued by breakdowns
+and faulty parts, the grand opening of this big cat’s show was a bit of a flop.
+","“堡垒行动”期间，豹式坦克在“大德意志”
+师编制中首次大规模出现在东线。机械故障
+和有缺陷的零件不断带来麻烦，这只大猫的首次亮相并不成功。
+",,“大德意志”师与新配属的豹式部队之间涉及作战配属和固定编制的区别，待补战斗序列后改动。,dlc8/data/campaigns/zitadelle.usc/main.yml#new_cat_debut / t1/milestones/triggers.csv#9158 / 标题 #270
+9173,id_super_tooltip_milestone_zitadelle_giving_allies_das_boot_details,tooltips,milestones,,9193,待补证,待补证,,"When the Allies invaded Sicily, there was a real possibility of Zitadelle
+ending early, with the German tank forces sent to Italy as an emergency reserve.
+Historically, this did not happen, but the question still stands as to whether the Allies
+could have succeeded, had the Germans brought more forces to fight them off.
+","盟军入侵西西里时，“堡垒行动”确有提前结束的可能，
+德军坦克部队可能作为紧急预备队调往意大利。
+历史上这并未发生，但如果德军投入更多兵力抵抗，
+盟军是否还能成功仍是一个问题。
+",,原文对德军从东线调往意大利的假设与实际调动部分党卫军部队可能相交，需区别成建制装甲增援、人员调动和装备留置。,dlc8/data/campaigns/zitadelle.usc/main.yml#giving_allies_das_boot / t1/milestones/triggers.csv#9172 / 标题 #277
+9185,id_super_tooltip_milestone_ardennes_memento_audere_semper_details,tooltips,milestones,,9205,待补证,待补证,,"“Remember to always be bold!” Was the motto of the Italian La Decima. A special forces formation␠
+instrumental in many Italian successes and covert naval operations of the war. Their boldness and␠
+ruthless pursuit of victory on the battlefield would have spelled a nightmare for the Allies had␠
+these qualities spread among the rest of the RSI… Or maybe they already have...
+","“永远记得大胆行动！”这是意大利第十突击艇支队的座右铭。
+这支特种部队在战争中多次为意大利的胜利和秘密海上行动发挥关键作用。
+若意大利社会共和国的其他部队也具有他们的大胆和对胜利的无情追求，
+盟军便将面临一场噩梦……也许他们已经如此了……
+",,第十突击艇支队的名称在二战前期海上特战与意大利社会共和国时期的部队范围可能不同。保留座右铭及结局，核清时期后再定称呼。,dlc10/data/campaigns/ardennes.usc/main.yml#memento_audere_semper / t1/milestones/triggers.csv#9184 / 标题 #247

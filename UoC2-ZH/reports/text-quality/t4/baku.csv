@@ -1,0 +1,17 @@
+﻿dispatch,variant,level,objective,id,primary,model,base,extra,deadline,planes,active_own_phase
+7917,base,classic,id_objective_name_brief_Baku,1,True,take_hold,4,0,4,1 2,1 2 3 4 5 6 7 8
+7917,base,classic,id_objective_name_brief_Refinery,3,False,take,4,0,4,1 2,1 2 3 4 5 6 7 8
+7917,base,normal,id_objective_name_brief_Baku,1,True,take_hold,4,1,5,1 2,1 2 3 4 5 6 7 8
+7917,base,normal,id_objective_name_brief_Refinery,3,False,take,4,1,5,1 2,1 2 3 4 5 6 7 8
+7917,base,easy,id_objective_name_brief_Baku,1,True,take_hold,4,2,6,1 2,1 2 3 4 5 6 7 8
+7917,base,easy,id_objective_name_brief_Refinery,3,False,take,4,2,6,1 2,1 2 3 4 5 6 7 8
+7917,base,hard,id_objective_name_brief_Baku,1,True,take_hold,4,0,4,1 2,1 2 3 4 5 6 7 8
+7917,base,hard,id_objective_name_brief_Refinery,3,False,take,4,0,4,1 2,1 2 3 4 5 6 7 8
+7917,makhachkala,classic,id_objective_name_brief_Baku,1,True,take_hold,4,0,4,1 2,1
+7917,makhachkala,classic,id_objective_name_brief_Refinery,3,False,take,4,0,4,1 2,1
+7917,makhachkala,normal,id_objective_name_brief_Baku,1,True,take_hold,4,1,5,1 2,1
+7917,makhachkala,normal,id_objective_name_brief_Refinery,3,False,take,4,1,5,1 2,1
+7917,makhachkala,easy,id_objective_name_brief_Baku,1,True,take_hold,4,2,6,1 2,1
+7917,makhachkala,easy,id_objective_name_brief_Refinery,3,False,take,4,2,6,1 2,1
+7917,makhachkala,hard,id_objective_name_brief_Baku,1,True,take_hold,4,0,4,1 2,1
+7917,makhachkala,hard,id_objective_name_brief_Refinery,3,False,take,4,0,4,1 2,1

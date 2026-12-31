@@ -1,0 +1,110 @@
+{
+  "build": 25892462,
+  "by_scale": {
+    "100": {
+      "base": {
+        "仅上界": 1,
+        "仅进位": 14,
+        "净宽回放": 212
+      },
+      "enhanced": {
+        "仅上界": 1,
+        "仅进位": 14,
+        "净宽回放": 212
+      }
+    },
+    "150": {
+      "base": {
+        "仅上界": 1,
+        "仅进位": 14,
+        "净宽回放": 212
+      },
+      "enhanced": {
+        "仅上界": 1,
+        "仅进位": 14,
+        "净宽回放": 212
+      }
+    },
+    "200": {
+      "base": {
+        "仅上界": 1,
+        "仅进位": 14,
+        "净宽回放": 212
+      },
+      "enhanced": {
+        "仅上界": 1,
+        "仅进位": 14,
+        "净宽回放": 212
+      }
+    }
+  },
+  "comparisons": 1362,
+  "enhanced": "增强 v1.1.0",
+  "expanded_arguments": {
+    "draft": 6,
+    "working": 6
+  },
+  "formal": "精校 v1.5.3",
+  "inputs": {
+    "linked.csv": "531166209fe35c0cfd7238ee30e9c31c0bd36689aee3af397e254731fd4f3644",
+    "proposals.csv": "0b32ea3a9859b44a6aeeb0b085a4d1969b9d4135ea9e66a83b5d75c5a2522cb2"
+  },
+  "line_growth": [
+    22,
+    25,
+    29,
+    40,
+    43,
+    53,
+    73,
+    79,
+    82,
+    85,
+    113,
+    115,
+    132,
+    146,
+    158,
+    161,
+    164,
+    173,
+    183,
+    190,
+    7516,
+    7606,
+    7630,
+    8897,
+    8903,
+    9013,
+    9015,
+    9017,
+    9019,
+    9039,
+    9043,
+    9059,
+    9121,
+    9131,
+    9135,
+    9139,
+    9177,
+    9181
+  ],
+  "live_game_tested": false,
+  "new_glyph_gaps": [],
+  "no_confirmed": [],
+  "risks": [],
+  "sample_population": {
+    "direct": 3891,
+    "multiline": 10395,
+    "score": 0,
+    "supplement": 45
+  },
+  "source_counts": {
+    "linked": 37,
+    "proposals": 133
+  },
+  "subtitle_pairs": 36,
+  "suggestions": 170,
+  "untested": [],
+  "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+}

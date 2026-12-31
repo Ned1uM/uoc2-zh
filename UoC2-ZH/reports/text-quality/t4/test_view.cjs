@@ -1,0 +1,61 @@
+// Offline interaction checks for review.html. No browser, network, or external modules.
+'use strict'
+const fs = require('node:fs')
+const path = require('node:path')
+const vm = require('node:vm')
+const assert = require('node:assert/strict')
+
+class Element {
+  constructor() { this.children=[]; this.value=''; this.dataset={}; this.textContent='' }
+  append(...items) { this.children.push(...items) }
+  replaceChildren(...items) { this.children=items }
+  setAttribute(k,v) { this[k]=v }
+  scrollIntoView() {}
+  get words() { return [this.textContent,...this.children.map(c=>c.words)].join(' ') }
+}
+const load = name => fs.readFileSync(path.join(__dirname,name),'utf8')
+const html = load('review.html')
+const totals = JSON.parse(load('summary.json')).totals
+for(const [k,v] of Object.entries(JSON.parse(load('summary.json')).t1_linked)) totals[k]+=v
+const elements = {}
+for (const [,id] of html.matchAll(/ id="([^"]+)"/g)) elements[id]=new Element()
+elements.dataset.textContent = html.match(/<script id="dataset" type="application\/json">(.+?)<\/script>/s)[1]
+const context=vm.createContext({document:{getElementById:id=>elements[id],createElement:()=>new Element()},
+                               location:{hash:''}})
+const run = code=>vm.runInContext(code,context,{timeout:5000})
+run(html.match(/<script>([\s\S]+?)<\/script>/)[1])
+const count = ()=>run('selectRows().length')
+const {tabs,query,cards,quick,top,bottom,clear,area,level}=elements
+assert.equal(count(),totals['建议修改'])
+assert.equal(cards.children.length,20)
+for(const b of tabs.children) {
+  b.onclick()
+  assert.equal(count(),totals[b.value]??1381)
+}
+assert.equal(top.children[0].disabled,true)
+top.children[1].onclick()
+assert.equal(run('page'),1)
+bottom.children[0].onclick()
+assert.equal(run('page'),0)
+function select(mark){quick.children.find(b=>b.textContent===mark).onclick()}
+select('巴库空降')
+assert.equal(count(),2)
+assert.match(cards.words,/目标面板/)
+assert.match(cards.words,/makhachkala/)
+select('罗马入城')
+assert.equal(count(),4)
+assert.equal(run('selectRows().filter(r=>r.text.includes("6 月 4 日")).length'),2)
+select('需留意统计口径')
+assert.equal(count(),4)
+query.value='#117';query.oninput()
+assert.equal(count(),1)
+assert.ok(run('selectRows()[0].decision==="待补证" && !selectRows()[0].text'))
+query.value='__definitely_missing__';query.oninput()
+assert.equal(count(),0)
+clear.onclick()
+area.value='milestones';area.onchange()
+level.value='P1';level.onchange()
+assert.equal(count(),17)
+clear.onclick()
+assert.equal(count(),170)
+console.log('1246 T4 + 135 linked rows. Verified filters, sources, routes and unresolved cases.')

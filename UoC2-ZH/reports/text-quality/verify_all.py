@@ -1,4 +1,4 @@
-"""Read-only T0–T3 checks. All outputs are compared in place. No application or display launch."""
+"""Read-only T0–T4 checks. All outputs are compared in place. No application or display launch."""
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import csv
@@ -36,6 +36,11 @@ JOBS = [
     ("t3/scenario_data/inspect_scenarios.py",), ("t3/places.py",), ("t3/compile_t3.py",),
     ("t3/concordance.py",), ("t3/check_layout.py","e1"), ("t3/check_layout.py","d1"),
     ("t3/panel_probe.py",), ("t3/accept.py",), ("t3/view.py",), ("t3/test_view.cjs",),
+    ("t4/army/review.py",), ("t4/story/context.py","--complete","--game",GAME),
+    ("t4/dispatch/inspect_dispatch.py",), ("t4/dispatch/inspect_dispatch.py","--pilot"),
+    ("t4/dispatch/inspect_dispatch.py","--findings"), ("t4/dispatch/replay_landing.py",),
+    ("t4/routes.py",), ("t4/compile_t4.py",), ("t4/layout/replay.py",), ("t4/accept.py",),
+    ("t4/view.py",), ("t4/test_view.cjs",),
     ("../../tools/project_status.py",),
     ("../../tools/check_queue.py","--complete","--summary")
 ]
@@ -99,6 +104,19 @@ def cross_check():
             and audit3["linked"]==t3["linked_to_t1_t2"] and audit3["d1_watch"]==t3["d1_150_risk_titles"]
             and not t3["proposals_applied"] and not t3["in_game_tested"]):
         raise ValueError("T3 与基线不一致")
+    fourth=json.loads((ROOT/"t4/summary.json").read_text(encoding="utf8"))
+    audit4=json.loads((ROOT/"t4/acceptance.json").read_text(encoding="utf8"))
+    t4=state["t4"]
+    if any(fourth["totals"][k]!=t4[f] for k,f in fields.items() if k!="暂缓"):
+        raise ValueError("T4 分类统计与项目状态不符")
+    if not (fourth["entries"]==t4["scope"]==1246 and fourth["priorities"]==t4["priorities"]
+            and fourth["t1_linked"]==t4["t1_returns"] and audit4["t1_returns"]==t4["linked_milestone_texts_in_t1"]==135
+            and fourth["proposed_including_t1"]==audit4["t4_current"]==170
+            and audit4["proposed_total"]==t4["drafts_through_t4"]==570
+            and audit4["reviewed_english"]==16805 and audit4["dictionary_total"]==16852
+            and t4["layout_comparisons"]==audit4["layout"]
+            and not t4["proposals_applied"] and not t4["in_game_tested"]):
+        raise ValueError("T4 与基线不一致")
     for p in ROOT.rglob("*.md"):
         for url in re.findall(r"\[[^\]\n]*\]\(([^)]+)\)",p.read_text(encoding="utf8")):
             if not url.startswith(("#","https://")) and not (p.parent/url.split("#")[0]).exists():

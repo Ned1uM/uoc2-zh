@@ -1,6 +1,6 @@
 # 文本质量复核方案 · T0–T6
 
-**本轮只复核。** 固定 [main 3aaed7a](https://github.com/Ned1uM/uoc2-zh/commit/3aaed7a4ff7a713725b010119a7f6c635f4c6669) 的[工作词典](../../working/localization/chi/strings.yml)，Build 25892462，简中 chi。正式配套仍为精校 v1.5.3 和增强 v1.1.0。内部任务号不改变版本顺序。已完成 T0 至 T3 的本轮核查，现推进 T4，详见[复核记录](README.md)和[项目状态](../../../PROJECT_STATUS.json)。主窗口连续处理常规批次，遇到影响译法原则、技术路线或授权范围的实质分歧再报告。
+**本轮只复核。** 固定 [main 3aaed7a](https://github.com/Ned1uM/uoc2-zh/commit/3aaed7a4ff7a713725b010119a7f6c635f4c6669) 的[工作词典](../../working/localization/chi/strings.yml)，Build 25892462，简中 chi。正式配套仍为精校 v1.5.3 和增强 v1.1.0。内部任务号不改变版本顺序。已完成 T0 至 T4 的本轮核查，按用户要求在 T4 提交后暂停，详见[复核记录](README.md)和[项目状态](../../../PROJECT_STATUS.json)。T5、T6 尚未启动，等待用户恢复。恢复后再连续处理常规批次，遇到影响译法原则、技术路线或授权范围的实质分歧再报告。
 
 ## 和上次的区别
 
