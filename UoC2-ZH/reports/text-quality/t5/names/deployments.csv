@@ -1,0 +1,110 @@
+﻿n,k,title,start,source,line,unit,hq,uv,nations,t2_labels
+13170,id_unit_name_brief_3_dot__DIA,7132,1944-10-10,base/data/campaigns/france.usc/scenarios/alsace_lorraine/units.yml,79,181,33,"[165, 198]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7132,1944-10-10,base/data/campaigns/france.usc/scenarios/alsace_lorraine/units.yml,225,298,33,"[164, 198]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7132,1944-10-10,base/data/campaigns/france.usc/scenarios/alsace_lorraine/units.yml,379,334,33,"[165, 195]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7143,1945-01-07,base/data/campaigns/france.usc/scenarios/battle_for_bavaria/units.yml,59,181,33,"[173, 190]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7143,1945-01-07,base/data/campaigns/france.usc/scenarios/battle_for_bavaria/units.yml,253,298,33,"[170, 196]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7143,1945-01-07,base/data/campaigns/france.usc/scenarios/battle_for_bavaria/units.yml,353,334,33,"[171, 195]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7143,1945-01-07,base/data/campaigns/france.usc/scenarios/battle_for_bavaria/variants/freiburg/units.yml,23,298,33,"[172, 194]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7143,1945-01-07,base/data/campaigns/france.usc/scenarios/battle_for_bavaria/variants/freiburg/units.yml,59,334,33,"[173, 193]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7150,1944-11-14,base/data/campaigns/france.usc/scenarios/belfort_gap/units.yml,5,181,33,"[165, 193]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7150,1944-11-14,base/data/campaigns/france.usc/scenarios/belfort_gap/units.yml,45,298,33,"[164, 199]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7150,1944-11-14,base/data/campaigns/france.usc/scenarios/belfort_gap/units.yml,95,334,33,"[164, 195]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7169,1945-01-22,base/data/campaigns/france.usc/scenarios/colmar_pocket/units.yml,23,181,33,"[172, 192]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7169,1945-01-22,base/data/campaigns/france.usc/scenarios/colmar_pocket/units.yml,73,298,33,"[170, 197]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7169,1945-01-22,base/data/campaigns/france.usc/scenarios/colmar_pocket/units.yml,101,334,33,"[171, 192]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7267,1945-03-01,base/data/campaigns/france.usc/scenarios/lumberjack_and_undertone/units.yml,105,181,44,"[174, 189]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7267,1945-03-01,base/data/campaigns/france.usc/scenarios/lumberjack_and_undertone/variants/hagenau/units.yml,23,181,44,"[175, 188]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7267,1945-03-01,base/data/campaigns/france.usc/scenarios/lumberjack_and_undertone/variants/roer_hagenau/units.yml,59,181,44,"[175, 188]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7307,1944-08-28,base/data/campaigns/france.usc/scenarios/race_across_france/units.yml,69,181,44,"[154, 212]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7307,1944-08-28,base/data/campaigns/france.usc/scenarios/race_across_france/units.yml,283,334,44,"[148, 213]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7307,1944-08-28,base/data/campaigns/france.usc/scenarios/race_across_france/variants/LYON/units.yml,51,181,44,"[154, 208]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7307,1944-08-28,base/data/campaigns/france.usc/scenarios/race_across_france/variants/LYON/units.yml,147,334,44,"[148, 211]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7311,1945-03-26,base/data/campaigns/france.usc/scenarios/rhine_crossings_south/units.yml,67,181,33,"[176, 188]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7311,1945-03-26,base/data/campaigns/france.usc/scenarios/rhine_crossings_south/units.yml,145,298,33,"[171, 194]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7338,1945-03-07,base/data/campaigns/france.usc/scenarios/southern_germany/units.yml,5,181,33,"[196, 192]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7338,1945-03-07,base/data/campaigns/france.usc/scenarios/southern_germany/units.yml,41,298,33,"[195, 193]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7338,1945-03-07,base/data/campaigns/france.usc/scenarios/southern_germany/units.yml,87,334,33,"[194, 197]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7127,1944-05-11,base/data/campaigns/west.usc/scenarios/4th_monte_cassino/units.yml,275,181,16,"[203, 249]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7127,1944-05-11,base/data/campaigns/west.usc/scenarios/4th_monte_cassino/units.yml,499,334,16,"[202, 250]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7132,1944-10-10,base/data/campaigns/west.usc/scenarios/alsace_lorraine/units.yml,79,181,33,"[165, 198]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7132,1944-10-10,base/data/campaigns/west.usc/scenarios/alsace_lorraine/units.yml,225,298,33,"[164, 198]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7132,1944-10-10,base/data/campaigns/west.usc/scenarios/alsace_lorraine/units.yml,379,334,33,"[165, 195]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7143,1945-01-07,base/data/campaigns/west.usc/scenarios/battle_for_bavaria/units.yml,59,181,33,"[173, 190]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7143,1945-01-07,base/data/campaigns/west.usc/scenarios/battle_for_bavaria/units.yml,253,298,33,"[170, 196]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7143,1945-01-07,base/data/campaigns/west.usc/scenarios/battle_for_bavaria/units.yml,353,334,33,"[171, 195]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7143,1945-01-07,base/data/campaigns/west.usc/scenarios/battle_for_bavaria/variants/freiburg/units.yml,23,298,33,"[172, 194]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7143,1945-01-07,base/data/campaigns/west.usc/scenarios/battle_for_bavaria/variants/freiburg/units.yml,59,334,33,"[173, 193]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7150,1944-11-14,base/data/campaigns/west.usc/scenarios/belfort_gap/units.yml,5,181,33,"[165, 193]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7150,1944-11-14,base/data/campaigns/west.usc/scenarios/belfort_gap/units.yml,45,298,33,"[164, 199]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7150,1944-11-14,base/data/campaigns/west.usc/scenarios/belfort_gap/units.yml,95,334,33,"[164, 195]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7169,1945-01-22,base/data/campaigns/west.usc/scenarios/colmar_pocket/units.yml,23,181,33,"[172, 192]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7169,1945-01-22,base/data/campaigns/west.usc/scenarios/colmar_pocket/units.yml,73,298,33,"[170, 197]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7169,1945-01-22,base/data/campaigns/west.usc/scenarios/colmar_pocket/units.yml,101,334,33,"[171, 192]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7267,1945-03-01,base/data/campaigns/west.usc/scenarios/lumberjack_and_undertone/units.yml,105,181,44,"[174, 189]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7267,1945-03-01,base/data/campaigns/west.usc/scenarios/lumberjack_and_undertone/variants/hagenau/units.yml,23,181,44,"[175, 188]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7267,1945-03-01,base/data/campaigns/west.usc/scenarios/lumberjack_and_undertone/variants/roer_hagenau/units.yml,59,181,44,"[175, 188]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7279,1944-01-17,base/data/campaigns/west.usc/scenarios/monte_cassino/units.yml,267,181,16,"[202, 246]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7298,1945-04-12,base/data/campaigns/west.usc/scenarios/po_valley/units.yml,355,334,42,"[164, 225]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7306,1944-06-05,base/data/campaigns/west.usc/scenarios/pursuit_north_of_rome/units.yml,227,181,16,"[194, 244]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7306,1944-06-05,base/data/campaigns/west.usc/scenarios/pursuit_north_of_rome/units.yml,541,334,16,"[193, 243]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7307,1944-08-28,base/data/campaigns/west.usc/scenarios/race_across_france/units.yml,69,181,44,"[154, 212]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7307,1944-08-28,base/data/campaigns/west.usc/scenarios/race_across_france/units.yml,283,334,44,"[148, 213]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7307,1944-08-28,base/data/campaigns/west.usc/scenarios/race_across_france/variants/LYON/units.yml,51,181,44,"[154, 208]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7307,1944-08-28,base/data/campaigns/west.usc/scenarios/race_across_france/variants/LYON/units.yml,147,334,44,"[148, 211]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7311,1945-03-26,base/data/campaigns/west.usc/scenarios/rhine_crossings_south/units.yml,67,181,33,"[176, 188]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7311,1945-03-26,base/data/campaigns/west.usc/scenarios/rhine_crossings_south/units.yml,145,298,33,"[171, 194]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7313,1944-04-01,base/data/campaigns/west.usc/scenarios/road_from_rimini/units.yml,191,181,16,"[188, 228]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7313,1944-04-01,base/data/campaigns/west.usc/scenarios/road_from_rimini/units.yml,399,334,16,"[188, 229]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7313,1944-04-01,base/data/campaigns/west.usc/scenarios/road_from_rimini/variants/passes/units.yml,5,181,16,"[189, 226]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7313,1944-04-01,base/data/campaigns/west.usc/scenarios/road_from_rimini/variants/passes/units.yml,77,334,16,"[188, 226]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7322,1944-02-15,base/data/campaigns/west.usc/scenarios/rush_for_the_apennines/units.yml,305,181,16,"[199, 244]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7322,1944-02-15,base/data/campaigns/west.usc/scenarios/rush_for_the_apennines/variants/monte_cassino_and_roma/units.yml,181,181,16,"[198, 242]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7338,1945-03-07,base/data/campaigns/west.usc/scenarios/southern_germany/units.yml,5,181,33,"[196, 192]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7338,1945-03-07,base/data/campaigns/west.usc/scenarios/southern_germany/units.yml,41,298,33,"[195, 193]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7338,1945-03-07,base/data/campaigns/west.usc/scenarios/southern_germany/units.yml,87,334,33,"[194, 197]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7377,1945-06-20,base/data/campaigns/west.usc/scenarios/unthinkable/units.yml,215,181,33,"[227, 186]",free_french,3625
+14816,id_unit_name_brief_9_dot__DIC,7377,1945-06-20,base/data/campaigns/west.usc/scenarios/unthinkable/units.yml,693,298,33,"[224, 183]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7377,1945-06-20,base/data/campaigns/west.usc/scenarios/unthinkable/units.yml,791,334,33,"[224, 184]",free_french,3625
+13170,id_unit_name_brief_3_dot__DIA,7287,1944-12-31,base/data/scenarios/nordwind.usc/scenarios/nordwind/units.yml,361,31,4,"[170, 193]",free_french,3625
+16438,id_unit_name_brief_SS__singlequote_Totenkopf_singlequote_,7191,1940-05-26,dlc1/data/campaigns/blitzkrieg.usc/scenarios/dunkerque/units.yml,369,161,6,"[146, 171]",german,3971 4125
+14886,id_unit_name_brief_9e_DIC,7156,1945-03-12,dlc10/data/campaigns/ardennes.usc/scenarios/bordeaux/units.yml,119,177,12,"[128, 213]",free_french,3625
+11673,id_unit_name_brief_1re_DFL,7156,1945-03-12,dlc10/data/campaigns/ardennes.usc/scenarios/bordeaux/units.yml,207,339,28,"[126, 220]",free_french,3625
+14886,id_unit_name_brief_9e_DIC,7272,1945-02-21,dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/units.yml,141,177,12,"[154, 208]",free_french,3625
+11672,id_unit_name_brief_1re_BFL,7272,1945-02-21,dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/units.yml,335,377,28,"[156, 223]",free_french,3625
+12580,id_unit_name_brief_2e_BFL,7272,1945-02-21,dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/units.yml,353,378,28,"[150, 227]",free_french,3625
+13655,id_unit_name_brief_4e_BFL,7272,1945-02-21,dlc10/data/campaigns/ardennes.usc/scenarios/marseilles/units.yml,363,380,28,"[163, 225]",free_french,3625
+13287,id_unit_name_brief_3e_DIA,7376,1944-12-31,dlc10/data/campaigns/ardennes.usc/scenarios/unternnordwind/units.yml,351,176,12,"[173, 190]",free_french,3625
+14886,id_unit_name_brief_9e_DIC,7376,1944-12-31,dlc10/data/campaigns/ardennes.usc/scenarios/unternnordwind/units.yml,361,177,12,"[170, 197]",free_french,3625
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7124,1943-02-24,dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_kharkov/units.yml,117,164,14,"[337, 190]",german,3970 4125
+16415,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote_,7124,1943-02-24,dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_kharkov/units.yml,715,696,11,"[331, 191]",german,3970 3971
+16438,id_unit_name_brief_SS__singlequote_Totenkopf_singlequote_,7124,1943-02-24,dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_kharkov/units.yml,733,697,11,"[327, 188]",german,3971 4125
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7125,1943-02-15,dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml,203,164,11,"[357, 198]",german,3970 4125
+16415,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote_,7125,1943-02-15,dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml,1581,696,32,"[352, 193]",german,3970 3971
+16438,id_unit_name_brief_SS__singlequote_Totenkopf_singlequote_,7125,1943-02-15,dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_rostov/units.yml,1599,697,32,"[354, 194]",german,3971 4125
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7135,1943-01-20,dlc4/data/campaigns/stalingrad.usc/scenarios/astrakhan/units.yml,517,164,14,"[389, 196]",german,3970 4125
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7138,1942-09-13,dlc4/data/campaigns/stalingrad.usc/scenarios/baku_coup/units.yml,355,164,14,"[401, 217]",german,3970 4125
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7163,1942-08-01,dlc4/data/campaigns/stalingrad.usc/scenarios/caspian_shores/units.yml,405,164,14,"[355, 195]",german,3970 4125
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7195,1942-07-25,dlc4/data/campaigns/stalingrad.usc/scenarios/edelweiss/units.yml,359,164,14,"[356, 197]",german,3970 4125
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7219,1942-11-22,dlc4/data/campaigns/stalingrad.usc/scenarios/gewitterwolke/units.yml,467,164,14,"[375, 210]",german,3970 4125
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7290,1942-09-02,dlc4/data/campaigns/stalingrad.usc/scenarios/novorossiysk/units.yml,145,164,1,"[359, 217]",german,3970 4125
+16415,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote_,7184,1943-02-20,dlc5/data/campaigns/don.usc/scenarios/dnieper/units.yml,1183,297,12,"[329, 189]",german,3970 3971
+16438,id_unit_name_brief_SS__singlequote_Totenkopf_singlequote_,7184,1943-02-20,dlc5/data/campaigns/don.usc/scenarios/dnieper/units.yml,1253,304,12,"[326, 185]",german,3971 4125
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7184,1943-02-20,dlc5/data/campaigns/don.usc/scenarios/dnieper/units.yml,1271,305,12,"[340, 193]",german,3970 4125
+16438,id_unit_name_brief_SS__singlequote_Totenkopf_singlequote_,7184,1943-02-20,dlc5/data/campaigns/don.usc/scenarios/dnieper/variants/rostov/units.yml,129,304,12,"[326, 185]",german,3971 4125
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7184,1943-02-20,dlc5/data/campaigns/don.usc/scenarios/dnieper/variants/rostov/units.yml,147,305,12,"[340, 193]",german,3970 4125
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7318,1943-01-01,dlc5/data/campaigns/don.usc/scenarios/rostov_race/units.yml,339,305,10,"[373, 193]",german,3970 4125
+15983,id_unit_name_brief_LRDG__singlequote_A_singlequote__Squadron,7178,1941-04-07,dlc6/data/campaigns/desert.usc/scenarios/defence_of_tobruk/units.yml,93,257,14,"[261, 326]",uk,3146
+15983,id_unit_name_brief_LRDG__singlequote_A_singlequote__Squadron,7181,1941-03-30,dlc6/data/campaigns/desert.usc/scenarios/disaster_in_cyrenaica/units.yml,89,257,14,"[244, 334]",uk,3146
+16708,id_unit_name_brief_XXX_Corps,7160,1941-08-04,dlc7/data/campaigns/fox.usc/scenarios/cairo/units.yml,399,422,7,"[312, 326]",uk,4007
+15982,id_unit_name_brief_LRDG,7177,1942-10-01,dlc7/data/campaigns/fox.usc/scenarios/dash_to_suez/units.yml,87,18,8,"[317, 334]",uk,3146
+16708,id_unit_name_brief_XXX_Corps,7232,1942-02-10,dlc7/data/campaigns/fox.usc/scenarios/importer/units.yml,299,422,7,"[352, 310]",uk,4007
+15982,id_unit_name_brief_LRDG,7336,1941-03-24,dlc7/data/campaigns/fox.usc/scenarios/sonnenblume/units.yml,177,18,2,"[238, 333]",uk,3146
+15982,id_unit_name_brief_LRDG,7343,1942-07-17,dlc7/data/campaigns/fox.usc/scenarios/suez/units.yml,89,18,6,"[338, 338]",uk,3146
+16708,id_unit_name_brief_XXX_Corps,7353,1941-12-04,dlc7/data/campaigns/fox.usc/scenarios/tobruk_disaster/units.yml,729,422,7,"[272, 326]",uk,4007
+16673,id_unit_name_brief_XIII_Corps,7353,1941-12-04,dlc7/data/campaigns/fox.usc/scenarios/tobruk_disaster/units.yml,747,430,7,"[274, 326]",uk,4007
+13170,id_unit_name_brief_3_dot__DIA,7134,1943-11-23,dlc8/data/campaigns/zitadelle.usc/scenarios/apennine_blitz/units.yml,433,403,24,"[213, 261]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7134,1943-11-23,dlc8/data/campaigns/zitadelle.usc/scenarios/apennine_blitz/units.yml,473,405,24,"[212, 273]",free_french,3625
+11460,id_unit_name_brief_1_dot__DFL,7324,1944-01-13,dlc8/data/campaigns/zitadelle.usc/scenarios/salerno_taranto/units.yml,591,405,24,"[204, 252]",free_french,3625
+16441,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,7139,1945-03-06,dlc9/data/campaigns/berlin.usc/scenarios/balaton/units.yml,1155,1189,50,"[233, 206]",german,3970 4125
+16415,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote_,7139,1945-03-06,dlc9/data/campaigns/berlin.usc/scenarios/balaton/units.yml,1267,1200,50,"[230, 206]",german,3970 3971

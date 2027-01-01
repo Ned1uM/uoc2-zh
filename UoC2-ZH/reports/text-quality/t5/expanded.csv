@@ -1,0 +1,677 @@
+﻿case,n,k,evidence,state,branch,types,inputs,references,status,e1,working,through_t4,reviewed,delta_1_to_4,delta_5,source
+1,5323,id_adjustment_kia,model,原版关卡级指挥机关的调整通告,,"[""str""]","[""苏军最高统帅部""]",id_stavka,ok,以下单位在战斗中被歼灭后，已由 苏军最高统帅部 重新组建。,以下单位在战斗中被歼灭后，已由 苏军最高统帅部 重新组建。,以下单位在战斗中被歼灭后，已由 苏军最高统帅部 重新组建。,以下单位在战斗中被歼灭后，已由 苏军最高统帅部 重新组建。,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#command_authority; lib/uoc2/game_world/ctrl.pyc:3066–3071
+2,5322,id_adjustment_landings,model,原版关卡级指挥机关的调整通告,,"[""str""]","[""苏军最高统帅部""]",id_stavka,ok,为确保即将开始的行动取得成功，苏军最高统帅部已增援以下单位：,为确保即将开始的行动取得成功，苏军最高统帅部已增援以下单位：,为确保即将开始的行动取得成功，苏军最高统帅部已增援以下单位：,为确保即将开始的行动取得成功，苏军最高统帅部已增援以下单位：,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#command_authority; lib/uoc2/game_world/ctrl.pyc:3066–3071
+3,10254,id_ai_hint_edit,resource,AI 提示条目的原始作者说明,,"[""str""]","[""Retreat4""]",,ok,编辑提示：Retreat4,编辑提示：Retreat4,编辑提示：Retreat4,编辑提示：Retreat4,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/ai_hints.yml#targets[0].description; lib/uoc2/scenario_editor/edit_ctrl.pyc:243
+4,10254,id_ai_hint_edit,resource,提示未提供说明时的缺省空字符串,,"[""str""]","[""""]",,ok,编辑提示：,编辑提示：,编辑提示：,编辑提示：,0,0,游戏字节码显式字面量; lib/uoc2/scenario_editor/edit_ctrl.pyc:243
+5,5015,id_attack_cost_cp,resource,波波夫司令部的钳制及准备进攻行动花费,,"[""int""]",[3],,ok,指挥点-3,指挥点-3,指挥点-3,指挥点-3,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branches.operations; lib/uoc2/common/scalables.pyc:1542–1547
+6,10114,id_campaign_id,resource,官方资源对应的编辑器标识样本,,"[""str""]","[""berlin""]",,ok,战役ID：berlin,战役ID：berlin,战役ID：berlin,战役ID：berlin,0,0,dlc9/data/campaigns/berlin.usc; lib/uoc2/scenario_editor/ctrl.pyc:760
+7,10012,id_combat_sheet_armor_capped,model,装甲修正达到上限,,"[""str"",""str""]","[""+2"",""""]",,unused,装甲偏移（+2）已达上限,装甲偏移（+2）已达上限,装甲偏移（+2）已达上限,装甲偏移（+2）已达上限,0,0,"lib/uoc2/state/game/combat.pyc:219–221; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+8,9983,id_combat_sheet_armor_penalty,model,地形上受到的装甲惩罚,,"[""str"",""str""]","[""-1"",""森林""]",id_combat_sheet_FOR,ok,装甲惩罚：-1（森林）,装甲惩罚：-1（森林）,装甲惩罚：-1（森林）,装甲惩罚：-1（森林）,0,0,"base/config/game.yml:148; lib/uoc2/state/game/combat.pyc:227–235; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+9,9983,id_combat_sheet_armor_penalty,model,地形上受到的装甲惩罚,,"[""str"",""str""]","[""-2"",""山地""]",id_combat_sheet_MTN,ok,装甲惩罚：-2（山地）,装甲惩罚：-2（山地）,装甲惩罚：-2（山地）,装甲惩罚：-2（山地）,0,0,"base/config/game.yml:149; lib/uoc2/state/game/combat.pyc:227–235; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+10,9982,id_combat_sheet_armor_shift,model,装甲差值,,"[""str""]","[""-1.5""]",,ok,装甲偏移：-1.5,装甲偏移：-1.5,装甲偏移：-1.5,装甲偏移：-1.5,0,0,"lib/uoc2/state/game/combat.pyc:219; lib/uoc2/common/sheets/combat_sheet.pyc:598–599,621"
+11,9982,id_combat_sheet_armor_shift,model,装甲差值,,"[""str""]","[""2.0""]",,ok,装甲偏移：2.0,装甲偏移：2.0,装甲偏移：2.0,装甲偏移：2.0,0,0,"lib/uoc2/state/game/combat.pyc:219; lib/uoc2/common/sheets/combat_sheet.pyc:598–599,621"
+12,10011,id_combat_sheet_arty_capped,model,炮兵修正达到上限,,"[""str"",""str""]","[""+2"",""""]",,unused,火炮偏移（+2）已达上限,火炮偏移（+2）已达上限,火炮偏移（+2）已达上限,火炮偏移（+2）已达上限,0,0,"lib/uoc2/state/game/combat.pyc:223–225; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+13,9987,id_combat_sheet_attacker_loss_shift,model,常规攻击的攻方损失修正,,"[""str"",""str""]","[""-1"",""老兵""]",id_combat_sheet_veteran,ok,攻击方损失偏移：-1（老兵）,攻击方损失偏移：-1（老兵）,攻击方损失偏移：-1（老兵）,攻击方损失偏移：-1（老兵）,0,0,"lib/uoc2/state/game/combat.pyc:501–503,520; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+14,10002,id_combat_sheet_attacker_loss_shift_elastic_defense,model,弹性防御反击中的原攻方损失修正,,"[""str"",""str""]","[""-1"",""老兵""]",id_combat_sheet_veteran,ok,攻击方损失偏移（防御时）：-1（老兵）,攻击方损失偏移（防御时）：-1（老兵）,攻击方损失偏移（防御时）：-1（老兵）,攻击方损失偏移（防御时）：-1（老兵）,0,0,"lib/uoc2/state/game/combat.pyc:501–503,522; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+15,9981,id_combat_sheet_attacker_suppression,model,进攻方压制 1/2 步的概率,,"[""int"",""int""]","[100,0]",,ok,攻方受压制概率：1点 100%，2点 0%,攻方受压制概率：1点 100%，2点 0%,攻方受压制概率：1点 100%，2点 0%,攻方受压制概率：1点 100%，2点 0%,0,0,"lib/uoc2/state/game/combat.pyc:217,1310,1406; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+16,9981,id_combat_sheet_attacker_suppression,model,进攻方压制 1/2 步的概率,,"[""int"",""int""]","[70,25]",,ok,攻方受压制概率：1点 70%，2点 25%,攻方受压制概率：1点 70%，2点 25%,攻方受压制概率：1点 70%，2点 25%,攻方受压制概率：1点 70%，2点 25%,0,0,"lib/uoc2/state/game/combat.pyc:217,1310,1406; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+17,10003,id_combat_sheet_beach,resource,登陆作战的滩头修正,,"[""str"",""str""]","[""-2"",""工兵""]",id_combat_sheet_engineers,ok,海滩偏移：-2（工兵）,海滩偏移：-2（工兵）,海滩偏移：-2（工兵）,海滩偏移：-2（工兵）,0,0,"base/config/game.yml:213; lib/uoc2/state/game/combat.pyc:1324–1328; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+18,10003,id_combat_sheet_beach,resource,登陆作战的滩头修正,,"[""str"",""str""]","[""-2"",""特种部队""]",id_combat_sheet_lci_specials,ok,海滩偏移：-2（特种部队）,海滩偏移：-2（特种部队）,海滩偏移：-2（特种部队）,海滩偏移：-2（特种部队）,0,0,"base/config/game.yml:213; lib/uoc2/state/game/combat.pyc:1324–1328; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+19,10003,id_combat_sheet_beach,resource,登陆作战的滩头修正,,"[""str"",""str""]","[""-4"",""无工兵""]",id_combat_sheet_no_engineers,ok,海滩偏移：-4（无工兵）,海滩偏移：-4（无工兵）,海滩偏移：-4（无工兵）,海滩偏移：-4（无工兵）,0,0,"base/config/game.yml:214; lib/uoc2/state/game/combat.pyc:1324–1328; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+20,10001,id_combat_sheet_counterattacker_loss_shift,model,反击方的损失修正,,"[""str"",""str""]","[""-1"",""老兵""]",id_combat_sheet_veteran,ok,防御方损失偏移（攻击时）：-1（老兵）,防御方损失偏移（攻击时）：-1（老兵）,防御方损失偏移（攻击时）：-1（老兵）,防御方损失偏移（攻击时）：-1（老兵）,0,0,"lib/uoc2/state/game/combat.pyc:501–503,520; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+21,9984,id_combat_sheet_defender_armor_bonus,model,防御工事的装甲百分比及工事类型,,"[""int"",""str""]","[20,""entr""]",,ok,防御方装甲加成：20%（entr）,防御方装甲加成：20%（entr）,防御方装甲加成：20%（entr）,防御方装甲加成：20%（entr）,0,0,"lib/uoc2/state/game/combat.pyc:246–247,1319–1320; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+22,9984,id_combat_sheet_defender_armor_bonus,model,防御工事的装甲百分比及工事类型,,"[""int"",""str""]","[50,""fort""]",,ok,防御方装甲加成：50%（fort）,防御方装甲加成：50%（fort）,防御方装甲加成：50%（fort）,防御方装甲加成：50%（fort）,0,0,"lib/uoc2/state/game/combat.pyc:246–247,1319–1320; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+23,9996,id_combat_sheet_defender_entr_removed,model,确定移除的工事级数,,"[""int""]",[1],,ok,守方堑壕／堡垒降低 1 级,守方堑壕／堡垒降低 1 级,守方堑壕／堡垒降低 1 级,守方堑壕／堡垒降低 1 级,0,0,"lib/uoc2/state/game/combat.pyc:238,1107; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+24,9996,id_combat_sheet_defender_entr_removed,model,确定移除的工事级数,,"[""int""]",[2],,ok,守方堑壕／堡垒降低 2 级,守方堑壕／堡垒降低 2 级,守方堑壕／堡垒降低 2 级,守方堑壕／堡垒降低 2 级,0,0,"lib/uoc2/state/game/combat.pyc:238,1107; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+25,9988,id_combat_sheet_defender_loss_shift,model,坚守防守方的损失修正,,"[""str"",""str""]","[""+1"",""不能撤退""]",id_combat_sheet_no_retreat,ok,防御方损失偏移：+1（不能撤退）,防御方损失偏移：+1（不能撤退）,防御方损失偏移：+1（坚守阵地）,防御方损失偏移：+1（坚守阵地）,1,0,"lib/uoc2/state/game/combat.pyc:501–503,522; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+26,9992,id_combat_sheet_defender_multi_remove_entr,model,带工兵的准备进攻移除两级工事的概率,,"[""int"",""int""]","[2,25]",,ok,守方堑壕／堡垒降级：2 × 25%,守方堑壕／堡垒降级：2 × 25%,守方堑壕／堡垒降级：2 × 25%,守方堑壕／堡垒降级：2 × 25%,0,0,"base/config/game.yml:176; lib/uoc2/state/game/combat.pyc:1105–1109; lib/uoc2/common/sheets/combat_sheet.pyc:601–610,621"
+27,9992,id_combat_sheet_defender_multi_remove_entr,model,带工兵的准备进攻移除两级工事的概率,,"[""int"",""int""]","[2,50]",,ok,守方堑壕／堡垒降级：2 × 50%,守方堑壕／堡垒降级：2 × 50%,守方堑壕／堡垒降级：2 × 50%,守方堑壕／堡垒降级：2 × 50%,0,0,"base/config/game.yml:176; lib/uoc2/state/game/combat.pyc:1105–1109; lib/uoc2/common/sheets/combat_sheet.pyc:601–610,621"
+28,9992,id_combat_sheet_defender_multi_remove_entr,model,带工兵的准备进攻移除两级工事的概率,,"[""int"",""int""]","[2,75]",,ok,守方堑壕／堡垒降级：2 × 75%,守方堑壕／堡垒降级：2 × 75%,守方堑壕／堡垒降级：2 × 75%,守方堑壕／堡垒降级：2 × 75%,0,0,"base/config/game.yml:176; lib/uoc2/state/game/combat.pyc:1105–1109; lib/uoc2/common/sheets/combat_sheet.pyc:601–610,621"
+29,10000,id_combat_sheet_defender_retreat,resource,后卫撤退确定发生,,"[""int"",""str""]","[100,""rearguard""]",,ok,防御方撤退：100%（rearguard）,防御方撤退：100%（rearguard）,防御方撤退：100%（rearguard）,防御方撤退：100%（rearguard）,0,0,"lib/uoc2/state/game/combat.pyc:517; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+30,9990,id_combat_sheet_defender_sup,model,压制射击的预期压制量,,"[""str""]","[""0.5""]",,ok,防御方：平均受压制 0.5 点,防御方：平均受压制 0.5 点,防御方：平均受压制 0.5 点,防御方：平均受压制 0.5 点,0,0,"lib/uoc2/state/game/combat.pyc:1056; lib/uoc2/common/sheets/combat_sheet.pyc:598–599,621"
+31,9990,id_combat_sheet_defender_sup,model,压制射击的预期压制量,,"[""str""]","[""1.5""]",,ok,防御方：平均受压制 1.5 点,防御方：平均受压制 1.5 点,防御方：平均受压制 1.5 点,防御方：平均受压制 1.5 点,0,0,"lib/uoc2/state/game/combat.pyc:1056; lib/uoc2/common/sheets/combat_sheet.pyc:598–599,621"
+32,9985,id_combat_sheet_defender_suppression_odds,resource,钳制未命中保证压制条件时的固定赔率,,"[""int"",""int""]","[70,30]",,ok,守方受压制概率：1点 70%，2点 30%,守方受压制概率：1点 70%，2点 30%,守方受压制概率：1点 70%，2点 30%,守方受压制概率：1点 70%，2点 30%,0,0,"lib/uoc2/state/game/combat.pyc:513; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+33,9986,id_combat_sheet_defender_suppression_reason,model,压制 1 步由此条件保证,,"[""str"",""str""]","[""1"",""城市""]",id_combat_sheet_CTY,ok,守方受压制 1 点：100%（城市）,守方受压制 1 点：100%（城市）,守方受压制 1 点：100%（城市）,守方受压制 1 点：100%（城市）,0,0,"lib/uoc2/state/game/combat.pyc:505–511; lib/uoc2/common/sheets/combat_sheet.pyc:585–588,621"
+34,9986,id_combat_sheet_defender_suppression_reason,model,压制 1 步由此条件保证,,"[""str"",""str""]","[""1"",""堡垒""]",id_combat_sheet_fort,ok,守方受压制 1 点：100%（堡垒）,守方受压制 1 点：100%（堡垒）,守方受压制 1 点：100%（堡垒）,守方受压制 1 点：100%（堡垒）,0,0,"lib/uoc2/state/game/combat.pyc:505–511; lib/uoc2/common/sheets/combat_sheet.pyc:585–588,621"
+35,9986,id_combat_sheet_defender_suppression_reason,model,压制 1 步由此条件保证,,"[""str"",""str""]","[""1"",""壕沟""]",id_combat_sheet_entr,ok,守方受压制 1 点：100%（壕沟）,守方受压制 1 点：100%（堑壕）,守方受压制 1 点：100%（堑壕）,守方受压制 1 点：100%（堑壕）,0,0,"lib/uoc2/state/game/combat.pyc:505–511; lib/uoc2/common/sheets/combat_sheet.pyc:585–588,621"
+36,9986,id_combat_sheet_defender_suppression_reason,model,压制 1 步由此条件保证,,"[""str"",""str""]","[""1"",""山地""]",id_combat_sheet_MTN,ok,守方受压制 1 点：100%（山地）,守方受压制 1 点：100%（山地）,守方受压制 1 点：100%（山地）,守方受压制 1 点：100%（山地）,0,0,"lib/uoc2/state/game/combat.pyc:505–511; lib/uoc2/common/sheets/combat_sheet.pyc:585–588,621"
+37,9986,id_combat_sheet_defender_suppression_reason,model,压制 1 步由此条件保证,,"[""str"",""str""]","[""1"",""森林""]",id_combat_sheet_FOR,ok,守方受压制 1 点：100%（森林）,守方受压制 1 点：100%（森林）,守方受压制 1 点：100%（森林）,守方受压制 1 点：100%（森林）,0,0,"lib/uoc2/state/game/combat.pyc:505–511; lib/uoc2/common/sheets/combat_sheet.pyc:585–588,621"
+38,9986,id_combat_sheet_defender_suppression_reason,model,压制 1 步，堡垒与森林两个原因同时成立的条件样本,,"[""str"",""str""]","[""1"",""堡垒, 森林""]",id_combat_sheet_fort id_combat_sheet_FOR,ok,"守方受压制 1 点：100%（堡垒, 森林）","守方受压制 1 点：100%（堡垒, 森林）","守方受压制 1 点：100%（堡垒, 森林）","守方受压制 1 点：100%（堡垒, 森林）",0,0,"lib/uoc2/state/game/combat.pyc:505–511,1154–1157 → lib/uoc2/common/sheets/combat_sheet.pyc:585–588,621"
+39,9991,id_combat_sheet_defender_to_remove_entr,resource,压制射击移除一级工事的概率,,"[""int""]",[25],,ok,守方堑壕／堡垒降级概率：25%,守方堑壕／堡垒降级概率：25%,守方堑壕／堡垒降级概率：25%,守方堑壕／堡垒降级概率：25%,0,0,"lib/uoc2/state/game/combat.pyc:1058; lib/uoc2/common/sheets/combat_sheet.pyc:601–607,621"
+40,9993,id_combat_sheet_defender_to_ruin_city,model,压制射击在默认指定规则下破坏完好城市的概率,,"[""int""]",[10],,ok,守方城市成废墟概率：10%,守方城市成废墟概率：10%,守方城市成废墟概率：10%,守方城市成废墟概率：10%,0,0,"base/config/game.yml:202; lib/uoc2/state/game/combat.pyc:1062–1063; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+41,9994,id_combat_sheet_defender_to_ruin_fort,model,现存要塞被击毁的百分比,,"[""int""]",[10],,ok,守方固定工事成废墟概率：10%,守方固定工事成废墟概率：10%,守方固定工事成废墟概率：10%,守方固定工事成废墟概率：10%,0,0,"lib/uoc2/state/game/combat.pyc:1065; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+42,9994,id_combat_sheet_defender_to_ruin_fort,model,现存要塞被击毁的百分比,,"[""int""]",[20],,ok,守方固定工事成废墟概率：20%,守方固定工事成废墟概率：20%,守方固定工事成废墟概率：20%,守方固定工事成废墟概率：20%,0,0,"lib/uoc2/state/game/combat.pyc:1065; lib/uoc2/common/sheets/combat_sheet.pyc:612,621"
+43,10004,id_combat_sheet_naval_defensive_fire,model,海军防御炮击的修正,,"[""str"",""str""]","[""-2"",""""]",,unused,防御方火炮偏移：-2（海军防御火力）,防御方火炮偏移：-2（海军防御火力）,防御方火炮偏移：-2（海军防御火力）,防御方火炮偏移：-2（海军防御火力）,0,0,"lib/uoc2/state/game/combat.pyc:240,1313,1409; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+44,10006,id_combat_sheet_no_armor_penalty,resource,登陆或空降跳过这项修正,,"[""str""]","[""海上登陆攻击""]",id_combat_sheet_naval_assault_,ok,无装甲惩罚（海上登陆攻击）,无装甲惩罚（海上登陆攻击）,无装甲惩罚（海上登陆攻击）,无装甲惩罚（海上登陆攻击）,0,0,"lib/uoc2/state/game/combat.pyc:1344; lib/uoc2/common/sheets/combat_sheet.pyc:591–595,621"
+45,10005,id_combat_sheet_no_armor_shift,resource,登陆或空降跳过这项修正,,"[""str""]","[""海上登陆攻击""]",id_combat_sheet_naval_assault_,ok,无装甲偏移（海上登陆攻击）,无装甲偏移（海上登陆攻击）,无装甲偏移（海上登陆攻击）,无装甲偏移（海上登陆攻击）,0,0,"lib/uoc2/state/game/combat.pyc:1337; lib/uoc2/common/sheets/combat_sheet.pyc:591–595,621"
+46,10007,id_combat_sheet_no_arty_shift,resource,登陆或空降跳过这项修正,,"[""str""]","[""海上登陆攻击""]",id_combat_sheet_naval_assault_,ok,无火炮偏移（海上登陆攻击）,无火炮偏移（海上登陆攻击）,无火炮偏移（海上登陆攻击）,无火炮偏移（海上登陆攻击）,0,0,"lib/uoc2/state/game/combat.pyc:1349; lib/uoc2/common/sheets/combat_sheet.pyc:591–595,621"
+47,10010,id_combat_sheet_no_entr_shift,resource,登陆或空降跳过这项修正,,"[""str""]","[""空降""]",id_combat_sheet_para_drop_,ok,无堑壕偏移（空降）,无堑壕偏移（空降）,无堑壕偏移（空降）,无堑壕偏移（空降）,0,0,"lib/uoc2/state/game/combat.pyc:1426; lib/uoc2/common/sheets/combat_sheet.pyc:591–595,621"
+48,10008,id_combat_sheet_no_terrain_shift,resource,登陆或空降跳过这项修正,,"[""str""]","[""空降""]",id_combat_sheet_para_drop_,ok,无地形偏移（空降）,无地形偏移（空降）,无地形偏移（空降）,无地形偏移（空降）,0,0,"lib/uoc2/state/game/combat.pyc:1420; lib/uoc2/common/sheets/combat_sheet.pyc:591–595,621"
+49,10009,id_combat_sheet_no_weather_shift,resource,登陆或空降跳过这项修正,,"[""str""]","[""空降""]",id_combat_sheet_para_drop_,ok,无天气偏移（空降）,无天气偏移（空降）,无天气偏移（空降）,无天气偏移（空降）,0,0,"lib/uoc2/state/game/combat.pyc:1423; lib/uoc2/common/sheets/combat_sheet.pyc:591–595,621"
+50,9989,id_combat_sheet_retreat_shift,model,坚守改变撤退概率,,"[""str"",""str""]","[""-2"",""不能撤退""]",id_combat_sheet_no_retreat,ok,防御方撤退偏移：-2（不能撤退）,防御方撤退偏移：-2（不能撤退）,防御方撤退偏移：-2（坚守阵地）,防御方撤退偏移：-2（坚守阵地）,1,0,"lib/uoc2/state/game/combat.pyc:501–503,524; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+51,9340,id_command_points_turn,resource,卡塞林非洲军在途参谋部提示,,"[""int""]",[9],,ok,每回合获得 9 指挥点,每回合获得 9 指挥点,每回合获得 9 指挥点,每回合获得 9 指挥点,0,0,dlc7/data/campaigns/fox.usc/scenarios/kasserine/hqs.yml#1; dlc7/data/campaigns/fox.usc/scenarios/kasserine/enroute_units.yml#69; lib/uoc2/game_world/ctrl.pyc:4212
+52,10252,id_confirm_delete_variant,model,选中现有变体时预览删除询问,,"[""str""]","[""banska_bystrica2""]",,ok,确定要删除剧本变体“banska_bystrica2”吗？,确定要删除剧本变体“banska_bystrica2”吗？,确定要删除剧本变体“banska_bystrica2”吗？,确定要删除剧本变体“banska_bystrica2”吗？,0,0,dlc9/data/campaigns/berlin.usc/scenarios/balaton/variants/banska_bystrica2/main.yml; lib/uoc2/scenario_editor/edit_ctrl.pyc:736–741
+53,9711,id_date,resource,关卡起始日 · 1939-09-01,,"[""date""]","[""1939-09-01""]",,ok,"Sep 01, 1939","Sep 01, 1939","Sep 01, 1939","Sep 01, 1939",0,0,dlc1/data/campaigns/blitzkrieg.usc/scenarios/danzig_corridor/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+54,9711,id_date,resource,关卡起始日 · 1940-04-09,,"[""date""]","[""1940-04-09""]",,ok,"Apr 09, 1940","Apr 09, 1940","Apr 09, 1940","Apr 09, 1940",0,0,dlc1/data/campaigns/blitzkrieg.usc/scenarios/wesertag/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+55,9711,id_date,resource,关卡起始日 · 1940-05-10,,"[""date""]","[""1940-05-10""]",,ok,"May 10, 1940","May 10, 1940","May 10, 1940","May 10, 1940",0,0,dlc1/data/campaigns/blitzkrieg.usc/scenarios/low_countries/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+56,9711,id_date,resource,关卡起始日 · 1940-06-05,,"[""date""]","[""1940-06-05""]",,ok,"Jun 05, 1940","Jun 05, 1940","Jun 05, 1940","Jun 05, 1940",0,0,dlc1/data/campaigns/blitzkrieg.usc/scenarios/fall_rot_east/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+57,9711,id_date,resource,关卡起始日 · 1940-07-10,,"[""date""]","[""1940-07-10""]",,ok,"Jul 10, 1940","Jul 10, 1940","Jul 10, 1940","Jul 10, 1940",0,0,dlc1/data/campaigns/blitzkrieg.usc/scenarios/telemark/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+58,9711,id_date,resource,关卡起始日 · 1940-08-02,,"[""date""]","[""1940-08-02""]",,ok,"Aug 02, 1940","Aug 02, 1940","Aug 02, 1940","Aug 02, 1940",0,0,dlc1/data/campaigns/blitzkrieg.usc/scenarios/seelowe/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+59,9711,id_date,resource,关卡起始日 · 1940-11-14,,"[""date""]","[""1940-11-14""]",,ok,"Nov 14, 1940","Nov 14, 1940","Nov 14, 1940","Nov 14, 1940",0,0,dlc6/data/campaigns/desert.usc/scenarios/epirus_offensive/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+60,9711,id_date,resource,关卡起始日 · 1940-12-09,,"[""date""]","[""1940-12-09""]",,ok,"Dec 09, 1940","Dec 09, 1940","Dec 09, 1940","Dec 09, 1940",0,0,dlc6/data/campaigns/desert.usc/scenarios/compass/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+61,9711,id_date,resource,关卡起始日 · 1941-01-03,,"[""date""]","[""1941-01-03""]",,ok,"Jan 03, 1941","Jan 03, 1941","Jan 03, 1941","Jan 03, 1941",0,0,dlc6/data/campaigns/desert.usc/scenarios/compass_ii/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+62,9711,id_date,resource,关卡起始日 · 1941-03-01,,"[""date""]","[""1941-03-01""]",,ok,"Mar 01, 1941","Mar 01, 1941","Mar 01, 1941","Mar 01, 1941",0,0,dlc6/data/campaigns/desert.usc/scenarios/ethiopian_blitz/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+63,9711,id_date,resource,关卡起始日 · 1941-10-01,,"[""date""]","[""1941-10-01""]",,ok,"Oct 01, 1941","Oct 01, 1941","Oct 01, 1941","Oct 01, 1941",0,0,dlc2/data/campaigns/barbarossa.usc/scenarios/vyazma_rzhev/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+64,9711,id_date,resource,关卡起始日 · 1942-02-10,,"[""date""]","[""1942-02-10""]",,ok,"Feb 10, 1942","Feb 10, 1942","Feb 10, 1942","Feb 10, 1942",0,0,dlc7/data/campaigns/fox.usc/scenarios/importer/main.yml#start; lib/uoc2/game_world/ctrl.pyc:3342
+65,9827,id_deploy_reorg_specialists,resource,官方关卡的编入池国籍或专长及其数量,,"[""str"",""int""]","[""猎豹式"",1]",id_ger_at_42_opt_brief,ok,猎豹式（1）,猎豹式（1）,猎豹式（1）,猎豹式（1）,0,0,"base/data/campaigns/france.usc/scenarios/lorraine/hqs.yml#29.force_pool; lib/uoc2/state/entities/force_pool.pyc:128–152; lib/uoc2/game_world/hq_ctrl.pyc:849,852"
+66,9827,id_deploy_reorg_specialists,resource,官方关卡的编入池国籍或专长及其数量,,"[""str"",""int""]","[""105毫米M2A1"",4]",id_us_towed_arty_42_brief,ok,105毫米M2A1（4）,105毫米M2A1（4）,105毫米M2A1（4）,105毫米M2A1（4）,0,0,"dlc10/data/campaigns/ardennes.usc/scenarios/race_to_the_meuse/hqs.yml#24.force_pool; lib/uoc2/state/entities/force_pool.pyc:128–152; lib/uoc2/game_world/hq_ctrl.pyc:849,852"
+67,10289,id_edit_campaign_unit_type,resource,编辑器尚未选择战役单位类型,,"[""NoneType""]",[null],,ok,单位类型：None,单位类型：None,单位类型：None,单位类型：None,0,0,"lib/uoc2/scenario_editor/edit_ctrl.pyc:71,2084–2093"
+68,10194,id_edit_engineering,resource,编制分支等级或当前被压制数,,"[""int""]",[3],,ok,工兵等级：3,工兵等级：3,工兵等级：3,工兵等级：3,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branch_levels.engineering.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+69,10194,id_edit_engineering,resource,编制分支等级或当前被压制数,,"[""int""]",[1],,ok,工兵等级：1,工兵等级：1,工兵等级：1,工兵等级：1,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#28.branch_levels.engineering.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+70,10194,id_edit_engineering,resource,编制分支等级或当前被压制数,,"[""int""]",[2],,ok,工兵等级：2,工兵等级：2,工兵等级：2,工兵等级：2,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#32.branch_levels.engineering.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+71,10194,id_edit_engineering,resource,编制分支等级或当前被压制数,,"[""int""]",[0],,ok,工兵等级：0,工兵等级：0,工兵等级：0,工兵等级：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#33.branch_levels.engineering.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+72,10195,id_edit_engineering_suppression,resource,编制分支等级或当前被压制数,,"[""int""]",[0],,ok,工兵压制：0,工兵压制：0,工兵压制：0,工兵压制：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branch_levels.engineering.suppressed; lib/uoc2/scenario_editor/edit_ctrl.pyc:1990
+73,10307,id_edit_env_set_env,resource,关卡当前环境配置,,"[""str""]","[""default""]",,ok,设置环境：default,设置环境：default,设置环境：default,设置环境：default,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#env; lib/uoc2/common/env_ctrl.pyc:87; lib/uoc2/scenario_editor/edit_ctrl.pyc:819
+74,10200,id_edit_force_pool,resource,编制分支等级或当前被压制数,,"[""int""]",[1],,ok,预备兵力池：1,预备兵力池：1,预备兵力池：1,预备兵力池：1,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branch_levels.force_pool.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+75,10200,id_edit_force_pool,resource,编制分支等级或当前被压制数,,"[""int""]",[3],,ok,预备兵力池：3,预备兵力池：3,预备兵力池：3,预备兵力池：3,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.branch_levels.force_pool.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+76,10200,id_edit_force_pool,resource,编制分支等级或当前被压制数,,"[""int""]",[0],,ok,预备兵力池：0,预备兵力池：0,预备兵力池：0,预备兵力池：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#33.branch_levels.force_pool.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+77,10201,id_edit_force_pool_suppression,resource,编制分支等级或当前被压制数,,"[""int""]",[0],,ok,预备兵力池压制：0,预备兵力池压制：0,预备兵力池压制：0,预备兵力池压制：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branch_levels.force_pool.suppressed; lib/uoc2/scenario_editor/edit_ctrl.pyc:1990
+78,10207,id_edit_hq_fp_eq_spec,resource,编辑器空选项,,"[""str""]","[""-""]",,ok,装备/配属分队：-,装备/配属分队：-,装备/配属分队：-,装备/配属分队：-,0,0,游戏字节码显式缺省值; lib/uoc2/scenario_editor/edit_ctrl.pyc:1996
+79,10207,id_edit_hq_fp_eq_spec,resource,选中工兵专长,,"[""str""]","[""工兵""]",id_sov_eng_41_brief,ok,装备/配属分队：工兵,装备/配属分队：工兵,装备/配属分队：工兵,装备/配属分队：工兵,0,0,base/data/entity_types/specialists/sov_eng_dlc9.yml#name_brief; lib/uoc2/scenario_editor/edit_ctrl.pyc:1017–1020
+80,10207,id_edit_hq_fp_eq_spec,resource,选中步兵装备,,"[""str""]","[""infantry""]",,ok,装备/配属分队：infantry,装备/配属分队：infantry,装备/配属分队：infantry,装备/配属分队：infantry,0,0,游戏字节码显式装备分支; lib/uoc2/scenario_editor/edit_ctrl.pyc:1006–1012
+81,10210,id_edit_hq_general,resource,已配置将领,,"[""str""]","[""波波夫""]",id_sov_popov_brief,ok,将领：波波夫,将领：波波夫,将领：波波夫,将领：波波夫,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27; lib/uoc2/scenario_editor/edit_ctrl.pyc:1983–1985
+82,10210,id_edit_hq_general,resource,编辑器空选项,,"[""str""]","[""-""]",,ok,将领：-,将领：-,将领：-,将领：-,0,0,游戏字节码显式缺省值; lib/uoc2/scenario_editor/edit_ctrl.pyc:1985
+83,10212,id_edit_hq_type,resource,编辑器选中实际 HQ 模板,,"[""str""]","[""sov_hq_dlc8""]",,ok,司令部类型：sov_hq_dlc8,司令部类型：sov_hq_dlc8,司令部类型：sov_hq_dlc8,司令部类型：sov_hq_dlc8,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27; lib/uoc2/scenario_editor/edit_ctrl.pyc:1038
+84,10202,id_edit_intel,resource,编制分支等级或当前被压制数,,"[""int""]",[2],,ok,情报：2,情报：2,情报：2,情报：2,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branch_levels.intel.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+85,10202,id_edit_intel,resource,编制分支等级或当前被压制数,,"[""int""]",[1],,ok,情报：1,情报：1,情报：1,情报：1,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#28.branch_levels.intel.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+86,10202,id_edit_intel,resource,编制分支等级或当前被压制数,,"[""int""]",[3],,ok,情报：3,情报：3,情报：3,情报：3,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.branch_levels.intel.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+87,10202,id_edit_intel,resource,编制分支等级或当前被压制数,,"[""int""]",[0],,ok,情报：0,情报：0,情报：0,情报：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#33.branch_levels.intel.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+88,10203,id_edit_intel_suppression,resource,编制分支等级或当前被压制数,,"[""int""]",[0],,ok,情报压制：0,情报压制：0,情报压制：0,情报压制：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branch_levels.intel.suppressed; lib/uoc2/scenario_editor/edit_ctrl.pyc:1990
+89,10196,id_edit_logistics,resource,编制分支等级或当前被压制数,,"[""int""]",[1],,ok,后勤：1,后勤：1,后勤：1,后勤：1,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branch_levels.logistics.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+90,10196,id_edit_logistics,resource,编制分支等级或当前被压制数,,"[""int""]",[3],,ok,后勤：3,后勤：3,后勤：3,后勤：3,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.branch_levels.logistics.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+91,10196,id_edit_logistics,resource,编制分支等级或当前被压制数,,"[""int""]",[0],,ok,后勤：0,后勤：0,后勤：0,后勤：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#33.branch_levels.logistics.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+92,10197,id_edit_logistics_suppression,resource,编制分支等级或当前被压制数,,"[""int""]",[0],,ok,后勤压制：0,后勤压制：0,后勤压制：0,后勤压制：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branch_levels.logistics.suppressed; lib/uoc2/scenario_editor/edit_ctrl.pyc:1990
+93,5070,id_edit_map,resource,选择地图时的文件系统标识,,"[""str""]","[""europe_10""]",,ok,europe_10,europe_10,europe_10,europe_10,0,0,base/data/maps/europe_10/map.yml; lib/uoc2/main_screen/ctrl.pyc:1790
+94,10152,id_edit_objective_faction,resource,实际目标所属玩家阵营,,"[""str""]","[""soviet""]",,ok,玩家阵营：soviet,玩家阵营：soviet,玩家阵营：soviet,玩家阵营：soviet,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#1; lib/uoc2/scenario_editor/edit_ctrl.pyc:1190
+95,10152,id_edit_objective_faction,resource,实际目标所属玩家阵营,,"[""str""]","[""soviet""]",,ok,玩家阵营：soviet,玩家阵营：soviet,玩家阵营：soviet,玩家阵营：soviet,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#2; lib/uoc2/scenario_editor/edit_ctrl.pyc:1190
+96,10152,id_edit_objective_faction,resource,实际目标所属玩家阵营,,"[""str""]","[""soviet""]",,ok,玩家阵营：soviet,玩家阵营：soviet,玩家阵营：soviet,玩家阵营：soviet,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#8; lib/uoc2/scenario_editor/edit_ctrl.pyc:1190
+97,10154,id_edit_objective_model,resource,实际任务类型,,"[""str""]","[""占领并守住""]",id_obj_model_take_hold,ok,目标类型：占领并守住,目标类型：占领并守住,目标类型：占领并守住,目标类型：占领并守住,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#1; lib/uoc2/scenario_editor/edit_ctrl.pyc:1195–1196
+98,10154,id_edit_objective_model,resource,实际任务类型,,"[""str""]","[""占领""]",id_obj_model_take,ok,目标类型：占领,目标类型：占领,目标类型：占领,目标类型：占领,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#2; lib/uoc2/scenario_editor/edit_ctrl.pyc:1195–1196
+99,10154,id_edit_objective_model,resource,实际任务类型,,"[""str""]","[""占领""]",id_obj_model_take,ok,目标类型：占领,目标类型：占领,目标类型：占领,目标类型：占领,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#8; lib/uoc2/scenario_editor/edit_ctrl.pyc:1195–1196
+100,10155,id_edit_objective_model_equipment,model,损失上限目标的装备类型选项,,"[""str""]","[""armor""]",,ok,装备：armor,装备：armor,装备：armor,装备：armor,0,0,lib/uoc2/scenario_editor/edit_ctrl.pyc:1264–1267
+101,10155,id_edit_objective_model_equipment,model,损失上限目标的装备类型选项,,"[""str""]","[""infantry""]",,ok,装备：infantry,装备：infantry,装备：infantry,装备：infantry,0,0,lib/uoc2/scenario_editor/edit_ctrl.pyc:1264–1267
+102,10156,id_edit_objective_model_spec_type,resource,专长限制目标原始标识,,"[""str""]","[""sov_eng_dlc9""]",,ok,配属分队类型：sov_eng_dlc9,配属分队类型：sov_eng_dlc9,配属分队类型：sov_eng_dlc9,配属分队类型：sov_eng_dlc9,0,0,base/data/entity_types/specialists/sov_eng_dlc9.yml; lib/uoc2/scenario_editor/edit_ctrl.pyc:1272–1275
+103,10161,id_edit_objective_reward,resource,额外目标的奖励类型,,"[""str""]","[""配属分队""]",id_obj_reward_specialist,ok,奖励：配属分队,奖励：配属分队,奖励：配属分队,奖励：配属分队,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#2; lib/uoc2/scenario_editor/edit_ctrl.pyc:1213–1215
+104,10161,id_edit_objective_reward,resource,额外目标的奖励类型,,"[""str""]","[""卡牌""]",id_obj_reward_card,ok,奖励：卡牌,奖励：卡牌,奖励：卡牌,奖励：卡牌,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#8; lib/uoc2/scenario_editor/edit_ctrl.pyc:1213–1215
+105,10162,id_edit_objective_reward_card_type,resource,已选目标奖励卡标识,,"[""str""]","[""air_attack_soviet""]",,ok,卡牌类型：air_attack_soviet,卡牌类型：air_attack_soviet,卡牌类型：air_attack_soviet,卡牌类型：air_attack_soviet,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#8; lib/uoc2/scenario_editor/edit_ctrl.pyc:1287
+106,10163,id_edit_objective_reward_spec_type,resource,已选目标奖励专长标识,,"[""str""]","[""sov_heavy_tank_dlc9""]",,ok,配属分队类型：sov_heavy_tank_dlc9,配属分队类型：sov_heavy_tank_dlc9,配属分队类型：sov_heavy_tank_dlc9,配属分队类型：sov_heavy_tank_dlc9,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#2; lib/uoc2/scenario_editor/edit_ctrl.pyc:1291
+107,10198,id_edit_operations,resource,编制分支等级或当前被压制数,,"[""int""]",[3],,ok,作战：3,作战：3,作战：3,作战：3,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branch_levels.operations.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+108,10198,id_edit_operations,resource,编制分支等级或当前被压制数,,"[""int""]",[1],,ok,作战：1,作战：1,作战：1,作战：1,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#28.branch_levels.operations.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+109,10198,id_edit_operations,resource,编制分支等级或当前被压制数,,"[""int""]",[2],,ok,作战：2,作战：2,作战：2,作战：2,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#32.branch_levels.operations.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+110,10198,id_edit_operations,resource,编制分支等级或当前被压制数,,"[""int""]",[0],,ok,作战：0,作战：0,作战：0,作战：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#33.branch_levels.operations.level; lib/uoc2/scenario_editor/edit_ctrl.pyc:1988
+111,10199,id_edit_operations_suppression,resource,编制分支等级或当前被压制数,,"[""int""]",[0],,ok,作战压制：0,作战压制：0,作战压制：0,作战压制：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27.branch_levels.operations.suppressed; lib/uoc2/scenario_editor/edit_ctrl.pyc:1990
+112,10300,id_edit_pp_skin,resource,苏军伞兵运输机模型未配置额外皮肤时的原始实参,,"[""NoneType""]",[null],,ok,皮肤：None,皮肤：None,皮肤：None,皮肤：None,0,0,base/assets/models/soviet_para_plane_meta.yml#skins; lib/uoc2/scenario_editor/edit_ctrl.pyc:2030–2033; lib/uoc2/common/world_object.pyc:179–181; lib/engine/gl/model.pyc:220–223
+113,10238,id_edit_scenario_trucks,resource,供给卡车字段按回合顺序生成,,"[""str""]","[""axis""]",,ok,卡车 axis（用英文逗号分隔）：,卡车 axis（用英文逗号分隔）：,卡车 axis（用英文逗号分隔）：,卡车 axis（用英文逗号分隔）：,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#turn_seq; lib/uoc2/scenario_editor/edit_ctrl.pyc:2055
+114,10238,id_edit_scenario_trucks,resource,供给卡车字段按回合顺序生成,,"[""str""]","[""soviet""]",,ok,卡车 soviet（用英文逗号分隔）：,卡车 soviet（用英文逗号分隔）：,卡车 soviet（用英文逗号分隔）：,卡车 soviet（用英文逗号分隔）：,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#turn_seq; lib/uoc2/scenario_editor/edit_ctrl.pyc:2055
+115,10243,id_edit_scenario_weather_hint,resource,关卡天气原始提示标识,,"[""str""]","[""snow""]",,ok,天气提示：snow,天气提示：snow,天气提示：snow,天气提示：snow,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#weather_hint; lib/uoc2/scenario_editor/edit_ctrl.pyc:2069
+116,10148,id_edit_supply_source_faction,resource,改选供给源所属阵营,,"[""str""]","[""soviet""]",,ok,阵营名称：soviet,阵营名称：soviet,阵营名称：soviet,阵营名称：soviet,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/supply_sources.yml#1; lib/uoc2/scenario_editor/edit_ctrl.pyc:1119
+117,10148,id_edit_supply_source_faction,resource,改选供给源所属阵营,,"[""str""]","[""axis""]",,ok,阵营名称：axis,阵营名称：axis,阵营名称：axis,阵营名称：axis,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/supply_sources.yml#5; lib/uoc2/scenario_editor/edit_ctrl.pyc:1119
+118,10222,id_edit_unit_defense,model,编辑器单位的防御选项,,"[""str""]","[""elastic_defense""]",,ok,防御：elastic_defense,防御：elastic_defense,防御：elastic_defense,防御：elastic_defense,0,0,"lib/uoc2/scenario_editor/edit_ctrl.pyc:2009,2019"
+119,10222,id_edit_unit_defense,model,编辑器单位的防御选项,,"[""str""]","[""no_retreat""]",,ok,防御：no_retreat,防御：no_retreat,防御：no_retreat,防御：no_retreat,0,0,"lib/uoc2/scenario_editor/edit_ctrl.pyc:2009,2019"
+120,10220,id_edit_unit_entrenched,resource,单位实际当前工事级数,,"[""int""]",[2],,ok,已掘壕：2,已掘壕：2,已掘壕：2,已掘壕：2,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/units.yml#395.entr; lib/uoc2/scenario_editor/edit_ctrl.pyc:870
+121,10220,id_edit_unit_entrenched,resource,单位实际当前工事级数,,"[""int""]",[0],,ok,已掘壕：0,已掘壕：0,已掘壕：0,已掘壕：0,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/units.yml#398.entr; lib/uoc2/scenario_editor/edit_ctrl.pyc:870
+122,10226,id_edit_unit_hq,resource,单位未分配 HQ,,"[""str""]","[""-""]",,ok,司令部：-,司令部：-,司令部：-,司令部：-,0,0,游戏字节码显式后备值; lib/uoc2/scenario_editor/edit_ctrl.pyc:867
+123,10226,id_edit_unit_hq,resource,选择附属于波波夫司令部的单位,,"[""str""]","[""波罗的海沿岸第2方面军""]",id_hq_name_brief_2nd_Baltic,ok,司令部：波罗的海沿岸第2方面军,司令部：波罗的海沿岸第2方面军,司令部：波罗的海沿岸第2方面军,司令部：波罗的海沿岸第2方面军,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27; dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/units.yml#505; lib/uoc2/scenario_editor/edit_ctrl.pyc:867
+124,10221,id_edit_unit_level,resource,经验等级索引 0,,"[""str""]","[""green""]",,ok,等级：green,等级：green,等级：green,等级：green,0,0,lib/uoc2/state/constants.pyc:30; lib/uoc2/scenario_editor/edit_ctrl.pyc:863
+125,10221,id_edit_unit_level,resource,经验等级索引 1,,"[""str""]","[""regular""]",,ok,等级：regular,等级：regular,等级：regular,等级：regular,0,0,lib/uoc2/state/constants.pyc:30; lib/uoc2/scenario_editor/edit_ctrl.pyc:863
+126,10221,id_edit_unit_level,resource,经验等级索引 2,,"[""str""]","[""veteran""]",,ok,等级：veteran,等级：veteran,等级：veteran,等级：veteran,0,0,lib/uoc2/state/constants.pyc:30; lib/uoc2/scenario_editor/edit_ctrl.pyc:863
+127,10221,id_edit_unit_level,resource,经验等级索引 3,,"[""str""]","[""elite""]",,ok,等级：elite,等级：elite,等级：elite,等级：elite,0,0,lib/uoc2/state/constants.pyc:30; lib/uoc2/scenario_editor/edit_ctrl.pyc:863
+128,10227,id_edit_unit_spec_0,resource,已装备的原版专长,,"[""str""]","[""210毫米42型NbW火箭炮""]",id_ger_ger_towed_arty_dlc7_opt_brief,ok,配属分队1：210毫米42型NbW火箭炮,配属分队1：42型210毫米多管火箭炮,配属分队1：42型210毫米多管火箭炮,配属分队1：42型210毫米多管火箭炮,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/units.yml#497.specs; base/data/entity_types/specialists/ger_towed_arty_dlc9_opt.yml#name_brief; lib/uoc2/scenario_editor/edit_ctrl.pyc:879–882
+129,10227,id_edit_unit_spec_0,resource,空专长槽,,"[""str""]","[""-""]",,ok,配属分队1：-,配属分队1：-,配属分队1：-,配属分队1：-,0,0,游戏字节码显式后备值; lib/uoc2/scenario_editor/edit_ctrl.pyc:875
+130,10228,id_edit_unit_spec_1,resource,已装备的原版专长,,"[""str""]","[""Pak40型75毫米反坦克炮""]",id_ger_towed_at_dlc8_brief,ok,配属分队2：Pak40型75毫米反坦克炮,配属分队2：Pak40型75毫米反坦克炮,配属分队2：Pak40型75毫米反坦克炮,配属分队2：Pak40型75毫米反坦克炮,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/units.yml#497.specs; base/data/entity_types/specialists/ger_towed_at_dlc9.yml#name_brief; lib/uoc2/scenario_editor/edit_ctrl.pyc:879–882
+131,10228,id_edit_unit_spec_1,resource,空专长槽,,"[""str""]","[""-""]",,ok,配属分队2：-,配属分队2：-,配属分队2：-,配属分队2：-,0,0,游戏字节码显式后备值; lib/uoc2/scenario_editor/edit_ctrl.pyc:875
+132,10229,id_edit_unit_spec_2,resource,已装备的原版专长,,"[""str""]","[""工兵""]",id_sov_eng_41_brief,ok,配属分队3：工兵,配属分队3：工兵,配属分队3：工兵,配属分队3：工兵,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/units.yml#574.specs; base/data/entity_types/specialists/sov_eng_dlc9.yml#name_brief; lib/uoc2/scenario_editor/edit_ctrl.pyc:879–882
+133,10229,id_edit_unit_spec_2,resource,空专长槽,,"[""str""]","[""-""]",,ok,配属分队3：-,配属分队3：-,配属分队3：-,配属分队3：-,0,0,游戏字节码显式后备值; lib/uoc2/scenario_editor/edit_ctrl.pyc:875
+134,10140,id_entity_ID,resource,波波夫集团军群的实体编号,,"[""int""]",[27],,ok,ID：27,ID：27,ID：27,ID：27,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27; lib/uoc2/scenario_editor/edit_ctrl.pyc:1940
+135,10312,id_env_name,resource,关卡当前环境配置,,"[""str""]","[""default""]",,ok,环境：default,环境：default,环境：default,环境：default,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#env; lib/uoc2/common/env_ctrl.pyc:136
+136,9826,id_equipment_armor,resource,官方关卡的编入池国籍或专长及其数量,,"[""str"",""int""]","[""德国"",1]",id_german_name_brief,ok,德国装甲装备（1）,德国装甲装备（1）,德国装甲装备（1）,德国装甲装备（1）,0,0,"base/data/campaigns/west.usc/scenarios/pursuit_north_of_rome/hqs.yml#19.force_pool; lib/uoc2/state/entities/force_pool.pyc:128–152; lib/uoc2/game_world/hq_ctrl.pyc:840,852"
+137,9826,id_equipment_armor,resource,官方关卡的编入池国籍或专长及其数量,,"[""str"",""int""]","[""德国"",18]",id_german_name_brief,ok,德国装甲装备（18）,德国装甲装备（18）,德国装甲装备（18）,德国装甲装备（18）,0,0,"base/data/campaigns/west.usc/scenarios/rush_for_the_apennines/hqs.yml#41.force_pool; lib/uoc2/state/entities/force_pool.pyc:128–152; lib/uoc2/game_world/hq_ctrl.pyc:840,852"
+138,9825,id_equipment_infantry,resource,官方关卡的编入池国籍或专长及其数量,,"[""str"",""int""]","[""德国"",12]",id_german_name_brief,ok,德国步兵（12）,德国步兵（12）,德国步兵（12）,德国步兵（12）,0,0,"base/data/campaigns/france.usc/scenarios/advance_on_the_ruhr/hqs.yml#31.force_pool; lib/uoc2/state/entities/force_pool.pyc:128–152; lib/uoc2/game_world/hq_ctrl.pyc:840,852"
+139,9825,id_equipment_infantry,resource,官方关卡的编入池国籍或专长及其数量,,"[""str"",""int""]","[""英国"",1]",id_uk_name_brief,ok,英国步兵（1）,英国步兵（1）,英国步兵（1）,英国步兵（1）,0,0,"base/data/campaigns/tutorial.usc/scenarios/tutorial_95/hqs.yml#3.force_pool; lib/uoc2/state/entities/force_pool.pyc:128–152; lib/uoc2/game_world/hq_ctrl.pyc:840,852"
+140,9256,id_footer_unit_sheet_hold,resource,标准键位上按住单位面板锁定键,,"[""str""]","[""X""]",,ok,"提示：鼠标悬停在敌方单位上时，按住 X 固定作战页。
+","提示：鼠标悬停在敌方单位上时，按住 X 固定作战页。
+","提示：鼠标悬停在敌方单位上时，按住 X 固定作战页。
+","提示：鼠标悬停在敌方单位上时，按住 X 固定作战页。
+",0,0,lib/uoc2/settings.pyc:158; lib/engine/ui/state.pyc:535–558; lib/uoc2/common/tooltips.pyc:77–80
+141,9857,id_hq_branch_recovered,model,司令部工兵分支恢复,,"[""str"",""str""]","[""波罗的海沿岸第2方面军"",""工兵""]",id_hq_name_brief_2nd_Baltic id_hq_branch_engineering,ok,波罗的海沿岸第2方面军：工兵已恢复,波罗的海沿岸第2方面军：工兵已恢复,波罗的海沿岸第2方面军：工兵已恢复,波罗的海沿岸第2方面军：工兵已恢复,0,0,lib/uoc2/game_world/ctrl.pyc:3919
+142,6836,id_hq_engineering_level_3_notification,model,库尔斯克战役会前提醒中工程等级加压制量低于 3 的持久化司令部名单,,"[""str""]","[""西方方面军, 布良斯克方面军""]",id_hq_name_brief_West_Front id_hq_name_brief_Bryansk_Front,ok,"鉴于接下来的战斗有特殊要求，强烈建议将以下司令部的
+工兵分支升至 3 级：西方方面军, 布良斯克方面军。如需腾出声望来升级，
+可以使用“重置战役会议（撤销）”。
+","鉴于接下来的战斗有特殊要求，强烈建议将以下司令部的
+工兵分支升至 3 级：西方方面军, 布良斯克方面军。如需腾出声望来升级，
+可以使用“重置战役会议（撤销）”。
+","鉴于接下来的战斗有特殊要求，强烈建议将以下司令部的
+工兵分支升至 3 级：西方方面军, 布良斯克方面军。如需腾出声望来升级，
+可以使用“重置战役会议（撤销）”。
+","鉴于接下来的战斗有特殊要求，强烈建议将以下司令部的
+工兵分支升至 3 级：西方方面军, 布良斯克方面军。如需腾出声望来升级，
+可以使用“重置战役会议（撤销）”。
+",0,0,"dlc8/data/campaigns/kursk.usc/fronts/north/conferences/c_04.yml:76; dlc8/data/campaigns/kursk.usc/hqs.yml#4,14; lib/uoc2/state/campaign/campaign.pyc:794–811; lib/uoc2/main_screen/campaign_ctrl.pyc:622–628"
+143,6836,id_hq_engineering_level_3_notification,model,库尔斯克战役会前提醒中工程等级加压制量低于 3 的持久化司令部名单,,"[""str""]","[""西方方面军""]",id_hq_name_brief_West_Front,ok,"鉴于接下来的战斗有特殊要求，强烈建议将以下司令部的
+工兵分支升至 3 级：西方方面军。如需腾出声望来升级，
+可以使用“重置战役会议（撤销）”。
+","鉴于接下来的战斗有特殊要求，强烈建议将以下司令部的
+工兵分支升至 3 级：西方方面军。如需腾出声望来升级，
+可以使用“重置战役会议（撤销）”。
+","鉴于接下来的战斗有特殊要求，强烈建议将以下司令部的
+工兵分支升至 3 级：西方方面军。如需腾出声望来升级，
+可以使用“重置战役会议（撤销）”。
+","鉴于接下来的战斗有特殊要求，强烈建议将以下司令部的
+工兵分支升至 3 级：西方方面军。如需腾出声望来升级，
+可以使用“重置战役会议（撤销）”。
+",0,0,dlc8/data/campaigns/kursk.usc/fronts/north/conferences/c_04.yml:76; dlc8/data/campaigns/kursk.usc/hqs.yml#4; lib/uoc2/state/campaign/campaign.pyc:794–811; lib/uoc2/main_screen/campaign_ctrl.pyc:622–628
+144,5286,id_hq_upgrade_available,model,波波夫司令部达到升级条件的代表样本,,"[""str""]","[""波罗的海沿岸第2方面军""]",id_hq_name_brief_2nd_Baltic,ok,升级波罗的海沿岸第2方面军,升级波罗的海沿岸第2方面军,升级波罗的海沿岸第2方面军,升级波罗的海沿岸第2方面军,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27; lib/uoc2/game_world/ctrl.pyc:1193
+145,5285,id_hq_upgrade_title,model,波波夫司令部达到升级条件的代表样本,,"[""str""]","[""波罗的海沿岸第2方面军""]",id_hq_name_brief_2nd_Baltic,ok,升级波罗的海沿岸第2方面军,升级波罗的海沿岸第2方面军,升级波罗的海沿岸第2方面军,升级波罗的海沿岸第2方面军,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27; lib/uoc2/game_world/ctrl.pyc:4481
+146,9833,id_hq_xp_lost,model,司令部遭受经验损失,,"[""str"",""int""]","[""波罗的海沿岸第2方面军"",2]",id_hq_name_brief_2nd_Baltic,ok,波罗的海沿岸第2方面军：经验值 -2（单位被歼灭）,波罗的海沿岸第2方面军：经验值 -2（单位被歼灭）,波罗的海沿岸第2方面军：经验值 -2（单位被歼灭）,波罗的海沿岸第2方面军：经验值 -2（单位被歼灭）,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#27; lib/uoc2/game_world/ctrl.pyc:2152
+147,10117,id_live_faction,resource,编辑器当前生效阵营,,"[""str""]","[""axis""]",,ok,阵营名称：axis,阵营名称：axis,阵营名称：axis,阵营名称：axis,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#turn_seq; lib/uoc2/scenario_editor/ctrl.pyc:772
+148,10117,id_live_faction,resource,编辑器当前生效阵营,,"[""str""]","[""soviet""]",,ok,阵营名称：soviet,阵营名称：soviet,阵营名称：soviet,阵营名称：soviet,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#turn_seq; lib/uoc2/scenario_editor/ctrl.pyc:772
+149,10142,id_menu_button_nationality,resource,已选装备所属国的标识,,"[""str""]","[""german""]",,ok,国籍：german,国籍：german,国籍：german,国籍：german,0,0,"base/data/entity_types/nationalities.yml; lib/uoc2/scenario_editor/edit_ctrl.pyc:1002–1004,1017–1022"
+150,10142,id_menu_button_nationality,resource,已选装备所属国的标识,,"[""str""]","[""soviet""]",,ok,国籍：soviet,国籍：soviet,国籍：soviet,国籍：soviet,0,0,"base/data/entity_types/nationalities.yml; lib/uoc2/scenario_editor/edit_ctrl.pyc:1002–1004,1017–1022"
+151,10142,id_menu_button_nationality,resource,编辑器空选项,,"[""str""]","[""-""]",,ok,国籍：-,国籍：-,国籍：-,国籍：-,0,0,游戏字节码显式缺省值; lib/uoc2/scenario_editor/edit_ctrl.pyc:1994
+152,5005,id_msg_level_gained,model,战斗动画在单位升至新经验等级时显示,,"[""str""]","[""精英""]",id_msg_level_3,ok,升级：精英,升级：精英,升级：精英,升级：精英,0,0,lib/uoc2/common/animations/combat.pyc:91–95
+153,5005,id_msg_level_gained,model,战斗动画在单位升至新经验等级时显示,,"[""str""]","[""老兵""]",id_msg_level_2,ok,升级：老兵,升级：老兵,升级：老兵,升级：老兵,0,0,lib/uoc2/common/animations/combat.pyc:91–95
+154,4984,id_msg_move_hq_kia,model,移动遭遇攻击时受影响的司令部工兵分支,,"[""str""]","[""工兵""]",id_msg_move_hq_branch_engineering,ok,损失 工兵,损失 工兵,损失 工兵,损失 工兵,0,0,"lib/uoc2/common/animations/unit_move.pyc:193–202,242–267; lib/uoc2/common/animations/naval.pyc:440–449,816–867"
+155,4985,id_msg_move_hq_sup,model,移动遭遇攻击时受影响的司令部工兵分支,,"[""str""]","[""工兵""]",id_msg_move_hq_branch_engineering,ok,受压制 工兵,受压制 工兵,受压制 工兵,受压制 工兵,0,0,"lib/uoc2/common/animations/unit_move.pyc:193–202,242–267; lib/uoc2/common/animations/naval.pyc:440–449,816–867"
+156,5004,id_msg_xp_gained,model,战斗经验增加 25,,"[""int""]",[25],,ok,经验值+25,经验值+25,经验值+25,经验值+25,0,0,lib/uoc2/common/animations/combat.pyc:86–108
+157,5004,id_msg_xp_gained,model,战斗经验增加 5,,"[""int""]",[5],,ok,经验值+5,经验值+5,经验值+5,经验值+5,0,0,lib/uoc2/common/animations/combat.pyc:86–108
+158,9824,id_n_steps_armor,model,重组中的步兵、机械化或装甲步数组合,,"[""str"",""int""]","[""德国"",3]",id_german_name_brief,ok,德国个装甲兵力点（3）,德国个装甲兵力点（3）,德国个装甲兵力点（3）,德国个装甲兵力点（3）,0,0,"base/data/entity_types/nationalities.yml#german; lib/uoc2/state/entities/force_pool.pyc:108–119; lib/uoc2/game_world/hq_ctrl.pyc:817–829,852"
+159,9822,id_n_steps_infantry,model,重组中的步兵、机械化或装甲步数组合,,"[""str"",""int""]","[""苏联"",3]",id_soviet_name_brief,ok,苏联个步兵兵力点（3）,苏联个步兵兵力点（3）,苏联个步兵兵力点（3）,苏联个步兵兵力点（3）,0,0,"base/data/entity_types/nationalities.yml#soviet; lib/uoc2/state/entities/force_pool.pyc:108–119; lib/uoc2/game_world/hq_ctrl.pyc:817–829,852"
+160,9823,id_n_steps_mechanized,model,重组中的步兵、机械化或装甲步数组合,,"[""str"",""int""]","[""英国"",2]",id_uk_name_brief,ok,英国个机械化兵力点（2）,英国个机械化兵力点（2）,英国个机械化兵力点（2）,英国个机械化兵力点（2）,0,0,"base/data/entity_types/nationalities.yml#uk; lib/uoc2/state/entities/force_pool.pyc:108–119; lib/uoc2/game_world/hq_ctrl.pyc:817–829,852"
+161,5068,id_new_in_campaign,model,可新增关卡的可写战役文档干名,,"[""str""]","[""berlin""]",,ok,战役“berlin”,战役“berlin”,战役“berlin”,战役“berlin”,0,0,dlc9/data/campaigns/berlin.usc/main.yml; lib/uoc2/main_screen/ctrl.pyc:1660–1664
+162,5086,id_new_scenario_map,resource,新增关卡所选的官方地图标识,,"[""str""]","[""europe_10""]",,ok,地图：europe_10,地图：europe_10,地图：europe_10,地图：europe_10,0,0,"base/data/maps/europe_10/map.yml; lib/uoc2/main_screen/ctrl.pyc:593,625"
+163,9855,id_objective_failed,model,额外目标过期未占领,,"[""str""]","[""罗普沙""]",id_objective_name_brief_Ropsha,ok,未达成目标：罗普沙,未达成目标：罗普沙,未达成目标：罗普沙,未达成目标：罗普沙,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#2; lib/uoc2/game_world/ctrl.pyc:3963
+164,9856,id_objective_lost,model,主要目标被敌方重新占领,,"[""str""]","[""克拉斯诺格瓦尔杰伊斯克""]",id_objective_name_brief_Krasnogvardeysk,ok,丢失目标：克拉斯诺格瓦尔杰伊斯克,丢失目标：克拉斯诺格瓦尔杰伊斯克,丢失目标：克拉斯诺格瓦尔杰伊斯克,丢失目标：克拉斯诺格瓦尔杰伊斯克,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#1; lib/uoc2/game_world/ctrl.pyc:3951
+165,5284,id_one_more_turn_confirmation,model,classic 难度在一次请求后的再申请费用,,"[""int""]",[100],,ok,"消耗：100。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：100。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：100。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：100。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+",0,0,base/config/game.yml:12–16; lib/uoc2/game_world/ctrl.pyc:1101
+166,5284,id_one_more_turn_confirmation,resource,classic 难度的首次延长费用,,"[""int""]",[50],,ok,"消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+",0,0,base/config/game.yml:12–16; lib/uoc2/game_world/ctrl.pyc:1101
+167,5284,id_one_more_turn_confirmation,model,easy 难度在一次请求后的再申请费用,,"[""int""]",[50],,ok,"消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+",0,0,base/config/game.yml:12–16; lib/uoc2/game_world/ctrl.pyc:1101
+168,5284,id_one_more_turn_confirmation,resource,easy 难度的首次延长费用,,"[""int""]",[25],,ok,"消耗：25。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：25。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：25。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：25。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+",0,0,base/config/game.yml:12–16; lib/uoc2/game_world/ctrl.pyc:1101
+169,5284,id_one_more_turn_confirmation,model,hard 难度在一次请求后的再申请费用,,"[""int""]",[100],,ok,"消耗：100。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：100。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：100。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：100。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+",0,0,base/config/game.yml:12–16; lib/uoc2/game_world/ctrl.pyc:1101
+170,5284,id_one_more_turn_confirmation,resource,hard 难度的首次延长费用,,"[""int""]",[50],,ok,"消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+",0,0,base/config/game.yml:12–16; lib/uoc2/game_world/ctrl.pyc:1101
+171,5284,id_one_more_turn_confirmation,model,normal 难度在一次请求后的再申请费用,,"[""int""]",[50],,ok,"消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：50。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+",0,0,base/config/game.yml:12–16; lib/uoc2/game_world/ctrl.pyc:1101
+172,5284,id_one_more_turn_confirmation,resource,normal 难度的首次延长费用,,"[""int""]",[25],,ok,"消耗：25。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：25。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：25。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+","消耗：25。延长作战时间的请求一定会获准，
+但你要为此付出声望。在本战役中，每次向最高统帅部
+提出此类请求，所需的声望都会翻倍。
+",0,0,base/config/game.yml:12–16; lib/uoc2/game_world/ctrl.pyc:1101
+173,5229,id_overwrite_save,model,覆盖同名存档的对话框,,"[""str""]","[""test_campaign""]",,ok,存档“test_campaign”已存在。点击“确定”将覆盖该存档并开始新游戏。,存档“test_campaign”已存在。点击“确定”将覆盖该存档并开始新游戏。,存档“test_campaign”已存在。点击“确定”将覆盖该存档并开始新游戏。,存档“test_campaign”已存在。点击“确定”将覆盖该存档并开始新游戏。,0,0,"lib/uoc2/main_screen/ctrl.pyc:858,2156"
+174,10113,id_package_name,resource,官方资源对应的编辑器标识样本,,"[""str""]","[""dlc9""]",,ok,包：dlc9,包：dlc9,包：dlc9,包：dlc9,0,0,dlc9/data/campaigns/berlin.usc; lib/uoc2/scenario_editor/ctrl.pyc:758
+175,10350,id_playable_area_corner_line,model,编辑器输入边未对齐允许的六边形方向,,"[""tuple"",""tuple""]","[[100,100],[102,103]]",,ok,"侧边线必须满足 abs(dv)==abs(du)/2（(100, 100)，(102, 103)）！","侧边线必须满足 abs(dv)==abs(du)/2（(100, 100)，(102, 103)）！","侧边线必须满足 abs(dv)==abs(du)/2（(100, 100)，(102, 103)）！","侧边线必须满足 abs(dv)==abs(du)/2（(100, 100)，(102, 103)）！",0,0,lib/uoc2/state/gamelike/playable_area.pyc:145–158
+176,10348,id_playable_area_horizontal_line,model,编辑器输入边未对齐允许的六边形方向,,"[""tuple"",""tuple""]","[[100,100],[103,100]]",,ok,"水平线长度必须为偶数（(100, 100)，(103, 100)）！","水平线长度必须为偶数（(100, 100)，(103, 100)）！","水平线长度必须为偶数（(100, 100)，(103, 100)）！","水平线长度必须为偶数（(100, 100)，(103, 100)）！",0,0,lib/uoc2/state/gamelike/playable_area.pyc:113–118
+177,10349,id_playable_area_side_line,model,编辑器输入边未对齐允许的六边形方向,,"[""tuple"",""tuple""]","[[100,100],[104,101]]",,ok,"侧边线必须满足 abs(dv)==abs(du)/2（(100, 100)，(104, 101)）！","侧边线必须满足 abs(dv)==abs(du)/2（(100, 100)，(104, 101)）！","侧边线必须满足 abs(dv)==abs(du)/2（(100, 100)，(104, 101)）！","侧边线必须满足 abs(dv)==abs(du)/2（(100, 100)，(104, 101)）！",0,0,lib/uoc2/state/gamelike/playable_area.pyc:128–141
+178,10132,id_propagate_changes_to_variants,resource,基础关卡开关或变体无选项,,"[""str""]","[""-""]",,ok,将更改应用到各变体：-,将更改应用到各变体：-,将更改应用到各变体：-,将更改应用到各变体：-,0,0,lib/uoc2/scenario_editor/ctrl.pyc:768–770
+179,10132,id_propagate_changes_to_variants,model,基础关卡开关或变体无选项,,"[""bool""]",[false],,ok,将更改应用到各变体：False,将更改应用到各变体：False,将更改应用到各变体：False,将更改应用到各变体：False,0,0,lib/uoc2/scenario_editor/ctrl.pyc:768–770
+180,10132,id_propagate_changes_to_variants,model,基础关卡开关或变体无选项,,"[""bool""]",[true],,ok,将更改应用到各变体：True,将更改应用到各变体：True,将更改应用到各变体：True,将更改应用到各变体：True,0,0,lib/uoc2/scenario_editor/ctrl.pyc:768–770
+181,9341,id_range_trucks,resource,卡塞林隘口战役 · 指挥范围与卡车,,"[""int"",""int""]","[10,2]",,ok,指挥范围10MP（2辆卡车）,指挥范围10MP（2辆卡车）,指挥范围10MP（2辆卡车）,指挥范围10MP（2辆卡车）,0,0,dlc7/data/campaigns/fox.usc/scenarios/kasserine/hqs.yml#1 + base/data/entity_types/hq_types/ger_hq_dlc7_dak.yml + base/config/game.yml:63 → lib/uoc2/state/entities/hq.pyc:280-286 → lib/uoc2/game_world/ctrl.pyc:4216
+182,9341,id_range_trucks,resource,威悉日 · 指挥范围与卡车,,"[""int"",""int""]","[8,1]",,ok,指挥范围8MP（1辆卡车）,指挥范围8MP（1辆卡车）,指挥范围8MP（1辆卡车）,指挥范围8MP（1辆卡车）,0,0,dlc1/data/campaigns/blitzkrieg.usc/scenarios/wesertag/hqs.yml#14 + base/data/entity_types/hq_types/ger_hq_dlc1_hg.yml + base/config/game.yml:63 → lib/uoc2/state/entities/hq.pyc:280-286 → lib/uoc2/game_world/ctrl.pyc:4216
+183,9341,id_range_trucks,resource,洛斯海姆缺口 · 指挥范围与卡车,,"[""int"",""int""]","[11,3]",,ok,指挥范围11MP（3辆卡车）,指挥范围11MP（3辆卡车）,指挥范围11MP（3辆卡车）,指挥范围11MP（3辆卡车）,0,0,dlc10/data/campaigns/ardennes.usc/scenarios/losheim_gap/hqs.yml#13 + base/data/entity_types/hq_types/us_hq_dlc10.yml + base/config/game.yml:63 → lib/uoc2/state/entities/hq.pyc:280-286 → lib/uoc2/game_world/ctrl.pyc:4216
+184,9341,id_range_trucks,resource,蓝色行动I · 指挥范围与卡车,,"[""int"",""int""]","[5,1]",,ok,指挥范围5MP（1辆卡车）,指挥范围5MP（1辆卡车）,指挥范围5MP（1辆卡车）,指挥范围5MP（1辆卡车）,0,0,dlc4/data/campaigns/stalingrad.usc/scenarios/voronezh/hqs.yml#24 + base/data/entity_types/hq_types/sov_hq_dlc4_tank.yml + base/config/game.yml:63 → lib/uoc2/state/entities/hq.pyc:280-286 → lib/uoc2/game_world/ctrl.pyc:4216
+185,9341,id_range_trucks,resource,鲸鱼行动 · 指挥范围与卡车,,"[""int"",""int""]","[5,2]",,ok,指挥范围5MP（2辆卡车）,指挥范围5MP（2辆卡车）,指挥范围5MP（2辆卡车）,指挥范围5MP（2辆卡车）,0,0,dlc10/data/campaigns/ardennes.usc/scenarios/wal/hqs.yml#2 + base/data/entity_types/hq_types/ger_hq_dlc10_pza.yml + base/config/game.yml:63 → lib/uoc2/state/entities/hq.pyc:280-286 → lib/uoc2/game_world/ctrl.pyc:4216
+186,5233,id_restart_segment,model,重启段落预览，分别低于与触发分数扣减上限,,"[""int"",""int"",""int"",""int""]","[1000,100,900,500]",,ok,"要从上次战役会议重新开始吗？此操作无法撤销。分数将重置为 1000 分，
+扣除 100 分后为 900 分。声望将重置为 500 点，不另扣罚。
+","要从上次战役会议重新开始吗？此操作无法撤销。分数将重置为 1000 分，
+扣除 100 分后为 900 分。声望将重置为 500 点，不另扣罚。
+","要从上次战役会议重新开始吗？此操作无法撤销。分数将重置为 1000 分，
+扣除 100 分后为 900 分。声望将重置为 500 点，不另扣罚。
+","要从上次战役会议重新开始吗？此操作无法撤销。分数将重置为 1000 分，
+扣除 100 分后为 900 分。声望将重置为 500 点，不另扣罚。
+",0,0,base/config/game.yml:10–11; lib/uoc2/main_screen/ctrl.pyc:2033–2035
+187,5233,id_restart_segment,model,重启段落预览，分别低于与触发分数扣减上限,,"[""int"",""int"",""int"",""int""]","[3000,250,2750,500]",,ok,"要从上次战役会议重新开始吗？此操作无法撤销。分数将重置为 3000 分，
+扣除 250 分后为 2750 分。声望将重置为 500 点，不另扣罚。
+","要从上次战役会议重新开始吗？此操作无法撤销。分数将重置为 3000 分，
+扣除 250 分后为 2750 分。声望将重置为 500 点，不另扣罚。
+","要从上次战役会议重新开始吗？此操作无法撤销。分数将重置为 3000 分，
+扣除 250 分后为 2750 分。声望将重置为 500 点，不另扣罚。
+","要从上次战役会议重新开始吗？此操作无法撤销。分数将重置为 3000 分，
+扣除 250 分后为 2750 分。声望将重置为 500 点，不另扣罚。
+",0,0,base/config/game.yml:10–11; lib/uoc2/main_screen/ctrl.pyc:2033–2035
+188,9842,id_reward_card,resource,额外目标奖励对地攻击卡,,"[""str""]","[""伊尔-2攻击机""]",id_card_il2,ok,接受奖励伊尔-2攻击机,接受奖励伊尔-2攻击机,接受奖励伊尔-2攻击机,接受奖励伊尔-2攻击机,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#8; base/data/entity_types/cards/air_attack_soviet.yml#title; lib/uoc2/game_world/ctrl.pyc:2124
+189,9841,id_reward_specialist,model,取得关卡额外目标奖励的苏军重坦专长,,"[""str"",""str""]","[""波罗的海沿岸第2方面军"",""KV-85""]",id_hq_name_brief_2nd_Baltic id_sov_heavy_tank_dlc8_opt_brief,ok,波罗的海沿岸第2方面军：KV-85已增加,波罗的海沿岸第2方面军：KV-85已增加,波罗的海沿岸第2方面军：KV-85已增加,波罗的海沿岸第2方面军：KV-85已增加,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/objectives.yml#2; lib/uoc2/game_world/ctrl.pyc:2142
+190,5230,id_save_as_overwrite,model,另存时输入已经存在的名称,,"[""str""]","[""test_campaign""]",,ok,存档“test_campaign”已存在。点击“确定”覆盖它。,存档“test_campaign”已存在。点击“确定”覆盖它。,存档“test_campaign”已存在。点击“确定”覆盖它。,存档“test_campaign”已存在。点击“确定”覆盖它。,0,0,"lib/uoc2/game_world/ctrl.pyc:4846,4867"
+191,10115,id_scenario_tag,resource,官方资源对应的编辑器标识样本,,"[""str""]","[""leningrad_novgorod""]",,ok,剧本标签：leningrad_novgorod,剧本标签：leningrad_novgorod,剧本标签：leningrad_novgorod,剧本标签：leningrad_novgorod,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml; lib/uoc2/scenario_editor/ctrl.pyc:763
+192,9821,id_security_steps,model,派出警备队时选择可用步数,,"[""str"",""int""]","[""苏联"",1]",id_soviet_name_brief,ok,苏联 1 个兵力点,苏联 1 个兵力点,苏联 1 个兵力点,苏联 1 个兵力点,0,0,base/data/entity_types/nationalities.yml#soviet; lib/uoc2/game_world/hq_ctrl.pyc:537
+193,9821,id_security_steps,model,派出警备队时选择可用步数,,"[""str"",""int""]","[""苏联"",2]",id_soviet_name_brief,ok,苏联 2 个兵力点,苏联 2 个兵力点,苏联 2 个兵力点,苏联 2 个兵力点,0,0,base/data/entity_types/nationalities.yml#soviet; lib/uoc2/game_world/hq_ctrl.pyc:537
+194,5011,id_security_unit_name_brief,model,按现有编制生成下一个警备队名称,,"[""int"",""str""]","[1,""苏联""]",id_soviet_name_brief,ok,第1苏联警卫队,第1苏联警卫队,第1苏联警卫队,第1苏联警卫队,0,0,base/data/entity_types/nationalities.yml#soviet; lib/uoc2/game_world/ctrl.pyc:1211–1214; lib/uoc2/state/proxy/game_proxy.pyc:561–563
+195,5011,id_security_unit_name_brief,model,按现有编制生成下一个警备队名称,,"[""int"",""str""]","[2,""苏联""]",id_soviet_name_brief,ok,第2苏联警卫队,第2苏联警卫队,第2苏联警卫队,第2苏联警卫队,0,0,base/data/entity_types/nationalities.yml#soviet; lib/uoc2/game_world/ctrl.pyc:1211–1214; lib/uoc2/state/proxy/game_proxy.pyc:561–563
+196,5012,id_security_unit_name_full,model,按现有编制生成下一个警备队名称,,"[""int"",""str""]","[1,""苏联""]",id_soviet_name_brief,ok,第1苏联警卫群,第1苏联警卫群,第1苏联警卫群,第1苏联警卫分遣队,0,1,base/data/entity_types/nationalities.yml#soviet; lib/uoc2/game_world/ctrl.pyc:1211–1214; lib/uoc2/state/proxy/game_proxy.pyc:561–563
+197,5012,id_security_unit_name_full,model,按现有编制生成下一个警备队名称,,"[""int"",""str""]","[2,""苏联""]",id_soviet_name_brief,ok,第2苏联警卫群,第2苏联警卫群,第2苏联警卫群,第2苏联警卫分遣队,0,1,base/data/entity_types/nationalities.yml#soviet; lib/uoc2/game_world/ctrl.pyc:1211–1214; lib/uoc2/state/proxy/game_proxy.pyc:561–563
+198,10245,id_set_command_authority1,resource,关卡实际指挥机关,,"[""str""]","[""苏军最高统帅部""]",id_stavka,ok,玩家 1 的指挥机构：苏军最高统帅部,玩家 1 的指挥机构：苏军最高统帅部,玩家 1 的指挥机构：苏军最高统帅部,玩家 1 的指挥机构：苏军最高统帅部,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#command_authority; lib/uoc2/scenario_editor/edit_ctrl.pyc:2073
+199,10246,id_set_command_authority2,resource,关卡实际指挥机关,,"[""str""]","[""国防军最高统帅部""]",id_okw,ok,玩家 2 的指挥机构：国防军最高统帅部,玩家 2 的指挥机构：国防军最高统帅部,玩家 2 的指挥机构：国防军最高统帅部,玩家 2 的指挥机构：国防军最高统帅部,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml#command_authority; lib/uoc2/scenario_editor/edit_ctrl.pyc:2074
+200,9931,id_sheet_campaign_total,model,战役累计分数 0,,"[""int""]",[0],,ok,战役总计：0,战役总计：0,战役总计：0,战役总计：0,0,0,lib/uoc2/common/sheets/score_sheet.pyc:226
+201,9931,id_sheet_campaign_total,model,战役累计分数 1234,,"[""int""]",[1234],,ok,战役总计：1234,战役总计：1234,战役总计：1234,战役总计：1234,0,0,lib/uoc2/common/sheets/score_sheet.pyc:226
+202,9931,id_sheet_campaign_total,model,战役累计分数 7000,,"[""int""]",[7000],,ok,战役总计：7000,战役总计：7000,战役总计：7000,战役总计：7000,0,0,lib/uoc2/common/sheets/score_sheet.pyc:226
+203,9897,id_sheet_destroy_max,resource,classic 难度 · 关长 7 · 目标附加回合 0 · 开局进度为零,,"[""int"",""int""]","[3,0]",,ok,摧毁数量少于 3（当前：0）,摧毁数量少于 3（当前：0）,摧毁数量少于 3（当前：0）,摧毁数量少于 3（当前：0）,0,0,dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/objectives.yml#7; dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:369
+204,9897,id_sheet_destroy_max,model,官方阈值 3，计数状态 2,,"[""int"",""int""]","[3,2]",,ok,摧毁数量少于 3（当前：2）,摧毁数量少于 3（当前：2）,摧毁数量少于 3（当前：2）,摧毁数量少于 3（当前：2）,0,0,dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/objectives.yml#7; dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:369
+205,9897,id_sheet_destroy_max,model,官方阈值 3，计数状态 3,,"[""int"",""int""]","[3,3]",,ok,摧毁数量少于 3（当前：3）,摧毁数量少于 3（当前：3）,摧毁数量少于 3（当前：3）,摧毁数量少于 3（当前：3）,0,0,dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/objectives.yml#7; dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:369
+206,9897,id_sheet_destroy_max,model,官方阈值 3，计数状态 4,,"[""int"",""int""]","[3,4]",,ok,摧毁数量少于 3（当前：4）,摧毁数量少于 3（当前：4）,摧毁数量少于 3（当前：4）,摧毁数量少于 3（当前：4）,0,0,dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/objectives.yml#7; dlc9/data/campaigns/berlin.usc/scenarios/prague_moravia/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:369
+208,9895,id_sheet_loss_max_spec,model,配属分队损失小于三，当前二,,"[""int"",""int""]","[3,2]",,ok,配属分队损失少于 3 支（当前：2）,配属分队损失少于 3 支（当前：2）,配属分队损失少于 3 支（当前：2）,配属分队损失少于 3 支（当前：2）,0,0,lib/uoc2/common/sheets/objective_sheet.pyc:363
+209,9894,id_sheet_loss_max_step,resource,classic 难度 · 关长 10 · 目标附加回合 0 · 开局进度为零,,"[""int"",""int""]","[1,0]",,ok,兵力点损失少于 1 个（当前：0）,兵力点损失少于 1 个（当前：0）,兵力点损失少于 1 个（当前：0）,兵力点损失少于 1 个（当前：0）,0,0,dlc6/data/campaigns/desert.usc/scenarios/exporter/objectives.yml#6; dlc6/data/campaigns/desert.usc/scenarios/exporter/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:360
+210,9894,id_sheet_loss_max_step,resource,classic 难度 · 关长 6 · 目标附加回合 0 · 开局进度为零,,"[""int"",""int""]","[125,0]",,ok,兵力点损失少于 125 个（当前：0）,兵力点损失少于 125 个（当前：0）,兵力点损失少于 125 个（当前：0）,兵力点损失少于 125 个（当前：0）,0,0,dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/objectives.yml#7; dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:360
+211,9894,id_sheet_loss_max_step,model,官方阈值 125，计数状态 124,,"[""int"",""int""]","[125,124]",,ok,兵力点损失少于 125 个（当前：124）,兵力点损失少于 125 个（当前：124）,兵力点损失少于 125 个（当前：124）,兵力点损失少于 125 个（当前：124）,0,0,dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/objectives.yml#7; dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:360
+212,9894,id_sheet_loss_max_step,model,官方阈值 125，计数状态 125,,"[""int"",""int""]","[125,125]",,ok,兵力点损失少于 125 个（当前：125）,兵力点损失少于 125 个（当前：125）,兵力点损失少于 125 个（当前：125）,兵力点损失少于 125 个（当前：125）,0,0,dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/objectives.yml#7; dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:360
+213,9894,id_sheet_loss_max_step,model,官方阈值 125，计数状态 126,,"[""int"",""int""]","[125,126]",,ok,兵力点损失少于 125 个（当前：126）,兵力点损失少于 125 个（当前：126）,兵力点损失少于 125 个（当前：126）,兵力点损失少于 125 个（当前：126）,0,0,dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/objectives.yml#7; dlc10/data/campaigns/ardennes.usc/scenarios/berlinaxis/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:360
+214,9894,id_sheet_loss_max_step,model,官方阈值 1，计数状态 1,,"[""int"",""int""]","[1,1]",,ok,兵力点损失少于 1 个（当前：1）,兵力点损失少于 1 个（当前：1）,兵力点损失少于 1 个（当前：1）,兵力点损失少于 1 个（当前：1）,0,0,dlc6/data/campaigns/desert.usc/scenarios/exporter/objectives.yml#6; dlc6/data/campaigns/desert.usc/scenarios/exporter/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:360
+215,9894,id_sheet_loss_max_step,model,官方阈值 1，计数状态 2,,"[""int"",""int""]","[1,2]",,ok,兵力点损失少于 1 个（当前：2）,兵力点损失少于 1 个（当前：2）,兵力点损失少于 1 个（当前：2）,兵力点损失少于 1 个（当前：2）,0,0,dlc6/data/campaigns/desert.usc/scenarios/exporter/objectives.yml#6; dlc6/data/campaigns/desert.usc/scenarios/exporter/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:360
+216,9896,id_sheet_prisoners,resource,classic 难度 · 关长 12 · 目标附加回合 0 · 开局进度为零,,"[""int"",""int""]","[200,0]",,ok,战俘数至少 200（当前：0）,战俘数至少 200（当前：0）,战俘数至少 200（当前：0）,战俘数至少 200（当前：0）,0,0,base/data/campaigns/west.usc/scenarios/unthinkable/objectives.yml#13; base/data/campaigns/west.usc/scenarios/unthinkable/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:366
+217,9896,id_sheet_prisoners,resource,classic 难度 · 关长 5 · 目标附加回合 0 · 开局进度为零,,"[""int"",""int""]","[3,0]",,ok,战俘数至少 3（当前：0）,战俘数至少 3（当前：0）,战俘数至少 3（当前：0）,战俘数至少 3（当前：0）,0,0,base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/objectives.yml#2; base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:366
+218,9896,id_sheet_prisoners,model,官方阈值 200，计数状态 199,,"[""int"",""int""]","[200,199]",,ok,战俘数至少 200（当前：199）,战俘数至少 200（当前：199）,战俘数至少 200（当前：199）,战俘数至少 200（当前：199）,0,0,base/data/campaigns/west.usc/scenarios/unthinkable/objectives.yml#13; base/data/campaigns/west.usc/scenarios/unthinkable/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:366
+219,9896,id_sheet_prisoners,model,官方阈值 200，计数状态 200,,"[""int"",""int""]","[200,200]",,ok,战俘数至少 200（当前：200）,战俘数至少 200（当前：200）,战俘数至少 200（当前：200）,战俘数至少 200（当前：200）,0,0,base/data/campaigns/west.usc/scenarios/unthinkable/objectives.yml#13; base/data/campaigns/west.usc/scenarios/unthinkable/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:366
+220,9896,id_sheet_prisoners,model,官方阈值 200，计数状态 201,,"[""int"",""int""]","[200,201]",,ok,战俘数至少 200（当前：201）,战俘数至少 200（当前：201）,战俘数至少 200（当前：201）,战俘数至少 200（当前：201）,0,0,base/data/campaigns/west.usc/scenarios/unthinkable/objectives.yml#13; base/data/campaigns/west.usc/scenarios/unthinkable/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:366
+221,9896,id_sheet_prisoners,model,官方阈值 3，计数状态 2,,"[""int"",""int""]","[3,2]",,ok,战俘数至少 3（当前：2）,战俘数至少 3（当前：2）,战俘数至少 3（当前：2）,战俘数至少 3（当前：2）,0,0,base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/objectives.yml#2; base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:366
+222,9896,id_sheet_prisoners,model,官方阈值 3，计数状态 3,,"[""int"",""int""]","[3,3]",,ok,战俘数至少 3（当前：3）,战俘数至少 3（当前：3）,战俘数至少 3（当前：3）,战俘数至少 3（当前：3）,0,0,base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/objectives.yml#2; base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:366
+223,9896,id_sheet_prisoners,model,官方阈值 3，计数状态 4,,"[""int"",""int""]","[3,4]",,ok,战俘数至少 3（当前：4）,战俘数至少 3（当前：4）,战俘数至少 3（当前：4）,战俘数至少 3（当前：4）,0,0,base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/objectives.yml#2; base/data/scenarios/tutorial_7.usc/scenarios/tutorial_7/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:366
+224,9907,id_sheet_take_by,resource,classic 难度 · 关长 11 · 目标附加回合 0,,"[""int""]",[11],,ok,最迟第11回合占领,最迟第11回合占领,最迟第11回合占领,最迟第11回合占领,0,0,base/data/campaigns/france.usc/scenarios/battle_for_bavaria/objectives.yml#8; base/data/campaigns/france.usc/scenarios/battle_for_bavaria/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:347
+225,9907,id_sheet_take_by,resource,classic 难度 · 关长 11 · 目标附加回合 0,,"[""int""]",[11],,ok,最迟第11回合占领,最迟第11回合占领,最迟第11回合占领,最迟第11回合占领,0,0,base/data/campaigns/west.usc/scenarios/battle_for_bavaria/objectives.yml#8; base/data/campaigns/west.usc/scenarios/battle_for_bavaria/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:347
+226,9907,id_sheet_take_by,resource,classic 难度 · 关长 7 · 目标附加回合 0,,"[""int""]",[1],,ok,最迟第1回合占领,最迟第1回合占领,最迟第1回合占领,最迟第1回合占领,0,0,base/data/campaigns/france.usc/scenarios/advance_on_the_ruhr/objectives.yml#2; base/data/campaigns/france.usc/scenarios/advance_on_the_ruhr/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:347
+227,9907,id_sheet_take_by,resource,easy 难度 · 关长 16 · 目标附加回合 2,,"[""int""]",[16],,ok,最迟第16回合占领,最迟第16回合占领,最迟第16回合占领,最迟第16回合占领,0,0,base/data/campaigns/france.usc/scenarios/battle_for_bavaria/objectives.yml#8; base/data/campaigns/france.usc/scenarios/battle_for_bavaria/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:347
+228,9907,id_sheet_take_by,resource,easy 难度 · 关长 16 · 目标附加回合 2,,"[""int""]",[16],,ok,最迟第16回合占领,最迟第16回合占领,最迟第16回合占领,最迟第16回合占领,0,0,base/data/campaigns/west.usc/scenarios/battle_for_bavaria/objectives.yml#8; base/data/campaigns/west.usc/scenarios/battle_for_bavaria/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:347
+229,9907,id_sheet_take_by,resource,easy 难度 · 关长 23 · 目标附加回合 2,,"[""int""]",[23],,ok,最迟第23回合占领,最迟第23回合占领,最迟第23回合占领,最迟第23回合占领,0,0,dlc2/data/campaigns/barbarossa.usc/scenarios/odessa/objectives.yml#1; dlc2/data/campaigns/barbarossa.usc/scenarios/odessa/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:347
+230,9907,id_sheet_take_by,resource,normal 难度 · 关长 14 · 目标附加回合 1,,"[""int""]",[14],,ok,最迟第14回合占领,最迟第14回合占领,最迟第14回合占领,最迟第14回合占领,0,0,base/data/campaigns/france.usc/scenarios/battle_for_bavaria/objectives.yml#8; base/data/campaigns/france.usc/scenarios/battle_for_bavaria/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:347
+231,9907,id_sheet_take_by,resource,normal 难度 · 关长 14 · 目标附加回合 1,,"[""int""]",[14],,ok,最迟第14回合占领,最迟第14回合占领,最迟第14回合占领,最迟第14回合占领,0,0,base/data/campaigns/west.usc/scenarios/battle_for_bavaria/objectives.yml#8; base/data/campaigns/west.usc/scenarios/battle_for_bavaria/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:347
+232,9904,id_sheet_take_by_hold,resource,classic 难度 · 关长 8 · 目标附加回合 0,,"[""int""]",[1],,ok,最迟第1回合占领并守住,最迟第1回合占领并守住,最迟第1回合占领并守住,最迟第1回合占领并守住,0,0,base/data/campaigns/france.usc/scenarios/overlord/objectives.yml#10; base/data/campaigns/france.usc/scenarios/overlord/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:394
+233,9904,id_sheet_take_by_hold,resource,easy 难度 · 关长 25 · 目标附加回合 2,,"[""int""]",[25],,ok,最迟第25回合占领并守住,最迟第25回合占领并守住,最迟第25回合占领并守住,最迟第25回合占领并守住,0,0,dlc2/data/campaigns/barbarossa.usc/scenarios/crimea/objectives.yml#2; dlc2/data/campaigns/barbarossa.usc/scenarios/crimea/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:394
+234,9905,id_sheet_take_by_hold_1_turn,model,四回合前占领，hold=0,,"[""int""]",[4],,ok,最迟第4回合占领，守住1回合,最迟第4回合占领，守住1回合,最迟第4回合占领，守住1回合,最迟第4回合占领，守住1回合,0,0,lib/uoc2/common/sheets/objective_sheet.pyc:397
+235,9906,id_sheet_take_by_hold_turns,resource,classic 难度 · 关长 8 · 目标附加回合 0,,"[""int"",""int""]","[1,1]",,ok,最迟第1回合占领，守至第1回合,最迟第1回合占领，守至第1回合,最迟第1回合占领，守至第1回合,最迟第1回合占领，守至第1回合,0,0,dlc6/data/campaigns/desert.usc/scenarios/greek_disaster/objectives.yml#6; dlc6/data/campaigns/desert.usc/scenarios/greek_disaster/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:400
+236,9906,id_sheet_take_by_hold_turns,resource,easy 难度 · 关长 10 · 目标附加回合 2,,"[""int"",""int""]","[6,7]",,ok,最迟第6回合占领，守至第7回合,最迟第6回合占领，守至第7回合,最迟第6回合占领，守至第7回合,最迟第6回合占领，守至第7回合,0,0,base/data/campaigns/france.usc/scenarios/market_garden/objectives.yml#1; base/data/campaigns/france.usc/scenarios/market_garden/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:400
+238,9930,id_sheet_total,model,关卡结算分数 0,,"[""int""]",[0],,ok,总计：0,总计：0,总计：0,总计：0,0,0,lib/uoc2/common/sheets/score_sheet.pyc:237
+239,9930,id_sheet_total,model,关卡结算分数 100,,"[""int""]",[100],,ok,总计：100,总计：100,总计：100,总计：100,0,0,lib/uoc2/common/sheets/score_sheet.pyc:237
+240,9930,id_sheet_total,model,关卡结算分数 180,,"[""int""]",[180],,ok,总计：180,总计：180,总计：180,总计：180,0,0,lib/uoc2/common/sheets/score_sheet.pyc:237
+241,9925,id_sheet_turn,resource,classic 难度 · 关长 7 · 目标附加回合 0,,"[""int""]",[2],,ok, （第 2 回合）, （第 2 回合）, （第 2 回合）, （第 2 回合）,0,0,base/data/campaigns/france.usc/scenarios/advance_on_the_ruhr/objectives.yml#3; base/data/campaigns/france.usc/scenarios/advance_on_the_ruhr/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:186–190
+242,9925,id_sheet_turn,resource,easy 难度 · 关长 25 · 目标附加回合 2,,"[""int""]",[25],,ok, （第 25 回合）, （第 25 回合）, （第 25 回合）, （第 25 回合）,0,0,dlc2/data/campaigns/barbarossa.usc/scenarios/crimea/objectives.yml#2; dlc2/data/campaigns/barbarossa.usc/scenarios/crimea/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/score_sheet.pyc:138–142
+243,9925,id_sheet_turn,resource,easy 难度 · 关长 25 · 目标附加回合 2,,"[""int""]",[18],,ok, （第 18 回合）, （第 18 回合）, （第 18 回合）, （第 18 回合）,0,0,dlc2/data/campaigns/barbarossa.usc/scenarios/crimea/objectives.yml#3; dlc2/data/campaigns/barbarossa.usc/scenarios/crimea/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:186–190
+244,9925,id_sheet_turn,resource,normal 难度 · 关长 10 · 目标附加回合 1,,"[""int""]",[2],,ok, （第 2 回合）, （第 2 回合）, （第 2 回合）, （第 2 回合）,0,0,base/data/campaigns/france.usc/scenarios/advance_on_the_ruhr/objectives.yml#2; base/data/campaigns/france.usc/scenarios/advance_on_the_ruhr/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/score_sheet.pyc:138–142
+245,9893,id_sheet_unit_kill_turn,resource,classic 难度 · 关长 10 · 目标附加回合 0,,"[""int""]",[1],,ok,最迟第 1 回合消灭单位,最迟第 1 回合消灭单位,最迟第 1 回合消灭单位,最迟第 1 回合消灭单位,0,0,dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_kharkov/objectives.yml#7; dlc4/data/campaigns/stalingrad.usc/scenarios/3rd_kharkov/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:357
+246,9893,id_sheet_unit_kill_turn,resource,easy 难度 · 关长 12 · 目标附加回合 2,,"[""int""]",[8],,ok,最迟第 8 回合消灭单位,最迟第 8 回合消灭单位,最迟第 8 回合消灭单位,最迟第 8 回合消灭单位,0,0,dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_south/objectives.yml#7; dlc8/data/campaigns/zitadelle.usc/scenarios/zitadelle_south/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:357
+247,9891,id_sheet_unit_survive_turn,resource,classic 难度 · 关长 9 · 目标附加回合 0,,"[""int""]",[6],,ok,存活至第 6 回合,存活至第 6 回合,存活至第 6 回合,存活至第 6 回合,0,0,dlc4/data/campaigns/stalingrad.usc/scenarios/gewitterwolke/objectives.yml#7; dlc4/data/campaigns/stalingrad.usc/scenarios/gewitterwolke/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:352
+248,9891,id_sheet_unit_survive_turn,resource,easy 难度 · 关长 14 · 目标附加回合 2,,"[""int""]",[8],,ok,存活至第 8 回合,存活至第 8 回合,存活至第 8 回合,存活至第 8 回合,0,0,dlc4/data/campaigns/stalingrad.usc/scenarios/gewitterwolke/objectives.yml#7; dlc4/data/campaigns/stalingrad.usc/scenarios/gewitterwolke/main.yml; base/config/game.yml:22–27; lib/uoc2/common/sheets/objective_sheet.pyc:352
+249,5224,id_skipped_scenarios_france,model,仅一条该官方免费替代路线触发未参加关卡补偿,,"[""int"",""int""]","[200,200]",,ok,"你在夏末成功打通了通往安特卫普的道路，获得 200 分和 200 点声望。
+“斯海尔德河”关卡将被跳过。
+加拿大第1集团军已推进至默兹河，现正沿河布防。
+","你在夏末成功打通了通往安特卫普的道路，获得 200 分和 200 点声望。
+“斯海尔德河”关卡将被跳过。
+加拿大第1集团军已推进至默兹河，现正沿河布防。
+","你在夏末成功打通了通往安特卫普的道路，获得 200 分和 200 点声望。
+“斯海尔德河”关卡将被跳过。
+加拿大第1集团军已推进至默兹河，现正沿河布防。
+","你在夏末成功打通了通往安特卫普的道路，获得 200 分和 200 点声望。
+“斯海尔德河”关卡将被跳过。
+加拿大第1集团军已推进至默兹河，现正沿河布防。
+",0,0,base/data/campaigns/france.usc/fronts/france/conferences/c_44_10.yml#s_44_10_france_1; lib/uoc2/state/campaign/campaign.pyc:526–539; lib/uoc2/main_screen/campaign_ctrl.pyc:811–825
+250,5224,id_skipped_scenarios_france,model,仅一条该官方免费替代路线触发未参加关卡补偿,,"[""int"",""int""]","[200,200]",,ok,"你在夏末成功打通了通往安特卫普的道路，获得 200 分和 200 点声望。
+“斯海尔德河”关卡将被跳过。
+加拿大第1集团军已推进至默兹河，现正沿河布防。
+","你在夏末成功打通了通往安特卫普的道路，获得 200 分和 200 点声望。
+“斯海尔德河”关卡将被跳过。
+加拿大第1集团军已推进至默兹河，现正沿河布防。
+","你在夏末成功打通了通往安特卫普的道路，获得 200 分和 200 点声望。
+“斯海尔德河”关卡将被跳过。
+加拿大第1集团军已推进至默兹河，现正沿河布防。
+","你在夏末成功打通了通往安特卫普的道路，获得 200 分和 200 点声望。
+“斯海尔德河”关卡将被跳过。
+加拿大第1集团军已推进至默兹河，现正沿河布防。
+",0,0,base/data/campaigns/west.usc/fronts/france/conferences/c_44_10.yml#s_44_10_france_1; lib/uoc2/state/campaign/campaign.pyc:526–539; lib/uoc2/main_screen/campaign_ctrl.pyc:811–825
+251,5225,id_skipped_scenarios_italy,model,仅一条该官方免费替代路线触发未参加关卡补偿,,"[""int"",""int""]","[160,160]",,ok,"由于你在1944年1月成功突破古斯塔夫防线，获得了
+160分和160点声望。“第四次卡西诺”关卡将被跳过。
+盟军在罗马以北驻守，等待天气转好。
+","你在1944年1月成功突破古斯塔夫防线，获得 160 分和 160 点声望。
+将跳过“第4次卡西诺战役”关卡。
+盟军正驻守在罗马以北，等待天气好转。
+","你在1944年1月成功突破古斯塔夫防线，获得 160 分和 160 点声望。
+将跳过“第4次卡西诺战役”关卡。
+盟军正驻守在罗马以北，等待天气好转。
+","你在1944年1月成功突破古斯塔夫防线，获得 160 分和 160 点声望。
+将跳过“第4次卡西诺战役”关卡。
+盟军正驻守在罗马以北，等待天气好转。
+",0,0,base/data/campaigns/west.usc/fronts/italy/conferences/c_44_05.yml#s_44_05_italy_0; lib/uoc2/state/campaign/campaign.pyc:526–539; lib/uoc2/main_screen/campaign_ctrl.pyc:811–825
+252,5226,id_skipped_scenarios_south,model,仅一条该官方免费替代路线触发未参加关卡补偿,,"[""int"",""int""]","[250,250]",,ok,"你提前攻占了塞瓦斯托波尔，获得 250 分和 250 点声望。
+","你提前攻占了塞瓦斯托波尔，获得 250 分和 250 点声望。
+","你提前攻占了塞瓦斯托波尔，获得 250 分和 250 点声望。
+","你提前攻占了塞瓦斯托波尔，获得 250 分和 250 点声望。
+",0,0,dlc2/data/campaigns/barbarossa.usc/fronts/south/conferences/c_41_11.yml#s_41_11_south_A; lib/uoc2/state/campaign/campaign.pyc:526–539; lib/uoc2/main_screen/campaign_ctrl.pyc:811–825
+253,5060,id_subgroup_copy_scenario_cmp,resource,复制关卡时上级战役文档文件名的干名,,"[""str""]","[""berlin""]",,ok,复制为独立剧本（berlin）,复制为独立剧本（berlin）,复制为独立剧本（berlin）,复制为独立剧本（berlin）,0,0,dlc9/data/campaigns/berlin.usc/main.yml; lib/uoc2/main_screen/ctrl.pyc:1742
+254,5059,id_subgroup_edit_scenario_cmp,model,编辑可写同名战役文档时使用的干名,,"[""str""]","[""berlin""]",,ok,编辑战役剧本（berlin）,编辑战役剧本（berlin）,编辑战役剧本（berlin）,编辑战役剧本（berlin）,0,0,dlc9/data/campaigns/berlin.usc/main.yml; lib/uoc2/main_screen/ctrl.pyc:1715
+255,5053,id_subgroup_test_play,resource,测试关卡列表以柏林战役显示名作标题,,"[""str""]","[""东线大捷（柏林）""]",id_campaign_name_c_berlin_p_dlc9,ok,试玩（东线大捷（柏林））,试玩（东线大捷（柏林））,试玩（东线大捷（柏林））,试玩（东线大捷（柏林））,0,0,dlc9/data/campaigns/berlin.usc/locale.yml; lib/uoc2/main_screen/ctrl.pyc:1421
+256,5081,id_subtitle_campaign,model,新增关卡的战役干名,,"[""str""]","[""berlin""]",,ok,战役“berlin”,战役“berlin”,战役“berlin”,战役“berlin”,0,0,dlc9/data/campaigns/berlin.usc/main.yml; lib/uoc2/main_screen/ctrl.pyc:587
+257,8726,id_super_tooltip_cost_text,resource,已持有可回收卡牌,,"[""int""]",[50],,ok,"卡牌的回收价值为 50。
+","卡牌的回收价值为 50。
+","卡牌的回收价值为 50。
+","卡牌的回收价值为 50。
+",0,0,base/data/entity_types/cards/divisional_para_allies_82.yml#recoup; lib/uoc2/common/deck_ctrl.pyc:786
+258,8726,id_super_tooltip_cost_text,resource,已持有可回收卡牌,,"[""int""]",[5],,ok,"卡牌的回收价值为 5。
+","卡牌的回收价值为 5。
+","卡牌的回收价值为 5。
+","卡牌的回收价值为 5。
+",0,0,base/data/entity_types/cards/long_range_recon_allies.yml#recoup; lib/uoc2/common/deck_ctrl.pyc:786
+259,8725,id_super_tooltip_cost_text_store,resource,可购买卡牌的声望价格与回收价值,,"[""int"",""int""]","[120,50]",,ok,"购买卡牌需花费 120 声望，回收价值为 50。
+","购买卡牌需花费 120 声望，回收价值为 50。
+","购买卡牌需花费 120 声望，回收价值为 50。
+","购买卡牌需花费 120 声望，回收价值为 50。
+",0,0,"base/data/entity_types/cards/divisional_para_allies_82.yml#cost,recoup; lib/uoc2/common/deck_ctrl.pyc:781"
+260,8725,id_super_tooltip_cost_text_store,resource,可购买卡牌的声望价格与回收价值,,"[""int"",""int""]","[10,5]",,ok,"购买卡牌需花费 10 声望，回收价值为 5。
+","购买卡牌需花费 10 声望，回收价值为 5。
+","购买卡牌需花费 10 声望，回收价值为 5。
+","购买卡牌需花费 10 声望，回收价值为 5。
+",0,0,"base/data/entity_types/cards/long_range_recon_allies.yml#cost,recoup; lib/uoc2/common/deck_ctrl.pyc:781"
+261,8699,id_super_tooltip_difficulty_bullet_deck_size,resource,classic 的卡组容量,,"[""int""]",[4],,ok, • 牌组容量：4, • 牌组容量：4, • 牌组容量：4, • 牌组容量：4,0,0,"lib/uoc2/state/constants.pyc:70; lib/uoc2/main_screen/ctrl.pyc:2384,2395,2406,2408,2417"
+262,8699,id_super_tooltip_difficulty_bullet_deck_size,resource,easy 的卡组容量,,"[""int""]",[5],,ok, • 牌组容量：5, • 牌组容量：5, • 牌组容量：5, • 牌组容量：5,0,0,"lib/uoc2/state/constants.pyc:70; lib/uoc2/main_screen/ctrl.pyc:2384,2395,2406,2408,2417"
+263,8699,id_super_tooltip_difficulty_bullet_deck_size,resource,hard 的卡组容量,,"[""int""]",[3],,ok, • 牌组容量：3, • 牌组容量：3, • 牌组容量：3, • 牌组容量：3,0,0,"lib/uoc2/state/constants.pyc:70; lib/uoc2/main_screen/ctrl.pyc:2384,2395,2406,2408,2417"
+264,8699,id_super_tooltip_difficulty_bullet_deck_size,resource,normal 的卡组容量,,"[""int""]",[5],,ok, • 牌组容量：5, • 牌组容量：5, • 牌组容量：5, • 牌组容量：5,0,0,"lib/uoc2/state/constants.pyc:70; lib/uoc2/main_screen/ctrl.pyc:2384,2395,2406,2408,2417"
+265,8701,id_super_tooltip_difficulty_bullet_extra_prestige,resource,easy 难度的规则差额,,"[""int""]",[100],,ok, • 战役会议额外声望：+100, • 战役会议额外声望：+100, • 战役会议额外声望：+100, • 战役会议额外声望：+100,0,0,base/config/game.yml#extra_prestige_on_conference_start; lib/uoc2/main_screen/ctrl.pyc:2386; lib/uoc2/main_screen/ctrl.pyc:2417
+266,8701,id_super_tooltip_difficulty_bullet_extra_prestige,resource,normal 难度的规则差额,,"[""int""]",[50],,ok, • 战役会议额外声望：+50, • 战役会议额外声望：+50, • 战役会议额外声望：+50, • 战役会议额外声望：+50,0,0,base/config/game.yml#extra_prestige_on_conference_start; lib/uoc2/main_screen/ctrl.pyc:2386; lib/uoc2/main_screen/ctrl.pyc:2417
+267,8700,id_super_tooltip_difficulty_bullet_free_cards,resource,easy 免费卡张数,,"[""int""]",[2],,ok, • 战役会议免费卡牌：2, • 战役会议免费卡牌：2, • 战役会议免费卡牌：2, • 战役会议免费卡牌：2,0,0,"lib/uoc2/state/constants.pyc:72; lib/uoc2/main_screen/ctrl.pyc:2385,2396,2417"
+268,8700,id_super_tooltip_difficulty_bullet_free_cards,resource,normal 免费卡张数,,"[""int""]",[1],,ok, • 战役会议免费卡牌：1, • 战役会议免费卡牌：1, • 战役会议免费卡牌：1, • 战役会议免费卡牌：1,0,0,"lib/uoc2/state/constants.pyc:72; lib/uoc2/main_screen/ctrl.pyc:2385,2396,2417"
+269,8704,id_super_tooltip_difficulty_bullet_hq_range,resource,easy 难度的规则差额,,"[""int""]",[2],,ok, • 司令部指挥范围加成：+2辆卡车, • 司令部指挥范围加成：+2辆卡车, • 司令部指挥范围加成：+2辆卡车, • 司令部指挥范围加成：+2辆卡车,0,0,base/config/game.yml#extra_trucks_on_scenario_start; lib/uoc2/main_screen/ctrl.pyc:2392; lib/uoc2/main_screen/ctrl.pyc:2417
+270,8704,id_super_tooltip_difficulty_bullet_hq_range,resource,normal 难度的规则差额,,"[""int""]",[1],,ok, • 司令部指挥范围加成：+1辆卡车, • 司令部指挥范围加成：+1辆卡车, • 司令部指挥范围加成：+1辆卡车, • 司令部指挥范围加成：+1辆卡车,0,0,base/config/game.yml#extra_trucks_on_scenario_start; lib/uoc2/main_screen/ctrl.pyc:2392; lib/uoc2/main_screen/ctrl.pyc:2417
+271,8702,id_super_tooltip_difficulty_bullet_turns_objectives,resource,easy 难度的规则差额,,"[""int""]",[2],,ok, • 完成目标的回合限制：+2, • 完成目标的回合限制：+2, • 完成目标的回合限制：+2, • 完成目标的回合限制：+2,0,0,base/config/game.yml#extra_turns_on_objectives; lib/uoc2/main_screen/ctrl.pyc:2388; lib/uoc2/main_screen/ctrl.pyc:2417
+272,8702,id_super_tooltip_difficulty_bullet_turns_objectives,resource,normal 难度的规则差额,,"[""int""]",[1],,ok, • 完成目标的回合限制：+1, • 完成目标的回合限制：+1, • 完成目标的回合限制：+1, • 完成目标的回合限制：+1,0,0,base/config/game.yml#extra_turns_on_objectives; lib/uoc2/main_screen/ctrl.pyc:2388; lib/uoc2/main_screen/ctrl.pyc:2417
+273,8703,id_super_tooltip_difficulty_bullet_turns_scenario,resource,easy 难度的规则差额,,"[""int""]",[5],,ok, • 关卡回合上限：+5, • 关卡回合上限：+5, • 关卡回合上限：+5, • 关卡回合上限：+5,0,0,base/config/game.yml#extra_turns_on_scenario_length; lib/uoc2/main_screen/ctrl.pyc:2390; lib/uoc2/main_screen/ctrl.pyc:2417
+274,8703,id_super_tooltip_difficulty_bullet_turns_scenario,resource,normal 难度的规则差额,,"[""int""]",[3],,ok, • 关卡回合上限：+3, • 关卡回合上限：+3, • 关卡回合上限：+3, • 关卡回合上限：+3,0,0,base/config/game.yml#extra_turns_on_scenario_length; lib/uoc2/main_screen/ctrl.pyc:2390; lib/uoc2/main_screen/ctrl.pyc:2417
+275,8335,id_super_tooltip_motor_pool_move,resource,单位正在使用汽车运输队的移动力提示,,"[""int""]",[2],,ok,车辆调度场：扩展移动+2点移动力。,车辆调度场：扩展移动+2点移动力。,车辆调度场：扩展移动+2点移动力。,车辆调度场：扩展移动+2点移动力。,0,0,base/config/game.yml:34; lib/uoc2/common/tooltips.pyc:64–68
+276,9844,id_surrendered_nation,model,意大利阵营投降时的通知,,"[""str""]","[""意大利""]",id_italian_name_brief,ok,意大利投降,意大利投降,意大利投降,意大利投降,0,0,base/data/entity_types/nationalities.yml#italian; lib/uoc2/game_world/ctrl.pyc:2160
+279,440,id_this_hq_movement_fixed,resource,司令部模板的固定范围或移动力,,"[""int""]",[3],,ok,该司令部每回合的移动力固定为 3 点,该司令部每回合的移动力固定为 3 点,该司令部每回合的移动力固定为 3 点,该司令部每回合的移动力固定为 3 点,0,0,base/data/entity_types/hq_types/sov_hq_dlc8.yml#fixed_movement; lib/uoc2/main_screen/campaign_ctrl.pyc:2054
+280,438,id_this_hq_range_fixed,resource,司令部模板的固定范围或移动力,,"[""int""]",[5],,ok,该司令部的指挥范围固定为 5 点移动力,该司令部的指挥范围固定为 5 点移动力,该司令部的指挥范围固定为 5 点移动力,该司令部的指挥范围固定为 5 点移动力,0,0,base/data/entity_types/hq_types/sov_hq_dlc9_tank.yml#fixed_range; lib/uoc2/main_screen/campaign_ctrl.pyc:2045
+281,9268,id_tooltip_eq_infantry_1,resource,装备与本国国籍一致,,"[""str""]","[""苏联""]",id_soviet_name_brief,ok,相当于 苏联 个步兵兵力点。,相当于 苏联 个步兵兵力点。,相当于 苏联 个步兵兵力点。,相当于 苏联 个步兵兵力点。,0,0,base/data/entity_types/nationalities.yml#soviet; lib/uoc2/game_world/hq_ctrl.pyc:1190–1194
+282,9269,id_tooltip_eq_infantry_2,resource,母国装备用于关联国单位,,"[""str"",""str""]","[""英国"",""波兰""]",id_uk_name_brief id_polish_name_brief,ok,可与 英国 份装甲装备组合，组成 波兰 个装甲兵力点。,可与 英国 份装甲装备组合，组成 波兰 个装甲兵力点。,可与 英国 份装甲装备组合，组成 波兰 个装甲兵力点。,可与 英国 份装甲装备组合，组成 波兰 个装甲兵力点。,0,0,base/data/entity_types/nationalities.yml#polish; lib/uoc2/game_world/hq_ctrl.pyc:1190–1197
+283,9269,id_tooltip_eq_infantry_2,resource,母国装备用于关联国单位,,"[""str"",""str""]","[""苏联"",""波兰""]",id_soviet_name_brief id_polish_name_brief,ok,可与 苏联 份装甲装备组合，组成 波兰 个装甲兵力点。,可与 苏联 份装甲装备组合，组成 波兰 个装甲兵力点。,可与 苏联 份装甲装备组合，组成 波兰 个装甲兵力点。,可与 苏联 份装甲装备组合，组成 波兰 个装甲兵力点。,0,0,base/data/entity_types/nationalities.yml#polish_s; lib/uoc2/game_world/hq_ctrl.pyc:1190–1197
+284,9277,id_tooltip_step_armor,model,混合单位的装备数和供应国籍,,"[""int"",""str""]","[1,""英国""]",id_uk_name_brief,ok,1 份 英国 装甲装备,1 份 英国 装甲装备,1 份 英国 装甲装备,1 份 英国 装甲装备,0,0,base/data/entity_types/nationalities.yml#polish; lib/uoc2/common/tooltips.pyc:265–276
+285,9277,id_tooltip_step_armor,model,混合单位的装备数和供应国籍,,"[""int"",""str""]","[2,""英国""]",id_uk_name_brief,ok,2 份 英国 装甲装备,2 份 英国 装甲装备,2 份 英国 装甲装备,2 份 英国 装甲装备,0,0,base/data/entity_types/nationalities.yml#polish; lib/uoc2/common/tooltips.pyc:265–276
+286,9277,id_tooltip_step_armor,model,混合单位的装备数和供应国籍,,"[""int"",""str""]","[1,""苏联""]",id_soviet_name_brief,ok,1 份 苏联 装甲装备,1 份 苏联 装甲装备,1 份 苏联 装甲装备,1 份 苏联 装甲装备,0,0,base/data/entity_types/nationalities.yml#polish_s; lib/uoc2/common/tooltips.pyc:265–276
+287,9277,id_tooltip_step_armor,model,混合单位的装备数和供应国籍,,"[""int"",""str""]","[2,""苏联""]",id_soviet_name_brief,ok,2 份 苏联 装甲装备,2 份 苏联 装甲装备,2 份 苏联 装甲装备,2 份 苏联 装甲装备,0,0,base/data/entity_types/nationalities.yml#polish_s; lib/uoc2/common/tooltips.pyc:265–276
+288,9277,id_tooltip_step_armor,model,混合单位的装备数和供应国籍,,"[""int"",""str""]","[1,""苏联""]",id_soviet_name_brief,ok,1 份 苏联 装甲装备,1 份 苏联 装甲装备,1 份 苏联 装甲装备,1 份 苏联 装甲装备,0,0,base/data/entity_types/nationalities.yml#soviet; lib/uoc2/common/tooltips.pyc:265–276
+289,9277,id_tooltip_step_armor,model,混合单位的装备数和供应国籍,,"[""int"",""str""]","[2,""苏联""]",id_soviet_name_brief,ok,2 份 苏联 装甲装备,2 份 苏联 装甲装备,2 份 苏联 装甲装备,2 份 苏联 装甲装备,0,0,base/data/entity_types/nationalities.yml#soviet; lib/uoc2/common/tooltips.pyc:265–276
+290,9276,id_tooltip_step_infantry,resource,步兵步数国籍,,"[""str""]","[""波兰""]",id_polish_name_brief,ok,1 份 波兰 步兵成分,1 份 波兰 步兵成分,1 份 波兰 步兵成分,1 份 波兰 步兵成分,0,0,base/data/entity_types/nationalities.yml#polish; lib/uoc2/common/tooltips.pyc:258–263
+291,9276,id_tooltip_step_infantry,resource,步兵步数国籍,,"[""str""]","[""波兰""]",id_polish_name_brief,ok,1 份 波兰 步兵成分,1 份 波兰 步兵成分,1 份 波兰 步兵成分,1 份 波兰 步兵成分,0,0,base/data/entity_types/nationalities.yml#polish_s; lib/uoc2/common/tooltips.pyc:258–263
+292,9276,id_tooltip_step_infantry,resource,步兵步数国籍,,"[""str""]","[""苏联""]",id_soviet_name_brief,ok,1 份 苏联 步兵成分,1 份 苏联 步兵成分,1 份 苏联 步兵成分,1 份 苏联 步兵成分,0,0,base/data/entity_types/nationalities.yml#soviet; lib/uoc2/common/tooltips.pyc:258–263
+293,9828,id_transient_message_reorg,model,把后备步兵补充给编制的短消息,,"[""int"",""str"",""str"",""str""]","[3,""苏联"",""步兵"",""1 回合""]",id_soviet_name_brief id_equipment_type_infantry idp_n_turns_caps,ok,+3 苏联 步兵，可用时间：1 回合,+3 苏联 步兵，可用时间：1 回合,+3 苏联 步兵，可用时间：1 回合,+3 苏联 步兵，可用时间：1 回合,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.force_pool; lib/uoc2/game_world/ctrl.pyc:1909–1921
+294,9828,id_transient_message_reorg,model,把后备步兵补充给编制的短消息,,"[""int"",""str"",""str"",""str""]","[3,""苏联"",""步兵"",""2 回合""]",id_soviet_name_brief id_equipment_type_infantry idp_n_turns_caps,ok,+3 苏联 步兵，可用时间：2 回合,+3 苏联 步兵，可用时间：2 回合,+3 苏联 步兵，可用时间：2 回合,+3 苏联 步兵，可用时间：2 回合,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.force_pool; lib/uoc2/game_world/ctrl.pyc:1909–1921
+295,9843,id_turn_cap,resource,卡塞林在途的非洲军部队到达回合,,"[""int""]",[2],,ok,第 2 回合,第 2 回合,第 2 回合,第 2 回合,0,0,dlc7/data/campaigns/fox.usc/scenarios/kasserine/hqs.yml#1; dlc7/data/campaigns/fox.usc/scenarios/kasserine/enroute_units.yml#69; lib/uoc2/game_world/ctrl.pyc:4088–4090
+296,9838,id_unit_kia_by_supply,model,断补导致该单位损失的代表样本,,"[""str""]","[""近卫第14步兵军""]",id_unit_name_brief_14_dot__Guards_Rifle_Corps,ok,近卫第14步兵军 被歼灭（缺乏补给）,近卫第14步兵军 被歼灭（缺乏补给）,近卫第14步兵军 被歼灭（缺乏补给）,近卫第14步兵军 被歼灭（缺乏补给）,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/units.yml#505; lib/uoc2/game_world/ctrl.pyc:3940
+297,10116,id_variant_name,resource,官方资源对应的编辑器标识样本,,"[""str""]","[""banska_bystrica2""]",,ok,变体名称：banska_bystrica2,变体名称：banska_bystrica2,变体名称：banska_bystrica2,变体名称：banska_bystrica2,0,0,dlc9/data/campaigns/berlin.usc/scenarios/balaton/variants/banska_bystrica2/main.yml; lib/uoc2/scenario_editor/ctrl.pyc:766
+298,5111,id_wrn_aspect_ratio,resource,窗口宽高比超限,,"[""float"",""float""]","[1.0,4.0]",,ok,宽高比不能小于 1.0 或大于 4.0,宽高比不能小于 1.0 或大于 4.0,宽高比不能小于 1.0 或大于 4.0,宽高比不能小于 1.0 或大于 4.0,0,0,base/config/constants.yml:7–8; lib/uoc2/main_screen/opt_ctrl.pyc:340–345
+299,5227,id_wrn_corrupted_save,model,存档损毁流程的假设路径,,"[""str""]","[""campaigns/test_campaign.usg""]",,ok,"存档“campaigns/test_campaign.usg”已损坏，无法加载。
+","存档“campaigns/test_campaign.usg”已损坏，无法加载。
+","存档“campaigns/test_campaign.usg”已损坏，无法加载。
+","存档“campaigns/test_campaign.usg”已损坏，无法加载。
+",0,0,lib/uoc2/main_screen/ctrl.pyc:1480
+300,5228,id_wrn_corrupted_save_backup,model,恢复损毁存档时备份显示,,"[""str"",""str""]","[""test_campaign.usg"",""1944-01-14 12:00:00""]",,ok,"存档“test_campaign.usg”已损坏，无法加载。
+是否使用时间戳为 1944-01-14 12:00:00 的备份覆盖该存档？
+","存档“test_campaign.usg”已损坏，无法加载。
+是否使用时间戳为 1944-01-14 12:00:00 的备份覆盖该存档？
+","存档“test_campaign.usg”已损坏，无法加载。
+是否使用时间戳为 1944-01-14 12:00:00 的备份覆盖该存档？
+","存档“test_campaign.usg”已损坏，无法加载。
+是否使用时间戳为 1944-01-14 12:00:00 的备份覆盖该存档？
+",0,0,lib/uoc2/main_screen/ctrl.pyc:1446–1448
+301,5270,id_wrn_invalid_scenario_uv,resource,关卡坐标输入不是整数对或超出地图边界,,"[""int"",""int"",""int"",""int""]","[5,5,503,368]",,ok,"剧本 UV 坐标由两个用英文逗号分隔的数字组成，范围从 [5, 5] 到 (503, 368)","剧本 UV 坐标由两个用英文逗号分隔的数字组成，范围从 [5, 5] 到 (503, 368)","剧本 UV 坐标由两个用英文逗号分隔的数字组成，范围从 [5, 5] 到 (503, 368)","剧本 UV 坐标由两个用英文逗号分隔的数字组成，范围从 [5, 5] 到 (503, 368)",0,0,base/data/maps/europe_10/map.yml#hexmap.size; lib/uoc2/state/campaign/tools.pyc:5; lib/uoc2/main_screen/ctrl.pyc:665–678
+302,5271,id_wrn_map_exists,model,输入与官方地图同名的冲突测试,,"[""str""]","[""europe_10""]",,ok,地图europe_10已存在！,地图europe_10已存在！,地图europe_10已存在！,地图europe_10已存在！,0,0,base/data/maps/europe_10/map.yml; lib/uoc2/main_screen/ctrl.pyc:523
+303,5269,id_wrn_scenario_exists,model,输入与已有资源同名的冲突测试,,"[""str""]","[""leningrad_novgorod""]",,ok,剧本leningrad_novgorod已存在！,剧本leningrad_novgorod已存在！,剧本leningrad_novgorod已存在！,剧本leningrad_novgorod已存在！,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/main.yml; lib/uoc2/main_screen/ctrl.pyc:649
+304,10279,id_ws_item_visibility,resource,工坊编辑器本地可见度菜单,,"[""str""]","[""0 - private""]",,ok,物品可见性：0 - private,物品可见性：0 - private,物品可见性：0 - private,物品可见性：0 - private,0,0,"lib/uoc2/scenario_editor/edit_ctrl.pyc:369–372,389–393,409,490"
+305,10279,id_ws_item_visibility,resource,工坊编辑器本地可见度菜单,,"[""str""]","[""1 - friends only""]",,ok,物品可见性：1 - friends only,物品可见性：1 - friends only,物品可见性：1 - friends only,物品可见性：1 - friends only,0,0,"lib/uoc2/scenario_editor/edit_ctrl.pyc:369–372,389–393,409,490"
+306,10279,id_ws_item_visibility,resource,工坊编辑器本地可见度菜单,,"[""str""]","[""2 - public""]",,ok,物品可见性：2 - public,物品可见性：2 - public,物品可见性：2 - public,物品可见性：2 - public,0,0,"lib/uoc2/scenario_editor/edit_ctrl.pyc:369–372,389–393,409,490"
+307,5332,idp_goodie_air_attack,resource,easy 难度重开关卡补偿,default,"[""int""]",[1],,ok,每回合 1 次空袭,每回合 1 次空袭,每回合 1 次空袭,每回合 1 次空袭,0,0,"base/data/campaigns/france.usc/restart_scenario.yml#easy.air_attack; lib/uoc2/game_world/ctrl.pyc:3040–3043,3076–3087"
+308,5332,idp_goodie_air_attack,resource,easy 难度重开关卡补偿,default,"[""int""]",[2],,ok,每回合 2 次空袭,每回合 2 次空袭,每回合 2 次空袭,每回合 2 次空袭,0,0,"dlc3/data/campaigns/moscow.usc/restart_scenario.yml#easy.air_attack; lib/uoc2/game_world/ctrl.pyc:3040–3043,3076–3087"
+309,5326,idp_goodie_engineer_specs,resource,easy 难度重开关卡补偿,default,"[""int""]",[1],,ok,每个司令部获得 1 支工兵配属分队,每个司令部获得 1 支工兵配属分队,每个司令部获得 1 支工兵配属分队,每个司令部获得 1 支工兵配属分队,0,0,"base/data/campaigns/france.usc/restart_scenario.yml#easy.engineer_specs; lib/uoc2/game_world/ctrl.pyc:3040–3043,3076–3087"
+310,5326,idp_goodie_engineer_specs,resource,easy 难度重开关卡补偿,default,"[""int""]",[2],,ok,每个司令部获得 2 支工兵配属分队,每个司令部获得 2 支工兵配属分队,每个司令部获得 2 支工兵配属分队,每个司令部获得 2 支工兵配属分队,0,0,"dlc3/data/campaigns/moscow.usc/restart_scenario.yml#easy.engineer_specs; lib/uoc2/game_world/ctrl.pyc:3040–3043,3076–3087"
+311,5336,idp_goodie_flying_artillery,resource,normal 难度重开关卡补偿,default,"[""int""]",[1],,ok,1 次空中炮击,1 次空中炮击,1 次空中炮击,1 次空中炮击,0,0,"dlc1/data/campaigns/blitzkrieg.usc/restart_scenario.yml#normal.flying_artillery; lib/uoc2/game_world/ctrl.pyc:3040–3043,3076–3087"
+312,5328,idp_goodie_infantry_steps,resource,easy 难度重开关卡补偿,default,"[""int""]",[3],,ok,每个司令部获得 3 个步兵兵力点,每个司令部获得 3 个步兵兵力点,每个司令部获得 3 个步兵兵力点,每个司令部获得 3 个步兵兵力点,0,0,"base/data/campaigns/france.usc/restart_scenario.yml#easy.infantry_steps; lib/uoc2/game_world/ctrl.pyc:3040–3043,3076–3087"
+313,5328,idp_goodie_infantry_steps,resource,easy 难度重开关卡补偿,default,"[""int""]",[6],,ok,每个司令部获得 6 个步兵兵力点,每个司令部获得 6 个步兵兵力点,每个司令部获得 6 个步兵兵力点,每个司令部获得 6 个步兵兵力点,0,0,"dlc10/data/campaigns/ardennes.usc/restart_scenario.yml#easy.infantry_steps; lib/uoc2/game_world/ctrl.pyc:3040–3043,3076–3087"
+314,5334,idp_goodie_saturation_strike,resource,normal 难度重开关卡补偿,default,"[""int""]",[1],,ok,1 次饱和打击,1 次饱和打击,1 次饱和打击,1 次饱和打击,0,0,"base/data/campaigns/france.usc/restart_scenario.yml#normal.saturation_strike; lib/uoc2/game_world/ctrl.pyc:3040–3043,3076–3087"
+315,5330,idp_goodie_trucks,resource,easy 难度重开关卡补偿,default,"[""int""]",[2],,ok,2 辆支援卡车,2 辆支援卡车,2 辆支援卡车,2 辆支援卡车,0,0,"base/data/campaigns/france.usc/restart_scenario.yml#easy.trucks; lib/uoc2/game_world/ctrl.pyc:3040–3043,3076–3087"
+316,5330,idp_goodie_trucks,resource,normal 难度重开关卡补偿,default,"[""int""]",[1],,ok,1 辆支援卡车,1 辆支援卡车,1 辆支援卡车,1 辆支援卡车,0,0,"base/data/campaigns/france.usc/restart_scenario.yml#normal.trucks; lib/uoc2/game_world/ctrl.pyc:3040–3043,3076–3087"
+317,5002,idp_msg_combat_kia,model,战斗损失 1 步,default,"[""int""]",[1],,ok,损失 1,损失 1,损失 1,损失 1,0,0,lib/uoc2/common/animations/common.pyc:145–186
+318,5002,idp_msg_combat_kia,model,战斗损失 2 步,default,"[""int""]",[2],,ok,损失 2,损失 2,损失 2,损失 2,0,0,lib/uoc2/common/animations/common.pyc:145–186
+319,5002,idp_msg_combat_kia,model,战斗损失 6 步,default,"[""int""]",[6],,ok,损失 6,损失 6,损失 6,损失 6,0,0,lib/uoc2/common/animations/common.pyc:145–186
+320,5003,idp_msg_combat_sup,model,战斗压制 1 步,default,"[""int""]",[1],,ok,受压制 1,受压制 1,受压制 1,受压制 1,0,0,lib/uoc2/common/animations/common.pyc:145–186
+321,5003,idp_msg_combat_sup,model,战斗压制 2 步,default,"[""int""]",[2],,ok,受压制 2,受压制 2,受压制 2,受压制 2,0,0,lib/uoc2/common/animations/common.pyc:145–186
+322,5003,idp_msg_combat_sup,model,战斗压制 6 步,default,"[""int""]",[6],,ok,受压制 6,受压制 6,受压制 6,受压制 6,0,0,lib/uoc2/common/animations/common.pyc:145–186
+323,9866,idp_n_enemy_units_located,model,单位移动时发现 1 个敌方单位,default,"[""int""]",[1],,ok,已发现 1 个敌军单位,已发现 1 个敌军单位,已发现 1 个敌军单位,已发现 1 个敌军单位,0,0,lib/uoc2/common/animations/unit_move.pyc:323–326
+324,9866,idp_n_enemy_units_located,model,单位移动时发现 2 个敌方单位,default,"[""int""]",[2],,ok,已发现 2 个敌军单位,已发现 2 个敌军单位,已发现 2 个敌军单位,已发现 2 个敌军单位,0,0,lib/uoc2/common/animations/unit_move.pyc:323–326
+325,9866,idp_n_enemy_units_located,model,单位移动时发现 6 个敌方单位,default,"[""int""]",[6],,ok,已发现 6 个敌军单位,已发现 6 个敌军单位,已发现 6 个敌军单位,已发现 6 个敌军单位,0,0,lib/uoc2/common/animations/unit_move.pyc:323–326
+326,9864,idp_n_enemy_units_located_start_turn,model,回合开始时发现 1 个敌方单位,default,"[""int""]",[1],,ok,情报：已发现 1 个敌军单位,情报：已发现 1 个敌军单位,情报：已发现 1 个敌军单位,情报：已发现 1 个敌军单位,0,0,lib/uoc2/game_world/ctrl.pyc:3883
+327,9864,idp_n_enemy_units_located_start_turn,model,回合开始时发现 2 个敌方单位,default,"[""int""]",[2],,ok,情报：已发现 2 个敌军单位,情报：已发现 2 个敌军单位,情报：已发现 2 个敌军单位,情报：已发现 2 个敌军单位,0,0,lib/uoc2/game_world/ctrl.pyc:3883
+328,9864,idp_n_enemy_units_located_start_turn,model,回合开始时发现 6 个敌方单位,default,"[""int""]",[6],,ok,情报：已发现 6 个敌军单位,情报：已发现 6 个敌军单位,情报：已发现 6 个敌军单位,情报：已发现 6 个敌军单位,0,0,lib/uoc2/game_world/ctrl.pyc:3883
+329,9861,idp_n_stragglers_reorgd,model,原 n_str 变量计数为 1,default,"[""int""]",[1],,ok,整编失散官兵消耗 1 点指挥点,整编失散官兵消耗 1 个指挥点,整编失散官兵消耗 1 个指挥点,整编失散官兵消耗 1 个指挥点,0,0,lib/uoc2/game_world/ctrl.pyc:3862
+330,9861,idp_n_stragglers_reorgd,model,原 n_str 变量计数为 2,default,"[""int""]",[2],,ok,整编失散官兵消耗 2 点指挥点,整编失散官兵消耗 2 个指挥点,整编失散官兵消耗 2 个指挥点,整编失散官兵消耗 2 个指挥点,0,0,lib/uoc2/game_world/ctrl.pyc:3862
+331,9861,idp_n_stragglers_reorgd,model,原 n_str 变量计数为 6,default,"[""int""]",[6],,ok,整编失散官兵消耗 6 点指挥点,整编失散官兵消耗 6 个指挥点,整编失散官兵消耗 6 个指挥点,整编失散官兵消耗 6 个指挥点,0,0,lib/uoc2/game_world/ctrl.pyc:3862
+332,9853,idp_n_turn_delay,resource,编入池延迟 1 回合,default,"[""int""]",[1],,ok,延迟 1 回合,延迟 1 回合,延迟 1 回合,延迟 1 回合,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.force_pool; lib/uoc2/game_world/hq_ctrl.pyc:742
+333,9853,idp_n_turn_delay,model,编入池延迟 2 回合,default,"[""int""]",[2],,ok,延迟 2 回合,延迟 2 回合,延迟 2 回合,延迟 2 回合,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.force_pool; lib/uoc2/game_world/hq_ctrl.pyc:742
+334,5296,idp_n_turns,resource,easy 的关卡预览 · 基准 20，附加 5,default,"[""int""]",[25],,ok,25 回合,25 回合,25 回合,25 回合,0,0,"dlc2/data/campaigns/barbarossa.usc/scenarios/crimea/main.yml#base_num_turns; base/config/game.yml:22–24; lib/uoc2/main_screen/ctrl.pyc:782–786,805–809"
+335,5296,idp_n_turns,resource,easy 的关卡预览 · 基准 5，附加 5,default,"[""int""]",[10],,ok,10 回合,10 回合,10 回合,10 回合,0,0,"base/data/campaigns/france.usc/scenarios/belfort_gap/main.yml#base_num_turns; base/config/game.yml:22–24; lib/uoc2/main_screen/ctrl.pyc:782–786,805–809"
+336,5296,idp_n_turns,resource,easy 的关卡预览 · 基准 8，附加 5,default,"[""int""]",[13],,ok,13 回合,13 回合,13 回合,13 回合,0,0,"base/data/campaigns/france.usc/scenarios/alsace_lorraine/main.yml#base_num_turns; base/config/game.yml:22–24; lib/uoc2/main_screen/ctrl.pyc:782–786,805–809"
+337,5296,idp_n_turns,resource,normal 的关卡预览 · 基准 20，附加 3,default,"[""int""]",[23],,ok,23 回合,23 回合,23 回合,23 回合,0,0,"dlc2/data/campaigns/barbarossa.usc/scenarios/crimea/main.yml#base_num_turns; base/config/game.yml:22–24; lib/uoc2/main_screen/ctrl.pyc:782–786,805–809"
+338,5296,idp_n_turns,resource,normal 的关卡预览 · 基准 5，附加 3,default,"[""int""]",[8],,ok,8 回合,8 回合,8 回合,8 回合,0,0,"base/data/campaigns/france.usc/scenarios/belfort_gap/main.yml#base_num_turns; base/config/game.yml:22–24; lib/uoc2/main_screen/ctrl.pyc:782–786,805–809"
+339,5296,idp_n_turns,resource,normal 的关卡预览 · 基准 8，附加 3,default,"[""int""]",[11],,ok,11 回合,11 回合,11 回合,11 回合,0,0,"base/data/campaigns/france.usc/scenarios/alsace_lorraine/main.yml#base_num_turns; base/config/game.yml:22–24; lib/uoc2/main_screen/ctrl.pyc:782–786,805–809"
+340,5296,idp_n_turns,resource,标称 20 回合,default,"[""int""]",[20],,ok,20 回合,20 回合,20 回合,20 回合,0,0,dlc2/data/campaigns/barbarossa.usc/scenarios/crimea/main.yml#base_num_turns; lib/uoc2/game_world/ctrl.pyc:2991
+341,5296,idp_n_turns,resource,标称 3 回合,default,"[""int""]",[3],,ok,3 回合,3 回合,3 回合,3 回合,0,0,base/data/scenarios/tutorial_8.usc/scenarios/tutorial_8/main.yml#base_num_turns; lib/uoc2/game_world/ctrl.pyc:2991
+342,5296,idp_n_turns,resource,标称 8 回合,default,"[""int""]",[8],,ok,8 回合,8 回合,8 回合,8 回合,0,0,base/data/campaigns/france.usc/scenarios/alsace_lorraine/main.yml#base_num_turns; lib/uoc2/game_world/ctrl.pyc:2991
+343,9852,idp_n_turns_caps,resource,编入池延迟 1 回合,default,"[""int""]",[1],,ok,1 回合,1 回合,1 回合,1 回合,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.force_pool; lib/uoc2/game_world/ctrl.pyc:1912
+344,9852,idp_n_turns_caps,model,编入池延迟 2 回合,default,"[""int""]",[2],,ok,2 回合,2 回合,2 回合,2 回合,0,0,dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.force_pool; lib/uoc2/game_world/ctrl.pyc:1912
+345,9850,idp_n_turns_from_now,resource,编入池延迟 1 回合,default,"[""int""]",[1],,ok,1 回合后,1 回合后,1 回合后,1 回合后,0,0,"dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.force_pool; lib/uoc2/game_world/hq_ctrl.pyc:705,782"
+346,9850,idp_n_turns_from_now,model,编入池延迟 2 回合,default,"[""int""]",[2],,ok,2 回合后,2 回合后,2 回合后,2 回合后,0,0,"dlc9/data/campaigns/berlin.usc/scenarios/leningrad_novgorod/hqs.yml#31.force_pool; lib/uoc2/game_world/hq_ctrl.pyc:705,782"
+347,9859,idp_n_units_supply_disrupted,model,1 个单位补给被切断,default,"[""int""]",[1],,ok,1 个单位补给受阻,1 个单位补给受阻,1 个单位补给受阻,1 个单位补给受阻,0,0,lib/uoc2/game_world/ctrl.pyc:3930
+348,9859,idp_n_units_supply_disrupted,model,2 个单位补给被切断,default,"[""int""]",[2],,ok,2 个单位补给受阻,2 个单位补给受阻,2 个单位补给受阻,2 个单位补给受阻,0,0,lib/uoc2/game_world/ctrl.pyc:3930
+349,9859,idp_n_units_supply_disrupted,model,6 个单位补给被切断,default,"[""int""]",[6],,ok,6 个单位补给受阻,6 个单位补给受阻,6 个单位补给受阻,6 个单位补给受阻,0,0,lib/uoc2/game_world/ctrl.pyc:3930
+350,9872,idp_sheet_extra_supplies_n_turns,resource,当前显示追加补给的固定 1 回合,default,"[""int""]",[1],,ok,额外补给：1 回合,额外补给：1 回合,额外补给：1 回合,额外补给：1 回合,0,0,lib/uoc2/common/sheets/unit_sheet.pyc:361–367
+351,9870,idp_sheet_out_of_supply_n_turns,model,单位断补 1 回合,default,"[""int""]",[1],,ok,缺乏补给：1 回合,缺乏补给：1 回合,缺乏补给：1 回合,缺乏补给：1 回合,0,0,lib/uoc2/common/sheets/unit_sheet.pyc:346–352
+352,9870,idp_sheet_out_of_supply_n_turns,model,单位断补 2 回合,default,"[""int""]",[2],,ok,缺乏补给：2 回合,缺乏补给：2 回合,缺乏补给：2 回合,缺乏补给：2 回合,0,0,lib/uoc2/common/sheets/unit_sheet.pyc:346–352
+353,9870,idp_sheet_out_of_supply_n_turns,model,单位断补 3 回合,default,"[""int""]",[3],,ok,缺乏补给：3 回合,缺乏补给：3 回合,缺乏补给：3 回合,缺乏补给：3 回合,0,0,lib/uoc2/common/sheets/unit_sheet.pyc:346–352
+354,8852,idp_super_tooltip_theater_uses_total,resource,long_range_recon 初始可用 20 次,default,"[""int""]",[20],,ok,，本关还可使用 20 次。,，本关还可使用 20 次。,，本关还可使用 20 次。,，本关还可使用 20 次。,0,0,dlc7/data/campaigns/fox.usc/scenarios/cairo/main.yml#theater_assets; lib/uoc2/game_world/theater_ctrl.pyc:258–268
+355,8852,idp_super_tooltip_theater_uses_total,resource,naval_bombardment 初始可用 1 次,default,"[""int""]",[1],,ok,，本关还可使用 1 次。,，本关还可使用 1 次。,，本关还可使用 1 次。,，本关还可使用 1 次。,0,0,base/data/campaigns/france.usc/scenarios/advance_on_antwerp/main.yml#theater_assets; lib/uoc2/game_world/theater_ctrl.pyc:258–268
+356,8850,idp_super_tooltip_theater_uses_turn,resource,naval_bombardment 初始可用 1 次,default,"[""int""]",[1],,ok,战区支援：本回合还可使用 1 次,战区支援：本回合还可使用 1 次,战区支援：本回合还可使用 1 次,战区支援：本回合还可使用 1 次,0,0,base/data/campaigns/france.usc/scenarios/advance_on_antwerp/main.yml#theater_assets; lib/uoc2/game_world/theater_ctrl.pyc:258–268
+357,8850,idp_super_tooltip_theater_uses_turn,resource,naval_bombardment 初始可用 5 次,default,"[""int""]",[5],,ok,战区支援：本回合还可使用 5 次,战区支援：本回合还可使用 5 次,战区支援：本回合还可使用 5 次,战区支援：本回合还可使用 5 次,0,0,dlc6/data/campaigns/desert.usc/scenarios/firebrand_brimstone/main.yml#theater_assets; lib/uoc2/game_world/theater_ctrl.pyc:258–268
+358,9848,idp_supply_sabotage,model,补给破袭消息中的卡车数及可重组回合,default,"[""int"",""int""]","[1,2]",,ok,1 辆卡车将在第 2 回合供敌军使用,1 辆卡车将在第 2 回合供敌军使用,1 辆卡车将在第 2 回合供敌军使用,1 辆卡车将在第 2 回合供敌军使用,0,0,lib/uoc2/game_world/ctrl.pyc:4255–4260
+359,9848,idp_supply_sabotage,model,补给破袭消息中的卡车数及可重组回合,default,"[""int"",""int""]","[2,3]",,ok,2 辆卡车将在第 3 回合供敌军使用,2 辆卡车将在第 3 回合供敌军使用,2 辆卡车将在第 3 回合供敌军使用,2 辆卡车将在第 3 回合供敌军使用,0,0,lib/uoc2/game_world/ctrl.pyc:4255–4260
+360,9846,idp_unit_delayed,model,单位抵达被延迟 1 回合,default,"[""int""]",[1],,ok,延迟 1 回合,延迟 1 回合,延迟 1 回合,延迟 1 回合,0,0,lib/uoc2/game_world/ctrl.pyc:2131
+361,9846,idp_unit_delayed,model,单位抵达被延迟 2 回合,default,"[""int""]",[2],,ok,延迟 2 回合,延迟 2 回合,延迟 2 回合,延迟 2 回合,0,0,lib/uoc2/game_world/ctrl.pyc:2131
+362,9846,idp_unit_delayed,model,单位抵达被延迟 3 回合,default,"[""int""]",[3],,ok,延迟 3 回合,延迟 3 回合,延迟 3 回合,延迟 3 回合,0,0,lib/uoc2/game_world/ctrl.pyc:2131
+363,5296,idp_n_turns,probe,仅验证分支选择,default,"[""int""]",[1],,ok,1 回合,1 回合,1 回合,1 回合,0,0,lib/tools/localization.pyc:223-226
+364,5295,idp_n_turns,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,1 回合,1 回合,1 回合,1 回合,0,0,lib/tools/localization.pyc:223-226
+365,5326,idp_goodie_engineer_specs,probe,仅验证分支选择,default,"[""int""]",[1],,ok,每个司令部获得 1 支工兵配属分队,每个司令部获得 1 支工兵配属分队,每个司令部获得 1 支工兵配属分队,每个司令部获得 1 支工兵配属分队,0,0,lib/tools/localization.pyc:223-226
+366,5325,idp_goodie_engineer_specs,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,每个司令部获得 1 支工兵配属分队,每个司令部获得 1 支工兵配属分队,每个司令部获得 1 支工兵配属分队,每个司令部获得 1 支工兵配属分队,0,0,lib/tools/localization.pyc:223-226
+367,5328,idp_goodie_infantry_steps,probe,仅验证分支选择,default,"[""int""]",[1],,ok,每个司令部获得 1 个步兵兵力点,每个司令部获得 1 个步兵兵力点,每个司令部获得 1 个步兵兵力点,每个司令部获得 1 个步兵兵力点,0,0,lib/tools/localization.pyc:223-226
+368,5327,idp_goodie_infantry_steps,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,每个司令部获得 1 个步兵兵力点,每个司令部获得 1 个步兵兵力点,每个司令部获得 1 个步兵兵力点,每个司令部获得 1 个步兵兵力点,0,0,lib/tools/localization.pyc:223-226
+369,5330,idp_goodie_trucks,probe,仅验证分支选择,default,"[""int""]",[1],,ok,1 辆支援卡车,1 辆支援卡车,1 辆支援卡车,1 辆支援卡车,0,0,lib/tools/localization.pyc:223-226
+370,5329,idp_goodie_trucks,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,1 辆支援卡车,1 辆支援卡车,1 辆支援卡车,1 辆支援卡车,0,0,lib/tools/localization.pyc:223-226
+371,5332,idp_goodie_air_attack,probe,仅验证分支选择,default,"[""int""]",[1],,ok,每回合 1 次空袭,每回合 1 次空袭,每回合 1 次空袭,每回合 1 次空袭,0,0,lib/tools/localization.pyc:223-226
+372,5331,idp_goodie_air_attack,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,每回合 1 次空袭,每回合 1 次空袭,每回合 1 次空袭,每回合 1 次空袭,0,0,lib/tools/localization.pyc:223-226
+373,5334,idp_goodie_saturation_strike,probe,仅验证分支选择,default,"[""int""]",[1],,ok,1 次饱和打击,1 次饱和打击,1 次饱和打击,1 次饱和打击,0,0,lib/tools/localization.pyc:223-226
+374,5333,idp_goodie_saturation_strike,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,1 次饱和打击,1 次饱和打击,1 次饱和打击,1 次饱和打击,0,0,lib/tools/localization.pyc:223-226
+375,5336,idp_goodie_flying_artillery,probe,仅验证分支选择,default,"[""int""]",[1],,ok,1 次空中炮击,1 次空中炮击,1 次空中炮击,1 次空中炮击,0,0,lib/tools/localization.pyc:223-226
+376,5335,idp_goodie_flying_artillery,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,1 次空中炮击,1 次空中炮击,1 次空中炮击,1 次空中炮击,0,0,lib/tools/localization.pyc:223-226
+377,8850,idp_super_tooltip_theater_uses_turn,probe,仅验证分支选择,default,"[""int""]",[1],,ok,战区支援：本回合还可使用 1 次,战区支援：本回合还可使用 1 次,战区支援：本回合还可使用 1 次,战区支援：本回合还可使用 1 次,0,0,lib/tools/localization.pyc:223-226
+378,8849,idp_super_tooltip_theater_uses_turn,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,战区支援：本回合还可使用 1 次,战区支援：本回合还可使用 1 次,战区支援：本回合还可使用 1 次,战区支援：本回合还可使用 1 次,0,0,lib/tools/localization.pyc:223-226
+379,8852,idp_super_tooltip_theater_uses_total,probe,仅验证分支选择,default,"[""int""]",[1],,ok,，本关还可使用 1 次。,，本关还可使用 1 次。,，本关还可使用 1 次。,，本关还可使用 1 次。,0,0,lib/tools/localization.pyc:223-226
+380,8851,idp_super_tooltip_theater_uses_total,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,，本关还可使用 1 次。,，本关还可使用 1 次。,，本关还可使用 1 次。,，本关还可使用 1 次。,0,0,lib/tools/localization.pyc:223-226
+381,9846,idp_unit_delayed,probe,仅验证分支选择,default,"[""int""]",[1],,ok,延迟 1 回合,延迟 1 回合,延迟 1 回合,延迟 1 回合,0,0,lib/tools/localization.pyc:223-226
+382,9845,idp_unit_delayed,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,延迟 1 回合,延迟 1 回合,延迟 1 回合,延迟 1 回合,0,0,lib/tools/localization.pyc:223-226
+383,9848,idp_supply_sabotage,probe,仅验证分支选择,default,"[""int"",""int""]","[1,2]",,ok,1 辆卡车将在第 2 回合供敌军使用,1 辆卡车将在第 2 回合供敌军使用,1 辆卡车将在第 2 回合供敌军使用,1 辆卡车将在第 2 回合供敌军使用,0,0,lib/tools/localization.pyc:223-226
+384,9847,idp_supply_sabotage,probe,仅验证分支选择,1,"[""str"",""int""]","[""1"",2]",,ok,1 辆卡车将在第 2 回合供敌军使用,1 辆卡车将在第 2 回合供敌军使用,1 辆卡车将在第 2 回合供敌军使用,1 辆卡车将在第 2 回合供敌军使用,0,0,lib/tools/localization.pyc:223-226
+385,9850,idp_n_turns_from_now,probe,仅验证分支选择,default,"[""int""]",[1],,ok,1 回合后,1 回合后,1 回合后,1 回合后,0,0,lib/tools/localization.pyc:223-226
+386,9849,idp_n_turns_from_now,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,1 回合后,1 回合后,1 回合后,1 回合后,0,0,lib/tools/localization.pyc:223-226
+387,9852,idp_n_turns_caps,probe,仅验证分支选择,default,"[""int""]",[1],,ok,1 回合,1 回合,1 回合,1 回合,0,0,lib/tools/localization.pyc:223-226
+388,9851,idp_n_turns_caps,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,1 回合,1 回合,1 回合,1 回合,0,0,lib/tools/localization.pyc:223-226
+389,9859,idp_n_units_supply_disrupted,probe,仅验证分支选择,default,"[""int""]",[1],,ok,1 个单位补给受阻,1 个单位补给受阻,1 个单位补给受阻,1 个单位补给受阻,0,0,lib/tools/localization.pyc:223-226
+390,9858,idp_n_units_supply_disrupted,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,1 个单位补给受阻,1 个单位补给受阻,1 个单位补给受阻,1 个单位补给受阻,0,0,lib/tools/localization.pyc:223-226
+391,9861,idp_n_stragglers_reorgd,probe,仅验证分支选择,default,"[""int""]",[1],,ok,整编失散官兵消耗 1 点指挥点,整编失散官兵消耗 1 个指挥点,整编失散官兵消耗 1 个指挥点,整编失散官兵消耗 1 个指挥点,0,0,lib/tools/localization.pyc:223-226
+392,9860,idp_n_stragglers_reorgd,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,整编失散官兵消耗 1 点指挥点,整编失散官兵消耗 1 个指挥点,整编失散官兵消耗 1 个指挥点,整编失散官兵消耗 1 个指挥点,0,0,lib/tools/localization.pyc:223-226
+393,9864,idp_n_enemy_units_located_start_turn,probe,仅验证分支选择,default,"[""int""]",[1],,ok,情报：已发现 1 个敌军单位,情报：已发现 1 个敌军单位,情报：已发现 1 个敌军单位,情报：已发现 1 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+394,9863,idp_n_enemy_units_located_start_turn,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,情报：已发现 1 个敌军单位,情报：已发现 1 个敌军单位,情报：已发现 1 个敌军单位,情报：已发现 1 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+395,9866,idp_n_enemy_units_located,probe,仅验证分支选择,default,"[""int""]",[1],,ok,已发现 1 个敌军单位,已发现 1 个敌军单位,已发现 1 个敌军单位,已发现 1 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+396,9865,idp_n_enemy_units_located,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,已发现 1 个敌军单位,已发现 1 个敌军单位,已发现 1 个敌军单位,已发现 1 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+397,9870,idp_sheet_out_of_supply_n_turns,probe,仅验证分支选择,default,"[""int""]",[1],,ok,缺乏补给：1 回合,缺乏补给：1 回合,缺乏补给：1 回合,缺乏补给：1 回合,0,0,lib/tools/localization.pyc:223-226
+398,9869,idp_sheet_out_of_supply_n_turns,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,缺乏补给：1 回合,缺乏补给：1 回合,缺乏补给：1 回合,缺乏补给：1 回合,0,0,lib/tools/localization.pyc:223-226
+399,9872,idp_sheet_extra_supplies_n_turns,probe,仅验证分支选择,default,"[""int""]",[1],,ok,额外补给：1 回合,额外补给：1 回合,额外补给：1 回合,额外补给：1 回合,0,0,lib/tools/localization.pyc:223-226
+400,9871,idp_sheet_extra_supplies_n_turns,probe,仅验证分支选择,1,"[""str""]","[""1""]",,ok,额外补给：1 回合,额外补给：1 回合,额外补给：1 回合,额外补给：1 回合,0,0,lib/tools/localization.pyc:223-226
+401,9866,idp_n_enemy_units_located,probe,仅验证分支选择,default,"[""int""]",[2],,ok,已发现 2 个敌军单位,已发现 2 个敌军单位,已发现 2 个敌军单位,已发现 2 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+402,16806,idp_n_enemy_units_located,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,已发现 2 个敌军单位,已发现 2 个敌军单位,已发现 2 个敌军单位,已发现 2 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+403,9866,idp_n_enemy_units_located,probe,仅验证分支选择,default,"[""int""]",[3],,ok,已发现 3 个敌军单位,已发现 3 个敌军单位,已发现 3 个敌军单位,已发现 3 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+404,16807,idp_n_enemy_units_located,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,已发现 3 个敌军单位,已发现 3 个敌军单位,已发现 3 个敌军单位,已发现 3 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+405,9866,idp_n_enemy_units_located,probe,仅验证分支选择,default,"[""int""]",[4],,ok,已发现 4 个敌军单位,已发现 4 个敌军单位,已发现 4 个敌军单位,已发现 4 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+406,16808,idp_n_enemy_units_located,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,已发现 4 个敌军单位,已发现 4 个敌军单位,已发现 4 个敌军单位,已发现 4 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+407,9864,idp_n_enemy_units_located_start_turn,probe,仅验证分支选择,default,"[""int""]",[2],,ok,情报：已发现 2 个敌军单位,情报：已发现 2 个敌军单位,情报：已发现 2 个敌军单位,情报：已发现 2 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+408,16809,idp_n_enemy_units_located_start_turn,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,情报：已发现 2 个敌军单位,情报：已发现 2 个敌军单位,情报：已发现 2 个敌军单位,情报：已发现 2 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+409,9864,idp_n_enemy_units_located_start_turn,probe,仅验证分支选择,default,"[""int""]",[3],,ok,情报：已发现 3 个敌军单位,情报：已发现 3 个敌军单位,情报：已发现 3 个敌军单位,情报：已发现 3 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+410,16810,idp_n_enemy_units_located_start_turn,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,情报：已发现 3 个敌军单位,情报：已发现 3 个敌军单位,情报：已发现 3 个敌军单位,情报：已发现 3 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+411,9864,idp_n_enemy_units_located_start_turn,probe,仅验证分支选择,default,"[""int""]",[4],,ok,情报：已发现 4 个敌军单位,情报：已发现 4 个敌军单位,情报：已发现 4 个敌军单位,情报：已发现 4 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+412,16811,idp_n_enemy_units_located_start_turn,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,情报：已发现 4 个敌军单位,情报：已发现 4 个敌军单位,情报：已发现 4 个敌军单位,情报：已发现 4 个敌军单位,0,0,lib/tools/localization.pyc:223-226
+413,5296,idp_n_turns,probe,仅验证分支选择,default,"[""int""]",[2],,ok,2 回合,2 回合,2 回合,2 回合,0,0,lib/tools/localization.pyc:223-226
+414,16812,idp_n_turns,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,2 回合,2 回合,2 回合,2 回合,0,0,lib/tools/localization.pyc:223-226
+415,5296,idp_n_turns,probe,仅验证分支选择,default,"[""int""]",[3],,ok,3 回合,3 回合,3 回合,3 回合,0,0,lib/tools/localization.pyc:223-226
+416,16813,idp_n_turns,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,3 回合,3 回合,3 回合,3 回合,0,0,lib/tools/localization.pyc:223-226
+417,5296,idp_n_turns,probe,仅验证分支选择,default,"[""int""]",[4],,ok,4 回合,4 回合,4 回合,4 回合,0,0,lib/tools/localization.pyc:223-226
+418,16814,idp_n_turns,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,4 回合,4 回合,4 回合,4 回合,0,0,lib/tools/localization.pyc:223-226
+419,9852,idp_n_turns_caps,probe,仅验证分支选择,default,"[""int""]",[2],,ok,2 回合,2 回合,2 回合,2 回合,0,0,lib/tools/localization.pyc:223-226
+420,16815,idp_n_turns_caps,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,2 回合,2 回合,2 回合,2 回合,0,0,lib/tools/localization.pyc:223-226
+421,9852,idp_n_turns_caps,probe,仅验证分支选择,default,"[""int""]",[3],,ok,3 回合,3 回合,3 回合,3 回合,0,0,lib/tools/localization.pyc:223-226
+422,16816,idp_n_turns_caps,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,3 回合,3 回合,3 回合,3 回合,0,0,lib/tools/localization.pyc:223-226
+423,9852,idp_n_turns_caps,probe,仅验证分支选择,default,"[""int""]",[4],,ok,4 回合,4 回合,4 回合,4 回合,0,0,lib/tools/localization.pyc:223-226
+424,16817,idp_n_turns_caps,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,4 回合,4 回合,4 回合,4 回合,0,0,lib/tools/localization.pyc:223-226
+425,9850,idp_n_turns_from_now,probe,仅验证分支选择,default,"[""int""]",[2],,ok,2 回合后,2 回合后,2 回合后,2 回合后,0,0,lib/tools/localization.pyc:223-226
+426,16818,idp_n_turns_from_now,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,2 回合后,2 回合后,2 回合后,2 回合后,0,0,lib/tools/localization.pyc:223-226
+427,9850,idp_n_turns_from_now,probe,仅验证分支选择,default,"[""int""]",[3],,ok,3 回合后,3 回合后,3 回合后,3 回合后,0,0,lib/tools/localization.pyc:223-226
+428,16819,idp_n_turns_from_now,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,3 回合后,3 回合后,3 回合后,3 回合后,0,0,lib/tools/localization.pyc:223-226
+429,9850,idp_n_turns_from_now,probe,仅验证分支选择,default,"[""int""]",[4],,ok,4 回合后,4 回合后,4 回合后,4 回合后,0,0,lib/tools/localization.pyc:223-226
+430,16820,idp_n_turns_from_now,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,4 回合后,4 回合后,4 回合后,4 回合后,0,0,lib/tools/localization.pyc:223-226
+431,9859,idp_n_units_supply_disrupted,probe,仅验证分支选择,default,"[""int""]",[2],,ok,2 个单位补给受阻,2 个单位补给受阻,2 个单位补给受阻,2 个单位补给受阻,0,0,lib/tools/localization.pyc:223-226
+432,16821,idp_n_units_supply_disrupted,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,2 个单位补给受阻,2 个单位补给受阻,2 个单位补给受阻,2 个单位补给受阻,0,0,lib/tools/localization.pyc:223-226
+433,9859,idp_n_units_supply_disrupted,probe,仅验证分支选择,default,"[""int""]",[3],,ok,3 个单位补给受阻,3 个单位补给受阻,3 个单位补给受阻,3 个单位补给受阻,0,0,lib/tools/localization.pyc:223-226
+434,16822,idp_n_units_supply_disrupted,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,3 个单位补给受阻,3 个单位补给受阻,3 个单位补给受阻,3 个单位补给受阻,0,0,lib/tools/localization.pyc:223-226
+435,9859,idp_n_units_supply_disrupted,probe,仅验证分支选择,default,"[""int""]",[4],,ok,4 个单位补给受阻,4 个单位补给受阻,4 个单位补给受阻,4 个单位补给受阻,0,0,lib/tools/localization.pyc:223-226
+436,16823,idp_n_units_supply_disrupted,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,4 个单位补给受阻,4 个单位补给受阻,4 个单位补给受阻,4 个单位补给受阻,0,0,lib/tools/localization.pyc:223-226
+437,9872,idp_sheet_extra_supplies_n_turns,probe,仅验证分支选择,default,"[""int""]",[2],,ok,额外补给：2 回合,额外补给：2 回合,额外补给：2 回合,额外补给：2 回合,0,0,lib/tools/localization.pyc:223-226
+438,16824,idp_sheet_extra_supplies_n_turns,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,额外补给：2 回合,额外补给：2 回合,额外补给：2 回合,额外补给：2 回合,0,0,lib/tools/localization.pyc:223-226
+439,9872,idp_sheet_extra_supplies_n_turns,probe,仅验证分支选择,default,"[""int""]",[3],,ok,额外补给：3 回合,额外补给：3 回合,额外补给：3 回合,额外补给：3 回合,0,0,lib/tools/localization.pyc:223-226
+440,16825,idp_sheet_extra_supplies_n_turns,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,额外补给：3 回合,额外补给：3 回合,额外补给：3 回合,额外补给：3 回合,0,0,lib/tools/localization.pyc:223-226
+441,9872,idp_sheet_extra_supplies_n_turns,probe,仅验证分支选择,default,"[""int""]",[4],,ok,额外补给：4 回合,额外补给：4 回合,额外补给：4 回合,额外补给：4 回合,0,0,lib/tools/localization.pyc:223-226
+442,16826,idp_sheet_extra_supplies_n_turns,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,额外补给：4 回合,额外补给：4 回合,额外补给：4 回合,额外补给：4 回合,0,0,lib/tools/localization.pyc:223-226
+443,9870,idp_sheet_out_of_supply_n_turns,probe,仅验证分支选择,default,"[""int""]",[2],,ok,缺乏补给：2 回合,缺乏补给：2 回合,缺乏补给：2 回合,缺乏补给：2 回合,0,0,lib/tools/localization.pyc:223-226
+444,16827,idp_sheet_out_of_supply_n_turns,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,缺乏补给：2 回合,缺乏补给：2 回合,缺乏补给：2 回合,缺乏补给：2 回合,0,0,lib/tools/localization.pyc:223-226
+445,9870,idp_sheet_out_of_supply_n_turns,probe,仅验证分支选择,default,"[""int""]",[3],,ok,缺乏补给：3 回合,缺乏补给：3 回合,缺乏补给：3 回合,缺乏补给：3 回合,0,0,lib/tools/localization.pyc:223-226
+446,16828,idp_sheet_out_of_supply_n_turns,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,缺乏补给：3 回合,缺乏补给：3 回合,缺乏补给：3 回合,缺乏补给：3 回合,0,0,lib/tools/localization.pyc:223-226
+447,9870,idp_sheet_out_of_supply_n_turns,probe,仅验证分支选择,default,"[""int""]",[4],,ok,缺乏补给：4 回合,缺乏补给：4 回合,缺乏补给：4 回合,缺乏补给：4 回合,0,0,lib/tools/localization.pyc:223-226
+448,16829,idp_sheet_out_of_supply_n_turns,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,缺乏补给：4 回合,缺乏补给：4 回合,缺乏补给：4 回合,缺乏补给：4 回合,0,0,lib/tools/localization.pyc:223-226
+449,8852,idp_super_tooltip_theater_uses_total,probe,仅验证分支选择,default,"[""int""]",[2],,ok,，本关还可使用 2 次。,，本关还可使用 2 次。,，本关还可使用 2 次。,，本关还可使用 2 次。,0,0,lib/tools/localization.pyc:223-226
+450,16830,idp_super_tooltip_theater_uses_total,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,，本关还可使用 2 次。,，本关还可使用 2 次。,，本关还可使用 2 次。,，本关还可使用 2 次。,0,0,lib/tools/localization.pyc:223-226
+451,8852,idp_super_tooltip_theater_uses_total,probe,仅验证分支选择,default,"[""int""]",[3],,ok,，本关还可使用 3 次。,，本关还可使用 3 次。,，本关还可使用 3 次。,，本关还可使用 3 次。,0,0,lib/tools/localization.pyc:223-226
+452,16831,idp_super_tooltip_theater_uses_total,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,，本关还可使用 3 次。,，本关还可使用 3 次。,，本关还可使用 3 次。,，本关还可使用 3 次。,0,0,lib/tools/localization.pyc:223-226
+453,8852,idp_super_tooltip_theater_uses_total,probe,仅验证分支选择,default,"[""int""]",[4],,ok,，本关还可使用 4 次。,，本关还可使用 4 次。,，本关还可使用 4 次。,，本关还可使用 4 次。,0,0,lib/tools/localization.pyc:223-226
+454,16832,idp_super_tooltip_theater_uses_total,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,，本关还可使用 4 次。,，本关还可使用 4 次。,，本关还可使用 4 次。,，本关还可使用 4 次。,0,0,lib/tools/localization.pyc:223-226
+455,8850,idp_super_tooltip_theater_uses_turn,probe,仅验证分支选择,default,"[""int""]",[2],,ok,战区支援：本回合还可使用 2 次,战区支援：本回合还可使用 2 次,战区支援：本回合还可使用 2 次,战区支援：本回合还可使用 2 次,0,0,lib/tools/localization.pyc:223-226
+456,16833,idp_super_tooltip_theater_uses_turn,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,战区支援：本回合还可使用 2 次,战区支援：本回合还可使用 2 次,战区支援：本回合还可使用 2 次,战区支援：本回合还可使用 2 次,0,0,lib/tools/localization.pyc:223-226
+457,8850,idp_super_tooltip_theater_uses_turn,probe,仅验证分支选择,default,"[""int""]",[3],,ok,战区支援：本回合还可使用 3 次,战区支援：本回合还可使用 3 次,战区支援：本回合还可使用 3 次,战区支援：本回合还可使用 3 次,0,0,lib/tools/localization.pyc:223-226
+458,16834,idp_super_tooltip_theater_uses_turn,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,战区支援：本回合还可使用 3 次,战区支援：本回合还可使用 3 次,战区支援：本回合还可使用 3 次,战区支援：本回合还可使用 3 次,0,0,lib/tools/localization.pyc:223-226
+459,8850,idp_super_tooltip_theater_uses_turn,probe,仅验证分支选择,default,"[""int""]",[4],,ok,战区支援：本回合还可使用 4 次,战区支援：本回合还可使用 4 次,战区支援：本回合还可使用 4 次,战区支援：本回合还可使用 4 次,0,0,lib/tools/localization.pyc:223-226
+460,16835,idp_super_tooltip_theater_uses_turn,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,战区支援：本回合还可使用 4 次,战区支援：本回合还可使用 4 次,战区支援：本回合还可使用 4 次,战区支援：本回合还可使用 4 次,0,0,lib/tools/localization.pyc:223-226
+461,9848,idp_supply_sabotage,probe,仅验证分支选择,default,"[""int"",""int""]","[2,2]",,ok,2 辆卡车将在第 2 回合供敌军使用,2 辆卡车将在第 2 回合供敌军使用,2 辆卡车将在第 2 回合供敌军使用,2 辆卡车将在第 2 回合供敌军使用,0,0,lib/tools/localization.pyc:223-226
+462,16836,idp_supply_sabotage,probe,仅验证分支选择,2,"[""str"",""int""]","[""2"",2]",,ok,2 辆卡车将在第 2 回合供敌军使用,2 辆卡车将在第 2 回合供敌军使用,2 辆卡车将在第 2 回合供敌军使用,2 辆卡车将在第 2 回合供敌军使用,0,0,lib/tools/localization.pyc:223-226
+463,9848,idp_supply_sabotage,probe,仅验证分支选择,default,"[""int"",""int""]","[3,2]",,ok,3 辆卡车将在第 2 回合供敌军使用,3 辆卡车将在第 2 回合供敌军使用,3 辆卡车将在第 2 回合供敌军使用,3 辆卡车将在第 2 回合供敌军使用,0,0,lib/tools/localization.pyc:223-226
+464,16837,idp_supply_sabotage,probe,仅验证分支选择,3,"[""str"",""int""]","[""3"",2]",,ok,3 辆卡车将在第 2 回合供敌军使用,3 辆卡车将在第 2 回合供敌军使用,3 辆卡车将在第 2 回合供敌军使用,3 辆卡车将在第 2 回合供敌军使用,0,0,lib/tools/localization.pyc:223-226
+465,9848,idp_supply_sabotage,probe,仅验证分支选择,default,"[""int"",""int""]","[4,2]",,ok,4 辆卡车将在第 2 回合供敌军使用,4 辆卡车将在第 2 回合供敌军使用,4 辆卡车将在第 2 回合供敌军使用,4 辆卡车将在第 2 回合供敌军使用,0,0,lib/tools/localization.pyc:223-226
+466,16838,idp_supply_sabotage,probe,仅验证分支选择,4,"[""str"",""int""]","[""4"",2]",,ok,4 辆卡车将在第 2 回合供敌军使用,4 辆卡车将在第 2 回合供敌军使用,4 辆卡车将在第 2 回合供敌军使用,4 辆卡车将在第 2 回合供敌军使用,0,0,lib/tools/localization.pyc:223-226
+467,9846,idp_unit_delayed,probe,仅验证分支选择,default,"[""int""]",[2],,ok,延迟 2 回合,延迟 2 回合,延迟 2 回合,延迟 2 回合,0,0,lib/tools/localization.pyc:223-226
+468,16839,idp_unit_delayed,probe,仅验证分支选择,2,"[""str""]","[""2""]",,ok,延迟 2 回合,延迟 2 回合,延迟 2 回合,延迟 2 回合,0,0,lib/tools/localization.pyc:223-226
+469,9846,idp_unit_delayed,probe,仅验证分支选择,default,"[""int""]",[3],,ok,延迟 3 回合,延迟 3 回合,延迟 3 回合,延迟 3 回合,0,0,lib/tools/localization.pyc:223-226
+470,16840,idp_unit_delayed,probe,仅验证分支选择,3,"[""str""]","[""3""]",,ok,延迟 3 回合,延迟 3 回合,延迟 3 回合,延迟 3 回合,0,0,lib/tools/localization.pyc:223-226
+471,9846,idp_unit_delayed,probe,仅验证分支选择,default,"[""int""]",[4],,ok,延迟 4 回合,延迟 4 回合,延迟 4 回合,延迟 4 回合,0,0,lib/tools/localization.pyc:223-226
+472,16841,idp_unit_delayed,probe,仅验证分支选择,4,"[""str""]","[""4""]",,ok,延迟 4 回合,延迟 4 回合,延迟 4 回合,延迟 4 回合,0,0,lib/tools/localization.pyc:223-226

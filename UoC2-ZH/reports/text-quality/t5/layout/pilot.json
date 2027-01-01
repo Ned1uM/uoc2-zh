@@ -1,0 +1,1333 @@
+{
+  "inherited": {
+    "gamebar_date": [
+      {
+        "base_risks": "0",
+        "basis150": "仅进位",
+        "binding": "确认",
+        "control": "gamebar#date",
+        "enhanced_risks": "0",
+        "n": "9711",
+        "path": "id_date",
+        "rows150": "12"
+      },
+      {
+        "base_risks": "0",
+        "basis150": "仅进位",
+        "binding": "确认",
+        "control": "gamebar_deployment#date",
+        "enhanced_risks": "0",
+        "n": "9711",
+        "path": "id_date",
+        "rows150": "12"
+      },
+      {
+        "base_risks": "0",
+        "basis150": "仅进位",
+        "binding": "确认",
+        "control": "gamebar_history#date",
+        "enhanced_risks": "0",
+        "n": "9711",
+        "path": "id_date",
+        "rows150": "12"
+      },
+      {
+        "base_risks": "0",
+        "basis150": "仅进位",
+        "binding": "确认",
+        "control": "gamebar_nonphasing#date",
+        "enhanced_risks": "0",
+        "n": "9711",
+        "path": "id_date",
+        "rows150": "12"
+      }
+    ],
+    "prior_d1": [
+      {
+        "before": "格里姆比本土防卫队",
+        "before_blue": "英国本土防卫军",
+        "before_hits": "301",
+        "before_model_area": "9981",
+        "before_title_area": "2332",
+        "blue": "英国本土防卫军",
+        "blue_n": "4133",
+        "current_issues": "",
+        "deployed": "1",
+        "emblem": "-56",
+        "enroute": "0",
+        "frame": "6",
+        "hits": "1103",
+        "improved": "",
+        "introduced": "未来战役徽章包络、模型墨迹重叠",
+        "kind": "uk_home_40",
+        "label_gap": "17",
+        "label_hits": "0",
+        "model_area": "9981",
+        "n": "15655",
+        "proposed_issues": "未来战役徽章包络、模型墨迹重叠",
+        "scale": "150",
+        "stage": "t3",
+        "title": "格里姆斯比本土防卫队",
+        "title_area": "3470"
+      }
+    ],
+    "prior_d2": [
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "108",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "classic",
+        "limit": "255",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "108",
+        "old_limit": "255",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "base",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "1",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "120",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "classic",
+        "limit": "267",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "120",
+        "old_limit": "267",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "enhanced",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "1",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "108",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "classic",
+        "limit": "255",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "108",
+        "old_limit": "255",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "base",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "7",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "120",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "classic",
+        "limit": "267",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "120",
+        "old_limit": "267",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "enhanced",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "7",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "108",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "normal",
+        "limit": "255",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "108",
+        "old_limit": "255",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "base",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "1",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "120",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "normal",
+        "limit": "267",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "120",
+        "old_limit": "267",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "enhanced",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "1",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "108",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "normal",
+        "limit": "255",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "108",
+        "old_limit": "255",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "base",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "8",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "120",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "normal",
+        "limit": "267",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "120",
+        "old_limit": "267",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "enhanced",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "8",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "108",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "easy",
+        "limit": "255",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "108",
+        "old_limit": "255",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "base",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "1",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "120",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "easy",
+        "limit": "267",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "120",
+        "old_limit": "267",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "enhanced",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "1",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "108",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "easy",
+        "limit": "255",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "108",
+        "old_limit": "255",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "base",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "9",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      },
+      {
+        "after": "打通斯海尔德河",
+        "before": "肃清斯海尔德河",
+        "control": "sheet:objective#bonus_name_font",
+        "current_name": "",
+        "evidence": "replay",
+        "faction": "allies",
+        "gap": "120",
+        "key": "id_objective_name_brief_Clear_the_Scheldt",
+        "level": "easy",
+        "limit": "267",
+        "lines": "",
+        "model": "take_hold",
+        "n": "5610",
+        "objective_key": "",
+        "old_gap": "120",
+        "old_limit": "267",
+        "old_lines": "",
+        "old_risk": "0",
+        "old_width": "147",
+        "prior_name": "",
+        "profile": "enhanced",
+        "rail": "82",
+        "rank": "4",
+        "risk": "0",
+        "scale": "150",
+        "scene": "france/advance_on_antwerp",
+        "side": "",
+        "side_px": "0",
+        "source": "base/data/campaigns/france.usc/scenarios/advance_on_antwerp/objectives.yml#1",
+        "state": "未完成",
+        "strike": "0",
+        "turn": "9",
+        "value": "",
+        "value_px": "",
+        "width": "147"
+      }
+    ],
+    "prior_e1": {
+      "t1/layout/summary.json": {
+        "advance_only": [
+          4995,
+          5001,
+          5280,
+          9751,
+          9835,
+          9836,
+          9837,
+          9947,
+          10048,
+          10087,
+          10101
+        ],
+        "counts": {
+          "仅几何上界": 3,
+          "仅文字进位": 11,
+          "仅文字进位、离线回放": 2,
+          "入口待证，仅查参考字形": 7,
+          "条件模型": 1,
+          "条件模型、离线回放": 2,
+          "离线回放": 126
+        },
+        "line_edge_alerts": []
+      },
+      "t2/layout/widths.json": {
+        "entry_150": {
+          "仅文字进位": 170,
+          "入口待证": 9,
+          "存在边界依据": 8
+        },
+        "missing_glyphs": [],
+        "risks": []
+      },
+      "t3/layout/widths.json": {
+        "entry_150": {
+          "仅文字进位": 50,
+          "存在边界依据": 11
+        },
+        "missing_glyphs": [],
+        "risks": []
+      },
+      "t4/layout/summary.json": {
+        "by_scale": {
+          "100": {
+            "base": {
+              "仅上界": 1,
+              "仅进位": 14,
+              "净宽回放": 212
+            },
+            "enhanced": {
+              "仅上界": 1,
+              "仅进位": 14,
+              "净宽回放": 212
+            }
+          },
+          "150": {
+            "base": {
+              "仅上界": 1,
+              "仅进位": 14,
+              "净宽回放": 212
+            },
+            "enhanced": {
+              "仅上界": 1,
+              "仅进位": 14,
+              "净宽回放": 212
+            }
+          },
+          "200": {
+            "base": {
+              "仅上界": 1,
+              "仅进位": 14,
+              "净宽回放": 212
+            },
+            "enhanced": {
+              "仅上界": 1,
+              "仅进位": 14,
+              "净宽回放": 212
+            }
+          }
+        },
+        "new_glyph_gaps": [],
+        "risks": [],
+        "untested": []
+      }
+    },
+    "prior_score": [
+      {
+        "after": {
+          "gap": 166,
+          "issue": "未见异常",
+          "limit": 342,
+          "text": "俘获失散官兵得分",
+          "used": 176,
+          "value": "-",
+          "value_px": 7
+        },
+        "before": {
+          "gap": 276,
+          "issue": "未见异常",
+          "limit": 342,
+          "text": "战俘数",
+          "used": 66,
+          "value": "-",
+          "value_px": 7
+        },
+        "control": "sheet:score#result",
+        "evidence": "replay",
+        "n": [
+          9927
+        ],
+        "state": "初始零分"
+      },
+      {
+        "after": {
+          "gap": 210,
+          "issue": "未见异常",
+          "limit": 342,
+          "text": "兵力损失扣分",
+          "used": 132,
+          "value": "-",
+          "value_px": 7
+        },
+        "before": {
+          "gap": 276,
+          "issue": "未见异常",
+          "limit": 342,
+          "text": "伤亡数",
+          "used": 66,
+          "value": "-",
+          "value_px": 7
+        },
+        "control": "sheet:score#result",
+        "evidence": "replay",
+        "n": [
+          9928
+        ],
+        "state": "初始零分"
+      },
+      {
+        "after": {
+          "gap": 162,
+          "issue": "未见异常",
+          "limit": 338,
+          "text": "俘获失散官兵得分",
+          "used": 176,
+          "value": "1",
+          "value_px": 11
+        },
+        "before": {
+          "gap": 272,
+          "issue": "未见异常",
+          "limit": 338,
+          "text": "战俘数",
+          "used": 66,
+          "value": "1",
+          "value_px": 11
+        },
+        "control": "sheet:score#result",
+        "evidence": "model",
+        "n": [
+          9927
+        ],
+        "state": "分类分值边界"
+      },
+      {
+        "after": {
+          "gap": 198,
+          "issue": "未见异常",
+          "limit": 330,
+          "text": "兵力损失扣分",
+          "used": 132,
+          "value": "-1",
+          "value_px": 19
+        },
+        "before": {
+          "gap": 264,
+          "issue": "未见异常",
+          "limit": 330,
+          "text": "伤亡数",
+          "used": 66,
+          "value": "-1",
+          "value_px": 19
+        },
+        "control": "sheet:score#result",
+        "evidence": "model",
+        "n": [
+          9928
+        ],
+        "state": "分类分值边界"
+      },
+      {
+        "after": {
+          "gap": 150,
+          "issue": "未见异常",
+          "limit": 326,
+          "text": "俘获失散官兵得分",
+          "used": 176,
+          "value": "99",
+          "value_px": 23
+        },
+        "before": {
+          "gap": 260,
+          "issue": "未见异常",
+          "limit": 326,
+          "text": "战俘数",
+          "used": 66,
+          "value": "99",
+          "value_px": 23
+        },
+        "control": "sheet:score#result",
+        "evidence": "model",
+        "n": [
+          9927
+        ],
+        "state": "分类分值边界"
+      },
+      {
+        "after": {
+          "gap": 186,
+          "issue": "未见异常",
+          "limit": 318,
+          "text": "兵力损失扣分",
+          "used": 132,
+          "value": "-99",
+          "value_px": 31
+        },
+        "before": {
+          "gap": 252,
+          "issue": "未见异常",
+          "limit": 318,
+          "text": "伤亡数",
+          "used": 66,
+          "value": "-99",
+          "value_px": 31
+        },
+        "control": "sheet:score#result",
+        "evidence": "model",
+        "n": [
+          9928
+        ],
+        "state": "分类分值边界"
+      },
+      {
+        "after": {
+          "gap": 126,
+          "issue": "未见异常",
+          "limit": 302,
+          "text": "俘获失散官兵得分",
+          "used": 176,
+          "value": "9999",
+          "value_px": 47
+        },
+        "before": {
+          "gap": 236,
+          "issue": "未见异常",
+          "limit": 302,
+          "text": "战俘数",
+          "used": 66,
+          "value": "9999",
+          "value_px": 47
+        },
+        "control": "sheet:score#result",
+        "evidence": "model",
+        "n": [
+          9927
+        ],
+        "state": "分类分值边界"
+      },
+      {
+        "after": {
+          "gap": 163,
+          "issue": "未见异常",
+          "limit": 295,
+          "text": "兵力损失扣分",
+          "used": 132,
+          "value": "-9999",
+          "value_px": 54
+        },
+        "before": {
+          "gap": 229,
+          "issue": "未见异常",
+          "limit": 295,
+          "text": "伤亡数",
+          "used": 66,
+          "value": "-9999",
+          "value_px": 54
+        },
+        "control": "sheet:score#result",
+        "evidence": "model",
+        "n": [
+          9928
+        ],
+        "state": "分类分值边界"
+      }
+    ],
+    "same_grid": [
+      {
+        "city": "1206",
+        "city_draft": "但泽",
+        "conditions": "label+name_brief",
+        "files": "base/data/campaigns/west.usc/scenarios/unthinkable/objectives.yml#4 | dlc1/data/campaigns/blitzkrieg.usc/scenarios/danzig_corridor/objectives.yml#1 | dlc10/data/campaigns/ardennes.usc/scenarios/sonnenwende/objectives.yml#6 | dlc9/data/campaigns/berlin.usc/scenarios/east_pommern/objectives.yml#3",
+        "maps": "europe_10@237,154",
+        "objective": "5633",
+        "objective_draft": "但泽",
+        "old_city": "格但斯克",
+        "old_objective": "格但斯克",
+        "reason": "同文",
+        "scenes": "danzig_corridor east_pommern sonnenwende unthinkable",
+        "sites": "4"
+      }
+    ],
+    "same_subtitle": [
+      {
+        "draft_difference_px": "108",
+        "draft_main_px": "324",
+        "draft_max_px": "432",
+        "draft_sub": "盟军重整旗鼓，从西面进攻",
+        "draft_sub_px": "432",
+        "draft_text": "卡塞林隘口一战后，",
+        "formal_difference_px": "108",
+        "formal_main_px": "432",
+        "formal_max_px": "432",
+        "formal_sub": "盟军从西面发起进攻",
+        "formal_sub_px": "324",
+        "formal_text": "在卡塞林战役后重整旗鼓的",
+        "n": "595 596",
+        "profile": "base",
+        "sample": "cinematic:west/c_43_04/cinematic_03.yml/bottom_text",
+        "scale": "150",
+        "status": "同一对象两行，仅进位",
+        "working_difference_px": "108",
+        "working_main_px": "432",
+        "working_max_px": "432",
+        "working_sub": "盟军从西面发起进攻",
+        "working_sub_px": "324",
+        "working_text": "在卡塞林战役后重整旗鼓的"
+      },
+      {
+        "draft_difference_px": "108",
+        "draft_main_px": "324",
+        "draft_max_px": "432",
+        "draft_sub": "盟军重整旗鼓，从西面进攻",
+        "draft_sub_px": "432",
+        "draft_text": "卡塞林隘口一战后，",
+        "formal_difference_px": "108",
+        "formal_main_px": "432",
+        "formal_max_px": "432",
+        "formal_sub": "盟军从西面发起进攻",
+        "formal_sub_px": "324",
+        "formal_text": "在卡塞林战役后重整旗鼓的",
+        "n": "595 596",
+        "profile": "enhanced",
+        "sample": "cinematic:west/c_43_04/cinematic_03.yml/bottom_text",
+        "scale": "150",
+        "status": "同一对象两行，仅进位",
+        "working_difference_px": "108",
+        "working_main_px": "432",
+        "working_max_px": "432",
+        "working_sub": "盟军从西面发起进攻",
+        "working_sub_px": "324",
+        "working_text": "在卡塞林战役后重整旗鼓的"
+      },
+      {
+        "draft_difference_px": "72",
+        "draft_main_px": "216",
+        "draft_max_px": "288",
+        "draft_sub": "盟军重整旗鼓，从西面进攻",
+        "draft_sub_px": "288",
+        "draft_text": "卡塞林隘口一战后，",
+        "formal_difference_px": "72",
+        "formal_main_px": "288",
+        "formal_max_px": "288",
+        "formal_sub": "盟军从西面发起进攻",
+        "formal_sub_px": "216",
+        "formal_text": "在卡塞林战役后重整旗鼓的",
+        "n": "595 596",
+        "profile": "base",
+        "sample": "cinematic:west/c_43_04/cinematic_03.yml/bottom_text",
+        "scale": "100",
+        "status": "同一对象两行，仅进位",
+        "working_difference_px": "72",
+        "working_main_px": "288",
+        "working_max_px": "288",
+        "working_sub": "盟军从西面发起进攻",
+        "working_sub_px": "216",
+        "working_text": "在卡塞林战役后重整旗鼓的"
+      },
+      {
+        "draft_difference_px": "72",
+        "draft_main_px": "216",
+        "draft_max_px": "288",
+        "draft_sub": "盟军重整旗鼓，从西面进攻",
+        "draft_sub_px": "288",
+        "draft_text": "卡塞林隘口一战后，",
+        "formal_difference_px": "72",
+        "formal_main_px": "288",
+        "formal_max_px": "288",
+        "formal_sub": "盟军从西面发起进攻",
+        "formal_sub_px": "216",
+        "formal_text": "在卡塞林战役后重整旗鼓的",
+        "n": "595 596",
+        "profile": "enhanced",
+        "sample": "cinematic:west/c_43_04/cinematic_03.yml/bottom_text",
+        "scale": "100",
+        "status": "同一对象两行，仅进位",
+        "working_difference_px": "72",
+        "working_main_px": "288",
+        "working_max_px": "288",
+        "working_sub": "盟军从西面发起进攻",
+        "working_sub_px": "216",
+        "working_text": "在卡塞林战役后重整旗鼓的"
+      },
+      {
+        "draft_difference_px": "144",
+        "draft_main_px": "432",
+        "draft_max_px": "576",
+        "draft_sub": "盟军重整旗鼓，从西面进攻",
+        "draft_sub_px": "576",
+        "draft_text": "卡塞林隘口一战后，",
+        "formal_difference_px": "144",
+        "formal_main_px": "576",
+        "formal_max_px": "576",
+        "formal_sub": "盟军从西面发起进攻",
+        "formal_sub_px": "432",
+        "formal_text": "在卡塞林战役后重整旗鼓的",
+        "n": "595 596",
+        "profile": "base",
+        "sample": "cinematic:west/c_43_04/cinematic_03.yml/bottom_text",
+        "scale": "200",
+        "status": "同一对象两行，仅进位",
+        "working_difference_px": "144",
+        "working_main_px": "576",
+        "working_max_px": "576",
+        "working_sub": "盟军从西面发起进攻",
+        "working_sub_px": "432",
+        "working_text": "在卡塞林战役后重整旗鼓的"
+      },
+      {
+        "draft_difference_px": "144",
+        "draft_main_px": "432",
+        "draft_max_px": "576",
+        "draft_sub": "盟军重整旗鼓，从西面进攻",
+        "draft_sub_px": "576",
+        "draft_text": "卡塞林隘口一战后，",
+        "formal_difference_px": "144",
+        "formal_main_px": "576",
+        "formal_max_px": "576",
+        "formal_sub": "盟军从西面发起进攻",
+        "formal_sub_px": "432",
+        "formal_text": "在卡塞林战役后重整旗鼓的",
+        "n": "595 596",
+        "profile": "enhanced",
+        "sample": "cinematic:west/c_43_04/cinematic_03.yml/bottom_text",
+        "scale": "200",
+        "status": "同一对象两行，仅进位",
+        "working_difference_px": "144",
+        "working_main_px": "576",
+        "working_max_px": "576",
+        "working_sub": "盟军从西面发起进攻",
+        "working_sub_px": "432",
+        "working_text": "在卡塞林战役后重整旗鼓的"
+      }
+    ]
+  },
+  "inputs": {
+    "t1/proposals.csv": "6f34a023d86c5ca821f07ccd99b70821ac41b87043532c5ea4cd4241893f192a",
+    "t2/proposals.csv": "f6fd249968102c62662ef437e5d19c98aef63bb693ede5a7571e30c3fe46834a",
+    "t3/linked.csv": "9be2ec0b233b98a0fa889bd37ad37866bd1672478713a9a0e564c8f5cd2b66ca",
+    "t3/proposals.csv": "89bd6f9795c4900b7e03864ce3ee783e0a34660a0dcd7d9d096200b2b702c0ef",
+    "t4/linked.csv": "531166209fe35c0cfd7238ee30e9c31c0bd36689aee3af397e254731fd4f3644",
+    "t4/proposals.csv": "0b32ea3a9859b44a6aeeb0b085a4d1969b9d4135ea9e66a83b5d75c5a2522cb2"
+  },
+  "known_e1": {
+    "keys_with_e1_samples": 564,
+    "multi_key_samples": {},
+    "without_e1_samples": [
+      16785,
+      16789,
+      16791,
+      16792,
+      16793,
+      16794
+    ]
+  },
+  "live_game": false,
+  "nested_combat": [
+    {
+      "after": {
+        "base": {
+          "gap": 100,
+          "issue": "未超上界",
+          "limit": 373,
+          "px": 18,
+          "text": "防御方损失偏移：+1（坚守阵地）",
+          "used": 273
+        },
+        "enhanced": {
+          "gap": 100,
+          "issue": "未超上界",
+          "limit": 373,
+          "px": 18,
+          "text": "防御方损失偏移：+1（坚守阵地）",
+          "used": 273
+        }
+      },
+      "args0": [
+        "+1",
+        "不能撤退"
+      ],
+      "args1": [
+        "+1",
+        "坚守阵地"
+      ],
+      "before": {
+        "base": {
+          "gap": 100,
+          "issue": "未超上界",
+          "limit": 373,
+          "px": 18,
+          "text": "防御方损失偏移：+1（不能撤退）",
+          "used": 273
+        },
+        "enhanced": {
+          "gap": 100,
+          "issue": "未超上界",
+          "limit": 373,
+          "px": 18,
+          "text": "防御方损失偏移：+1（不能撤退）",
+          "used": 273
+        }
+      },
+      "conditional": true,
+      "evidence": "bound",
+      "id": 25,
+      "scale": 150,
+      "source": "lib/uoc2/state/game/combat.pyc:501–503,522; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621 · lib/uoc2/common/sheets/combat_sheet.pyc:91,545–625 · tools/draw.pyc:312–370 · lib/uoc2/state/game/combat.pyc:501–503,522; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+    },
+    {
+      "after": {
+        "base": {
+          "gap": 66,
+          "issue": "未超上界",
+          "limit": 248,
+          "px": 12,
+          "text": "防御方损失偏移：+1（坚守阵地）",
+          "used": 182
+        },
+        "enhanced": {
+          "gap": 66,
+          "issue": "未超上界",
+          "limit": 248,
+          "px": 12,
+          "text": "防御方损失偏移：+1（坚守阵地）",
+          "used": 182
+        }
+      },
+      "args0": [
+        "+1",
+        "不能撤退"
+      ],
+      "args1": [
+        "+1",
+        "坚守阵地"
+      ],
+      "before": {
+        "base": {
+          "gap": 66,
+          "issue": "未超上界",
+          "limit": 248,
+          "px": 12,
+          "text": "防御方损失偏移：+1（不能撤退）",
+          "used": 182
+        },
+        "enhanced": {
+          "gap": 66,
+          "issue": "未超上界",
+          "limit": 248,
+          "px": 12,
+          "text": "防御方损失偏移：+1（不能撤退）",
+          "used": 182
+        }
+      },
+      "conditional": true,
+      "evidence": "bound",
+      "id": 25,
+      "scale": 100,
+      "source": "lib/uoc2/state/game/combat.pyc:501–503,522; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621 · lib/uoc2/common/sheets/combat_sheet.pyc:91,545–625 · tools/draw.pyc:312–370 · lib/uoc2/state/game/combat.pyc:501–503,522; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+    },
+    {
+      "after": {
+        "base": {
+          "gap": 132,
+          "issue": "未超上界",
+          "limit": 496,
+          "px": 24,
+          "text": "防御方损失偏移：+1（坚守阵地）",
+          "used": 364
+        },
+        "enhanced": {
+          "gap": 132,
+          "issue": "未超上界",
+          "limit": 496,
+          "px": 24,
+          "text": "防御方损失偏移：+1（坚守阵地）",
+          "used": 364
+        }
+      },
+      "args0": [
+        "+1",
+        "不能撤退"
+      ],
+      "args1": [
+        "+1",
+        "坚守阵地"
+      ],
+      "before": {
+        "base": {
+          "gap": 132,
+          "issue": "未超上界",
+          "limit": 496,
+          "px": 24,
+          "text": "防御方损失偏移：+1（不能撤退）",
+          "used": 364
+        },
+        "enhanced": {
+          "gap": 132,
+          "issue": "未超上界",
+          "limit": 496,
+          "px": 24,
+          "text": "防御方损失偏移：+1（不能撤退）",
+          "used": 364
+        }
+      },
+      "conditional": true,
+      "evidence": "bound",
+      "id": 25,
+      "scale": 200,
+      "source": "lib/uoc2/state/game/combat.pyc:501–503,522; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621 · lib/uoc2/common/sheets/combat_sheet.pyc:91,545–625 · tools/draw.pyc:312–370 · lib/uoc2/state/game/combat.pyc:501–503,522; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+    },
+    {
+      "after": {
+        "base": {
+          "gap": 104,
+          "issue": "未超上界",
+          "limit": 373,
+          "px": 18,
+          "text": "防御方撤退偏移：-2（坚守阵地）",
+          "used": 269
+        },
+        "enhanced": {
+          "gap": 104,
+          "issue": "未超上界",
+          "limit": 373,
+          "px": 18,
+          "text": "防御方撤退偏移：-2（坚守阵地）",
+          "used": 269
+        }
+      },
+      "args0": [
+        "-2",
+        "不能撤退"
+      ],
+      "args1": [
+        "-2",
+        "坚守阵地"
+      ],
+      "before": {
+        "base": {
+          "gap": 104,
+          "issue": "未超上界",
+          "limit": 373,
+          "px": 18,
+          "text": "防御方撤退偏移：-2（不能撤退）",
+          "used": 269
+        },
+        "enhanced": {
+          "gap": 104,
+          "issue": "未超上界",
+          "limit": 373,
+          "px": 18,
+          "text": "防御方撤退偏移：-2（不能撤退）",
+          "used": 269
+        }
+      },
+      "conditional": true,
+      "evidence": "bound",
+      "id": 50,
+      "scale": 150,
+      "source": "lib/uoc2/state/game/combat.pyc:501–503,524; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621 · lib/uoc2/common/sheets/combat_sheet.pyc:91,545–625 · tools/draw.pyc:312–370 · lib/uoc2/state/game/combat.pyc:501–503,524; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+    },
+    {
+      "after": {
+        "base": {
+          "gap": 69,
+          "issue": "未超上界",
+          "limit": 248,
+          "px": 12,
+          "text": "防御方撤退偏移：-2（坚守阵地）",
+          "used": 179
+        },
+        "enhanced": {
+          "gap": 69,
+          "issue": "未超上界",
+          "limit": 248,
+          "px": 12,
+          "text": "防御方撤退偏移：-2（坚守阵地）",
+          "used": 179
+        }
+      },
+      "args0": [
+        "-2",
+        "不能撤退"
+      ],
+      "args1": [
+        "-2",
+        "坚守阵地"
+      ],
+      "before": {
+        "base": {
+          "gap": 69,
+          "issue": "未超上界",
+          "limit": 248,
+          "px": 12,
+          "text": "防御方撤退偏移：-2（不能撤退）",
+          "used": 179
+        },
+        "enhanced": {
+          "gap": 69,
+          "issue": "未超上界",
+          "limit": 248,
+          "px": 12,
+          "text": "防御方撤退偏移：-2（不能撤退）",
+          "used": 179
+        }
+      },
+      "conditional": true,
+      "evidence": "bound",
+      "id": 50,
+      "scale": 100,
+      "source": "lib/uoc2/state/game/combat.pyc:501–503,524; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621 · lib/uoc2/common/sheets/combat_sheet.pyc:91,545–625 · tools/draw.pyc:312–370 · lib/uoc2/state/game/combat.pyc:501–503,524; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+    },
+    {
+      "after": {
+        "base": {
+          "gap": 138,
+          "issue": "未超上界",
+          "limit": 496,
+          "px": 24,
+          "text": "防御方撤退偏移：-2（坚守阵地）",
+          "used": 358
+        },
+        "enhanced": {
+          "gap": 138,
+          "issue": "未超上界",
+          "limit": 496,
+          "px": 24,
+          "text": "防御方撤退偏移：-2（坚守阵地）",
+          "used": 358
+        }
+      },
+      "args0": [
+        "-2",
+        "不能撤退"
+      ],
+      "args1": [
+        "-2",
+        "坚守阵地"
+      ],
+      "before": {
+        "base": {
+          "gap": 138,
+          "issue": "未超上界",
+          "limit": 496,
+          "px": 24,
+          "text": "防御方撤退偏移：-2（不能撤退）",
+          "used": 358
+        },
+        "enhanced": {
+          "gap": 138,
+          "issue": "未超上界",
+          "limit": 496,
+          "px": 24,
+          "text": "防御方撤退偏移：-2（不能撤退）",
+          "used": 358
+        }
+      },
+      "conditional": true,
+      "evidence": "bound",
+      "id": 50,
+      "scale": 200,
+      "source": "lib/uoc2/state/game/combat.pyc:501–503,524; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621 · lib/uoc2/common/sheets/combat_sheet.pyc:91,545–625 · tools/draw.pyc:312–370 · lib/uoc2/state/game/combat.pyc:501–503,524; lib/uoc2/common/sheets/combat_sheet.pyc:575–582,621"
+    }
+  ],
+  "overlay_count": 570,
+  "pilot": [
+    433,
+    595,
+    596,
+    1206,
+    2282,
+    5610,
+    5633,
+    8912,
+    9711,
+    9927,
+    9928,
+    10048,
+    15655,
+    16657
+  ],
+  "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+}

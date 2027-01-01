@@ -1,0 +1,539 @@
+﻿n,decision,priority,text,reason,evidence,refs,module,k,english,overlay,basis
+59,保留,,,托尔布欣指挥的南方面军承接斯大林格勒方面军沿革，与该役司令部全名采用同一译型。,t4/decisions.csv #59 保留，#60、#80、#4457、#4665，army_text#notes_1,60 80 4457 4665,army_text,id_hq_army_text_kursk_5_1,"The South Front was created in September 1942 as the Stalingrad Front, tasked with defending the city.␠
+Later, it formed the southern pincer of Operation Uranus, against the 4th Romanian Army, and thwarted␠
+the German attempts at relieving the 6th Army. The winter campaign ended at the river Mius, and now,␠
+the front’s goal is to breach the defenses there, and liberate the plains along the Azov and Black Seas.
+","南方面军成立于1942年9月，当时名为斯大林格勒方面军，任务是保卫斯大林格勒这座城市。
+之后，它在天王星行动中扮演了南部钳口的角色，对抗罗马尼亚第4集团军，
+并挫败了德军为第6集团军解围的企图。冬季战役于米乌斯河河畔落下了帷幕，
+而现在，该方面军的目标是突破那里的防线，并解放亚速海和黑海沿岸的平原。
+",working
+60,待补证,,,与第5号司令部及托尔布欣姓名相合。帝俄参谋职务及‘唯一’仍无证据，不能以军衔词代替履历。,t4/decisions.csv #60 待补证，#59、#3068、#3069、#4457、#7833，army_text#notes_2,59 3068 3069 4457 7833,army_text,id_hq_army_text_kursk_5_2,"The only Soviet front commander to have served as a staff officer in the Russian Imperial Army,␠
+Tolbukhin served in a series of top staff positions prior to his appointment as the commander␠
+of the South Front in March 1943. He comes with a sharp mind and ability to design complex battles,␠
+and is popular for the freedom he gives his subordinates and a genial personality.
+","托尔布欣是唯一曾在俄罗斯帝国陆军担任参谋的苏联方面军指挥官。
+他于1943年3月出任南方面军司令，
+此前担任过一系列高级参谋职务。他头脑敏锐，
+善于筹划复杂战斗，又因给予部下充分自由、性格和蔼而受到欢迎。
+",working
+85,保留,,,叠加后克劳威尔与德国非洲军军长的姓名键一致，实际影响者隆美尔另述。,t4/decisions.csv #85 建议修改，#93、#3270、#3271，army_text#notes_2,93 3270 3271,army_text,id_hq_army_text_fox_1_2,"The DAK will formally be led by a series of capable commanders: Crüwell,␠
+Nehring, Thoma. But its true commander is Rommel, whose reputation␠
+quickly rose to mythical status on both sides. Rommel’s celebrity would not␠
+save him from being forced to commit suicide on being implicated in the␠
+plot to assassinate Hitler in 1944.  The “Desert Fox” elicits controversy to␠
+this day – on his military skill, and his complex association with the Nazi␠
+regime.
+","德国非洲军将先后由克劳威尔、内林、托马等
+能干的军长统率，真正主导作战的却是隆美尔。
+在交战双方眼中，他很快就成了传奇人物。
+然而，盛名也没能救他。1944年，他因卷入
+刺杀希特勒的密谋而被迫自杀。
+直到今天，“沙漠之狐”的军事才能
+以及他与纳粹政权的复杂关系仍有争议。
+",t4/proposals.csv
+93,保留,,,架空的叙利亚特遣军与北非战史涉及同一克劳威尔，T4 已分述游戏与被俘史实。,t4/decisions.csv #93 建议修改，#85、#3270、#3271、#7393，army_text#notes_2,85 3270 3271 7393,army_text,id_hq_army_text_fox_21_2,"Throughout the campaign, SKS will be commanded by Gen. Ludwig Crüwell,␠
+a panzer commander known for leading from the front, as well as a␠
+committed Nazi. Later in British captivity, he will be described by his␠
+captors as “an ignorant, stupid, sentimental, narrow-minded, conceited,␠
+vain and self-satisfied type of Prussian senior officer.”
+","在本战役中，叙利亚特遣军始终由路德维希·克劳威尔将军指挥。
+他是以身先士卒闻名的装甲部队指挥官，也是坚定的纳粹分子。
+史实中，他于1942年5月被英军俘虏。
+英方称他是个“无知、愚蠢、多愁善感、心胸狭窄、
+自负、虚荣又自满的普鲁士高级军官”。
+",t4/proposals.csv
+103,保留,,,第10军军长是赫伯特·拉姆斯登，名字、所属军及比塞大受伤的继任者均已区分。,t4/decisions.csv #103 建议修改，#3122、#3123、#3168、#3169、#3171，army_text#notes_2,3122 3123 3168 3169 3171,army_text,id_hq_army_text_desert_28_2,"General Herbert Lumsden commanded X Corps capably at El Alamein, but was relieved by Montgomery␠
+after the battle following fierce personal disagreements. He was replaced by General Sir Brian␠
+Horrocks, a veteran of the Great War and the Russian Revolution. He was one of his country's␠
+most gifted commanders, and despite being seriously wounded in Italy, he held pivotal frontline␠
+commands until the end of the war. His story is quite the read!
+","赫伯特·拉姆斯登将军在阿拉曼指挥第10军颇有建树，
+但与蒙哥马利严重不和，战役结束后被他解除职务。
+接任的布莱恩·霍罗克斯爵士是一战和俄国革命时期的老兵，
+也是英国最有才干的将领之一。他在突尼斯的比塞大身负重伤，
+后来仍重返前线，担任要职直至战争结束。他的经历很值得一读。
+",t4/proposals.csv
+117,待补证,,,未决仅作互证。匈牙利第2集团军司令与 #116、3379 的亚尼一致，战事见 #7818、9013 的1月攻势。原文不到两周损失近九成仍无同口径证据。,t4/decisions.csv #117 待补证，#43、#116、#3379、#7818、#7822、#7905、#9013，army_text#notes_2,43 116 3379 7818 7822 7905 9013,army_text,id_hq_army_text_stalingrad_8_2,"Given this unpromising background, it is little surprise that the Second Army
+will be enveloped and crushed during the “Little Saturn” offensive. After
+Jány’s request to withdraw to more defensible lines is denied, the entire army
+will evaporate in less than two weeks, with nearly 90% losses.
+","鉴于当前局势不容乐观，第2集团军会在“小土星”
+行动期间被包围和击败也是必然的。
+亚尼曾要求撤离到更容易防守的战线，但遭到上级否决，
+因此整支军队会在两周内灰飞烟灭，损失将近90%的兵力。
+",working
+133,保留,,,莫斯科冬季反攻的南方面军与西南方面军并列，保留‘西’字差别。1943年同名建制沿革另述。,t4/decisions.csv #133 建议修改，#59、#80、#486、#4661、#4666，army_text#notes_1,59 80 486 4661 4666,army_text,id_hq_army_text_moscow_10_1,"Southern Front is tasked with the recapture of Rostov, following which it will continue
+to pin down German forces on the Mius River, while working with Southwestern Front to
+break German lines south of Kharkov. As Rostov is
+considered a critical city, numerous reserves and additional tanks have been allocated
+for this task.
+","南方面军奉命夺回罗斯托夫，
+随后将继续在米乌斯河一线牵制德军，
+配合西南方面军突破哈尔科夫以南的德军防线。
+罗斯托夫地位极为重要，苏军为此调集了大批预备队，
+还增派了坦克。
+",t4/proposals.csv
+185,保留,,,罗尔河是需要逼近及渡过的河流，鲁尔是后续合围地区。战役标题和沿革不能因发音接近而互改。,t4/decisions.csv #185 保留，#2267、#6384、#7129、#7319、#8923，army_text#notes_1,2267 6384 7129 7319 8923,army_text,id_hq_army_text_west_34_1,"The US 9th Army will swing into action in the tough winter fighting along the West
+Wall. It faces unglamorous but essential operations to approach and cross the Roer
+and Rhine rivers, before encircling the Ruhr and sprinting across central Germany.
+Prepare for brutal frontal assaults in heavy forests and urban terrain, often in
+miserable weather.
+","美国第9集团军将投入沿西墙展开的艰苦冬季战斗。
+它必须执行并不起眼却至关重要的任务：
+向罗尔河和莱茵河推进并渡河，随后包围鲁尔地区，
+迅速横穿德国中部。准备在茂密森林
+和城市地形中发动残酷的正面进攻，天气往往也十分恶劣。
+",working
+214,待补证,,,巴尔干半岛用作路线名称，与地理战线同名。只核名称，原条可见性仍缺证。,t4/decisions.csv #214 待补证，#3660、#3661、#3662，E1 未定控件,3660 3661 3662,campaign,id_plan_balkans_c_west_p_base,The Balkans,巴尔干半岛,working
+291,保留,,,Heia Safari 是口号式里程碑标题，不能将 Heia 替换成东非同拼地名亥亚。,t4/decisions.csv #291 保留，#1472，campaign_sidebar_strategic#objective_desc / main_screen_selector#milestone_name,1472,campaign,id_milestone_heia_safari,Heia Safari!,出发，去远征！,working
+297,保留,,,加扎拉疾驰是西部沙漠撤退绰号。与苏军同译的东线疾驰行动不应合并。,t4/decisions.csv #297 保留，#79、#7216、#9077，campaign_sidebar_strategic#objective_desc / main_screen_selector#milestone_name,79 7216 9077,campaign,id_milestone_gazala_gallop,Gazala Gallop,加扎拉疾驰,working
+451,保留,,,Berlin’s 表示德国一方的盟友和石油来源，语义属于政权代称，不应插入柏林市名。,t4/decisions.csv #451 保留，#9111、#7153，main_dialog_new_campaign#situation,9111 7153,campaign_balaton,id_situation_c_balaton_p_dlc9,"The summer 1944 has been disastrous for the Germans. The Allies landing in France and advancing up the␠
+Apennine peninsula, the Soviets launching massive offensives in the East, a Polish and Slovak uprising,␠
+and now, Romania and Bulgaria switching sides. With the Red Army rapidly approaching Hungary, Berlin’s␠
+last ally and source of oil in Europe, it seems that the situation is rapidly slipping out the␠
+Wehrmacht’s control.
+","1944 年夏，德军接连遭受重创。盟军登陆法国，又沿亚平宁半岛北上，
+苏军在东线大举进攻，波兰和斯洛伐克相继爆发起义。
+如今，罗马尼亚和保加利亚也倒戈了。红军正迅速逼近匈牙利，
+那是德国在欧洲最后的盟友，也是最后的石油来源。
+德国国防军似乎正迅速失去对局势的控制。
+",working
+486,建议修改,P2,"南面，塞瓦斯托波尔守军英勇坚守，
+哈尔科夫和罗斯托夫一带激战正酣。苏军计划在冬季反攻中
+大胆登陆克里米亚，为塞瓦斯托波尔解围，
+同时大举进攻，收复顿巴斯。
+架桥能力将使南方面军受益。
+",与同一莫斯科战役第10号司令部沿革相接。架桥建议所指为南方面军，区别相邻西南方面军。,t4/decisions.csv #486 保留，#133、#134、#4459、#4666、#8995，campaign_sidebar_front#situation,133 134 4459 4666 8995,campaign_moscow,id_front_situation_south_c_moscow_p_dlc3,"In the south, Sevastopol holds out heroically, as bitter fighting swirls around
+Kharkov and Rostov. The Soviet winter counteroffensive
+is intended to relieve Sevastopol by a daring amphibious landing on the Crimea,
+while major offensives recapture the Don Basin. Southern Front will benefit from
+bridging capabilities.
+","南面，塞瓦斯托波尔守军英勇坚守，
+哈尔科夫和罗斯托夫一带激战正酣。苏军计划在冬季反攻中
+大胆登陆克里米亚，为塞瓦斯托波尔解围，
+同时大举进攻，收复顿巴斯。
+架桥能力将使南方方面军受益。
+",working
+502,保留,,,卡牌第101空降师与同名字面名册项不能互证后者有实际部署。保留卡牌名称。,t1/decisions.csv #502 保留，#10376，card:divisional_para#title,10376,cards,id_card_101st_Airborne,101st Airborne,第101空降师,working
+511,保留,,,fox 商店标题采用南方司令部，关联指挥机构及简报发报方同名。,t1/decisions.csv #511 保留，#3698、#5314、#7650，card:store_fox#title,3698 5314 7650,cards,id_card_OB_SUD,OB Süd,南方司令部,working
+538,保留,,,勃兰登堡为卡牌和分队简称，可由同名地理实体得名。地名标签不继承特战兵种。,t1/decisions.csv #538 保留，#1060、#3080、#3081，card:sabotage_axis#title,1060 3080 3081,cards,id_card_Brandenburger,Brandenburger,勃兰登堡,working
+576,保留,,,卡牌标题直用组织名，与侦察分队和简报相同，不能改成卡牌的破坏效果。,t1/decisions.csv #576 保留，#3180、#3181、#7798、#15982，card:sabotage_uk#title,3180 3181 7798 15982,cards,id_card_LRDG,LRDG,远程沙漠大队,working
+763,保留,,,德文代号 Nordwind 在字幕只说代号北风，标题带行动。独立关和阿登分支均用北风行动。,t4/decisions.csv #763 保留，#7287、#7376，cinematic:ardennes/c_03/cinematic_01.yml/text_aim_is_to_stretch_and_take_strasbourg#text,7287 7376,cinematic,id_cinematic_dlc10_codenamed_nordwind_interupted,"Codenamed 'Nordwind', the operation's aim is to str—",行动代号“北风”，目的是分——,working
+819,保留,,,Ahvaz 为伊朗地图点，东非的 Auase 和 Awash 为另一地点。两地虽都译阿瓦士，没有共用目标。,"t3/decisions.csv #819 保留，#903、#5445、#5446，edit_cities_name#name / map:city#label / map:editor#label | europe_10 453,303",903 5445 5446,cities,id_cities_label_Ahvaz,Ahvaz,阿瓦士,working
+903,保留,,,"东非 [56,59] 有 Auase、Awase、Awash 三种写法，地图标签及目标一致。不能将伊朗的同译名坐标移到这里。","t3/decisions.csv #903 保留，#819、#5445、#5446，edit_cities_name#name / map:city#label / map:editor#label | east_africa 56,59",819 5445 5446,cities,id_cities_label_Auase,Auase,阿瓦士,working
+918,保留,,,突尼斯 Bédja 与葡萄牙 Beja 在欧洲地图坐标不同。目标沿用突尼斯的贝雅。,"t3/decisions.csv #918 保留，#968、#5448，edit_cities_name#map_editor_name / map:editor#label | europe_10 165,280",968 5448,cities,id_cities_label_B_dja,Bédja,贝雅,working
+968,保留,,,葡萄牙地图点和突尼斯的贝雅同译，跨地图任务无相互替换依据。,"t3/decisions.csv #968 保留，#918、#5448，edit_cities_name#name / map:city#label / map:editor#label | europe_10 50,246",918 5448,cities,id_cities_label_Beja,Beja,贝雅,working
+1206,保留,,,与同城目标统一按战时名称但泽；但泽走廊作为完整关名，不扩大至所有波兰走廊用例。,"t3/decisions.csv #1206 建议修改，#5633、#7176、#7544，edit_cities_name#name / map:city#label / map:editor#label | europe_10 237,154",5633 7176 7544,cities,id_cities_label_Danzig,Danzig,但泽,t3/proposals.csv
+1226,保留,,,"T3 已验证地图 Deroa、出口商与进口商行动目标同在 [356,309]。维持德拉，这两个代号仍一出一进。","t3/decisions.csv #1226 建议修改，#5649、#5652、#7202、#7232，edit_cities_name#name / map:city#label / map:editor#label | europe_10 356,309",5649 5652 7202 7232,cities,id_cities_label_Deroa,Deroa,德拉,t3/proposals.csv
+1492,保留,,,Hull 在 english_channel 地图和 europe_10 图元中指同一城市，与同译姓氏无实体关系。,"t3/decisions.csv #1492 沿用，#3019、#3020，edit_cities_name#name / map:city#label / map:editor#label | english_channel 45,10 / english_channel 45,10 / europe_10 141,142",3019 3020,cities,id_cities_label_Hull,Hull,赫尔,working
+1647,保留,,,欧洲地图、乌克兰两幅小图相对坐标和罗斯托夫目标互证，保留康斯坦丁诺夫斯卡亚战时称呼。,"t3/decisions.csv #1647 建议修改，#5934，edit_cities_name#map_editor_name / map:editor#label | europe_10 364,192 / ukraine 68,19 / ukraine_2 68,19",5934,cities,id_cities_label_Konstantinovsk,Konstantinovsk,康斯坦丁诺夫斯卡亚,t3/proposals.csv
+1679,保留,,,克雷姆斯卡亚对应地图和布吕歇尔行动目标4同格，维持战时名称，不回套后来市名。,"t3/decisions.csv #1679 保留，#5954、#7372，edit_cities_name#name / map:city#label / map:editor#label | europe_10 351,216 / ukraine 55,43 / ukraine_2 55,43",5954 7372,cities,id_cities_label_Krymskaya,Krymskaya,克雷姆斯卡亚,working
+1792,保留,,,"苏联卢加在欧洲地图 [289,120]，与列宁格勒方向的 Luga 目标相合，不指马耳他。","t3/decisions.csv #1792 保留，#1797、#6023，edit_cities_name#name / map:city#label / map:editor#label | europe_10 289,120",1797 6023,cities,id_cities_label_Luga,Luga,卢加,working
+1797,保留,,,马耳他 Luqa 与苏联的卢加并非同一地点，不借用另一地的任务说明。,"t3/decisions.csv #1797 保留，#1792、#6023，edit_cities_name#name / map:city#label / map:editor#label | malta 54,45",1792 6023,cities,id_cities_label_Luqa,Luqa,卢加,working
+2077,保留,,,匈牙利 Pécs 是布达佩斯、春醒行动所指佩奇，两处目标不在巴尔干 Peć。,"t3/decisions.csv #2077 保留，#2104、#6222、#7159、#7215，edit_cities_name#name / map:city#label / map:editor#label | europe_10 231,215",2104 6222 7159 7215,cities,id_cities_label_P_cs,Pécs,佩奇,working
+2104,保留,,,"Peć 在欧洲地图 [243,241]，与匈牙利的同译地图点 [231,215] 分离。","t3/decisions.csv #2104 保留，#2077、#6222，edit_cities_name#name / map:city#label / map:editor#label | europe_10 243,241",2077 6222,cities,id_cities_label_Pe_,Peć,佩奇,working
+2281,保留,,,"Saarburg 在阿登地图 [52,63]，Sarrebourg 是欧洲地图上的另一城。两游戏入口沿用同音，不互借战事。","t3/decisions.csv #2281 保留，#2309、#6407，edit_cities_name#name / map:city#label / map:editor#label | ardennes 52,63",2309 6407,cities,id_cities_label_Saarburg,Saarburg,萨尔堡,working
+2309,保留,,,"欧洲图 [170,189] 的 Sarrebourg 与北风一线目标同名，区别阿登 Saarburg。","t3/decisions.csv #2309 保留，#2281、#6407，edit_cities_name#map_editor_name / map:editor#label | europe_10 170,189",2281 6407,cities,id_cities_label_Sarrebourg,Sarrebourg,萨尔堡,working
+2385,保留,,,T3 已区分库班编辑器图元与顿巴斯同名目标，前者按战时镇名收尾。不要将同一英拼扩散至关卡目标。,"t3/decisions.csv #2385 建议修改，#2383、#6462、#6463，edit_cities_name#map_editor_name / map:editor#label | europe_10 351,213 / ukraine 55,40 / ukraine_2 55,40",2383 6462 6463,cities,id_cities_label_Slavyansk,Slavyansk,斯拉维扬斯卡亚,t3/proposals.csv
+2690,保留,,,"地图 [205,169] 与目标 Wittenberg 对应，保留。另一词尾含 e 的编辑器图元独立核实。","t3/decisions.csv #2690 保留，#2691、#6684，edit_cities_name#map_editor_name / map:editor#label | europe_10 205,169",2691 6684,cities,id_cities_label_Wittenberg,Wittenberg,维滕贝格,working
+2691,待补证,,,"Wittenberge 的 [201,160] 与 Wittenberg [205,169] 非一地。仅后者在两个目标中有定位，尚不能由同译反推出前者应换成哪个名称。","t3/decisions.csv #2691 待补证，#2690、#6684，edit_cities_name#name / map:city#label / map:editor#label | europe_10 201,160",2690 6684,cities,id_cities_label_Wittenberge,Wittenberge,维滕贝格,working
+2872,保留,,,匈牙利将领马约尔的姓与英语 major 同拼。与上文司令更替有关，在其他正文可仅表示重要程度或军衔。,t2/decisions.csv #2872 沿用，#44、#2873、#70，edit_hq#set_general / hq_sheet#general_name / map:hq#general,44 2873 70,entities,id_hun_major_brief,MAJOR,马约尔,working
+3019,保留,,,德军将领 Hell 的姓氏，另有完整姓名。地名 Hull 同译无须为图面区分改姓。,t2/decisions.csv #3019 沿用，#1492、#3020，edit_hq#set_general,1492 3020,entities,id_ger_hell_brief,HELL,赫尔,working
+3122,待补证,,,Ramsden 在 fox 对应第30军，非第10军的 Lumsden。两个编辑器短名碰撞，长名可辨，不据近似发音臆造新译。,t2/decisions.csv #3122 待补证，#3123、#3168、#3169、#103，edit_hq#set_general / hq_sheet#general_name / map:hq#general,3123 3168 3169 103,entities,id_uk_ramsden_brief,RAMSDEN,拉姆斯登,working
+3168,待补证,,,Lumsden 与 Ramsden 两位英军将领的短名同译。#103 已核为第10军军长，不能据该文将另一人的姓改写。,t2/decisions.csv #3168 待补证，#103、#3122、#3123、#3169，edit_hq#set_general / hq_sheet#general_name / map:hq#general,103 3122 3123 3169,entities,id_uk_lumsden_brief,LUMSDEN,拉姆斯登,working
+3180,保留,,,该侦察分队短名是 LRDG 的中文组织名，不能照步兵模型倒推其为机动步兵营。,t2/decisions.csv #3180 沿用，#576、#3181、#3146、#15982，edit_unit#set_unit_spec_0 / edit_unit#set_unit_spec_1 / edit_unit#set_unit_spec_2 / hq_menu#force_pool_item,576 3181 3146 15982,entities,id_uk_recon_dlc6_opt_brief,LRDG,远程沙漠大队,working
+3181,保留,,,同一分队的全名已与短名及怀尔德隘口侦察叙述一致。,t2/decisions.csv #3181 沿用，#3180、#576、#7798，tooltip_hq_menu_spec#tooltip_text,3180 576 7798,entities,id_uk_recon_dlc6_opt_full,Long Range Desert Group,远程沙漠大队,working
+3388,保留,,,Ski 作为兵种用滑雪兵，移动特性等短字段为滑雪。兵种名不删兵字。,t2/decisions.csv #3388 沿用，#8120、#9880、#9922，edit_unit#set_unit_spec_0 / edit_unit#set_unit_spec_1 / edit_unit#set_unit_spec_2 / hq_menu#force_pool_item,8120 9880 9922,entities,id_sov_ski_41_brief,Ski,滑雪兵,working
+3394,保留,,,LVOV 是苏军将领姓氏，利沃夫同时是城市和战役名的一部分。同译并不意味着同一对象。,t2/decisions.csv #3394 沿用，#3395、#1802、#6028、#7268，edit_hq#set_general / hq_sheet#general_name / map:hq#general,3395 1802 6028 7268,entities,id_sov_lvov_brief,LVOV,利沃夫,working
+3502,保留,,,霍普纳为第4装甲集群将领，短全名及沿革用字相符，孤例是台风简报。,t2/decisions.csv #3502 沿用，#3503、#138、#139、#7525，edit_hq#set_general / hq_sheet#general_name / map:hq#general,3503 138 139 7525,entities,id_ger_hoepner_brief,HOEPNER,霍普纳,working
+3570,保留,,,伦德斯泰特跨波兰、法国和东线的任职不能使姓氏产生多种写法，保留人物面板用名。,t2/decisions.csv #3570 沿用，#3571、#152、#162、#9175，edit_hq#set_general / hq_sheet#general_name / map:hq#general,3571 152 162 9175,entities,id_ger_von_rundstedt_brief,VON RUNDSTEDT,冯·伦德斯泰特,working
+3637,保留,,,nationalities 的国别项与人员来源显示使用自由法国，未表述军队战损。,t2/decisions.csv #3637 沿用，#5749、#183，hq_menu#force_pool_item / tooltip_hq_menu_step#infantry_text,5749 183,entities,id_free_french_name_brief,Free French,自由法国,working
+3679,保留,,,Western Front 在德方战线选择表示西线，不能按苏军战役编成译成西方方面军。,t2/decisions.csv #3679 沿用，#3680、#4508、#4690、#444、#9175，campaign_bar_conference#view_front / campaign_bar_segment#view_front / campaign_sidebar_front#front_name / game_main_menu#menu_item,3680 4508 4690 444 9175,entities,id_front_ardennes_eur_name_full,Western Front,西线,working
+3698,保留,,,战线指挥机构为 OB Süd，保留指挥机构字段和南方司令部正文。,t2/decisions.csv #3698 保留，#511、#5303、#5314，campaign_sidebar_front#subtitle,511 5303 5314,entities,id_front_fox_africa_command_authority,Command Authority: OB Süd,指挥机构：南方司令部,working
+3764,保留,,,德军隆美尔，北非卡牌、动画字幕和沿革都沿用本姓。不能按去附标后的同拼与波兰将领合并。,t2/decisions.csv #3764 沿用，#3765、#3885、#3886、#578、#693、#84，edit_hq#set_general / hq_sheet#general_name / map:hq#general,3765 3885 3886 578 693 84,entities,id_ger_rommel_brief,ROMMEL,隆美尔,working
+3829,保留,,,German 在该组表示德国，语言选项表示德语，其他军事单位的国别不得反套语言名称。,t2/decisions.csv #3829 沿用，#5117、#5356，hq_menu#force_pool_item / tooltip_hq_menu_step#armor_text / tooltip_hq_menu_step#infantry_text,5117 5356,entities,id_german_name_brief,German,德国,working
+3831,保留,,,Active 在司令部升级分支处表示已启用，战斗状态才是可战。保护样本保持原文。,t2/decisions.csv #3831 保护样本，#10231，campaign_hq_upgrade#branch_level_label,10231,entities,id_hq_branch_active,Active,已启用,working
+3885,保留,,,波兰军官 Juliusz Rómmel 的姓名有附标字母，和德军 Erwin Rommel 姓氏去附标相同。保留鲁梅尔。,t2/decisions.csv #3885 沿用，#3886、#3764、#3765、#578、#84，edit_hq#set_general / hq_sheet#general_name / map:hq#general,3886 3764 3765 578 84,entities,id_pol_rommel_brief,RÓMMEL,鲁梅尔,working
+4043,保留,,,美国陆军工兵部队与其他国别的工兵都可用 Engineers，完整军名范围更明确。,t2/decisions.csv #4043 沿用，#3793、#3794、#3999、#4000、#4042、#10045，tooltip_hq_menu_spec#tooltip_text,3793 3794 3999 4000 4042 10045,entities,id_us_eng_42_full,Engineers,美国陆军工兵部队,working
+4370,保留,,,IV. AK 在司令部中与芬兰语全称构成一组。德军单位同一罗马编号不能据此改为芬军。,t2/decisions.csv #4370 保留，#4634、#15787，edit_hq#name_brief / game_enroute_menu#enroute_item / game_hq_upgrade#title / map:hq#name,4634 15787,hqs,id_hq_name_brief_IV_dot__AK,IV. AK,第4军,working
+4449,保留,,,莫斯科的预备队面板短名，和全称分栏。保护样本。,t2/decisions.csv #4449 保护样本，#4660、#9803，campaign_hqs#hq_button / campaign_sidebar_game#hq_name_label / edit_hq#name_brief / game_hq_upgrade#title,4660 9803,hqs,id_hq_name_brief_STAVKA_Reserves,Stavka Reserves,统帅部预备队,working
+4457,建议修改,P2,南方面军,库尔斯克第5号司令部短名与全名同改。顿巴斯和梅利托波尔形势及该部沿革都用南方面军。,t2/decisions.csv #4457 保留，#59、#60、#4665、#7826、#7831、#7833，campaign_hqs#hq_button / campaign_sidebar_game#hq_name_label / edit_hq#name_brief / game_hq_upgrade#title,59 60 4665 7826 7831 7833,hqs,id_hq_name_brief_South_Front,South Front,南方方面军,working
+4459,保留,,,巴巴罗萨南路苏军司令部的紧凑别称，只写南方。不可由同号全称反推短名需容纳整个方面军名称。,t2/decisions.csv #4459 保留，#4666、#7508、#4457，campaign_hqs#hq_button / campaign_sidebar_game#hq_name_label / edit_hq#name_brief / game_hq_upgrade#title,4666 7508 4457,hqs,id_hq_name_brief_Southern,Southern,南方,working
+4508,保留,,,苏军西方方面军为具体指挥机构，和欧洲西线分属不同对象。,t2/decisions.csv #4508 保留，#3679、#3680、#4690、#128、#129，edit_hq#name_brief / game_hq_upgrade#title / hq_sheet#hq_name / map:hq#name,3679 3680 4690 128 129,hqs,id_hq_name_brief_Western_Front,Western Front,西方方面军,working
+4529,保留,,,第30军同一司令部的短名、全名以及限定国别的另一短名均为英军第30军。,t2/decisions.csv #4529 保留，#4293、#4703、#7798、#9081，campaign_hqs#hq_button / campaign_sidebar_game#hq_name_label / edit_hq#name_brief / game_enroute_menu#enroute_item,4293 4703 7798 9081,hqs,id_hq_name_brief_XXX_Corps,XXX Corps,英军第30军,working
+4660,保留,,,相同司令部详情的全称明确统帅部国别，紧凑标签另有键。保护样本。,t2/decisions.csv #4660 保护样本，#4449、#9803，edit_hq#name_full / hq_sheet#hq_name / upgrade:hq#main_title_font,4449 9803,hqs,id_hq_name_full_STAVKA_Reserves,Stavka Reserves,苏军最高统帅部预备队,working
+4661,保留,,,西南方面军与南方面军为两个司令部。同段有两军协力情形。保护全称原样。,t2/decisions.csv #4661 保护样本，#4462、#5657、#7826、#7831，edit_hq#name_full / hq_sheet#hq_name / upgrade:hq#main_title_font,4462 5657 7826 7831,hqs,id_hq_name_full_SW_Front,SW Front,西南方面军,working
+4665,建议修改,P2,南方面军,South Front 在 kursk 指托尔布欣的南方面军。该称谓与西南方面军同段出现，保留区别。,t2/decisions.csv #4665 保留，#59、#60、#4457、#4462、#7826、#7831、#7833，edit_hq#name_full / hq_sheet#hq_name / upgrade:hq#main_title_font,59 60 4457 4462 7826 7831 7833,hqs,id_hq_name_full_South_Front,South Front,南方方面军,working
+4666,建议修改,P2,南方面军,Southern Front 在1941年与后期同名部队不是相同任期，仍沿用南方面军这一译名。南方简称另保留。,t2/decisions.csv #4666 保留，#80、#133、#4459、#4665、#7508、#7804、#8995，edit_hq#name_full / hq_sheet#hq_name / upgrade:hq#main_title_font,80 133 4459 4665 7508 7804 8995,hqs,id_hq_name_full_Southern_Front,Southern Front,南方方面军,working
+4703,保留,,,第30军全名与面板短名、同役命令一致，和德国、苏联同级番号无混淆。,t2/decisions.csv #4703 保留，#4293、#4529、#7798、#9081，edit_hq#name_full / hq_sheet#hq_name / tooltip_enroute_hq#tooltip_text / upgrade:hq#main_title_font,4293 4529 7798 9081,hqs,id_hq_name_full_XXX_Corps,XXX Corps,英军第30军,working
+4857,保留,,,DAK 作为超短码保留拉丁大写，面板全名和正文另有德国非洲军。,t2/decisions.csv #4857 保留，#4325、#4607、#4608、#5315、#84，edit_hq#name_super_brief / selector:hq#small_font,4325 4607 4608 5315 84,hqs,id_hq_name_super_brief_DAK,DAK,DAK,working
+4859,保留,,,DON 为指挥部超短码。河流和方面军上下文中文可展开，不应把代码改成中文长名。,t2/decisions.csv #4859 沿用，#4327、#5675、#53，edit_hq#name_super_brief / selector:hq#small_font,4327 5675 53,hqs,id_hq_name_super_brief_DON,DON,DON,working
+4900,保留,,,MEC 保留超短代码，简报按中东司令部展开，均不同于机械化兵种的简写。,t2/decisions.csv #4900 待补证，#5313，E1 未定控件,5313,hqs,id_hq_name_super_brief_MEC,MEC,MEC,working
+4910,保留,,,OKH 为超短字段，其他军令和战役沿革已完整写出德国陆军总司令部。,t2/decisions.csv #4910 沿用，#155、#157、#4409、#4649、#5310，edit_hq#name_super_brief / selector:hq#small_font,155 157 4409 4649 5310,hqs,id_hq_name_super_brief_OKH,OKH,OKH,working
+5314,保留,,,简报发报机构与同组电报标题共用南方司令部，其他入口不另造南线名。,t1/decisions.csv #5314 保留，#511、#3698、#5303、#7659，briefing#adjustment / briefing#kia,511 3698 5303 7659,menus,id_ob_sud,OB Süd,南方司令部,working
+5367,保留,,,第15旅的目标对象是斯堪的纳维亚关的英军，北极光路线同号芬军旅不共享该目标。,t3/decisions.csv #5367 保留，#11021、#11046、#4007、#4096，edit_objective#name_brief / sheet:objective#bonus_name_font / sheet:score#objective_font,11021 11046 4007 4096,objectives,id_objective_name_brief_15_dot__Bde,15. Bde,第15旅,working
+5394,待补证,,,"与 #5395 俄文同为 Ахтырка，德文 Achtyrka 与 Ochtyrka 也接近。两关哈尔科夫和波尔塔瓦坐标相同，这里却分处 [323,178] 和 [324,180]，不按平移消除。",t3/decisions.csv #5394 待补证，#5395、#5899、#6271、#6316、#7126、#7321，edit_objective#name_brief / map:city#objective / sheet:objective#bonus_name_font / sheet:score#objective_font,5395 5899 6271 6316 7126 7321,objectives,id_objective_name_brief_Akhtirka,Akhtirka,阿赫蒂尔卡,working
+5395,待补证,,,鲁缅采夫行动目标4与第4次哈尔科夫目标2无同格城市或正文补链。不能因俄文同拼就确认控制点相同，保留现有待证。,t3/decisions.csv #5395 待补证，#5394、#5899、#6271、#6316、#7126、#7321，edit_objective#name_brief / map:city#objective / sheet:objective#objective_font / sheet:score#objective_font,5394 5899 6271 6316 7126 7321,objectives,id_objective_name_brief_Akhtyrka,Akhtyrka,阿赫特尔卡,working
+5633,保留,,,但泽目标与用户确认的地图名一致。区别完整关名中的地理范围。,t3/decisions.csv #5633 建议修改，#1206、#7176、#7544，edit_objective#name_brief / map:city#objective / sheet:objective#objective_font / sheet:score#objective_font,1206 7176 7544,objectives,id_objective_name_brief_Danzig,Danzig,但泽,t3/proposals.csv
+5658,保留,,,Destroy Unit 在教程中是通用目标短名。#9892 是指定单位目标说明，两个入口都能传达消灭目标的要求。不据英语相同强改受本次范围外操作词影响的字段。,t3/decisions.csv #5658 保留，#9892，campaign_sidebar_game#objective_desc / edit_objective#name_brief / sheet:objective#bonus_name_font / sheet:score#objective_font,9892,objectives,id_objective_name_brief_Destroy_Unit,Destroy Unit,摧毁单位,working
+5749,保留,,,出口商行动目标6按自由法军战损计算。目标需要军队称谓，与国别标签有别。,t3/decisions.csv #5749 保留，#3637、#183，edit_objective#name_brief / sheet:objective#bonus_name_font / sheet:score#objective_font,3637 183,objectives,id_objective_name_brief_Free_French,Free French,自由法军,working
+5788,待补证,,,"第4次哈尔科夫目标4与恒星行动目标5在德俄两种语言同名，但坐标分别是 [327,176] 与 [328,179]。其他共同目标未等量平移。",t3/decisions.csv #5788 待补证，#5792、#5899、#5473、#7126、#7341，edit_objective#name_brief / map:city#objective / sheet:objective#bonus_name_font / sheet:score#objective_font,5792 5899 5473 7126 7341,objectives,id_objective_name_brief_Graivoron,Graivoron,格莱沃龙,working
+5792,待补证,,,恒星行动目标5与 #5788 在不同战役、回合要求及格位出现。没有另一个地名图元或命令定位，不能进一步定稿。,t3/decisions.csv #5792 待补证，#5788、#5899、#5473、#7126、#7341，edit_objective#name_brief / map:city#objective / sheet:objective#bonus_name_font / sheet:score#objective_font,5788 5899 5473 7126 7341,objectives,id_objective_name_brief_Grayvoron,Grayvoron,格赖沃龙,working
+5946,建议修改,P2,克拉斯诺格勒,第2次哈尔科夫战役的命令 #7880 明示克拉斯诺格勒至哈尔科夫，与唯一引用的目标位置相同。按同关俄语转写对齐，非否定当地赫拉德音译。,t3/decisions.csv #5946 沿用，#7880、#5899、#6238、#7123，edit_objective#name_brief / map:city#objective / sheet:objective#bonus_name_font / sheet:score#objective_font,7880 5899 6238 7123,objectives,id_objective_name_brief_Krasnograd,Krasnograd,克拉斯诺赫拉德,working
+6138,待补证,,,NULL_STR 为未见有效消费证据的原始占位，不能从相似键臆填。,t3/decisions.csv #6138 待补证，#6766、#6767，E1 未定控件,6766 6767,objectives,id_objective_name_brief_NULL,NULL_STR,NULL_STR,working
+6463,保留,,,"疾驰行动的顿巴斯目标与第2次哈尔科夫目标同在欧洲 [341,187]，和库班地名不同。",t3/decisions.csv #6463 保留，#2383、#2385、#6462、#7216，edit_objective#name_brief / map:city#objective / sheet:objective#bonus_name_font / sheet:score#objective_font,2383 2385 6462 7216,objectives,id_objective_name_brief_Slavyansk,Slavyansk,斯拉维扬斯克,working
+6711,建议修改,P2,兹韦尼戈罗德卡,科尔松关唯一目标与 #7713 命令要求第1方面军推进的地点相同。沿用英俄原名及本关命令的戈罗德卡转写，德文地方音另见证据。,t3/decisions.csv #6711 沿用，#7713、#6442、#6465、#7248，edit_objective#name_brief / map:city#objective / sheet:objective#objective_font / sheet:score#objective_font,7713 6442 6465 7248,objectives,id_objective_name_brief_Zvenigorodka,Zvenigorodka,兹韦尼霍罗德卡,working
+6766,待补证,,,NULL_STR 与实际挂接的下划线异键分开，保留待查，不把占位删除或移名。,t3/decisions.csv #6766 待补证，#6138、#6767，E1 未定控件,6138 6767,objectives,id_objective_name_full_NULL,NULL_STR,NULL_STR,working
+7239,保留,,,卡塞林隘口战役用山口实词，区别卡塞林关名。里程碑条件保留胜利，不重新加上泰贝萨。,t3/decisions.csv #7239 保留，#5880、#7238、#9088，briefing#scenario_name / campaign_sidebar_game#scenario_name / main_dialog_new_game#scenario_name / sheet:objective#title_font | fox/kasserine,5880 7238 9088,scenario_data,id_scenario_name_s_kasserine_c_fox_p_base,Kasserine Pass,卡塞林隘口战役,working
+7251,保留,,,克里沃罗格指战斗时带‘之战’，地图和夺取目标不带。里程碑说明沿用城市本身。,t3/decisions.csv #7251 保留，#1676、#5953、#9151，briefing#scenario_name / campaign_sidebar_game#scenario_name / main_dialog_new_game#scenario_name / sheet:objective#title_font | kursk/krivoy_rog,1676 5953 9151,scenario_data,id_scenario_name_s_krivoy_rog_c_kursk_p_base,Krivoy Rog,克里沃罗格之战,working
+7279,保留,,,卡西诺山战役用山名，另一关第4次卡西诺战役的编号不能挪来补此标题。,t3/decisions.csv #7279 保留，#6116、#7127、#8902，briefing#scenario_name / campaign_sidebar_game#scenario_name / main_dialog_new_game#scenario_name / sheet:objective#title_font | west/monte_cassino,6116 7127 8902,scenario_data,id_scenario_name_s_monte_cassino_c_west_p_base,Monte Cassino,卡西诺山战役,working
+7283,保留,,,关名 München 指行动，目标和地图 München 指慕尼黑城。保留行动限定。,t3/decisions.csv #7283 建议修改，#1807、#6036、#7516，briefing#scenario_name / campaign_sidebar_game#scenario_name / main_dialog_new_game#scenario_name / sheet:objective#title_font | barbarossa/munchen,1807 6036 7516,scenario_data,id_scenario_name_s_munchen_c_barbarossa_p_base,München,慕尼黑行动,t3/proposals.csv
+7319,保留,,,Ruhr Assault 依T3用鲁尔攻势，与进军鲁尔分别处理，均非前面的罗尔河战斗。,t3/decisions.csv #7319 建议修改，#185、#2267、#6384、#7129、#8923，briefing#scenario_name / campaign_sidebar_game#scenario_name / main_dialog_new_game#scenario_name / sheet:objective#title_font | france/ruhr_assault / west/ruhr_assault,185 2267 6384 7129 8923,scenario_data,id_scenario_name_s_ruhr_assault_c_west_p_base,Ruhr Assault,鲁尔攻势,t3/proposals.csv
+7523,建议修改,P2,列宁格勒虽与苏联其他地区隔绝，但德军切断该城交通的狭窄地带容易遭到反击。一旦拉多加湖结冰，苏军还可利用“冰上公路”为城市补给。为进一步封锁这座被围困的城市，德军计划发动最后一次推进，与斯维里河畔的芬军会合。,季赫温形势的会合地点为 Svir River。与同战役命令、相邻战斗的过河目标及芬军沿革一致。,t4/decisions.csv #7523 沿用，#64、#6526、#7490、#7501，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | barbarossa/tikhvin,64 6526 7490 7501,scenarios,id_scenario_situation_s_tikhvin_c_barbarossa_p_base,"While Leningrad is cut off from the rest of the Soviet Union, the corridor separating it is narrow and vulnerable to counterattack. The Soviets will also be able to resupply the city via an ""ice road"" once Lake Ladoga freezes over. To further strangle the besieged city, the Germans plan one final push to link up with Finnish forces at the Svir River.",列宁格勒虽与苏联其他地区隔绝，但德军切断该城交通的狭窄地带容易遭到反击。一旦拉多加湖结冰，苏军还可利用“冰上公路”为城市补给。为进一步封锁这座被围困的城市，德军计划发动最后一次推进，与斯维尔河畔的芬军会合。,working
+7525,建议修改,P2,在巩固了侧翼之后，中央集团军群集中其全部力量准备朝莫斯科作最后的推进。霍普纳所指挥的大部分师被从北方集团军群中调了过来，因此该代号为“台风”的行动将获得额外一个装甲集群的支援。在前往莫斯科的路上，“台风”的北翼必须摧毁在维亚济马和勒热夫的关键中枢集结的苏军部队。由于泥泞季节即将来临，留给德国国防军的时间已经不多了。,台风行动北翼转调的装甲集群由霍普纳指挥。对齐人物长短键及第4装甲集群沿革，不改任务路线。,t4/decisions.csv #7525 沿用，#138、#139、#3502、#3503、#7374，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | barbarossa/vyazma_rzhev,138 139 3502 3503 7374,scenarios,id_scenario_situation_s_vyazma_rzhev_c_barbarossa_p_base,"Having secured its flanks, Army Group Center concentrates all of its strength for one final push towards Moscow. Codenamed ""Taifun"", the operation will have the support of an additional panzer group as most of Hoepner's divisions have been relocated from Army Group North. On its way to Moscow, the northern flank of Taifun must destroy Soviet troop concentrations near the vital hubs of Vyazma and Rzhev. The clock is ticking for the Wehrmacht as the rasputitsa approaches...",在巩固了侧翼之后，中央集团军群集中其全部力量准备朝莫斯科作最后的推进。赫普纳所指挥的大部分师被从北方集团军群中调了过来，因此该代号为“台风”的行动将获得额外一个装甲集群的支援。在前往莫斯科的路上，“台风”的北翼必须摧毁在维亚济马和勒热夫的关键中枢集结的苏军部队。由于泥泞季节即将来临，留给德国国防军的时间已经不多了。,working
+7645,保留,,,原文 Tiger tanks 是装备字样，区别同一代号的船队、关名。未触碰另关争议数量。,t4/decisions.csv #7645 保留，#7375、#7765、#7799、#7923，briefing#dispatch | fox/lichtschalter,7375 7765 7799 7923,scenarios_africa,id_dispatch_s_lichtschalter_c_fox_p_base,"The Americans are numerous and well supplied, but they have no concept of modern warfare. Your␠
+forces include some of our new Tiger tanks, as well as nebelwerfer rocket launchers. The Americans␠
+will have no effective answer to either. Recapturing Algiers would be a severe setback to the Allied␠
+cause, and will secure our position in North Africa indefinitely.
+","美军人多势众，补给充足，却对现代战争一窍不通。
+你的部队配有新式虎式坦克和多管火箭炮，
+美军对这两种武器都缺乏有效的应对手段。
+夺回阿尔及尔将沉重打击盟军，并使我们在北非的地位长期稳固。
+",working
+7650,保留,,,德军南方司令部与意大利最高统帅部并列，前缀消除同一战区两家上级的歧义。,t4/decisions.csv #7650 保留，#511、#3698、#5314、#7655、#7662，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | fox/sonnenblume,511 3698 5314 7655 7662,scenarios_africa,id_situation_s_sonnenblume_c_fox_p_base,"After the stunning success of Operation Compass, British forces in the Western Desert were forced to␠
+transition into a static defense as their best units were siphoned off to other areas, or for refit in␠
+Egypt. At this critical juncture, Rommel arrived in Libya. He toured the frontline in his Fi-156␠
+scout plane and immediately sensed the Allied weakness. As one of Hitler's favorites, he didn't think␠
+twice about disobeying orders from OB Süd or Comando Supremo... Orders which were to sit tight.
+","罗盘行动大获成功后，英军精锐或调往别处作战，或撤至埃及休整，
+西部沙漠的守军只得转入阵地防御。就在此时，隆美尔抵达利比亚。
+他乘坐 Fi-156 侦察机巡视前线，立刻看出了盟军的弱点。
+身为希特勒的宠将，他毫不犹豫地违抗了上级的命令。
+德军南方司令部和意大利最高统帅部原本都要他按兵不动。
+",working
+7655,建议修改,P2,"我们被迫撤出加扎拉阵地，现在又回到了起点。不过英军
+再次把战线拉得过长。未来几个月，德国空军将压制马耳他，
+使我们得以安全地将坦克和人员运过地中海。（注意：
+这意味着接下来两场战斗中有大量廉价的兵力点可供补充。）
+但假以时日，英军必然会再次积聚更强大的兵力。
+因此隆美尔决定直接违抗意大利最高统帅部
+和德军南方司令部的命令，发动奇袭。
+",同一 fox 战役中与意大利最高统帅部并列的 OB Süd。复用已核称谓及国别，不为同一上级另添总字。,t4/decisions.csv #7655 沿用，#511、#3698、#5314、#7650、#7659、#7662，briefing#dispatch | fox/theseus,511 3698 5314 7650 7659 7662,scenarios_africa,id_dispatch_s_theseus_c_fox_p_base,"We were forced back from our positions at Gazala, and so here we are, back where we started.␠
+However, the British are overextending themselves once again. Furthermore, the Luftwaffe will␠
+neutralize Malta in the coming months, which will allow us to ship tanks and men safely across␠
+the Mediterranean (NOTE: this means cheap and plentiful step replacements for the next two battles).␠
+However, given time, the British will again be able to build up an inexorably stronger force.␠
+Consequently, Rommel has decided to launch a surprise attack in direct violation of orders from␠
+Comando Supremo and OB Süd.␠
+","我们被迫撤出加扎拉阵地，现在又回到了起点。不过英军
+再次把战线拉得过长。未来几个月，德国空军将压制马耳他，
+使我们得以安全地将坦克和人员运过地中海。（注意：
+这意味着接下来两场战斗中有大量廉价的兵力点可供补充。）
+但假以时日，英军必然会再次积聚更强大的兵力。
+因此隆美尔决定直接违抗意大利最高统帅部
+和南方总司令部的命令，发动奇袭。
+",working
+7659,保留,,,单列提议方时用南方司令部足以识别，和德意并列时的全称相容。,t4/decisions.csv #7659 沿用，#3698、#5314、#7650，briefing#dispatch | fox/tobruk_disaster,3698 5314 7650,scenarios_africa,id_dispatch_s_tobruk_disaster_c_fox_p_base,"After more than a week of fighting it is now clear that our positions around Tobruk have become␠
+untenable. More Commonwealth units are arriving every day, while we have no prospect of reinforcements.␠
+OB Süd proposes leaving the Savona Division behind at Sollum and Bardia. This sacrifice might allow␠
+the rest of our forces to make a more orderly withdrawal to Gazala. However, heavy losses will be␠
+inescapable, even among your precious mobile regiments. NOTE: There are no further objectives to␠
+capture in this scenario. Saving some prestige may prove wise.
+","经过一个多星期的战斗，我们在托布鲁克周围的阵地显然已经站不住脚了。
+每天都有越来越多的英联邦部队抵达，而我们却没有任何获得增援的希望。
+重大损失已无可避免，即使是在你宝贵的机动团中亦是如此。
+南方司令部提议将萨沃纳师留在索鲁姆和巴迪亚殿后，
+这一牺牲或许能让余下的部队更有序地撤退到加扎拉。注意：
+该场景没有需要进一步占领的目标。保留一些声望，或许才是明智之举。
+",working
+7662,建议修改,P2,"德军增援部队挡住了盟军最初向突尼斯城发起的进攻。随着盟军不断施压，
+突尼斯境内的轴心国部队已难以支撑，而能支援他们的隆美尔部队还在数千公里之外。
+为免遭合围歼灭，冯·阿尼姆的部队于12月下旬撤出突尼斯，向的黎波里退却。
+到了这里，他们已无路可退。为了扭转局势，德军南方司令部和意大利最高统帅部
+命令意军机动军长途西进，赶往的黎波里塔尼亚。
+",的黎波里塔尼亚架空剧情仍用 OB Süd 与 Comando Supremo 对举，指挥机关沿用南方司令部。保留 T4 对退却方向和距离的修正。,t4/decisions.csv #7662 建议修改，#511、#3698、#5314、#7650、#7655、#7659，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | fox/tripolitania,511 3698 5314 7650 7655 7659,scenarios_africa,id_situation_s_tripolitania_c_fox_p_base,"German reinforcements managed to stop the initial Allied drive on Tunis. But as Allied pressure mounted,
+Axis forces in Tunisia could not hold - not without support from Rommel's troops that were thousands of␠
+kilometers away. To avoid envelopment and destruction, Von Arnim's men left Tunisia and fell back towards Tripoli␠
+in late December. However from here no further retreats would be possible. In an attempt to turn the tide, OB␠
+Süd and Comando Supremo orders the Italian Mobile Corps to make the long journey west to Tripolitania.
+","德军增援部队挡住了盟军最初向突尼斯城发起的进攻。随着盟军不断施压，
+突尼斯境内的轴心国部队已难以支撑，而能支援他们的隆美尔部队还在数千公里之外。
+为免遭合围歼灭，冯·阿尼姆的部队于12月下旬撤出突尼斯，向的黎波里退却。
+到了这里，他们已无路可退。为了扭转局势，德军南线总司令部和意大利最高统帅部
+命令意军机动军长途西进，赶往的黎波里塔尼亚。
+",t4/proposals.csv
+7765,保留,,,Tiger Convoy 指护航船队，不是虎式坦克，也不能直接套用老虎行动关名。,t4/decisions.csv #7765 建议修改，#7375、#7645、#7799，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | desert/battleaxe,7375 7645 7799,scenarios_desert_rats,id_situation_s_battleaxe_c_desert_p_base,"Due to the stubborn Australian defence of Tobruk, Rommel's first offensive in North Africa came to a␠
+halt after taking Sollum. Axis supply lines simply could not sustain further advances without Tobruk's␠
+port facilities. A period of limited local clashes followed. In June, the Tiger Convoy delivered hundreds␠
+of new tanks to the British at Alexandria. With these reinforcements, Wavell hoped to relieve Tobruk and␠
+expel Axis forces from Cyrenaica. However, with no reserves and not enough infantry the attacking force␠
+was brittle, and tactically still far from a match for German combined arms.
+","由于澳大利亚军顽强保卫托布鲁克，隆美尔在北非的首次攻势占领索鲁姆
+后便停了下来。没有托布鲁克的港口设施，轴心国补给线无法支撑继续推进。
+随后双方进行了一段时间的局部小规模交战。
+5月12日，“虎”护航船队向亚历山大港的英军运来了数百辆新坦克。凭借增援，
+韦维尔希望为托布鲁克解围并将轴心国赶出昔兰尼加。然而进攻部队没有预备队、
+步兵不足，十分脆弱，战术上仍远非德国诸兵种协同作战的对手。
+",t4/proposals.csv
+7786,保留,,,行动目标是支援自由法国，非每一处都指部队。师名按正文的自由法国第1师，场上第1、第2旅仍各用旅级白字。,t4/decisions.csv #7786 沿用，#5749、#11460、#11480、#12476、#11673，briefing#dispatch | desert/exporter,5749 11460 11480 12476 11673,scenarios_desert_rats,id_dispatch_s_exporter_c_desert_p_base,"The collaborationist Vichy French presence in Syria and Lebanon can no longer be tolerated. You have been␠
+put in charge of Operation Exporter, which will secure these territories and pass them on to the Free French.␠
+Australian 1st Corps makes up the bulk of your invasion force. In accordance with Free French wishes we have␠
+included within it the ""1st Free French Division"". You’ll be walking a fine line here – the Free French should␠
+be seen to be taking an active role, but try to avoid getting them into any pitched battles involving real losses.␠
+Remember, these soldiers will be fighting their own countrymen...
+","叙利亚和黎巴嫩的维希法国通敌势力已不能再被容忍。
+你将负责“出口商”行动，夺取这些地区并交给自由法国。
+入侵部队以澳大利亚第1军为主。应自由法国的要求，
+我们加入了“自由法国第1师”。你必须谨慎拿捏：
+要让自由法国显得积极参与，但应避免他们卷入真正造成人员损失的激战。
+记住，这些士兵将与自己的同胞交战……
+",working
+7788,建议修改,P2,"恭喜你将轴心国军队彻底赶出了非洲！我们还有一个最终任务：
+一个征服撒丁岛和科西嘉岛的双重行动。由于维希法国
+和英国的关系降至冰点，美军和自由法国会登陆科西嘉岛（火把行动），
+而英联邦部队会登陆撒丁岛（硫磺行动）。超级机密情报指出，
+敌人是混合兵力，其中包括精锐机械化部队和战力欠佳的本地防御部队。
+但愿我们在圆满完成这些行动后，维希法国和意大利政权会就此垮台。
+",架空双路登陆命令中的 ULTRA 对齐情报牌和 #7612 同名截获情报。保留火把、硫磺两路的兵力与分工。,t4/decisions.csv #7788 沿用，#543、#547、#7210、#7612，briefing#dispatch | desert/firebrand_brimstone,543 547 7210 7612,scenarios_desert_rats,id_dispatch_s_firebrand_brimstone_c_desert_p_base,"Congratulations on booting the Axis armies out of Africa once and for all! One final task remains: a dual␠
+operation to conquer both Sardinia and Corsica. Since Vichy-British relations are strained at best, the␠
+Americans and Free French will execute the landings on Corsica (Firebrand), while Commonwealth troops␠
+will land on Sardinia (Brimstone). ULTRA informs us that the enemy is a motley mixture of crack mechanized␠
+troops and underwhelming local defense units. We hope that the successful conclusion of these operations␠
+will bring about the collapse of both the Vichy French and Italian regimes.
+","恭喜你将轴心国军队彻底赶出了非洲！我们还有一个最终任务：
+一个征服撒丁岛和科西嘉岛的双重行动。由于维希法国
+和英国的关系降至冰点，美军和自由法国会登陆科西嘉岛（火把行动），
+而英联邦部队会登陆撒丁岛（硫磺行动）。“超级”情报指出，
+敌人是混合兵力，其中包括精锐机械化部队和战力欠佳的本地防御部队。
+但愿我们在圆满完成这些行动后，维希法国和意大利政权会就此垮台。
+",working
+7798,保留,,,T4 已把英军侦察组织与卡牌和分队对齐，怀尔德隘口及马雷斯防线不动。关联形势的数字另案。,t4/decisions.csv #7798 建议修改，#576、#3181、#15982、#15983、#7799，briefing#dispatch | desert/pugilist,576 3181 15982 15983 7799,scenarios_desert_rats,id_dispatch_s_pugilist_c_desert_p_base,"Following their failed counterattack in February the Axis have dug in like ticks on the ""Mareth Line"". Now␠
+the time has come to break this position. XXX Corps will tie down the Axis forces with a frontal assault while␠
+the New Zealand Corps launches an extreme flanking move south through ""Wilder's Gap"". The Long Range Desert␠
+Group has scouted this location and insists it is the best place to breach the escarpment undetected. You␠
+are to charge through the gap and envelop the Mareth Line. If you manage to also cross the Wadi Akarit, we␠
+will be in open terrain and able to link up with forces from the Torch landings much sooner than expected.
+","3月初反击失败后，轴心国部队退守马雷斯防线。
+现在该突破这道防线了。英军第30军将从正面进攻，牵制敌军，
+新西兰军则从南翼经怀尔德隘口大举迂回。
+远程沙漠大队侦察过那里，坚称那是秘密穿越陡崖的最佳地点。
+你要冲过隘口，包抄马雷斯防线。如果还能越过瓦迪阿卡利特，
+我们就能进入开阔地带，比预期早得多地同参加“火炬”登陆的部队会合。
+",t4/proposals.csv
+7799,待补证,,,叠加稿已按梅德宁及马雷斯关系保留先制进攻与拳击手行动。虎式数量沿用 T4 未决说明，既不补回原数字也不另估。此项不撤销 T4 提案。,t4/decisions.csv #7799 建议修改，#7798、#7305、#7765、#7923，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | desert/pugilist,7798 7305 7765 7923,scenarios_desert_rats,id_situation_s_pugilist_c_desert_p_base,"On February 23rd, 1943, Rommel launched a spoiling attack against Commonwealth forces near Medenine.␠
+Despite commitment of 20 of the new Tiger tanks, it failed miserably. Axis forces fell back to lick their␠
+wounds on the Mareth Line, awaiting an inevitable attack by 8th Army. In mid-March, that attack came as␠
+Montgomery's forces launched Operation Pugilist: a frontal assault on the Axis positions, supported by a␠
+wide flanking move. This was to be the last operation of the ""Desert War"" proper.
+","1943年3月6日，隆美尔在梅德宁附近先发制人，进攻英联邦部队。
+尽管投入了装甲部队，隆美尔仍遭惨败。
+轴心国部队退回马雷斯防线休整，等待第8集团军势必发起的进攻。
+3月中旬，蒙哥马利发动“拳击手行动”，在正面强攻轴心国阵地，
+同时从侧翼大举迂回。这是严格意义上的最后一场沙漠作战。
+",t4/proposals.csv
+7801,保留,,,第30军独领追击的形势说明，前有阿拉曼，后有第8集团军，国别明确。英国第30军和英军第30军所指一致。,t4/decisions.csv #7801 建议修改，#4529、#4703、#7798、#9081、#16708，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | desert/tripoli,4529 4703 7798 9081 16708,scenarios_desert_rats,id_situation_s_tripoli_c_desert_p_base,"With XXX Corps spearheading the pursuit alone since Alamein, it was intended that an additional corps be␠
+brought forward to support it in its final drive on Tripoli. However, a Mediterranean storm wreaked havoc in␠
+8th Army's rear, destroying desperately needed supplies in its supply ports. Because of this, Montgomery had␠
+to scale back the planned offensive and take personal command of the troops on the coast, while XXX Corps␠
+prepared to exploit the desert flank.","由于英国第30军在阿拉曼战役后便一直独自领头追击敌人，
+上级原计划另调一个军，支援其最后向的黎波里挺进。不过，
+一场地中海风暴重创了第8集团军的后方，摧毁了它的补给港口中英军急
+需的补给。遭此劫难，蒙哥马利不得不缩小计划好的攻势，
+亲自上阵指挥海岸的部队，而第30军则准备从沙漠侧翼进攻。",t4/proposals.csv
+7831,建议修改,P2,"7月下旬的米乌斯河进攻行动由于稍显仓促，加上被敌人察觉，
+战果好坏参半。尽管苏军在索尔-莫吉拉一带取得了一些战果，
+让德军机械化部队遭受了严重损失，
+但形势依然危险。由于南方面军的部分部队被包围，
+上级下令撤回米乌斯河一线。经过两周的休整、装备维修和补充，
+前线形势有所转变，现在应当再次进攻顿巴斯。
+",顿巴斯形势回顾上场7月米乌斯河攻势，Saur-Mogila 指该战目标1。按目标全名及短名统一，伤亡与突围方向不改。,t4/decisions.csv #7831 保留，#6410、#6802、#7826、#7827，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | kursk/donbass43,6410 6802 7826 7827,scenarios_kursk,id_situation_s_donbass43_c_kursk_p_base,"Somewhat rushed and discovered by the enemy, the late-July Mius Offensive yielded␠
+mixed results. Despite some gains around Saur-Mogila and significant losses inflicted␠
+on German mechanized troops, the situation was dangerous, and with an encirclement␠
+of some of South Front’s forces, a retreat to the Mius was ordered. Two␠
+weeks of rest, repairs, and replenishment later, the changing situation on the␠
+frontline calls for another attack in the Donbass.
+","7月下旬的米乌斯河进攻行动由于稍显仓促，加上被敌人察觉，
+战果好坏参半。尽管苏军在绍尔-莫吉拉一带取得了一些战果，
+让德军机械化部队遭受了严重损失，
+但形势依然危险。由于南方面军的部分部队被包围，
+上级下令撤回米乌斯河一线。经过两周的休整、装备维修和补充，
+前线形势有所转变，现在应当再次进攻顿巴斯。
+",working
+7928,建议修改,P2,"芬兰方面已批准切断摩尔曼斯克铁路的行动。
+增援部队已从摩尔曼斯克和坎达拉克沙地段南调，
+支援此次进攻。我们必须控制白海城
+与萨姆斯基波萨德之间的铁路，
+以及经过谢格扎的我军补给路线。苏军可能有所察觉，
+并试图增援白海城。速度至关重要！
+","别洛莫尔斯克命令中的铁路端点与同图 [303,76]、本关目标3一致。只统一游戏内现有地名，不推广到其他城镇。",t4/decisions.csv #7928 沿用，#2465、#6521、#5476、#6428，briefing#dispatch | zitadelle/belomorsk,2465 6521 5476 6428,scenarios_zitadelle,id_dispatch_s_belomorsk_c_zitadelle_p_base,"The Finns have greenlit the operation for severing the Murmansk railroad.
+Reinforcements have been transferred south from the Murmansk and Kantalahti sectors, to
+assist this attack. We are to secure the railroad between Belomorsk and Sumskii
+Posad, as well as a supply route for our forces running through Segezha. It is likely
+the Soviets suspect something and may attempt to reinforce Belomorsk. Speed is of
+the essence!
+","芬兰方面已批准切断摩尔曼斯克铁路的行动。
+增援部队已从摩尔曼斯克和坎达拉克沙地段南调，
+支援此次进攻。我们必须控制白海城
+与苏姆斯基波萨德之间的铁路，
+以及经过谢格扎的我军补给路线。苏军可能有所察觉，
+并试图增援白海城。速度至关重要！
+",working
+7943,保留,,,北极光在架空情形中明确作为代号，标题北极光行动不要求正文再叠加行动二字。,t4/decisions.csv #7943 沿用，#64、#68、#7286、#7942，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | zitadelle/nordlicht,64 68 7286 7942,scenarios_zitadelle,id_situation_s_nordlicht_c_zitadelle_p_base,"In 1942, the Wehrmacht conceived a plan, codename “Nordlicht”, to finally
+capture Leningrad with the help of forces transferred from the Crimea, but due to a
+Soviet offensive, it never came to fruition. The Red Army has since breached the
+blockade of the city, but with the arrival of the 9th Army the time has come to dust
+off older plans and try to crack the city’s defenses again.
+","1942年，德国国防军制定了代号为“北极光”的计划，
+旨在借助从克里米亚调来的军队最终攻下列宁格勒。
+但由于苏军的进攻，这一计划一直没能付诸实施。在那之后，
+红军突破了对该城市的封锁，不过随着第9集团军的到来，
+是时候重新翻出旧计划，再次尝试突破这座城市的防线了。
+",working
+7970,保留,,,胜负统计按国别并列英国、自由法国、法国、维希法国的损失。没有必要让本栏改成地图目标的军队简称。,t1/decisions.csv #7970 沿用，#3637、#5749、#7969、#7971、#7972，tooltip#tooltip_text / tooltip_super#tooltip_text,3637 5749 7969 7971 7972,tooltips,id_tooltip_victory_loss_free_french,Free French Losses,自由法国损失,working
+8902,保留,,,T1 按关卡胜利条件处理第4次卡西诺战役。英文的罗马和卡西诺山不能机械补回为另一条解锁要求。,t1/decisions.csv #8902 建议修改，#7127、#7279、#6116，tooltip_milestone#super_text,7127 7279 6116,tooltips,id_super_tooltip_milestone_west_fall_of_rome,"Capture Rome in 4th Monte Cassino scenario.
+","赢得第4次卡西诺战役。
+",t1/proposals.csv
+8923,保留,,,Roer dams 指罗尔河上多座水坝。译文展开为河上几座水坝，未把罗尔河换成鲁尔工业区。,t1/decisions.csv #8923 待补证，t4/milestones/decisions.csv #8923 建议修改，#185、#7129、#7319，tooltip_milestone#details_text,185 7129 7319,tooltips,id_super_tooltip_milestone_west_I_ll_be_dam_med_details,"The Roer Dams were a highly prized target for the Allies as their destruction would cause
+floodings that could severely impede offensive operations in the area. Historically
+the Germans succeeded in blowing the dams and thus caused a two week delay in operations␠
+for the US 9th Army.
+","盟军十分重视罗尔河上的几座水坝，
+因为一旦洪水泛滥，当地的攻势就会受阻。
+历史上，德军炸毁了水坝的泄水阀，
+洪水使美军第9集团军的行动推迟了两周。
+",t4/linked.csv
+9011,保留,,,Wintergewitter 是解围行动，正文和命令原有冬季风暴词根，与关名相合。,t1/decisions.csv #9011 待补证，t4/milestones/decisions.csv #9011 保留，#73、#7392、#7814，tooltip_milestone#details_text,73 7392 7814,tooltips,id_super_tooltip_milestone_stalingrad_weinacht_im_kesel_details,"For several days the hopes of Axis troops trapped in Stalingrad rose as they
+could hear the guns of Hermann Hoth's 4th Panzer Army approaching from the
+Southwest. But as Christmas came and went these sounds would fade, and with them
+any hopes of rescue. Unbeknownst to the soldiers in the cauldron,
+""Wintergewitter"" had been called off by Manstein as the Axis frontline in the Don
+Bend collapsed.
+","有几天，被困斯大林格勒的轴心国部队听见赫尔曼·霍特第4装甲集团军
+从西南方向逼近的炮声，希望随之高涨。
+但圣诞节过去后，炮声渐渐消失，
+获救的希望也随之破灭。包围圈中的士兵
+并不知道，随着顿河湾轴心国防线崩溃，
+曼施坦因已取消“冬季风暴”。
+",working
+9033,待补证,,,英语 hull 为舰体，与城市和将领无关。舰船损失始末原证据仍未闭合。,t1/decisions.csv #9033 待补证，t4/milestones/decisions.csv #9033 待补证，#1492、#3019，tooltip_milestone#details_text,1492 3019,tooltips,id_super_tooltip_milestone_desert_hms_terror_details,"Most naval ships have guns built to suit; the monitor HMS Terror was a pair of guns␠
+with a ship built to suit. Her single turret with dual 15-inch guns sat on a hull␠
+designed to provide the minimal practical stable naval firing platform for it. She␠
+provided outstanding fire support during Operation Compass, including at Bardia and␠
+Tobruk. She was scuttled off Derna during Rommel's first counteroffensive, following␠
+damage from mines and air raids.
+","大多数军舰的火炮是为舰艇设计的；浅水重炮舰“恐怖”号
+则是为一对火炮而建造。其单座炮塔装有两门 15 英寸炮，
+船体仅需提供尽可能小而实用的稳定海上射击平台。
+“罗盘行动”期间，包括巴迪亚和托布鲁克的战斗，
+它提供了出色的火力支援。隆美尔首次反攻期间，
+该舰受水雷和空袭损伤，在德尔纳外海自沉。
+",working
+9069,保留,,,Marseille 在人物纪念碑说明中指飞行员，不能套用港口马赛。非洲之星与苏军恒星行动无涉。,t1/decisions.csv #9069 待补证，t4/milestones/decisions.csv #9069 保留，#1853、#6067、#7272、#7341，tooltip_milestone#details_text,1853 6067 7272 7341,tooltips,id_super_tooltip_milestone_fox_qui_cadde_invitto_details,"""Here he fell. Undefeated."" Inscription on the memorial to Hans-Joachim Marseille.␠
+Arguably the greatest fighter pilot of all time, a total of 158 aerial victories␠
+were attributed to ""the Star of Africa"". He met his end near Sidi Abdel Rahman on␠
+the 30th of September 1942 due to an engine malfunction in his BF109-G2.
+","“他倒在这里，未曾被击败。”这是汉斯－约阿希姆·马尔塞尤纪念碑上的铭文。
+这位或许是有史以来最出色的战斗机飞行员被称为“非洲之星”，
+共取得 158 次空战胜利。1942 年 9 月 30 日，
+他的 Bf 109 G-2 发动机故障，令他在西迪阿卜杜勒拉赫曼附近丧生。
+",working
+9077,保留,,,加扎拉疾驰指撤退绰号，与东线疾驰行动无关。第13军和两支师的突围路线依T4英军战报保留。,t1/decisions.csv #9077 待补证，t4/milestones/decisions.csv #9077 建议修改，#297、#7216、#4512、#4694、#9081，tooltip_milestone#details_text,297 7216 4512 4694 9081,tooltips,id_super_tooltip_milestone_fox_gazala_gallop_details,"Rommel's breakthrough towards Tobruk in 1942 left British XXX Corps stranded in their␠
+positions near Gazala. A complete disaster was only averted due to the fluid lines␠
+during this stage of the battle: XXX Corps swung south into the desert and slipped␠
+through Axis lines relatively unscathed. This rather daring escape was␠
+coined ""the Gazala gallop"".
+","1942 年，隆美尔向托布鲁克突破，
+仍在加扎拉一线的英军第13军面临后路被截的危险。
+南非第1师沿海岸撤走，几乎完好无损。
+英军第50师则向东南突围，付出惨重代价，但保住了建制。
+这场撤退被称为“加扎拉疾驰”。
+",t4/linked.csv
+9088,保留,,,英文提及泰贝萨，T1 的实际解锁依据为在卡塞林隘口关卡获胜。地名比对不恢复额外的占领条件。,t1/decisions.csv #9088 建议修改，#5880、#7239、#9089，tooltip_milestone#super_text,5880 7239 9089,tooltips,id_super_tooltip_milestone_fox_beyond_the_pass,"Take Tebessa in Kasserine Pass scenario
+","在卡塞林隘口战役关卡中获胜
+",t1/proposals.csv
+9123,保留,,,布列斯特要塞为东线防守事例，与法军港口布雷斯特同一英文写法。不能从法国目标回填。,t1/decisions.csv #9123 待补证，t4/milestones/decisions.csv #9123 保留，#1069、#5534，tooltip_milestone#details_text,1069 5534,tooltips,id_super_tooltip_milestone_berlin_return_to_liepaja_details,"For a brief time in June 1941, the heavily fortified naval base in the city of Liepāja became␠
+one of the thorns the Germans found in their side as soon as they crossed the Soviet border.␠
+While less known than the Brest fortress, its defenders caused comparable amounts of trouble,␠␠
+did not end up a legendary last stand due to eventual orders to abandon the city. It was␠
+liberated only after the general capitulation of German forces, on 9 May 1945.
+","1941 年 6 月，防御坚固的利耶帕亚海军基地一度
+成为刚越过苏联边境的德军眼中钉。虽然
+不如布列斯特要塞有名，守军造成的麻烦却不相上下；
+由于最终奉命弃城，这里没有成为传奇的最后抵抗阵地。
+直到 1945 年 5 月 9 日德军全面投降后，该城才获解放。
+",working
+9145,保留,,,原文虽提瓦图京，T4 已按当年战报将1943年2月收复哈尔科夫落实到戈利科夫。保留修订，避免机械恢复旧指挥员。,t1/decisions.csv #9145 待补证，t4/milestones/decisions.csv #9145 建议修改，#83、#3326、#3327、#3328、#3329、#9144，tooltip_milestone#details_text,83 3326 3327 3328 3329 9144,tooltips,id_super_tooltip_milestone_kursk_third_time_charm_details,"Lost in October 1941, Kharkov was the goal of multiple attempts for liberation by the Red␠
+Army, leading to a disaster in May 1942 under Timoshenko, a bold, but unsuccessful advance␠
+by Vatutin in February 1943, and finally, a hard-earned success by Konev’s Steppe Front in␠
+August that same year.
+","哈尔科夫在 1941 年 10 月失守后，红军多次试图收复这座城市。
+铁木辛哥在 1942 年 5 月遭到惨败。1943 年 2 月，
+戈利科夫指挥的部队一度收复哈尔科夫，但 3 月又告失守。
+直到同年 8 月，科涅夫的草原方面军才苦战夺回这座城市。
+",t4/linked.csv
+9147,保留,,,切尔尼戈夫、普里皮亚季两个专名均已对应中央方面军推进方向。正文带行动，关名省略，连接号单由标点专项处理。,t1/decisions.csv #9147 待补证，t4/milestones/decisions.csv #9147 保留，#31、#7166、#7848，tooltip_milestone#details_text,31 7166 7848,tooltips,id_super_tooltip_milestone_kursk_looky_looky_priluki_details,"General Chernyakhovsky, Red Army’s rising star and commander of the 60th Army, rapidly␠
+exploited his success in the Chernigov-Pripyat Operation, advancing 20 kilometres every day␠
+for weeks. While Nezhin was his primary target, he was daring enough to intrude into Voronezh␠
+Front’s sector, reaching Priluki in the south, and getting a bit of a dressing-down later.
+","红军新星、第60集团军司令切尔尼亚霍夫斯基将军迅速扩大战果，
+在切尔尼戈夫－普里皮亚季行动中连续数周每天推进 20 公里。
+他的主要目标是涅任，却大胆进入沃罗涅日方面军地段，
+向南抵达普里卢基，后来因此受到一番斥责。
+",working
+9151,保留,,,科涅夫所部已在同关 #7855 明确为草原方面军改称乌克兰第2方面军，保留现译的第2，不机械恢复原文的第1。,t1/decisions.csv #9151 保留，#7251、#7854、#7855、#9150，tooltip_milestone#details_text,7251 7854 7855 9150,tooltips,id_super_tooltip_milestone_kursk_pasta_manganese_details,"A vital industrial centre in its own right, Krivoy Rog also stood on the railway feeding the␠
+Nikopol salient valuable for its manganese, used in making armour. Knowing the significance␠
+of the city, the Germans threw all they could into counterattacks against Konev’s 1st␠
+Ukrainian Front, and Krivoy Rog would only be liberated in 1944.
+","克里沃罗格本身是重要工业中心，还位于通往尼科波尔突出部的补给铁路上，
+后者出产制造装甲所需的宝贵锰矿。德军了解该城的重要性，
+投入一切可用兵力反击科涅夫的乌克兰第2方面军。
+克里沃罗格直到 1944 年才获解放。
+",working
+9175,建议修改,P2,"“西线的士兵们！你们伟大的时刻到了。
+大规模进攻部队已开始向英美军队进攻。
+我不必再多说，你们自己也感受得到：我们赌上一切！
+你们肩负着神圣的义务，为我们的祖国和元首竭尽全力，
+完成超越人类能力的壮举！”——格尔德·冯·伦德斯泰特，
+1944 年 12 月 16 日当日命令。
+",阿登里程碑动员令署名 Gerd von Rundstedt 与将领姓名及其他战役指挥官介绍同人。只修署名，不动引文、日期及德方西线称呼。,t1/decisions.csv #9175 待补证，t4/milestones/decisions.csv #9175 保留，#3570、#3571、#152、#162、#9174，tooltip_milestone#details_text,3570 3571 152 162 9174,tooltips,id_super_tooltip_milestone_ardennes_we_gamble_everything_details,"""Soldiers of the West Front! Your great hour has arrived. Large attacking armies␠
+have started against the Anglo-Americans. I do not have to tell you anything more␠
+than that. You feel it yourselves: WE GAMBLE EVERYTHING! You carry with you the␠
+holy obligation to give everything to achieve things beyond human possibilities␠
+for our Fatherland and our Führer!"" - Gerd von Rundstedt, order of the day,␠
+December 16th, 1944.␠␠␠␠␠␠␠␠␠␠␠␠␠␠␠␠␠
+","“西线的士兵们！你们伟大的时刻到了。
+大规模进攻部队已开始向英美军队进攻。
+我不必再多说，你们自己也感受得到：我们赌上一切！
+你们肩负着神圣的义务，为我们的祖国和元首竭尽全力，
+完成超越人类能力的壮举！”——格尔德·冯·伦德施泰特，
+1944 年 12 月 16 日当日命令。
+",working
+9803,保留,,,按钮栏的短标题带有独立的确认记录，不能扩写成电报或详情全名。保护样本。,t1/decisions.csv #9803 保护样本，#4449、#4660、#5302，hq_menu_titled_allies#titlebar_label_1 / hq_menu_titled_axis#titlebar_label_1 / hq_menu_titled_brass#titlebar_label_1 / hq_menu_titled_neutral#titlebar_label_1,4449 4660 5302,ui,id_stavka_reserves,STAVKA RESERVES,统帅部预备队,working
+9927,保留,,,计分页按俘获失散官兵计分的分项，不能仅据 prisoners 同词回填为战俘人数。,t1/decisions.csv #9927 建议修改，#6293、#6786、#8205、#10178，sheet:score#result,6293 6786 8205 10178,ui,id_sheet_result_prisoners,Prisoners,俘获失散官兵得分,t1/proposals.csv
+10376,待补证,,,第101空降师条目仍缺实关命中。不能拿同名卡牌当作部队名被调用的证据。,t2/decisions.csv #10376 待补证，#502，E1 未定控件 | 未定位,502,units,id_unit_name_brief_101_dot__Airborne,101. Airborne,第101空降师,working
+11046,保留,,,Prikaati 为芬军旅级，隶属在北线架空分支。与英军第15旅同名有旗标、模型和时地可分。,t2/decisions.csv #11046 保留，#5367、#11021、#4096，edit_unit#name_brief / sheet:unit#unit_font | zitadelle.usc#220 1943-10-15 finnish feuerzauber nordlicht,5367 11021 4096,units,id_unit_name_brief_15_dot__Prikaati,15. Prikaati,第15旅,working
+11460,保留,,,西线、独立关和架空关共用同一师名，正文也已有自由法国第1师。旅级名称不强制套此词序。,t2/decisions.csv #11460 沿用，#7786、#11673、#11672、#3625，edit_unit#name_brief / game_enroute_menu#enroute_item / sheet:enroute_unit#unit_font / sheet:unit#unit_font | france.usc#334 nordwind.usc#33 west.usc#334 zitadelle.usc#405 1943-11-23 free_french 4th_monte_cassino alsace_lorraine apennine_blitz battle_for_bavaria belfort_gap colmar_pocket dragoon nordwind po_valley pursuit_north_of_rome race_across_france road_from_rimini rush_for_the_apennines salerno_taranto southern_germany unthinkable,7786 11673 11672 3625,units,id_unit_name_brief_1_dot__DFL,1. DFL,自由法国第1师,working
+11672,保留,,,阿登马赛关同时配第1、第2、第4自由法国旅。第1旅跨三种英文简写均用第1自由法国旅，保留这个系列，勿跟随波尔多师名调序。,t2/decisions.csv #11672 沿用，#11480、#11481、#12580、#13284、#13655、#11673，edit_unit#name_brief / sheet:unit#unit_font | ardennes.usc#377 1945-02-21 free_french marseilles,11480 11481 12580 13284 13655 11673,units,id_unit_name_brief_1re_BFL,1re BFL,第1自由法国旅,working
+11673,建议修改,P2,自由法国第1师,波尔多架空关 ardennes #339 的 1re DFL 是师级。与西线 #11460 同一名号和兵种，且 #7786 已有自由法国第1师。无须把相邻1re BFL旅改名。,t2/decisions.csv #11673 沿用，#11460、#11672、#3625、#7786、#7156，edit_unit#name_brief / sheet:unit#unit_font | ardennes.usc#339 1945-03-12 free_french bordeaux,11460 11672 3625 7786 7156,units,id_unit_name_brief_1re_DFL,1re DFL,第1自由法国师,working
+13170,保留,,,独立北风行动及西线的3. DIA 已采用阿尔及利亚前置，与同一兵种其他番号模板相同。,t2/decisions.csv #13170 保留，#13287、#3625、#14551、#14581、#7287、#7376，edit_unit#name_brief / game_enroute_menu#enroute_item / sheet:enroute_unit#unit_font / sheet:unit#unit_font | france.usc#181 nordwind.usc#31 west.usc#181 zitadelle.usc#403 1943-11-23 free_french 4th_monte_cassino alsace_lorraine apennine_blitz battle_for_bavaria belfort_gap colmar_pocket dragoon lumberjack_and_undertone monte_cassino nordwind pursuit_north_of_rome race_across_france rhine_crossings_south road_from_rimini rush_for_the_apennines southern_germany unthinkable,13287 3625 14551 14581 7287 7376,units,id_unit_name_brief_3_dot__DIA,3. DIA,阿尔及利亚第3步兵师,working
+13287,建议修改,P2,阿尔及利亚第3步兵师,1944年12月31日北风行动在独立关 #7287 及阿登 #7376 同现法军 3. DIA 和 3e DIA。国别前置与同师、同系 DIA 一致。,t2/decisions.csv #13287 沿用，#13170、#3625、#14551、#14581、#14592、#14615、#7287、#7376，edit_unit#name_brief / sheet:unit#unit_font | ardennes.usc#176 1944-12-31 free_french unternnordwind,13170 3625 14551 14581 14592 14615 7287 7376,units,id_unit_name_brief_3e_DIA,3e DIA,第3阿尔及利亚步兵师,working
+14816,保留,,,西线 9. DIC 白字仍含殖民地，不重复兵种栏已经给出的国别。,t2/decisions.csv #14816 保留，#14886、#3625、#11464、#14653，edit_unit#name_brief / game_enroute_menu#enroute_item / sheet:enroute_unit#unit_font / sheet:unit#unit_font | france.usc#298 west.usc#298 1944-08-15 free_french alsace_lorraine battle_for_bavaria belfort_gap colmar_pocket dragoon rhine_crossings_south southern_germany unthinkable,14886 3625 11464 14653,units,id_unit_name_brief_9_dot__DIC,9. DIC,第9殖民地步兵师,working
+14886,建议修改,P2,第9殖民地步兵师,北风行动和架空的马赛、波尔多关均是 9e DIC。与 #14816 同为自由法国步兵型。第1至第9殖民地步兵师均不另加法国，保留殖民地限定。,t2/decisions.csv #14886 沿用，#11464、#13171、#14653、#14816、#3625、#7156、#7272、#7376，edit_unit#name_brief / sheet:unit#unit_font | ardennes.usc#177 1944-12-31 free_french bordeaux marseilles unternnordwind,11464 13171 14653 14816 3625 7156 7272 7376,units,id_unit_name_brief_9e_DIC,9e DIC,法国第9殖民地步兵师,working
+15142,保留,,,西班牙师英文未加引号。跨东线与阿登架空路线共用名称，不能按未出场异键加引号或德军师号。,t2/decisions.csv #15142 保留，#15143，edit_unit#name_brief / sheet:unit#unit_font | ardennes.usc#800 barbarossa.usc#453 moscow.usc#453 1941-10-16 spanish bordeaux lyuban_offensive pariscannes portugal tikhvin tikhvin_offensive,15143,units,id_unit_name_brief_Divisi_n_Azul,División Azul,蓝色师,working
+15143,保留,,,英文用引号标出 Azul 且仅在名册中，按有引号的军名保留。,t2/decisions.csv #15143 保留，#15142，edit_unit#name_brief / sheet:unit#unit_font | ardennes.usc#551  spanish,15142,units,id_unit_name_brief_Divisi_n__doublequote_Azul_doublequote_,"División ""Azul""",“蓝色”师,working
+15787,保留,,,德军模型的名册项与芬军第4军司令部同拼。保留中性番号，无实际出场证据时不强加国别。,t2/decisions.csv #15787 沿用，#4370、#4634、#3741，edit_unit#name_brief / sheet:unit#unit_font | seydlitz.usc#460 stalingrad.usc#460  german,4370 4634 3741,units,id_unit_name_brief_IV_dot__AK,IV. AK,第4军,working
+15981,保留,,,LOW 为波军名号缩写，按白字海岸陆上防御部队保留。程度选项 Low 另键无关。,t2/decisions.csv #15981 沿用，#5192、#3874，edit_unit#name_brief / sheet:unit#unit_font | blitzkrieg.usc#38 1939-09-01 polish danzig_corridor,5192 3874,units,id_unit_name_brief_LOW,LOW,海岸陆上防御部队,working
+15982,建议修改,P2,远程沙漠大队,fox 18 号部队与卡牌、分队及简报指同一英军组织，国籍和作战地域一致。沿用三处已核“大队”称谓，不追加编制解释。,t2/decisions.csv #15982 沿用，#576、#3180、#3181、#7798、#15983，edit_unit#name_brief / sheet:unit#unit_font | fox.usc#18 1941-03-24 uk dash_to_suez sonnenblume suez,576 3180 3181 7798 15983,units,id_unit_name_brief_LRDG,LRDG,远程沙漠群,working
+15983,建议修改,P2,远程沙漠大队“A”中队,compass 和 desert 的 257 号部队均是 LRDG 下属 A 中队，统一上级名称，保留中队层级和字母。,t2/decisions.csv #15983 沿用，#576、#3180、#3181、#7798、#15982，edit_unit#name_brief / sheet:unit#unit_font | compass.usc#257 desert.usc#257 1941-03-30 uk defence_of_tobruk disaster_in_cyrenaica,576 3180 3181 7798 15982,units,id_unit_name_brief_LRDG__singlequote_A_singlequote__Squadron,LRDG 'A' Squadron,远程沙漠群“A”中队,working
+16394,保留,,,LSSAH 在库尔斯克及后续司令部下为装甲师名，较早版本及分遣队另有键。按建制与场景分期，不能对字干一刀切。,t2/decisions.csv #16394 沿用，#16409、#16427、#16428、#22，edit_unit#name_brief / game_enroute_menu#enroute_item / sheet:enroute_unit#unit_font / sheet:unit#unit_font | berlin.usc#105 kursk.usc#349 1943-07-06 german balaton kiev korsun_shevchenkovsk prokhorovka,16409 16427 16428 22,units,id_unit_name_brief_SS__LSSAH_,SS ‘LSSAH’,党卫军第1“阿道夫·希特勒警卫旗队”装甲师,working
+16409,保留,,,巴巴罗萨、莫斯科的摩托化师与后期装甲师共用称号，不互换建制和番号。,t2/decisions.csv #16409 沿用，#16394、#16427、#16428，edit_unit#name_brief / game_enroute_menu#enroute_item / sheet:enroute_unit#unit_font / sheet:unit#unit_font | barbarossa.usc#253 moscow.usc#253 1941-06-24 german barvenkovo_offensive dnieper_crossings donbas hgs rostov rostov_offensive ukraine,16394 16427 16428,units,id_unit_name_brief_SS__doublequote_LSSAH_doublequote_,"SS ""LSSAH""",党卫军“阿道夫·希特勒警卫旗队”摩托化师,working
+16415,保留,,,‘帝国’名号在第3次哈尔科夫等早期场景及巴拉顿湖共用，蓝字模型分别为装甲掷弹兵及装甲部队。按跨改编共键规则保留后期全称，早期场景单列。,t2/decisions.csv #16415 沿用，#16408、#16389、#16418、#3970、#3971，edit_unit#name_brief / game_enroute_menu#enroute_item / sheet:enroute_unit#unit_font / sheet:unit#unit_font | berlin.usc#1200 don.usc#297 seydlitz.usc#696 stalingrad.usc#696 1943-02-02 german 3rd_kharkov 3rd_rostov balaton disaster_on_the_don dnieper,16408 16389 16418 3970 3971,units,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote_,SS 'Das Reich',党卫军第2“帝国”装甲师,working
+16418,保留,,,‘帝国’师该键带 Tle.。即使被列作候选也不能丢掉一部，或据后期番号给早期整师逆补。,t2/decisions.csv #16418 沿用，#16389、#16391、#16408、#16415，edit_unit#name_brief / sheet:unit#unit_font | don.usc#403  german,16389 16391 16408 16415,units,id_unit_name_brief_SS__singlequote_Das_Reich_singlequote___lparenthesis_Tle_dot__rparenthesis_,SS 'Das Reich' (Tle.),党卫军“帝国”装甲掷弹兵师（一部）,working
+16438,保留,,,‘骷髅’名号横跨1940年摩托化和1943年装甲掷弹兵两类模型，共用键依复核规则保留后期称谓。不得把可分期的相邻键全部改为第3装甲师。,t2/decisions.csv #16438 沿用，#16401、#16410、#16439、#48、#3971、#4125，edit_unit#name_brief / game_enroute_menu#enroute_item / sheet:enroute_unit#unit_font / sheet:unit#unit_font | blitzkrieg.usc#161 don.usc#304 seydlitz.usc#697 stalingrad.usc#697 1940-05-16 german 3rd_kharkov 3rd_rostov dnieper dunkerque sickle_stroke tannenbaum,16401 16410 16439 48 3971 4125,units,id_unit_name_brief_SS__singlequote_Totenkopf_singlequote_,SS 'Totenkopf',党卫军“骷髅”装甲掷弹兵师,working
+16441,保留,,,‘维京’师有摩托化、装甲掷弹兵和装甲等时期称谓。同一称号不自动合并各阶段的军制。,t2/decisions.csv #16441 沿用，#16405、#16411，edit_unit#name_brief / game_enroute_menu#enroute_item / sheet:enroute_unit#unit_font / sheet:unit#unit_font | berlin.usc#1189 don.usc#305 kursk.usc#92 seydlitz.usc#164 stalingrad.usc#164 1942-07-17 german 3rd_kharkov 3rd_rostov astrakhan baku_coup balaton budapest caspian_shores dnieper edelweiss fall_blau_2 gallop gewitterwolke into_the_caucasus novorossiysk rostov_race,16405 16411,units,id_unit_name_brief_SS__singlequote_Wiking_singlequote_,SS 'Wiking',党卫军第5“维京”装甲师,working
+16673,保留,,,fox 的第13军和同场第30军沿用同一种国别格式，也与第13军司令部一致。,t2/decisions.csv #16673 保留，#4512、#4694、#7778、#16708，edit_unit#name_brief / sheet:unit#unit_font | fox.usc#430 1941-12-04 uk tobruk_disaster,4512 4694 7778 16708,units,id_unit_name_brief_XIII_Corps,XIII Corps,英国第13军,working
+16676,保留,,,fox 418 号仅名册，英军摩托化模型，不能据 XIII Corps 字干直接认作场上430号步兵模型的复制。,t2/decisions.csv #16676 保留，#16673、#4512、#4694，edit_unit#name_brief / sheet:unit#unit_font | fox.usc#418  uk,16673 4512 4694,units,id_unit_name_brief_XIII_dot__Corps,XIII. Corps,第13军,working
+16708,保留,,,fox 的第30军与同场第13军均作英国第某军，部队白字对齐。英国和英军在这两类入口都明确指英方，按同类模板保留。,t2/decisions.csv #16708 沿用，#16673、#4529、#4703、#7798、#7801，edit_unit#name_brief / sheet:unit#unit_font | fox.usc#422 1941-08-04 uk cairo importer tobruk_disaster,16673 4529 4703 7798 7801,units,id_unit_name_brief_XXX_Corps,XXX Corps,英国第30军,working
+16709,保留,,,XXX. CA 为瓦迪阿卡利特意军第30军，同号英军有其他键。意军后续残部的限定另见 #16710。,t2/decisions.csv #16709 沿用，#16708、#16710、#4703，edit_unit#name_brief / sheet:unit#unit_font | france.usc#84 west.usc#84 1943-04-06 italian wadi_akarit,16708 16710 4703,units,id_unit_name_brief_XXX_dot__CA,XXX. CA,意大利第30军,working
+16710,保留,,,突尼斯一役的意军残部，不能因第30军同号而补成英国第30军，也不能删除残部限定。,t2/decisions.csv #16710 沿用，#16709、#16708、#4703，edit_unit#name_brief / sheet:unit#unit_font | france.usc#123 west.usc#123 1943-04-23 italian tunis,16709 16708 4703,units,id_unit_name_brief_XXX_dot__Corpo__lparenthesis_remnants_rparenthesis_,XXX. Corpo (remnants),第30军（残部）,working

@@ -1,0 +1,35 @@
+﻿group,n,disposition,overall,evidence
+names,511,保留,保留,t1/decisions.csv #511 保留，#3698、#5314、#7650，card:store_fox#title
+names,3570,保留,沿用,t2/decisions.csv #3570 沿用，#3571、#152、#162、#9175，edit_hq#set_general / hq_sheet#general_name / map:hq#general
+names,3180,保留,沿用,t2/decisions.csv #3180 沿用，#576、#3181、#3146、#15982，edit_unit#set_unit_spec_0 / edit_unit#set_unit_spec_1 / edit_unit#set_unit_spec_2 / hq_menu#force_pool_item
+names,103,保留,建议修改,t4/decisions.csv #103 建议修改，#3122、#3123、#3168、#3169、#3171，army_text#notes_2
+names,16394,保留,沿用,t2/decisions.csv #16394 沿用，#16409、#16427、#16428、#22，edit_unit#name_brief / game_enroute_menu#enroute_item / sheet:enroute_unit#unit_font / sheet:unit#unit_font | berlin.usc#105 kursk.usc#349 1943-07-06 german balaton kiev korsun_shevchenkovsk prokhorovka
+names,7279,保留,保留,t3/decisions.csv #7279 保留，#6116、#7127、#8902，briefing#scenario_name / campaign_sidebar_game#scenario_name / main_dialog_new_game#scenario_name / sheet:objective#title_font | west/monte_cassino
+names,502,保留,保留,t1/decisions.csv #502 保留，#10376，card:divisional_para#title
+names,7283,保留,建议修改,t3/decisions.csv #7283 建议修改，#1807、#6036、#7516，briefing#scenario_name / campaign_sidebar_game#scenario_name / main_dialog_new_game#scenario_name / sheet:objective#title_font | barbarossa/munchen
+names,9077,保留,建议修改,t1/decisions.csv #9077 待补证，t4/milestones/decisions.csv #9077 建议修改，#297、#7216、#4512、#4694、#9081，tooltip_milestone#details_text
+names,7765,保留,建议修改,t4/decisions.csv #7765 建议修改，#7375、#7645、#7799，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | desert/battleaxe
+names,918,保留,保留,"t3/decisions.csv #918 保留，#968、#5448，edit_cities_name#map_editor_name / map:editor#label | europe_10 165,280"
+names,2309,保留,保留,"t3/decisions.csv #2309 保留，#2281、#6407，edit_cities_name#map_editor_name / map:editor#label | europe_10 170,189"
+names,9927,保留,建议修改,t1/decisions.csv #9927 建议修改，#6293、#6786、#8205、#10178，sheet:score#result
+names,15981,保留,沿用,t2/decisions.csv #15981 沿用，#5192、#3874，edit_unit#name_brief / sheet:unit#unit_font | blitzkrieg.usc#38 1939-09-01 polish danzig_corridor
+names,7645,保留,保留,t4/decisions.csv #7645 保留，#7375、#7765、#7799、#7923，briefing#dispatch | fox/lichtschalter
+names,4370,保留,保留,t2/decisions.csv #4370 保留，#4634、#15787，edit_hq#name_brief / game_enroute_menu#enroute_item / game_hq_upgrade#title / map:hq#name
+names,3181,保留,沿用,t2/decisions.csv #3181 沿用，#3180、#576、#7798，tooltip_hq_menu_spec#tooltip_text
+names,185,保留,保留,t4/decisions.csv #185 保留，#2267、#6384、#7129、#7319、#8923，army_text#notes_1
+names,3831,保留,保护样本,t2/decisions.csv #3831 保护样本，#10231，campaign_hq_upgrade#branch_level_label
+names,16709,保留,沿用,t2/decisions.csv #16709 沿用，#16708、#16710、#4703，edit_unit#name_brief / sheet:unit#unit_font | france.usc#84 west.usc#84 1943-04-06 italian wadi_akarit
+names,5749,保留,保留,t3/decisions.csv #5749 保留，#3637、#183，edit_objective#name_brief / sheet:objective#bonus_name_font / sheet:score#objective_font
+names,4508,保留,保留,t2/decisions.csv #4508 保留，#3679、#3680、#4690、#128、#129，edit_hq#name_brief / game_hq_upgrade#title / hq_sheet#hq_name / map:hq#name
+names,3679,保留,沿用,t2/decisions.csv #3679 沿用，#3680、#4508、#4690、#444、#9175，campaign_bar_conference#view_front / campaign_bar_segment#view_front / campaign_sidebar_front#front_name / game_main_menu#menu_item
+actions,10000,保留,保留,"Combat:517；CombatSheet:612,621；E1 p2 arguments.csv#29；#9989、#10089"
+actions,9821,保留,保留,E1 p2 arguments.csv#192–193；HQCtrl:537；#5012、#8842
+actions,9987,保留,保留,"Combat:501–503,520；CombatSheet:575–582,621；E1 p2 arguments.csv#13；#10002"
+actions,8116,保留,沿用,"base/config/tooltips.yml:561；common/tooltips.pyc:118,182；base/localization/eng/tooltips.yml:599；#570、#571"
+actions,4983,保留,保留,UnitMoveAnimation.__init__:32起；ParaDropAnimation._setup_unit_drop:493起；NavalLandingAnimation.__init__:163起；E1 map:combat#message_font；#9886
+actions,3831,保留,保护样本,"E1 campaign_hq_upgrade#branch_level_label；CampaignCtrl:2114–2134,2191–2194,2243–2246；#10231"
+actions,5011,保留,保留,GameWorldCtrl.slot_security_unit_sheet__phasing:1211–1217；replay_scope.py；#5012、#9821
+actions,10359,保留,保留,"Tips.tips_img:50,67–86；GameWorldCtrl:5046–5047；t1/interface/extra/README.md"
+actions,8744,保留,建议修改,t1/confirmed.csv；t1/cross/README.md#8641；#8641
+actions,8615,保留,建议修改,t1/tooltips/supply-evidence.json；#8611
+actions,9845,保留,保留,GameWorldCtrl:2131 → MsgCtrl:295–307；#9843、#9846

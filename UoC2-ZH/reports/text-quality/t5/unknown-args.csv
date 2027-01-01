@@ -1,0 +1,5 @@
+﻿case_id,key,state,note,source
+207,id_sheet_hold_until_turn,专用说明存在；官方关卡模型在展示前已将该非正期限归一成关长,,lib/uoc2/common/sheets/objective_sheet.pyc:380; lib/uoc2/state/entities_view/objective.pyc:33–37
+237,id_sheet_take_hold_turns,专用说明存在；官方关卡模型在展示前已将该非正期限归一成关长,,lib/uoc2/common/sheets/objective_sheet.pyc:390; lib/uoc2/state/entities_view/objective.pyc:33–37
+277,id_tactical_unit_name_brief,未确定实际实参来源或边界,,base/localization/eng/in_world.yml:41
+278,id_tactical_unit_name_full,未确定实际实参来源或边界,,base/localization/eng/in_world.yml:42

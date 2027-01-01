@@ -1,0 +1,32 @@
+{
+  "business": 358,
+  "date_format": "LC_TIME=C, same as E1. No running game locale inferred.",
+  "key_count": 185,
+  "live_game": false,
+  "missing_context": 4,
+  "nested_business": 83,
+  "prior_differences": [
+    35,
+    128,
+    251,
+    329,
+    330,
+    331,
+    391,
+    392
+  ],
+  "probe": 110,
+  "replays": 468,
+  "t4_changed": [
+    25,
+    50
+  ],
+  "t5_changed": [
+    196,
+    197
+  ],
+  "unchanged_status": {
+    "ok": 465,
+    "unused": 3
+  }
+}

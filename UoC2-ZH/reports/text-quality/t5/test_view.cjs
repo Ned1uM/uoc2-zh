@@ -1,0 +1,65 @@
+// Offline interaction checks for review.html. No browser, network, or external modules.
+'use strict'
+const fs = require('node:fs')
+const path = require('node:path')
+const vm = require('node:vm')
+const assert = require('node:assert/strict')
+
+class Element {
+  constructor() { this.children=[]; this.value=''; this.dataset={}; this.textContent='' }
+  append(...items) { this.children.push(...items) }
+  replaceChildren(...items) { this.children=items }
+  setAttribute(k,v) { this[k]=v }
+  scrollIntoView() {}
+  get words() { return [this.textContent,...this.children.map(c=>c.words)].join(' ') }
+}
+const load = name => fs.readFileSync(path.join(__dirname,name),'utf8')
+const html = load('review.html')
+const totals = JSON.parse(load('summary.json')).issues
+const elements = {}
+for (const [,id] of html.matchAll(/ id="([^"]+)"/g)) elements[id]=new Element()
+elements.dataset.textContent = html.match(/<script id="dataset" type="application\/json">(.+?)<\/script>/s)[1]
+const context=vm.createContext({document:{getElementById:id=>elements[id],createElement:()=>new Element()},
+                               location:{hash:''}})
+const run = code=>vm.runInContext(code,context,{timeout:5000})
+run(html.match(/<script>([\s\S]+?)<\/script>/)[1])
+const count = ()=>run('selectRows().length')
+const {tabs,query,cards,quick,top,bottom,clear,area,level}=elements
+assert.equal(count(),totals['建议修改'])
+assert.equal(cards.children.length,20)
+for(const b of tabs.children) {
+  b.onclick()
+  assert.equal(count(),totals[b.value]??230)
+}
+assert.equal(top.children[0].disabled,true)
+top.children[1].onclick()
+assert.equal(run('page'),1)
+bottom.children[0].onclick()
+assert.equal(run('page'),0)
+function select(mark){quick.children.find(b=>b.textContent===mark).onclick()}
+
+select('移动图例')
+assert.equal(count(),4)
+assert.match(cards.words,/耗尽移动力/)
+assert.match(cards.words,/448/)
+select('D1 白字')
+assert.equal(count(),5)
+assert.match(cards.words,/1263/)
+select('保留原疑问')
+assert.equal(count(),3)
+query.value='#7662';query.oninput()
+assert.equal(count(),1)
+assert.match(cards.words,/德军南线总司令部/)
+assert.match(cards.words,/德军南方司令部/)
+assert.match(cards.words,/原工作稿/)
+query.value='#5012';query.oninput()
+assert.match(cards.words,/全名显示位置仍不明/)
+query.value='___not_here___';query.oninput()
+assert.equal(count(),0)
+clear.onclick()
+area.value='actions';area.onchange()
+level.value='P1';level.onchange()
+assert.equal(count(),4)
+clear.onclick()
+assert.equal(count(),31)
+console.log('T5 230 rows. All filters, overlays and warnings checked offline.')

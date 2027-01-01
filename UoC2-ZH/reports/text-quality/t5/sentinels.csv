@@ -1,0 +1,6 @@
+﻿n,k,value,reason
+6138,id_objective_name_brief_NULL,NULL_STR,目标短名，实际读取待证
+6766,id_objective_name_full_NULL,NULL_STR,未定位同名占位键
+6767,id_objective_name_full_NULL_underscore_STR,NULL_STR,目标全名占位。普通目标取短名
+16803,id_unit_name_full_NULL,NULL_STR,部队全名占位
+16804,id_unit_name_full_NULL_underscore_STR,NULL_STR,部队全名占位

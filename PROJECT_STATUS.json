@@ -63,7 +63,7 @@
       8345
     ]
   },
-  "next_action": "按用户要求完成 T4 后暂停。T1 至 T4 共 570 条未合并建议，#117 的战损比例仍待证。未经用户恢复不进入 T5、T6，不合并、不新增字体适配、不安装 D3。",
+  "next_action": "T5 跨模块复核已完成，等待用户决定是否进入 T6 汇总。共 600 条未合并建议、317 条待补证、10 条暂缓。保留 #117 和 #7799 的数字疑问，跟踪 D1 #15983 和固定英文 #5658。不合并、不新增字体适配、不安装 D3。",
   "evidence": "v1.5.3-stable-acceptance.md",
   "enhancement": {
     "version": "v1.1.0",
@@ -267,7 +267,7 @@
   "text_quality_review": {
     "plan": "UoC2-ZH/reports/text-quality/PLAN.md",
     "base_commit": "3aaed7a4ff7a713725b010119a7f6c635f4c6669",
-    "stage": "T4",
+    "stage": "T5",
     "review_only": true,
     "merge_authorized": false,
     "font_adaptation_paused": true,
@@ -411,6 +411,49 @@
       "report": "UoC2-ZH/reports/text-quality/t4/README.md",
       "summary": "UoC2-ZH/reports/text-quality/t4/summary.json"
     },
-    "paused_after": "T4"
+    "t5": {
+      "state": "reviewed_with_open_items",
+      "dictionary_total": 16852,
+      "linked_checks": 230,
+      "issues": {
+        "保留": 162,
+        "建议修改": 31,
+        "待补证": 37
+      },
+      "proposed": 31,
+      "priorities": {
+        "P1": 4,
+        "P2": 24,
+        "P3": 3
+      },
+      "additional": 30,
+      "refined": [
+        7662
+      ],
+      "drafts_through_t5": 600,
+      "pending_through_t5": 317,
+      "layout_comparisons": 426,
+      "d1_150_risk_titles": [
+        11078,
+        11611,
+        12482,
+        15655,
+        15735,
+        15805,
+        15983,
+        16007
+      ],
+      "d1_added": [
+        15983
+      ],
+      "fixed_english_watch": [
+        5658
+      ],
+      "proposals_applied": 0,
+      "in_game_tested": false,
+      "report": "UoC2-ZH/reports/text-quality/t5/README.md",
+      "summary": "UoC2-ZH/reports/text-quality/t5/summary.json"
+    },
+    "paused_after": "T5"
   }
 }

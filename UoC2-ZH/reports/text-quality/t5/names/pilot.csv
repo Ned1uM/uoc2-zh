@@ -1,0 +1,143 @@
+﻿n,decision,priority,text,reason,evidence,refs,module,k,english,overlay,basis
+85,保留,,,叠加后克劳威尔与德国非洲军军长的姓名键一致，实际影响者隆美尔另述。,t4/decisions.csv #85 建议修改，#93、#3270、#3271，army_text#notes_2,93 3270 3271,army_text,id_hq_army_text_fox_1_2,"The DAK will formally be led by a series of capable commanders: Crüwell,␠
+Nehring, Thoma. But its true commander is Rommel, whose reputation␠
+quickly rose to mythical status on both sides. Rommel’s celebrity would not␠
+save him from being forced to commit suicide on being implicated in the␠
+plot to assassinate Hitler in 1944.  The “Desert Fox” elicits controversy to␠
+this day – on his military skill, and his complex association with the Nazi␠
+regime.
+","德国非洲军将先后由克劳威尔、内林、托马等
+能干的军长统率，真正主导作战的却是隆美尔。
+在交战双方眼中，他很快就成了传奇人物。
+然而，盛名也没能救他。1944年，他因卷入
+刺杀希特勒的密谋而被迫自杀。
+直到今天，“沙漠之狐”的军事才能
+以及他与纳粹政权的复杂关系仍有争议。
+",t4/proposals.csv
+93,保留,,,架空的叙利亚特遣军与北非战史涉及同一克劳威尔，T4 已分述游戏与被俘史实。,t4/decisions.csv #93 建议修改，#85、#3270、#3271、#7393，army_text#notes_2,85 3270 3271 7393,army_text,id_hq_army_text_fox_21_2,"Throughout the campaign, SKS will be commanded by Gen. Ludwig Crüwell,␠
+a panzer commander known for leading from the front, as well as a␠
+committed Nazi. Later in British captivity, he will be described by his␠
+captors as “an ignorant, stupid, sentimental, narrow-minded, conceited,␠
+vain and self-satisfied type of Prussian senior officer.”
+","在本战役中，叙利亚特遣军始终由路德维希·克劳威尔将军指挥。
+他是以身先士卒闻名的装甲部队指挥官，也是坚定的纳粹分子。
+史实中，他于1942年5月被英军俘虏。
+英方称他是个“无知、愚蠢、多愁善感、心胸狭窄、
+自负、虚荣又自满的普鲁士高级军官”。
+",t4/proposals.csv
+103,保留,,,第10军军长是赫伯特·拉姆斯登，名字、所属军及比塞大受伤的继任者均已区分。,t4/decisions.csv #103 建议修改，#3122、#3123、#3168、#3169、#3171，army_text#notes_2,3122 3123 3168 3169 3171,army_text,id_hq_army_text_desert_28_2,"General Herbert Lumsden commanded X Corps capably at El Alamein, but was relieved by Montgomery␠
+after the battle following fierce personal disagreements. He was replaced by General Sir Brian␠
+Horrocks, a veteran of the Great War and the Russian Revolution. He was one of his country's␠
+most gifted commanders, and despite being seriously wounded in Italy, he held pivotal frontline␠
+commands until the end of the war. His story is quite the read!
+","赫伯特·拉姆斯登将军在阿拉曼指挥第10军颇有建树，
+但与蒙哥马利严重不和，战役结束后被他解除职务。
+接任的布莱恩·霍罗克斯爵士是一战和俄国革命时期的老兵，
+也是英国最有才干的将领之一。他在突尼斯的比塞大身负重伤，
+后来仍重返前线，担任要职直至战争结束。他的经历很值得一读。
+",t4/proposals.csv
+511,保留,,,fox 商店标题采用南方司令部，关联指挥机构及简报发报方同名。,t1/decisions.csv #511 保留，#3698、#5314、#7650，card:store_fox#title,3698 5314 7650,cards,id_card_OB_SUD,OB Süd,南方司令部,working
+576,保留,,,卡牌标题直用组织名，与侦察分队和简报相同，不能改成卡牌的破坏效果。,t1/decisions.csv #576 保留，#3180、#3181、#7798、#15982，card:sabotage_uk#title,3180 3181 7798 15982,cards,id_card_LRDG,LRDG,远程沙漠大队,working
+1492,保留,,,Hull 在 english_channel 地图和 europe_10 图元中指同一城市，与同译姓氏无实体关系。,"t3/decisions.csv #1492 沿用，#3019、#3020，edit_cities_name#name / map:city#label / map:editor#label | english_channel 45,10 / english_channel 45,10 / europe_10 141,142",3019 3020,cities,id_cities_label_Hull,Hull,赫尔,working
+3019,保留,,,德军将领 Hell 的姓氏，另有完整姓名。地名 Hull 同译无须为图面区分改姓。,t2/decisions.csv #3019 沿用，#1492、#3020，edit_hq#set_general,1492 3020,entities,id_ger_hell_brief,HELL,赫尔,working
+3122,待补证,,,Ramsden 在 fox 对应第30军，非第10军的 Lumsden。两个编辑器短名碰撞，长名可辨，不据近似发音臆造新译。,t2/decisions.csv #3122 待补证，#3123、#3168、#3169、#103，edit_hq#set_general / hq_sheet#general_name / map:hq#general,3123 3168 3169 103,entities,id_uk_ramsden_brief,RAMSDEN,拉姆斯登,working
+3168,待补证,,,Lumsden 与 Ramsden 两位英军将领的短名同译。#103 已核为第10军军长，不能据该文将另一人的姓改写。,t2/decisions.csv #3168 待补证，#103、#3122、#3123、#3169，edit_hq#set_general / hq_sheet#general_name / map:hq#general,103 3122 3123 3169,entities,id_uk_lumsden_brief,LUMSDEN,拉姆斯登,working
+3180,保留,,,该侦察分队短名是 LRDG 的中文组织名，不能照步兵模型倒推其为机动步兵营。,t2/decisions.csv #3180 沿用，#576、#3181、#3146、#15982，edit_unit#set_unit_spec_0 / edit_unit#set_unit_spec_1 / edit_unit#set_unit_spec_2 / hq_menu#force_pool_item,576 3181 3146 15982,entities,id_uk_recon_dlc6_opt_brief,LRDG,远程沙漠大队,working
+3181,保留,,,同一分队的全名已与短名及怀尔德隘口侦察叙述一致。,t2/decisions.csv #3181 沿用，#3180、#576、#7798，tooltip_hq_menu_spec#tooltip_text,3180 576 7798,entities,id_uk_recon_dlc6_opt_full,Long Range Desert Group,远程沙漠大队,working
+3637,保留,,,nationalities 的国别项与人员来源显示使用自由法国，未表述军队战损。,t2/decisions.csv #3637 沿用，#5749、#183，hq_menu#force_pool_item / tooltip_hq_menu_step#infantry_text,5749 183,entities,id_free_french_name_brief,Free French,自由法国,working
+3698,保留,,,战线指挥机构为 OB Süd，保留指挥机构字段和南方司令部正文。,t2/decisions.csv #3698 保留，#511、#5303、#5314，campaign_sidebar_front#subtitle,511 5303 5314,entities,id_front_fox_africa_command_authority,Command Authority: OB Süd,指挥机构：南方司令部,working
+4449,保留,,,莫斯科的预备队面板短名，和全称分栏。保护样本。,t2/decisions.csv #4449 保护样本，#4660、#9803，campaign_hqs#hq_button / campaign_sidebar_game#hq_name_label / edit_hq#name_brief / game_hq_upgrade#title,4660 9803,hqs,id_hq_name_brief_STAVKA_Reserves,Stavka Reserves,统帅部预备队,working
+4529,保留,,,第30军同一司令部的短名、全名以及限定国别的另一短名均为英军第30军。,t2/decisions.csv #4529 保留，#4293、#4703、#7798、#9081，campaign_hqs#hq_button / campaign_sidebar_game#hq_name_label / edit_hq#name_brief / game_enroute_menu#enroute_item,4293 4703 7798 9081,hqs,id_hq_name_brief_XXX_Corps,XXX Corps,英军第30军,working
+4660,保留,,,相同司令部详情的全称明确统帅部国别，紧凑标签另有键。保护样本。,t2/decisions.csv #4660 保护样本，#4449、#9803，edit_hq#name_full / hq_sheet#hq_name / upgrade:hq#main_title_font,4449 9803,hqs,id_hq_name_full_STAVKA_Reserves,Stavka Reserves,苏军最高统帅部预备队,working
+4703,保留,,,第30军全名与面板短名、同役命令一致，和德国、苏联同级番号无混淆。,t2/decisions.csv #4703 保留，#4293、#4529、#7798、#9081，edit_hq#name_full / hq_sheet#hq_name / tooltip_enroute_hq#tooltip_text / upgrade:hq#main_title_font,4293 4529 7798 9081,hqs,id_hq_name_full_XXX_Corps,XXX Corps,英军第30军,working
+5314,保留,,,简报发报机构与同组电报标题共用南方司令部，其他入口不另造南线名。,t1/decisions.csv #5314 保留，#511、#3698、#5303、#7659，briefing#adjustment / briefing#kia,511 3698 5303 7659,menus,id_ob_sud,OB Süd,南方司令部,working
+5749,保留,,,出口商行动目标6按自由法军战损计算。目标需要军队称谓，与国别标签有别。,t3/decisions.csv #5749 保留，#3637、#183，edit_objective#name_brief / sheet:objective#bonus_name_font / sheet:score#objective_font,3637 183,objectives,id_objective_name_brief_Free_French,Free French,自由法军,working
+7650,保留,,,德军南方司令部与意大利最高统帅部并列，前缀消除同一战区两家上级的歧义。,t4/decisions.csv #7650 保留，#511、#3698、#5314、#7655、#7662，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | fox/sonnenblume,511 3698 5314 7655 7662,scenarios_africa,id_situation_s_sonnenblume_c_fox_p_base,"After the stunning success of Operation Compass, British forces in the Western Desert were forced to␠
+transition into a static defense as their best units were siphoned off to other areas, or for refit in␠
+Egypt. At this critical juncture, Rommel arrived in Libya. He toured the frontline in his Fi-156␠
+scout plane and immediately sensed the Allied weakness. As one of Hitler's favorites, he didn't think␠
+twice about disobeying orders from OB Süd or Comando Supremo... Orders which were to sit tight.
+","罗盘行动大获成功后，英军精锐或调往别处作战，或撤至埃及休整，
+西部沙漠的守军只得转入阵地防御。就在此时，隆美尔抵达利比亚。
+他乘坐 Fi-156 侦察机巡视前线，立刻看出了盟军的弱点。
+身为希特勒的宠将，他毫不犹豫地违抗了上级的命令。
+德军南方司令部和意大利最高统帅部原本都要他按兵不动。
+",working
+7655,建议修改,P2,"我们被迫撤出加扎拉阵地，现在又回到了起点。不过英军
+再次把战线拉得过长。未来几个月，德国空军将压制马耳他，
+使我们得以安全地将坦克和人员运过地中海。（注意：
+这意味着接下来两场战斗中有大量廉价的兵力点可供补充。）
+但假以时日，英军必然会再次积聚更强大的兵力。
+因此隆美尔决定直接违抗意大利最高统帅部
+和德军南方司令部的命令，发动奇袭。
+",同一 fox 战役中与意大利最高统帅部并列的 OB Süd。复用已核称谓及国别，不为同一上级另添总字。,t4/decisions.csv #7655 沿用，#511、#3698、#5314、#7650、#7659、#7662，briefing#dispatch | fox/theseus,511 3698 5314 7650 7659 7662,scenarios_africa,id_dispatch_s_theseus_c_fox_p_base,"We were forced back from our positions at Gazala, and so here we are, back where we started.␠
+However, the British are overextending themselves once again. Furthermore, the Luftwaffe will␠
+neutralize Malta in the coming months, which will allow us to ship tanks and men safely across␠
+the Mediterranean (NOTE: this means cheap and plentiful step replacements for the next two battles).␠
+However, given time, the British will again be able to build up an inexorably stronger force.␠
+Consequently, Rommel has decided to launch a surprise attack in direct violation of orders from␠
+Comando Supremo and OB Süd.␠
+","我们被迫撤出加扎拉阵地，现在又回到了起点。不过英军
+再次把战线拉得过长。未来几个月，德国空军将压制马耳他，
+使我们得以安全地将坦克和人员运过地中海。（注意：
+这意味着接下来两场战斗中有大量廉价的兵力点可供补充。）
+但假以时日，英军必然会再次积聚更强大的兵力。
+因此隆美尔决定直接违抗意大利最高统帅部
+和南方总司令部的命令，发动奇袭。
+",working
+7659,保留,,,单列提议方时用南方司令部足以识别，和德意并列时的全称相容。,t4/decisions.csv #7659 沿用，#3698、#5314、#7650，briefing#dispatch | fox/tobruk_disaster,3698 5314 7650,scenarios_africa,id_dispatch_s_tobruk_disaster_c_fox_p_base,"After more than a week of fighting it is now clear that our positions around Tobruk have become␠
+untenable. More Commonwealth units are arriving every day, while we have no prospect of reinforcements.␠
+OB Süd proposes leaving the Savona Division behind at Sollum and Bardia. This sacrifice might allow␠
+the rest of our forces to make a more orderly withdrawal to Gazala. However, heavy losses will be␠
+inescapable, even among your precious mobile regiments. NOTE: There are no further objectives to␠
+capture in this scenario. Saving some prestige may prove wise.
+","经过一个多星期的战斗，我们在托布鲁克周围的阵地显然已经站不住脚了。
+每天都有越来越多的英联邦部队抵达，而我们却没有任何获得增援的希望。
+重大损失已无可避免，即使是在你宝贵的机动团中亦是如此。
+南方司令部提议将萨沃纳师留在索鲁姆和巴迪亚殿后，
+这一牺牲或许能让余下的部队更有序地撤退到加扎拉。注意：
+该场景没有需要进一步占领的目标。保留一些声望，或许才是明智之举。
+",working
+7662,建议修改,P2,"德军增援部队挡住了盟军最初向突尼斯城发起的进攻。随着盟军不断施压，
+突尼斯境内的轴心国部队已难以支撑，而能支援他们的隆美尔部队还在数千公里之外。
+为免遭合围歼灭，冯·阿尼姆的部队于12月下旬撤出突尼斯，向的黎波里退却。
+到了这里，他们已无路可退。为了扭转局势，德军南方司令部和意大利最高统帅部
+命令意军机动军长途西进，赶往的黎波里塔尼亚。
+",的黎波里塔尼亚架空剧情仍用 OB Süd 与 Comando Supremo 对举，指挥机关沿用南方司令部。保留 T4 对退却方向和距离的修正。,t4/decisions.csv #7662 建议修改，#511、#3698、#5314、#7650、#7655、#7659，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | fox/tripolitania,511 3698 5314 7650 7655 7659,scenarios_africa,id_situation_s_tripolitania_c_fox_p_base,"German reinforcements managed to stop the initial Allied drive on Tunis. But as Allied pressure mounted,
+Axis forces in Tunisia could not hold - not without support from Rommel's troops that were thousands of␠
+kilometers away. To avoid envelopment and destruction, Von Arnim's men left Tunisia and fell back towards Tripoli␠
+in late December. However from here no further retreats would be possible. In an attempt to turn the tide, OB␠
+Süd and Comando Supremo orders the Italian Mobile Corps to make the long journey west to Tripolitania.
+","德军增援部队挡住了盟军最初向突尼斯城发起的进攻。随着盟军不断施压，
+突尼斯境内的轴心国部队已难以支撑，而能支援他们的隆美尔部队还在数千公里之外。
+为免遭合围歼灭，冯·阿尼姆的部队于12月下旬撤出突尼斯，向的黎波里退却。
+到了这里，他们已无路可退。为了扭转局势，德军南线总司令部和意大利最高统帅部
+命令意军机动军长途西进，赶往的黎波里塔尼亚。
+",t4/proposals.csv
+7798,保留,,,T4 已把英军侦察组织与卡牌和分队对齐，怀尔德隘口及马雷斯防线不动。关联形势的数字另案。,t4/decisions.csv #7798 建议修改，#576、#3181、#15982、#15983、#7799，briefing#dispatch | desert/pugilist,576 3181 15982 15983 7799,scenarios_desert_rats,id_dispatch_s_pugilist_c_desert_p_base,"Following their failed counterattack in February the Axis have dug in like ticks on the ""Mareth Line"". Now␠
+the time has come to break this position. XXX Corps will tie down the Axis forces with a frontal assault while␠
+the New Zealand Corps launches an extreme flanking move south through ""Wilder's Gap"". The Long Range Desert␠
+Group has scouted this location and insists it is the best place to breach the escarpment undetected. You␠
+are to charge through the gap and envelop the Mareth Line. If you manage to also cross the Wadi Akarit, we␠
+will be in open terrain and able to link up with forces from the Torch landings much sooner than expected.
+","3月初反击失败后，轴心国部队退守马雷斯防线。
+现在该突破这道防线了。英军第30军将从正面进攻，牵制敌军，
+新西兰军则从南翼经怀尔德隘口大举迂回。
+远程沙漠大队侦察过那里，坚称那是秘密穿越陡崖的最佳地点。
+你要冲过隘口，包抄马雷斯防线。如果还能越过瓦迪阿卡利特，
+我们就能进入开阔地带，比预期早得多地同参加“火炬”登陆的部队会合。
+",t4/proposals.csv
+7801,保留,,,第30军独领追击的形势说明，前有阿拉曼，后有第8集团军，国别明确。英国第30军和英军第30军所指一致。,t4/decisions.csv #7801 建议修改，#4529、#4703、#7798、#9081、#16708，briefing#situation / campaign_sidebar_game#situation / main_dialog_new_game#situation | desert/tripoli,4529 4703 7798 9081 16708,scenarios_desert_rats,id_situation_s_tripoli_c_desert_p_base,"With XXX Corps spearheading the pursuit alone since Alamein, it was intended that an additional corps be␠
+brought forward to support it in its final drive on Tripoli. However, a Mediterranean storm wreaked havoc in␠
+8th Army's rear, destroying desperately needed supplies in its supply ports. Because of this, Montgomery had␠
+to scale back the planned offensive and take personal command of the troops on the coast, while XXX Corps␠
+prepared to exploit the desert flank.","由于英国第30军在阿拉曼战役后便一直独自领头追击敌人，
+上级原计划另调一个军，支援其最后向的黎波里挺进。不过，
+一场地中海风暴重创了第8集团军的后方，摧毁了它的补给港口中英军急
+需的补给。遭此劫难，蒙哥马利不得不缩小计划好的攻势，
+亲自上阵指挥海岸的部队，而第30军则准备从沙漠侧翼进攻。",t4/proposals.csv
+9803,保留,,,按钮栏的短标题带有独立的确认记录，不能扩写成电报或详情全名。保护样本。,t1/decisions.csv #9803 保护样本，#4449、#4660、#5302，hq_menu_titled_allies#titlebar_label_1 / hq_menu_titled_axis#titlebar_label_1 / hq_menu_titled_brass#titlebar_label_1 / hq_menu_titled_neutral#titlebar_label_1,4449 4660 5302,ui,id_stavka_reserves,STAVKA RESERVES,统帅部预备队,working
+15982,建议修改,P2,远程沙漠大队,fox 18 号部队与卡牌、分队及简报指同一英军组织，国籍和作战地域一致。沿用三处已核“大队”称谓，不追加编制解释。,t2/decisions.csv #15982 沿用，#576、#3180、#3181、#7798、#15983，edit_unit#name_brief / sheet:unit#unit_font | fox.usc#18 1941-03-24 uk dash_to_suez sonnenblume suez,576 3180 3181 7798 15983,units,id_unit_name_brief_LRDG,LRDG,远程沙漠群,working
+15983,建议修改,P2,远程沙漠大队“A”中队,compass 和 desert 的 257 号部队均是 LRDG 下属 A 中队，统一上级名称，保留中队层级和字母。,t2/decisions.csv #15983 沿用，#576、#3180、#3181、#7798、#15982，edit_unit#name_brief / sheet:unit#unit_font | compass.usc#257 desert.usc#257 1941-03-30 uk defence_of_tobruk disaster_in_cyrenaica,576 3180 3181 7798 15982,units,id_unit_name_brief_LRDG__singlequote_A_singlequote__Squadron,LRDG 'A' Squadron,远程沙漠群“A”中队,working
+16673,保留,,,fox 的第13军和同场第30军沿用同一种国别格式，也与第13军司令部一致。,t2/decisions.csv #16673 保留，#4512、#4694、#7778、#16708，edit_unit#name_brief / sheet:unit#unit_font | fox.usc#430 1941-12-04 uk tobruk_disaster,4512 4694 7778 16708,units,id_unit_name_brief_XIII_Corps,XIII Corps,英国第13军,working
+16708,保留,,,fox 的第30军与同场第13军均作英国第某军，部队白字对齐。英国和英军在这两类入口都明确指英方，按同类模板保留。,t2/decisions.csv #16708 沿用，#16673、#4529、#4703、#7798、#7801，edit_unit#name_brief / sheet:unit#unit_font | fox.usc#422 1941-08-04 uk cairo importer tobruk_disaster,16673 4529 4703 7798 7801,units,id_unit_name_brief_XXX_Corps,XXX Corps,英国第30军,working

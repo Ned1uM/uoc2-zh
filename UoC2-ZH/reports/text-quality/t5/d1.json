@@ -1,0 +1,230 @@
+{
+  "already_listed": 53,
+  "changed_pairs": 215,
+  "conditions_only": 12,
+  "deployed": 196,
+  "enroute": 35,
+  "font": "82f740f4b3454628cc54e2e3fb7275f80611155a1979a08c0a5bd27ab72d92e1",
+  "frozen_formal": {
+    "conditional": 1300,
+    "direct": 9331,
+    "known_pairs": 10631,
+    "short_keys": 6399,
+    "titles": 5412
+  },
+  "live_game": false,
+  "names": {
+    "affected": {
+      "deployment": 478,
+      "prepositioned": 1,
+      "reinforcement": 50
+    },
+    "new_same_scenario_names": [],
+    "original_sets": 28871,
+    "proposed_sets": 28871
+  },
+  "omitted_from_corpus": {},
+  "only_t5": [
+    11673,
+    13287,
+    14886,
+    15982,
+    15983
+  ],
+  "outside_roster": [],
+  "scale": {
+    "100": {
+      "baseline": 0,
+      "enroute_new": 14,
+      "improved": 0,
+      "new": 46,
+      "new_issues": {
+        "未来战役徽章包络": 46,
+        "模型墨迹重叠": 7,
+        "边框净距": 2
+      },
+      "new_title_ids": [
+        10492,
+        10884,
+        10947,
+        11078,
+        11142,
+        11304,
+        11611,
+        11745,
+        12150,
+        12408,
+        12482,
+        12973,
+        14017,
+        14019,
+        15655,
+        15735,
+        15805,
+        15983,
+        16007
+      ],
+      "pairs": 215,
+      "proposed": 46
+    },
+    "150": {
+      "baseline": 0,
+      "enroute_new": 3,
+      "improved": 0,
+      "new": 9,
+      "new_issues": {
+        "未来战役徽章包络": 9,
+        "模型墨迹重叠": 7,
+        "边框净距": 2
+      },
+      "new_title_ids": [
+        11078,
+        11611,
+        12482,
+        15655,
+        15735,
+        15805,
+        15983,
+        16007
+      ],
+      "pairs": 215,
+      "proposed": 9
+    },
+    "200": {
+      "baseline": 0,
+      "enroute_new": 14,
+      "improved": 0,
+      "new": 46,
+      "new_issues": {
+        "未来战役徽章包络": 46,
+        "模型墨迹重叠": 7,
+        "边框净距": 2
+      },
+      "new_title_ids": [
+        10492,
+        10884,
+        10947,
+        11078,
+        11142,
+        11304,
+        11611,
+        11745,
+        12150,
+        12408,
+        12482,
+        12973,
+        14017,
+        14019,
+        15655,
+        15735,
+        15805,
+        15983,
+        16007
+      ],
+      "pairs": 215,
+      "proposed": 46
+    }
+  },
+  "t2_t3_unchanged": 630,
+  "t5_comparisons": 15,
+  "t5_risks": {
+    "100": [
+      15983
+    ],
+    "150": [
+      15983
+    ],
+    "200": [
+      15983
+    ]
+  },
+  "title_keys": 172,
+  "tool": "9215c0615cc0a7cabe9e537a4027188210f2614fc848df713748c26c35508002",
+  "viewport": {
+    "100": {
+      "image_rect": [
+        0,
+        0,
+        320,
+        490
+      ],
+      "image_visible_source_bounds": [
+        0,
+        0,
+        640,
+        910
+      ],
+      "requested_scale_percent": 100,
+      "title_strip_source_bounds": [
+        72,
+        72,
+        568,
+        210
+      ],
+      "viewport_covers_title_strip": true,
+      "window_rect": [
+        0,
+        0,
+        320,
+        455
+      ]
+    },
+    "150": {
+      "image_rect": [
+        0,
+        0,
+        480,
+        735
+      ],
+      "image_visible_source_bounds": [
+        0,
+        0,
+        640,
+        909
+      ],
+      "requested_scale_percent": 150,
+      "title_strip_source_bounds": [
+        72,
+        72,
+        568,
+        210
+      ],
+      "viewport_covers_title_strip": true,
+      "window_rect": [
+        0,
+        0,
+        480,
+        682
+      ]
+    },
+    "200": {
+      "image_rect": [
+        0,
+        0,
+        640,
+        980
+      ],
+      "image_visible_source_bounds": [
+        0,
+        0,
+        640,
+        910
+      ],
+      "requested_scale_percent": 200,
+      "title_strip_source_bounds": [
+        72,
+        72,
+        568,
+        210
+      ],
+      "viewport_covers_title_strip": true,
+      "window_rect": [
+        0,
+        0,
+        640,
+        910
+      ]
+    }
+  },
+  "working": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+}

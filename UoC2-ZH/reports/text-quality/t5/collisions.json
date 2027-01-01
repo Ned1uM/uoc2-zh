@@ -1,0 +1,32 @@
+{
+  "same_english_long_texts": [
+    {
+      "ids": [
+        201,
+        7530
+      ],
+      "same_after": true
+    },
+    {
+      "ids": [
+        8800,
+        8814
+      ],
+      "same_after": false
+    }
+  ],
+  "同中异英": {
+    "after": 152,
+    "changed_members": 1,
+    "cleared": 1,
+    "new": 2,
+    "start": 151
+  },
+  "同英异中": {
+    "after": 25,
+    "changed_members": 0,
+    "cleared": 4,
+    "new": 0,
+    "start": 29
+  }
+}

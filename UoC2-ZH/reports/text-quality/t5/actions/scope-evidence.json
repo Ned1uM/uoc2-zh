@@ -1,0 +1,364 @@
+{
+  "pending_input": 138,
+  "literal_matches": 39,
+  "objective_counts": {
+    "stock_entries": 2093,
+    "take_hold": 1399,
+    "turns_zero": 88
+  },
+  "security": [
+    {
+      "lookups": [
+        [
+          "id_german_name_brief"
+        ],
+        [
+          "id_security_unit_name_brief",
+          1,
+          "德国"
+        ],
+        [
+          "id_security_unit_name_full",
+          1,
+          "德国"
+        ]
+      ],
+      "unit_sheet_args": [
+        2,
+        "german",
+        2,
+        "第1德国警卫队",
+        "第1德国警卫群"
+      ]
+    },
+    {
+      "lookups": [
+        [
+          "id_german_name_brief"
+        ],
+        [
+          "id_security_unit_name_brief",
+          1,
+          "德国"
+        ],
+        [
+          "id_security_unit_name_full",
+          1,
+          "德国"
+        ]
+      ],
+      "unit_sheet_args": [
+        2,
+        "german",
+        2,
+        "第1德国警卫队",
+        "第1德国警卫分遣队"
+      ]
+    }
+  ],
+  "literal_sources": {
+    "5012": [
+      [
+        "lib/uoc2/game_world/ctrl.pyc",
+        1214,
+        "GameWorldCtrl.slot_security_unit_sheet__phasing"
+      ],
+      [
+        "lib/uoc2/state/proxy/game_proxy.pyc",
+        563,
+        "GameProxy.get_security_unit_next_names"
+      ]
+    ],
+    "9862": [
+      [
+        "lib/uoc2/game_world/ctrl.pyc",
+        3860,
+        "GameWorldCtrl._start_turn_sequence_phasing"
+      ]
+    ],
+    "9870": [
+      [
+        "lib/uoc2/common/sheets/unit_sheet.pyc",
+        351,
+        "_render_unit_sheet"
+      ]
+    ],
+    "9895": [
+      [
+        "lib/uoc2/common/sheets/objective_sheet.pyc",
+        363,
+        "bonus_objective_sub_text"
+      ]
+    ],
+    "9898": [
+      [
+        "lib/uoc2/common/sheets/objective_sheet.pyc",
+        374,
+        "bonus_objective_sub_text"
+      ]
+    ],
+    "9899": [
+      [
+        "lib/uoc2/common/sheets/objective_sheet.pyc",
+        377,
+        "bonus_objective_sub_text"
+      ]
+    ],
+    "9900": [
+      [
+        "lib/uoc2/common/sheets/objective_sheet.pyc",
+        380,
+        "bonus_objective_sub_text"
+      ]
+    ],
+    "9901": [
+      [
+        "lib/uoc2/common/sheets/objective_sheet.pyc",
+        384,
+        "bonus_objective_sub_text"
+      ]
+    ],
+    "9902": [
+      [
+        "lib/uoc2/common/sheets/objective_sheet.pyc",
+        387,
+        "bonus_objective_sub_text"
+      ]
+    ],
+    "9903": [
+      [
+        "lib/uoc2/common/sheets/objective_sheet.pyc",
+        390,
+        "bonus_objective_sub_text"
+      ]
+    ],
+    "9905": [
+      [
+        "lib/uoc2/common/sheets/objective_sheet.pyc",
+        397,
+        "bonus_objective_sub_text"
+      ]
+    ],
+    "10140": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        1940,
+        "EditCtrl._init_window"
+      ]
+    ],
+    "10146": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        1601,
+        "EditCtrl.slot_ok_edit_unit"
+      ]
+    ],
+    "10152": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        1190,
+        "EditCtrl._set_objective_model_reward"
+      ],
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        1255,
+        "EditCtrl.slot_faction_menu_event__edit_objective"
+      ]
+    ],
+    "10169": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        1795,
+        "EditCtrl._update_entity"
+      ]
+    ],
+    "10170": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        1763,
+        "EditCtrl._update_entity"
+      ]
+    ],
+    "10211": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        948,
+        "EditCtrl._add_menu_items_generals"
+      ]
+    ],
+    "10213": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        1082,
+        "EditCtrl.slot_add_eq_spec"
+      ]
+    ],
+    "10214": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        553,
+        "EditCtrl.slot_add_campaign_hq"
+      ]
+    ],
+    "10215": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        560,
+        "EditCtrl.slot_add_campaign_hq"
+      ]
+    ],
+    "10216": [
+      [
+        "lib/uoc2/scenario_editor/ctrl.pyc",
+        1049,
+        "ScenarioEditorCtrl.slot_add_menu_event"
+      ]
+    ],
+    "10230": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        859,
+        "EditCtrl._add_menu_items_unit_spec"
+      ]
+    ],
+    "10232": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        542,
+        "EditCtrl.slot_add_campaign_unit"
+      ]
+    ],
+    "10238": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        2055,
+        "EditCtrl._init_window"
+      ]
+    ],
+    "10243": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        754,
+        "EditCtrl.slot_menu_event__edit_scenario"
+      ],
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        2069,
+        "EditCtrl._init_window"
+      ]
+    ],
+    "10245": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        745,
+        "EditCtrl.slot_menu_event__edit_scenario"
+      ],
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        2073,
+        "EditCtrl._init_window"
+      ]
+    ],
+    "10246": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        750,
+        "EditCtrl.slot_menu_event__edit_scenario"
+      ],
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        2074,
+        "EditCtrl._init_window"
+      ]
+    ],
+    "10251": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        679,
+        "EditCtrl.slot_set_playable_area__edit_scenario"
+      ]
+    ],
+    "10252": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        741,
+        "EditCtrl.slot_menu_event__edit_scenario"
+      ]
+    ],
+    "10255": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        213,
+        "EditCtrl._add_menu_items_hints"
+      ]
+    ],
+    "10263": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        276,
+        "EditCtrl._set_ai_hint"
+      ]
+    ],
+    "10264": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        282,
+        "EditCtrl._set_ai_hint"
+      ]
+    ],
+    "10284": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        422,
+        "EditCtrl._cr_update_ws_item"
+      ]
+    ],
+    "10305": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        1722,
+        "EditCtrl._update_entity"
+      ],
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        1752,
+        "EditCtrl._update_entity"
+      ]
+    ],
+    "10312": [
+      [
+        "lib/uoc2/common/env_ctrl.pyc",
+        136,
+        "EnvCtrl._init_values"
+      ]
+    ],
+    "10344": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        161,
+        "EditCtrl._init_edit_theater_assets_window"
+      ]
+    ],
+    "10345": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        164,
+        "EditCtrl._init_edit_theater_assets_window"
+      ]
+    ],
+    "10346": [
+      [
+        "lib/uoc2/scenario_editor/edit_ctrl.pyc",
+        189,
+        "EditCtrl.slot_ok_edit_theater_assets"
+      ]
+    ],
+    "10347": [
+      [
+        "lib/uoc2/state/scenario/commands_abstract_data.pyc",
+        113,
+        "SetPlayableArea._can_perform"
+      ]
+    ]
+  }
+}

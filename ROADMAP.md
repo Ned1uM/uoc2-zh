@@ -56,7 +56,7 @@
 
 ### 先复核译文，再集中适配字体
 
-[本轮文本质量方案 T0–T6](UoC2-ZH/reports/text-quality/PLAN.md)已完成 T0 基线和 [T1 游戏机制专项复核](UoC2-ZH/reports/text-quality/t1/README.md)。[T2 军事专名](UoC2-ZH/reports/text-quality/t2/README.md)已完成本轮核查，[T3 地名与目标](UoC2-ZH/reports/text-quality/t3/README.md)已对齐地图、目标和关名。[T4 战史与文体](UoC2-ZH/reports/text-quality/t4/README.md)含 133 条本组建议及 37 条里程碑联动。T1 至 T4 合计 570 条拟译未合并。本轮到 T4 暂停，T5 与 T6 尚未启动。继续暂停新增字体适配。T 编号只标记内部复核任务，既有专项和版本规划不变。
+[本轮文本质量方案 T0–T6](UoC2-ZH/reports/text-quality/PLAN.md)已完成 T0 基线和 [T1 游戏机制专项复核](UoC2-ZH/reports/text-quality/t1/README.md)。[T2 军事专名](UoC2-ZH/reports/text-quality/t2/README.md)已完成本轮核查，[T3 地名与目标](UoC2-ZH/reports/text-quality/t3/README.md)已对齐地图、目标和关名。[T4 战史与文体](UoC2-ZH/reports/text-quality/t4/README.md)含 133 条本组建议及 37 条里程碑联动。[T5 跨模块复查](UoC2-ZH/reports/text-quality/t5/README.md)提出 31 条建议，其中 30 条为新增、1 条续修，累计 600 条未合并。另记 #15983 的 D1 边界和 #5658 的固定英文匹配变化。T6 汇总尚未启动。继续暂停新增字体适配。T 编号只标记内部复核任务，既有专项和版本规划不变。
 
 沿用现有版本顺序。E1–E4 可以先测量、追踪共用位置、保存风险样本。复核期间先按影响范围回放现有资源，记录改名失配与需要处理的完整显示串。待相关译名、目标、参数和共用文本复核完毕并按词典指纹冻结，再统一生成需要更新的字体规则。冻结后若文本改变，先核对受影响的整串。无关正文不重做字体，改部队名仍复验 D1，变更共享字体和发版仍须完整回归。
 

@@ -1,0 +1,87 @@
+﻿k,source,function,line,category,lookup,note
+id_tooltip_,lib/engine/ui/tooltips.pyc,Tooltips.load_tooltips,201,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_,lib/engine/ui/tooltips.pyc,Tooltips.load_tooltips,201,动态前缀,,只见前缀，最终拼接键须另核
+id_dev_,lib/tools/localization.pyc,LocalizationManager.get,198,动态前缀,,只见前缀，最终拼接键须另核
+id_msg_level_,lib/uoc2/common/animations/combat.pyc,CombatAnimation.__init__,42,动态前缀,,只见前缀，最终拼接键须另核
+id_msg_combat_,lib/uoc2/common/animations/common.pyc,UnitDamageAnimation._spawn_messages,140,动态前缀,,只见前缀，最终拼接键须另核
+id_msg_move_hq_branch_,lib/uoc2/common/animations/hq_move.pyc,HQMoveAnimation.__init__,19,动态前缀,,只见前缀，最终拼接键须另核
+id_msg_move_hq_branch_,lib/uoc2/common/animations/naval.pyc,NavalLandingAnimation.__init__,163,动态前缀,,只见前缀，最终拼接键须另核
+id_msg_move_hq_branch_,lib/uoc2/common/animations/naval.pyc,NavalAssaultAnimation.__init__,610,动态前缀,,只见前缀，最终拼接键须另核
+id_msg_move_hq_branch_,lib/uoc2/common/animations/unit_move.pyc,UnitMoveAnimation.__init__,32,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_card_text_,lib/uoc2/common/deck_ctrl.pyc,DeckCtrl._set_tooltip,752,动态前缀,,只见前缀，最终拼接键须另核
+id_combat_sheet_,lib/uoc2/common/sheets/combat_sheet.pyc,_render_combat_sheet,53,动态前缀,,只见前缀，最终拼接键须另核
+id_combat_sheet_,lib/uoc2/common/sheets/combat_sheet.pyc,_render_combat_sheet.<locals>.<genexpr>,582,动态前缀,,只见前缀，最终拼接键须另核
+id_combat_sheet_,lib/uoc2/common/sheets/combat_sheet.pyc,_render_combat_sheet.<locals>.<genexpr>,588,动态前缀,,只见前缀，最终拼接键须另核
+id_combat_sheet_,lib/uoc2/common/sheets/combat_sheet.pyc,_render_combat_sheet.<locals>.<genexpr>,594,动态前缀,,只见前缀，最终拼接键须另核
+id_terrain_,lib/uoc2/common/sheets/legend_sheet.pyc,_render_legend_sheet,38,图例前缀,,作为 locale_prefix 传递
+id_supply_legend,lib/uoc2/common/sheets/legend_sheet.pyc,_render_legend_sheet,38,图例前缀,,作为 locale_prefix 传递
+id_movement_legend,lib/uoc2/common/sheets/legend_sheet.pyc,_render_legend_sheet,38,图例前缀,,作为 locale_prefix 传递
+id_weather_legend,lib/uoc2/common/sheets/legend_sheet.pyc,_render_legend_sheet,38,图例前缀,,作为 locale_prefix 传递
+id_terrain,lib/uoc2/common/sheets/legend_sheet.pyc,_render_legend_sheet,38,图例前缀,,作为 locale_prefix 传递
+id_sheet_result_,lib/uoc2/common/sheets/score_sheet.pyc,_render_score_sheet,38,动态前缀,,只见前缀，最终拼接键须另核
+id_sheet_movement_,lib/uoc2/common/sheets/unit_sheet.pyc,_render_unit_sheet,37,动态前缀,,只见前缀，最终拼接键须另核
+id_sheet_spec_flag_,lib/uoc2/common/sheets/unit_sheet.pyc,_render_unit_sheet,37,动态前缀,,只见前缀，最终拼接键须另核
+id_sheet_spec_flag_,lib/uoc2/common/sheets/unit_sheet.pyc,_render_unit_sheet.<locals>.<genexpr>,651,动态前缀,,只见前缀，最终拼接键须另核
+id_tooltip_,lib/uoc2/common/tooltips.pyc,legend_sheet_super_tooltip,121,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_,lib/uoc2/common/tooltips.pyc,legend_sheet_super_tooltip,121,动态前缀,,只见前缀，最终拼接键须另核
+id_tooltip_,lib/uoc2/common/tooltips.pyc,sheet_super_tooltip,176,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_,lib/uoc2/common/tooltips.pyc,sheet_super_tooltip,176,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_,lib/uoc2/common/tooltips.pyc,_details_node,223,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_spec_flags_,lib/uoc2/common/tooltips.pyc,spec_super_tooltip,286,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_spec_flags_,lib/uoc2/common/tooltips.pyc,_flags_str,360,动态前缀,,只见前缀，最终拼接键须另核
+id_t_,lib/uoc2/common/tutorial.pyc,TutorialScript.__init__,53,动态前缀,,只见前缀，最终拼接键须另核
+id_faction_turn_,lib/uoc2/game_world/ctrl.pyc,GameWorldCtrl._cr_end_turn,307,动态前缀,,只见前缀，最终拼接键须另核
+id_equipment_type_,lib/uoc2/game_world/ctrl.pyc,GameWorldCtrl._hq_sheet_message,1903,动态前缀,,只见前缀，最终拼接键须另核
+id_adjustment_goodie_reason_,lib/uoc2/game_world/ctrl.pyc,GameWorldCtrl._goodie_bag_str,3073,动态前缀,,只见前缀，最终拼接键须另核
+idp_goodie_,lib/uoc2/game_world/ctrl.pyc,GameWorldCtrl._goodie_bag_str,3073,动态前缀,,只见前缀，最终拼接键须另核
+id_hq_branch_,lib/uoc2/game_world/ctrl.pyc,GameWorldCtrl._start_turn_sequence_phasing,3836,动态前缀,,只见前缀，最终拼接键须另核
+id_game_hq_upgrade_desc_,lib/uoc2/game_world/ctrl.pyc,GameWorldCtrl._cr_hq_upgrade_dialog,4465,动态前缀,,只见前缀，最终拼接键须另核
+id_t_,lib/uoc2/game_world/ctrl.pyc,GameWorldCtrl._tutorial_main,5377,动态前缀,,只见前缀，最终拼接键须另核
+id_t_,lib/uoc2/game_world/ctrl.pyc,GameWorldCtrl._tutorial_orders,5386,动态前缀,,只见前缀，最终拼接键须另核
+id_t_,lib/uoc2/game_world/ctrl.pyc,GameWorldCtrl._tutorial_tips,5395,动态前缀,,只见前缀，最终拼接键须另核
+id_equipment_,lib/uoc2/game_world/hq_ctrl.pyc,HQCtrl._fp_helper,799,动态前缀,,只见前缀，最终拼接键须另核
+id_tooltip_hq_bar_,lib/uoc2/game_world/hq_ctrl.pyc,HQCtrl._hq_action_tooltip,1083,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_hq_bar_,lib/uoc2/game_world/hq_ctrl.pyc,HQCtrl._hq_action_tooltip,1083,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_hq_bar_,lib/uoc2/game_world/hq_ctrl.pyc,HQCtrl._details_node,1155,动态前缀,,只见前缀，最终拼接键须另核
+id_tooltip_theater_,lib/uoc2/game_world/theater_ctrl.pyc,TheaterCtrl._theater_tooltip,185,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_theater_,lib/uoc2/game_world/theater_ctrl.pyc,TheaterCtrl._theater_tooltip,185,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_theater_,lib/uoc2/game_world/theater_ctrl.pyc,TheaterCtrl._details_node,244,动态前缀,,只见前缀，最终拼接键须另核
+id_cinematic_intro_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._cr_observer_cinematic,201,动态前缀,,只见前缀，最终拼接键须另核
+id_skipped_scenarios_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl.on_enter__segment,777,动态前缀,,只见前缀，最终拼接键须另核
+id_difficulty_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._show_campaign_bar,1395,动态前缀,,只见前缀，最终拼接键须另核
+id_front_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._front,1726,动态前缀,,只见前缀，最终拼接键须另核
+id_scenario_status_blurb_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._show_campaign_sidebar_game,1788,动态前缀,,只见前缀，最终拼接键须另核
+id_scenario_status_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._show_campaign_sidebar_game,1788,动态前缀,,只见前缀，最终拼接键须另核
+id_hq_army_text_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._create_army_text,2262,动态前缀,,只见前缀，最终拼接键须另核
+id_tooltip_hq_bar_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._hq_upgrade_action_tooltip,2345,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_hq_bar_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._hq_upgrade_action_tooltip,2345,动态前缀,,只见前缀，最终拼接键须另核
+id_t_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._tutorial_main,2508,动态前缀,,只见前缀，最终拼接键须另核
+id_t_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._tutorial_orders,2517,动态前缀,,只见前缀，最终拼接键须另核
+id_t_,lib/uoc2/main_screen/campaign_ctrl.pyc,CampaignCtrl._tutorial_tips,2526,动态前缀,,只见前缀，最终拼接键须另核
+id_wrn_package_exists,lib/uoc2/main_screen/ctrl.pyc,MainScreenCtrl.slot_new_map_ok,508,条件性警告,ERR: id_wrn_package_exists,新建地图、非 production 且同名包目录存在的分支。未创建或修改地图
+id_ach_,lib/uoc2/main_screen/ctrl.pyc,MainScreenCtrl._selector_add_item,1179,动态前缀,,只见前缀，最终拼接键须另核
+id_ach_,lib/uoc2/main_screen/ctrl.pyc,MainScreenCtrl._cr_prepare_achievements_selectors,1241,动态前缀,,只见前缀，最终拼接键须另核
+id_credits_,lib/uoc2/main_screen/ctrl.pyc,MainScreenCtrl._cr_prepare_credits_selectors,1287,动态前缀,,只见前缀，最终拼接键须另核
+id_tooltip_,lib/uoc2/main_screen/ctrl.pyc,MainScreenCtrl.difficulty_tooltip,2348,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_,lib/uoc2/main_screen/ctrl.pyc,MainScreenCtrl.difficulty_tooltip,2348,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_difficulty_bullet_,lib/uoc2/main_screen/ctrl.pyc,MainScreenCtrl._bullet,2413,动态前缀,,只见前缀，最终拼接键须另核
+id_hotkey_,lib/uoc2/main_screen/opt_ctrl.pyc,OptCtrl._get_yaml_controls1,480,动态前缀,,只见前缀，最终拼接键须另核
+id_hotkey_,lib/uoc2/main_screen/opt_ctrl.pyc,OptCtrl._get_yaml_controls2,499,动态前缀,,只见前缀，最终拼接键须另核
+id_hotkey_,lib/uoc2/main_screen/opt_ctrl.pyc,OptCtrl._get_yaml_controls3,519,动态前缀,,只见前缀，最终拼接键须另核
+id_edit_unit_spec_,lib/uoc2/scenario_editor/edit_ctrl.pyc,EditCtrl._set_unit_menu_buttons,861,动态前缀,,只见前缀，最终拼接键须另核
+id_edit_,lib/uoc2/scenario_editor/edit_ctrl.pyc,EditCtrl.slot_menu_event__edit_hq,989,动态前缀,,只见前缀，最终拼接键须另核
+id_obj_model_,lib/uoc2/scenario_editor/edit_ctrl.pyc,EditCtrl._add_menu_items_model,1157,动态前缀,,只见前缀，最终拼接键须另核
+id_obj_reward_,lib/uoc2/scenario_editor/edit_ctrl.pyc,EditCtrl._add_menu_items_reward,1178,动态前缀,,只见前缀，最终拼接键须另核
+id_obj_model_,lib/uoc2/scenario_editor/edit_ctrl.pyc,EditCtrl._set_objective_model_reward,1188,动态前缀,,只见前缀，最终拼接键须另核
+id_obj_reward_,lib/uoc2/scenario_editor/edit_ctrl.pyc,EditCtrl._set_objective_model_reward,1188,动态前缀,,只见前缀，最终拼接键须另核
+id_scenario_name,lib/uoc2/scenario_editor/edit_ctrl.pyc,EditCtrl._update_entity,1645,生成键的词干,,与 ID 等字段组合并调用 has_str_id
+id_campaign_name_NONE,lib/uoc2/scenario_editor/edit_ctrl.pyc,EditCtrl._update_entity,1645,编辑器哨兵,,战役为空时走专门分支，不据常量补入正文
+id_campaign_name,lib/uoc2/scenario_editor/edit_ctrl.pyc,EditCtrl._update_entity,1645,生成键的词干,,与 ID 等字段组合并调用 has_str_id
+id_edit_,lib/uoc2/scenario_editor/edit_ctrl.pyc,EditCtrl._init_window,1934,动态前缀,,只见前缀，最终拼接键须另核
+id_front_,lib/uoc2/state/campaign/campaign_info.pyc,PlanInfo.__init__,49,动态前缀,,只见前缀，最终拼接键须另核
+id_front_,lib/uoc2/state/campaign/campaign_info.pyc,FrontPlanInfo.__init__,64,动态前缀,,只见前缀，最终拼接键须另核
+id_super_tooltip_milestone_,lib/uoc2/state/campaign/campaign_info.pyc,MilestoneInfo.__init__,79,动态前缀,,只见前缀，最终拼接键须另核
+id_unit_name_brief_,lib/uoc2/state/game/game_adjust_data.pyc,take_steps_for_recovery,38,动态前缀,,只见前缀，最终拼接键须另核
+id_hq_name_brief_,lib/uoc2/state/game/game_adjust_data.pyc,take_steps_for_recovery,38,动态前缀,,只见前缀，最终拼接键须另核
+id_unit_name_brief_,lib/uoc2/state/game/game_adjust_data.pyc,take_spec_for_recovery,62,动态前缀,,只见前缀，最终拼接键须另核
+id_hq_name_brief_,lib/uoc2/state/game/game_adjust_data.pyc,take_spec_for_recovery,62,动态前缀,,只见前缀，最终拼接键须另核

@@ -1,4 +1,4 @@
-"""Read-only T0–T4 checks. All outputs are compared in place. No application or display launch."""
+"""Read-only T0–T5 checks. All outputs are compared in place. No application or display launch."""
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import csv
@@ -41,6 +41,12 @@ JOBS = [
     ("t4/dispatch/inspect_dispatch.py","--findings"), ("t4/dispatch/replay_landing.py",),
     ("t4/routes.py",), ("t4/compile_t4.py",), ("t4/layout/replay.py",), ("t4/accept.py",),
     ("t4/view.py",), ("t4/test_view.cjs",),
+    ("t5/names/review.py",), ("t5/actions/audit_actions.py","--pilot"),
+    ("t5/actions/audit_actions.py","--decisions"), ("t5/compile_t5.py",),
+    ("t5/meaning.py",), ("t5/structure_check.py",), ("t5/typed_args.py",),
+    ("t5/trace_keys.py",), ("t5/fixed_values.py",), ("t5/layout/replay.py","--pilot"),
+    ("t5/layout/replay.py",), ("t5/unit_regression.py",), ("t5/panel_regression.py",),
+    ("t5/accept.py",), ("t5/view.py",), ("t5/test_view.cjs",),
     ("../../tools/project_status.py",),
     ("../../tools/check_queue.py","--complete","--summary")
 ]
@@ -117,6 +123,23 @@ def cross_check():
             and t4["layout_comparisons"]==audit4["layout"]
             and not t4["proposals_applied"] and not t4["in_game_tested"]):
         raise ValueError("T4 与基线不一致")
+    fifth=json.loads((ROOT/"t5/summary.json").read_text(encoding="utf8"))
+    audit5=json.loads((ROOT/"t5/acceptance.json").read_text(encoding="utf8"))
+    t5=state["t5"]
+    if not (audit5["working_sha256"]==state["working_sha256"]
+            and t5["dictionary_total"]==audit5["dictionary_total"]==16852
+            and t5["linked_checks"]==audit5["linked_checks"]==fifth["examined"]==230
+            and t5["proposed"]==fifth["proposed"]==len(records("t5/proposals.csv"))==31
+            and t5["additional"]==fifth["additional"]==30 and fifth["refined"]==t5["refined"]==[7662]
+            and t5["priorities"]==fifth["priorities"] and t5["issues"]==fifth["issues"]
+            and t5["drafts_through_t5"]==fifth["cumulative"]==audit5["proposed_total"]==600
+            and t5["pending_through_t5"]==audit5["overall"]["待补证"]==317
+            and t5["layout_comparisons"]==audit5["layout"]["comparisons"]==426
+            and t5["d1_150_risk_titles"]==audit5["d1_150"]["new_title_ids"]
+            and t5["fixed_english_watch"]==audit5["fixed_english_watch"]==[5658]
+            and t5["d1_added"]==audit5["d1_t5_risk"]==[15983]
+            and not t5["proposals_applied"] and not t5["in_game_tested"]):
+        raise ValueError("T5 交叉核查与状态不一致")
     for p in ROOT.rglob("*.md"):
         for url in re.findall(r"\[[^\]\n]*\]\(([^)]+)\)",p.read_text(encoding="utf8")):
             if not url.startswith(("#","https://")) and not (p.parent/url.split("#")[0]).exists():

@@ -1,0 +1,23 @@
+{
+  "cases": 17,
+  "faces": {
+    "Bonus": 1,
+    "Score": 27
+  },
+  "live_game": false,
+  "prototype_loaded": false,
+  "requires_recheck": [
+    5658
+  ],
+  "routes": 28,
+  "same_english": {
+    "保留": 47,
+    "待补证": 31,
+    "沿用": 258
+  },
+  "source_files": {
+    "routes.csv": "3510bdad8a874c21852e38dbc539fb77e9ad34f100ab99e0273b65a0a03145ce",
+    "targets.csv": "d50bde7527f8758b87d476c410f0ecc42fed911449d7169175645849627ea3df"
+  },
+  "targets": 25
+}

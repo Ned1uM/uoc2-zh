@@ -1,0 +1,13 @@
+﻿profile,key,control,scale,before,after,gap,strike,source,state,old_gap,width,old_width,limit,represented
+base,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,150,Destroy 摧毁单位,Destroy 消灭单位,120,0,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·未完成·无期限栏,120,179,179,299,1
+enhanced,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,150,Destroy 摧毁单位,Destroy 消灭单位,132,0,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·未完成·无期限栏,132,179,179,311,1
+base,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,150,Destroy 摧毁单位,Destroy 消灭单位,103,1,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·完成,103,179,179,282,2
+enhanced,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,150,Destroy 摧毁单位,Destroy 消灭单位,115,1,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·完成,115,179,179,294,2
+base,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,100,Destroy 摧毁单位,Destroy 消灭单位,77,0,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·未完成·无期限栏,77,122,122,199,1
+enhanced,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,100,Destroy 摧毁单位,Destroy 消灭单位,85,0,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·未完成·无期限栏,85,122,122,207,1
+base,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,100,Destroy 摧毁单位,Destroy 消灭单位,65,1,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·完成,65,122,122,187,2
+enhanced,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,100,Destroy 摧毁单位,Destroy 消灭单位,73,1,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·完成,73,122,122,195,2
+base,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,200,Destroy 摧毁单位,Destroy 消灭单位,152,0,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·未完成·无期限栏,152,245,245,397,1
+enhanced,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,200,Destroy 摧毁单位,Destroy 消灭单位,168,0,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·未完成·无期限栏,168,245,245,413,1
+base,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,200,Destroy 摧毁单位,Destroy 消灭单位,128,1,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·完成,128,245,245,373,2
+enhanced,id_objective_name_brief_Destroy_Unit,sheet:score#objective_font,200,Destroy 摧毁单位,Destroy 消灭单位,144,1,base/data/scenarios/tutorial_6.usc/scenarios/tutorial_6/objectives.yml#2,额外·完成,144,245,245,389,2

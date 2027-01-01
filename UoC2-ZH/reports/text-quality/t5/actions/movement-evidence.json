@@ -1,0 +1,200 @@
+{
+  "scene": "battle_for_bavaria",
+  "source": [
+    171,
+    197
+  ],
+  "destination": [
+    172,
+    197
+  ],
+  "armored_unit": 301,
+  "armored_start": [
+    170,
+    195
+  ],
+  "armored_positioning_assumed": true,
+  "mountain_unit": 371,
+  "edge": [
+    171,
+    197,
+    2
+  ],
+  "records": [
+    {
+      "seed": 1,
+      "weather": "snow",
+      "movement_type": "mobile",
+      "visible": true,
+      "count": 3,
+      "movement": "A",
+      "min_3": true,
+      "known_empty": false
+    },
+    {
+      "seed": 1,
+      "weather": "snow",
+      "movement_type": "mobile",
+      "visible": true,
+      "count": 2,
+      "movement": "A",
+      "min_3": false,
+      "known_empty": false
+    },
+    {
+      "seed": 1,
+      "weather": "snow",
+      "movement_type": "mobile",
+      "visible": true,
+      "count": 0,
+      "movement": "A",
+      "min_3": false,
+      "known_empty": false
+    },
+    {
+      "seed": 1,
+      "weather": "snow",
+      "movement_type": "mobile",
+      "visible": false,
+      "count": 3,
+      "movement": "A",
+      "min_3": false,
+      "known_empty": false
+    },
+    {
+      "seed": 57,
+      "weather": "dry",
+      "movement_type": "mountain",
+      "visible": true,
+      "count": 3,
+      "movement": 3,
+      "min_3": true,
+      "known_empty": false
+    },
+    {
+      "seed": 57,
+      "weather": "dry",
+      "movement_type": "mountain",
+      "visible": true,
+      "count": 2,
+      "movement": 2,
+      "min_3": false,
+      "known_empty": false
+    },
+    {
+      "seed": 57,
+      "weather": "dry",
+      "movement_type": "mountain",
+      "visible": false,
+      "count": 3,
+      "movement": 2,
+      "min_3": false,
+      "known_empty": false
+    }
+  ],
+  "synthetic_controls": [
+    {
+      "input": "空格",
+      "baseline": 2,
+      "movement": 2,
+      "min_3": false,
+      "known_empty": false
+    },
+    {
+      "input": "敌司令部",
+      "baseline": 2,
+      "movement": 3,
+      "min_3": true,
+      "known_empty": false
+    },
+    {
+      "input": "友方司令部",
+      "baseline": 2,
+      "movement": 2,
+      "min_3": false,
+      "known_empty": false
+    },
+    {
+      "input": "敌司令部与单位同格",
+      "baseline": 2,
+      "movement": 3,
+      "min_3": false,
+      "known_empty": false
+    },
+    {
+      "input": "迷雾中的未驻军敌司令部",
+      "baseline": 2,
+      "movement": 3,
+      "min_3": true,
+      "known_empty": false
+    },
+    {
+      "input": "迷雾中无情报且有驻军的敌司令部",
+      "baseline": 2,
+      "movement": 3,
+      "min_3": true,
+      "known_empty": false
+    },
+    {
+      "input": "迷雾中情报标为空但存在敌司令部的驻军格",
+      "baseline": 2,
+      "movement": 3,
+      "min_3": false,
+      "known_empty": false
+    },
+    {
+      "input": "迷雾中确认无敌军且无特殊对象",
+      "baseline": 2,
+      "movement": 2,
+      "min_3": false,
+      "known_empty": true
+    },
+    {
+      "input": "虚弱单位面对敌司令部",
+      "baseline": 2,
+      "movement": null,
+      "min_3": true,
+      "known_empty": false
+    },
+    {
+      "input": "普通道路",
+      "baseline": 2,
+      "movement": 1,
+      "min_3": false,
+      "known_empty": false
+    },
+    {
+      "input": "道路经过敌司令部",
+      "baseline": 2,
+      "movement": 3,
+      "min_3": true,
+      "known_empty": false
+    },
+    {
+      "input": "铁路经过敌司令部",
+      "baseline": 2,
+      "movement": 3,
+      "min_3": true,
+      "known_empty": false
+    },
+    {
+      "input": "不可通行的敌司令部格",
+      "baseline": null,
+      "movement": null,
+      "min_3": true,
+      "known_empty": false
+    },
+    {
+      "input": "普通耗费4的敌司令部格",
+      "baseline": 4,
+      "movement": 3,
+      "min_3": true,
+      "known_empty": false
+    }
+  ],
+  "A_at_full_movement": {
+    "remaining": 0,
+    "can_continue": false
+  },
+  "A_after_moving": null
+}

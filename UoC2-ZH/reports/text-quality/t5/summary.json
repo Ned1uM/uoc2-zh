@@ -1,0 +1,49 @@
+{
+  "additional": 30,
+  "base": "eb18fd885ae6138a07bd6baf040ad38789363afe",
+  "cumulative": 600,
+  "examined": 230,
+  "issues": {
+    "保留": 162,
+    "建议修改": 31,
+    "待补证": 37
+  },
+  "overall": {
+    "保护样本": 48,
+    "保留": 9999,
+    "建议修改": 600,
+    "待补证": 317,
+    "暂缓": 10,
+    "沿用": 5831
+  },
+  "priorities": {
+    "P1": 4,
+    "P2": 24,
+    "P3": 3
+  },
+  "proposed": 31,
+  "proposed_by_group": {
+    "actions": 6,
+    "editorial": 6,
+    "names": 19
+  },
+  "refined": [
+    7662
+  ],
+  "review_only": true,
+  "sources": {
+    "t1/decisions.csv": "71dc71ce924b4d08bfafafbacb4a516160a7661f3eb2760dee6a20b600c47770",
+    "t1/proposals.csv": "6f34a023d86c5ca821f07ccd99b70821ac41b87043532c5ea4cd4241893f192a",
+    "t2/decisions.csv": "4131e73a5560bfaf72b07b0fc53051b5be70d6eb608ce2e25351dcdde1763b07",
+    "t2/proposals.csv": "f6fd249968102c62662ef437e5d19c98aef63bb693ede5a7571e30c3fe46834a",
+    "t3/decisions.csv": "989cb37fa387872f16325712ea812163b5ecc106080b1d01f312b961bc455760",
+    "t3/linked.csv": "9be2ec0b233b98a0fa889bd37ad37866bd1672478713a9a0e564c8f5cd2b66ca",
+    "t3/proposals.csv": "89bd6f9795c4900b7e03864ce3ee783e0a34660a0dcd7d9d096200b2b702c0ef",
+    "t4/decisions.csv": "91a0d2e2d8e63647dfd1d928c7bc5458b08b1ba8d8b993ef70e674b040727019",
+    "t4/linked.csv": "531166209fe35c0cfd7238ee30e9c31c0bd36689aee3af397e254731fd4f3644",
+    "t4/milestones/decisions.csv": "9041fc6834b1d8a126157cdc286fadb65c87985f273ece9b05566167656f258d",
+    "t4/proposals.csv": "0b32ea3a9859b44a6aeeb0b085a4d1969b9d4135ea9e66a83b5d75c5a2522cb2",
+    "t5/actions/decisions.csv": "d45da192411d7c0129ef3b2ad1758143e6ee1d9308ca7d1304eee2d54c0a9234",
+    "t5/names/decisions.csv": "63d076da42a92c33cf7375d5da608291154abb248f0c3eadb750fb454d6491ea"
+  }
+}

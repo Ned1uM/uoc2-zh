@@ -1,0 +1,4 @@
+﻿n,kind,detail,source
+626,未走词键,过场将英文字面整句送给查词函数。T4 的实配回放仍是英文。,t4/decisions.csv
+10216,备用标签,有选择国籍词条，仍缺实际绑定，不能据此认定固定英文。,t1/decisions.csv
+5012,全名与短名,临时单位接收两个名字。D1 标题读 #5011。全名最终可见位置未证。,actions/scope-evidence.json + common/sheets/unit_sheet.pyc:101

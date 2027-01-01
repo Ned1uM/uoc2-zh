@@ -1,0 +1,110 @@
+{
+  "applied": 0,
+  "d1_150": {
+    "baseline": 0,
+    "enroute_new": 3,
+    "improved": 0,
+    "new": 9,
+    "new_issues": {
+      "未来战役徽章包络": 9,
+      "模型墨迹重叠": 7,
+      "边框净距": 2
+    },
+    "new_title_ids": [
+      11078,
+      11611,
+      12482,
+      15655,
+      15735,
+      15805,
+      15983,
+      16007
+    ],
+    "pairs": 215,
+    "proposed": 9
+  },
+  "d1_t5_risk": [
+    15983
+  ],
+  "d2_new_over": 0,
+  "dictionary_total": 16852,
+  "existing_exceptions": [
+    8368,
+    8641
+  ],
+  "fixed_english_watch": [
+    5658
+  ],
+  "font_changes": 0,
+  "frame_margin_px": {
+    "100": -1,
+    "150": 0,
+    "200": -2
+  },
+  "in_game": false,
+  "layout": {
+    "comparisons": 426,
+    "evidence": {
+      "仅进位": 270,
+      "净宽回放": 144,
+      "条件模型": 12
+    },
+    "line_growth": [],
+    "new_missing_glyphs": [],
+    "risks": [],
+    "unmeasured": [
+      4457,
+      5012
+    ]
+  },
+  "linked_checks": 230,
+  "negative_tests": [
+    "重复编号",
+    "旧稿覆盖",
+    "越界键",
+    "保护样本",
+    "匿名实参缺失",
+    "实参位置标记",
+    "控制符",
+    "尾换行",
+    "右引号",
+    "日期错位"
+  ],
+  "new_exceptions": [],
+  "overall": {
+    "保护样本": 48,
+    "保留": 9999,
+    "建议修改": 600,
+    "待补证": 317,
+    "暂缓": 10,
+    "沿用": 5831
+  },
+  "proposals_sha256": "afeab62e80b00728a6f980ef0efad58ab6e0e162a2f6ff5d94f86ac3388709dd",
+  "proposed": 31,
+  "proposed_total": 600,
+  "resolved_from_pending": [
+    5012,
+    8173,
+    8288,
+    8672,
+    9968
+  ],
+  "retention_sample": {
+    "actions": 11,
+    "names": 23
+  },
+  "review_only": true,
+  "reviewed_english": 16805,
+  "t5_issues": {
+    "保留": 162,
+    "建议修改": 31,
+    "待补证": 37
+  },
+  "trial_revisited": [
+    8173,
+    8288,
+    8672,
+    9968
+  ],
+  "working_sha256": "226af4e7b4bd50500cd5938ecc3bef4487cae3a981916a720c6d4b3f13b47696"
+}

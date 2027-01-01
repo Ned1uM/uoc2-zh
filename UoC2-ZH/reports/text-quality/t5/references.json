@@ -1,0 +1,48 @@
+{
+  "build": 25892462,
+  "configured": {
+    "authorized": 11,
+    "comment_only": [
+      "id_ogreish_name_brief"
+    ],
+    "raw_absent": 56,
+    "raw_ids": 14178,
+    "raw_mentions": 44740,
+    "stock_absent": 55,
+    "unbound": 44,
+    "unbound_by_key": {
+      "侧栏模板初值": 1,
+      "名册未见同号部署": 8,
+      "开发界面初值": 1,
+      "独立关卡包的战役元数据": 6,
+      "设计者注释未证实显示": 4,
+      "部署文本由名册接管": 24
+    },
+    "unbound_by_reference": {
+      "侧栏模板初值": 3,
+      "名册未见同号部署": 9,
+      "开发界面初值": 1,
+      "独立关卡包的战役元数据": 6,
+      "设计者注释未证实显示": 9,
+      "部署文本由名册接管": 34
+    },
+    "unbound_references": 62,
+    "yml": 14667
+  },
+  "live_game": false,
+  "new_keys": 0,
+  "runtime_patched": false,
+  "scope": "E1 YAML data and config, non-test game code string constants",
+  "static_constants": {
+    "files": 476,
+    "per_key": {
+      "动态前缀": 42,
+      "图例前缀": 5,
+      "条件性警告": 1,
+      "生成键的词干": 2,
+      "编辑器哨兵": 1
+    },
+    "references": 86,
+    "unique": 51
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "additional": 36,
+  "changed": 59,
+  "changed_here": [
+    443,
+    8672
+  ],
+  "dates": {
+    "date_differences": 14,
+    "different_keys": 11,
+    "entries": {
+      "关卡": 275,
+      "战役": 15,
+      "过场": 32
+    },
+    "scenarios": 411
+  },
+  "different": 1031,
+  "digit_rows": 1035,
+  "english": 16805,
+  "exceptions": {
+    "保留配属名分词点": 3,
+    "接续上段的使用次数": 5,
+    "末尾空格与原文一致": 20,
+    "空提示": 1,
+    "紧接前段或对齐": 3,
+    "项目符号缩进": 80
+  },
+  "keys": 16797,
+  "leaves": 16852,
+  "structure": {
+    "controls": 234,
+    "digit_leaves": 7400,
+    "format_leaves": 240,
+    "lines": 1427
+  },
+  "supplements": 11,
+  "unit_counts": {
+    "percentage": 30,
+    "unit": 281
+  }
+}
